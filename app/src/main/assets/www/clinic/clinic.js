@@ -76,10 +76,12 @@ function amPlace(){
  const tabs=document.getElementById("tabs");
  if(!article||!tabs)return;
  if(!tabs.offsetHeight){article.style.removeProperty("--amtb");return}
- // the button keeps 18 px clear of the bar's top edge (its 3 px ring and shadow included), measured against the
- // visible viewport so it also holds when the keyboard or a phone's screen insets change the height
- const vh=window.visualViewport?Math.min(window.visualViewport.height,document.documentElement.clientHeight):document.documentElement.clientHeight;
- const gap=vh-tabs.getBoundingClientRect().top+18;
+ // The button and the bar are both pinned to the bottom of the screen, so the button's offset is the bar's own
+ // bottom offset + its height + 18 px clearance (its 3 px ring and shadow included). Taken from the bar itself, not
+ // from the screen height: in a phone browser the address bar hides on scroll and the screen grows, which would
+ // otherwise leave the button on top of the bar.
+ const cs=getComputedStyle(tabs);
+ const gap=(parseFloat(cs.bottom)||0)+tabs.offsetHeight+18;
  article.style.setProperty("--amtb",Math.max(12,Math.ceil(gap))+"px");
 }
 window.addEventListener("resize",amPlace);
