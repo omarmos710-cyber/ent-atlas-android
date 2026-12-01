@@ -76,10 +76,15 @@ function amPlace(){
  const tabs=document.getElementById("tabs");
  if(!article||!tabs)return;
  if(!tabs.offsetHeight){article.style.removeProperty("--amtb");return}
- const gap=document.documentElement.clientHeight-tabs.getBoundingClientRect().top+10;
- article.style.setProperty("--amtb",Math.max(10,Math.ceil(gap))+"px");
+ // the button keeps 18 px clear of the bar's top edge (its 3 px ring and shadow included), measured against the
+ // visible viewport so it also holds when the keyboard or a phone's screen insets change the height
+ const vh=window.visualViewport?Math.min(window.visualViewport.height,document.documentElement.clientHeight):document.documentElement.clientHeight;
+ const gap=vh-tabs.getBoundingClientRect().top+18;
+ article.style.setProperty("--amtb",Math.max(12,Math.ceil(gap))+"px");
 }
 window.addEventListener("resize",amPlace);
+window.addEventListener("orientationchange",()=>setTimeout(amPlace,300));
+if(window.visualViewport)window.visualViewport.addEventListener("resize",amPlace);
 const amTabs=document.getElementById("tabs");
 if(amTabs&&window.ResizeObserver)new ResizeObserver(amPlace).observe(amTabs);
 function amArm(v){if(!v.querySelector(".amb"))return;amPlace();amSync()}
