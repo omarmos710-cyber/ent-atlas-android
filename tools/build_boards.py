@@ -121,10 +121,10 @@ def build():
         o.write(VIEWER)
 
     # the clinical library loads the board list with its other data
-    ip = os.path.join(WWW, 'index.html'); h = open(ip, encoding='utf-8').read()
+    ip = os.path.join(WWW, 'js', 'clinic-loader.js'); h = open(ip, encoding='utf-8').read()
     if 'clinic/board/index.js' not in h:
         a = 'load("clinic/art/index.js").catch(()=>0)]'
-        assert a in h, 'clinic loader not found in index.html'
+        assert a in h, 'clinic loader not found in js/clinic-loader.js'
         h = h.replace(a, 'load("clinic/art/index.js").catch(()=>0),load("clinic/board/index.js").catch(()=>0)]', 1)
         open(ip, 'w', encoding='utf-8').write(h)
 

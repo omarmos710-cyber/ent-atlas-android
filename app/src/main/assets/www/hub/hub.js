@@ -134,7 +134,7 @@ function critDone(M,k){const tps=M.ch.flatMap(c=>c.tp).filter(x=>x.cc.includes(k
 /* an operation chapter counts as read once you reach its end */
 window.addEventListener("scroll",()=>{if(typeof cur!=="string"||!/^th:op-\d+$/.test(cur))return;const n=cur.slice(6);if(THR()[n]||!OPN[n])return;
  const de=document.documentElement;if(de.scrollHeight>1.5*innerHeight&&scrollY+innerHeight>=de.scrollHeight*0.9){THR()[n]=Date.now();save()}},{passive:true});
-(function(){try{TABOF.map="home"}catch(e){}})();
+(function(){try{TABOF.map="home"}catch(e){globalThis.logErr?.(e)}})();
 const tname=tp=>(QB[tp]&&QB[tp].t)||(QT()[tp]||[])[1]||tp;
 const tgroup=tp=>(QB[tp]&&QB[tp].g)||(QT()[tp]||[])[0]||"";
 const topics=g=>Object.keys(QT()).filter(id=>!g||QT()[id][0]===g);
@@ -197,12 +197,12 @@ function vToday(){
  const secR=SECTIONS.filter(s=>ST.read[s.id]).length,nArt=order().length||100,artR=clinicDone();
  const learned=CARDS.filter(c=>!isNew(c)).length;
  let qs=0,qn=0;ST.quiz.slice(-60).forEach(x=>{qs+=x.s;qn+=x.n});
- let cont="";try{const s=continueSec();if(s)cont=`<button class="h-cont" data-go="region:${s.r}" data-sec="${s.id}"><span class="eyebrow">Anatomy</span><b>${E((RMAP[s.r]||{}).name||"")}</b><small>${E(s.t)}</small></button>`}catch(e){}
+ let cont="";try{const s=continueSec();if(s)cont=`<button class="h-cont" data-go="region:${s.r}" data-sec="${s.id}"><span class="eyebrow">Anatomy</span><b>${E((RMAP[s.r]||{}).name||"")}</b><small>${E(s.t)}</small></button>`}catch(e){globalThis.logErr?.(e)}
  const cn=clinicNext();if(cn)cont+=`<button class="h-cont" data-go="cl:t-${cn}"><span class="eyebrow">${ST.cll===cn?"Keep reading":CLO()[cn]?"Clinical":"Start reading"}</span><b>${E(tname(cn))}</b><small>${E(GN[tgroup(cn)]||"Clinical")}${mins(cn)?` · ${mins(cn)} min`:""}</small></button>`;
  const W=weak(6);const vd=vivaOfDay();const nw=NEWIN.filter(id=>QT()[id]&&!CLO()[id]).slice(0,4);
  const pc=(a,b)=>b?Math.round(100*a/b):0;
  const cont1=(()=>{const cn2=clinicNext();if(cn2&&ST.cll===cn2)return `<button class="mrow" data-go="cl:t-${cn2}"><span class="mn">${ic("book",15)}</span><span class="mt">${E(tname(cn2))}<small>Keep reading · ${E(GN[tgroup(cn2)]||"Clinical")}</small></span></button>`;
-   try{const s=continueSec();if(s&&ST.lastReg)return `<button class="mrow" data-go="region:${s.r}" data-sec="${s.id}"><span class="mn">${ic("atlas",15)}</span><span class="mt">${E((RMAP[s.r]||{}).name||"")}<small>Continue · ${E(s.t)}</small></span></button>`}catch(e){}return ""})();
+   try{const s=continueSec();if(s&&ST.lastReg)return `<button class="mrow" data-go="region:${s.r}" data-sec="${s.id}"><span class="mn">${ic("atlas",15)}</span><span class="mt">${E((RMAP[s.r]||{}).name||"")}<small>Continue · ${E(s.t)}</small></span></button>`}catch(e){globalThis.logErr?.(e)}return ""})();
  V().innerHTML=`<div class="h-today mtoday">
  <header class="mhead"><span class="eyebrow">${E(fmtD(new Date()))}</span><h1>${greet}</h1>${sub?`<p class="msub">${E(sub)}</p>`:""}</header>
  <div id="hxrest">
@@ -375,7 +375,7 @@ async function startPic(S){toast("Choosing pictures…");if(S.s!=="anat")await n
   const F=CLART_FIGS.filter(f=>((f.f&&f.f.length===1)||(f.k&&f.k.length===1))&&f.t&&!/^First,/i.test(f.t)&&(!g||tgroup(f.a)===g));
   shuffle(F.slice()).forEach(f=>{const cap=firstSent(f.t);if(cap.length<14||cap.length>150)return;
    const others=shuffle(F.filter(o=>o.a!==f.a&&tgroup(o.a)===tgroup(f.a))).map(o=>firstSent(o.t)).filter((x,i,a)=>x!==cap&&x.length<=150&&a.indexOf(x)===i).slice(0,3);if(others.length<3)return;
-   out.push({src:f.f?"clinic/fig/"+f.f[0]+".jpg":figSrc(f.k[0]),o:[cap,...others],c:0,cap:f.t,cite:f.c,go:"cl:t-"+f.a+"~f"+f.n,gol:"Open it in "+tname(f.a),tag:tname(f.a)})})}
+   out.push({src:f.f?"clinic/fig/"+f.f[0]+".webp":figSrc(f.k[0]),o:[cap,...others],c:0,cap:f.t,cite:f.c,go:"cl:t-"+f.a+"~f"+f.n,gol:"Open it in "+tname(f.a),tag:tname(f.a)})})}
  if(S.s==="all"||S.s==="anat"){const K=ALLFIGS.filter(k=>!k.startsWith("m/")&&FIG[k][3]&&RMAP[FIG[k][3]]);
   shuffle(K.slice()).slice(0,200).forEach(k=>{const cap=FIG[k][0];const others=shuffle(K.filter(o=>o!==k&&FIG[o][3]===FIG[k][3]&&FIG[o][0]!==cap)).map(o=>FIG[o][0]).filter((x,i,a)=>a.indexOf(x)===i).slice(0,3);if(others.length<3)return;
    out.push({src:figSrc(k),o:[cap,...others],c:0,cap,cite:typeof figCite==="function"?figCite(k):"",fig:k,tag:RMAP[FIG[k][3]].name})})}

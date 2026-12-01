@@ -173,7 +173,7 @@ function redraw(){const o=document.getElementById("dcout");if(o)o.innerHTML=resu
 function arm(v){v.oninput=ev=>{const t=ev.target;if(t.id==="dckg")P.kg=t.value;else if(t.id==="dcy")P.y=t.value;else if(t.id==="dcmo")P.mo=t.value;else if(t.id==="dcinr")P.inr=t.value;else if(t.id==="dchep")P.hep=t.value;
   else if(t.dataset.la){const [k,f]=t.dataset.la.split(":");P.la[k]=P.la[k]||{};P.la[k][f]=t.value}else return;
   const a=document.activeElement,id=a&&a.id,la=a&&a.dataset.la,pos=a&&a.selectionStart;redraw();
-  const b=id?document.getElementById(id):la?document.querySelector(`[data-la="${la}"]`):null;if(b&&b!==a){b.focus();try{b.setSelectionRange(pos,pos)}catch(e){}}};
+  const b=id?document.getElementById(id):la?document.querySelector(`[data-la="${la}"]`):null;if(b&&b!==a){b.focus();try{b.setSelectionRange(pos,pos)}catch(e){globalThis.logErr?.(e)}}};
  v.onchange=ev=>{if(ev.target.id==="dcsel"){P.sel=ev.target.value;redraw()}}}
 document.addEventListener("click",ev=>{const b=ev.target.closest("[data-dcver],[data-dcun],[data-dcpick]");if(!b)return;
  if(b.dataset.dcpick){P.sel=b.dataset.dcpick;go("cl:calc");return}

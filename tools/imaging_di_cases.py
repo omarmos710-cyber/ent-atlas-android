@@ -1,13 +1,13 @@
 """Add case images from Diagnostic Imaging: Head and Neck (Koch et al., 3rd ed.) to the core imaging conditions.
 For each core condition (CONDS entries with kf.pg) the image panels of that diagnosis chapter are cropped one by one
-to im/dk<pdfpage>_<n>.jpg, registered in const IMG (source "K", with the book's caption cleaned of arrow glyphs and
+to im/dk<pdfpage>_<n>.webp, registered in const IMG (source "K", with the book's caption cleaned of arrow glyphs and
 modality guessed from the caption) and appended to the condition's imgs. Also lists the files in web/sw.js.
 Safe to re-run: earlier dk* entries are removed first."""
 import json, os, re, subprocess, tempfile, glob
 import pdfplumber
 from PIL import Image
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-WWW = os.path.join(ROOT, 'app/src/main/assets/www'); IDX = os.path.join(WWW, 'index.html'); IMD = os.path.join(WWW, 'im')
+WWW = os.path.join(ROOT, 'app/src/main/assets/www'); IDX = os.path.join(WWW, 'js', 'data.js'); APPJS = os.path.join(WWW, 'js', 'app.js'); IMD = os.path.join(WWW, 'im')
 SW = os.path.join(ROOT, 'web/sw.js')
 PDF = '/mnt/user-data/uploads/Diagnostic_Imaging__Head_and_Neck__3e___PDFDrive___2.pdf'
 OFF, DPI, MAXP = 27, 220, 8
@@ -53,7 +53,7 @@ def main():
     starts = sorted(int(l.split()[0]) for l in open(os.path.join(ROOT, 'tools/data', 'di_dx.txt')))
     ii, ij, IMG = jload(s, 'IMG')
     for k in [k for k in IMG if k.startswith('dk')]: del IMG[k]
-    for f in glob.glob(os.path.join(IMD, 'dk*.jpg')): os.remove(f)
+    for f in glob.glob(os.path.join(IMD, 'dk*.webp')): os.remove(f)
     ci, cj, C = jload(s, 'CONDS')
     new = []; pdf = pdfplumber.open(PDF)
     for c in C:
@@ -81,7 +81,7 @@ def main():
                         ndiag += 1
                     key = 'dk%d_%d' % (p, n)
                     crop = im.crop(tuple(int(v * sc) for v in b))
-                    crop.save(os.path.join(IMD, key + '.jpg'), quality=82, optimize=True, progressive=True)
+                    crop.save(os.path.join(IMD, key + '.webp'), 'WEBP', quality=78, method=6)
                     IMG[key] = [crop.width, crop.height, m, t, 'K', 'p. %d' % (p - OFF)]
                     got.append(key); new.append(key)
                     if len(got) >= MAXP: break
@@ -92,9 +92,11 @@ def main():
     parts = sorted([(ii, ij, 'const IMG=' + json.dumps(IMG, ensure_ascii=False, separators=(',', ':')) + ';'),
                     (ci, cj, 'const CONDS=' + json.dumps(C, ensure_ascii=False, separators=(',', ':')) + ';')], reverse=True)
     for a, b, txt in parts: s = s[:a] + txt + s[b:]
-    if 'SRC.K=' not in s:
-        s = s.replace('SRC.E="ESR Modern Radiology, Head and Neck Imaging"', 'SRC.E="ESR Modern Radiology, Head and Neck Imaging";SRC.K="Koch et al., Diagnostic Imaging: Head and Neck, 3rd ed."', 1)
     open(IDX, 'w', encoding='utf-8').write(s)
+    a = open(APPJS, encoding='utf-8').read()   # the source names live with the app code
+    if 'SRC.K=' not in a:
+        a = a.replace('SRC.E="ESR Modern Radiology, Head and Neck Imaging"', 'SRC.E="ESR Modern Radiology, Head and Neck Imaging";SRC.K="Koch et al., Diagnostic Imaging: Head and Neck, 3rd ed."', 1)
+        open(APPJS, 'w', encoding='utf-8').write(a)
     import build_sw  # every file of the app, fingerprinted (tools/build_sw.py)
     build_sw.main()
     print(len(new), 'images added to', sum(1 for c in C if any(k.startswith('dk') for k in c['imgs'])), 'conditions')

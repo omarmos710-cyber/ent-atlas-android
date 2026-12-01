@@ -1,13 +1,13 @@
 #!/usr/bin/env node
 /* Tests for syncing progress between devices.
-   Loads the real code between SYNC-CORE-BEGIN and SYNC-CORE-END in index.html (plus the S0 defaults) and plays
+   Loads the real code between SYNC-CORE-BEGIN and SYNC-CORE-END in js/app.js (plus the S0 defaults) and plays
    out two-device situations: deletions, edits after deletions, restores, old data, clock differences, bad data.
    Run: node tools/test_sync.js   (exit code 1 if anything fails) */
 const fs = require("fs"), path = require("path"), vm = require("vm");
-const html = fs.readFileSync(path.join(__dirname, "../app/src/main/assets/www/index.html"), "utf8");
+const html = fs.readFileSync(path.join(__dirname, "../app/src/main/assets/www/js/app.js"), "utf8");
 const s0 = /let S0=\{[^;]*\};/.exec(html);
 const core = /\/\*SYNC-CORE-BEGIN[\s\S]*?\/\*SYNC-CORE-END\*\//.exec(html);
-if (!s0 || !core) { console.error("sync code not found in index.html"); process.exit(1); }
+if (!s0 || !core) { console.error("sync code not found in js/app.js"); process.exit(1); }
 const ctx = {};
 vm.createContext(ctx);
 vm.runInContext(s0[0] + "\n" + core[0] + "\nthis.api={S0,stClean,snapOf,syncDiff,mergeSt,pruneMod,syncWith,syncCycle,modIn};", ctx);

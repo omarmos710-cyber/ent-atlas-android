@@ -148,8 +148,8 @@ def main():
     for t in D['t']:
         if t['g'] == 'imgl': LK.setdefault(t['id'], {'im': [], 'rd': []})
     open(lp, 'w', encoding='utf-8').write(ls[:i] + 'window.CLINIC_LINKS=' + json.dumps(LK, ensure_ascii=False, separators=(',', ':')) + ';\n')
-    # lesson list for the Imaging tab (index.html loads the clinical data only when Clinical opens)
-    ix = os.path.join(ROOT, 'app/src/main/assets/www/index.html'); h = open(ix, encoding='utf-8').read()
+    # lesson list for the Imaging tab (js/app.js; the app loads the clinical data only when Clinical opens)
+    ix = os.path.join(ROOT, 'app/src/main/assets/www/js/app.js'); h = open(ix, encoding='utf-8').read()
     les = sorted([[t['id'], t['les'], t['part'], t['t'], t['one']] for t in D['t'] if t['g'] == 'imgl'], key=lambda x: x[1])
     a = h.index('/*ILES*/'); b = h.index('/*/ILES*/')
     h = h[:a] + '/*ILES*/const ILES=' + json.dumps(les, ensure_ascii=False, separators=(',', ':')) + ';' + h[b:]

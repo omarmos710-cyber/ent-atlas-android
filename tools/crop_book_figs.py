@@ -1,7 +1,7 @@
 """Crop labelled figures from the two imaging books into clinic/fig/ for the imaging course.
 usage: python3 crop_book_figs.py <ia|di> <pdf page 1-based> [row ...] [--cols]   (no rows = list rows only)
 Each 'row' is a horizontal band of images. For Imaging Anatomy the label text beside the images is kept
-(labelled plates); for Diagnostic Imaging only the images are kept, because its captions sit beside them. Output: clinic/fig/<book><page>-<row>.jpg (max 1000 px wide)."""
+(labelled plates); for Diagnostic Imaging only the images are kept, because its captions sit beside them. Output: clinic/fig/<book><page>-<row>.webp (max 1000 px wide)."""
 import sys, os, subprocess, tempfile
 import pdfplumber
 from PIL import Image
@@ -43,6 +43,6 @@ def main():
             box = [max(0, r['x0'] - pad), max(0, r['top'] - pad), min(W, r['x1'] + pad), min(H, r['bottom'] + pad)]
             c = im.crop(tuple(int(v * sc) for v in box))
             if c.width > 1000: c = c.resize((1000, int(c.height * 1000 / c.width)), Image.LANCZOS)
-            fn = os.path.join(OUT, '%s%d-%d.jpg' % (book, pg, k)); c.save(fn, quality=80, optimize=True, progressive=True)
+            fn = os.path.join(OUT, '%s%d-%d.webp' % (book, pg, k)); c.save(fn, 'WEBP', quality=80, method=6)
             print(fn, c.size, os.path.getsize(fn) // 1024, 'KB')
 main()

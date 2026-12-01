@@ -54,10 +54,10 @@ _FIGKEYS = None
 
 
 def app_fig_keys():
-    """Keys of the app's own anatomy figures (FIG in index.html)."""
+    """Keys of the app's own anatomy figures (FIG in js/data.js)."""
     global _FIGKEYS
     if _FIGKEYS is None:
-        h = open(os.path.join(WWW, 'index.html'), encoding='utf-8').read()
+        h = open(os.path.join(WWW, 'js', 'data.js'), encoding='utf-8').read()
         i = h.find('const FIG={'); j = h.find('};', i)
         _FIGKEYS = set(re.findall(r'"([^"]+)":\[', h[i:j]))
     return _FIGKEYS
@@ -126,10 +126,10 @@ def plain(s):
 
 _IMG = None
 def img_meta():
-    """IMG table of the imaging section (index.html), used by !im figures."""
+    """IMG table of the imaging section (js/data.js), used by !im figures."""
     global _IMG
     if _IMG is None:
-        h = open(os.path.join(WWW, 'index.html'), encoding='utf-8').read(); i = h.index('const IMG='); j = h.index('\n', i)
+        h = open(os.path.join(WWW, 'js', 'data.js'), encoding='utf-8').read(); i = h.index('const IMG='); j = h.index('\n', i)
         _IMG = json.loads(h[i + 10:j].rstrip(';'))
     return _IMG
 
@@ -340,7 +340,7 @@ def compile_one(tid, text):
             spec, _, cap = ln[5:].partition('|')
             names = spec.split()
             for n in names:
-                if not os.path.exists(os.path.join(FIGDIR, n + '.jpg')):
+                if not os.path.exists(os.path.join(FIGDIR, n + '.webp')):
                     raise FileNotFoundError('%s: figure %s missing' % (tid, n))
             fign += 1
             if re.match(r'(ia|di)\d', names[0]):
@@ -351,7 +351,7 @@ def compile_one(tid, text):
                 book = BOOK[names[0][0]]
                 cite = '%s, fig%s %s' % (book, 's' if len(cites) > 1 else '.', ' and '.join(cites))
             meta['figs'] += names
-            imgs = ''.join('<button type="button" class="arimg" data-arfig="%s" aria-label="Enlarge figure %d"><img src="clinic/fig/%s.jpg" alt="" loading="lazy" decoding="async"></button>' % (n, fign, n) for n in names)
+            imgs = ''.join('<button type="button" class="arimg" data-arfig="%s" aria-label="Enlarge figure %d"><img src="clinic/fig/%s.webp" alt="" loading="lazy" decoding="async"></button>' % (n, fign, n) for n in names)
             meta['fx'].append({'n': fign, 'f': names, 't': plain(cap.strip()), 'w': where(), 'c': cite})
             out.append('<figure class="arfig" id="a-f%d"><div class="%s">%s</div><figcaption><b>Figure %d</b>%s<cite>%s</cite></figcaption></figure>' % (
                 fign, 'pair' if len(names) > 1 else 'one', imgs, fign, inline(cap.strip(), refs), html.escape(cite)))
@@ -363,7 +363,7 @@ def compile_one(tid, text):
             spec, _, cap = ln[4:].partition('|')
             names = spec.split(); cites = []
             for n in names:
-                f = os.path.join(BASOUT, 'img', n + ('.svg' if dr else '.jpg'))
+                f = os.path.join(BASOUT, 'img', n + ('.svg' if dr else '.webp'))
                 if not os.path.exists(f): raise FileNotFoundError('%s: image %s missing' % (tid, n))
                 if not dr:
                     c0 = credits().get(n)
@@ -372,25 +372,25 @@ def compile_one(tid, text):
             cite = 'Drawn for this app' if dr else '; '.join(dict.fromkeys(cites))
             fign += 1
             meta['figs'] += names
-            imgs = ''.join('<button type="button" class="arimg%s" data-arfig="%s" aria-label="Enlarge figure %d"><img src="theatre/basics/img/%s.%s" alt="" loading="lazy" decoding="async"></button>' % (' dr' if dr else '', n, fign, n, 'svg' if dr else 'jpg') for n in names)
+            imgs = ''.join('<button type="button" class="arimg%s" data-arfig="%s" aria-label="Enlarge figure %d"><img src="theatre/basics/img/%s.%s" alt="" loading="lazy" decoding="async"></button>' % (' dr' if dr else '', n, fign, n, 'svg' if dr else 'webp') for n in names)
             meta['fx'].append({'n': fign, 'b': names, 't': plain(cap.strip()), 'w': where(), 'c': cite})
             out.append('<figure class="arfig%s" id="a-f%d"><div class="%s">%s</div><figcaption><b>Figure %d</b>%s<cite>%s</cite></figcaption></figure>' % (
                 ' ardr' if dr else '', fign, 'pair' if len(names) > 1 else 'one', imgs, fign, inline(cap.strip(), refs), html.escape(cite)))
             words += len(cap.split())
             continue
         if ln.startswith('!mf '):
-            # Myers figures of this chapter: "!mf 3 4 | caption" -> fig2/m/<chapter>_3.jpg
+            # Myers figures of this chapter: "!mf 3 4 | caption" -> fig2/m/<chapter>_3.webp
             flush()
             spec, _, cap = ln[4:].partition('|')
             nums = spec.split(); n0 = OPN[0]
             for x in nums:
-                if not os.path.exists(os.path.join(MFIG, '%d_%s.jpg' % (n0, x))):
+                if not os.path.exists(os.path.join(MFIG, '%d_%s.webp' % (n0, x))):
                     raise FileNotFoundError('%s: Myers figure %s.%s missing' % (tid, n0, x))
             fign += 1
             if stage[0] is not None: stage[0]['f'] += [int(x) for x in nums]
             cite = 'Myers, Operative Otolaryngology, fig%s %s' % ('s' if len(nums) > 1 else '.', ' and '.join('%d.%s' % (n0, x) for x in nums))
             meta['fx'].append({'n': fign, 'm': ['%d_%s' % (n0, x) for x in nums], 't': plain(cap.strip()), 'w': where(), 'c': cite})
-            imgs = ''.join('<button type="button" class="arimg" data-fig="m/%d_%s" data-set="thm%d" aria-label="Enlarge figure %d"><img src="fig2/m/%d_%s.jpg" alt="" loading="lazy" decoding="async"></button>' % (n0, x, n0, fign, n0, x) for x in nums)
+            imgs = ''.join('<button type="button" class="arimg" data-fig="m/%d_%s" data-set="thm%d" aria-label="Enlarge figure %d"><img src="fig2/m/%d_%s.webp" alt="" loading="lazy" decoding="async"></button>' % (n0, x, n0, fign, n0, x) for x in nums)
             out.append('<figure class="arfig armf" id="a-f%d"><div class="%s">%s</div><figcaption><b>Figure %d</b>%s<cite>%s</cite></figcaption></figure>' % (
                 fign, 'pair' if len(nums) > 1 else 'one', imgs, fign, inline(cap.strip(), refs), html.escape(cite)))
             words += len(cap.split())
@@ -405,7 +405,7 @@ def compile_one(tid, text):
             cite = '; '.join({'B': 'Dunnebier, Imaging for Otolaryngologists', 'E': 'ESR Modern Radiology, Head and Neck Imaging'}.get(x, x) for x in src)
             meta['fx'].append({'n': fign, 'd': keys, 't': plain(cap.strip()), 'w': where(), 'c': cite})
             out.append('<figure class="arfig" id="a-f%d"><div class="%s">%s</div><figcaption><b>Figure %d</b>%s<cite>%s</cite></figcaption></figure>' % (
-                fign, 'pair' if len(keys) > 1 else 'one', ''.join('<button type="button" data-scan data-set="%s" data-i="%d"><img src="im/%s.jpg" alt="" loading="lazy" decoding="async"></button>' % (','.join(keys), i, k) for i, k in enumerate(keys)), fign, inline(cap.strip(), refs), cite))
+                fign, 'pair' if len(keys) > 1 else 'one', ''.join('<button type="button" data-scan data-set="%s" data-i="%d"><img src="im/%s.webp" alt="" loading="lazy" decoding="async"></button>' % (','.join(keys), i, k) for i, k in enumerate(keys)), fign, inline(cap.strip(), refs), cite))
             words += len(cap.split())
             continue
         if ln.startswith('!draw '):
@@ -431,7 +431,7 @@ def compile_one(tid, text):
                 if k not in app_fig_keys():
                     raise KeyError('%s: app figure %s not found' % (tid, k))
             fign += 1
-            imgs = ''.join('<button type="button" class="arimg" data-fig="%s" data-set="%s" aria-label="Enlarge figure %d"><img src="fig2/t/%s.jpg" alt="" loading="lazy" decoding="async"></button>' % (k, ','.join(keys), fign, k) for k in keys)
+            imgs = ''.join('<button type="button" class="arimg" data-fig="%s" data-set="%s" aria-label="Enlarge figure %d"><img src="fig2/t/%s.webp" alt="" loading="lazy" decoding="async"></button>' % (k, ','.join(keys), fign, k) for k in keys)
             meta['fx'].append({'n': fign, 'k': keys, 't': plain(cap.strip()), 'w': where(), 'c': 'Anatomy atlas'})
             out.append('<figure class="arfig arapp" id="a-f%d"><div class="%s">%s</div><figcaption><b>Figure %d</b>%s<cite data-figcite="%s">From the anatomy atlas</cite></figcaption></figure>' % (
                 fign, 'pair' if len(keys) > 1 else 'one', imgs, fign, inline(cap.strip(), refs), ','.join(keys)))
