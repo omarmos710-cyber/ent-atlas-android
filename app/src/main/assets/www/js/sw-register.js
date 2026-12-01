@@ -1,6 +1,6 @@
 if(!window.Android&&"serviceWorker" in navigator&&(location.protocol==="https:"||location.hostname==="localhost")){
   navigator.serviceWorker.addEventListener("message",ev=>{if(ev.data==="cached"&&typeof toast==="function")toast("Saved for offline use")});
-  /* figures, scans and PDFs (about 400 MB) are saved in the background a little after the app opens: on Wi-Fi only
+  /* figures, scans and PDFs (about 500 MB) are saved in the background a little after the app opens: on Wi-Fi only
      by default (More > Offline), never on mobile data or Data Saver unless the user chooses "Always" or "Save now" */
   const onWifi=()=>{const c=navigator.connection;return !!(c&&!c.saveData&&(c.type==="wifi"||c.type==="ethernet"))};
   window.offlineFill=()=>{const c=navigator.serviceWorker.controller;if(c)c.postMessage("fill")};
@@ -8,7 +8,7 @@ if(!window.Android&&"serviceWorker" in navigator&&(location.protocol==="https:"|
   /* first ask the worker how much is left: no question when everything is already saved */
   let askPending=false;const askOnce=()=>{if(PREF.offlAsked||askPending)return;const c=navigator.serviceWorker.controller;if(!c)return;askPending=true;c.postMessage("status")};
   const showAsk=()=>{if(PREF.offlAsked||document.querySelector(".offbar"))return;const b=document.createElement("div");b.className="upbar offbar";b.setAttribute("role","group");
-    b.innerHTML='<button class="offgo">Save all figures and PDFs for offline use (about 400 MB)?</button><button class="offno" aria-label="Not now">✕</button>';
+    b.innerHTML='<button class="offgo">Save all figures and PDFs for offline use (about 500 MB)?</button><button class="offno" aria-label="Not now">✕</button>';
     b.querySelector(".offgo").onclick=()=>{PREF.offlAsked=1;PREF.offl="always";savePrefs();offlineFill();b.remove();toast("Saving for offline use in the background")};
     b.querySelector(".offno").onclick=()=>{PREF.offlAsked=1;PREF.offl="manual";savePrefs();b.remove();toast("You can save them later in More → Offline")};
     document.body.appendChild(b)};

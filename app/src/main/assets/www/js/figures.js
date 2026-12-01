@@ -168,7 +168,7 @@ function panelHTML(s,cnt){const I=(s.a||s.r||s.f.length)?index():null,ks=keysFor
   let h=`<nav class="fmcrumbs" aria-label="Where you are">${cr.map((c,i)=>i<lvl?`<button type="button" data-fmup="${i}">${esc(c.t)}</button><span aria-hidden="true">›</span>`:`<b>${esc(c.t)}</b>`).join("")}</nav>
    <h2 class="fmtitle">${esc(title)}</h2><p class="lede small">${sub}</p>`;
   if(!s.a&&!s.r&&!s.f.length){
-    h+=`<div class="fmsearch"><input id="fmq" type="search" placeholder="Find a structure, e.g. stapes, chorda tympani" autocomplete="off" value="${esc(QY)}"><div id="fmsug" class="fmchips"></div></div>
+    h+=`<div class="fmsearch"><input id="fmq" type="search" aria-label="Find a structure in the figures" placeholder="Find a structure, e.g. stapes, chorda tympani" autocomplete="off" value="${esc(QY)}"><div id="fmsug" class="fmchips"></div></div>
      <div class="fmchips fmareas">${AREAS.filter(a=>cnt.a[a.id]).map(a=>`<button class="chip fmchip" data-fma="${a.id}" style="--c:var(${a.col})"><i></i>${esc(a.name)}<small>${cnt.a[a.id]}</small></button>`).join("")}
        ${cnt.r.embryo?`<button class="chip fmchip" data-fmr="embryo"><i></i>Development<small>${cnt.r.embryo}</small></button>`:""}</div>`}
   else if(s.a&&regsOf(s.a).length>1){const A=AMAP[s.a];

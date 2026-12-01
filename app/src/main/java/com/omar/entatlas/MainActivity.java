@@ -117,7 +117,9 @@ public class MainActivity extends ComponentActivity {
         s.setJavaScriptEnabled(true);
         s.setDomStorageEnabled(true);
         s.setAllowFileAccess(false);
-        s.setTextZoom(100);
+        // follow the phone's font size (Settings > Display > Font size); the app's own Small/Medium/Large applies on top
+        float scale = getResources().getConfiguration().fontScale;
+        s.setTextZoom(Math.round(Math.max(0.85f, Math.min(scale, 2f)) * 100));
 
         final WebViewAssetLoader loader = new WebViewAssetLoader.Builder()
                 .setDomain(HOST)

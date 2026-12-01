@@ -5,6 +5,7 @@
   "workers_dev": true,
   "preview_urls": false,
   "assets": { "directory": "./dist" },
-  // the website is deployed only if the sync tests pass (a failing test stops the deploy)
-  "build": { "command": "node tools/test_sync.js" }
+  // the website is deployed only if the app's own tests pass (a failing test stops the deploy): sync and the
+  // three search tests (the browser test runs on GitHub, in checks.yml, before every release)
+  "build": { "command": "node tools/test_sync.js && node tools/test_smart.js && node tools/test_deep.js && node tools/test_answer.js" }
 }
