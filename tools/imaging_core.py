@@ -1,10 +1,10 @@
-"""Tag the imaging conditions (const CONDS in index.html) as core or advanced, and give each core condition
+"""Tag the imaging conditions (const CONDS in js/data.js) as core or advanced, and give each core condition
 key facts drawn from Diagnostic Imaging: Head and Neck (Koch et al., 3rd ed.): what to look for, the top
 differentials and a short checklist, plus a link to the course lesson that teaches the region.
 Every condition gets 'les' (its course lesson). Safe to re-run."""
 import json, os, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-IDX = os.path.join(ROOT, 'app/src/main/assets/www/index.html')
+IDX = os.path.join(ROOT, 'app/src/main/assets/www/js/data.js')
 DI_OFF = 27
 # region -> default course lesson
 RLES = {'extear': 'im_tb', 'midear': 'im_tb', 'temporal': 'im_skb', 'inner': 'im_iac', 'facial': 'im_iac', 'trigeminal': 'im_skb',

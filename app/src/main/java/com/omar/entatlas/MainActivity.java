@@ -1,13 +1,11 @@
 package com.omar.entatlas;
 
-import android.app.Activity;
 import android.content.ActivityNotFoundException;
 import android.content.Intent;
+import android.graphics.Color;
 import android.net.Uri;
-import android.os.Build;
 import android.os.Bundle;
-import android.view.KeyEvent;
-import android.window.OnBackInvokedDispatcher;
+import android.os.SystemClock;
 import android.webkit.JavascriptInterface;
 import android.webkit.RenderProcessGoneDetail;
 import android.webkit.ValueCallback;
@@ -17,48 +15,107 @@ import android.webkit.WebResourceResponse;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
+import android.widget.FrameLayout;
 
+import androidx.activity.ComponentActivity;
+import androidx.activity.EdgeToEdge;
+import androidx.activity.OnBackPressedCallback;
+import androidx.activity.SystemBarStyle;
+import androidx.activity.result.ActivityResultLauncher;
+import androidx.activity.result.contract.ActivityResultContracts;
 import androidx.core.content.FileProvider;
+import androidx.core.graphics.Insets;
+import androidx.core.view.ViewCompat;
+import androidx.core.view.WindowInsetsCompat;
 import androidx.webkit.WebViewAssetLoader;
 
 import java.io.File;
+import java.io.FileInputStream;
 import java.io.FileOutputStream;
+import java.io.IOException;
 import java.io.InputStream;
 import java.io.OutputStream;
 import java.net.HttpURLConnection;
 import java.net.URL;
 import java.nio.charset.StandardCharsets;
+import java.util.HashSet;
+import java.util.Set;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
 
-public class MainActivity extends Activity {
+public class MainActivity extends ComponentActivity {
     private static final String HOST = "appassets.androidplatform.net";
     private static final String START = "https://" + HOST + "/assets/www/index.html";
-    private static final int REQ_PICK = 1, REQ_SAVE = 2;
     /* the web version of the app, where the PDFs are downloaded from */
     private static final String PDF_SITE = "https://ent-atlas-android.enthnanatomy.workers.dev";
+    private static final int BAR_COLOR = 0xFF151922;
 
+    private FrameLayout root;
     private WebView web;
     private String lastUrl = START;   // last page shown, to come back to if the renderer is killed
     private ValueCallback<Uri[]> pickCallback;
-    private String pendingBackup;
+
+    /* PDF downloads run here (two at a time at most) instead of a new thread per tap */
+    private final ExecutorService pdfPool = Executors.newFixedThreadPool(2);
+    private final Set<String> pdfBusy = new HashSet<>();
+
+    private long lastCrash = -120000, crashWindow = -300000;
+    private int crashes = 0;
+    private long lastBack = 0;
+
+    /* "Restore my progress": the system file picker, for the page's <input type=file> */
+    private final ActivityResultLauncher<Intent> pickLauncher = registerForActivityResult(
+            new ActivityResultContracts.StartActivityForResult(), result -> {
+                Uri[] picked = null;
+                Intent data = result.getData();
+                if (result.getResultCode() == RESULT_OK && data != null && data.getData() != null)
+                    picked = new Uri[]{data.getData()};
+                if (pickCallback != null) pickCallback.onReceiveValue(picked);
+                pickCallback = null;
+            });
+
+    /* "Back up my progress": the system save dialog. The backup waits in a file (not in memory), so it is
+       still there if Android closes the app while the dialog is open. */
+    private final ActivityResultLauncher<String> saveLauncher = registerForActivityResult(
+            new ActivityResultContracts.CreateDocument("application/json"), this::writeBackup);
 
     @Override
     protected void onCreate(Bundle state) {
         super.onCreate(state);
+        EdgeToEdge.enable(this, SystemBarStyle.dark(Color.TRANSPARENT), SystemBarStyle.dark(Color.TRANSPARENT));
+
+        // The app draws behind the system bars (always so from Android 15); pad the page so nothing sits under
+        // the status bar, the navigation bar, a camera cut-out or the keyboard.
+        root = new FrameLayout(this);
+        root.setBackgroundColor(BAR_COLOR);
+        ViewCompat.setOnApplyWindowInsetsListener(root, (v, insets) -> {
+            Insets b = insets.getInsets(WindowInsetsCompat.Type.systemBars()
+                    | WindowInsetsCompat.Type.displayCutout() | WindowInsetsCompat.Type.ime());
+            v.setPadding(b.left, b.top, b.right, b.bottom);
+            return WindowInsetsCompat.CONSUMED;
+        });
+        setContentView(root);
+
+        getOnBackPressedDispatcher().addCallback(this, new OnBackPressedCallback(true) {
+            @Override
+            public void handleOnBackPressed() {
+                handleBack();
+            }
+        });
+
+        if (state == null) pdfPool.execute(this::clearSharedPdfs);
         createWebView(state, START);
-        if (Build.VERSION.SDK_INT >= 33) {
-            getOnBackInvokedDispatcher().registerOnBackInvokedCallback(
-                    OnBackInvokedDispatcher.PRIORITY_DEFAULT, this::handleBack);
-        }
     }
 
     private void createWebView(Bundle state, String url) {
         web = new WebView(this);
-        setContentView(web);
+        root.removeAllViews();
+        root.addView(web, new FrameLayout.LayoutParams(
+                FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT));
 
         WebSettings s = web.getSettings();
         s.setJavaScriptEnabled(true);
         s.setDomStorageEnabled(true);
-        s.setDatabaseEnabled(true);
         s.setAllowFileAccess(false);
         s.setTextZoom(100);
 
@@ -85,15 +142,17 @@ public class MainActivity extends Activity {
                 if (v != web) return true;
                 // reopen where the reader was; a second crash within a minute goes to the start instead, and a
                 // third within two minutes closes the app with a message rather than reloading forever
-                long now = android.os.SystemClock.elapsedRealtime();
+                long now = SystemClock.elapsedRealtime();
                 if (now - crashWindow > 120000) { crashWindow = now; crashes = 0; }
                 crashes++;
                 boolean again = now - lastCrash < 60000;
                 lastCrash = now;
                 web = null;
+                root.removeView(v);
                 v.destroy();
                 if (crashes >= 3) {
-                    toast("The app ran out of memory. Please open it again");
+                    android.widget.Toast.makeText(MainActivity.this,
+                            "The app ran out of memory. Please open it again", android.widget.Toast.LENGTH_LONG).show();
                     finish();
                     return true;
                 }
@@ -101,11 +160,18 @@ public class MainActivity extends Activity {
                 return true;
             }
 
+            /* Links that leave the app open in the phone's browser or mail app; any other kind of link
+               (intent:, file:, content:, javascript:, ...) is ignored. */
             @Override
             public boolean shouldOverrideUrlLoading(WebView v, WebResourceRequest r) {
                 Uri u = r.getUrl();
                 if (HOST.equals(u.getHost())) return false;
-                try { startActivity(new Intent(Intent.ACTION_VIEW, u)); } catch (Exception ignored) { }
+                String scheme = u.getScheme() == null ? "" : u.getScheme().toLowerCase(java.util.Locale.ROOT);
+                if (scheme.equals("https") || scheme.equals("mailto")) {
+                    Intent i = new Intent(Intent.ACTION_VIEW, u);
+                    i.addCategory(Intent.CATEGORY_BROWSABLE);
+                    try { startActivity(i); } catch (ActivityNotFoundException ignored) { }
+                }
                 return true;
             }
         });
@@ -119,7 +185,7 @@ public class MainActivity extends Activity {
                 i.addCategory(Intent.CATEGORY_OPENABLE);
                 i.setType("*/*");
                 try {
-                    startActivityForResult(Intent.createChooser(i, "Choose your ENT Companion backup"), REQ_PICK);
+                    pickLauncher.launch(Intent.createChooser(i, "Choose your ENT Companion backup"));
                 } catch (ActivityNotFoundException e) {
                     pickCallback = null;
                     return false;
@@ -132,23 +198,15 @@ public class MainActivity extends Activity {
         if (state != null) web.restoreState(state); else web.loadUrl(url);
     }
 
-    private long lastBack = 0;
-
     /* Ask the page what Back should do: close the image/panel, go to the previous page, or exit. */
     private void handleBack() {
-        if (web == null) return;
-        long now = System.currentTimeMillis();
+        if (web == null) { finish(); return; }
+        long now = SystemClock.elapsedRealtime();
         if (now - lastBack < 120) return;   // ignore a duplicate delivery of the same press
         lastBack = now;
         web.evaluateJavascript("(function(){try{return typeof androidBack==='function'?androidBack():(history.length>1?(history.back(),1):0)}catch(e){return 0}})()", value -> {
             if (!"1".equals(value) && !"\"1\"".equals(value)) finish();
         });
-    }
-
-    @Override
-    public boolean onKeyDown(int keyCode, KeyEvent event) {
-        if (keyCode == KeyEvent.KEYCODE_BACK && Build.VERSION.SDK_INT < 33) { handleBack(); return true; }
-        return super.onKeyDown(keyCode, event);
     }
 
     @Override
@@ -166,6 +224,7 @@ public class MainActivity extends Activity {
     @Override
     protected void onDestroy() {
         if (web != null) { web.destroy(); web = null; }
+        pdfPool.shutdown();
         super.onDestroy();
     }
 
@@ -175,43 +234,36 @@ public class MainActivity extends Activity {
         if (web != null) web.saveState(out);
     }
 
-    @Override
-    public void onBackPressed() {
-        handleBack();
-    }
-
+    /* A small message at the bottom of the page (the page's own toast), from any thread. */
     private void toast(String msg) {
         runOnUiThread(() -> { if (web != null) web.evaluateJavascript(
                 "typeof toast==='function'&&toast(" + org.json.JSONObject.quote(msg) + ")", null); });
     }
 
-    @Override
-    protected void onActivityResult(int req, int res, Intent data) {
-        super.onActivityResult(req, res, data);
-        if (req == REQ_PICK) {
-            Uri[] result = null;
-            if (res == RESULT_OK && data != null && data.getData() != null) result = new Uri[]{data.getData()};
-            if (pickCallback != null) pickCallback.onReceiveValue(result);
-            pickCallback = null;
-        } else if (req == REQ_SAVE) {
-            if (res == RESULT_OK && pendingBackup == null) toast("The backup was interrupted. Tap Back up my progress again");
-            if (res == RESULT_OK && data != null && data.getData() != null && pendingBackup != null) {
-                try (OutputStream os = getContentResolver().openOutputStream(data.getData(), "wt")) {
-                    os.write(pendingBackup.getBytes(StandardCharsets.UTF_8));
-                    toast("Backup saved");
-                } catch (Exception e) {
-                    toast("Couldn't save the backup");
-                }
-            }
-            pendingBackup = null;
+    // ---------------------------------------------------------------- backup
+
+    private File pendingBackupFile() {
+        return new File(getCacheDir(), "pending-backup.json");
+    }
+
+    private void writeBackup(Uri dest) {
+        File pending = pendingBackupFile();
+        if (dest == null) { pending.delete(); return; }   // the dialog was cancelled
+        if (!pending.exists()) { toast("The backup was interrupted. Tap Back up my progress again"); return; }
+        try (InputStream in = new FileInputStream(pending);
+             OutputStream os = getContentResolver().openOutputStream(dest, "wt")) {
+            if (os == null) throw new IOException("no output");
+            copy(in, os, null);
+            toast("Backup saved");
+        } catch (Exception e) {
+            toast("Couldn't save the backup");
+        } finally {
+            pending.delete();
         }
     }
 
-    private long lastCrash = -120000, crashWindow = -300000;
-    private int crashes = 0;
-    private final java.util.Set<String> pdfBusy = new java.util.HashSet<>();
+    // ---------------------------------------------------------------- PDFs
 
-    /** The kept copy of a PDF, downloaded or refreshed from the website when possible; null if there is none. */
     /* PDFs are kept where Android's phone backup does not go: they can be downloaded again, and over 25 MB of
        files would stop the backup of the app altogether, progress included */
     private File pdfDir() {
@@ -221,6 +273,18 @@ public class MainActivity extends Activity {
             if (!(old.isDirectory() && old.renameTo(dir))) dir.mkdirs();
         }
         return dir;
+    }
+
+    private File sharedDir() {
+        return new File(getCacheDir(), "shared");
+    }
+
+    /* The copies handed to the PDF viewer are only needed while it is open; clear the old ones at start-up. */
+    private void clearSharedPdfs() {
+        File[] files = sharedDir().listFiles();
+        if (files == null) return;
+        long cutoff = System.currentTimeMillis() - 60 * 60 * 1000L;   // keep anything handed over in the last hour
+        for (File f : files) if (f.lastModified() < cutoff) f.delete();
     }
 
     /** True on mobile data (or any network that may cost money); saved PDFs are refreshed only off it. */
@@ -233,10 +297,11 @@ public class MainActivity extends Activity {
         }
     }
 
-        private File keptPdf(String id) {
+    private File keptPdf(String id) {
         return new File(pdfDir(), id + ".pdf");
     }
 
+    /** The kept copy of a PDF, downloaded or refreshed from the website when possible; null if there is none. */
     private File fetchPdf(String id) {
         File dir = pdfDir();
         File kept = new File(dir, id + ".pdf"), tag = new File(dir, id + ".etag");
@@ -249,12 +314,12 @@ public class MainActivity extends Activity {
             int code = c.getResponseCode();
             if (code == HttpURLConnection.HTTP_NOT_MODIFIED) return kept;
             if (code != HttpURLConnection.HTTP_OK) return kept.exists() ? kept : null;
-            if (!kept.exists()) toast("Downloading the PDF…");
+            final boolean firstTime = !kept.exists();
+            final long total = c.getContentLengthLong();
+            if (firstTime) toast("Downloading the PDF…");
             File part = new File(dir, id + ".part");
             try (InputStream in = c.getInputStream(); OutputStream os = new FileOutputStream(part)) {
-                byte[] buf = new byte[65536];
-                int n;
-                while ((n = in.read(buf)) > 0) os.write(buf, 0, n);
+                copy(in, os, firstTime && total > 0 ? new Progress(total) : null);
             }
             if (!isPdf(part)) { part.delete(); return kept.exists() ? kept : null; }
             if (!part.renameTo(kept)) { part.delete(); return kept.exists() ? kept : null; }
@@ -270,8 +335,37 @@ public class MainActivity extends Activity {
         }
     }
 
+    /** Shows "Downloading the PDF… 40%" now and then (at most every 1.5 s) during a first download. */
+    private class Progress {
+        private final long total;
+        private long done, lastShown = SystemClock.elapsedRealtime();
+        private int lastPct = 0;
+
+        Progress(long total) { this.total = total; }
+
+        void add(int n) {
+            done += n;
+            int pct = (int) (done * 100 / total);
+            long now = SystemClock.elapsedRealtime();
+            if (pct < 100 && pct >= lastPct + 10 && now - lastShown >= 1500) {
+                lastPct = pct;
+                lastShown = now;
+                toast("Downloading the PDF… " + pct + "%");
+            }
+        }
+    }
+
+    private static void copy(InputStream in, OutputStream os, Progress p) throws IOException {
+        byte[] buf = new byte[65536];
+        int n;
+        while ((n = in.read(buf)) > 0) {
+            os.write(buf, 0, n);
+            if (p != null) p.add(n);
+        }
+    }
+
     private static boolean isPdf(File f) {
-        try (InputStream in = new java.io.FileInputStream(f)) {
+        try (InputStream in = new FileInputStream(f)) {
             byte[] b = new byte[5];
             return f.length() > 1000 && in.read(b) == 5 && new String(b, StandardCharsets.US_ASCII).equals("%PDF-");
         } catch (Exception e) {
@@ -279,8 +373,8 @@ public class MainActivity extends Activity {
         }
     }
 
-    private static String readText(File f) throws java.io.IOException {
-        try (InputStream in = new java.io.FileInputStream(f)) {
+    private static String readText(File f) throws IOException {
+        try (InputStream in = new FileInputStream(f)) {
             byte[] b = new byte[(int) Math.min(f.length(), 512)];
             int n = in.read(b);
             return new String(b, 0, Math.max(n, 0), StandardCharsets.UTF_8).trim();
@@ -290,14 +384,13 @@ public class MainActivity extends Activity {
     /** Open a kept PDF in the phone's PDF viewer (or offer to share/save it if there is none). */
     private void showPdf(File src, String name) {
         try {
-            File dir = new File(getCacheDir(), "shared");
+            File dir = sharedDir();
             dir.mkdirs();
             String safe = name.replaceAll("[^\\w ,.()-]", "");
+            if (safe.isEmpty()) safe = "ENT Companion";
             File out = new File(dir, safe.endsWith(".pdf") ? safe : safe + ".pdf");
-            try (InputStream in = new java.io.FileInputStream(src); OutputStream os = new FileOutputStream(out)) {
-                byte[] buf = new byte[65536];
-                int n;
-                while ((n = in.read(buf)) > 0) os.write(buf, 0, n);
+            try (InputStream in = new FileInputStream(src); OutputStream os = new FileOutputStream(out)) {
+                copy(in, os, null);
             }
             Uri uri = FileProvider.getUriForFile(MainActivity.this, "com.omar.entatlas.files", out);
             Intent view = new Intent(Intent.ACTION_VIEW);
@@ -326,36 +419,41 @@ public class MainActivity extends Activity {
         public void openPdf(String id, String name) {
             if (id == null || name == null || !id.matches("[a-z0-9_-]+")) return;
             synchronized (pdfBusy) { if (!pdfBusy.add(id)) return; }
-            new Thread(() -> {
-                try {
-                    File kept = keptPdf(id);
-                    if (kept.exists()) {
-                        showPdf(kept, name);   // open the saved copy straight away
-                        if (!onMeteredNetwork()) fetchPdf(id);   // and, on Wi-Fi, check for a newer one for next time
-                        return;
+            try {
+                pdfPool.execute(() -> {
+                    try {
+                        File kept = keptPdf(id);
+                        if (kept.exists()) {
+                            showPdf(kept, name);   // open the saved copy straight away
+                            if (!onMeteredNetwork()) fetchPdf(id);   // and, on Wi-Fi, check for a newer one for next time
+                            return;
+                        }
+                        if (fetchPdf(id) == null) {
+                            toast("Connect to the internet once to download this PDF");
+                            return;
+                        }
+                        showPdf(kept, name);
+                    } finally {
+                        synchronized (pdfBusy) { pdfBusy.remove(id); }
                     }
-                    if (fetchPdf(id) == null) {
-                        toast("Connect to the internet once to download this PDF");
-                        return;
-                    }
-                    showPdf(kept, name);
-                } finally {
-                    synchronized (pdfBusy) { pdfBusy.remove(id); }
-                }
-            }).start();
+                });
+            } catch (java.util.concurrent.RejectedExecutionException e) {   // the app is closing
+                synchronized (pdfBusy) { pdfBusy.remove(id); }
+            }
         }
 
         @JavascriptInterface
         public void saveBackup(String name, String json) {
             if (name == null || json == null) return;
-            pendingBackup = json;
-            Intent i = new Intent(Intent.ACTION_CREATE_DOCUMENT);
-            i.addCategory(Intent.CATEGORY_OPENABLE);
-            i.setType("application/json");
-            i.putExtra(Intent.EXTRA_TITLE, name);
+            try (OutputStream os = new FileOutputStream(pendingBackupFile())) {
+                os.write(json.getBytes(StandardCharsets.UTF_8));
+            } catch (IOException e) {
+                toast("Couldn't save the backup");
+                return;
+            }
             runOnUiThread(() -> {
                 try {
-                    startActivityForResult(i, REQ_SAVE);
+                    saveLauncher.launch(name);
                 } catch (ActivityNotFoundException e) {
                     toast("No app available to save files");
                 }

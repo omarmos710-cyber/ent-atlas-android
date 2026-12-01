@@ -119,14 +119,23 @@ def pdf_info(m):
 
 
 def page_html(tpl, m):
+    """The page and its data script: the data sits in <map id>.data.js (not inline), so the site's
+    Content-Security-Policy can forbid inline scripts."""
     d = dict(m)
     p = pdf_info(m)
     if p:
         d['pdf'] = p
-    return (tpl.replace('{TITLE}', html.escape(m['title'] + ' · mind map'))
+    page = (tpl.replace('{TITLE}', html.escape(m['title'] + ' · mind map'))
                .replace('{H1}', html.escape(m['title']))
                .replace('{SUB}', html.escape('Route map · %s · %d topics' % (dict(SECS)[m['sec']], len(m['branches']))))
-               .replace('{DATA}', json.dumps(d, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')))
+               .replace('{ID}', m['id']))
+    return page, 'window.MAP=%s;\n' % json.dumps(d, ensure_ascii=False, separators=(',', ':'))
+
+
+def write_page(tpl, m):
+    page, data = page_html(tpl, m)
+    open(os.path.join(OUT, m['id'] + '.html'), 'w', encoding='utf-8').write(page)
+    open(os.path.join(OUT, m['id'] + '.data.js'), 'w', encoding='utf-8').write(data)
 
 
 PAL = {'blue': '#4f7fbf', 'orange': '#d08a3a', 'green': '#5a9668', 'red': '#c05a63', 'purple': '#8a6cc0', 'teal': '#36968f', 'pink': '#b85c8f', 'brown': '#b07a3f', 'grey': '#8a949c'}
@@ -158,14 +167,13 @@ def build():
     maps = load()
     art2map, lst, ids = {}, [], []
     for m in maps:
-        page = page_html(tpl, m)
-        open(os.path.join(OUT, m['id'] + '.html'), 'w', encoding='utf-8').write(page)
+        write_page(tpl, m)
         ids.append(m['id'])
         for b in m['branches']:
             art2map[b['id']] = m['id']
         lst.append({'id': m['id'], 'title': m['title'], 'sec': m['sec'], 'arts': [b['id'] for b in m['branches']]})
     for f in os.listdir(OUT):
-        if f.endswith('.html') and f[:-5] not in ids and f != 'all.html':
+        if (f.endswith('.html') and f[:-5] not in ids and f != 'all.html') or (f.endswith('.data.js') and f[:-8] not in ids):
             os.remove(os.path.join(OUT, f))
     body = ''
     for s, name in SECS:
@@ -186,10 +194,10 @@ def build():
         o.write(VIEWER)
 
     # the clinical library loads the map list with its other data
-    ip = os.path.join(WWW, 'index.html'); h = open(ip, encoding='utf-8').read()
+    ip = os.path.join(WWW, 'js', 'clinic-loader.js'); h = open(ip, encoding='utf-8').read()
     if 'clinic/map/index.js' not in h:
         a = 'load("clinic/board/index.js").catch(()=>0)]'
-        assert a in h, 'clinic loader not found in index.html'
+        assert a in h, 'clinic loader not found in js/clinic-loader.js'
         h = h.replace(a, 'load("clinic/board/index.js").catch(()=>0),load("clinic/map/index.js").catch(()=>0)]', 1)
         open(ip, 'w', encoding='utf-8').write(h)
     # the Mind map button sits under the Summary board button; the Mind maps entry under the library switch
@@ -204,7 +212,7 @@ def build():
         c = c.replace(a, a + '\n ' + HOMEBTN, 1)
     open(cp, 'w', encoding='utf-8').write(c)
 
-    files = ['clinic/map/index.js', 'clinic/map/route.js', 'clinic/map/route.css', 'clinic/map/all.html'] + ['clinic/map/%s.html' % i for i in ids]
+    files = ['clinic/map/index.js', 'clinic/map/route.js', 'clinic/map/route.css', 'clinic/map/all.html'] + ['clinic/map/%s.html' % i for i in ids] + ['clinic/map/%s.data.js' % i for i in ids]
     print('mind maps: %d maps, %d topics' % (len(ids), len(art2map)))
     return files
 
@@ -217,8 +225,7 @@ def pages(ids):
         shutil.copy(os.path.join(ENG, f), os.path.join(OUT, f))
     for i in ids:
         m = json.load(open(os.path.join(SRC, i + '.json'), encoding='utf-8'))
-        page = page_html(tpl, m)
-        open(os.path.join(OUT, i + '.html'), 'w', encoding='utf-8').write(page)
+        write_page(tpl, m)
         print('page: clinic/map/%s.html' % i)
 
 

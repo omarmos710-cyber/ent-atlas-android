@@ -1,7 +1,7 @@
-// Load the app's anatomy and imaging data from index.html in a sandbox (no DOM needed for data)
+// Load the app's anatomy and imaging data (js/data.js, then js/app.js) in a sandbox (no DOM needed for data)
 const fs=require("fs"),vm=require("vm");
-const H=fs.readFileSync(process.env.APPHTML||require("path").join(__dirname,"../../app/src/main/assets/www/index.html"),"utf8");
-const s=H.indexOf("<script>")+8,e=H.indexOf("</script>",s);const code=H.slice(s,e);
+const W=process.env.APPWWW||require("path").join(__dirname,"../../app/src/main/assets/www");
+const code=["js/data.js","js/app.js"].map(f=>fs.readFileSync(require("path").join(W,f),"utf8")).join("\n");
 const any=new Proxy(function(){},{get:(t,k)=>k===Symbol.toPrimitive?()=>"":k==="length"?0:any,apply:()=>any,construct:()=>any,set:()=>true});
 const ctx={console,setTimeout:()=>0,clearTimeout(){},requestAnimationFrame:()=>0,matchMedia:()=>({matches:false,addEventListener(){}}),localStorage:{getItem:()=>null,setItem(){}},navigator:{},location:{href:"",hash:"",search:""},history:any,document:any,addEventListener(){},innerHeight:800,innerWidth:400,getComputedStyle:()=>any,ResizeObserver:function(){return any},IntersectionObserver:function(){return any},MutationObserver:function(){return any},performance:{now:()=>0},Image:function(){return any},fetch:()=>new Promise(()=>{})};
 ctx.window=ctx;ctx.self=ctx;vm.createContext(ctx);

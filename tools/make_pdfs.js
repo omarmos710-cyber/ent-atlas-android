@@ -8,7 +8,7 @@ const D=JSON.parse(fs.readFileSync(path.join(WWW,'clinic/data.js'),'utf8').repla
 const RG={ear:['extear','midear','inner','temporal','facial','et'],nose:['nose','sinus','orbit','itf','trigeminal'],mouth:['oral','pharynx'],larynx:['larynx'],neck:['neck','vessels','thyroid','salivary']};
 const LESS={ear:['im_tb','im_iac','im_skb'],nose:['im_sin','im_orb'],mouth:['im_oral'],larynx:['im_lx'],neck:['im_spaces','im_nodes','im_glands']};
 const LINKS=JSON.parse(fs.readFileSync(path.join(WWW,'clinic/links.js'),'utf8').replace(/^[\s\S]*?window.CLINIC_LINKS=/,'').trim().replace(/;$/,''));
-const IDX=fs.readFileSync(path.join(WWW,'index.html'),'utf8');const ci=IDX.indexOf('const CONDS=');
+const IDX=fs.readFileSync(path.join(WWW,'js/data.js'),'utf8');const ci=IDX.indexOf('const CONDS=');
 const CONDS=JSON.parse(IDX.slice(ci+12,IDX.indexOf('\n',ci)).trim().replace(/;$/,''));
 const AREAS=[['ear','Ear',['extear','midear','inner','temporal','facial','et']],['nose','Nose, sinuses and orbit',['nose','sinus','orbit']],['mouth','Mouth, throat and salivary glands',['oral','pharynx','salivary']],['neck','Larynx and neck',['larynx','neck','vessels','thyroid']]];
 const used=AREAS.flatMap(a=>a[2]);AREAS.push(['face','Face, jaw and skull base',[...new Set(CONDS.map(c=>c.r))].filter(r=>!used.includes(r))]);
@@ -150,7 +150,7 @@ const want=process.argv.slice(2),failed=[];
  p.on('pageerror',e=>console.log('pageerror',e.message));
  // No server on :8765? Serve the app straight from disk through the browser's request routing.
  const up=await new Promise(r=>require('http').get('http://localhost:8765/',x=>{x.resume();r(true)}).on('error',()=>r(false)));
- if(!up){const MT={'.html':'text/html','.js':'text/javascript','.mjs':'text/javascript','.css':'text/css','.json':'application/json','.svg':'image/svg+xml','.jpg':'image/jpeg','.jpeg':'image/jpeg','.png':'image/png','.webp':'image/webp','.woff2':'font/woff2','.wasm':'application/wasm','.pdf':'application/pdf'};
+ if(!up){const MT={'.html':'text/html','.js':'text/javascript','.mjs':'text/javascript','.css':'text/css','.json':'application/json','.svg':'image/svg+xml','.jpg':'image/jpeg','.webp':'image/webp','.jpeg':'image/jpeg','.png':'image/png','.webp':'image/webp','.woff2':'font/woff2','.wasm':'application/wasm','.pdf':'application/pdf'};
   await p.route('http://localhost:8765/**',rt=>{let u=decodeURIComponent(new URL(rt.request().url()).pathname);if(u.endsWith('/'))u+='index.html';const f=path.join(WWW,path.normalize(u).replace(/^([.][.][\/\\])+/,''));
    if(!f.startsWith(WWW)||!fs.existsSync(f)||fs.statSync(f).isDirectory())return rt.fulfill({status:404,body:''});
    rt.fulfill({status:200,contentType:MT[path.extname(f).toLowerCase()]||'application/octet-stream',body:fs.readFileSync(f)})});

@@ -2,26 +2,25 @@
    in the same format as search/full.js ([type, route, title, where, text]), so the smart search and the
    quick-answer box can read them like the articles.
 
-   The data lives in index.html (REGIONS, TABLES, CONDS). It is read here in a sandbox: only the data
-   definitions run, nothing on screen.
+   The data lives in js/data.js (REGIONS, TABLES, CONDS), a plain script with no screen code. It is run here in a
+   sandbox.
      note  "region:<region>~<section id>"   one anatomy note section (its points, then its clinical note)
      tab   "region:<region>~tb-<table id>"  one anatomy table
      cond  "cond:<case id>"                 one imaging case (findings, points to note, differential)
    Run: node tools/build_atlas.js (build_articles.py calls it before the smart model). */
 const fs = require("fs"), path = require("path"), vm = require("vm");
 const WWW = path.join(__dirname, "../app/src/main/assets/www/");
-const H = fs.readFileSync(WWW + "index.html", "utf8");
-const s = H.indexOf("<script>") + 8, e = H.indexOf("</script>", s);
+const DATA = fs.readFileSync(WWW + "js/data.js", "utf8");
 const any = new Proxy(function () {}, { get: (t, k) => k === Symbol.toPrimitive ? () => "" : k === "length" ? 0 : any, apply: () => any, construct: () => any, set: () => true });
 const ctx = { console: { log() {}, warn() {}, error() {} }, setTimeout: () => 0, setInterval: () => 0, clearTimeout() {}, clearInterval() {}, requestAnimationFrame: () => 0,
   matchMedia: () => ({ matches: false, addEventListener() {} }), localStorage: { getItem: () => null, setItem() {} }, navigator: {}, location: { href: "", hash: "", search: "" },
   history: any, document: any, addEventListener() {}, innerHeight: 800, innerWidth: 400, getComputedStyle: () => any, ResizeObserver: function () { return any },
   IntersectionObserver: function () { return any }, MutationObserver: function () { return any }, performance: { now: () => 0 }, Image: function () { return any }, fetch: () => new Promise(() => {}) };
 ctx.window = ctx; ctx.self = ctx; vm.createContext(ctx);
-try { vm.runInContext(H.slice(s, e), ctx, { timeout: 30000 }) } catch (x) { /* the screen code stops the script; the data is already defined */ }
+vm.runInContext(DATA, ctx, { timeout: 30000, filename: "js/data.js" });
 const get = n => { try { return vm.runInContext(n, ctx) } catch (x) { return undefined } };
 const REGIONS = get("REGIONS"), TABLES = get("TABLES") || [], CONDS = get("CONDS") || [];
-if (!REGIONS || !REGIONS.length) { console.error("atlas: could not read REGIONS from index.html"); process.exit(1) }
+if (!REGIONS || !REGIONS.length) { console.error("atlas: could not read REGIONS from js/data.js"); process.exit(1) }
 
 const clean = t => String(t == null ? "" : t).replace(/<[^>]+>/g, " ").replace(/\*\*/g, "").replace(/\s+/g, " ").trim();
 const cell = t => clean(t).replace(/\t/g, " ");

@@ -9,8 +9,9 @@ on:
   pull_request:
   workflow_dispatch:
 
+# Read-only by default; only the publish job (main only) may write releases.
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: build-${{ github.ref }}
@@ -24,6 +25,10 @@ jobs:
   build:
     needs: checks
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      version: ${{ steps.version.outputs.name }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
@@ -32,72 +37,100 @@ jobs:
           distribution: temurin
           java-version: '17'
 
+      # caches Gradle; the Gradle version itself comes from the committed wrapper (gradle/wrapper)
       - uses: gradle/actions/setup-gradle@ed408507eac070d1f99cc633dbcf757c94c7933a # v4
-        with:
-          gradle-version: '8.9'
 
-      # Signing. The first key (signing/ent-atlas.jks) leaked with its old password in the public history, so the app
-      # moves to a new key with Android's key rotation: the APK carries a "lineage" saying the old key handed over to
-      # the new one, so phones accept the update without a reinstall, and (Android 9+) refuse anything later signed
-      # with the old key alone. The new key is created here once, from the NEW_SIGNING_PASSWORD secret, and committed
-      # (password-protected); no password is ever stored in the repository.
+      # versionCode: minutes since 2024-01-01 at build time, so it always goes up, even after a fork or a
+      # re-created workflow (the run number restarts then, and phones refuse an update with a lower code).
+      # versionName stays 1.0.<run number>, matching the release tag.
+      - name: Version
+        id: version
+        run: |
+          echo "VERSION_CODE=$(( ($(date -u +%s) - 1704067200) / 60 ))" >> "$GITHUB_ENV"
+          echo "name=1.0.${{ github.run_number }}" >> "$GITHUB_OUTPUT"
+          echo "VERSION_NAME=1.0.${{ github.run_number }}" >> "$GITHUB_ENV"
+
       - name: Build APK
         run: |
           # the PDFs are downloaded by the app when first opened, so they are left out of the APK
           rm -rf app/src/main/assets/www/pdf
-          gradle :app:assembleRelease --no-daemon
+          ./gradlew :app:assembleRelease --no-daemon
 
+      # Signing. The first key leaked with its old password in the public history, so the app moved (1.0.339) to a
+      # new key with Android's key rotation: the APK carries a "lineage" (signing/lineage.bin, public certificates
+      # only) saying the old key handed over to the new one, so phones accept the update without a reinstall and
+      # refuse anything later signed with the old key alone.
+      # The key files are NOT in the repository: they come from base64 repository secrets and are written to the
+      # runner's temp folder for this step only.
+      #   SIGNING_KEYSTORE_B64      base64 of the old key (ent-atlas.jks)          + SIGNING_PASSWORD
+      #   NEW_SIGNING_KEYSTORE_B64  base64 of the new key (ent-companion-2.p12)    + NEW_SIGNING_PASSWORD
+      # Never create another key, or phones will refuse the update.
       - name: Sign APK
         env:
           SIGNING_PASSWORD: ${{ secrets.SIGNING_PASSWORD }}
           NEW_SIGNING_PASSWORD: ${{ secrets.NEW_SIGNING_PASSWORD }}
+          SIGNING_KEYSTORE_B64: ${{ secrets.SIGNING_KEYSTORE_B64 }}
+          NEW_SIGNING_KEYSTORE_B64: ${{ secrets.NEW_SIGNING_KEYSTORE_B64 }}
+          RELEASE: ${{ github.ref == 'refs/heads/main' && github.event_name != 'pull_request' }}
         run: |
+          set -euo pipefail
           BT=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
           "$BT/zipalign" -p -f 4 app/build/outputs/apk/release/app-release-unsigned.apk aligned.apk
-          if [ -z "$SIGNING_PASSWORD" ]; then
-            if [ "${{ github.event_name }}" = "pull_request" ]; then cp aligned.apk ENT-Atlas.apk; echo "test build: unsigned"; exit 0; fi
-            echo "::error::Add the repository secret SIGNING_PASSWORD to sign the app."; exit 1
+          KEYS="$RUNNER_TEMP/keys"; mkdir -p "$KEYS"; chmod 700 "$KEYS"
+          OLDKS="$KEYS/ent-atlas.jks" NEWKS="$KEYS/ent-companion-2.p12" LINEAGE=signing/lineage.bin
+          [ -n "$SIGNING_KEYSTORE_B64" ] && printf '%s' "$SIGNING_KEYSTORE_B64" | base64 -d > "$OLDKS"
+          [ -n "$NEW_SIGNING_KEYSTORE_B64" ] && printf '%s' "$NEW_SIGNING_KEYSTORE_B64" | base64 -d > "$NEWKS"
+          if [ ! -s "$OLDKS" ] || [ ! -s "$NEWKS" ] || [ -z "$SIGNING_PASSWORD" ] || [ -z "$NEW_SIGNING_PASSWORD" ]; then
+            if [ "$RELEASE" != "true" ]; then cp aligned.apk ENT-Atlas.apk; echo "test build: unsigned (no signing secrets)"; exit 0; fi
+            echo "::error::The secrets SIGNING_KEYSTORE_B64, SIGNING_PASSWORD, NEW_SIGNING_KEYSTORE_B64 and NEW_SIGNING_PASSWORD are all required. Never create a new key here."
+            exit 1
           fi
-          LINEAGE=signing/lineage.bin NEWKS=signing/ent-companion-2.p12
-          # The app moved to the new key (1.0.339). From now on every published APK must carry the hand-over,
-          # otherwise phones refuse the update; so a missing key file or password stops the build instead.
-          if [ "${{ github.ref }}" = "refs/heads/main" ] && [ "${{ github.event_name }}" != "pull_request" ] && { [ ! -f "$LINEAGE" ] || [ ! -f "$NEWKS" ] || [ -z "$NEW_SIGNING_PASSWORD" ]; }; then
-            echo "::error::signing/lineage.bin, signing/ent-companion-2.p12 and the NEW_SIGNING_PASSWORD secret are all required. Never create a new key here."; exit 1
-          fi
-          if [ ! -f "$LINEAGE" ] && [ -n "$NEW_SIGNING_PASSWORD" ] && [ "${{ github.event_name }}" = "pull_request" ]; then
-            # test builds try the whole rotation with a throw-away key, so a mistake shows up before it reaches main
-            LINEAGE=$RUNNER_TEMP/lineage.bin NEWKS=$RUNNER_TEMP/test.p12
-            keytool -genkeypair -keystore "$NEWKS" -storetype PKCS12 -alias entcompanion -keyalg RSA -keysize 2048 \
-              -validity 100 -dname "CN=test" -storepass:env NEW_SIGNING_PASSWORD -keypass:env NEW_SIGNING_PASSWORD
-            "$BT/apksigner" rotate --out "$LINEAGE" \
-              --old-signer --ks signing/ent-atlas.jks --ks-key-alias entatlas --ks-pass env:SIGNING_PASSWORD --set-rollback false \
-              --new-signer --ks "$NEWKS" --ks-key-alias entcompanion --ks-pass env:NEW_SIGNING_PASSWORD
-          fi
-          if [ -f "$LINEAGE" ]; then
-            "$BT/apksigner" sign --ks signing/ent-atlas.jks --ks-key-alias entatlas --ks-pass env:SIGNING_PASSWORD \
-              --next-signer --ks "$NEWKS" --ks-key-alias entcompanion --ks-pass env:NEW_SIGNING_PASSWORD \
-              --lineage "$LINEAGE" --rotation-min-sdk-version 28 --out ENT-Atlas.apk aligned.apk
-          else
-            "$BT/apksigner" sign --ks signing/ent-atlas.jks --ks-key-alias entatlas --ks-pass env:SIGNING_PASSWORD \
-              --out ENT-Atlas.apk aligned.apk
-          fi
+          "$BT/apksigner" sign --ks "$OLDKS" --ks-key-alias entatlas --ks-pass env:SIGNING_PASSWORD \
+            --next-signer --ks "$NEWKS" --ks-key-alias entcompanion --ks-pass env:NEW_SIGNING_PASSWORD \
+            --lineage "$LINEAGE" --rotation-min-sdk-version 28 --out ENT-Atlas.apk aligned.apk
+          rm -rf "$KEYS"
           "$BT/apksigner" verify --print-certs ENT-Atlas.apk | grep -E "Signer|certificate SHA-256" || true
-          if [ -f "$LINEAGE" ]; then "$BT/apksigner" lineage --in ENT-Atlas.apk --print-certs | grep -q "Signer #2" || { echo "::error::the APK has no key hand-over"; exit 1; }; fi
-          "$BT/apksigner" verify --verbose ENT-Atlas.apk | grep -E "Verifies|scheme" 
+          "$BT/apksigner" lineage --in ENT-Atlas.apk --print-certs | grep -q "Signer #2" || { echo "::error::the APK has no key hand-over"; exit 1; }
+          "$BT/apksigner" verify --verbose ENT-Atlas.apk | grep -E "Verifies|scheme"
           ls -l ENT-Atlas.apk
 
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: ENT-Atlas-apk
+          path: ENT-Atlas.apk
+          retention-days: 7
+          compression-level: 0
+
+      # The same APK as a plain file (no zip), to download and install straight on a phone when testing a
+      # pull request: unzipping 170 MB on a phone can damage it.
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          path: ENT-Atlas.apk
+          archive: false
+          retention-days: 7
+
+  # Only this job can write to the repository (releases), and it runs only on main.
+  publish:
+    needs: build
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: ENT-Atlas-apk
+
       - name: Publish release
-        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         uses: softprops/action-gh-release@3bb12739c298aeb8a4eeaf626c5b8d85266b0e65 # v2
         with:
-          tag_name: v1.0.${{ github.run_number }}
-          name: The ENT Companion 1.0.${{ github.run_number }}
+          tag_name: v${{ needs.build.outputs.version }}
+          name: The ENT Companion ${{ needs.build.outputs.version }}
           body: Download ENT-Atlas.apk below and open it on your Android phone to install or update.
           files: ENT-Atlas.apk
 
       # Keep only the three newest releases; every release holds a full copy of the APK.
       - name: Remove old releases
-        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

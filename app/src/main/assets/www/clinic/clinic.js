@@ -8,7 +8,7 @@ const SECS=[["cls","Classification"],["why","Causes and risks"],["feat","Clinica
 const ul=a=>`<ul>${a.map(x=>`<li>${md(x)}</li>`).join("")}</ul>`;
 /* Diagnosis: matching imaging cases and notes sections from the rest of the app */
 const LK=id=>(window.CLINIC_LINKS||{})[id]||{im:[],rd:[]};
-const imgOf=k=>typeof imSrc==="function"?imSrc(k):"im/"+k+".jpg";
+const imgOf=k=>typeof imSrc==="function"?imSrc(k):"im/"+k+".webp";
 function dxExtra(id){const L=LK(id),C=typeof CONDS!=="undefined"?CONDS:[],S=typeof SECTIONS!=="undefined"?SECTIONS:[];
  const cs=L.im.map(i=>C.find(c=>c.id===i)).filter(Boolean),rs=L.rd.map(i=>S.find(s=>s.id===i)).filter(Boolean);if(!cs.length&&!rs.length)return "";
  return (cs.length?`<div class="clh3 clim">Imaging in the app<small>${cs.length} case${cs.length>1?"s":""}</small></div><div class="climgs">${cs.map(c=>`<button class="climc" data-go="cond:${c.id}">${c.imgs&&c.imgs[0]?`<img src="${imgOf(c.imgs[0])}" alt="" loading="lazy" decoding="async">`:`<i></i>`}<span><b>${e(c.t)}</b><small>${e(c.cat||"")}${c.imgs&&c.imgs.length?` · ${c.imgs.length} image${c.imgs.length>1?"s":""}`:""}</small></span></button>`).join("")}</div>`:"")
@@ -167,7 +167,7 @@ function fillArticle(v,id){
  v.querySelectorAll("[data-arcases]").forEach(sl=>{const want=sl.dataset.arcases.trim();const list=want?want.split(/\s+/):LK(id).im;const h=caseCards(list);
   if(!h){sl.remove();return}const n=(h.match(/class="climc"/g)||[]).length;
   sl.innerHTML=`<div class="arcaseh"><span>Imaging in the app</span><small>${n} case${n>1?"s":""}</small></div>${sl.dataset.lead?`<p class="arcasel">${e(sl.dataset.lead)}</p>`:""}${h}`});
- v.querySelectorAll("[data-figcite]").forEach(c=>{const ks=c.dataset.figcite.split(",");try{if(typeof figShort==="function"&&typeof FIG!=="undefined")c.textContent="Anatomy atlas · "+[...new Set(ks.filter(k=>FIG[k]).map(k=>figShort(k)))].join(", ")}catch(x){}})}
+ v.querySelectorAll("[data-figcite]").forEach(c=>{const ks=c.dataset.figcite.split(",");try{if(typeof figShort==="function"&&typeof FIG!=="undefined")c.textContent="Anatomy atlas · "+[...new Set(ks.filter(k=>FIG[k]).map(k=>figShort(k)))].join(", ")}catch(x){globalThis.logErr?.(x)}})}
 let AOBS=null,ROBS=null;
 function armRead(v){if(ROBS){ROBS.disconnect();ROBS=null}const end=v.querySelector("[data-clend]");if(!end)return;const id=end.dataset.clend;if(RD()[id])return;
  ROBS=new IntersectionObserver(es=>{if(es.some(x=>x.isIntersecting)&&scrollY>300){RD()[id]=Date.now();save();ROBS.disconnect();ROBS=null;if(typeof studied==="function")studied()}});ROBS.observe(end)}

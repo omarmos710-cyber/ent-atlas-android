@@ -8,13 +8,23 @@ Sources: ENT Steps Anatomy, Dr. Sameh Doss handout, Gray's Atlas of Anatomy (2nd
 
 Private: contains copyrighted handout figures for personal study only. Keep this repository private.
 
-- Signing (since 1.0.339): `apksigner` with key rotation. Old key `signing/ent-atlas.jks` (secret `SIGNING_PASSWORD`) hands over to the new key `signing/ent-companion-2.p12` (secret `NEW_SIGNING_PASSWORD`) through `signing/lineage.bin`. All three files and both secrets are required; never create another key, or phones will refuse the update.
+- Signing (since 1.0.339): `apksigner` with key rotation. The old key hands over to the new key through `signing/lineage.bin` (public certificates only, kept in the repository). The two key files are **not** in the repository: the build reads them from repository secrets:
+  - `SIGNING_KEYSTORE_B64` (base64 of `ent-atlas.jks`) + `SIGNING_PASSWORD`
+  - `NEW_SIGNING_KEYSTORE_B64` (base64 of `ent-companion-2.p12`) + `NEW_SIGNING_PASSWORD`
+
+  Never create another key, or phones will refuse the update. Android 9 (API 28) is the minimum: older phones don't understand the hand-over.
+- Version: `versionCode` grows with build time (it never restarts, even in a fork); `versionName` and the release tag are `1.0.<run number>`.
 - PDFs are not inside the APK. The Android app downloads each one from the web version the first time it is opened and keeps it (`PDF_SITE` in `MainActivity.java`).
 - Only the three newest releases are kept; the build removes older ones.
 
 - Web app: `app/src/main/assets/www/`
+  - `index.html`: the page shell only; `css/app.css` its styles
+  - `js/data.js`: the anatomy, imaging and question data (tools read and write it); `js/app.js`: the app code
+  - `js/errlog.js`: the problems log (More → Problems log); report caught errors with `globalThis.logErr?.(e)` instead of an empty `catch`
+  - figures are WebP (`fig2/`, `im/`, `clinic/fig/`, `theatre/basics/img/`)
+  - no inline scripts: the website's Content-Security-Policy (`web/_headers`) forbids them
 - Android wrapper: `app/src/main/java/com/omar/entatlas/MainActivity.java`
-- Build: `.github/workflows/build.yml`
+- Build: `.github/workflows/build.yml` (`./gradlew :app:assembleRelease`); checks and Android lint: `.github/workflows/checks.yml`
 
 ## iPhone / web version (Cloudflare Workers)
 

@@ -71,7 +71,7 @@ function build(){const items=[];const add=(o)=>{o.i=items.length;items.push(o)};
  ((typeof TABLES!=="undefined"?TABLES:undefined)||[]).forEach(x=>add({ty:"tab",t:x.title,k:(x.regions||[]).map(rn).join(" "),b:[J(x.head),(x.rows||[]).map(r=>r.join(" ")).join(" · "),x.note||""].join(" · "),path:"Table · "+(x.regions||[]).map(rn).slice(0,2).join(", "),go:`data-go="tables" data-sec="tb-${x.id}"`}));
  if((typeof FIG!=="undefined"?FIG:undefined))Object.keys(FIG).forEach(k=>{if(k.startsWith("m/"))return;const f=FIG[k];add({ty:"fig",t:f[0],k:rn(f[3]),b:"",path:"Figure · "+rn(f[3]),fig:k,th:{fig:k}})});
  /* every figure placed in a clinical article (book figures and anatomy plates), opening the article at that figure */
- const CT={};if(C)C.t.forEach(t=>CT[t.id]=t.t);(window.CLART_FIGS||[]).forEach(x=>{const top=CT[x.a]||x.a;add({ty:"afig",t:x.t,k:top+" "+x.w+" "+x.c,b:"",path:"Clinical figure · "+top.replace(/\s*:.*$/,""),sub:x.c+(x.w?" · "+x.w:""),go:`data-go="cl:t-${x.a}~f${x.n}"`,th:x.f?{src:"clinic/fig/"+x.f[0]+".jpg"}:x.k&&x.k[0]?{fig:x.k[0]}:null})});
+ const CT={};if(C)C.t.forEach(t=>CT[t.id]=t.t);(window.CLART_FIGS||[]).forEach(x=>{const top=CT[x.a]||x.a;add({ty:"afig",t:x.t,k:top+" "+x.w+" "+x.c,b:"",path:"Clinical figure · "+top.replace(/\s*:.*$/,""),sub:x.c+(x.w?" · "+x.w:""),go:`data-go="cl:t-${x.a}~f${x.n}"`,th:x.f?{src:"clinic/fig/"+x.f[0]+".webp"}:x.k&&x.k[0]?{fig:x.k[0]}:null})});
  ((typeof CARDS!=="undefined"?CARDS:undefined)||[]).forEach(c=>add({ty:"card",t:c.q,k:rn(c.r),b:c.a,path:"Flashcard · "+rn(c.r),card:c}));
  ((typeof MNEM!=="undefined"?MNEM:undefined)||[]).forEach(m=>add({ty:"mn",t:m.topic,k:m.m,b:m.x,path:"Mnemonic · "+rn(m.r),mn:m}));
  /* full text: every section of every article, operation and basics chapter, and every evidence box */
@@ -97,7 +97,7 @@ function ixq(id){if(!IXQ){IXQ=new Map();for(const it of IX.items){const o=it.qz|
 function smartLoad(){if(SMARTP)return SMARTP;SMARTP=(async()=>{try{
   if(!window.XSMART)await loadJS("search/xsmart.js");if(!window.XSM)await loadJS("search/sm_meta.js");if(!window.XSMQ)await loadJS("search/sm_q.js").catch(()=>{window.XSMQ=[]});if(!window.XSMATL)await loadJS("search/sm_atlas.js").catch(()=>{window.XSMATL=[]});
   const [a,b]=await Promise.all(["search/sm_tok.bin","search/sm_vec.bin"].map(u=>fetch(u).then(r=>{if(!r.ok)throw new Error(u);return r.arrayBuffer()})));
-  XSMART.setModel(window.XSM,a,b);window.XSM.vocab=null;await new Promise(r=>setTimeout(r,0));SMX=(window.XFULL||[]).concat(window.XSMQ||[],window.XSMATL||[]);if(XSMART.buildDocs(SMX)){SMART=XSMART;try{if(!window.XSMA)await loadJS("search/sm_ans.js");XSMART.setAnswers(window.XSMA)}catch(e){}}
+  XSMART.setModel(window.XSM,a,b);window.XSM.vocab=null;await new Promise(r=>setTimeout(r,0));SMX=(window.XFULL||[]).concat(window.XSMQ||[],window.XSMATL||[]);if(XSMART.buildDocs(SMX)){SMART=XSMART;try{if(!window.XSMA)await loadJS("search/sm_ans.js");XSMART.setAnswers(window.XSMA)}catch(e){globalThis.logErr?.(e)}}
   const box=document.getElementById("xres");if(box&&box.isConnected&&currentQ().trim().length>=2)run(currentQ(),box);
   const hx=document.getElementById("hx");if(hx&&hx.isConnected&&hx.value.trim().length>=2)homeLive(hx.value);
   document.dispatchEvent(new Event("xsmartready"))}catch(e){SMART=null}})();return SMARTP}
@@ -112,7 +112,7 @@ async function rrRefine(q){q=String(q||"").trim();const key=q.toLowerCase();if(!
   const sc=[];for(const t of C.texts)sc.push((await XRANK.score(q,[t],1))[0]);const A=SMART.rerank(C,sc);A.q=q;const B=SMART.bankMatch?SMART.bankMatch(q):null;if(B)A.bank=B;RRDONE.set(key,A);
   const hw=SMART.toks(S.P.topic+" "+(S.P.soft||"")).filter(t=>t.length>=3);
   document.querySelectorAll(".xans[data-q]").forEach(el=>{if(el.dataset.q.trim().toLowerCase()!==key)return;const lim=+el.dataset.lim||0;const t=document.createElement("div");t.innerHTML=ansHTML(A,hw,lim||undefined);const nb=t.firstElementChild;if(nb)el.replaceWith(nb)})}
- catch(e){}RRBUSY=null}
+ catch(e){globalThis.logErr?.(e)}RRBUSY=null}
 /* where a line or a result opens: an anatomy note or table ("region:larynx~larynx-s9") opens its region at that section */
 function goAttr(route){route=String(route||"");const m=route.match(/^(region:[^~]+)~(.+)$/);return m?`data-go="${E(m[1])}" data-sec="${E(m[2])}"`:`data-go="${E(route)}"`}
 /* the quick answer: the lines of the best sections that answer the question, word for word, each linked to its place */
@@ -136,7 +136,7 @@ function ansHTML(A,hw,lim){if(!A||(!A.items.length&&!A.bank))return "";let ITEMS
 let ANSQ="";
 /* 👍/👎 under a full answer: kept on this phone only, exported from More › Search feedback */
 const FBK="ent.searchfb";const fbAll=()=>{try{const a=JSON.parse(localStorage.getItem(FBK)||"[]");return Array.isArray(a)?a:[]}catch(e){return[]}};
-const fbPut=a=>{try{localStorage.setItem(FBK,JSON.stringify(a.slice(-500)))}catch(e){}};
+const fbPut=a=>{try{localStorage.setItem(FBK,JSON.stringify(a.slice(-500)))}catch(e){globalThis.logErr?.(e)}};
 function fbRow(q){const k=q.trim().toLowerCase();const r=fbAll().find(x=>x.q.toLowerCase()===k);const v=r?r.v:0;
  return `<div class="xfb" data-fbq="${E(q)}"><span>Did this answer your question?</span><button data-fb="1" aria-pressed="${v===1}" aria-label="Yes, it answered">👍</button><button data-fb="-1" aria-pressed="${v===-1}" aria-label="No, it missed">👎</button></div>`}
 window.XFB={list:fbAll,clear:()=>fbPut([]),text(){return fbAll().map(x=>`${x.v>0?"👍":"👎"} ${x.q}\n   shown: ${x.top||"(no lines)"}${x.src?`\n   from: ${x.src}`:""}\n   ${x.at}`).join("\n\n")}};
@@ -232,7 +232,7 @@ document.addEventListener("click",e=>{const b=e.target.closest("#xres .xrh[data-
 /* ---------- search page ---------- */
 let SF="all",RES=null,LBL=[];const PER=6;
 function groups(){const g={};RES.list.forEach(r=>{(g[r.it.ty]=g[r.it.ty]||[]).push(r)});return g}
-function labelRows(q){LBL=[];try{if(q.trim().length>=4&&typeof findLabels==="function")LBL=findLabels(q.trim())||[]}catch(e){}return LBL}
+function labelRows(q){LBL=[];try{if(q.trim().length>=4&&typeof findLabels==="function")LBL=findLabels(q.trim())||[]}catch(e){globalThis.logErr?.(e)}return LBL}
 function renderResults(box,q){if(!RES){box.innerHTML=`<p class="xnote">Building the index…</p>`;return}
  const words=RES.words,g=groups();labelRows(q);const order=["cl","sec","ev","op","osec","bsec","afig","note","cond","q","viva","card","lbl","fig","tab","mn","tr","dz"];
  const counts=order.map(k=>[k,k==="lbl"?LBL.length:(g[k]||[]).length]).filter(x=>x[1]);
@@ -251,7 +251,7 @@ function run(q,box){q=String(q||"");if(q.trim().length<2){box.innerHTML=emptySta
  RES=search(q);if(RES)RES.smart=smartFor(q);renderResults(box,q);remember(q)}
 const currentQ=()=>{const i=document.getElementById("xq")||document.getElementById("hx");return i?i.value:""};
 function recent(){try{const r=JSON.parse(localStorage.getItem("xs_recent")||"[]");return Array.isArray(r)?r.filter(x=>typeof x==="string"):[]}catch(e){return []}}
-let RT=0;function remember(q){clearTimeout(RT);RT=setTimeout(()=>{q=q.trim();if(q.length<3)return;try{const r=recent().filter(x=>x.toLowerCase()!==q.toLowerCase());r.unshift(q);localStorage.setItem("xs_recent",JSON.stringify(r.slice(0,8)))}catch(e){}},1500)}
+let RT=0;function remember(q){clearTimeout(RT);RT=setTimeout(()=>{q=q.trim();if(q.length<3)return;try{const r=recent().filter(x=>x.toLowerCase()!==q.toLowerCase());r.unshift(q);localStorage.setItem("xs_recent",JSON.stringify(r.slice(0,8)))}catch(e){globalThis.logErr?.(e)}},1500)}
 function emptyState(){const r=recent();const ex=["hoarse voice","nosebleed","facial nerve","parotidectomy","Keros","cholesteatoma CT","RLN","dizzy"];
  return `${r.length?`<section class="xg"><h2>Recent</h2><div class="xchips">${r.map(x=>`<button data-xq="${E(x)}">${E(x)}</button>`).join("")}</div></section>`:""}<section class="xg"><h2>Try</h2><div class="xchips">${ex.map(x=>`<button data-xq="${E(x)}">${E(x)}</button>`).join("")}</div></section><p class="xnote">Searches symptoms, ${window.CLINIC_DATA?CLINIC_DATA.t.length:42} clinical topics, 209 operations, ${((typeof SECTIONS!=="undefined"?SECTIONS:undefined)||[]).length} note sections, labelled structures, ${(typeof FIG!=="undefined"?FIG:undefined)?Object.keys(FIG).filter(k=>!k.startsWith("m/")).length:""} figures, figures in the clinical articles, ${((typeof CONDS!=="undefined"?CONDS:undefined)||[]).length} imaging cases, tables, flashcards and mnemonics.</p>`}
 vSearch=function(){SF="all";V().innerHTML=`<div class="xs"><div class="xsq">${ic("search",18)}<input type="search" id="xq" autocomplete="off" enterkeyhint="search" placeholder="Symptoms, anatomy, surgery…" aria-label="Search everything" value="${E(typeof QTXT==="string"?QTXT:"")}"></div><div id="xres" aria-live="polite"></div></div>`;
@@ -259,8 +259,8 @@ vSearch=function(){SF="all";V().innerHTML=`<div class="xs"><div class="xsq">${ic
 
 /* ---------- Home: minimal launcher ---------- */
 const TILES=[["atlas","Anatomy","atlas"],["cl:home","Clinical","lesion"],["th:home","Surgical","drill"],["imaging","Imaging","imaging"],["tables","Tables","tables"],["tracer","Tracer","tracer"],["cards","Cards","study"],["quiz","Quiz","quiz"],["practical","Bench","bone"]];
-vHome=function(){let cont="";try{const s=continueSec();if(s)cont=`<button class="xcont" data-go="region:${s.r}" data-sec="${s.id}"><span class="xm"><span class="eyebrow">Continue</span><b>${E(rn(s.r))}</b><small>${E(s.t)}</small></span>${ic("chev",18)}</button>`}catch(e){}
- let due="";try{const t=todayCounts();const n=t.due+t.dd+t.mc;if(n)due=`<button class="xdue" data-today>${E(t.due?t.due+" cards due":t.dd?t.dd+" drill figures due":t.mc+" mistakes to review")} · about ${t.mins} min</button>`}catch(e){}
+vHome=function(){let cont="";try{const s=continueSec();if(s)cont=`<button class="xcont" data-go="region:${s.r}" data-sec="${s.id}"><span class="xm"><span class="eyebrow">Continue</span><b>${E(rn(s.r))}</b><small>${E(s.t)}</small></span>${ic("chev",18)}</button>`}catch(e){globalThis.logErr?.(e)}
+ let due="";try{const t=todayCounts();const n=t.due+t.dd+t.mc;if(n)due=`<button class="xdue" data-today>${E(t.due?t.due+" cards due":t.dd?t.dd+" drill figures due":t.mc+" mistakes to review")} · about ${t.mins} min</button>`}catch(e){globalThis.logErr?.(e)}
  V().innerHTML=`<div class="xhome"><h1>What are you looking for?</h1>
  <div class="xsq big">${ic("search",20)}<input type="search" id="hx" autocomplete="off" enterkeyhint="search" placeholder="Symptoms, anatomy, surgery…" aria-label="Search everything"></div>
  <div id="hxres" aria-live="polite"></div>
