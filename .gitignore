@@ -8,3 +8,6 @@ dist/
 local.properties
 node_modules/
 __pycache__/
+signing/*.jks
+signing/*.p12
+*.keystore
