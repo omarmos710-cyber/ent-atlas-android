@@ -96,7 +96,8 @@ html[data-fsz="s"] .arw{--arfs:15px}html[data-fsz="l"] .arw{--arfs:18px}
 .arli2{list-style:none;margin:4px 0 2px;padding:0;border:0}.arl .arli2 li,.arol .arli2 li{position:relative;padding:0 0 4px 16px;font-size:1em;margin:0}
 .arl .arli2.n li::before,.arol .arli2.n li::before{content:none}.arli2.n{list-style:decimal;padding-left:20px}.arli2.n li{padding-left:2px!important}.arli2.n li::marker{color:var(--arbr);font-weight:700;font-size:.92em}.arli2p{margin:4px 0 2px;font-size:1em}
 .arl .arli2:not(.n) li::before,.arol .arli2:not(.n) li::before{content:"\2013";position:absolute;left:2px;top:0;width:auto;height:auto;border:0;border-radius:0;background:none;color:var(--arbr);font-weight:600}
-.arx{border:0;background:var(--arc-soft);color:var(--arc);font:700 .82em var(--f-body);padding:1px 6px;border-radius:6px;vertical-align:1px}
+/* link pill: sits on the text baseline and hugs surrounding brackets, e.g. "(Topic)" */
+.arx{border:0;background:var(--arc-soft);color:var(--arc);font:700 .88em/1.35 var(--f-body);padding:0 4px;margin:0 -1px;border-radius:6px;vertical-align:baseline}
 .arfig{margin:18px 0 22px;background:var(--arpaper);border:1px solid var(--line);border-radius:16px;overflow:hidden}
 .arfig .pair{display:grid;grid-template-columns:1fr}
 @media (min-width:600px){.arfig .pair{grid-template-columns:1fr 1fr}.arfig .pair .arimg+.arimg{border-left:1px solid var(--line)}}
@@ -265,7 +266,7 @@ html[data-fsz="s"] .arw{--arfs:15px}html[data-fsz="l"] .arw{--arfs:18px}
   --am-launcher-size:58px;
   padding-bottom:calc(var(--amtb) + var(--am-launcher-size) + 12px);
 }
-@media (max-width:959px){.amb{--amtb:calc(82px + env(safe-area-inset-bottom,0px))}}
+@media (max-width:959px){.amb{--amtb:calc(90px + env(safe-area-inset-bottom,0px))}}
 .amb.am-tools-open{padding-bottom:calc(var(--amtb) + var(--am-wheel-radius) + var(--am-launcher-size) + 12px)}
 .amb .amlist{margin-top:26px;border-top:1px solid var(--line)}
 .amb .arch-c.amc{padding-top:0;scroll-margin-top:var(--toph,61px)}

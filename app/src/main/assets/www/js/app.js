@@ -118,7 +118,8 @@ function trackChanges(){STPREV=syncDiff(STPREV,ST,Date.now())}
 /* Saving is instant and local; the account copy is updated a little later (20 s after the last change, or at once
    when the app goes to the background), so a burst of taps is one upload. The study-minutes tick saves quietly
    (it reaches the account with the next upload). */
-function save(opt){trackChanges();ST.t=Date.now();try{localStorage.setItem(KEY,JSON.stringify(ST))}catch(e){globalThis.logErr?.(e)}
+let SAVE_WARNED=0;   /* a failed save is shown once per session, not on every tap */
+function save(opt){trackChanges();ST.t=Date.now();try{localStorage.setItem(KEY,JSON.stringify(ST))}catch(e){globalThis.logErr?.(e,"save");if(!SAVE_WARNED){SAVE_WARNED=1;try{toast("Your progress could not be saved on this device (storage full or blocked). Free some space, or back up your progress from More")}catch(x){}}}
   if(DBREF&&!(opt&&opt.quiet)){clearTimeout(pushT);pushT=setTimeout(push,20000)}}
 async function push(){if(!DBREF)return;clearTimeout(pushT);if(pushing){pushAgain=true;return}pushing=true;
   try{if(DBREF===SBREF)await sbSync(true);else{await DBREF.set({json:JSON.stringify(ST),t:ST.t});syncState="synced"}}catch(e){syncState="error"}
@@ -188,7 +189,7 @@ function acctHTML(){if(window.claude&&window.claude.use&&!SBS)return "";
    <div class="two"><button class="btn" data-sb="sync">Sync now</button><button class="btn" data-sb="out">Sign out</button></div></div>`;
   const s=SBSTEP;return `<div class="acct"><p class="lede small">${s.sent?`${window.Android?`We emailed <b>${esc(s.email)}</b>. Enter the code from that email below (the link in it opens the website, not this app).`:`We sent a sign-in link to <b>${esc(s.email)}</b>. Open it on this phone and you're signed in. If the email shows a code instead, enter it below.`}`:"Sign in with your email to keep your progress in your account and on every device. No password: we email you a sign-in link."}</p>
    ${s.sent?`<input class="acin" id="sbcode" inputmode="numeric" autocomplete="one-time-code" maxlength="10" placeholder="Code from the email (if shown)"><div class="two"><button class="btn" data-sb="verify"${s.busy?" disabled":""}>Sign in with code</button><button class="btn" data-sb="back">Use another email</button></div>`
-   :`<input class="acin" id="sbemail" type="email" inputmode="email" autocomplete="email" placeholder="Your email" value="${esc(s.email)}"><button class="btn primary" data-sb="send"${s.busy?" disabled":""}>Email me a sign-in link</button>`}
+   :`<input class="acin" id="sbemail" type="email" aria-label="Your email" inputmode="email" autocomplete="email" placeholder="Your email" value="${esc(s.email)}"><button class="btn primary" data-sb="send"${s.busy?" disabled":""}>Email me a sign-in link</button>`}
    ${s.msg?`<p class="acmsg">${esc(s.msg)}</p>`:""}</div>`}
 function acctDraw(){const el=$("#acct");if(el)el.innerHTML=acctHTML();updateSync()}
 document.addEventListener("click",async e=>{const b=e.target.closest("[data-sb]");if(!b)return;const a=b.dataset.sb,S=SBSTEP;
@@ -226,7 +227,8 @@ const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>");
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const STAR='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>';
 const STAR_O='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>';
-function toast(t){const el=document.createElement("div");el.className="toast";el.setAttribute("role","status");el.textContent=t;document.body.appendChild(el);setTimeout(()=>el.remove(),1600)}
+/* on screen long enough to read: 4 s, longer for long messages */
+function toast(t){const el=document.createElement("div");el.className="toast";el.setAttribute("role","status");el.textContent=t;document.body.appendChild(el);setTimeout(()=>el.remove(),Math.max(4000,String(t).length*70))}
 const starBtn=(id,label)=>{const on=!!ST.stars[id];return `<button class="star" data-star="${esc(id)}" aria-pressed="${on}" aria-label="${label||"Save"}">${on?STAR:STAR_O}</button>`};
 
 /* ---------------- NAV ---------------- */

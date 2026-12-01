@@ -33,7 +33,18 @@ jobs:
       - name: Sync between devices
         run: node tools/test_sync.js
 
+      # opens every screen of the real app in a headless browser with the site's security headers; any script
+      # error, missing file or blocked resource fails the check
+      - name: App screens open without errors
+        run: |
+          npm install --no-save --no-audit --no-fund playwright@1.63.0
+          npx playwright install --with-deps chromium
+          node tools/test_ui.js
+
+      # On pull requests a stale web/sw.js fails the check (run tools/build_sw.py). On main it does not: the
+      # offline-list workflow regenerates and commits it there, so a forgotten refresh never blocks a release.
       - name: Offline file list is up to date
+        if: github.event_name == 'pull_request'
         run: python3 tools/build_sw.py --check
 
       # Pixel-level layout checks (check_board_layout.py, check_maps.py without --no-layout) depend on the exact
@@ -53,6 +64,8 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
+
+      - uses: gradle/actions/wrapper-validation@ed408507eac070d1f99cc633dbcf757c94c7933a # v4
 
       - uses: gradle/actions/setup-gradle@ed408507eac070d1f99cc633dbcf757c94c7933a # v4
 

@@ -37,6 +37,9 @@ jobs:
           distribution: temurin
           java-version: '17'
 
+      # the committed gradle-wrapper.jar must be an official one (it runs with access to the build)
+      - uses: gradle/actions/wrapper-validation@ed408507eac070d1f99cc633dbcf757c94c7933a # v4
+
       # caches Gradle; the Gradle version itself comes from the committed wrapper (gradle/wrapper)
       - uses: gradle/actions/setup-gradle@ed408507eac070d1f99cc633dbcf757c94c7933a # v4
 
@@ -59,40 +62,51 @@ jobs:
       # Signing. The first key leaked with its old password in the public history, so the app moved (1.0.339) to a
       # new key with Android's key rotation: the APK carries a "lineage" (signing/lineage.bin, public certificates
       # only) saying the old key handed over to the new one, so phones accept the update without a reinstall and
-      # refuse anything later signed with the old key alone.
-      # The key files are NOT in the repository: they come from base64 repository secrets and are written to the
-      # runner's temp folder for this step only.
+      # refuse anything later signed with the old key alone. The key files are NOT in the repository.
+      #
+      # The real keys are used only for trusted builds: a push to main (the release) or a build started by hand
+      # (Actions > Build APK > Run workflow, e.g. on a branch, to test on a phone). Pull requests never see them:
+      # their APK is signed with a throw-away key pair made here, which checks the whole signing path but cannot
+      # be installed over the real app.
       #   SIGNING_KEYSTORE_B64      base64 of the old key (ent-atlas.jks)          + SIGNING_PASSWORD
       #   NEW_SIGNING_KEYSTORE_B64  base64 of the new key (ent-companion-2.p12)    + NEW_SIGNING_PASSWORD
-      # Never create another key, or phones will refuse the update.
-      - name: Sign APK
+      # Never create another real key here, or phones will refuse the update.
+      - name: Sign APK (release key)
+        if: github.event_name != 'pull_request' && (github.ref == 'refs/heads/main' || github.event_name == 'workflow_dispatch')
         env:
           SIGNING_PASSWORD: ${{ secrets.SIGNING_PASSWORD }}
           NEW_SIGNING_PASSWORD: ${{ secrets.NEW_SIGNING_PASSWORD }}
           SIGNING_KEYSTORE_B64: ${{ secrets.SIGNING_KEYSTORE_B64 }}
           NEW_SIGNING_KEYSTORE_B64: ${{ secrets.NEW_SIGNING_KEYSTORE_B64 }}
-          RELEASE: ${{ github.ref == 'refs/heads/main' && github.event_name != 'pull_request' }}
         run: |
           set -euo pipefail
-          BT=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
-          "$BT/zipalign" -p -f 4 app/build/outputs/apk/release/app-release-unsigned.apk aligned.apk
-          KEYS="$RUNNER_TEMP/keys"; mkdir -p "$KEYS"; chmod 700 "$KEYS"
-          OLDKS="$KEYS/ent-atlas.jks" NEWKS="$KEYS/ent-companion-2.p12" LINEAGE=signing/lineage.bin
-          [ -n "$SIGNING_KEYSTORE_B64" ] && printf '%s' "$SIGNING_KEYSTORE_B64" | base64 -d > "$OLDKS"
-          [ -n "$NEW_SIGNING_KEYSTORE_B64" ] && printf '%s' "$NEW_SIGNING_KEYSTORE_B64" | base64 -d > "$NEWKS"
-          if [ ! -s "$OLDKS" ] || [ ! -s "$NEWKS" ] || [ -z "$SIGNING_PASSWORD" ] || [ -z "$NEW_SIGNING_PASSWORD" ]; then
-            if [ "$RELEASE" != "true" ]; then cp aligned.apk ENT-Atlas.apk; echo "test build: unsigned (no signing secrets)"; exit 0; fi
+          if [ -z "$SIGNING_KEYSTORE_B64" ] || [ -z "$NEW_SIGNING_KEYSTORE_B64" ] || [ -z "$SIGNING_PASSWORD" ] || [ -z "$NEW_SIGNING_PASSWORD" ]; then
             echo "::error::The secrets SIGNING_KEYSTORE_B64, SIGNING_PASSWORD, NEW_SIGNING_KEYSTORE_B64 and NEW_SIGNING_PASSWORD are all required. Never create a new key here."
             exit 1
           fi
-          "$BT/apksigner" sign --ks "$OLDKS" --ks-key-alias entatlas --ks-pass env:SIGNING_PASSWORD \
-            --next-signer --ks "$NEWKS" --ks-key-alias entcompanion --ks-pass env:NEW_SIGNING_PASSWORD \
-            --lineage "$LINEAGE" --rotation-min-sdk-version 28 --out ENT-Atlas.apk aligned.apk
-          rm -rf "$KEYS"
-          "$BT/apksigner" verify --print-certs ENT-Atlas.apk | grep -E "Signer|certificate SHA-256" || true
-          "$BT/apksigner" lineage --in ENT-Atlas.apk --print-certs | grep -q "Signer #2" || { echo "::error::the APK has no key hand-over"; exit 1; }
-          "$BT/apksigner" verify --verbose ENT-Atlas.apk | grep -E "Verifies|scheme"
-          ls -l ENT-Atlas.apk
+          KEYS="$RUNNER_TEMP/keys"; mkdir -p "$KEYS"; chmod 700 "$KEYS"; trap 'rm -rf "$KEYS"' EXIT
+          export OLDKS="$KEYS/ent-atlas.jks" NEWKS="$KEYS/ent-companion-2.p12" LINEAGE=signing/lineage.bin
+          printf '%s' "$SIGNING_KEYSTORE_B64" | base64 -d > "$OLDKS"
+          printf '%s' "$NEW_SIGNING_KEYSTORE_B64" | base64 -d > "$NEWKS"
+          tools/sign_apk.sh
+
+      - name: Sign APK (throw-away test key)
+        if: ${{ !(github.event_name != 'pull_request' && (github.ref == 'refs/heads/main' || github.event_name == 'workflow_dispatch')) }}
+        run: |
+          set -euo pipefail
+          KEYS="$RUNNER_TEMP/testkeys"; mkdir -p "$KEYS"; trap 'rm -rf "$KEYS"' EXIT
+          export SIGNING_PASSWORD="test-$RANDOM-$RANDOM" NEW_SIGNING_PASSWORD="test-$RANDOM-$RANDOM"
+          export OLDKS="$KEYS/old.jks" NEWKS="$KEYS/new.p12" LINEAGE="$KEYS/lineage.bin"
+          keytool -genkeypair -keystore "$OLDKS" -alias entatlas -keyalg RSA -keysize 2048 -validity 30 -dname "CN=test old" \
+            -storepass:env SIGNING_PASSWORD -keypass:env SIGNING_PASSWORD
+          keytool -genkeypair -keystore "$NEWKS" -storetype PKCS12 -alias entcompanion -keyalg RSA -keysize 2048 -validity 30 \
+            -dname "CN=test new" -storepass:env NEW_SIGNING_PASSWORD -keypass:env NEW_SIGNING_PASSWORD
+          BT=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
+          "$BT/apksigner" rotate --out "$LINEAGE" \
+            --old-signer --ks "$OLDKS" --ks-key-alias entatlas --ks-pass env:SIGNING_PASSWORD \
+            --new-signer --ks "$NEWKS" --ks-key-alias entcompanion --ks-pass env:NEW_SIGNING_PASSWORD
+          tools/sign_apk.sh
+          echo "test build: signed with a throw-away key (install only on a phone without the real app)"
 
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
