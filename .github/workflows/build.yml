@@ -101,6 +101,14 @@ jobs:
           retention-days: 7
           compression-level: 0
 
+      # The same APK as a plain file (no zip), to download and install straight on a phone when testing a
+      # pull request: unzipping 170 MB on a phone can damage it.
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          path: ENT-Atlas.apk
+          archive: false
+          retention-days: 7
+
   # Only this job can write to the repository (releases), and it runs only on main.
   publish:
     needs: build
