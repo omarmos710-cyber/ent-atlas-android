@@ -14,13 +14,46 @@ Infection, smoking and pollution impair cilia; in *primary ciliary dyskinesia* (
 ### Host and environment
 Allergy, asthma (about half of CRS patients), aspirin sensitivity, immune deficiency (IgG deficiency, HIV, chemotherapy, transplant drugs), smoking, occupational dusts and fumes, dental infection, and osteitis of the sinus bone after surgery.
 ### Biofilms
-Colonies of bacteria in a protective polysaccharide matrix that resists antibiotics and keeps the disease going.
+Colonies of bacteria in a protective polysaccharide matrix that resists antibiotics and keeps the disease going. *S. aureus* biofilms go with more severe disease and worse results after surgery, and intermittent shedding of bacteria from a biofilm may explain exacerbations; whether they cause disease or only mark a susceptible host is unsettled.
+### Smoking and pollution
+Tobacco smoke has the strongest epidemiological link of any environmental factor: it impairs cilia, promotes biofilms and drives inflammatory cytokines.
+### Genes
+Cystic fibrosis and primary ciliary dyskinesia are single-gene causes; in most other patients many genetic variants each add a little susceptibility, and no single mutation is found.
 ## Organisms
-Polymicrobial: *Staphylococcus aureus* (sometimes methicillin-resistant), *Pseudomonas*, *Klebsiella*, *E. coli* and anaerobes, unlike the organisms of acute disease.
+Polymicrobial: *Staphylococcus aureus* (sometimes methicillin-resistant), *Pseudomonas*, *Klebsiella*, *E. coli* and anaerobes, unlike the organisms of acute disease. *S. aureus* is the commonest isolate (about 28% of patients with chronic rhinosinusitis), but it also colonises about a third of healthy people, so finding it does not prove it is the cause.
 
 # Pathophysiology | A vicious cycle.
 Ostial obstruction leads to stasis, low oxygen and infection; infection and inflammation damage cilia and swell the mucosa further, which blocks the ostium more.
 !fig d37-1 d37-2 | First, the sequence of events after sinus ostial obstruction. Second, the factors in the vicious cycle of chronic sinusitis.
+## The modern view: a failed barrier and a chosen pathway
+Inhaled viruses, bacteria, fungi, allergens and pollutants are trapped in mucus and handled by the mucociliary and innate immune barrier, normally with little reaction. In chronic rhinosinusitis this barrier fails (leaky epithelium and tight junctions, fewer antimicrobial molecules), more foreign material reaches the tissue, and a self-perpetuating immune response follows. The disease usually takes decades to appear, so the original trigger is rarely identifiable; attention has moved from *cause* to *mechanism* (endotype), which predicts response to treatment.
+### Endotypes
+An *endotype* is a subgroup defined by a distinct biological mechanism, identified by tissue, mucus or blood biomarkers. The three pathways are the body's normal defences turned chronic.
+!table Endotypes of chronic rhinosinusitis (Cummings)
+Endotype | Normal target | Key cytokines and cells | Share of patients (Western series) | Clinical pointers and treatment
+Type 1 | Viruses | Interferon-gamma; Th1 cells, ILC1, cytotoxic T cells, NK cells | Not well quantified | Least understood
+Type 2 | Parasites | IL-4, IL-5, IL-13, TSLP; Th2 cells, ILC2, eosinophils, mast cells, IgE | About 87% of CRS with polyps and 55% without | Polyps, asthma, smell loss, allergic mucin; responds to steroids; target of biologics; recurs
+Type 3 | Bacteria and extracellular fungi | IL-17, IL-8; Th17 cells, ILC3, neutrophils | About 27% of CRS without polyps and 18% with | Pus, infection; neutrophils resist steroids; may respond to macrolides
+Mixed | | Two pathways together | About a quarter of each phenotype | Not simply the sum of the two
+Untypeable | | No raised marker | About 30% without polyps, 9% with |
+!!
+- The proportions differ round the world: neutrophilic (Th1/Th17) polyps with less asthma are typical of Asian patients and respond less well to steroids, though Asian patterns are drifting towards the Western one; polyps in cystic fibrosis are also neutrophilic.
+- **Polyps are a remodelling result**, a fibrin-rich oedema produced when intense inflammation meets the coagulation system, not a separate disease; they occur in several endotypes.
+- **Tissue eosinophilia** defines eosinophilic disease; a cut-off of **10 or more eosinophils per high-power field** is the clinically useful one. High tissue or blood eosinophils, IgE, eosinophil cationic protein, IL-5 and asthma all predict recurrence after surgery. Charcot-Leyden crystals in superior turbinate tissue go with smell loss.
+- ***S. aureus* and superantigens:** *S. aureus* is found in about 60% of patients with polyps. Its enterotoxins act as **superantigens**, switching on T cells non-specifically and inducing local polyclonal IgE (SE-IgE), which amplifies type 2 inflammation; SE-IgE predicts asthma and recurrence of polyps. This is the rationale for doxycycline in type 2 polyps.
+- **The fungal hypothesis** (eosinophils attacking ordinary fungi in mucus) has not held up: a multicentre trial of amphotericin B lavage showed no benefit.
+- **The unified airway:** type 2 nasal inflammation often precedes asthma and other lower airway disease.
+### Other hypotheses and host factors (Cummings)
+- **Microbiome (dysbiosis):** the sinuses are not sterile. In disease, diversity falls and commensals such as *Corynebacterium* (which keeps *S. aureus* in check) are lost; asthmatic CRS loses *Corynebacterium* and gains *Staphylococcus*; cystic fibrosis shows single-organism dominance by *Pseudomonas* or *S. aureus*. *Pseudomonas* and *S. aureus* biofilms carry the worst prognosis.
+- **Viruses:** no good evidence of chronic viral infection, but colds break the barrier and trigger exacerbations; allergic rhinitis lowers antiviral immunity.
+- **Allergy:** commonly coexists and adds oedema, but allergen treatment does not reverse sinus disease; severe perennial allergic rhinitis can itself meet the CRS definition. Exceptions where allergy matters: allergic fungal sinusitis, central compartment atopic disease, and local polyclonal IgE. In polyps the IgE is **polyclonal and made locally**, independent of skin tests (in allergic rhinitis it is antigen-specific); omalizumab works in both.
+- **Genes:** first-degree relatives have a 2- to 5-fold risk (but so do spouses, so shared environment counts); a loss-of-function *ALOX15* variant protects against polyps; bitter taste receptor (*T2R38*) variants alter innate defence. Anatomical variants (concha bullosa, Haller cells) are **not** commoner in CRS than in controls.
+- **The barrier and its alarm signals:** damaged epithelium releases the **alarmins IL-25, IL-33 and TSLP** (TSLP most consistently in polyps), which switch on ILC2 and Th2 cells; ILC2s are the best-studied innate cells in Western polyps. Too few regulatory T cells (sometimes with low vitamin D) let the response persist.
+- **Eosinophils:** present in about 90% of Western polyps and a marker of severe, recalcitrant disease, but not essential: an oral drug that removed over 90% of eosinophils did not shrink polyps, and dupilumab works while lowering eosinophils only modestly. Mepolizumab (anti-IL-5) is approved; benralizumab (anti-IL-5 receptor) was less effective and not approved.
+- **Other cells:** M2 macrophages make factor XIII-A, which lays down the fibrin that holds polyp oedema; mast cells and local IgE sustain eosinophilia; neutrophils added to type 2 inflammation make disease worse and less treatable; some CRS without polyps has low antibody production.
+### Aspirin-exacerbated respiratory disease
+Polyps, asthma and aspirin (NSAID) intolerance, caused by a fault in arachidonic acid metabolism with overproduction of cysteinyl leukotrienes and prostaglandin D2 (from mast cells and platelet-leucocyte aggregates). The usual order is rhinitis, then polyps, then asthma, then recognised aspirin reactions. Polyps start younger than in ordinary polyposis, women are affected more often, CT scores are higher and recurrence after surgery is very high (36 to 96%). Aspirin desensitisation after surgery reduces regrowth (see Management).
+!fig cu40-3 | The three inflammatory endotypes: the driving cytokines and source cells, the effector cells recruited, the natural target of each pathway, and the clinical signs and treatments linked to each. Use it to explain why steroids and biologics suit type 2 disease and macrolides type 3.
 
 # Clinical features | Symptoms and signs.
 ## Cardinal symptoms
@@ -68,7 +101,7 @@ Whether polyps are present says little about the disease underneath, so EPOS 202
 - **Primary, localised** (one side or one sinus system): for example isolated sphenoid disease or allergic fungal rhinosinusitis.
 - **Primary, diffuse** (both sides): split into **type 2** (eosinophilic, polyps, asthma, recurrence) and **non-type 2** endotypes.
 - **Secondary:** arising from something else: odontogenic sinusitis, a tumour, immunodeficiency, primary ciliary dyskinesia, cystic fibrosis, or eosinophilic granulomatosis with polyangiitis.
-Localised non-type 2 disease has the best prognosis; diffuse type 2 disease is part of a wider airway disorder and tends to recur. **Central compartment atopic disease** is allergic inflammation centred on the middle turbinate head, superior septum and posterosuperior nasal cavity, in contrast to polyps from the middle meatus. Thick "chewing gum" eosinophilic mucin suggests eosinophilic or allergic fungal disease. A blood eosinophil count above 0.25 x 10⁹/L supports a type 2 endotype, and above 0.45 x 10⁹/L predicts recurrence.
+Localised non-type 2 disease has the best prognosis; diffuse type 2 disease is part of a wider airway disorder and tends to recur. **Central compartment atopic disease** is allergic inflammation centred on the middle turbinate head, superior septum and posterosuperior nasal cavity, in contrast to polyps from the middle meatus. Almost all such patients have inhalant allergy and few have asthma, and they respond better and recur less than other polyp patients. Thick "chewing gum" eosinophilic mucin suggests eosinophilic or allergic fungal disease. A blood eosinophil count above 0.25 x 10⁹/L supports a type 2 endotype, and above 0.45 x 10⁹/L predicts recurrence.
 ## Nasal polyps: two kinds
 !table Antrochoanal or ethmoidal polyps?
  | Antrochoanal polyp | Ethmoidal polyps
@@ -100,6 +133,55 @@ Always from the lateral wall, usually the middle meatus (uncinate, bulla, sinus 
 ### Clinical picture
 Progressive bilateral blockage, loss of smell, headache from sinusitis, sneezing and watery discharge. Polyps are smooth, glistening, pale, grape-like, insensitive to probing and do not bleed. Long-standing polyposis broadens the nose and widens the intercanthal distance (the *frog face*, or Woakes syndrome in its destructive form).
 !fig d32-4 d32-5 | First, multiple polyps on endoscopy. Second, a polyp protruding from the left nostril.
+## Chronic rhinosinusitis in children
+### Definition and the adenoid problem
+Two or more of nasal discharge, blockage, **cough** and facial pain (one of the first two required), for **12 weeks or more**, with abnormal endoscopy or CT. Chronic adenoiditis and adenoid hypertrophy give the same picture, history and examination cannot separate them, and many children have repeated cold-triggered flares on top of chronic disease. Quality of life is worse than in childhood asthma, epilepsy or ADHD, and school absence is doubled.
+### How common, and in whom
+- Confirmed prevalence in adolescents is about 0.3 to 0.8%; CRS accounts for about 2% of paediatric clinic visits in the US.
+- **Age** is the strongest risk factor: CT abnormalities in about three quarters of symptomatic children aged 2 to 10, but only 38% over 10. Day care in the first year in an atopic family doubles the odds.
+- The commonest symptoms are **cough** (slightly the most frequent), rhinorrhoea, blockage and postnasal drip; two thirds of children investigated for chronic cough have abnormal sinus CTs.
+### What is different from adults
+- **Inflammation:** lymphocytes and neutrophils, less eosinophilia and less epithelial damage, especially in young children; eosinophils appear in older children. Submucosal gland hyperplasia (MUC5B mucin) is typical.
+- **Genes:** siblings of affected children have a 57-fold risk; carriers of one **CFTR** mutation are over-represented (about 12% against an expected 3 to 4%).
+- **Anatomy:** agger nasi cells, concha bullosa, paradoxical turbinates and Haller cells are common but do not correlate with disease.
+- **Bacteria:** alpha-haemolytic streptococci, *S. aureus*, *S. pneumoniae*, *H. influenzae*, *M. catarrhalis*; anaerobes are rare.
+- **Adenoids as a reservoir:** in children with CRS 80 to 99% of the adenoid surface is covered by biofilm, against under 7% in children with sleep apnoea; adenoid size does not correlate with CT severity.
+### Comorbidities to look for
+!table Children with chronic rhinosinusitis: what else to check (Cummings)
+Condition | Key facts | Test
+Allergic rhinitis | Association inconsistent; about 27% in a large series, similar to the general paediatric population | Skin or IgE testing in older children with allergic symptoms
+Asthma | About 18%; controlling sinus disease improves asthma in uncontrolled studies | Respiratory review
+Reflux | Associated in open studies | Routine anti-reflux treatment is **not** justified
+Immune deficiency | About 12% in a large series: low IgG subclasses, IgA, poor pneumococcal responses | Immunoglobulins; tetanus, diphtheria and pneumococcal titres, repeated after pneumococcal vaccine; immunologist if abnormal
+Primary ciliary dyskinesia | About 1 in 15,000; outer dynein arm defects; half have Kartagener syndrome; suspect in a term baby with unexplained neonatal respiratory distress, daily congestion from before 6 months, wet cough and chronic otitis media | Nasal nitric oxide (low), electron microscopy of cilia, extended gene panel (no single test suffices)
+Cystic fibrosis | About 1 in 3,500 births; polyps in 7 to 50%; mucoceles even in infants | Sweat chloride, genetics; CFTR modulators (elexacaftor-tezacaftor-ivacaftor) improve SNOT-22, polyps and crusting
+!!
+### Diagnosis
+- **Polyps in a child** mean cystic fibrosis or allergic fungal sinusitis until proved otherwise; an antrochoanal polyp is one-sided with otherwise clear sinuses.
+- **CT** (low-dose paediatric protocol, "image gently") only after failed medical treatment or for complications; MRI for suspected complications. Incidental opacity occurs in 18 to 45% of children scanned for other reasons, and the average Lund-Mackay score of symptom-free children is about 3.
+- **Lund-Mackay in children:** a score of 2 or less makes CRS unlikely; **5 or more** strongly suggests it (sensitivity 86%, specificity 85%). Low scores point to adenoid disease, high scores to true sinusitis.
+- **Culture:** middle meatal aspirates agree with maxillary puncture in about three quarters; suction beats swabs; under general anaesthesia an antral puncture is the gold standard and allows a washout.
+!fig cu191-1 cu191-2 | Allergic fungal sinusitis in an adolescent. First, coronal CT: expansile disease filling the left ethmoid, maxillary sinus and nose, pushing the septum across and compressing the orbit, with the speckled high-density mucin on soft tissue windows. Second, at surgery: polyps fill the nose, and thick inspissated mucin lies behind them (Aspergillus grew).
+!fig cu191-4 | An ethmoid mucocele in a 16-month-old with cystic fibrosis: CT shows the mass displacing the orbit laterally, and T2 MRI shows the enhancing rim of mucosa around a dark core of inspissated mucus.
+### Medical treatment
+- **Saline irrigation** is the mainstay and is tolerated by over 80% of children; adding gentamicin adds nothing.
+- **Nasal steroids** are used by almost all paediatric otolaryngologists despite no paediatric trial; adding a 15-day oral methylprednisolone taper to 30 days of co-amoxiclav improved symptoms and CT more than antibiotic alone.
+- **Antibiotics:** evidence is poor (cefaclor after washout was no better than placebo), yet courses of about 3 weeks are usual and the American consensus supports 21 days; use the narrowest suitable drug.
+- **IV antibiotics alone** are not justified; reported successes came with adenoidectomy and antral washout.
+- Antihistamines and leukotriene antagonists only with proven allergic rhinitis.
+### Surgery: a stepwise path
+!path Child with chronic rhinosinusitis failing medical treatment (Cummings)
+Persistent symptoms after maximal medical treatment | CT at the end of treatment ; look for allergy, immune deficiency and ciliary disease
+Lund-Mackay under 5 (adenoid disease) | adenoidectomy: success about 65% at a year (only about 43% when the score is 5 or more)
+Lund-Mackay over 5 | adenoidectomy with maxillary antral washout: success about 88% against 61% for adenoidectomy alone in one series, especially with asthma and a high CT score
+Older child, asthma or severe CT disease | adenoidectomy with limited endoscopic sinus surgery ; under 7s and asthmatics fail adenoidectomy more often
+Age limit | the American consensus supports adenoidectomy first up to 12 years ; it also helped older children in a later series
+Symptoms persist after adenoidectomy | endoscopic sinus surgery: about 88% success, low complication rate, no effect on facial growth
+Cystic fibrosis, polyps, antrochoanal polyp, allergic fungal sinusitis | endoscopic sinus surgery as the first operation
+!!
+- **Limited FESS** (remove polyps or a concha bullosa, anterior ethmoidectomy and maxillary antrostomy) improves blockage, discharge, headache, smell and cough in about 90% or more. Absorbable packing and intraoperative steroids have largely removed the need for a second-look clean-out.
+- **Failure** (about 13% need revision) is usually from **adhesions** or a **stenosed or missed maxillary ostium**; polyps, allergy and male sex predict persistent discharge.
+- **Balloon dilation** is safe in children, but adding it to adenoidectomy and washout gave no extra benefit in a randomised trial; there is no consensus on its role.
 ## Chronic sinusitis by sinus: old names, still examined
 ### Chronic maxillary sinusitis
 Purulent discharge, postnasal drip, cacosmia, often dental in origin; endoscopic middle meatal antrostomy has replaced antral washouts, inferior meatal antrostomy and Caldwell-Luc operations.
@@ -135,8 +217,51 @@ Bilateral polyps after surgery (or unfit), type 2 inflammation, uncontrolled | B
 Aspirin-exacerbated disease | Montelukast 10 mg at night; aspirin desensitisation after surgery in selected patients | Specialist
 !!
 Based on EPOS 2020 (Fokkens et al., *Rhinology* 2020), the MACRO trial (Philpott et al., *Lancet* 2025), the doxycycline trial (Van Zele et al., *J Allergy Clin Immunol* 2010), product licences and the BNF.
+## The evidence grades (ICAR:RS, as summarised in Cummings)
+!table Medical treatments for chronic rhinosinusitis: strength of recommendation (ICAR:RS grades)
+Verdict | Treatment | Comment
+Strong recommendation (A) | Standard nasal steroid sprays (and drops in polyps) | No formulation more effective; prefer low-absorption molecules (systemic absorption under 1% to 50%); twice daily if the response is small; work better after surgery
+Recommendation (B) | High-volume (over 60 ml) saline irrigation as an adjunct, not alone | At least 8 weeks; hypertonic slightly better but stings; heating adds nothing; change bottles regularly
+Strong recommendation in polyps not controlled by sprays (B); recommendation after surgery without polyps (A) | Steroid in high-volume irrigation (budesonide, mometasone, fluticasone; off-label) | Only 5 to 8% of the dose is delivered; very low systemic risk; in a 12-month trial after surgery, irrigation beat spray; a minimum ostial size is needed for rinses to enter, the basis of "large-ostium" surgery
+Recommendation (A) | Aspirin desensitisation after surgery in aspirin-exacerbated respiratory disease | Fewer polyps, better quality of life, fewer revisions; risks anaphylaxis at the start, bronchospasm, GI bleeding, kidney and clotting problems
+Recommendation (B) | Biologics (dupilumab, omalizumab, mepolizumab) for severe polyps not controlled despite medical and surgical treatment | Especially with poorly controlled asthma; none recommended without polyps (insufficient evidence)
+Option (A) | Short oral steroid course for polyps | Effect lasts up to about 12 weeks after a course of up to 14 days; keep courses infrequent; no recommendation without polyps
+Option (A) | Leukotriene antagonists (polyps) | Effect similar to a nasal steroid; for those intolerant of or not responding to sprays; montelukast (watch mood and behaviour), zileuton (liver tests monthly for 3 months, then 3-monthly for a year)
+Option (A) | Steroid-eluting implants in an operated ethmoid (polyps) | Fewer polyps and revisions; no rise in eye pressure or cataract
+Option (B) | Oral macrolide | Comparable to a nasal steroid; better without polyps and without allergy, eosinophilia or raised IgE; see below
+Option (B) | Exhalation-delivery or atomiser steroid devices (polyps); maxillary sinus irrigation tubes | Atomisers: cortisol suppression in two studies and raised eye pressure in 6%; tubes: complications in 35%
+Option (B to D) | Xylitol irrigation (B); topical furosemide after surgery for polyps (B); allergen immunotherapy (D; C in allergic fungal sinusitis after surgery) | Weak evidence
+Recommend against | Routine non-macrolide oral antibiotics (B, except doxycycline in one polyp trial); IV antibiotics (C); topical antibiotics (A); oral antifungals (B); antifungal irrigations (A); colloidal silver (B) | IV antibiotics cause complications in 16 to 29%; *C. difficile* colitis carries about 5% mortality; IV antibiotics remain essential for complicated acute sinusitis
+No recommendation | Surfactants (baby shampoo 1%), Manuka honey, photodynamic therapy; probiotics, decongestants, mucolytics, capsaicin, herbal products | Too little evidence
+!!
+!fig cu41-3 | The evidence-based medical algorithm: confirm the diagnosis, give 6 to 12 weeks of saline and topical steroid, then escalate by phenotype (oral steroid or exhalation steroid for polyps; a macrolide without polyps), and consider surgery whenever control is not achieved; biologics, aspirin desensitisation, leukotriene antagonists and immunotherapy are add-ons for selected polyp patients.
+### Delivery matters
+- **Steroid irrigations** (budesonide in high-volume rinses) reach an operated cavity far better than sprays; in a 12-month trial after surgery, mometasone irrigation beat mometasone spray for quality of life and symptoms.
+- **Steroid-eluting implants:** stents placed in the operated ethmoid release mometasone over about 30 days (for example 370 micrograms); an office-placed implant releases a larger dose over 90 days into an already-opened ethmoid for recurrent polyps.
+- **Exhalation delivery devices** blow a fluticasone spray high into the nose with the soft palate closed.
+### Biologics in more detail
+Dupilumab (anti-IL-4 receptor alpha, blocking IL-4 and IL-13), omalizumab (anti-IgE) and mepolizumab (anti-IL-5, approved for polyps in 2022) each reduced polyp size, blockage and smell loss and improved quality of life in phase 3 trials; mepolizumab also reduced the need for further surgery. In comparisons, **dupilumab has the best efficacy and safety profile**, and patients with aspirin-exacerbated respiratory disease respond as well as other polyp patients. Benralizumab (anti-IL-5 receptor) improved blockage, polyp score and smell in a phase 3 trial, and reslizumab helps asthma, but neither is approved for polyps. Biologics were found by accident when asthma drugs improved patients' polyps; dupilumab also treats asthma and atopic dermatitis, and the right duration of treatment is unknown. Patients on a biologic plus aspirin desensitisation rate the aspirin as less useful. Side effects include injection-site reactions, nasopharyngitis, conjunctivitis (dupilumab) and, rarely, anaphylaxis; cost limits use.
+!differ Long-term macrolides
+Cummings (ICAR:RS): An option (grade B), with effects comparable to a nasal steroid and more benefit in CRS without polyps and in patients without allergy, eosinophilia or raised IgE; a type 3 (neutrophilic) endotype is the likely responder. Macrolides act by lowering IL-8, NF-kappa B and neutrophil activity. Cautions: CYP450 interactions (stop statins: rhabdomyolysis), ventricular arrhythmia and cardiac arrest (azithromycin least cardiotoxic).
+MACRO trial (2025): In UK adults with persistent chronic rhinosinusitis, three months of clarithromycin was no better than placebo.
+Current practice: Not routine; reserve a macrolide trial for selected non-type 2 patients with normal IgE, with ECG and drug-interaction checks.
+!!
 ## Endoscopic sinus surgery
 For patients whose symptoms persist despite adequate medical treatment (usually at least eight weeks of saline and intranasal steroids). It removes polyps and diseased tissue, opens the natural ostia, corrects obstructing anatomy, and makes a cavity that saline and steroids can reach. For diffuse type 2 disease the aim is a complete, wide cavity (a "neo-sinus") for topical steroid access; limited opening of the ostia suits localised disease. Medical treatment continues afterwards. Revision is common in polyposis. In cystic fibrosis and ciliary disease, wide dependent drainage of the maxillary and sphenoid sinuses is made.
+### What surgery achieves (outcomes, Cummings)
+- **SNOT-22** (22 items, scored 0 to 110) is the standard outcome measure. Its **minimal clinically important difference** is about **9 points** after surgery and about **12** with medical treatment.
+- About **75%** of patients having primary surgery gain a clinically meaningful improvement; the worse the baseline SNOT-22, the bigger the gain (a baseline of 31 or more gives over a 70% chance of reaching the MCID). Improvement is durable, up to 10 years in long-term series. Primary surgery does better than revision.
+- Patients who choose continued medical treatment usually have milder disease and stay stable or improve slightly; patients waiting for surgery worsen by about 8.5 SNOT-22 points. Medical treatment prevents surgery in 30 to 90% depending on the series.
+- **Beyond the nose:** after surgery about three quarters of asthmatics report better control and fewer attacks, with less oral steroid use; smell, sleep, productivity and mood also improve, most in polyp patients and those with the worst baseline smell.
+- **Revision** is commoner with polyps (about 14 to 24%), asthma and cystic fibrosis.
+- **Cost:** surgery is more cost-effective than continued medical treatment over a lifetime (about 6,000 US dollars per quality-adjusted life year), and repeated oral steroids carry more cumulative risk than surgery once they exceed about one course every 2 years with polyps, once a year with polyps and asthma, or twice a year in aspirin-exacerbated disease.
+- Smoking, depression, migraine, fibromyalgia, sleep apnoea and aspirin-exacerbated disease go with worse baseline quality of life.
+- **Measures:** patient-reported outcomes (SNOT-22, with four or five subdomains: nasal, extranasal, ear and facial, sleep, psychological) now lead; a core outcome set adds serial SNOT-22, the Lund-Kennedy endoscopy score and use of systemic drugs or surgery. A baseline SNOT-22 under 20 rarely improves by an MCID.
+- **The numbers:** in the English national audit (about 3,100 patients) SNOT-22 fell from about 41 to 28; in a meta-analysis of 40 studies the mean fall was 24 points at about 10 months. Patients waiting for surgery went from about 58 to 66, then to 16 after surgery. Primary patients were about twice as likely to improve as revisions in one study (not in the English audit).
+- **Timing:** whether delaying surgery beyond 5 years worsens results is unresolved (studies conflict).
+- **Productivity:** refractory CRS costs about 3 weeks of absence and 5 to 6 weeks of reduced working a year; after surgery absence fell from 22 to 3 days a year. Health utility rose from about 0.67 to 0.80, close to population norms.
+- **Biologics versus surgery:** surgery shrinks polyps more than any biologic and is more cost-effective; dupilumab matches surgery for SNOT-22 and smell. Biologics do not modify the disease, so treatment may be lifelong; they are most valuable in polyps with asthma after failed treatment.
+- **Randomised evidence** comparing surgery with medical treatment is scarce and old (no difference in two small trials), because blinding, sham surgery and recruitment are hard; the MACRO trial (2025) is the major modern exception.
 !fig d37-4 d37-5 | Functional endoscopic sinus surgery, without and with a camera and monitor.
 ## Historical operations
 Intranasal polypectomy alone, Caldwell-Luc operation, intranasal and external ethmoidectomy, and external frontoethmoidectomy (Howarth or Lynch); now largely replaced by endoscopic surgery ([[t:sinussurg]]).

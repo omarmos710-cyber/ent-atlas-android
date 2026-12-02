@@ -17,9 +17,13 @@ Complication | Clue | Next step
 - Antibiotics have made these complications rare where care is good, but they remain important where chronic ears go untreated; most cases now arise from cholesteatoma or untreated chronic disease.
 - Half of brain abscesses in adults and a quarter in children are otogenic, and a temporal lobe abscess is about twice as common as a cerebellar one.
 - Meningitis is the commonest complication, brain abscess the next.
+- **Cholesteatoma carries the highest risk:** in one large series complications followed about 5.6% of cholesteatomas, against 0.5% of acute otitis media and 0.06% of chronic otitis media without cholesteatoma (Cummings).
+- Most complications still occur in the first two decades: nearly 80% of extracranial and 70% of intracranial complications. Intracranial complications tend to come in multiples.
+- **Vaccination has changed the picture:** *Haemophilus influenzae* type b meningitis has almost disappeared since Hib vaccine, and conjugate pneumococcal vaccines are reducing pneumococcal otogenic meningitis in the under-twos. Where immunisation is poor, otogenic meningitis stays common.
 !differ How often there is more than one
 Dhingra: About one-third of patients with otogenic meningitis have another intracranial lesion.
 Lee: About half.
+Cummings: About 9% of patients with complications of otitis media have more than one; two-thirds of brain abscesses and nearly all sinus thromboses come with another intracranial complication.
 In practice: Look for a second complication in every patient.
 !!
 
@@ -36,10 +40,25 @@ Congenital dehiscences, a patent petrosquamous suture or Hyrtl's fissure in chil
 !anat s58_26 | Axial relations of the middle ear and mastoid: the dura, sigmoid sinus and labyrinth that infection can reach.
 ## Risk factors
 Extremes of age, poverty and poor access to care, virulent or resistant organisms, inadequate antibiotic courses, immunosuppression, preformed defects and cholesteatoma.
+## Acute versus chronic: different mechanisms
+- **Acute otitis media:** complications can come in the first few days through bacteraemia, through preformed pathways (a dehiscent fallopian canal giving facial palsy; enlarged vestibular aqueduct, Mondini deformity, old fracture or surgery giving meningitis or labyrinthitis), or when coalescent mastoiditis breaks through the cortex.
+- **Chronic otitis media:** complications need bone destruction, granulation or cholesteatoma; spread is by direct extension or along veins from the mastoid. Swollen mucosa in the attic and aditus also stops antibiotics from reaching the mastoid.
 ## Organisms
 Mixed: *Staphylococcus aureus*, streptococci, *Proteus*, *Pseudomonas* and *E. coli*, with anaerobes such as *Bacteroides*, particularly in abscesses.
+- **Acute otitis media:** *Streptococcus pneumoniae*, *Haemophilus influenzae*, *Moraxella catarrhalis*.
+- **Chronic otitis media:** polymicrobial, aerobes and anaerobes; *S. aureus* and *Pseudomonas aeruginosa* lead, then *Proteus mirabilis*, which is relatively commoner in cholesteatoma. Biofilms (found in roughly 43% to 92% of chronic ears) help explain why antibiotics alone fail.
 
 # Diagnosis | Image before you puncture.
+## History
+- **When was the ear last normal?** It separates acute from chronic otitis media, which differ in organisms, antibiotics and likely complications.
+- **Age:** children with intracranial complications more often present with headache, nausea and vomiting; adults more often with a reduced level of consciousness.
+- **Tempo:** a parenchymal brain abscess takes weeks to form; meningitis and subdural empyema can progress to coma in hours to days.
+!table Red flags for a complicated otitis media
+History | Symptoms | Signs
+Chronic otitis media; recurrent acute otitis media; symptoms persisting despite proper antibiotics | Pain spreading beyond the ear, below the ear or behind the eye; severe headache; nausea and vomiting; vertigo | High fever; purulent discharge; mastoid tenderness; toxic appearance; altered mental state; focal neurological signs
+!!
+## The ear
+The drum reflects only the middle ear and can look normal while the mastoid is still infected, for example behind an aditus block; CT shows it. Note canal wall sagging, perforation, granulation and scutum erosion; nystagmus on pneumatic otoscopy suggests a fistula. Take pus for culture, but never delay antibiotics to get it.
 ## Approach
 - **Full neurological examination,** including fundi and cranial nerves.
 - **Contrast CT of the brain and temporal bones** first; then **MRI with MR venography**.
@@ -47,9 +66,10 @@ Mixed: *Staphylococcus aureus*, streptococci, *Proteus*, *Pseudomonas* and *E. c
 - **Blood cultures,** full blood count, ear swab, audiogram when possible.
 ## Imaging
 ### Contrast CT of the brain and temporal bone
-The first study: abscess, empyema, bone erosion and the delta sign.
+The first study: abscess, empyema, bone erosion and the delta sign. Give iodinated contrast whenever a complication is suspected; contrast CT detects complications of acute otitis media with a sensitivity of about 97% and a positive predictive value of about 94%. It is also quicker and safer than MRI in a drowsy or unstable patient, and it gives a baseline for comparison later.
 ### MRI with contrast and MR venography
-More sensitive for early cerebritis, subdural collections and sinus thrombosis.
+More sensitive for early cerebritis, subdural collections and sinus thrombosis. Meningeal enhancement shows on MRI but is hidden by the skull on CT, T2 shows brain oedema earlier than CT, and diffusion-weighted images confirm pus (and cholesteatoma).
+!fig cu140-16 | Coronal contrast MRI in otogenic meningitis: the dura over both hemispheres enhances. Meningeal enhancement is an MRI sign; on CT the skull hides it.
 !imaging | Sinus thrombosis, otogenic abscess, labyrinthitis with meningitis, and petrositis.
 !update Current evidence
 **Imaging.** CT and MRI with MR venography are complementary; image before lumbar puncture when there are focal signs or reduced consciousness.
@@ -89,6 +109,13 @@ Adjuncts | Audiogram when possible; fundoscopy and visual fields | Labyrinthine 
 ## Treating the ear
 - **Acute otitis media:** myringotomy and grommet.
 - **Chronic disease or cholesteatoma:** mastoidectomy to remove the source, once the intracranial problem is controlled and the patient is fit.
+## Who operates, and in what order
+- **Outside the dura** (extradural abscess, sigmoid sinus thrombosis): the otologist deals with it through the mastoid.
+- **Inside the dura** (subdural empyema, brain abscess): a neurosurgical approach. When both are needed, the neurosurgeon conventionally goes first, and the mastoidectomy can follow under the same anaesthetic if the patient is stable.
+- **Antibiotics:** for complications of chronic otitis media, start broad-spectrum cover for aerobes and anaerobes.
+- **Inflamed field:** landmarks are hard to see. Without cholesteatoma, keep the canal wall up unless the view is inadequate.
+- **Cholesteatoma in an acute complication:** definitive removal is usually deferred for some months until the inflammation settles, then completed as a planned second operation. If it must be done in one stage, a canal wall down cavity is preferred.
+- **Follow-up:** consider a repeat CT to confirm that the mastoid has settled.
 !ops
 ## Outcomes
 Deafness, epilepsy, focal deficits, loss of vision and death.
@@ -111,22 +138,45 @@ Doses from NICE NG240 Bacterial meningitis (2024) as implemented in NHS antimicr
 # Extradural abscess {dz} | Often silent.
 ## Clinical features
 Pus between the bone and the dura of the middle or posterior fossa. Often silent and found at mastoidectomy; sometimes a deep, one-sided headache that eases when pus flows from the ear.
+## Pathology
+Bone erosion by cholesteatoma, granulation or coalescence brings granulation tissue and pus onto the dura, which thickens in response (*pachymeningitis*). It may be the only complication, but it often accompanies sinus thrombophlebitis, meningitis or brain abscess.
+## Diagnosis
+No symptom or sign is specific; deep mastoid pain is usual. A large collection shows on contrast CT or MRI as fluid between bone and enhancing dura; small ones are found only at surgery.
 ## Management
-At mastoidectomy, remove bone until healthy dura is exposed. If pus is suspected behind an intact plate, take the plate down.
+Surgery is the only treatment. At mastoidectomy, remove bone until healthy dura is exposed. If pus is suspected behind an intact plate, take the plate down.
+- Work from lateral to medial and from less diseased bone towards the diseased area.
+- **Abscess on the cerebellar plate:** define the tegmen and the posterior canal wall first, take the tip cells, then thin and remove the plate with a diamond burr, rongeurs or curettes.
+- **Abscess on the tegmen:** define the posterior canal wall and the cerebellar plate first and approach the tegmen last.
+- Uncover the abscess until there is healthy dura, free of granulation, at every margin. The thickened dura tolerates gentle scraping of granulation with a Freer elevator or large curette.
 
 # Subdural empyema {dz} | A neurosurgical emergency.
+## Pathophysiology
+About a fifth of all localised intracranial bacterial infections are subdural empyemas, but the ear is an uncommon source compared with trauma, neurosurgery, sinusitis and meningitis. Most patients are young men. Pus spreads rapidly and widely, cortical veins thrombose, and the swelling and infarction of cortex explain why a thin film of pus can cause raised pressure, focal deficits and fits.
 ## Clinical features
 Pus in the subdural space spreads quickly over the hemisphere: severe headache, fever, meningism, seizures, aphasia and rapidly progressive hemiplegia, with raised pressure.
+- **Headache** is the first and most persistent symptom; fever climbs as the disease progresses.
+- Then consciousness falls, sometimes abruptly, and focal signs appear: contralateral hemiparesis, aphasia with left-sided collections, gaze deviation towards the lesion, Jacksonian fits and papilloedema.
+- **Posterior fossa collections** often give no localising signs, but neck stiffness and papilloedema are always present.
+- The picture can evolve in hours or over up to 10 days.
+## Diagnosis
+Contrast CT shows a crescent of low-density pus pushing the brain away from the skull, with enhancement of the cortical margin, but it may be normal early: get contrast MRI or repeat the CT. Lumbar puncture is contraindicated because it can precipitate coning.
 ## Management
-A neurosurgical emergency: urgent drainage through burr holes or craniotomy, with high-dose antibiotics.
+A neurosurgical emergency: urgent drainage through burr holes or craniotomy, with high-dose antibiotics. Survival depends on the level of consciousness at the time of drainage, so falling consciousness with focal signs in a chronic ear demands immediate action.
 
 # Meningitis {dz} | The commonest.
 ## Clinical features
 Headache, fever, photophobia, vomiting, neck stiffness, and positive Kernig and Brudzinski signs; later, drowsiness, fits and coma.
+## Routes
+- **Blood-borne** in infants with acute otitis media: in one classic series of 100 intracranial complications, 76 were meningitis and 53 of these were under 2 years old.
+- **Through the labyrinth** (suppurative labyrinthitis): a profound new sensorineural loss on the same side points to this route; hearing at baseline means the route was outside the labyrinth.
+- **Through a CSF pathway into the ear:** temporal bone fracture, tegmen defect with or without encephalocele, unrecognised dural injury at mastoid surgery, and inner ear malformations (Mondini dysplasia, enlarged vestibular aqueduct, congenital stapes fixation with a gusher).
 ## Diagnosis
-CSF (after imaging): turbid, under raised pressure, with many polymorphs, high protein and low sugar.
+CSF (after imaging): turbid, under raised pressure, with many polymorphs, high protein and low sugar. Pressure rises early; protein rises and sugar falls as the disease advances. After the CT and lumbar puncture, get contrast MRI to look for a second complication.
 ## Management
 Intravenous antibiotics that penetrate the CSF, and steroids. Treat the ear: myringotomy for acute otitis media, mastoidectomy for chronic disease once the patient is fit.
+- **Acute otitis media or suppurative labyrinthitis:** myringotomy and antibiotics are enough.
+- **Chronic otitis media and mastoiditis:** the mastoid must be cleared, as soon as the neurological state allows.
+- Meningitis from chronic disease seems more lethal than the blood-borne meningitis of infants.
 ## Complications
 !pearl After meningitis
 Check hearing early. Labyrinthitis ossificans can close the cochlea within weeks, and a cochlear implant must go in before it does ([[t:rehab]]).
@@ -139,7 +189,15 @@ Dhingra: Four stages: invasion (initial encephalitis), localisation (the latent,
 Lee: Three stages: encephalitis, a quiet period, and rupture.
 In practice: The quiet stage is the trap: the patient seems better while the abscess is forming.
 !!
+## Epidemiology
+- Mortality has fallen; a recent systematic review puts it at about 8%.
+- In a review of over 1300 otogenic abscesses, 55% were temporal and 28% cerebellar, and 88% had a history of chronic suppurative otitis media. Abscesses are almost always on the side of the ear disease; about three-quarters arise from cholesteatoma.
+- **Proteus mirabilis** is the commonest organism cultured.
+- Two-thirds of patients with a brain abscess have more than one intracranial complication.
+## Pathology
+Bacteria travel along veins from the mastoid into the brain and cause focal *cerebritis*: at this stage intravenous antibiotics alone can cure it. Later the area becomes necrotic and a capsule forms; abscesses are often irregular and multiloculated.
 ## Clinical features
+Some patients are surprisingly well, so keep a low threshold for imaging. Headache and altered mental state are the commonest presentation; fever, nausea and vomiting occur in only about 40%. Meningism and papilloedema are the commonest signs.
 ### Raised intracranial pressure
 Morning headache, projectile vomiting, papilloedema, a slow pulse and a subnormal temperature, with drowsiness.
 ### Temporal lobe abscess
@@ -150,11 +208,13 @@ Suboccipital headache, nystagmus, ipsilateral ataxia with past-pointing, intenti
 - **Imaging:** CT or MRI shows the abscess.
 - **CSF:** moderately raised cells and protein with normal sugar; but a lumbar puncture is dangerous and is avoided while there is mass effect.
 !fig d12-6 d12-7 | First, CT of a left cerebellar abscess. Second, CT of a right otogenic cerebral (temporal lobe) abscess.
+!fig cu140-17 | MRI of an otogenic temporal lobe abscess. Panel A shows high T2 signal in the left mastoid and petrous apex; B and D show the abscess in the temporal lobe with its enhancing capsule, next to enhancing tissue in the mastoid; C shows the cavity and the surrounding oedema. The abscess lies just above the diseased tegmen.
 ## Management
 Broad-spectrum intravenous antibiotics with anaerobic cover for about six weeks after drainage, steroids or mannitol for raised pressure, and neurosurgical drainage by aspiration through a burr hole or excision. The ear is then made safe through a separate operative field.
 !differ Timing of ear surgery with an abscess
 Dhingra: Operate on the ear once the abscess is controlled.
 Lee: Timing is debated; some treat both at one sitting when the patient is stable.
+Cummings: Traditionally neurosurgical drainage or excision within 24 hours of admission, followed straight away by mastoidectomy; simultaneous mastoidectomy with aspiration of the abscess through the temporal bone is an option when the abscess lies next to the mastoid.
 In practice: Drain and control the abscess first; make the ear safe as soon as the patient is stable.
 !!
 ## Complications
@@ -163,7 +223,7 @@ In practice: Drain and control the abscess first; make the ear safe as soon as t
 
 # Lateral sinus thrombophlebitis {dz} | Picket-fence fever.
 ## Pathophysiology
-Inflammation of the sigmoid sinus wall, mural thrombus, then an infected clot.
+Inflammation of the sigmoid sinus wall, mural thrombus, then an infected clot. A perisinus abscess presses on the outer wall, which necroses through to the intima; a mural thrombus forms, becomes infected and occludes the sinus. Clot can spread to the transverse sinus, torcula, superior sagittal sinus, jugular vein, or via the petrosal sinuses to the cavernous sinus. Thrombophlebitis can also occur through an intact sinus plate. In children, acute otitis media causes most cases. Nearly every patient has another intracranial complication as well.
 ## Clinical features
 ### Fever
 The clue: high, swinging, *picket-fence* fever with rigors and well periods in between, like malaria but irregular.
@@ -173,10 +233,19 @@ The clue: high, swinging, *picket-fence* fever with rigors and well periods in b
 - **Crowe-Beck test:** compressing the healthy jugular vein engorges the retinal veins.
 - Papilloedema, more often with a right-sided thrombus as the right sinus is usually dominant.
 - Tenderness along the jugular vein.
+- **Neck pain** from inflamed sternocleidomastoid: tenderness at the mastoid tip helps tell it from meningism.
+### The modern picture
+After previous antibiotics, especially in children, the picket-fence fever is often absent. Patients may present instead with diplopia or other neurological signs, the ear having apparently settled after a recent otitis. A sudden severe headache signals intracranial hypertension, more likely when the dominant sinus is blocked (the right in about 60%) or the opposite side is hypoplastic. Falling consciousness suggests spread to the sagittal or cavernous sinus and carries a high mortality.
 ## Diagnosis
-Blood culture during a rigor, a smear to exclude malaria, and contrast CT (the *empty delta sign*) or MR venography.
+Blood culture during a rigor, a smear to exclude malaria, and contrast CT (the *empty delta sign*) or MR venography. The delta sign is a sensitive CT sign; MRI is more sensitive still and also shows the extent of clot, pus within the sinus and other complications.
+!fig cu140-18 cu140-19 | First, contrast CT: the left sigmoid sinus beside an opacified mastoid does not fill, while the right fills normally, and the coronal view shows no flow in the left internal jugular vein at the skull base. Second, MR venogram showing occlusion of the left transverse and sigmoid sinuses; only the right side drains.
 ## Management
 Intravenous antibiotics and mastoidectomy with exposure of the sinus. If it is needle-aspirated and yields pus or no blood, it is opened between packs placed above and below, and infected clot is removed; healthy clot is left alone. Anticoagulation is increasingly used: systematic reviews find it safe in otogenic thrombosis and associated with recanalisation, but there are no randomised trials. Ligation of the internal jugular vein, or thrombectomy, is rarely needed: it is kept for septic emboli or clot spreading down the neck.
+!differ Opening the sinus
+Dhingra: Aspirate the sinus; if pus or no blood returns, open it between packs and remove the infected clot.
+Cummings: Most patients need intravenous antibiotics and mastoidectomy (usually with a ventilation tube), with or without anticoagulation. Removing the clot has shown no benefit in morbidity or mortality; sinuses recanalise over months whether or not the clot is evacuated. Evacuation is considered mainly when the sinus wall is already broken down. Strongly consider anticoagulation when clot extends to the transverse or cavernous sinus or there are emboli. Thrombolysis is avoided with an infected vessel wall; jugular ligation only for clot in the neck or septic emboli. If a brain abscess coexists, its drainage comes first.
+Current practice: Mastoidectomy and antibiotics, anticoagulation decided case by case with neurology and haematology; the sinus is rarely opened.
+!!
 !update Current evidence
 **Sigmoid sinus thrombosis.** Evidence for anticoagulation comes from systematic reviews of observational series.
 !!
@@ -187,13 +256,13 @@ Intravenous antibiotics and mastoidectomy with exposure of the sinus. If it is n
 
 # Otitic hydrocephalus {dz} | Raised pressure, normal CSF.
 ## Pathophysiology
-Raised intracranial pressure with normal CSF and normal-sized ventricles, usually after lateral sinus thrombosis that blocks venous outflow.
+Raised intracranial pressure with normal CSF and normal-sized ventricles, usually after lateral sinus thrombosis that blocks venous outflow. Whether symptoms appear depends on three things: the size of the blocked sinus compared with the other side, how good the collateral venous drainage is, and whether the clot spreads to block more outflow.
 ## Clinical features
 Headache, vomiting, blurred vision, papilloedema and a sixth nerve palsy.
 ## Diagnosis
 CSF pressure over 300 mm of water, with normal contents.
 ## Management
-Treat the ear and the sinus; lower the pressure with acetazolamide, steroids and mannitol, with repeated lumbar punctures or a shunt if needed. Serial eye examinations are essential.
+Treat the ear and the sinus; lower the pressure with acetazolamide, steroids and mannitol, with repeated lumbar punctures or a shunt if needed. Serial eye examinations are essential. With medical treatment, the headache of an uncomplicated case usually settles over 3 to 7 days; involve neurology and neurosurgery early.
 ## Complications
 Blindness from optic atrophy: the danger that serial eye examinations guard against.
 
@@ -206,6 +275,8 @@ Blindness from optic atrophy: the danger that serial eye examinations guard agai
 - **Lateral sinus thrombosis:** picket-fence fever, Griesinger's sign, Tobey-Ayer and Crowe-Beck tests, delta sign.
 - **CSF in each complication.**
 - **Otitic hydrocephalus:** raised pressure, normal CSF, risk of blindness.
+- **Order of surgery:** neurosurgeon first for intradural pus, then mastoidectomy, often at the same sitting.
+- **Modern sinus thrombosis:** may present with diplopia and no fever after antibiotics; anticoagulation rather than clot removal.
 !!
 ## Common pitfalls
 !pit
