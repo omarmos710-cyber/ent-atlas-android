@@ -81,7 +81,8 @@ def detect(p, ws, cap):
     objs = [o for o in (p.images + p.curves + p.rects + p.lines)
             if o['bottom'] <= cap_top + 2 and o['top'] >= limit - 2 and (o['x1'] - o['x0']) * (o['bottom'] - o['top']) > 4
             and not ((o['x0'] < 40 or o['x1'] > W - 40) and (o['x1'] - o['x0']) < 60)]   # coloured margin tabs
-    objs += [x for x in ws if is_caption_font(x) and id(x) not in inblk and x['top'] >= limit and x['bottom'] <= cap_top - 1]
+    objs += [x for x in ws if is_caption_font(x) and id(x) not in inblk and x['top'] >= limit and x['bottom'] <= cap_top - 1
+             and x['x0'] < W - 45 and x['x1'] > 45]   # not the chapter number in the margin tab
     sel = [o for o in objs if left - 2 <= (o['x0'] + o['x1']) / 2 <= right + 2 and (o['x1'] - o['x0']) < W - 20]
     sel = sel or [o for o in objs if left - 2 <= (o['x0'] + o['x1']) / 2 <= right + 2]
     if not sel:

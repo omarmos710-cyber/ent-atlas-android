@@ -7,41 +7,87 @@
 3. **Population inversion:** when more atoms are excited than not, amplification begins.
 4. **Resonance:** two mirrors at the ends of a resonant cavity (one fully reflecting, one partly) bounce the light back and forth to amplify it. The beam leaves through the partly reflecting mirror.
 
-The result is light that is *monochromatic*, *coherent* (in phase), *collimated* (parallel) and of high intensity, and that can be focused to a tiny spot.
+The result is light that is *monochromatic*, *coherent* (in phase), *collimated* (parallel) and of high intensity, and that can be focused to a tiny spot. *Temporal coherence* means the waves stay in phase over time; *spatial coherence* means they are parallel and equal across the wave front. A lens then focuses the beam to a spot of about 0.1 to 2 mm.
+!note Milestones
+Stimulated emission was predicted in 1917; the maser (microwaves) came in 1954; the first laser, a pulsed ruby laser at 694 nm, in 1960; argon and Nd:YAG lasers in 1964; the CO2 laser in 1965; and the articulated arm that brought the CO2 laser to the operating microscope for laryngeal surgery in 1968.
+!!
 ## Laser and tissue
 A laser beam meeting tissue is *reflected*, *transmitted*, *scattered* or *absorbed*, and only the absorbed energy has any effect. Absorption depends on the **chromophore**, the target molecule that takes up a particular wavelength. *Water* absorbs infrared, which is why the CO2 and Er:YAG lasers cut so cleanly. *Haemoglobin* absorbs green and yellow light, with peaks at 418, 542 and 577 nm, the target of the KTP laser at 532 nm and the pulsed dye laser at 585 to 595 nm. *Melanin* absorbs across the spectrum, mainly in the visible and near-infrared, the target of ruby, alexandrite and Nd:YAG lasers.
 
-The absorbed energy acts as heat. At about 60°C proteins denature and coagulate reversibly, around 80°C collagen breaks down, and at 100°C water boils and the tissue *vaporises*. A laser wound therefore has three zones:
-1. A crater of vaporisation.
-2. A zone of thermal necrosis, which seals small vessels, nerves and lymphatics.
-3. A zone of thermal conductivity and repair, which is reversible.
+The absorbed energy acts as heat. Shorter wavelengths scatter more, which spreads the energy over a larger area but limits penetration; reflected or transmitted light does nothing. At about 60 to 65°C proteins denature and the surface blanches, around 80°C collagen breaks down, and at 100°C water boils and the tissue *vaporises*. A laser wound therefore has three zones:
+1. A crater of vaporisation, with a few flakes of carbon (carbonisation, smoke and gas at several hundred degrees).
+2. A zone of thermal necrosis, about 100 µm wide with the CO2 laser, which seals small vessels, nerves and lymphatics; this, with minimal handling, explains the lack of postoperative oedema.
+3. A zone of thermal conductivity and repair, about 300 to 500 µm wide, which is reversible.
+A CO2 laser incision is weaker than a scalpel wound for the first three weeks, after which both gain strength at the same rate. In the vocal fold, thermal injury can reach about 285 µm into the lamina propria beyond the crater even at recommended settings, enough to cause fibrosis and a stiff fold.
 
-Depth of penetration follows from absorption. Longer visible wavelengths penetrate further, but water-absorbed infrared light from CO2 and Er:YAG lasers penetrates only microns, giving precise cuts with little collateral damage. The Nd:YAG laser, by contrast, coagulates about 4 mm deep, which is good for haemostasis but imprecise. Beyond heat, lasers act photochemically in photodynamic therapy, photoacoustically in stone fragmentation, and by photoablation in the excimer laser.
+Depth of penetration follows from absorption. Longer visible wavelengths penetrate further, but water-absorbed infrared light from CO2 and Er:YAG lasers penetrates only microns, giving precise cuts with little collateral damage. The Nd:YAG laser, by contrast, coagulates about 4 mm deep, which is good for haemostasis but imprecise.
+!table Extinction length (depth that absorbs 90% of the beam)
+Laser | In water | Consequence
+Argon (488–514 nm) | About 80 m | Passes through clear tissues (cornea, lens, vitreous); absorbed by haemoglobin and pigment; reflected by white tissue (a drop of blood on the stapes starts absorption)
+Nd:YAG (1064 nm) | About 40 mm; in tissue 2 to 4 mm because of scatter (up to 40% backscatter) | Deep, uniform coagulation up to 4 mm; works under fluid
+CO2 (10,600 nm) | About 0.03 mm | Absorbed by all watery tissue regardless of colour; negligible scatter and reflection
+Ho:YAG (2100 nm) | About 0.4 mm | Like CO2 but through a fibre; thermal zone 130 to 220 µm
+Er:YAG (2940 nm) | Under 2 µm | Cleanest cut, but almost no coagulation, so no haemostasis
+!! Beyond heat, lasers act photochemically in photodynamic therapy, photoacoustically in stone fragmentation, and by photoablation in the excimer laser.
 !fig d71-1 d71-2 | First, the fates of a laser beam in tissue: (a) reflection, (b) transmission, (c) scatter, (d) absorption with tissue destruction. Second, the zones of tissue damage: vaporisation, thermal necrosis, and thermal conductivity and repair.
 ## Parameters the surgeon controls
-The surgeon sets the **power** in watts and the **spot size**, which is smallest at the focal point: a focused beam cuts, while a defocused beam coagulates and ablates. Exposure can be **continuous**, **pulsed**, or **superpulsed and Q-switched**, in which very short pulses are separated by intervals longer than the tissue's *thermal relaxation time*, so that heat dissipates between pulses and collateral damage falls. **Power density** (W/cm²), the power divided by the spot area, sets the rate of cutting, and **fluence** (J/cm²), the power density multiplied by time, is the total energy delivered.
+The surgeon sets the **power** in watts, the **spot size** and the **exposure time**. Power alone is the least useful: what matters is **irradiance (power density)**, the power divided by the spot area. Because area varies with the square of the diameter, doubling the spot diameter cuts irradiance to a quarter, and halving it quadruples irradiance. The spot is smallest at the focal plane, where a focused beam cuts and vaporises precisely; working out of focus enlarges the spot and lowers irradiance, so the beam coagulates and ablates. A longer focal length (for example 400 mm for microlaryngoscopy against 125 mm handheld) gives a larger minimum spot and a longer depth of focus. Most surgical CO2 lasers run in the fundamental mode, *TEM00*, whose energy has a Gaussian distribution, highest in the centre; other modes cannot be focused as small. A computer *pattern generator* on the micromanipulator delivers reproducible scanned patterns and can cut lateral thermal damage by up to about 75%. Exposure can be **continuous** (the laser always on, gated by a shutter), **pulsed** (0.05 to 0.5 s in surgical settings), or **superpulsed and Q-switched**, in which very short pulses are separated by intervals longer than the tissue's *thermal relaxation time*, so that heat dissipates between pulses and collateral damage falls. A pulse must be much shorter than the thermal diffusion time (tissue reaches equilibrium within milliseconds; heat spreads several micrometres in under 10 µs), so that a high-peak-power pulse ablates before the heat spreads: the "fill the leaking bucket in one quick dump" principle.
+!table Pulse structures
+Technique | Pulse length | Principle and example
+Flashlamp-pumped (long pulse) | About 0.5 ms to several hundred ms | A train of irregular spikes; pulsed dye laser
+Q-switching | 10 to 50 ns | A mirror is blocked while a large population inversion builds, then released; Q-switched Nd:YAG for pigmented lesions
+Cavity dumping | Shorter | Light trapped between two full mirrors, then released at once
+Mode locking | Picoseconds | Longitudinal modes brought into phase; refractive eye surgery
+!! **Power density** (W/cm²), the power divided by the spot area, sets the rate of cutting, and **fluence** (J/cm²), the power density multiplied by time, is the total energy delivered.
 ## Delivery
 Visible and near-infrared lasers, the argon, KTP, Nd:YAG, diode and holmium lasers, travel down *flexible optical fibres* and can be used through endoscopes and bronchoscopes. The CO2 laser cannot pass through ordinary fibres; it travels by an *articulated arm* with mirrors to a micromanipulator on the operating microscope, or through hollow flexible waveguides. Because CO2 and Nd:YAG beams are invisible, a red helium–neon *aiming beam* shows where they will strike.
 !fig d71-3 | The electromagnetic spectrum, with the wavelengths of the common surgical lasers.
 !table Common lasers in ENT
 Laser | Wavelength | Absorbed by | Delivery | Typical uses
 CO2 | 10,600 nm (far infrared, invisible) | Water | Articulated arm, micromanipulator, waveguide | Workhorse of laryngology: nodules, polyps, cysts, papillomas, Reinke oedema, leukoplakia, T1 glottic cancer (transoral laser microsurgery), cordotomy and arytenoidectomy, stapedotomy, skin resurfacing
-KTP | 532 nm (green) | Haemoglobin, melanin | Fibre | Vascular lesions, papillomas (office angiolytic laser), stapedotomy, sinus surgery, HHT
+KTP | 532 nm (green); a KTP crystal doubles the frequency of an Nd:YAG beam | Oxyhaemoglobin (peak 542 nm), melanin | Fibre, including through a 3 mm paediatric bronchoscope or the channel of a flexible laryngoscope | Vascular lesions, papillomas and dysplasia (pulsed, office angiolytic laser; now the best available office laser), polyps, varices, stapedotomy and revision stapes surgery, chronic ear surgery, sinus surgery, HHT
+Thulium (Tm:YAG) | 2013 nm | Water | Glass fibre | Office laryngeal surgery and transoral robotic surgery; less precise than CO2 but better haemostasis; more ablative than KTP, so more risk to the vocal fold cover
 Argon | 488 to 514 nm (blue–green) | Haemoglobin, melanin | Fibre | Vascular skin lesions, stapes surgery (historical)
 Nd:YAG | 1064 nm (near infrared, invisible) | Pigment; deep penetration | Fibre | Deep coagulation: palliation of tracheobronchial and oesophageal tumours, vascular malformations, HHT
 Diode | 800 to 980 nm | Haemoglobin, melanin | Fibre | Turbinate reduction, stapedotomy, dacryocystorhinostomy, vascular lesions
 Er:YAG | 2940 nm | Water (peak) | Fibre or arm | Fine skin resurfacing, bone (stapes)
 Ho:YAG | 2100 nm | Water | Fibre | Bone, sinus, stones
-Pulsed dye | 585 to 595 nm (yellow) | Haemoglobin | Fibre | Port-wine stains, haemangiomas, telangiectasia
+Pulsed dye | 585 to 595 nm (yellow) | Oxyhaemoglobin (peak 577 nm), little melanin uptake | Fibre; pulse about 400 µs | Port-wine stains, haemangiomas, telangiectasia (best in light skin); was the first office laryngeal laser (papilloma, ectasias, varices) until production for this use stopped
+Argon-pumped tunable dye | Tunable (630 nm for photodynamic therapy) | Photosensitiser | Fibre | Photodynamic therapy
 !!
+## Applications in more detail
+- **CO2 laser in the larynx:** the most versatile ENT laser, used freehand, on the microscope micromanipulator, through a bronchoscope coupler, and now through a hollow flexible waveguide in the channel of a transnasal endoscope (marked by a helium jet). Uses: benign lesions (polyps, leukoplakia, papillomas, cysts, granulomas), transoral laser microsurgery of cancer, cordotomy and medial or total arytenoidectomy for bilateral immobility, laryngoceles and saccular cysts, supraglottoplasty for laryngomalacia, and stenosis. Stenoses suitable for endoscopic laser treatment have intact cartilage support and are usually under 1 to 2 cm long; the laser makes radial incisions before dilatation. In papillomatosis the CO2 laser was preferred by 92% of surgeons in 1995, but many paediatric surgeons now prefer the microdebrider.
+- **Nd:YAG in the airway:** palliation of obstructing tracheobronchial and oesophageal tumours, vascular and lymphatic malformations. Use a rigid ventilating bronchoscope (ventilation, suction, palpation of the tumour–cartilage interface, the tip as a "cookie cutter" and to compress bleeding), after flexible bronchoscopy and CT; exclude extrinsic compression. Typical settings 40 to 50 W for 0.5 to 1 s, beam parallel to the airway wall; haemorrhage is the commonest dangerous complication. It can be combined with the CO2 laser (one coagulates, the other vaporises).
+- **Photodynamic therapy:** after intravenous haematoporphyrin derivative, which stays longer in tumour, red light at 630 nm releases singlet oxygen; long-term control has been reported in recurrent nasopharyngeal carcinoma.
+!table Laser of choice by lesion (summary)
+Site | Lesion | First choice and why
+Vocal fold | Polyps, Reinke's oedema | CO2 (microspot precision, microflap) or office KTP; non-laser options equal
+Vocal fold | T1 mid-fold carcinoma without anterior commissure | CO2 (precision, haemostasis)
+Larynx | Laryngocele, saccular cyst, laryngomalacia, stenosis, bilateral fold paralysis (cordotomy) | CO2
+Larynx and trachea | Papillomatosis | CO2 excision, or office KTP for its vascular effect
+Oral cavity | Leukoplakia, T1 to limited T2 tongue cancer | CO2 (covers large areas, less pain and oedema)
+Lingual tonsil | Hypertrophy, recurrent infection | CO2
+Skin | Port-wine stain, haemangioma | Pulsed dye (selective photothermolysis)
+Trachea and bronchi | Obstructing cancer | Nd:YAG (debulking, coagulation, fibre)
+Nose | Hereditary haemorrhagic telangiectasia | KTP or Nd:YAG (coagulation, fibre)
+Middle ear | Stapedotomy, adhesions | KTP, argon or CO2
+!!
+## Lasers in skin resurfacing
+Continuous-wave CO2 resurfacing scarred too often. Safe ablative resurfacing needs a fluence above the ablation threshold (about 5 J/cm² for the CO2 laser), delivered either in pulses of 1 ms or less or by a scanner that never hits one spot twice, so the skin vaporises without deep heating; recovery takes two weeks or more. *Non-ablative* lasers (Nd:YAG, intense pulsed light) heat the dermis under a cryogen-cooled epidermis over five or six sessions, with milder results. *Fractional* lasers (for example a 1550 nm erbium fibre laser) ablate microscopic columns over 15 to 25% of the surface per session, leaving bridges of normal skin that heal fast; recovery is quicker but the result less striking than full ablation. Darker skin risks pigment change.
 ## Advantages and disadvantages
 Lasers offer precision, haemostasis and a bloodless field, cause little postoperative oedema and pain, and reach targets through endoscopes. Against this are their cost, the training they demand, thermal injury, the lack of tactile feedback, and the hazards of *fire and eye injury*.
 ## Laser safety
-Safety starts with organisation: a laser safety officer, trained and certified staff, and a "*laser in use*" sign on a closed door.
+Safety starts with organisation: a laser safety officer and a laser safety committee (surgeons, anaesthetists, theatre nurses, a manager and a biomedical engineer) that sets policy, credentials each user for each laser, trains staff and reviews every complication; surgeons need a hands-on course in physics, tissue interaction and safety before privileges; a "*laser in use*" sign on a closed door, with spare wavelength-specific glasses outside. Apart from minor eye injuries, almost all serious laser accidents are fires of drapes and tubes. With a strict protocol complications are rare: 0.2% in over 4400 and 0.1% in over 7200 upper airway CO2 laser procedures in two large series, whereas an early survey recorded 28 tube fires among 81 complications.
 
-Everyone in the room, including the patient, wears *wavelength-specific goggles*: clear glass or plastic for CO2, orange or amber for argon and KTP, and green-blue for Nd:YAG. The reason is anatomical. Visible and near-infrared lasers (400 to 1400 nm) pass through the transparent media and burn the *retina*, whereas CO2 and other far-infrared lasers are absorbed by water at the front of the eye and burn the *cornea*. The patient's eyes are covered with wet pads and exposed skin with wet towels. The smoke plume can carry viable viral particles, such as HPV from papillomas, and is mutagenic, so a separate smoke evacuator is used.
+Everyone in the room, including the patient, wears *wavelength-specific goggles*: clear glass or plastic for CO2, orange or amber for argon and KTP, and green-blue for Nd:YAG. The reason is anatomical. Visible and near-infrared lasers (400 to 1400 nm) pass through the transparent media and burn the *retina*, whereas CO2 and other far-infrared lasers are absorbed by water at the front of the eye and burn the *cornea*. Chronic exposure risks corneal and lens opacities as well. The surgeon looking down the operating microscope is protected from the CO2 beam by its optics; for the KTP laser a shuttering filter is fitted to the microscope; for the Nd:YAG laser, filters on the bronchoscope protect the surgeon, but everyone else wears glasses with side shields, because a broken or disconnected fibre can send the beam anywhere. The patient's eyes are taped shut and covered with a double layer of saline-soaked pads (metal shields for facial skin lasers); the face and exposed skin are covered with a double layer of saline-soaked towels (with a dry layer next to the skin against cooling), kept wet throughout, leaving only the laryngoscope opening exposed; the teeth are protected with wet gauze or a metal tray. Two separate suction lines are used, one for smoke and one for blood, with filters against carbon debris; suction is continuous with a closed anaesthetic circuit, intermittent with jet ventilation so that oxygen is not drawn in. The plume may be mutagenic and contains papillomavirus particles, although no clinical transmission has been documented.
+!fig cu58-12 | Preparing for CO2 laser microlaryngoscopy with jet ventilation. First, the eyes taped shut and covered with saline-soaked pads. Second, saline-soaked towels covering all the skin around the laryngoscope.
 
-The **airway fire** needs the three elements of the *fire triangle*: heat from the laser, fuel from the tube, drapes and cottonoids, and an oxidiser, oxygen or nitrous oxide. It is prevented by removing each element (the anaesthetic side is in [[t:anaes]]). Use laser-safe tubes, metal or specially wrapped, or jet ventilation without a tube; fill the cuff with *saline coloured with methylene blue* so that a puncture shows at once; protect the cuff and tissues with wet cottonoids; keep inspired oxygen as low as possible, ideally under 30%; use *no nitrous oxide*; use the lowest effective power; and direct the beam only at the target.
+The **airway fire** needs the three elements of the *fire triangle*: heat from the laser, fuel from the tube, drapes and cottonoids, and an oxidiser, oxygen or nitrous oxide. It is prevented by removing each element (the anaesthetic side is in [[t:anaes]]). Use wavelength-specific laser-safe tubes, metal or specially wrapped, or jet ventilation without a tube (held during each laser burst); **never a polyvinyl chloride tube**, wrapped or not, which is the most easily penetrated, burns with toxic products and causes the worst injury; fill the cuff with *saline coloured with methylene blue* so that a puncture shows at once; protect the cuff and tissues with wet cottonoids in the subglottis, with a microlaryngeal platform above them as a backstop, and replace the tube if the cuff bursts; keep inspired oxygen as low as possible, diluted with air, helium or nitrogen; use *no nitrous oxide*; use the lowest effective power; and direct the beam only at the target. Even without a tube, 100% oxygen in a ventilating bronchoscope can flash-ignite. Keep a 60 ml bulb syringe and saline ready.
+!differ Inspired oxygen during laser airway surgery
+Cummings: Keep FiO2 under 40%, and at or below 35% with laser-safe tubes, as low as the patient tolerates.
+ASA advisory: The lowest oxygen that maintains saturation, ideally under 30% (see the evidence box).
+Current practice: Aim under 30% when possible; the principle is the lowest concentration compatible with safe saturation, and no nitrous oxide.
+!!
 !flag Airway fire drill
 1. Stop the laser.
 2. Remove the tube.
@@ -50,7 +96,7 @@ The **airway fire** needs the three elements of the *fire triangle*: heat from t
 5. Ventilate by mask with air.
 6. Reintubate.
 7. Do bronchoscopy to assess the injury and remove debris.
-8. Give steroids, antibiotics and close follow-up for stenosis.
+8. Give intravenous steroids; keep the patient intubated with daily bronchoscopy until the airway is stable; antibiotics and close follow-up for stenosis.
 !!
 !ops 11 34 | Transoral CO2 laser microsurgery of the larynx and the tongue base.
 ## Photodynamic therapy
@@ -108,6 +154,9 @@ Narrow band imaging filters the endoscope's light into two bands, *415 nm (blue)
 - **What LASER stands for,** the properties of laser light, and its components.
 - **Chromophores;** CO2 versus KTP versus Nd:YAG: wavelength, absorption, delivery, uses.
 - **The three zones of a laser wound;** power density and fluence.
+- **Irradiance and spot size** (the square law), TEM00, focused versus defocused beam, pulse modes and thermal relaxation.
+- **Extinction length** of CO2, Nd:YAG and argon, and its consequences.
+- **Laser of choice** for papilloma, vascular lesions, tracheobronchial tumour and stenosis.
 - **Laser safety:** eye protection by wavelength, laser-safe tubes and the blue-dyed saline cuff, low oxygen and no nitrous oxide, the airway fire drill.
 - **Coblation versus diathermy;** radiofrequency for sleep surgery.
 - **Mechanisms of cryotherapy;** freeze fast, thaw slowly.
@@ -117,6 +166,8 @@ Narrow band imaging filters the endoscope's light into two bands, *415 nm (blue)
 !pit
 - Using nitrous oxide or high oxygen during laser airway surgery.
 - Giving the theatre team the wrong goggles for the wavelength.
+- Using a polyvinyl chloride tube, even wrapped, for laser airway surgery.
+- Turning up the power instead of reducing the spot size; letting the wet drapes dry out.
 - Treating an undiagnosed lesion with cryotherapy or laser vaporisation without taking a biopsy first.
 - Forgetting ear barotrauma in patients starting hyperbaric oxygen.
 !!
