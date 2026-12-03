@@ -16,14 +16,27 @@ Assistive listening devices (loop systems, FM and remote microphones), alerting 
 Bilateral fitting gives the *head shadow* effect, *binaural summation* (sound seems about 3 dB louder) and *squelch* (better hearing in noise), and restores sound localisation.
 
 # Hearing aids | Amplification.
+## Who is a candidate
+Hearing aids remain the commonest treatment by far: over 5 million were dispensed in the USA in 2024, against thousands of implants. Candidacy depends less on the audiogram than on the **communication difficulty and the patient's motivation**: anyone with a non-treatable loss that causes a communication problem, and who wants help, is a candidate, even with a mild loss. A patient pushed by family rarely succeeds.
+- **Who uses them:** most users are older (in one series 90% over 60, 43% over 80), and 88% of fitted ears are sensorineural, 11% mixed, under 1% purely conductive. Uptake is low in mild loss and rises with severity.
+- **Hard audiograms:** a steep high-frequency loss with **dead regions** (frequency-lowering or transposition helps) and the rare rising (low-frequency) loss, where background noise is the problem.
+- **Speech understanding poorer than expected** (hydrops, retrocochlear lesions, auditory neuropathy, central ageing) limits benefit; remote microphones and assistive devices help more.
+- **Other limits:** uncontrolled discharge, small or malformed canals, poor dexterity, poor vision and cognitive decline (consider rechargeable, larger aids or a personal amplifier with a microphone).
+- **Cost:** a device lasts about 3 to 5 years. Population studies find that perceived need and type of loss, not income, best predict use, once above the poverty line.
+## Over-the-counter aids
+Since 2022 the USA has allowed over-the-counter hearing aids for adults with self-perceived **mild to moderate** loss. Not for children, severe losses or ear disease; in trials 25 to 42% of volunteers turned out not to be suitable, so self-selection is unreliable. Personal sound amplification products ("hearables") are not hearing aids.
 ## Components
 A microphone, amplifier and receiver (speaker), powered by a battery, with digital processing that shapes gain by frequency and compresses loud sounds.
+- **Inputs other than the microphone:** the **telecoil** picks up induction loops (theatres, places of worship, classrooms) and phones without feedback; **FM or digital radio** receivers bring a teacher's or partner's remote microphone straight to the aid; **Bluetooth** streams phones and televisions (Low Energy Audio and Auracast broadcast are coming).
+- **Gain and compression:** linear amplification adds the same gain to every input and suits conductive and mild losses. A sensorineural ear has a narrow dynamic range (a 50 dB loss with discomfort at 100 dB leaves only 50 dB), so **wide dynamic range compression** amplifies quiet sounds most and loud sounds least, **compression limiting** caps the output, and **expansion** keeps very soft background noise down; each can be set separately in several frequency bands.
+- **Features:** adaptive **directional microphones** (the best tool for speech in noise; larger aids space microphones better), noise reduction, feedback suppression (cutting gain, phase cancellation or slight frequency shifting), multiple programmes and automatic, increasingly AI-driven, scene switching.
 ## Styles
 !fig d20-1 | Types of hearing aid: (A) body-worn, (B) behind-the-ear, (C) spectacle and (D) in-the-ear.
 - **Body-worn:** high power; now rare.
 - **Behind-the-ear:** the most versatile, from mild to profound loss, and the choice for children because the mould can be changed as the ear grows.
 - **Receiver-in-canal and open fit:** for high-frequency loss with good low tones; avoid the occlusion effect.
 - **In-the-ear, in-the-canal, completely-in-canal:** cosmetic, for mild to moderate loss in adults with good dexterity.
+Choosing a style is mostly preference and dexterity. **BTE** keeps the microphone far from the receiver (least feedback), keeps electronics away from sweat and wax (fewer repairs) and accepts remote microphones; by 2022 behind-the-ear styles, mostly receiver-in-canal, made up most aids sold, against 19% in 1997. **Deep canal aids** keep the natural pinna and concha resonance above 2 kHz and reduce wind noise, and suit phones and stethoscopes, but are limited to milder losses by feedback.
 ## Who does well
 Speech discrimination of at least about 50%, and a wide *dynamic range* between the threshold and the level of discomfort.
 ## Problems
@@ -33,6 +46,20 @@ Abnormal growth of loudness in a cochlear loss narrows the dynamic range: soft s
 A blocked canal makes the patient's own voice boom. Venting reduces it, but venting also loses low-frequency gain.
 ### Feedback
 Whistling from sound leaking back to the microphone; better moulds and feedback cancellation help.
+### Insertion loss
+A blocked canal can itself reduce hearing in someone with normal low frequencies; a vent or open fit avoids it, at the cost of more feedback. Occlusion also hinders canal aeration and invites otitis externa.
+## Fitting and verification
+- **Prescription:** gain is set from the audiogram by a prescriptive formula, most often **NAL-NL2** or **DSL** (DSL v5 for children); new users usually start below target.
+- **Ear impressions:** check the canal and drum first (no otitis externa, perforation or impacted wax), place a foam or cotton block deep in the canal, use viscous silicone material, and inspect afterwards. Impression material in the middle ear or a mastoid cavity has caused serious complications.
+- **Quality control** in a 2 cc coupler to the ANSI standard (gain, maximum output, frequency response, noise, distortion, battery drain).
+- **Real-ear verification:** a probe microphone near the drum measures the actual output; **speech mapping** with soft, average and loud speech (or the partner's voice) checks that soft speech is audible, average speech comfortable and loud sound tolerable.
+- **Counselling and follow-up:** realistic expectations, care, batteries and connectivity, then a review with outcome questionnaires (Hearing Handicap Inventory for the Elderly, Abbreviated Profile of Hearing Aid Benefit, Client-Oriented Scale of Improvement, Glasgow Hearing Aid Benefit Profile, International Outcome Inventory), which show benefit but not differences between devices.
+## One ear or two
+Fit both ears in symmetrical loss: binaural hearing improves localisation, hearing in noise and sound quality, and leaving one ear unaided may harm its later speech understanding. If only one aid is possible, fit the **better** ear; occasionally a very poor ear interferes with understanding (binaural interference). For an unaidable ear, a **CROS** sends sound to the good ear, a **BiCROS** also amplifies it, and a **transcranial CROS** uses a powerful aid on the dead ear to drive the cochlea of the good ear by bone conduction. In noisy rooms such as classrooms a CROS can simply deliver more noise, so check that the patient is not worse with it.
+## Children and older adults
+- **Children:** smaller canals give higher sound levels and different resonances, which change with growth; less is known about the loss; and consistent, undistorted input is essential for language. Fit both ears, use behind-the-ear aids with soft moulds (remade as the ear grows) and disabled volume controls, and provide remote microphones for school. Take impressions under any sedation given for ABR or grommets. Verify with the **real-ear-to-coupler difference** and with functional gain and aided speech tests.
+- **Older adults:** central ageing reduces speech understanding in quiet and in noise; directional microphones, noise reduction and remote microphones matter most, along with rechargeable batteries, larger controls and support for poor vision or memory.
+- **Tinnitus:** amplification often helps; combination aids add a masker.
 
 # Bone-conduction devices | Around the canal and middle ear.
 ## How they work
