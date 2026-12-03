@@ -23,6 +23,33 @@ The area ratio of the drum to the footplate (about 17 to 1) and the lever action
 ## Where frequencies are heard
 The base of the cochlea hears high frequencies, the apex low frequencies. The canal resonates at about 3000 Hz.
 !anat s78_13 s85_23 | The organ of Corti, and the central auditory pathway that the ABR waves trace.
+!differ Middle ear gain
+This article: area ratio about 17 to 1 and lever about 1.3 to 1, a gain of about 25 dB.
+Cummings: drum 69 mm² against footplate 3.4 mm², about 20 to 1 (26 dB), lever 1.31 to 1 (2.3 dB), so 28 dB in theory; the measured pressure gain is only about **20 dB**, because the drum does not move as a rigid piston, especially at high frequencies.
+Current practice: quote the theoretical 25 to 28 dB and the real-world 20 dB; without the ossicles (sound reaching the windows directly) the loss is about 60 dB, the most a disrupted chain can cause.
+!!
+## The ear in depth: from canal to cortex (Cummings)
+### External and middle ear
+- **Resonances:** concha about 5300 Hz, canal about 3000 Hz; together they boost the 2 to 5 kHz region that carries consonants.
+- **Localisation:** low frequencies by **interaural time difference**, high frequencies by **interaural level difference** (helped by the head shadow); the pinna adds elevation and front-back cues.
+- **Two windows:** inward stapes motion pushes the round window out. A pathological **third window** (superior canal dehiscence, enlarged vestibular aqueduct) shunts air-conducted sound away from the cochlea and lowers its input impedance, so air conduction worsens and bone conduction becomes supranormal: an air-bone gap with a normal middle ear and normal reflexes ([[t:scd]]).
+### The cochlea
+- **Size:** 2.25 to 2.75 turns; duct length 28 to 40 mm (average about 33 to 34 mm), which matters for implant array choice.
+- **Basilar membrane:** narrow and stiff at the base, wide and floppy at the apex, while the spiral lamina does the opposite; so each place resonates at one frequency (the travelling wave peaks high at the base, low at the apex).
+- **Fluids:** endolymph is high in potassium and low in sodium, made by the **stria vascularis**, and sits at about **+80 to +100 mV** (the endocochlear potential); perilymph is like extracellular fluid and communicates with CSF through the cochlear aqueduct, the probable route of meningitis into the cochlea and so of post-meningitic ossification.
+- **Transduction:** deflection towards the tallest stereocilia stretches the **tip links** and opens cation channels; potassium flows in down the steep gradient, the cell depolarises, calcium enters and glutamate is released. Potassium is recycled back to the stria through supporting cells linked by **connexin** gap junctions, which is why GJB2 mutations cause deafness.
+- **Inner hair cells** (one row, flask-shaped) are the true sensory cells; **outer hair cells** (three rows, cylindrical) change length with voltage through **prestin** (shortening on depolarisation), adding energy to basilar membrane motion: the **cochlear amplifier**, which gives sensitivity and sharp tuning and produces otoacoustic emissions. Lose them and you lose about 40 to 60 dB and frequency selectivity.
+- **The nerve:** about 30,000 spiral ganglion cells. **Type I** (about 90 to 95%, myelinated) each synapse with one inner hair cell, and each inner hair cell receives many; **type II** (5 to 10%, unmyelinated) each branch to many outer hair cells. Type I fibres differ in spontaneous rate: high-rate fibres have low thresholds and narrow range (quiet sounds), low-rate fibres high thresholds and wide range (loud sounds, speech in noise); loss of the low-rate synapses after noise is the proposed basis of hidden hearing loss.
+### The central pathway
+- **Cochlear nucleus:** the only entry point; ventral (bushy cells, timing; tonotopic) and dorsal divisions in the floor of the lateral recess of the fourth ventricle, the target of the brainstem implant. Somatosensory input to the dorsal nucleus may explain tinnitus that changes with jaw or neck movement.
+- **Superior olivary complex:** the first binaural station; the medial superior olive compares arrival times, the lateral superior olive compares levels.
+- **Lateral lemniscus to inferior colliculus:** almost every ascending and descending pathway relays in the inferior colliculus; then the **medial geniculate body** and the **primary auditory cortex** on Heschl's gyrus, deep in the sylvian fissure, with the association cortex (Wernicke's area) lateral to it. Tonotopy is kept at every level.
+- **ABR correlates:** waves I and II from the nerve, III from the cochlear nucleus, IV and V from the superior olive and lateral lemniscus to the inferior colliculus (see the ABR section).
+- **Binaural benefits:** head shadow (the dominant effect for speech in noise), squelch (brainstem processing improving signal to noise) and summation (about 3 dB louder with two ears), the basis for bilateral aids and implants.
+### Efferents
+- **Olivocochlear bundle** (about 1600 fibres) from the superior olivary complex travels with the inferior vestibular nerve and crosses to the cochlea through Oort's anastomosis. **Medial** fibres (mostly crossed, myelinated) end on outer hair cells and damp the amplifier, improving detection of transient sounds in noise and perhaps protecting against noise damage; **lateral** fibres (mostly uncrossed, unmyelinated) end on type I afferents beneath inner hair cells.
+- **Middle ear muscle reflex:** the stapedius contracts to loud sound (and before one's own voice), attenuating low frequencies, which may reduce masking of speech by low-frequency noise.
+- In the internal auditory canal the cochlear nerve is **anterior and inferior**, below the facial nerve; nerves rotate about 90 degrees between fundus and porus, so the cochlear nerve lies below the vestibular trunk at the porus. Efferents run with the inferior vestibular nerve, so vestibular neurectomy cuts them.
 
 # Bedside tests | Voice and tuning forks.
 ## Voice tests
