@@ -24,11 +24,11 @@ The area ratio of the drum to the footplate (about 17 to 1) and the lever action
 The base of the cochlea hears high frequencies, the apex low frequencies. The canal resonates at about 3000 Hz.
 !anat s78_13 s85_23 | The organ of Corti, and the central auditory pathway that the ABR waves trace.
 !differ Middle ear gain
-This article: area ratio about 17 to 1 and lever about 1.3 to 1, a gain of about 25 dB.
+Dhingra and older texts: area ratio about 17 to 1 and lever about 1.3 to 1, a gain of about 25 dB.
 Cummings: drum 69 mm² against footplate 3.4 mm², about 20 to 1 (26 dB), lever 1.31 to 1 (2.3 dB), so 28 dB in theory; the measured pressure gain is only about **20 dB**, because the drum does not move as a rigid piston, especially at high frequencies.
 Current practice: quote the theoretical 25 to 28 dB and the real-world 20 dB; without the ossicles (sound reaching the windows directly) the loss is about 60 dB, the most a disrupted chain can cause.
 !!
-## The ear in depth: from canal to cortex (Cummings)
+## The ear from canal to cortex
 ### External and middle ear
 - **Resonances:** concha about 5300 Hz, canal about 3000 Hz; together they boost the 2 to 5 kHz region that carries consonants.
 - **Localisation:** low frequencies by **interaural time difference**, high frequencies by **interaural level difference** (helped by the head shadow); the pinna adds elevation and front-back cues.
@@ -77,7 +77,7 @@ A negative Rinne at 256 Hz only suggests a gap of about 20 to 30 dB; at 256 and 
 !differ Gap that turns each fork negative
 Dhingra: 15 dB at 256, 30 dB at 512 and 45 dB at 1024 Hz.
 Lee: 15, 25 and 35 dB.
-In practice: The figures differ, but the order does not: the more forks that turn negative, the bigger the gap, and a negative Rinne at 1024 Hz means a large one.
+Current practice: The figures differ, but the order does not: the more forks that turn negative, the bigger the gap, and a negative Rinne at 1024 Hz means a large one.
 !!
 !pearl False-negative Rinne
 In a severe one-sided sensorineural loss, the fork on the mastoid is heard by the other cochlea, so bone seems louder. Mask the good ear with a Barany noise box, and use the Weber.
@@ -107,7 +107,7 @@ Sound presented to one ear can cross the skull and be heard by the other, so the
 
 The usual method is the **plateau (Hood) technique**: noise in the non-test ear is raised in 10 dB steps while the threshold in the test ear is re-measured; while the threshold keeps rising with the noise, the other ear was answering, and once it stays the same across several steps (the plateau), the true threshold has been found. Without masking, a dead ear produces a **shadow curve**, a threshold that mirrors the good ear about 40 to 60 dB lower for air and almost level with it for bone. The **masking dilemma** arises in large bilateral conductive losses, as in bilateral atresia, when the noise needed to mask one ear crosses over and masks the test ear too; insert earphones and ABR by bone conduction help.
 !draw aud-dead | A right dead ear. Unmasked, the right ear seems to have a 65 to 80 dB loss with near-normal bone conduction: a shadow of the left ear. With the left ear masked, there is no response by bone conduction at the limits of the machine.
-!table When to mask (Cummings)
+!table When to mask
 Test | Mask the non-test ear when
 Bone conduction | The ears are asymmetric at all (interaural attenuation is essentially 0 dB)
 Air conduction, headphones | Test ear air threshold exceeds the other ear's air or bone threshold by 35 to 50 dB
@@ -225,7 +225,7 @@ Five to seven waves recorded from the scalp within 10 ms of a click: I and II fr
 !fig d4-10 | Brainstem auditory evoked potentials.
 ## Recording an ABR
 A pure-tone audiogram comes first, so the stimulus is loud enough. Average 1000 to 3000 sweeps of clicks (or brief tone pips) and replicate each trace. The active electrode is high on the forehead or vertex, references on each earlobe, ground mid-forehead; the same-side channel shows wave I best, the opposite channel separates waves IV and V. Filters about 100 Hz to 1500 to 3000 Hz; a higher high-pass setting shrinks wave V. Sedation and anaesthesia barely affect it.
-- **Generators (Cummings):** waves I and II are the distal and proximal cochlear nerve (the change from Schwann cell to glial covering near the porus explains two waves); III the cochlear nucleus; IV the superior olivary complex; **V mainly the lateral lemniscus** rather than the inferior colliculus.
+- **Generators:** waves I and II are the distal and proximal cochlear nerve (the change from Schwann cell to glial covering near the porus explains two waves); III the cochlear nucleus; IV the superior olivary complex; **V mainly the lateral lemniscus** rather than the inferior colliculus.
 !table Reading the ABR for a retrocochlear lesion (a hierarchy)
 Step | Question | Meaning
 1 | Is there any replicated response at an adequate level? | No response to 85 dB nHL clicks in a severe loss is not proof of a tumour
@@ -239,7 +239,7 @@ Look at three things. **Wave latencies:** wave V normally appears at about 5.5 t
 !differ Abnormal interaural wave V difference
 Dhingra: Over 0.2 ms.
 Lee: 0.4 to 0.5 ms.
-In practice: Treat a clearly prolonged difference as suspicious and get an MRI, which has replaced ABR for finding tumours ([[t:vs]]).
+Current practice: Treat a clearly prolonged difference as suspicious and get an MRI, which has replaced ABR for finding tumours ([[t:vs]]).
 !!
 ## Auditory steady-state response
 Frequency-specific thresholds into the profound range, beyond the reach of ABR (about 80 dB).
