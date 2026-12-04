@@ -1,3 +1,4 @@
+@src Myers, Operative Otolaryngology; Cummings Otolaryngology, 8th ed.
 @stand Skin cancer is the commonest cancer, and most of it is on the head and neck, where every millimetre of tissue matters for function and appearance. Most basal and squamous cell carcinomas are small and can be excised under local anaesthetic with a margin chosen by the tumour's risk and closed directly or with a local flap. High-risk tumours, recurrences and those in the central face, eyelids, nose, ears and lips are best treated with margin control: Mohs micrographic surgery, or excision with frozen sections, before any flap is moved. Squamous carcinoma and melanoma also bring the parotid and neck nodes into play.
 
 # Operating note | The case on one page.
@@ -22,6 +23,8 @@ Tray | Skin set, marking pen, fine instruments, bipolar, sutures; flap and graft
 !!
 ## Before you start
 Biopsy anything uncertain. Examine with good light and dermoscopy for the true edge. Palpate the parotid and neck. Ask about previous treatment (recurrence means the margins were not clear), immunosuppression (transplant recipients get aggressive squamous carcinomas) and syndromes (basal cell naevus syndrome, xeroderma pigmentosum). Image the parotid and neck for high-risk squamous carcinoma or perineural symptoms.
+
+**Biopsy technique.** A suspected melanoma is excised whole with a narrow 1 to 3 mm margin (or a punch or incisional biopsy through the thickest, darkest part if it is large), never shaved, frozen or aspirated, because the Breslow depth decides everything; a wide margin at biopsy would spoil lymphatic mapping. Non-melanoma lesions can be sampled by shave, punch or incision deep enough to show invasion. Examine the whole skin: up to 8% of melanoma patients have more than one primary. Thin melanomas need no imaging; stage IV needs PET-CT, brain MRI and LDH.
 !mf 1 | A nodular basal cell carcinoma at the inner canthus.
 !mf 2 | Squamous cell carcinoma of the auricle.
 !mf 3 | Locally recurrent melanoma on the temple.
@@ -54,8 +57,20 @@ Undermine in the right plane (above the SMAS on the face, subgaleal on the scalp
 !senior Senior's pearl
 Watch the free margins. A closure that pulls the lower eyelid, the lip or the alar rim will distort them as it contracts; choose the vector of closure so that tension runs parallel to the free edge.
 !!
+## Melanoma: the primary
+Excise full-thickness skin and fat with the margin set by Breslow depth (in situ 0.5 to 1 cm; up to 1 mm, 1 cm; 1 to 2 mm, 1 to 2 cm; over 2 mm, 2 cm); fascia, perichondrium and periosteum are taken only if invaded or breached by the biopsy. Lentigo maligna and melanoma in situ spread far beyond what is seen, so use a staged excision examining the whole peripheral margin ("square" or "spaghetti" technique) or Mohs with a 9 mm margin and immunostains. Desmoplastic melanoma is amelanotic, neurotropic and recurs locally in up to half: take generous margins, follow nerves, and consider adjuvant radiotherapy. Reconstruct only when margins are clear; the method of closure does not affect survival.
+## Melanoma: the sentinel node
+Offered for melanoma over 0.8 mm (T1b and above) and for thinner tumours with adverse features (ulceration, lymphovascular invasion, deep margin involved, mitoses of 2/mm² or more, age under 42).
+1. **Lymphoscintigraphy:** technetium-99m colloid injected intradermally in four quadrants 2 to 4 hours before; SPECT-CT shows the node in three dimensions (parotid, postauricular, suboccipital, contralateral for midline primaries).
+2. **Excise the primary first,** after injecting about 1 mL of blue dye, so the primary's radioactivity does not "shine through" onto nearby nodes.
+3. **Find the nodes** with the gamma probe and the blue lymphatics through 1 to 3 cm incisions (preauricular, with facial nerve monitoring, for the parotid); remove every node with at least 10% of the counts of the hottest, and check the bed is quiet.
+4. **Send each node separately** for permanent serial sections with S-100 and Melan-A: frozen section misses 5% to 10%, and H&E alone misses about a fifth.
+!fig cu81-3 cu81-4 cu81-5 | First, the primary excised before the sentinel biopsy to avoid shine-through. Second, the gamma probe and blue dye locating the sentinel node. Third, an intraparotid sentinel node removed under facial nerve monitoring.
+!see What you should see
+- A blue, hot node, removed with the bed reading under 10% of the hottest count, and the facial nerve branches intact.
+!!
 ## Regional disease
-For squamous carcinoma with parotid or neck nodes, add parotidectomy and neck dissection, with adjuvant radiotherapy for high-risk features. For melanoma, sentinel node biopsy guides nodal treatment, and systemic therapy is discussed in the multidisciplinary team.
+For squamous carcinoma with parotid or neck nodes, add parotidectomy and neck dissection, with adjuvant radiotherapy for high-risk features. For melanoma, sentinel node biopsy guides nodal treatment, and systemic therapy is discussed in the multidisciplinary team. Clinically involved melanoma nodes need a therapeutic dissection including the intervening lymphatics: a parotidectomy with the neck dissection for primaries in front of a coronal plane through the ear canals (some prefer a total parotidectomy: parotid recurrence 13% after superficial against 0% after total), a posterolateral dissection with the postauricular and suboccipital nodes for the posterior scalp, and no parotidectomy for chin or neck primaries. Keep the accessory nerve, jugular vein and sternomastoid unless involved. Adjuvant radiotherapy is considered for parotid metastasis, two or more nodes, a node over 3 cm or extranodal extension.
 !see What you should see
 - Staging of the parotid and neck completed and planned with the team.
 !!
@@ -67,6 +82,12 @@ Act | re-excise, ideally with margin control ; or radiotherapy if surgery is uns
 !!
 !path Expanding haematoma under a flap
 Act | open the wound, evacuate, find the vessel ; a flap under a haematoma will die
+!!
+!path Positive melanoma sentinel node
+Act | stage (PET-CT, brain MRI), BRAF testing, multidisciplinary team ; Then | ultrasound surveillance of the basin, or completion dissection when regional control in the neck is a priority ; adjuvant anti-PD-1 or BRAF–MEK therapy
+!!
+!path Sentinel node lies deep to the facial nerve
+Act | stop blind dissection ; Then | convert to a formal superficial parotidectomy with nerve identification
 !!
 !path Dark flap at a week
 Act | wait ; much dusky tissue survives ; debride only when necrosis has declared itself
@@ -87,6 +108,8 @@ In a randomised trial of high-risk facial basal cell carcinomas with 10-year fol
 Myers: margins by tumour type and risk (about 4 mm for low-risk basal cell carcinoma, 4, 6 and 9 mm for low, moderate and high-risk squamous carcinoma), Mohs surgery for high-risk and recurrent tumours and for head and neck melanoma, and reconstruction after clearance.
 K. J. Lee: risk factors, staging (including the AJCC 8 cutaneous squamous carcinoma staging), sentinel node biopsy and the parotid as the first echelon.
 The literature: Mohs surgery halves recurrence in high-risk facial basal cell carcinoma over 10 years.
+Cummings: Mohs or staged excision for lentigo maligna (Mohs with a 9 mm margin clears 99%), standard margins by Breslow depth for invasive melanoma, sentinel node biopsy from 0.8 mm, and completion dissection still considered after a positive head and neck sentinel node because the trials against it largely excluded the neck.
+Current practice: margin control (Mohs or staged excision) for high-risk non-melanoma tumours and lentigo maligna; wide excision by Breslow depth for invasive melanoma; surveillance rather than routine completion dissection after a positive sentinel node, decided by the team.
 !!
 ## Viva essentials
 !exam What the examiner is looking for
@@ -95,6 +118,7 @@ The literature: Mohs surgery halves recurrence in high-risk facial basal cell ca
 - **Mohs surgery**: what it is and when to use it.
 - **Reconstructive ladder** and the free margins.
 - **Regional disease**: parotid, neck, sentinel node.
+- **Sentinel node technique:** primary first to avoid shine-through, the 10% rule, permanent sections with immunostains.
 !!
 ## Common pitfalls
 !pit
@@ -102,4 +126,6 @@ The literature: Mohs surgery halves recurrence in high-risk facial basal cell ca
 - Ignoring perineural symptoms or parotid nodes.
 - Closures that distort the eyelid or lip.
 - Debriding a dusky flap too early.
+- Shave or frozen-section biopsy of a pigmented lesion, losing the Breslow depth.
+- Taking wide margins at biopsy, spoiling sentinel node mapping.
 !!
