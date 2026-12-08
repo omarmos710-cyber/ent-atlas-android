@@ -5,8 +5,8 @@ A case file is written from one Clinical article (content/clinic/<topic>.txt), r
   facts : the article split into numbered teaching points {"id": "short statement"}; every one must be tested
   cases : [{id, title, kind (Clinic / On call / Paediatric / ...), level (Medium / Hard), stem,
             steps: [{info?, img?, q, o[5], a, ex, no[5] (null at a), f[fact ids], sec}], take}]
-  img   : {k: key of an imaging-library picture (www/im/<k>.webp), mod, cap (the book's caption, shown as the
-           report after answering), src}
+  img   : {k: key of an imaging-library picture (www/im/<k>.webp), or "fig:<key>" for a figure of the article itself
+           (www/clinic/fig/<key>.webp), mod, cap (the book's caption, shown after answering), src}
 The build refuses a file that breaks the format, leaves a teaching point untested or names a missing picture or an
 article section that does not exist. tools/check_cases.py runs the same checks and also compares the numbers in the
 explanations with the article.
@@ -24,7 +24,7 @@ OUT = os.path.join(WWW, 'hub', 'cases')
 def sections(topic):
     """Top-level section titles of the article ('# Title | strap')."""
     t = open(os.path.join(CLIN, topic + '.txt'), encoding='utf-8').read()
-    return [m.group(1).strip() for m in re.finditer(r'^# ([^|\n]+)', t, re.M)]
+    return [re.sub(r'\s*\{\w+\}', '', m.group(1)).strip() for m in re.finditer(r'^# ([^|\n]+)', t, re.M)]
 
 
 def images():
@@ -68,7 +68,9 @@ def validate(topic, d, IMG):
                 cov.setdefault(f, []).append('%d.%d' % (d['cases'].index(c) + 1, i + 1))
             im = s.get('img')
             if im:
-                if im.get('k') not in IMG: errs.append('%s: picture %s is not in the imaging library' % (w, im.get('k')))
+                if str(im.get('k', '')).startswith('fig:'):
+                    if not os.path.exists(os.path.join(WWW, 'clinic', 'fig', im['k'][4:] + '.webp')): errs.append('%s: article figure %s missing' % (w, im['k']))
+                elif im.get('k') not in IMG: errs.append('%s: picture %s is not in the imaging library' % (w, im.get('k')))
                 elif not os.path.exists(os.path.join(WWW, 'im', im['k'] + '.webp')): errs.append('%s: picture file im/%s.webp missing' % (w, im['k']))
                 for k in ('mod', 'cap', 'src'):
                     if not im.get(k): errs.append('%s: picture needs %s' % (w, k))
