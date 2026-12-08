@@ -67,6 +67,24 @@ const server = http.createServer((req, res) => {
   for (const v of [...views, "imaging", "theatre", "more", "study"]) await open(v, v => go(v), v);
   for (const r of regions) await open("region:" + r, r => go("region:" + r), r);
   for (const t of ["cl:t-tonsil", "cl:t-lxanat", "cl:t-im_tb"]) await open(t, t => go(t), t);
+  // the clinical case bank: a topic's case list, its coverage map, and a case played through every decision
+  const caseTopic = await page.evaluate(() => Object.keys(window.CASEIDX || {})[0] || "");
+  let caseScreens = 0;
+  if (caseTopic) {
+    for (const t of ["hub:case", "hub:kt-" + caseTopic, "hub:kc-" + caseTopic]) await open(t, t => go(t), t);
+    await open("case run", t => go("hub:kt-" + t), caseTopic);
+    where = "case run";
+    await page.click("[data-kone]"); await page.waitForTimeout(800);
+    for (let i = 0; i < 12; i++) {
+      const opt = page.locator("[data-hcase]:not([disabled])").first();
+      if (!(await opt.count())) break;
+      await opt.click(); await page.waitForTimeout(400);
+      await page.locator("[data-hcnext]").click(); await page.waitForTimeout(500);
+      if (await page.locator(".k-top").count()) break;
+    }
+    if (!(await page.locator(".k-top").count())) add("a finished case did not return to its topic list");
+    caseScreens = 4;
+  }
   // search, including the reranker that runs in a worker with WebAssembly
   await open("search", () => go("search"));
   where = "search: hoarse voice";
@@ -83,7 +101,7 @@ const server = http.createServer((req, res) => {
 
   await browser.close(); server.close();
   const shown = [...new Set(problems)];
-  const screens = views.length + 4 + regions.length + 3 + 1 + 3;
+  const screens = views.length + 4 + regions.length + 3 + caseScreens + 1 + 3;
   if (shown.length) { console.log(`ui: ${shown.length} problem(s) over ${screens} screens\n  ` + shown.join("\n  ")); process.exit(1) }
   console.log(`ui: ${screens} screens opened, no errors, no failed requests, no blocked resources`);
 })().catch(e => { console.error(e); process.exit(1) });

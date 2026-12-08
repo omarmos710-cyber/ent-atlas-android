@@ -54,6 +54,10 @@ jobs:
           python3 tools/check_boards.py
           python3 tools/check_maps.py --no-layout
 
+      # Clinical case bank: format, every teaching point tested, numbers in the explanations match the article
+      - name: Clinical cases (content)
+        run: python3 tools/check_cases.py
+
   # Android lint on the app wrapper (MainActivity, manifest, resources); real errors fail the check.
   android-lint:
     runs-on: ubuntu-latest
