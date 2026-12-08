@@ -513,6 +513,8 @@ def main():
     boards = build_boards.build()
     import build_maps
     boards += build_maps.build()
+    import build_cases
+    build_cases.build()
     update_sw(ids, ops, bas, boards)
 
 
