@@ -40,7 +40,7 @@
       "No transoral biopsy; MRI and CT",
       "Tonsillectomy for diagnosis",
       "Incise and drain",
-      "Reassure; it is a large tonsil"
+      "CT alone, then excision"
      ],
      "a": 1,
      "ex": "Parapharyngeal tumours are often silent until large, then push the tonsil and soft palate medially under normal mucosa or appear behind the angle of the jaw, with a muffled voice, sleep apnoea, tubal obstruction or dysphagia. MRI with CT places the tumour in its compartment and shows the vessels; metanephrines are measured whenever a paraganglioma is possible; prestyloid and nodal masses can be sampled by image-guided FNA. A transoral biopsy is never done: it seeds a pleomorphic adenoma and makes a paraganglioma bleed. It is a named pitfall.",
@@ -48,8 +48,8 @@
       "Transoral biopsy seeds a pleomorphic adenoma and makes a paraganglioma bleed.",
       null,
       "The tonsil is normal; the mass is deep to it.",
-      "This is not an abscess.",
-      "A medialised tonsil under normal mucosa is a deep mass."
+      "A smooth bulge under normal mucosa with normal cranial nerves is a deep mass, not pus.",
+      "MRI is needed with CT to define the compartment and the vessels."
      ],
      "f": [
       "pp1",
@@ -59,7 +59,7 @@
      "sec": "Parapharyngeal space tumours"
     },
     {
-     "info": "MRI of a similar patient is shown: the carotid is pushed backwards.",
+     "info": "MRI of a similar patient (right side) is shown: the carotid is pushed backwards.",
      "img": {
       "k": "dk115_4",
       "mod": "MRI T2",
@@ -90,7 +90,7 @@
      "sec": "Parapharyngeal space tumours"
     },
     {
-     "q": "Which approach suits this deep lobe tumour?",
+     "q": "If her tumour, like this one, arises from the deep parotid lobe, which approach suits it?",
      "o": [
       "Blind transoral enucleation",
       "Transparotid-transcervical",
@@ -116,7 +116,7 @@
      "info": "Another patient has a poststyloid mass with flow voids pushing the carotid forwards, with hoarseness, dysphagia and a weak shoulder shrug. The tongue moves normally.",
      "q": "What is the syndrome, and what must be checked before any anaesthetic?",
      "o": [
-      "Villaret; nothing more",
+      "Villaret; MRI angiography only",
       "Vernet; plasma metanephrines",
       "Collet-Sicard; metanephrines",
       "Vernet; biopsy through the mouth",
@@ -125,7 +125,7 @@
      "a": 1,
      "ex": "Vernet syndrome is IX, X and XI together from jugular foramen lesions (paragangliomas, schwannomas, metastases); Collet-Sicard adds XII; Villaret adds Horner syndrome, from the retroparotid space. A poststyloid mass pushing the carotid forwards with flow voids suggests a vagal paraganglioma: measure plasma or urine metanephrines and consider genetic testing before any anaesthetic. Paragangliomas, schwannomas, typical meningiomas and angiofibromas can be diagnosed on imaging without biopsy.",
      "no": [
-      "Horner is absent, and metanephrines are needed.",
+      "Villaret includes XII (and Horner); the tongue moves normally, and metanephrines come first.",
       null,
       "XII is spared.",
       "Never biopsy transorally.",
@@ -149,7 +149,7 @@
    "stem": "A 52-year-old man has headache and horizontal double vision worse on looking to the right. His right eye does not abduct. MRI shows a midline mass of the clivus, very bright on T2, with bone destruction.",
    "steps": [
     {
-     "q": "Why does the sixth nerve fail first?",
+     "q": "When disease spreads into the cavernous sinus, why is VI often the first nerve to fail?",
      "o": [
       "It is the shortest nerve",
       "It runs free in the cavernous sinus",
@@ -160,7 +160,7 @@
      "a": 1,
      "ex": "In the lateral wall of the cavernous sinus run III, IV, V1 and V2, while VI runs free within the sinus beside the internal carotid, which is why VI is so often the first nerve to fail. The superior orbital fissure carries III, IV, V1 and VI; foramen rotundum V2; foramen ovale V3; foramen spinosum the middle meningeal artery. Missing a VI palsy as a sign of skull base spread is a named pitfall.",
      "no": [
-      "Its course in the cavernous sinus matters.",
+      "VI has a long intracranial course; length is not why it fails first in the sinus.",
       null,
       "III, IV, V1 and V2 lie in the wall; VI is free.",
       "That carries V3.",
@@ -198,7 +198,7 @@
      "sec": "Clivus and petrous apex lesions"
     },
     {
-     "info": "Another patient has a left petrous apex lesion that is bright on T1, unchanged with fat saturation, and bright on T2, without enhancement.",
+     "info": "Another patient has a left petrous apex lesion that is bright on T1, unchanged with fat saturation, and bright on T2, without enhancement. There is no otorrhoea or VI palsy.",
      "img": {
       "k": "dk1179_3",
       "mod": "MRI T1",
@@ -216,7 +216,7 @@
      "a": 1,
      "ex": "At the petrous apex, a cholesterol granuloma is bright on both T1 and T2; an epidermoid restricts diffusion, an arachnoid cyst follows CSF, a lipoma suppresses with fat saturation, a schwannoma enhances markedly and a meningioma shows a dural tail. Petrous apicitis causes Gradenigo syndrome (otorrhoea, VI palsy, retro-orbital pain). Asymmetric pneumatisation or retained fluid can only look like a lesion, and calling it one without MRI is a named pitfall.",
      "no": [
-      "He has no infection.",
+      "There is no otorrhoea or VI palsy to suggest Gradenigo's apicitis.",
       null,
       "Epidermoids are low on T1 and restrict diffusion.",
       "It would follow CSF, low on T1.",
@@ -245,7 +245,7 @@
       "Invasion of the orbit or skin",
       "Dural thickening at the cribriform",
       "Ethmoid sinus involvement",
-      "Age over 50"
+      "Extension to the planum sphenoidale"
      ],
      "a": 1,
      "ex": "Endoscopic endonasal surgery, binostril and four-handed, reaches the sella (transsphenoidal), suprasellar region (transplanum, transtuberculum), anterior base (transcribriform), clivus (transclival) and pterygopalatine and infratemporal fossae (transpterygoid). It avoids incisions and brain retraction, and for selected sinonasal cancers survival is comparable to craniofacial resection if margins are clear. Its limits are lateral extension beyond the mid-orbit, involvement of the orbit, skin or anterior or lateral frontal or maxillary wall, dural or brain invasion lateral to the orbit, and carotid encasement. Craniofacial resection with a pericranial flap, and exenteration if orbital fat, muscles or apex are invaded, is the open alternative.",
@@ -254,7 +254,7 @@
       null,
       "Dura can be resected endoscopically.",
       "This is routine endoscopic territory.",
-      "Age is not a limit."
+      "The transcribriform route runs from the frontal sinus to the planum."
      ],
      "f": [
       "mg1",
@@ -318,7 +318,7 @@
       "Endoscopic rather than open route",
       "Clear margins",
       "Use of a lumbar drain",
-      "Tumour colour at surgery",
+      "Size of the dural defect",
       "Absence of a nasoseptal flap"
      ],
      "a": 1,
@@ -327,7 +327,7 @@
       "Margins matter more than route.",
       null,
       "This prevents leaks, not recurrence.",
-      "This is not a predictor.",
+      "Defect size decides the repair, not survival.",
       "This is unrelated."
      ],
      "f": [
@@ -349,19 +349,19 @@
     {
      "q": "What is this, and what caused it?",
      "o": [
-      "Stroke; anticoagulate",
+      "Stroke; carotid injury",
       "Tension pneumocephalus; nose blowing",
-      "Meningitis; antibiotics only",
-      "Hyponatraemia; fluid restriction",
-      "Normal postoperative air; observe"
+      "Meningitis; CSF leak",
+      "Hyponatraemia; SIADH",
+      "Expected postoperative air; the surgery"
      ],
      "a": 1,
      "ex": "Tension pneumocephalus presents with sudden confusion and a falling conscious level, and CT shows the Mount Fuji sign. Patients avoid nose blowing, straining and mask ventilation after repair. CSF leak is the commonest complication of skull base surgery, and meningitis may follow.",
      "no": [
-      "The CT shows air.",
+      "The CT shows air, not infarction.",
       null,
       "The CT shows the Mount Fuji sign of air.",
-      "The CT shows air.",
+      "The CT shows air compressing the brain.",
       "Compressing air with confusion is tension pneumocephalus."
      ],
      "f": [
@@ -374,7 +374,7 @@
      "info": "In another case, brisk arterial bleeding starts from the lateral wall of the sphenoid.",
      "q": "What should be done?",
      "o": [
-      "Remove the pack and continue",
+      "Topical haemostat and continue",
       "Pack with pressure, muscle patch, urgent angiography",
       "Ligate the carotid in the neck",
       "Bipolar the carotid wall",
@@ -383,7 +383,7 @@
      "a": 1,
      "ex": "Carotid injury is managed by packing with pressure, then a crushed muscle patch, then urgent angiography to look for a pseudoaneurysm. Other complications include stroke, cranial nerve deficits, visual loss, crusting, synechiae and anosmia. Seen from the sphenoid, the carotid and optic nerve bulge into the lateral wall either side of the optico-carotid recess, and the bone over the carotid is dehiscent in some people.",
      "no": [
-      "Bleeding must be controlled first.",
+      "Suspected carotid injury needs pressure packing and angiography first.",
       null,
       "First control and image.",
       "This risks worse injury.",
@@ -403,7 +403,7 @@
       "Sodium and urine output",
       "Blood glucose only",
       "Hearing",
-      "Nothing special"
+      "Serum calcium"
      ],
      "a": 1,
      "ex": "Sellar surgery can cause hypopituitarism and diabetes insipidus, so sodium and urine output are monitored. The pituitary adenoma is the commonest sellar tumour (microadenoma under 10 mm); mass effect gives bitemporal hemianopia, headache and hypopituitarism. A prolactinoma is treated first with cabergoline or bromocriptine, not surgery; operating first is a named pitfall. The work-up measures prolactin, IGF-1, cortisol and ACTH, thyroid, gonadotropins and sodium, with visual fields. Rathke cysts are observed; craniopharyngiomas are calcified and cystic; meningiomas show a dural tail; an empty sella goes with idiopathic intracranial hypertension.",
@@ -412,7 +412,7 @@
       null,
       "Diabetes insipidus is the concern.",
       "This is not affected.",
-      "Hypopituitarism and diabetes insipidus can follow."
+      "Calcium is not affected; hypopituitarism and diabetes insipidus are the risks."
      ],
      "f": [
       "cx1",
@@ -434,11 +434,11 @@
     {
      "q": "What must be examined, and why?",
      "o": [
-      "Nothing; grommet only",
-      "Nasopharynx, with biopsy",
-      "The tonsils only",
-      "The larynx only",
-      "Allergy tests"
+      "Nothing more; insert a grommet only",
+      "Nasopharynx and biopsy, to exclude cancer",
+      "The tonsils, to look for a lymphoma",
+      "The larynx, to look for vocal palsy",
+      "Skin prick tests, to look for allergy"
      ],
      "a": 1,
      "ex": "A unilateral conductive loss from a middle ear effusion in an adult means the nasopharynx must be examined and biopsied. Trismus from pterygoid invasion and V3 numbness of the lower lip and chin, with serous otitis media from Eustachian tube invasion, point to the infratemporal fossa, usually invaded from nasopharyngeal, maxillary or parotid cancer or angiofibroma; primary tumours there are sarcomas, neurogenic and salivary tumours. The examination is a full cranial nerve, nasal and nasopharyngeal endoscopic, otological, laryngeal and neck assessment.",
@@ -447,7 +447,7 @@
       null,
       "The nasopharynx is the concern.",
       "The ear and V3 signs point higher.",
-      "This is not allergy."
+      "A one-sided adult effusion with V3 signs is not allergy."
      ],
      "f": [
       "cf1",
@@ -456,7 +456,7 @@
      "sec": "Infratemporal fossa tumours"
     },
     {
-     "q": "Which imaging pairing is correct?",
+     "q": "Which statement about imaging is correct?",
      "o": [
       "MRI for bone erosion; CT for dura",
       "CT for bone; MRI for dura and nerves",

@@ -26,11 +26,11 @@
    "stem": "A 15-year-old boy has had six heavy left-sided nosebleeds in four months and a steadily blocked left nose. His voice sounds nasal and his left ear feels blocked. He is pale, with a haemoglobin of 98 g/L. His GP has treated him with nasal cream.",
    "steps": [
     {
-     "info": "Endoscopy shows this.",
+     "info": "Endoscopy of a similar tumour is shown.",
      "img": {
       "k": "fig:d49-5",
       "mod": "Endoscopic photo",
-      "cap": "Endoscopic view of an angiofibroma (arrow) in the left nasal cavity, with prominent surface vessels; septum (S), inferior turbinate (IT), middle turbinate (MT).",
+      "cap": "Endoscopic view of an angiofibroma (arrow) in the nasal cavity, with prominent surface vessels; septum (S), inferior turbinate (IT), middle turbinate (MT).",
       "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 49.5"
      },
      "q": "What is the likely diagnosis, and what must not be done?",
@@ -44,9 +44,9 @@
      "a": 1,
      "ex": "Juvenile nasopharyngeal angiofibroma is a benign, locally aggressive, highly vascular tumour of adolescent boys (almost only 10 to 20 years), the commonest benign nasopharyngeal tumour but under 1% of head and neck tumours. It presents with profuse, recurrent epistaxis (often with anaemia), progressive obstruction, a hyponasal voice, discharge, and conductive loss with effusion from tubal blockage. Endoscopy shows a smooth or lobulated pink-purple mass with prominent surface vessels; it is never palpated outside theatre. Imaging makes the diagnosis; biopsy in clinic risks catastrophic bleeding and is done only under anaesthesia with blood ready if truly needed. Treating recurrent epistaxis in a teenage boy without endoscopy is a named pitfall.",
      "no": [
-      "Obstruction and anaemia in a teenage boy need endoscopy.",
+      "Little's area bleeds are anterior and do not cause one-sided obstruction, a nasal voice and a blocked ear; this boy needs endoscopy.",
       null,
-      "It does not bleed like this.",
+      "A polyp is pale and does not cause heavy recurrent bleeds with anaemia.",
       "Biopsy in clinic can cause catastrophic bleeding.",
       "The mass bleeds and is one-sided."
      ],
@@ -82,12 +82,12 @@
      "sec": "Pathophysiology"
     },
     {
-     "info": "MRI of a similar young man is shown.",
+     "info": "Contrast-enhanced MRI of another 15-year-old with a left-sided tumour shows the same features CT would: the widened pterygopalatine fossa and the posterior maxillary wall bowed forward (white arrow).",
      "img": {
-      "k": "dk770_3",
-      "mod": "MRI T2",
-      "cap": "Axial T2 MR in a young male patient shows a large, infiltrating angiofibroma in the classic location, centred at the sphenopalatine foramen and extending laterally into the masticator space and medially into the nasopharynx.",
-      "src": "Koch et al., Diagnostic Imaging: Head and Neck, 3rd ed. · p. 743"
+      "k": "dk767_4",
+      "mod": "MRI T1+Gd",
+      "cap": "Axial T1 C+ FS MR in a 15-year-old shows intralesional high-flow vessels, extension of angiofibroma into the widened PPF, destruction of the left pterygoid, and extension into the masticator space.",
+      "src": "Koch et al., Diagnostic Imaging: Head and Neck, 3rd ed. · p. 740"
      },
      "q": "Which test makes the diagnosis, and what sign is pathognomonic?",
      "o": [
@@ -130,11 +130,11 @@
      "a": 1,
      "ex": "It spreads along paths of least resistance through the foramen rotundum, vidian canal, palatovaginal canal and inferior orbital fissure; by expansion, pushing the posterior maxillary wall forwards; and by bone destruction at the pterygoid root and greater wing. Extensions reach the nose and nasopharynx, the sinuses, the pterygopalatine fossa then through the pterygomaxillary fissure into the infratemporal and temporal fossae and cheek, the orbit through the inferior orbital fissure (proptosis, diplopia, optic compression), and the cranial cavity in 20 to 25% (mostly the middle fossa, usually extradural).",
      "no": [
-      "It enters through the inferior orbital fissure.",
+      "That links the orbit to the middle cranial fossa; from the pterygopalatine fossa the tumour enters by the inferior orbital fissure.",
       null,
       "It does not use the optic canal.",
       "It spreads through natural openings from the pterygopalatine fossa.",
-      "This is not its route."
+      "The duct drains tears into the inferior meatus and is not a route of spread."
      ],
      "f": [
       "pa2"
@@ -165,20 +165,20 @@
      "sec": "Subtypes and variants"
     },
     {
-     "info": "Angiography is planned.",
+     "info": "Angiography and embolisation in a similar patient (right-sided tumour) are shown.",
      "img": {
       "k": "fig:d49-7",
       "mod": "Angiogram",
-      "cap": "Angiography before and after embolisation.",
+      "cap": "Angiography of the right external carotid before and after embolisation.",
       "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 49.7"
      },
-     "q": "How is he prepared for surgery?",
+     "q": "Which feeders are embolised, and how is surgery timed?",
      "o": [
       "Embolise two weeks before",
       "Embolise ECA feeders, operate in 24 to 48 hours",
       "Start flutamide for six months",
       "Radiotherapy first",
-      "No blood preparation"
+      "Embolise the internal carotid feeders"
      ],
      "a": 1,
      "ex": "Angiography shows the feeders, mainly from the external carotid (internal maxillary sphenopalatine and posterior nasal branches, ascending pharyngeal, ascending palatine), and from the internal carotid in large or intracranial tumours. External carotid feeders are embolised and surgery follows within 24 to 48 hours (up to 72 in some series), before collaterals develop. Embolisation risks stroke, blindness and cranial nerve palsy, so some omit it for small tumours. Cross-match 2 to 3 units of blood.",
@@ -187,7 +187,7 @@
       null,
       "Hormones are not standard treatment.",
       "Surgery is the treatment of choice.",
-      "Cross-match 2 to 3 units."
+      "Internal carotid feeders are not embolised; embolisation is of the external carotid branches."
      ],
      "f": [
       "dx2"
@@ -210,7 +210,7 @@
       null,
       "Surgery is first line.",
       "Endoscopic surgery is used for most.",
-      "It does not regress."
+      "It does not regress with age, and waiting risks bleeding and spread."
      ],
      "f": [
       "mg1",
@@ -221,19 +221,19 @@
     {
      "q": "Where does it usually recur from, and how is he followed?",
      "o": [
-      "The septum; no follow-up",
+      "The septum; clinic endoscopy only",
       "Vidian canal and basisphenoid; MRI for 3 years",
       "The adenoids; endoscopy once",
-      "Never recurs after surgery",
+      "The nasal floor; CT at one year",
       "The orbit; CT yearly for life"
      ],
      "a": 1,
      "ex": "Recurrence affects up to about a third, usually within two years, from residual tumour in the basisphenoid and vidian canal, so the canal is drilled at surgery; leaving tumour there is a named pitfall. Follow with contrast MRI for at least three years. Small residuals may be watched; accessible recurrence is removed endoscopically; disease in the cavernous sinus may be observed or treated with stereotactic radiosurgery. Radiotherapy is reserved for unresectable or recurrent disease because of growth disturbance, cataract and radiation-induced malignancy.",
      "no": [
-      "It recurs from canals at the skull base.",
+      "Recurrence comes from deep skull base canals that endoscopy cannot see; MRI is needed.",
       null,
       "MRI follow-up is needed.",
-      "Up to a third recur.",
+      "Recurrence is from the basisphenoid and vidian canal, followed with MRI for three years.",
       "MRI for at least three years."
      ],
      "f": [
@@ -260,7 +260,7 @@
       "Probably driven by testosterone at puberty",
       "Flutamide is standard treatment",
       "It regresses after puberty",
-      "Polyposis protects against it"
+      "Polyposis is unrelated to it"
      ],
      "a": 1,
      "ex": "It is thought to be testosterone-dependent: a vascular nidus, perhaps a remnant of the first branchial arch artery, is activated at puberty, and about three-quarters of tumours carry androgen receptors. VEGF and IGF-II drive growth, stromal cells show beta-catenin activity, and C-MYC is found in large tumours. It is about 24 times commoner in familial adenomatous polyposis. Hormones such as flutamide shrink some tumours but are not standard, and it does not regress with age.",
@@ -269,7 +269,7 @@
       null,
       "Hormones shrink some but are not standard.",
       "It does not regress on its own.",
-      "It is about 24 times commoner in polyposis."
+      "It is about 24 times commoner in familial adenomatous polyposis."
      ],
      "f": [
       "et1",

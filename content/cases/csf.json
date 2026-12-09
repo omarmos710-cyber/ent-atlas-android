@@ -94,13 +94,13 @@
       "Congenital encephalocele; nothing else"
      ],
      "a": 1,
-     "ex": "About 80% of leaks follow trauma, but spontaneous adult leaks are often due to idiopathic intracranial hypertension: typically obese middle-aged women, with an empty sella on MRI and small encephaloceles in the cribriform plate or lateral sphenoid recess. Check the opening pressure at lumbar puncture, BMI and fundoscopy. These leaks recur unless the pressure is treated. Other causes are surgery, erosion by mucoceles, polyps or fungal disease, tumours and congenital defects.",
+     "ex": "About 80% of leaks follow trauma, but spontaneous adult leaks are often due to idiopathic intracranial hypertension: typically obese middle-aged women, with an empty sella on MRI and small encephaloceles in the cribriform plate or lateral sphenoid recess. Check the opening pressure at lumbar puncture, BMI and fundoscopy; pressure may read normal while the leak decompresses it. These leaks recur unless the pressure is treated. Other causes are surgery, erosion by mucoceles, polyps or fungal disease, tumours and congenital defects.",
      "no": [
       "There is no trauma.",
       null,
       "The empty sella reflects raised pressure.",
       "This is a CSF leak.",
-      "Raised pressure must be sought and treated."
+      "Encephaloceles in spontaneous adult leaks are acquired from raised pressure, which must be sought and treated."
      ],
      "f": [
       "et2",
@@ -140,7 +140,7 @@
       "Long-term antibiotics",
       "Treat pressure: weight loss, acetazolamide",
       "Routine lumbar drain for a month",
-      "Nothing more",
+      "Ventriculoperitoneal shunt for all",
       "Nasal steroid spray"
      ],
      "a": 1,
@@ -149,7 +149,7 @@
       "There is little evidence for this.",
       null,
       "Little evidence supports routine drains.",
-      "Untreated pressure causes recurrence.",
+      "A shunt is kept for pressure not controlled by weight loss and acetazolamide.",
       "This does not lower pressure."
      ],
      "f": [
@@ -203,7 +203,7 @@
       "Head up, no straining or blowing, stool softener",
       "Prophylactic antibiotics for two weeks",
       "Nasal packing",
-      "Discharge with no advice"
+      "Lumbar drain at once"
      ],
      "a": 1,
      "ex": "For early traumatic leaks: bed rest with the head raised, stool softeners, no nose blowing, sneezing through an open mouth and no straining, for 7 to 14 days. Acetazolamide (for example 250 mg two to four times a day, checking electrolytes) reduces CSF production, and a lumbar drain lowers pressure. Most traumatic leaks close within one to two weeks. Prophylactic antibiotics are not recommended (a Cochrane review found no reduction in meningitis); pneumococcal vaccination is advised. CSF pressure rises with coughing, sneezing, nose blowing, straining and lifting (normal lumbar pressure 60 to 250 mm of water).",
@@ -211,8 +211,8 @@
       "Most traumatic leaks stop with conservative care.",
       null,
       "Not recommended; they do not prevent meningitis.",
-      "This is not the treatment.",
-      "He needs conservative care and review."
+      "Packing does not seal a dural tear and is not used for a traumatic leak.",
+      "A drain lowers pressure but is not first; most traumatic leaks close with simple measures."
      ],
      "f": [
       "mg1",
@@ -231,7 +231,7 @@
       "Lumbar drain alone"
      ],
      "a": 1,
-     "ex": "A leak persisting beyond about one to two weeks, or complicated by meningitis, needs repair. Meningitis is treated as bacterial meningitis, then the leak is closed, usually endoscopically. Pneumocephalus is the other complication.",
+     "ex": "A leak persisting beyond about one to two weeks, or complicated by meningitis, needs repair. Meningitis is treated as bacterial meningitis, then the leak is closed, usually endoscopically. Pneumocephalus is the other complication. Pneumococcal vaccination is advised.",
      "no": [
       "Persistence beyond one to two weeks needs repair.",
       null,
@@ -270,7 +270,7 @@
      "no": [
       "The lateral lamella is the weak spot in ethmoid surgery.",
       null,
-      "The ethmoid roof medially is the site here.",
+      "An Onodi cell puts the optic nerve at risk; in ethmoid surgery the leak is usually at the lateral lamella.",
       "That leaks fat, not CSF.",
       "This is not near the skull base."
      ],
@@ -287,7 +287,7 @@
       "Repair at the time, in layers",
       "Abandon and refer for craniotomy",
       "Start prophylactic antibiotics only",
-      "Ignore a small leak"
+      "Fibrin glue alone"
      ],
      "a": 1,
      "ex": "A surgical leak recognised at the time is repaired at once endoscopically: strip the mucosa from the edges and close in layers with an inlay graft (fascia, fat or dural substitute) and an onlay graft, using a vascularised nasoseptal (Hadad-Bassagasteguy) flap on the posterior septal artery for large defects; this flap brought leak rates after extended skull base surgery to about 5%. Fibrin glue and absorbable packing support the repair.",
@@ -296,7 +296,7 @@
       null,
       "Endoscopic repair is standard.",
       "The defect is repaired.",
-      "It is an open door to meningitis."
+      "Glue supports a layered graft repair but does not replace it."
      ],
      "f": [
       "mg3",
@@ -305,7 +305,7 @@
      "sec": "Management"
     },
     {
-     "q": "Which statement about CSF physiology is correct?",
+     "q": "Afterwards the patient asks how much CSF was being lost. Which fact about CSF is correct?",
      "o": [
       "About 500 mL is present at any time",
       "Made at about 20 mL an hour",
