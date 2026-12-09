@@ -44,7 +44,7 @@
      "no": [
       "He has a symmetrical loss; one aid loses the benefits of two ears, and in-the-ear aids block the canal.",
       null,
-      "These occlude the canal and suit mild to moderate loss; open fit avoids occlusion when low tones are good.",
+      "In-the-ear aids occlude the canal; with good low tones his own voice would boom, which open fit avoids.",
       "Closed moulds occlude a canal whose low tones are good, causing the occlusion effect.",
       "His canals and middle ears are normal."
      ],
@@ -113,7 +113,7 @@
    "title": "Ears that always discharge",
    "kind": "Clinic",
    "level": "Hard",
-   "stem": "A 50-year-old has bilateral chronic discharging ears after several operations, with a mixed loss. Every air-conduction aid makes the ears discharge. Bone conduction is stable and within the fitting range.",
+   "stem": "A 50-year-old woman has bilateral chronic discharging ears after several operations, with a mixed loss. Every air-conduction aid makes the ears discharge. Bone conduction is stable and within the fitting range.",
    "steps": [
     {
      "q": "What device suits her?",
@@ -184,7 +184,7 @@
     {
      "q": "What is the first option to try?",
      "o": [
-      "Nothing helps a dead ear",
+      "A hearing aid in the left ear",
       "A CROS aid first",
       "A bone-anchored device straight away",
       "An air-conduction aid in the dead ear",
@@ -193,7 +193,7 @@
      "a": 1,
      "ex": "For single-sided deafness, consider a CROS aid, a bone-anchored device, or a cochlear implant. A CROS aid has a microphone on the deaf side that sends sound wirelessly to the better ear, and BiCROS adds amplification for a better ear that also has some loss. Dhingra says bone-anchored devices have replaced CROS aids, while Lee keeps CROS as an option. In practice a CROS aid is tried first (at least four weeks under UK criteria), a bone-conduction device follows a headband trial, and a cochlear implant, which gives better localisation and speech in noise in comparative studies, is increasingly offered.",
      "no": [
-      "Several options route sound or restore input.",
+      "The left ear is normal and needs no amplification; sound must be routed from the deaf side.",
       null,
       "A CROS aid is tried first, then a headband trial before a bone-conduction implant.",
       "A dead ear cannot use amplification.",
@@ -212,7 +212,7 @@
       "A cochlear implant",
       "A middle ear implant",
       "An auditory brainstem implant",
-      "No option exists",
+      "A bone-anchored device",
       "An open-fit aid"
      ],
      "a": 1,
@@ -221,7 +221,7 @@
       "Her loss is moderate to severe, not profound with poor discrimination.",
       null,
       "Her nerve works.",
-      "A middle ear implant suits this.",
+      "Her loss is sensorineural; bypassing the canal and middle ear does not help.",
       "Anything in the canal aggravates the eczema."
      ],
      "f": [
@@ -268,7 +268,7 @@
     {
      "q": "Which finding at assessment would contraindicate an implant?",
      "o": [
-      "Audiogram only",
+      "Residual low-frequency hearing",
       "Complete cochlear ossification",
       "Age over 50",
       "A previous tympanoplasty",
@@ -277,7 +277,7 @@
      "a": 1,
      "ex": "Assessment includes medical review, audiology with an aid trial, MRI to show the cochlear nerve and a fluid-filled cochlea, HRCT for bony anatomy, malformations, a narrow internal auditory canal (under 3 mm) and surgical hazards, and psychological and speech assessment. Contraindications are complete cochlear or labyrinthine aplasia (Michel), complete ossification, and an absent cochlear nerve. Retrocochlear disease is a relative contraindication.",
      "no": [
-      "Imaging and more are needed.",
+      "This is not a contraindication; soft surgery aims to preserve it.",
       null,
       "Age is not a contraindication.",
       "This is not a contraindication.",
@@ -315,13 +315,13 @@
      "q": "What happens after surgery?",
      "o": [
       "Switched on at once; nothing else",
-      "Activation at two to four weeks; vaccinate",
-      "No vaccination is needed",
+      "Activation at two to four weeks, then mapping",
+      "No vaccination is ever needed",
       "Mapping is done once only",
       "Sound is perfect from activation"
      ],
      "a": 1,
-     "ex": "The device is activated at about two to four weeks, followed by repeated mapping of each electrode and intensive auditory therapy, and sound quality improves over three to six months. Implant recipients are vaccinated against pneumococcus (a conjugate vaccine such as PCV15, PCV20 or PCV21, followed where the national schedule advises by PPSV23 at least eight weeks later), because meningitis is commoner in implanted children, especially with malformations or a CSF leak. Forgetting pneumococcal vaccination is a named pitfall.",
+     "ex": "The device is activated at about two to four weeks, followed by repeated mapping of each electrode and intensive auditory therapy, and sound quality improves over three to six months. Implant recipients are vaccinated against pneumococcus, ideally completed at least two weeks before surgery (a conjugate vaccine such as PCV15, PCV20 or PCV21, followed where the national schedule advises by PPSV23 at least eight weeks later), because meningitis is commoner in implanted children, especially with malformations or a CSF leak. Forgetting pneumococcal vaccination is a named pitfall.",
      "no": [
       "It needs activation and mapping over months.",
       null,
@@ -336,29 +336,23 @@
      "sec": "Cochlear implants"
     },
     {
-     "info": "Years later, she bumps her head and the implant stops working. A skull X-ray of a similar case is shown.",
-     "img": {
-      "k": "bk3_40",
-      "mod": "X-ray",
-      "cap": "Dysfunction of the cochlear implant after head trauma. Plain film, lateral skull view. This view demonstrates dislocation of the magnet (1) from its silicone sheet in the middle of the ring (2). The magnet is important for the fixation of the outer transmission coil and adequate transmission of energy and sound information. There is a clear view of the pneumatized and aerated mastoid (3) and the reference electrode (4). The intracochlear electrode is well positioned, although it is not very well seen on this view.",
-      "src": "Dunnebier, Imaging for Otolaryngologists · Fig. 3.40"
-     },
+     "info": "Years later, she bumps her head and the implant stops working. Integrity testing confirms failure of the internal device.",
      "q": "How is a failed device managed?",
      "o": [
-      "Device failure never happens",
-      "Revision through the same track",
-      "Facial stimulation means removal",
+      "Switch to an auditory brainstem implant",
+      "Reimplant through the same track",
+      "Abandon this ear; implant the other",
       "Revision is impossible",
-      "Meningitis is not a risk"
+      "Switch off electrodes and continue"
      ],
      "a": 1,
      "ex": "Complications include flap breakdown and device extrusion; device failure, about 4% over a lifetime, revised through the same track; facial nerve injury (under 1%) and facial stimulation, managed by switching off electrodes; taste change, vertigo and tinnitus; CSF gusher, especially with malformations; and meningitis. Inner ear malformations raise the risk of an anomalous facial nerve, gusher and meningitis. Auditory neuropathy can do well with an implant. Acute otitis media in an implanted child is treated promptly, intravenously if severe.",
      "no": [
-      "It occurs in about 4% over a lifetime.",
+      "The cochlea and nerve are intact; a new cochlear implant is used.",
       null,
-      "Electrodes are switched off.",
+      "The same cochlea is usually reimplanted through the same track.",
       "Revision is through the same track.",
-      "Meningitis is a known risk."
+      "Switching off electrodes manages facial stimulation, not a failed device."
      ],
      "f": [
       "ci8"
@@ -414,7 +408,7 @@
       "An auditory brainstem implant",
       "A powerful hearing aid",
       "A CROS aid",
-      "No option exists"
+      "Bilateral cochlear implants"
      ],
      "a": 1,
      "ex": "An auditory brainstem implant places an electrode on the cochlear nucleus, through the lateral recess of the fourth ventricle, when a cochlear implant cannot work: neurofibromatosis type 2, cochlear or nerve aplasia, or severe or complete cochlear ossification after meningitis or fracture. Results are more modest than with cochlear implants.",
@@ -423,7 +417,7 @@
       null,
       "There is no nerve to carry sound.",
       "There is no hearing ear.",
-      "A brainstem implant can help."
+      "Without cochlear nerves an implant has nothing to stimulate."
      ],
      "f": [
       "ab1"

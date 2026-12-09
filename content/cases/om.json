@@ -132,19 +132,19 @@
     {
      "q": "He is not systemically very unwell, has no risk factors for complications, and only one ear is affected. What is the most appropriate plan under UK guidance?",
      "o": [
-      "Immediate amoxicillin, because he is under two",
-      "Paracetamol or ibuprofen now, safety-netting, and either no antibiotic or a back-up prescription to use if he is not better in three days or is worse at any time",
-      "No analgesia until the antibiotic decision is made, so as not to mask a complication",
-      "Myringotomy to relieve the bulging drum",
-      "Intramuscular ceftriaxone, as he is refusing his bottle"
+      "Immediate amoxicillin, as he is under two",
+      "Analgesia, safety-net, no or back-up antibiotic",
+      "No analgesia until the antibiotic decision",
+      "Myringotomy for the bulging drum",
+      "IM ceftriaxone, as he refuses his bottle"
      ],
      "a": 1,
      "ex": "Every child gets analgesia, whatever is decided about antibiotics. Most acute otitis media settles without antibiotics in three days to a week. In a Cochrane review of 13 trials, antibiotics did not reduce pain at 24 hours, and at two to three days only about 1 child in 20 benefited, while about 1 in 14 had diarrhoea, rash or vomiting. So the default is analgesia, safety-netting, and no antibiotic or a back-up prescription. Tell the parents to return if he is worse at 48 to 72 hours, or develops neck swelling, weakness or drowsiness.",
      "no": [
-      "Being under two only shifts the plan when *both* ears are infected. Then NICE advises considering an immediate antibiotic or a back-up prescription.",
+      "Being under two only shifts the plan when both ears are infected; then NICE advises considering an immediate antibiotic or a back-up prescription.",
       null,
-      "Withholding analgesia while deciding about antibiotics is a named pitfall. Complications are looked for directly, not by leaving a child in pain.",
-      "Myringotomy is for a bulging drum with *severe* pain or the other listed indications, not routine first-line care.",
+      "Withholding analgesia while deciding about antibiotics is a named pitfall.",
+      "A bulging drum with severe pain is a listed indication, but myringotomy is not routine first-line care; analgesia with no or a back-up antibiotic comes first.",
       "Ceftriaxone is for a child who is vomiting, cannot take oral drugs, or has failed second-line treatment. Refusing a bottle because of pain is none of these."
      ],
      "f": [
@@ -372,7 +372,7 @@
       null,
       "187.5 mg is the dose for 20 to 29 kg.",
       "Co-amoxiclav contains a penicillin.",
-      "The erythromycin line in the dosing table is for penicillin allergy in pregnancy."
+      "500 mg four times a day is an adult dose; for a 16 kg child clarithromycin dosed by weight is first choice."
      ],
      "f": [
       "ab2",
@@ -405,17 +405,17 @@
      "sec": "Acute otitis media"
     },
     {
-     "info": "Three days later she has had two lines of treatment and is still unwell, with a bulging right drum and a temperature of 39.4 °C. There are still no signs of a complication.",
+     "info": "Three days later she has had clarithromycin, then IV ceftriaxone, without improvement. She is still unwell, with a bulging right drum and a temperature of 39.4 °C. There are still no signs of a complication.",
      "q": "What is the most appropriate step now?",
      "o": [
-      "A third oral antibiotic chosen empirically",
-      "Specialist review, myringotomy or tympanocentesis for culture, and intravenous treatment",
+      "A third antibiotic chosen empirically",
+      "Specialist review and tympanocentesis for culture",
       "Grommet insertion to prevent recurrence",
       "CT of the temporal bones only",
       "Swab the dry ear canal"
      ],
      "a": 1,
-     "ex": "Failure of second-line treatment in an unwell child calls for specialist review, tympanocentesis or myringotomy for culture, and intravenous treatment. Myringotomy is also indicated for a bulging drum with severe pain, for incomplete resolution with persisting hearing loss, and for effusion beyond 12 weeks. Expect *Streptococcus pneumoniae*, non-typeable *Haemophilus influenzae* or *Moraxella*. Viruses such as RSV, rhinovirus and adenovirus are also found in many aspirates.",
+     "ex": "Failure after second-line treatment needs specialist review, with myringotomy or tympanocentesis to obtain fluid for culture, and intravenous treatment adjusted to the culture result.",
      "no": [
       "Without a culture, a third blind guess is poor practice.",
       null,
@@ -440,16 +440,16 @@
    "title": "The swelling behind the ear",
    "kind": "On call",
    "level": "Hard",
-   "stem": "A 22-month-old girl was diagnosed with acute otitis media of the right ear four days ago and given a back-up prescription. Tonight she is febrile at 39.6 °C and drowsier than usual. Her mother has noticed a red, tender swelling behind the right ear. The right pinna is pushed forward and outward.",
+   "stem": "A 6-year-old girl was diagnosed with acute otitis media of the right ear four days ago and given a back-up prescription. Tonight she is febrile at 39.6 °C and drowsier than usual. Her mother has noticed a red, tender swelling behind the right ear. The right pinna is pushed forward and outward.",
    "steps": [
     {
      "q": "What is the most important first step?",
      "o": [
-      "Start the back-up amoxicillin",
-      "Treat this as a suspected complication: admit, start intravenous antibiotics, and arrange contrast CT of the temporal bones",
-      "Arrange an outpatient audiogram",
-      "Phenazone with lidocaine drops and review in the morning",
-      "Myringotomy under local anaesthetic in clinic"
+      "Start the back-up amoxicillin at home",
+      "Admit, IV antibiotics, contrast CT",
+      "An outpatient audiogram",
+      "Analgesic drops; review in the morning",
+      "Myringotomy in clinic under local"
      ],
      "a": 1,
      "ex": "Always look for complications first: facial weakness, vertigo, mastoid tenderness or swelling, neck stiffness and drowsiness. She has mastoid swelling and is drowsy. A suspected complication means an immediate antibiotic and admission, and contrast CT of the temporal bones, with MRI if intracranial spread is suspected.",
@@ -503,10 +503,10 @@
      "info": "Her father is angry. He asks whether giving antibiotics straight away four days ago would have prevented this.",
      "q": "What is the most accurate answer?",
      "o": [
-      "Yes. Immediate antibiotics reliably prevent mastoiditis",
-      "No. Antibiotics do not meaningfully prevent mastoiditis, and thousands of children would need treating to prevent one case",
-      "Yes. That is why NICE gives antibiotics to every child under two",
-      "No. Antibiotics have no effect at all on acute otitis media",
+      "Yes; they reliably prevent mastoiditis",
+      "No; thousands must be treated to prevent one",
+      "Yes; NICE treats every child under two",
+      "No; antibiotics have no effect at all",
       "Yes, but only at high doses"
      ],
      "a": 1,
@@ -514,7 +514,7 @@
      "no": [
       "Treating thousands of children to prevent one case is not reliable prevention.",
       null,
-      "NICE gives antibiotics under two only for disease in both ears, or for otorrhoea.",
+      "NICE does not treat every child under two: it only considers an immediate or back-up antibiotic under two when both ears are infected, or at any age with otorrhoea. She is six anyway.",
       "Antibiotics make a small difference to pain at two to three days.",
       "No dose of antibiotic is claimed to prevent mastoiditis."
      ],
@@ -596,19 +596,19 @@
     {
      "q": "What is the most appropriate first step?",
      "o": [
-      "Grommets, because she meets the definition of recurrent disease",
-      "Amoxicillin prophylaxis for six months",
-      "Reduce risk factors (smoke, dummy, nursery where possible) and check her pneumococcal and Hib vaccinations",
+      "Grommets, as she meets the definition",
+      "Six months of amoxicillin prophylaxis",
+      "Reduce risk factors; check vaccinations",
       "Adenoidectomy",
       "Tympanocentesis at the next episode"
      ],
      "a": 2,
      "ex": "She meets the definition of recurrent acute otitis media: three or more episodes in six months, or four or more in a year, with the child well in between. The first steps are to reduce risk factors (smoke exposure, dummies, day care where possible), encourage breastfeeding, and check her pneumococcal and Hib vaccinations. Children who keep having infections despite vaccination may have poor antibody responses. Many children grow out of it with watchful management, treating each episode promptly.",
      "no": [
-      "Meeting the definition does not make grommets the first step. Their benefit is limited, as the next question shows.",
+      "Meeting the definition does not make grommets the first step; their benefit is limited.",
       "Prophylaxis is rarely used in the UK because of resistance, and its effect stops when the drug stops.",
       null,
-      "Adenoidectomy is considered alongside grommets for effusion. It is not a first step for this child.",
+      "Adenoidectomy is considered alongside grommets for effusion, not as a first step here.",
       "Tympanocentesis is rarely needed."
      ],
      "f": [
@@ -620,20 +620,20 @@
     {
      "q": "Her mother asks why her daughter gets these infections, when her 9-year-old brother never does.",
      "o": [
-      "The child's Eustachian tube is shorter, wider and more horizontal, opens less efficiently, and the adenoid acts as a bacterial reservoir",
-      "The child's tube is longer and more vertical",
+      "A shorter, flatter, wider tube",
+      "A longer, more vertical tube",
       "Children make no antibodies",
-      "The middle ear of a child has no mucosa",
-      "Children's drums are thinner and let bacteria through"
+      "Larger mastoid air cells in girls",
+      "Thinner drums let bacteria through"
      ],
      "a": 0,
      "ex": "The child's tube is shorter, wider and more horizontal, and its muscles open it less efficiently. Nasopharyngeal secretions reach the middle ear easily, and the middle ear drains poorly. A viral cold inflames the tube and the adenoid. The tube blocks, middle ear gas is absorbed, negative pressure draws in a transudate, and bacteria from the adenoid reservoir infect it.",
      "no": [
       null,
       "This is the reverse of the truth.",
-      "This is not true. Some children who keep getting infections despite vaccination do have poor antibody responses, but children in general make antibodies.",
-      "This is not true.",
-      "The infection reaches the ear through the Eustachian tube, not through the drum."
+      "Children make antibodies, though some with recurrent infection respond poorly.",
+      "Mastoid size is not the explanation; the tube is.",
+      "Infection reaches the ear through the Eustachian tube, not the drum."
      ],
      "f": [
       "e1",
@@ -645,11 +645,11 @@
      "info": "Her parents have read about grommets and want to know what the evidence shows.",
      "q": "Which statement is accurate?",
      "o": [
-      "Grommets halve the number of episodes over two years",
-      "In the largest randomised trial, grommets did not reduce the number of episodes over two years compared with medical management, though the first episode came later",
-      "Grommets prevent all further infections while they are in place",
-      "Grommets mean every future infection needs oral antibiotics",
-      "Grommets are never used in recurrent acute otitis media"
+      "Grommets halve episodes over two years",
+      "No fewer episodes over two years",
+      "Grommets prevent all infections while in",
+      "Every infection then needs oral antibiotics",
+      "Grommets are never used for recurrent AOM"
      ],
      "a": 1,
      "ex": "In the largest randomised trial (250 children), grommets did not reduce the rate of episodes over two years (1.48 vs 1.56 a year), although the first episode came later. Grommets do let infections be treated with antibiotic drops instead of oral antibiotics, and may reduce episodes in the first six months. They are the usual choice when effusion persists *between* attacks.",
@@ -657,7 +657,7 @@
       "The trial showed no such effect.",
       null,
       "Episodes still occur with grommets in place.",
-      "The opposite is true: grommets let infections be treated with drops.",
+      "The opposite: grommets let infections be treated with drops.",
       "They are the usual choice when effusion persists between attacks."
      ],
      "f": [
@@ -669,10 +669,10 @@
      "q": "A colleague suggests antibiotic prophylaxis instead. Which statement is correct?",
      "o": [
       "It cures the tendency permanently",
-      "It roughly halves episodes while it is taken, but the effect stops with the drug, resistance is a concern, and it is rarely used in the UK",
-      "It is the first-line UK treatment",
+      "Halves episodes only while taken",
+      "It is first-line UK treatment",
       "Lee recommends it routinely",
-      "It has no effect on the number of episodes"
+      "It has no effect on episodes"
      ],
      "a": 1,
      "ex": "Prophylaxis (for example amoxicillin at half dose, or azithromycin three times a week, for two to three months) roughly halves episodes while it is taken. The effect stops with the drug, and resistance is a concern. The books differ. Dhingra mentions amoxicillin prophylaxis and offers grommets for 4 episodes in 6 months or 6 in a year. Lee does not recommend prophylaxis, and defines recurrence as 3 in 6 months or 4 in 12 months.",
@@ -761,19 +761,19 @@
      "info": "This is the first time the effusion has been documented. Hearing thresholds are 30 dB in both ears. His parents ask for medicine to dry the ears up.",
      "q": "What is the most appropriate plan today?",
      "o": [
-      "A nasal decongestant and an antihistamine for a month",
+      "Decongestant and antihistamine for a month",
       "A course of oral antibiotics",
-      "Reassess hearing after three months, and consider autoinflation with a nasal balloon",
-      "Grommets now, because his speech is behind",
+      "Reassess in three months; autoinflation",
+      "Grommets now, as his speech is behind",
       "A nasal steroid spray"
      ],
      "a": 2,
      "ex": "Most effusions clear by themselves: screen-detected effusions clear in about 63% of children by three months, and 88% by a year. With hearing loss (thresholds worse than 20 dB HL) in both ears, reassess his hearing after three months, and share the decisions with the family (NICE NG233). Autoinflation with a nasal balloon can speed clearance, and it is the only non-surgical measure NICE supports. Antibiotics, steroids, antihistamines, decongestants and anti-reflux drugs have no lasting benefit and are not recommended.",
      "no": [
-      "Treating effusion with decongestants and antihistamines is a named pitfall. Dhingra lists them, but the guidelines find no role for them.",
+      "Treating effusion with decongestants and antihistamines is a named pitfall; the guidelines find no role for them.",
       "Antibiotics have no lasting benefit, and their harms outweigh it.",
       null,
-      "Grommets are for *persistent* effusion. This one has only just been found.",
+      "Grommets are for persistent effusion; this one has only just been found.",
       "Nasal and oral steroids are not recommended."
      ],
      "f": [
@@ -870,13 +870,13 @@
      "sec": "Otitis media with effusion"
     },
     {
-     "q": "His mother asks whether he must stop swimming.",
+     "q": "His mother asks whether he must stop swimming once this discharge has settled.",
      "o": [
-      "Yes, he must never swim while the grommets are in",
+      "Yes, never while the grommets are in",
       "Most children need no water precautions",
       "Only with ear plugs and a swimming cap",
-      "Only in the sea",
-      "Only after the grommets have fallen out and the drums are checked"
+      "Only after a six-week healing period",
+      "Only once the grommets have fallen out"
      ],
      "a": 1,
      "ex": "Most children with grommets need no water precautions. During an episode of discharge, water precautions are advised alongside the drops.",
@@ -980,9 +980,9 @@
      "q": "What does NICE advise about adenoidectomy for him?",
      "o": [
       "Always add adenoidectomy",
-      "Avoid adenoidectomy because of his palatal abnormality, which risks velopharyngeal insufficiency",
-      "Do adenoidectomy instead of grommets",
-      "Do adenoidectomy only after age seven",
+      "Avoid it: velopharyngeal insufficiency risk",
+      "Adenoidectomy instead of grommets",
+      "Adenoidectomy only after age seven",
       "Adenoidectomy with tonsillectomy"
      ],
      "a": 1,
@@ -990,7 +990,7 @@
      "no": [
       "The palate is the exception to considering adenoidectomy.",
       null,
-      "NICE considers adenoidectomy alongside grommets, not in place of them.",
+      "NICE considers adenoidectomy alongside grommets, not instead.",
       "This age rule is not in the guidance.",
       "Tonsillectomy is not part of effusion care."
      ],
@@ -1006,7 +1006,7 @@
       "Feed her lying flat",
       "Prop her up during feeds",
       "Switch to bottle feeding",
-      "Give feeds only at night",
+      "Feed her with her head turned aside",
       "Feeding makes no difference"
      ],
      "a": 1,
@@ -1015,7 +1015,7 @@
       "Feeding lying flat is a risk factor.",
       null,
       "No breastfeeding is a risk factor.",
-      "That is not part of the advice.",
+      "Head turning is not the advice; upright posture is.",
       "Feeding position does matter."
      ],
      "f": [
@@ -1038,10 +1038,10 @@
      "q": "What is the most important next step?",
      "o": [
       "Grommet insertion",
-      "Autoinflation and review in three months",
-      "Endoscopy of the nasopharynx, with biopsy or MRI if anything is abnormal",
+      "Autoinflation; review in three months",
+      "Endoscopy of the nasopharynx",
       "A course of decongestants",
-      "Reassure: most effusions clear by themselves"
+      "Reassure; most effusions clear"
      ],
      "a": 2,
      "ex": "Always examine the nasopharynx in an adult with one-sided effusion. Nasopharyngeal carcinoma can first present this way, especially in smokers and in people from endemic regions. The books differ on how often to scope. Dhingra says always exclude a tumour, while Lee finds endoscopy most valuable in high-risk patients. In practice, examine the postnasal space in every adult with a persistent one-sided effusion, and biopsy if anything is abnormal.",
@@ -1049,8 +1049,8 @@
       "Treating the ear first could delay the diagnosis of a tumour.",
       "Watching this ear risks missing the cause.",
       null,
-      "Decongestants do not help effusion, and they would miss the cause.",
-      "Reassurance is the plan for children. A one-sided effusion in an adult needs the nasopharynx examined."
+      "Decongestants do not help effusion, and would miss the cause.",
+      "Reassurance is for children; a one-sided effusion in an adult needs the nasopharynx examined."
      ],
      "f": [
       "o7",

@@ -136,11 +136,11 @@
     {
      "q": "What is the most appropriate management today?",
      "o": [
-      "Phenoxymethylpenicillin 500 mg four times a day for 5 days, as she has improved on an antibiotic before",
-      "No antibiotic. Saline, paracetamol or ibuprofen, and fluids. Tell her the illness usually lasts 2 to 3 weeks, and to come back if she becomes severely or systemically unwell",
-      "Co-amoxiclav 500/125 mg three times a day, because resistance to penicillin is rising",
-      "An oral antihistamine to dry the discharge, with a topical decongestant until it settles",
-      "An occipitomental (Waters') sinus X-ray to decide whether she needs an antibiotic"
+      "Phenoxymethylpenicillin for 5 days",
+      "No antibiotic; symptomatic care and a safety net",
+      "Co-amoxiclav for 5 days",
+      "Oral antihistamine and a decongestant",
+      "Occipitomental (Waters') X-ray first"
      ],
      "a": 1,
      "ex": "With symptoms for 10 days or less, give no antibiotic. Treat symptoms with saline, analgesics (not aspirin), a short course of decongestant and fluids, and tell her honestly that the illness usually lasts 2 to 3 weeks. Antibiotics are greatly overused (over 90% of patients in some UK primary-care series), and early antibiotics do not prevent complications. In a Cochrane review, antibiotics cured about one extra patient in 19, but caused side effects in one in eight. A safety net matters more than a prescription.",
@@ -148,8 +148,8 @@
       "Last year's response is no guide. Most of these illnesses are viral, and an antibiotic adds side effects without changing the course.",
       null,
       "Co-amoxiclav is kept for patients who are systemically very unwell, at high risk, or worse after 2 to 3 days of a first-choice antibiotic. She needs no antibiotic at all.",
-      "Antihistamines are for coexisting allergy only, because they thicken mucus. Topical decongestants are for a few days only, not \"until it settles\".",
-      "Plain films (Waters' view) and transillumination are historical. Uncomplicated acute disease needs no imaging."
+      "Antihistamines thicken mucus and are for coexisting allergy only; a decongestant on its own is just one short-term part of symptomatic care.",
+      "Plain films are historical. Uncomplicated acute disease needs no imaging."
      ],
      "f": [
       "abx3",
@@ -233,7 +233,7 @@
    "title": "Better, then worse",
    "kind": "Clinic",
    "level": "Hard",
-   "stem": "A 46-year-old accountant had a cold nine days ago. It was clearly improving by day 5. On day 7 he became unwell again, with severe right cheek pain that radiates to his upper right teeth. The pain is worse when he bends to tie his shoes and when he coughs. He has a foul taste and a thick discharge from the right nostril only. His dentist examined his teeth last month and found nothing wrong, and he has not had any dental work. He has no allergies and is otherwise well.\n\nTemperature 38.6 °C, pulse 98. He is tender over the anterior wall of the right maxilla. Eye movements, vision and pupils are normal, with no lid swelling. CRP 64 mg/L. Rigid endoscopy shows pus coming from the right middle meatus.",
+   "stem": "A 46-year-old accountant had a cold nine days ago. It was clearly improving by day 5. On day 7 he became unwell again, with severe right cheek pain that radiates to his upper right teeth. The pain is worse when he bends to tie his shoes and when he coughs. He has a foul taste and a thick, green discharge from the right nostril only. His dentist examined his teeth last month and found nothing wrong, and he has not had any dental work. He has no allergies and is otherwise well.\n\nTemperature 38.6 °C, pulse 98. He is tender over the anterior wall of the right maxilla. Eye movements, vision and pupils are normal, with no lid swelling. CRP 64 mg/L. Rigid endoscopy shows pus coming from the right middle meatus.",
    "steps": [
     {
      "q": "Which is the best interpretation?",
@@ -306,7 +306,7 @@
       null,
       "Antihistamines thicken mucus. They belong only where allergy coexists.",
       "Three weeks is far too long for a topical decongestant. Use it for a few days only.",
-      "Intranasal steroids *shorten* the illness. For the viral stage the analgesic should be a non-aspirin one.",
+      "Intranasal steroids shorten the illness rather than slowing clearance; the recommended analgesics are NSAIDs or paracetamol.",
       "These treatments relieve symptoms and help drainage. There is no reason to withhold them."
      ],
      "f": [
@@ -347,9 +347,9 @@
      "q": "What is the most appropriate next step?",
      "o": [
       "Change to clarithromycin empirically",
-      "Transillumination of the maxillary sinus in clinic",
-      "Endoscopically guided middle meatal swab for culture, and contrast CT of the sinuses",
-      "Antral washout through the inferior meatus",
+      "Transillumination of the maxillary sinus",
+      "Middle meatal swab and contrast CT",
+      "Antral washout via the inferior meatus",
       "Occipitomental (Waters') X-ray"
      ],
      "a": 2,
@@ -358,7 +358,7 @@
       "A blind change of antibiotic, without culture, ignores rising resistance.",
       "Transillumination is historical.",
       null,
-      "Antral washout is rarely needed now. If drainage is required, endoscopic middle meatal antrostomy has replaced it.",
+      "Antral washout is rarely needed now; endoscopic middle meatal antrostomy has replaced it.",
       "Plain films are historical."
      ],
      "f": [
@@ -509,17 +509,17 @@
      "info": "He is admitted for IV antibiotics and nasal decongestion. After 48 hours his pain, fever and lid swelling are all worse. A coronal slice of his CT is shown. The rest of the scan shows no orbital abscess and no intracranial collection.",
      "q": "What is the most appropriate next step?",
      "o": [
-      "Continue IV antibiotics for another five days",
-      "Endoscopic marsupialisation of the frontal sinus",
-      "Trephination of the frontal sinus through its floor, with culture and irrigation",
-      "Antral washout",
+      "Five more days of IV antibiotics",
+      "Endoscopic frontal marsupialisation",
+      "Frontal trephination with culture",
+      "Maxillary antral washout",
       "Contrast MRI with venography"
      ],
      "a": 2,
      "ex": "When pain, fever or lid swelling get worse despite 48 hours of treatment, trephine the frontal sinus. Make a short incision below the medial end of the eyebrow and go through the sinus floor. Send pus for culture, then irrigate through a tube until methylene blue reaches the nose, which shows the drainage pathway is open. Endoscopic frontal drainage is the modern alternative.",
      "no": [
       "Worsening at 48 hours is exactly the trigger to drain the sinus.",
-      "Marsupialisation is the treatment for a *mucocele*.",
+      "Marsupialisation is the treatment for a mucocele.",
       null,
       "Antral washout is for the maxillary sinus, and is rarely needed now.",
       "MRI with venography is for suspected intracranial or cavernous sinus spread. The CT shows none, and he has no neurological signs."
@@ -567,11 +567,11 @@
      "info": "His 4-year-old nephew is on the children's ward with a cold and fever. His sister asks whether the boy could get \"the same forehead infection\".",
      "q": "What is the most accurate answer?",
      "o": [
-      "Yes. The frontal sinus is the commonest site in children",
-      "No. The frontal sinus appears only around the sixth year, so in young children the ethmoids are the usual site",
-      "No. Children cannot get sinusitis until all the sinuses have formed",
-      "Yes, but only if he dives",
-      "No. Only the sphenoid is present at his age"
+      "Yes; the frontal is the commonest site in children",
+      "No; the frontal sinus is not yet formed",
+      "No; children cannot get sinusitis",
+      "Yes; the frontal sinus is present from birth",
+      "No; only the sphenoid is present at 4"
      ],
      "a": 1,
      "ex": "The maxillary and ethmoid sinuses are present at birth. The frontal sinus appears around the sixth year, and the sphenoid later in childhood. That is why ethmoiditis is the sinusitis of infants, and frontal sinusitis an adult disease.",
@@ -579,8 +579,8 @@
       "The frontal sinus has not yet formed at his age.",
       null,
       "Infants get ethmoiditis, and the maxillary sinus can be infected from birth.",
-      "Diving cannot infect a sinus that has not yet formed.",
-      "The sphenoid is the *last* to develop."
+      "The frontal sinus appears only around the sixth year.",
+      "The sphenoid is the last to develop."
      ],
      "f": [
       "dev1",
@@ -601,11 +601,11 @@
     {
      "q": "What is the most important thing to do first?",
      "o": [
-      "Agree with the triage plan, since the lid swelling is the main finding",
-      "Open the lids and check visual acuity, colour vision, pupils (including a relative afferent defect), eye movements and proptosis, and examine the other eye",
-      "Arrange contrast CT before examining him, so as not to distress him",
-      "Take an endoscopic middle meatal swab",
-      "Start IV antibiotics and reassess the eye in 24 hours"
+      "Agree with the preseptal triage plan",
+      "Open the lids and examine the eye fully",
+      "Contrast CT before examining him",
+      "An endoscopic middle meatal swab",
+      "IV antibiotics; reassess in 24 hours"
      ],
      "a": 1,
      "ex": "A swollen eye in a child with a cold is an emergency until the orbit has been assessed. A classic pitfall is calling an orbital abscess preseptal cellulitis without checking vision and eye movements. Check acuity, colour vision, pupils, eye movements and proptosis, examine the other eye for spread to the cavernous sinus, and repeat these checks over time.",
@@ -625,14 +625,14 @@
      "sec": "Complications"
     },
     {
-     "info": "Visual acuity is 6/9 on the right and 6/6 on the left. Colour vision is normal and there is no relative afferent pupillary defect. The right eye is pushed forward and slightly down and out, with mild chemosis. Movements are painful, and adduction is limited. The left eye is normal.",
+     "info": "Visual acuity is 6/6 on both sides. Colour vision is normal and there is no relative afferent pupillary defect. The right eye is pushed forward and slightly down and out, with mild chemosis. Movements are painful, and adduction is limited. The left eye is normal.",
      "q": "What is the most appropriate immediate plan?",
      "o": [
-      "Oral co-amoxiclav suspension with review in clinic in 48 hours",
-      "Admit, IV ceftriaxone 50 to 80 mg/kg with metronidazole, nasal decongestant, contrast CT of the sinuses, orbits and brain, and early involvement of ophthalmology",
-      "Immediate external drainage of the orbit without imaging",
-      "Contrast MRI with venography as the first imaging",
-      "IV antibiotics alone, with CT only if he is no better at 48 hours"
+      "Oral co-amoxiclav; review in 48 hours",
+      "Admit, IV antibiotics, contrast CT now",
+      "Immediate external orbital drainage",
+      "Contrast MRI with venography first",
+      "IV antibiotics; CT only if no better"
      ],
      "a": 1,
      "ex": "He has orbital signs, so he needs admission, IV antibiotics and nasal decongestion. In children the antibiotic is ceftriaxone 50 to 80 mg/kg with metronidazole, or IV co-amoxiclav according to local policy. He also needs contrast CT of the sinuses, orbits and brain, and ophthalmology involved early. In a child his age the ethmoids are the usual source, through the paper-thin lamina papyracea or by thrombophlebitis of the ethmoidal veins.",
@@ -756,11 +756,11 @@
     {
      "q": "Which investigation matters most, and why?",
      "o": [
-      "Plain skull X-ray, to show erosion of the frontal bone",
+      "Plain skull X-ray for frontal erosion",
       "Ultrasound and aspiration of the swelling",
-      "Contrast CT of the sinuses, orbits and brain, because an extradural abscess often lies beneath",
-      "Lumbar puncture, to exclude meningitis",
-      "No imaging. Treat with antibiotics and review"
+      "Contrast CT, for an extradural abscess",
+      "Lumbar puncture to exclude meningitis",
+      "No imaging; antibiotics and review"
      ],
      "a": 2,
      "ex": "Missing the extradural abscess that often lies beneath a Pott's puffy tumour is a named pitfall. A suspected complication calls for contrast CT of the sinuses, orbits *and* brain. Intracranial complications include meningitis, extradural, subdural and frontal lobe abscess, and cavernous sinus thrombosis.",
@@ -806,10 +806,10 @@
     {
      "q": "What is the most appropriate management?",
      "o": [
-      "IV ceftriaxone 2 g once daily, changing to oral treatment at 48 hours",
-      "IV ceftriaxone 2 g twice daily with metronidazole, involve neurosurgery, then drainage, trephination and removal of sequestra",
-      "Endoscopic marsupialisation of the frontal sinus",
-      "Needle aspiration of the forehead swelling, with oral co-amoxiclav",
+      "IV ceftriaxone 2 g once daily, then oral",
+      "Ceftriaxone twice daily, metronidazole, drainage",
+      "Endoscopic frontal marsupialisation",
+      "Aspiration and oral co-amoxiclav",
       "Oral co-amoxiclav for six weeks"
      ],
      "a": 1,
@@ -951,11 +951,11 @@
     {
      "q": "Which combination is most appropriate?",
      "o": [
-      "Contrast MRI with venography, IV ceftriaxone 2 g twice daily with metronidazole, and neurosurgery and ophthalmology involved",
-      "Non-contrast CT of the sinuses only, and IV ceftriaxone 2 g once daily",
+      "Contrast MRV; ceftriaxone and metronidazole",
+      "Non-contrast CT, IV ceftriaxone once daily",
       "Oral co-amoxiclav and a nasal steroid",
       "Lumbar puncture before any imaging",
-      "Urgent external ethmoidectomy before any imaging"
+      "External ethmoidectomy before imaging"
      ],
      "a": 0,
      "ex": "Intracranial or cavernous sinus spread is confirmed with contrast MRI with venography, or with contrast CT. Treat it at the intracranial dose of ceftriaxone (2 g twice daily) with metronidazole, and involve neurosurgery and ophthalmology.",
@@ -1104,7 +1104,7 @@
      "sec": "Subtypes and variants"
     },
     {
-     "info": "Her bone CT (shown below) confirms a mucocele, with thinned, remodelled bone around it. Before surgery she develops deep orbital pain on the left, with double vision from palsies of the third, fourth and sixth nerves. Within a day her left visual acuity falls to 6/36. The right eye is entirely normal, and she has no fever.",
+     "info": "Her bone CT (shown below) shows the opacity is a mucocele arising from the posterior ethmoid and expanding into the sphenoid, with thinned, remodelled bone. Before surgery she develops deep orbital pain on the right, with double vision from palsies of the third, fourth and sixth nerves. Within a day her right visual acuity falls to 6/36. The left eye is entirely normal, and she has no fever.",
      "q": "Which syndrome does this represent?",
      "o": [
       "Superior orbital fissure syndrome",
@@ -1184,7 +1184,7 @@
       "Clarithromycin by weight"
      ],
      "a": 1,
-     "ex": "She has a complication of sinusitis involving bone, with orbital lid swelling, so she needs admission and IV treatment. For children that means ceftriaxone 50 to 80 mg/kg with metronidazole, or IV co-amoxiclav according to local policy, together with imaging.",
+     "ex": "She has a complication of sinusitis involving bone, with orbital lid swelling, so she is treated like an orbital complication: admission and IV treatment. For children that means ceftriaxone 50 to 80 mg/kg with metronidazole, or IV co-amoxiclav according to local policy, together with imaging.",
      "no": [
       "62.5 mg four times a day is the correct *uncomplicated* dose for her age (1 to 11 months). It is the wrong treatment for osteomyelitis.",
       null,
@@ -1211,11 +1211,11 @@
     {
      "q": "Can acute bacterial rhinosinusitis be diagnosed on day 4?",
      "o": [
-      "No. Bacterial infection is only diagnosed after 10 days",
-      "Yes. Severe symptoms from the start (high fever and purulent discharge) suggest it, and she also meets the criteria",
-      "No. A CT showing a fluid level is needed first",
-      "Yes, because the discharge is discoloured",
-      "No. Culture is needed first"
+      "No; only after 10 days",
+      "Yes; severe onset meets the criteria",
+      "No; a CT fluid level is needed first",
+      "Yes; the discharge is discoloured",
+      "No; culture is needed first"
      ],
      "a": 1,
      "ex": "Besides double sickening, severe symptoms from the start (high fever and purulent discharge) also suggest bacterial disease. She also has three criteria: discoloured discharge on one side, severe pain on one side, and fever above 38 °C. Swimming is a predisposing factor.",
@@ -1223,7 +1223,7 @@
       "The 10-day rule separates a cold from post-viral disease, not from bacterial infection.",
       null,
       "Uncomplicated acute disease is not imaged.",
-      "Discoloured mucus *alone* does not mean bacteria. Here it is one of several criteria.",
+      "Discoloured mucus alone does not mean bacteria. Here it is one of several criteria.",
       "Culture is kept for severe, failing or immunocompromised cases."
      ],
      "f": [
@@ -1264,17 +1264,17 @@
      "q": "What is the best explanation for her hoarse voice and productive cough?",
      "o": [
       "Early cavernous sinus thrombosis",
-      "Descending infection from discharge running down the pharynx",
-      "A side effect of antihistamines",
+      "Infected discharge running down the pharynx",
+      "A separate bacterial pneumonia",
       "Sphenoid pain referred to the larynx",
-      "An unrelated second viral infection that needs separate antibiotics"
+      "A second viral infection needing antibiotics"
      ],
      "a": 1,
      "ex": "Infected discharge running down the pharynx causes pharyngitis, laryngitis and bronchitis. The infected sinus can also act as a focus for disease elsewhere in the body.",
      "no": [
       "Cavernous sinus thrombosis causes eye signs and toxicity, not hoarseness.",
       null,
-      "She is not taking antihistamines. Their problem is that they thicken mucus.",
+      "The cough and hoarseness have a simple shared cause; nothing suggests pneumonia.",
       "Sphenoid pain is felt at the vertex, the occiput or the mastoid.",
       "The cough has a simple shared cause. No second antibiotic is needed."
      ],

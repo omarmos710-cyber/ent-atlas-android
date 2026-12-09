@@ -115,7 +115,7 @@
      "q": "Which treatment is most appropriate now?",
      "o": [
       "Gentamicin drops as first line",
-      "Ofloxacin 0.3% drops, 10 drops twice daily with tragal pumping, for 1 to 2 weeks after debridement, keeping water out",
+      "Ofloxacin drops after aural toilet",
       "Oral ciprofloxacin for 6 weeks",
       "Boric acid powder alone",
       "No treatment until surgery"
@@ -123,7 +123,7 @@
      "a": 1,
      "ex": "Topical antibiotic drops are the main treatment once the ear is clean. They reach far higher concentrations than oral antibiotics. Quinolone drops (ofloxacin or ciprofloxacin, with or without a steroid) are preferred through a perforation because they are not ototoxic. Tragal pumping pushes the drops through the perforation into the middle ear. Keep water out with cotton wool and petroleum jelly or a moulded plug, and no swimming while the ear is active. Cochrane reviews suggest topical antibiotics beat placebo and are probably more effective than systemic antibiotics, and that antibiotic drops may beat antiseptics such as boric acid.",
      "no": [
-      "Quinolones come first. Aminoglycoside drops are for active infection when quinolones fail, with warnings.",
+      "Quinolones come first; aminoglycoside drops are for active infection when quinolones fail, with warnings.",
       null,
       "Systemic antibiotics are not first line, and topical treatment works better for a discharging ear.",
       "Antibiotic drops may be more effective than antiseptics such as boric acid.",
@@ -140,20 +140,20 @@
     {
      "q": "She asks why the hole has never healed, and why the discharge keeps coming back. Which explanation is accurate?",
      "o": [
-      "The drum lacks a blood supply",
-      "Squamous epithelium has grown round the edge of the hole to meet the mucosa, so it behaves like a lined fistula; reinfection comes through the tube, through water in the canal, and from biofilms",
-      "A cholesteatoma always keeps it open",
+      "The drum has no blood supply",
+      "Lined edge; reinfection via tube, water, biofilm",
+      "A cholesteatoma keeps it open",
       "The ossicles hold it open",
       "Her antibodies are deficient"
      ],
      "a": 1,
      "ex": "Once the squamous epithelium of the drum grows round the edge of the hole and meets the mucosa on the inside, the perforation behaves like a lined fistula and will not close on its own. Infection ascends from the nose, sinuses, adenoids and tonsils, and nose blowing pushes secretions into the middle ear. Water enters through the perforation during bathing or swimming. Bacteria, particularly *Pseudomonas aeruginosa*, form biofilms that shield them from antibiotics and immune cells, which explains relapses after apparently successful treatment.",
      "no": [
-      "This is not the mechanism given.",
+      "The drum has a blood supply; the hole persists because epithelium lines its edge.",
       null,
       "This is the safe type, without cholesteatoma.",
-      "This is not the mechanism given.",
-      "This is not the mechanism given."
+      "The ossicles do not keep a perforation open.",
+      "There is no immune defect; reinfection comes through the tube, water and biofilms."
      ],
      "f": [
       "p1",
@@ -164,20 +164,20 @@
     {
      "q": "She says she hears better when the ear is wet. Why?",
      "o": [
-      "The discharge improves bone conduction",
-      "The discharge shields the round window and restores a phase difference between the windows",
+      "Discharge improves bone conduction",
+      "Fluid shields the round window",
       "Wet ears have a smaller perforation",
-      "The fluid fills the cochlea",
-      "She is imagining it"
+      "Fluid fills the cochlea",
+      "Discharge damps the stapedius reflex"
      ],
      "a": 1,
      "ex": "The hearing loss is conductive, of variable degree, and rarely over 50 dB. Some patients hear better when the ear is wet, because the discharge shields the round window and restores a phase difference between the windows.",
      "no": [
-      "This is not the explanation.",
+      "Bone conduction is unchanged; the effect is on the window phase.",
       null,
       "The perforation does not change size.",
       "The fluid is in the middle ear, not the cochlea.",
-      "This is a recognised phenomenon."
+      "The reflex is not the mechanism; window shielding is."
      ],
      "f": [
       "cf2",
@@ -198,9 +198,9 @@
     {
      "q": "Which topical option is most appropriate now?",
      "o": [
-      "Continue ciprofloxacin drops for another month",
-      "Gentamicin with hydrocortisone drops for up to about two weeks, warning him to stop if his hearing worsens or he becomes dizzy, ideally after a hearing test",
-      "Never use aminoglycoside drops through a perforation under any circumstances",
+      "Ciprofloxacin drops for another month",
+      "Gentamicin-hydrocortisone for up to two weeks",
+      "Never use aminoglycoside drops at all",
       "Neomycin drops for three months",
       "Stop all drops and wait"
      ],
@@ -209,7 +209,7 @@
      "no": [
       "The organism is resistant to ciprofloxacin.",
       null,
-      "This is Dhingra's view. In practice, short courses for active infection are accepted, with warnings.",
+      "This is Dhingra's view; in practice short courses for active infection are accepted, with warnings.",
       "The accepted limit is up to about two weeks, for active infection only.",
       "The ear is actively infected and needs treatment."
      ],
@@ -225,7 +225,7 @@
      "q": "When would you add a systemic antibiotic?",
      "o": [
       "Always, with any drops",
-      "Only for spreading infection, complications or failure of topical treatment, chosen by culture",
+      "Spread, complications, or topical failure",
       "Never in chronic otitis media",
       "As first line, before any drops",
       "Only for fungal infection"
@@ -237,7 +237,7 @@
       null,
       "They have a place in spreading infection, complications and failure.",
       "Drops come first.",
-      "This is not the rule."
+      "Fungal infection is treated topically; this is not the rule."
      ],
      "f": [
       "m6"
@@ -315,9 +315,9 @@
      "q": "What do these features suggest, and what follows?",
      "o": [
       "Mucosal disease; quinolone drops only",
-      "Squamous (unsafe) disease, probably cholesteatoma; high-resolution CT is now justified",
-      "Granular myringitis; topical steroid",
-      "Normal finding; reassure",
+      "Squamous disease; HRCT now justified",
+      "Granular myringitis; steroid drops",
+      "A normal finding; reassure",
       "Otitis externa; wick and drops"
      ],
      "a": 1,
@@ -349,19 +349,19 @@
      "q": "What does an air-bone gap of this size suggest?",
      "o": [
       "Nothing beyond the perforation",
-      "Ossicular discontinuity, often erosion of the long process of the incus",
+      "Erosion of the long process of the incus",
       "Cochlear damage",
       "Otosclerosis of the stapes",
-      "Malingering"
+      "Non-organic hearing loss"
      ],
      "a": 1,
      "ex": "An air-bone gap over about 40 dB suggests ossicular discontinuity, often erosion of the long process of the incus. The long process is a vascular watershed and erodes first.",
      "no": [
       "A gap this large suggests more than the hole alone.",
       null,
-      "An air-bone gap is conductive. Cochlear damage would show in the bone conduction.",
-      "This is not suggested in a discharging chronic ear.",
-      "This is a recognised pattern."
+      "An air-bone gap is conductive; cochlear damage would show in the bone conduction.",
+      "Otosclerosis is not suggested; in chronic otitis media a gap this size points to incus erosion.",
+      "This is a recognised pattern of chronic otitis media."
      ],
      "f": [
       "dx2",
@@ -372,9 +372,9 @@
     {
      "q": "Does he need a CT before surgery?",
      "o": [
-      "Yes, in every chronic ear",
-      "No. CT is not routine for mucosal disease; it is for suspected cholesteatoma or complications, or before revision surgery",
-      "Yes, MRI instead",
+      "Yes, CT in every chronic ear",
+      "No; CT is not routine in mucosal disease",
+      "Yes, MRI instead of CT",
       "Only if the gap is small",
       "Only if he wants a hearing aid"
      ],
@@ -396,10 +396,10 @@
      "q": "What best predicts a successful tympanoplasty in him?",
      "o": [
       "A wet ear at the time of surgery",
-      "Air passing through the perforation on Valsalva, and a normal opposite ear",
+      "Air through the hole on Valsalva",
       "A larger perforation",
-      "A preceding cortical mastoidectomy alone",
-      "His age"
+      "A preceding cortical mastoidectomy",
+      "Younger age at surgery"
      ],
      "a": 1,
      "ex": "Once the ear has been dry for some weeks, tympanoplasty (myringoplasty, with ossicular reconstruction if needed) restores a closed, protected middle ear. Success is 60 to 90%, and higher when air passes through the perforation on Valsalva, a sign of a working tube. The other ear predicts how well the Eustachian tube works.",
@@ -419,10 +419,10 @@
      "q": "When is a mastoidectomy added?",
      "o": [
       "Always, with tympanoplasty",
-      "For discharge that persists despite proper medical treatment; alone it does not improve drum closure",
+      "For discharge despite medical treatment",
       "Never in chronic otitis media",
       "Only in children",
-      "Only for hearing improvement"
+      "To improve the hearing result"
      ],
      "a": 1,
      "ex": "Mastoidectomy is for discharge that persists despite proper medical treatment. A cortical mastoidectomy may be combined with tympanoplasty, but on its own it does not improve the rate of drum closure.",
@@ -441,10 +441,10 @@
     {
      "q": "If he declines surgery, what can be offered?",
      "o": [
-      "Nothing",
-      "A hearing aid, ideally once the ear is dry, with water kept out of the ear",
+      "Nothing can be offered",
+      "A hearing aid, once the ear is dry",
       "Lifelong oral antibiotics",
-      "Eustachian tube balloon dilatation",
+      "Eustachian tube balloon dilation",
       "Aminoglycoside drops as prevention"
      ],
      "a": 1,
@@ -512,11 +512,11 @@
     {
      "q": "Besides treating the ear, what else matters?",
      "o": [
-      "Treating his adenoids, tonsils and sinuses, and teaching him to avoid hard nose blowing",
-      "Eustachian tube balloon dilatation",
+      "Adenoids, tonsils, sinuses; gentle nose blowing",
+      "Eustachian tube balloon dilation",
       "Lifelong antibiotic prophylaxis",
-      "Grommet in the perforation",
-      "Nothing outside the ear matters"
+      "A grommet in the perforation",
+      "Septoplasty"
      ],
      "a": 0,
      "ex": "Most cases follow repeated acute otitis media in childhood, or a perforation from acute necrotising otitis or trauma, and chronic effusion and tubal dysfunction keep the mucosa inflamed. Infection ascends through the tube from the nose, sinuses, adenoids and tonsils, especially in children, and nose blowing pushes secretions up. Treat infected tonsils, adenoids and sinuses, and allergy, and avoid hard nose blowing. No treatment of the Eustachian tube itself has proven benefit. Chronic suppurative otitis media is a common cause of preventable hearing loss worldwide, especially where crowding, poverty and limited care allow acute infections to go untreated.",
@@ -525,7 +525,7 @@
       "No treatment of the Eustachian tube has proven benefit.",
       "This is not a treatment for chronic otitis media.",
       "A perforation already ventilates the middle ear.",
-      "The nose, sinuses, adenoids and tonsils feed the infection."
+      "Nothing suggests a deviated septum; the adenoids, tonsils and sinuses are the targets."
      ],
      "f": [
       "m7",
@@ -538,11 +538,11 @@
     {
      "q": "Which drop regimen fits a child?",
      "o": [
-      "Quinolone drops three times daily for two weeks (WHO)",
+      "Quinolone drops three times daily for two weeks",
       "Gentamicin drops for six weeks",
       "Ofloxacin 10 drops twice daily",
-      "Oral ciprofloxacin",
-      "Neomycin powder"
+      "Oral ciprofloxacin for two weeks",
+      "Neomycin powder insufflation"
      ],
      "a": 0,
      "ex": "The WHO pocket book for children uses quinolone drops three times daily for two weeks. The ofloxacin 0.3% regimen of 10 drops twice daily is licensed from 12 years.",
@@ -562,9 +562,9 @@
      "q": "His mother asks what long-term damage the ear can do. Which statement is accurate?",
      "o": [
       "Only a perforation, nothing else",
-      "Ossicular erosion (long process of the incus first), high-frequency sensorineural loss from toxins crossing the round window, tympanosclerosis, and rarely mastoiditis, facial palsy, labyrinthitis or intracranial infection in a flare",
-      "Complications are as common as in cholesteatoma",
-      "Only sensorineural loss at low frequencies",
+      "Incus erosion and high-tone loss",
+      "As many complications as cholesteatoma",
+      "Low-frequency sensorineural loss",
       "No effect on hearing"
      ],
      "a": 1,

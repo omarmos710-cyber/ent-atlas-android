@@ -145,19 +145,19 @@
      "q": "Which bedside balance finding is normal for his age?",
      "o": [
       "Standing on one foot for about 5 seconds",
-      "Dix-Hallpike in every child",
+      "Standing on one foot for 2 seconds only",
       "Standing on one foot for 10 seconds",
-      "Posturography as the first balance test",
-      "Caloric testing at the bedside"
+      "Falling to one side on Romberg",
+      "Catch-up saccade on head impulse"
      ],
      "a": 0,
      "ex": "Grade the examination to the child's cooperation. Look at the ears, with pneumatic otoscopy for a fistula sign. Look for spontaneous and gaze-evoked nystagmus, ideally with Frenzel lenses or video goggles, avoiding extreme gaze where physiological nystagmus appears. For the head impulse test the child fixes on a cartoon picture while the head is turned quickly through about 15 degrees. In the head-shake test, the eyes are closed and the head tilted down 30 degrees and shaken 20 times. A child should stand on one foot briefly at 30 months, 2 seconds at 3 years, 5 seconds at 4 years and 10 seconds at 5 years. Add Romberg and Unterberger tests, gait, and cerebellar and cranial nerve examination. The Dix-Hallpike is done only if the history suggests positional vertigo, and blood pressure lying and standing if spells are presyncopal.",
      "no": [
       null,
-      "The Dix-Hallpike is only done when the history suggests positional vertigo.",
+      "2 seconds is expected at 3 years; at 4 he should manage about 5.",
       "Ten seconds is expected at 5 years, not at 4.",
-      "Posturography is only from about 3 years and needs a lab; bedside tests come first.",
-      "Calorics are a laboratory test, done where available and tolerated."
+      "This is abnormal.",
+      "This marks a weak canal."
      ],
      "f": [
       "a2"
@@ -237,7 +237,7 @@
      "q": "What is the likely diagnosis, and what needs a closer look?",
      "o": [
       "Ménière's disease with migraine",
-      "Vestibular migraine; review the aura",
+      "Vestibular migraine; MRI and neurology",
       "Benign paroxysmal vertigo of childhood",
       "Recurrent vestibular neuritis",
       "Psychogenic (functional) dizziness"
@@ -249,7 +249,7 @@
       null,
       "She is a teenager and her attacks last hours, not seconds.",
       "Neuritis is a single attack lasting days.",
-      "She has objective migraine features; this is not a diagnosis of exclusion."
+      "Functional dizziness is a diagnosis of exclusion; her attacks have clear migraine features."
      ],
      "f": [
       "vm1",
@@ -349,7 +349,7 @@
    "title": "Episodic vertigo after a bump",
    "kind": "Clinic",
    "level": "Hard",
-   "stem": "A 10-year-old with a mild sensorineural loss has had two episodes of vertigo with a step down in hearing, each after a minor knock to the head in football. Another clinic called it Ménière's disease. A third child, a 12-year-old, had brief vertigo on lying down and rolling over beginning a week after a fall from a bicycle.",
+   "stem": "A 10-year-old with a mild sensorineural loss has had two episodes of vertigo with a step down in hearing, each after a minor knock to the head in football. Another clinic called it Ménière's disease. A second child, a 12-year-old, had brief vertigo on lying down and rolling over beginning a week after a fall from a bicycle.",
    "steps": [
     {
      "q": "What is likely in the first child, and in the second?",
@@ -367,7 +367,7 @@
       null,
       "BPVC has no trigger and no hearing loss.",
       "The first loss is structural and stepwise; the second is positional after a fall.",
-      "Neuritis is continuous for days, not positional."
+      "Two stepwise drops after trivial knocks on a background sensorineural loss suggest an enlarged aqueduct, and neuritis is continuous for days, not positional."
      ],
      "f": [
       "im1",
@@ -378,7 +378,7 @@
      "sec": "Causes"
     },
     {
-     "info": "A fourth child, 11, has had dizziness since a fall, now with neck pain resolved, but has missed two months of school. A fifth, 13, gets brief vertigo at the end of each day after hours on a tablet, with headache. A sixth has a perforated ear and became unsteady with oscillopsia after gentamicin drops, with normal hearing.",
+     "info": "A third child, 11, has had dizziness since a fall, now with neck pain resolved, but has missed two months of school. A fourth, 13, gets brief vertigo at the end of each day after hours on a tablet, with headache. A fifth has a perforated ear and became unsteady with oscillopsia after gentamicin drops, with normal hearing.",
      "q": "Which set of causes best fits the three children?",
      "o": [
       "All three need MRI",
