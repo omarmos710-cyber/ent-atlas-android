@@ -1,0 +1,449 @@
+{
+ "topic": "nfb",
+ "facts": {
+  "df1": "A child with unilateral foul-smelling nasal discharge has a foreign body until excluded; other causes of one-sided bloodstained discharge are rhinolith, nasal diphtheria, myiasis, sinusitis and rarely a tumour",
+  "fb1": "Foreign bodies: inorganic (beads, buttons, pebbles, toys) may stay silent; organic (seeds, peas, nuts, paper, sponge) swell and inflame early; button batteries leak alkali and produce currents that destroy mucosa within hours; paired magnets cause pressure necrosis; iatrogenic pledgets",
+  "fb2": "Features: insertion seen, or one-sided obstruction with foul, sometimes bloodstained discharge and nostril excoriation; the object lies on the floor or between septum and inferior turbinate in granulation; radiograph only for radio-opaque objects and batteries (double ring)",
+  "fb3": "Removal: soft objects with forceps under good light after decongestant (xylometazoline 0.05% in children 6 to 12); round objects with a blunt hook or Eustachian catheter passed beyond and drawn forward, never forceps; positive pressure (mother's kiss) in a cooperative child, successful in about 60%",
+  "fb4": "General anaesthesia for uncooperative children and posterior or impacted objects: cuffed tube, head extended (Rose's position), nasopharyngeal pack, endoscope; then check both nostrils and ears; antiseptic cream for infection, oral antibiotics only for cellulitis",
+  "fb5": "Button batteries and paired magnets are removed immediately, without drops or water (which speed the burn); check for septal necrosis and perforation",
+  "fb6": "Complications: rhinitis, sinusitis, epistaxis, septal perforation, rhinolith, inhalation during removal",
+  "rl1": "Rhinolith: calcium and magnesium salts around a nucleus (exogenous foreign body, or endogenous clot or secretions), growing over years and eroding septum or lateral wall; adults with one-sided obstruction, foul bloodstained discharge, epistaxis or pain; grey-brown or greenish-black, stony-hard, brittle mass in granulation; radiograph or CT shows calcification",
+  "rl2": "Rhinolith removal under general anaesthesia through the nostril, breaking large stones; rarely lateral rhinotomy",
+  "my1": "Myiasis: flies (Chrysomya) drawn by foul discharge of atrophic rhinitis, syphilis, leprosy, rhinosporidiosis or wounds lay about 200 eggs that hatch within a day; in India mostly August to October",
+  "my2": "Myiasis features: first three or four days irritation, sneezing, watering eyes, headache, thin bloodstained discharge or epistaxis; swollen lids and lips; maggots crawl out with a foul smell; they destroy nose, sinuses, face, palate and eye, form fistulae, and can cause meningitis and death",
+  "my3": "Myiasis management: pick out visible maggots (they retreat from light), chloroform water, turpentine or ivermectin to kill them over several sessions, warm saline douches, systemic ivermectin and antibiotics, isolation under a net, endoscopy and imaging, treat the cause",
+  "my4": "Doses: ivermectin 200 micrograms/kg by mouth, repeated after 24 to 48 hours if larvae persist, not under 15 kg or in pregnancy; co-amoxiclav 625 mg three times a day for 5 to 7 days for secondary infection",
+  "sy1": "Synechiae: scar bands where raw septal and lateral surfaces touch after septal or sinus surgery, polypectomy, foreign body removal, fracture reduction, cautery, packing or ulceration; obstruction and blocked sinus drainage",
+  "sy2": "Synechiae: divide and keep apart with a silastic sheet for about one to three weeks; prevent by avoiding opposing raw areas and splinting after septal and turbinate surgery",
+  "pt1": "Pitfalls: antibiotics for one-sided discharge in a child without looking, grasping a bead with forceps and pushing it back, drops into a nose with a button battery"
+ },
+ "cases": [
+  {
+   "id": "nf1",
+   "title": "A smelly nostril in a toddler",
+   "kind": "Paediatric",
+   "level": "Medium",
+   "stem": "A 3-year-old girl has had a foul-smelling, sometimes bloodstained discharge from her right nostril for three weeks. Two courses of antibiotics from her GP have not helped. Her left nostril is clear and the skin under the right nostril is sore.",
+   "steps": [
+    {
+     "q": "What must be excluded first?",
+     "o": [
+      "Bilateral sinusitis",
+      "A foreign body in the right nostril",
+      "Adenoid hypertrophy",
+      "Allergic rhinitis",
+      "A nasal tumour"
+     ],
+     "a": 1,
+     "ex": "If a child presents with unilateral, foul-smelling nasal discharge, a foreign body must be excluded. Other causes of one-sided bloodstained discharge in a child are rhinolith, nasal diphtheria, myiasis, sinusitis and, rarely, a tumour. Features are one-sided obstruction and foul, sometimes bloodstained discharge with excoriation of the nostril; the object often lies on the floor or between the septum and inferior turbinate, buried in granulation. Treating one-sided discharge with antibiotics without looking is a named pitfall.",
+     "no": [
+      "The discharge is one-sided.",
+      null,
+      "Adenoids give bilateral obstruction.",
+      "Allergy gives clear bilateral discharge.",
+      "Tumours are rare; a foreign body is the usual cause."
+     ],
+     "f": [
+      "df1",
+      "fb2",
+      "pt1"
+     ],
+     "sec": "Differential diagnosis"
+    },
+    {
+     "info": "She is calm. A smooth, round plastic bead is seen in the right nostril.",
+     "q": "What is the first attempt at removal?",
+     "o": [
+      "Grasp it with crocodile forceps",
+      "Positive pressure: the mother's kiss",
+      "General anaesthesia straight away",
+      "Saline drops to float it out",
+      "Leave it to come out on its own"
+     ],
+     "a": 1,
+     "ex": "In a cooperative child with an occlusive object, positive pressure comes first: a parent blows into the child's mouth while the clear nostril is blocked (the mother's kiss), or a bag-valve device is used. A systematic review found it successful in about 60% of children with no adverse effects reported.",
+     "no": [
+      "Forceps push a round object deeper.",
+      null,
+      "She is cooperative, so simpler methods come first.",
+      "This is not a removal method.",
+      "It will not, and it causes infection."
+     ],
+     "f": [
+      "fb3"
+     ],
+     "sec": "Foreign bodies"
+    },
+    {
+     "info": "The mother's kiss does not work.",
+     "q": "How should the bead now be removed?",
+     "o": [
+      "Forceps grasp under good light",
+      "Blunt hook passed beyond it",
+      "Suction only",
+      "Push it into the nasopharynx",
+      "Irrigate the nose"
+     ],
+     "a": 1,
+     "ex": "Round, smooth objects are removed with a blunt hook or a Eustachian catheter passed beyond the object and drawn forwards along the floor, never forceps, which push it deeper. Soft objects such as paper or cotton are taken with forceps under good light, after a topical decongestant (for example xylometazoline 0.05% in children 6 to 12 years). Grasping a bead with forceps is a named pitfall.",
+     "no": [
+      "Forceps push a round object backwards.",
+      null,
+      "A hook passed beyond the bead is standard; suction often fails on a smooth bead.",
+      "It could be inhaled.",
+      "Water may push it back."
+     ],
+     "f": [
+      "fb3",
+      "pt1",
+      "fb1"
+     ],
+     "sec": "Foreign bodies"
+    },
+    {
+     "q": "What is done once it is out?",
+     "o": [
+      "Discharge without further look",
+      "Check both nostrils and ears",
+      "Oral antibiotics for two weeks",
+      "CT of the sinuses",
+      "Cautery of the area"
+     ],
+     "a": 1,
+     "ex": "Afterwards look at both nostrils and the ears, because children often place more than one object. Infection after removal is treated with topical antiseptic cream (chlorhexidine-neomycin or mupirocin); oral antibiotics are only for cellulitis. Complications of a nasal foreign body include rhinitis, sinusitis, epistaxis, septal perforation and rhinolith formation.",
+     "no": [
+      "Children often insert more than one object.",
+      null,
+      "Cream suffices unless there is cellulitis.",
+      "This is not routine.",
+      "This is not needed."
+     ],
+     "f": [
+      "fb4",
+      "fb6"
+     ],
+     "sec": "Foreign bodies"
+    },
+    {
+     "info": "Another child, a 5-year-old boy who will not be examined, has a pea impacted far back in the left nose, swollen and buried in granulation.",
+     "q": "How is it removed safely?",
+     "o": [
+      "In clinic with the child held",
+      "GA, cuffed tube, nasopharyngeal pack",
+      "GA without a pack",
+      "Push it back into the throat",
+      "Forceps in clinic under sedation"
+     ],
+     "a": 1,
+     "ex": "Uncooperative children and posterior or impacted objects are removed under general anaesthesia with a cuffed tube, the head extended (Rose's position) and a pack in the nasopharynx to prevent inhalation; an endoscope helps to find it. Organic objects such as seeds, peas, beans and nuts absorb water, swell and cause early inflammation, whereas inorganic ones may stay silent for a long time. Inhalation during removal is a recognised complication.",
+     "no": [
+      "He is uncooperative and the object is impacted.",
+      null,
+      "The pack prevents inhalation.",
+      "It could be inhaled.",
+      "An impacted posterior object in an uncooperative child needs GA with airway protection."
+     ],
+     "f": [
+      "fb4",
+      "fb1",
+      "fb6"
+     ],
+     "sec": "Foreign bodies"
+    }
+   ],
+   "take": "One-sided foul discharge in a child is a foreign body until proven otherwise. Try the mother's kiss first; use a blunt hook, never forceps, for a bead; GA with a cuffed tube and pack for the uncooperative; then check the other nostril and the ears."
+  },
+  {
+   "id": "nf2",
+   "title": "A battery up the nose",
+   "kind": "On call",
+   "level": "Hard",
+   "stem": "A 4-year-old boy pushed something shiny up his left nostril an hour ago. A radiograph shows a round metallic object with a double ring.",
+   "steps": [
+    {
+     "q": "What is it, and how urgent is removal?",
+     "o": [
+      "A coin; elective removal",
+      "Button battery; remove immediately",
+      "A bead; positive pressure next week",
+      "A magnet; observe",
+      "A coin; let it pass"
+     ],
+     "a": 1,
+     "ex": "A double ring on the radiograph means a button (disc) battery. It leaks alkali and produces electrical currents that destroy mucosa within hours, causing liquefactive necrosis and septal perforation, so it is removed immediately. Paired magnets on either side of the septum cause pressure necrosis and also need urgent removal. A radiograph helps with metallic or radio-opaque objects and button batteries.",
+     "no": [
+      "A double ring means a button battery.",
+      null,
+      "A battery cannot wait.",
+      "Paired magnets need urgent removal too.",
+      "It is in the nose, not the gut."
+     ],
+     "f": [
+      "fb1",
+      "fb5",
+      "fb2"
+     ],
+     "sec": "Foreign bodies"
+    },
+    {
+     "q": "What should the nurse not do?",
+     "o": [
+      "Keep him calm and nil by mouth",
+      "Instil drops or water into the nose",
+      "Call the ENT surgeon now",
+      "Prepare suction and a hook",
+      "Check the other nostril"
+     ],
+     "a": 1,
+     "ex": "Do not instil drops or water, which speed the electrical burn; putting drops into a nose with a button battery is a named pitfall. After removal, inspect for septal burns and review for necrosis and perforation.",
+     "no": [
+      "This is appropriate before removal.",
+      null,
+      "This is right.",
+      "This is right.",
+      "This is right."
+     ],
+     "f": [
+      "fb5",
+      "pt1"
+     ],
+     "sec": "Foreign bodies"
+    }
+   ],
+   "take": "A double ring on the radiograph is a button battery: remove it immediately, put nothing in the nose, and review the septum for perforation."
+  },
+  {
+   "id": "nf3",
+   "title": "A stone in an adult's nose",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 47-year-old woman has had a blocked left nose with a foul, sometimes bloodstained discharge for years. Endoscopy shows a grey-black, irregular, stony-hard mass between the septum and inferior turbinate, surrounded by granulation. CT shows it is calcified.",
+   "steps": [
+    {
+     "q": "What is it, and how did it form?",
+     "o": [
+      "Osteoma; a bone tumour",
+      "Rhinolith; salts around a nucleus",
+      "Fungal ball; Aspergillus",
+      "Carcinoma; biopsy first",
+      "Septal spur"
+     ],
+     "a": 1,
+     "ex": "A rhinolith forms by slow deposition of calcium and magnesium salts around a nucleus: a small foreign body (exogenous) or a blood clot or dried secretions (endogenous). Over years it grows into a large irregular mass that can erode the septum or lateral wall. It is more common in adults, with one-sided obstruction, foul bloodstained discharge, sometimes epistaxis or neuralgic pain. The mass is grey-brown or greenish-black, irregular, stony-hard and brittle, and a radiograph or CT shows calcification.",
+     "no": [
+      "An osteoma is smooth bone under normal mucosa; this irregular mass lies in granulation.",
+      null,
+      "It is stony-hard and calcified in the nasal cavity.",
+      "The features are of a stone.",
+      "A spur is part of the septum."
+     ],
+     "f": [
+      "rl1",
+      "df1",
+      "fb6"
+     ],
+     "sec": "Rhinolith"
+    },
+    {
+     "q": "How is it removed?",
+     "o": [
+      "In clinic with forceps in one piece",
+      "Under GA, in pieces, through the nostril",
+      "Lateral rhinotomy for every case",
+      "Dissolve it with drops",
+      "Leave it alone"
+     ],
+     "a": 1,
+     "ex": "A rhinolith is removed under general anaesthesia, usually through the nostril, breaking large stones into pieces; a lateral rhinotomy is rarely needed for very large, hard stones.",
+     "no": [
+      "A stony mass embedded in granulation is broken up and removed under GA.",
+      null,
+      "That is rarely needed, for very large hard stones.",
+      "It cannot be dissolved.",
+      "It grows and erodes."
+     ],
+     "f": [
+      "rl2"
+     ],
+     "sec": "Rhinolith"
+    }
+   ],
+   "take": "A stony, brittle, calcified mass with foul one-sided discharge in an adult is a rhinolith: remove it under general anaesthesia through the nostril, in pieces."
+  },
+  {
+   "id": "nf4",
+   "title": "Worms from the nose",
+   "kind": "On call",
+   "level": "Hard",
+   "stem": "A 58-year-old farmer with long-standing atrophic rhinitis and a very foul nose has had intense nasal irritation, sneezing, headache and bloodstained discharge for four days. Today his lids and nose are swollen and small white worms are crawling from his nostril.",
+   "steps": [
+    {
+     "info": "Nasal myiasis in other patients is shown.",
+     "img": {
+      "k": "fig:d29-1",
+      "mod": "Clinical photo",
+      "cap": "Nasal myiasis: swelling of the nose and lids with bloodstained discharge, destruction of the cheek and eye in a neglected case, and a palatal perforation (arrow).",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 29.1"
+     },
+     "q": "Why did this happen to him?",
+     "o": [
+      "Poor hygiene alone",
+      "Flies drawn by his foul discharge",
+      "He inhaled the worms",
+      "A sinus tumour",
+      "Tuberculosis"
+     ],
+     "a": 1,
+     "ex": "Flies, especially Chrysomya species, are attracted by the foul discharge of atrophic rhinitis, syphilis, leprosy, rhinosporidiosis or infected wounds. They lay about 200 eggs at a time, which hatch into larvae within a day; in India it is seen mostly from August to October. For the first three or four days there is intense irritation, sneezing, watering eyes, headache and a thin bloodstained discharge, often as epistaxis; then the lids and lips swell and maggots crawl out.",
+     "no": [
+      "Flies are drawn by a foul discharge.",
+      null,
+      "Flies lay eggs in the nose.",
+      "The worms are fly larvae.",
+      "This is myiasis."
+     ],
+     "f": [
+      "my1",
+      "my2"
+     ],
+     "sec": "Nasal myiasis"
+    },
+    {
+     "q": "How are the maggots dealt with?",
+     "o": [
+      "Forceps once, then discharge",
+      "Chloroform water, removal, ivermectin",
+      "Steroid spray",
+      "Leave them to die",
+      "Antibiotics alone"
+     ],
+     "a": 1,
+     "ex": "Pick out every visible maggot with forceps (they retreat from light into dark recesses), instil chloroform water (or turpentine, or ivermectin) to kill or suffocate them, and remove them over several sessions. Use warm saline douches, systemic ivermectin and antibiotics, isolate the patient under a net away from flies, use endoscopy and imaging to find hidden maggots, and treat the underlying disease.",
+     "no": [
+      "They retreat into recesses and need repeated sessions.",
+      null,
+      "This does not kill larvae.",
+      "They burrow and destroy tissue.",
+      "The larvae must be removed."
+     ],
+     "f": [
+      "my3"
+     ],
+     "sec": "Nasal myiasis"
+    },
+    {
+     "q": "What is the ivermectin dose?",
+     "o": [
+      "200 micrograms/kg once, repeat if needed",
+      "200 micrograms/kg daily for a month",
+      "200 micrograms/kg once, safe in pregnancy",
+      "Topical only",
+      "A tenth of that dose, once"
+     ],
+     "a": 0,
+     "ex": "Ivermectin 200 micrograms/kg by mouth as a single dose, repeated after 24 to 48 hours if larvae persist; it is not given under 15 kg or in pregnancy. Secondary infection is treated with a broad-spectrum antibiotic with anaerobic cover, for example co-amoxiclav 625 mg three times a day for 5 to 7 days. The evidence comes from case reports and series.",
+     "no": [
+      null,
+      "A single dose is repeated after 24 to 48 hours only if larvae persist.",
+      "It is avoided in pregnancy and under 15 kg.",
+      "Systemic ivermectin is used.",
+      "The dose is 200 micrograms/kg."
+     ],
+     "f": [
+      "my4"
+     ],
+     "sec": "Nasal myiasis"
+    },
+    {
+     "q": "What is the danger if it is neglected?",
+     "o": [
+      "Septal perforation only",
+      "Destruction, fistulae and meningitis",
+      "A septal haematoma",
+      "Chronic sinusitis only",
+      "Saddle nose only"
+     ],
+     "a": 1,
+     "ex": "Maggots burrow and destroy the nose, sinuses, face, palate and eye, form fistulae, and can cause meningitis and death.",
+     "no": [
+      "Maggots burrow into sinuses, palate, orbit and skull base.",
+      null,
+      "This is not the danger.",
+      "Maggots burrow widely, causing fistulae, meningitis and death.",
+      "Maggots burrow widely, causing fistulae, meningitis and death."
+     ],
+     "f": [
+      "my2"
+     ],
+     "sec": "Nasal myiasis"
+    }
+   ],
+   "take": "Maggots from a foul nose are myiasis on atrophic rhinitis. Kill them with chloroform water, remove them over several sessions, give ivermectin 200 micrograms/kg, isolate the patient from flies, and treat the cause."
+  },
+  {
+   "id": "nf5",
+   "title": "Still blocked after a septoplasty",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 35-year-old man had a septoplasty and turbinate reduction three months ago and was packed for two days. His left nose is blocked again, with left facial pressure. A band of tissue joins the septum to the lateral wall.",
+   "steps": [
+    {
+     "info": "The view is similar to this.",
+     "img": {
+      "k": "fig:d29-3",
+      "mod": "Clinical photo",
+      "cap": "A synechia in the left nasal cavity.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 29.3"
+     },
+     "q": "What is it, and how is it treated?",
+     "o": [
+      "Recurrent deviation; revise the septum",
+      "Synechia; divide and splint",
+      "Polyps; steroid spray",
+      "Synechia; divide without a splint",
+      "Rhinolith; remove"
+     ],
+     "a": 1,
+     "ex": "Synechiae are scar bands between the septum and lateral wall where two raw mucosal surfaces touch: after septal or sinus surgery, polypectomy, removal of foreign bodies, reduction of fractures, cautery, packing or ulcerating infection. They cause obstruction and can block sinus drainage, giving sinusitis, headache and discharge. Divide the adhesion and keep the raw surfaces apart with a thin silastic sheet for about one to three weeks.",
+     "no": [
+      "A band between surfaces is a synechia.",
+      null,
+      "This is a scar band.",
+      "Without a splint the raw surfaces rejoin.",
+      "There is no stone."
+     ],
+     "f": [
+      "sy1",
+      "sy2"
+     ],
+     "sec": "Nasal synechiae"
+    },
+    {
+     "q": "How could it have been prevented?",
+     "o": [
+      "Longer packing",
+      "Avoid opposing raw areas; splint",
+      "Oral antibiotics",
+      "Bilateral cautery",
+      "No surgery on turbinates ever"
+     ],
+     "a": 1,
+     "ex": "Prevention means avoiding opposing raw areas and using splints after septal and turbinate surgery.",
+     "no": [
+      "Packing is itself a cause.",
+      null,
+      "These do not prevent adhesions.",
+      "Cautery is a cause.",
+      "Splinting prevents them."
+     ],
+     "f": [
+      "sy2"
+     ],
+     "sec": "Nasal synechiae"
+    }
+   ],
+   "take": "A band joining septum and lateral wall after surgery or packing is a synechia: divide it and splint for one to three weeks."
+  }
+ ]
+}

@@ -1,0 +1,415 @@
+{
+ "topic": "hht",
+ "facts": {
+  "sm1": "HHT (Osler-Weber-Rendu) is an autosomal dominant disorder of angiogenesis giving mucocutaneous telangiectasias and visceral AVMs; epistaxis causes iron-deficiency anaemia and transfusion, and bad treatment worsens it; pulmonary AVMs cause paradoxical embolism, stroke and brain abscess, cerebral AVMs bleed",
+  "ep1": "About 1 in 5,000 to 10,000, men and women equally; penetrance increases with age",
+  "et1": "Mutations disturb TGF-beta signalling in endothelium so vessel support fails; three genes explain about 90%; genetic testing is mainly to screen relatives",
+  "pa1": "Postcapillary venules connect directly to dilated arterioles, losing the capillary bed; the walls lack elastic tissue and smooth muscle and cannot contract, so minor trauma bleeds briskly",
+  "cf1": "Epistaxis is the commonest and earliest feature: recurrent, spontaneous, bilateral, from childhood, more frequent with age; about 80 to 90% by age 21",
+  "cf2": "Telangiectasias are small red blanching spots on lips, tongue, palate, fingertips, face and nasal mucosa, in about 80 to 90% by their thirties or forties",
+  "cf3": "Visceral AVMs: lungs about 30% (hypoxia, paradoxical emboli, stroke, abscess, haemoptysis), brain 5-15% (haemorrhage, seizures), liver 40-70% (usually silent; high-output failure, portal hypertension), gut 20-25% (bleeding), spine rare; chronic iron-deficiency anaemia",
+  "dx1": "Curaçao criteria: spontaneous recurrent epistaxis, multiple telangiectasias at typical sites, visceral lesions, a first-degree relative; three or more definite, two possible, fewer unlikely; genetic testing for uncertain cases and relatives",
+  "dx2": "Work-up: head and neck examination with endoscopy, blood count and iron studies, contrast (bubble) echocardiography in every patient (CT chest if positive), contrast MRI brain, endoscopy for gut bleeding, Doppler or CT of the liver, genetic counselling",
+  "df1": "Differential: bleeding disorders (von Willebrand, platelets), anticoagulants, a nasal tumour in one-sided bleeding",
+  "sb1": "Type 1: endoglin (9q34), more pulmonary and cerebral AVMs; type 2: ACVRL1 (ALK1, 12q), more hepatic AVMs; SMAD4: juvenile polyposis overlap needing colonoscopy",
+  "mg1": "Aim for fewer, smaller bleeds and better haemoglobin, not cure; avoid mucosal trauma, since packing and wide cautery destroy mucosa, encourage new lesions and perforate the septum; treat nose and haemoglobin together; step up by frequency, haemoglobin and transfusion, tracked by the Epistaxis Severity Score",
+  "mg2": "Acute bleed: almost always anterior third, so posterior packs are rarely needed; gentle pressure; resorbable packs (Nasopore, Surgicel) or haemostatic matrix, since removing conventional packs or sponges restarts bleeding; antibiotic cover; avoid wide cautery; if packing fails, embolise facial and maxillary feeders without coils",
+  "mg3": "Ladder: humidification and emollients; iron (IV when oral fails) and transfusion; oral tranexamic acid; oestrogen or tamoxifen to thicken the mucosa; IV bevacizumab or oral pomalidomide in severe disease at specialist centres; topical bevacizumab does not work",
+  "mg4": "Doses: tranexamic acid from 500 mg twice a day up to 1 g four times a day or 1.5 g three times a day, caution with past thrombosis; IV bevacizumab 5 mg/kg every 2 weeks for 4 to 6 doses then maintenance, checking blood pressure and urine protein",
+  "mg5": "Laser: first intervention is usually examination under anaesthesia with KTP or argon (green light absorbed by haemoglobin), circling then ablating each lesion, tranexamic acid and antibiotics at induction, no pack; bipolar better in a bloody field; benefit lasts months; if under about three months, move to septodermoplasty or systemic treatment",
+  "mg6": "Septodermoplasty replaces anterior septal mucosa with skin graft, lasts years and halves later laser sessions; Young's procedure closes the nostrils, often stopping bleeding permanently at the cost of breathing and smell, for transfusion-dependent patients (Lund modification uses three flaps); embolisation gives only temporary benefit",
+  "mg7": "Significant pulmonary AVMs are embolised; Second International Guidelines (2020) back moisturisers, tranexamic acid, ablation, septodermoplasty or closure, IV bevacizumab and screening all patients; NOSE trial: topical bevacizumab, oestriol and tranexamic acid sprays no better than placebo; PATH-HHT (144 patients): pomalidomide reduced epistaxis severity",
+  "cx1": "Complications: anaemia and transfusion dependence, paradoxical embolism, stroke and abscess, cerebral haemorrhage, septal perforation and new telangiectasias after packing and cautery",
+  "pt1": "Pitfalls: treating every bleed as simple epistaxis without asking family history or looking at lips and fingers, repeated packing and wide cautery, forgetting to screen the lungs"
+ },
+ "cases": [
+  {
+   "id": "hh1",
+   "title": "Lifelong nosebleeds and a father's stroke",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 38-year-old woman has had nosebleeds from both sides since childhood, now several times a week. She is tired, with a haemoglobin of 92 g/L and low ferritin. Her father had nosebleeds and died of a stroke at 50. Red spots are seen on her lips and fingertips.",
+   "steps": [
+    {
+     "info": "Her mouth and fingertips look like this patient's.",
+     "img": {
+      "k": "fig:d33-3",
+      "mod": "Clinical photo",
+      "cap": "A patient with recurrent epistaxis from HHT, with telangiectasias on the nasal septum, tongue, palate and fingertips (arrows).",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 33.3"
+     },
+     "q": "How many Curaçao criteria does she meet, and what does that mean?",
+     "o": [
+      "One; HHT is unlikely",
+      "Three; definite HHT",
+      "Two; possible HHT",
+      "Four; genetic testing needed to confirm",
+      "None; this is von Willebrand disease"
+     ],
+     "a": 1,
+     "ex": "The Curaçao criteria are spontaneous recurrent epistaxis, multiple telangiectasias at characteristic sites (lips, mouth, fingers, nose), visceral lesions, and a first-degree relative with HHT. Three or more make the diagnosis definite, two possible, and fewer than two unlikely; genetic testing confirms uncertain cases and screens relatives. Epistaxis is the commonest and earliest feature, recurrent and bilateral from childhood (about 80 to 90% by 21), and telangiectasias are small red spots that blanch with pressure. Failing to ask the family history or look at the lips and fingers is a named pitfall.",
+     "no": [
+      "She has bleeds, telangiectasias and a family history.",
+      null,
+      "She meets three.",
+      "She meets three, and three already make it definite.",
+      "The telangiectasias and family pattern fit HHT."
+     ],
+     "f": [
+      "dx1",
+      "cf1",
+      "cf2",
+      "pt1",
+      "sm1"
+     ],
+     "sec": "Diagnosis"
+    },
+    {
+     "q": "Why do her bleeds start so easily and stop so poorly?",
+     "o": [
+      "Her platelets are low",
+      "The vessel walls cannot contract",
+      "Her clotting factors are missing",
+      "The mucosa is atrophic from drops",
+      "A tumour erodes the septum"
+     ],
+     "a": 1,
+     "ex": "HHT is an autosomal dominant disorder of angiogenesis: mutations disturb TGF-beta signalling in endothelial cells, so supporting tissue fails to form. Postcapillary venules connect directly to dilated arterioles, losing the capillary bed between them, and the walls lack elastic tissue and smooth muscle, so they cannot contract after injury. Minor trauma from dry air or a sneeze causes brisk bleeding that does not stop easily.",
+     "no": [
+      "HHT is a vessel disorder, not a platelet one.",
+      null,
+      "Clotting is normal in HHT.",
+      "The defect is in the vessels.",
+      "There is no tumour."
+     ],
+     "f": [
+      "pa1",
+      "et1"
+     ],
+     "sec": "Pathophysiology"
+    },
+    {
+     "q": "Which screening does every patient need?",
+     "o": [
+      "None until symptoms appear",
+      "Bubble echocardiography and brain MRI",
+      "Colonoscopy for everyone",
+      "Liver biopsy",
+      "Chest X-ray only"
+     ],
+     "a": 1,
+     "ex": "Screen every patient for pulmonary AVMs with contrast (bubble) echocardiography, followed by CT chest if positive, and adults for cerebral AVMs with contrast MRI. Add a blood count and iron studies, endoscopy for symptomatic gut bleeding, Doppler or CT for the liver, nasal endoscopy and genetic counselling. A pulmonary AVM can cause a stroke or brain abscess in someone who only ever complained of nosebleeds; forgetting to screen the lungs is a named pitfall.",
+     "no": [
+      "Pulmonary AVMs can cause a stroke before any symptom.",
+      null,
+      "Colonoscopy is for the SMAD4 overlap.",
+      "Liver AVMs are imaged, not biopsied.",
+      "Contrast echocardiography is the screening test."
+     ],
+     "f": [
+      "dx2",
+      "pt1"
+     ],
+     "sec": "Diagnosis"
+    },
+    {
+     "info": "The bubble study is positive, and CT shows a significant pulmonary AVM.",
+     "q": "Why is it treated, and how?",
+     "o": [
+      "To stop nosebleeds; laser",
+      "Stroke and abscess risk; embolisation",
+      "It is harmless; observe",
+      "Haemoptysis only; lobectomy",
+      "Heart failure; diuretics"
+     ],
+     "a": 1,
+     "ex": "Pulmonary AVMs occur in about 30% and cause hypoxia, paradoxical emboli, stroke, brain abscess and haemoptysis; significant ones are treated by embolisation. Cerebral AVMs (5-15%) cause haemorrhage and seizures; liver AVMs (40-70%) are usually silent but can cause high-output heart failure and portal hypertension; gut lesions (20-25%) bleed. Her father's stroke may have been a paradoxical embolus.",
+     "no": [
+      "Pulmonary AVMs do not cause nosebleeds.",
+      null,
+      "Paradoxical emboli cause stroke and abscess.",
+      "Embolisation is the treatment.",
+      "That is the liver AVM picture."
+     ],
+     "f": [
+      "cf3",
+      "mg7",
+      "cx1"
+     ],
+     "sec": "Clinical features"
+    },
+    {
+     "info": "Genetic testing finds an endoglin mutation.",
+     "q": "What does this imply?",
+     "o": [
+      "Type 2; screen the liver closely",
+      "Type 1; lung and brain AVMs commoner",
+      "Juvenile polyposis overlap; colonoscopy",
+      "Not HHT; endoglin is unrelated",
+      "Her children cannot be affected"
+     ],
+     "a": 1,
+     "ex": "HHT type 1 is an endoglin mutation (chromosome 9q34), with pulmonary and cerebral AVMs commoner. Type 2 is ACVRL1, also called ALK1 (chromosome 12q), with hepatic AVMs commoner. SMAD4 mutations cause the juvenile polyposis-HHT overlap, needing colonoscopy. The three genes explain about 90% of clinical cases, and testing is mainly used to screen relatives.",
+     "no": [
+      "Type 2 is ACVRL1, with more liver AVMs.",
+      null,
+      "That is SMAD4.",
+      "Endoglin is the type 1 gene.",
+      "It is autosomal dominant."
+     ],
+     "f": [
+      "sb1",
+      "et1"
+     ],
+     "sec": "Subtypes and variants"
+    },
+    {
+     "q": "What is the first step for her nosebleeds?",
+     "o": [
+      "Bilateral cautery every month",
+      "Moisturisers, then oral tranexamic acid",
+      "Topical bevacizumab spray",
+      "Young's procedure now",
+      "Embolisation of the maxillary artery"
+     ],
+     "a": 1,
+     "ex": "The aim is fewer, smaller bleeds and a better haemoglobin, not cure, while avoiding mucosal trauma. Start with saline sprays, emollient ointment and humidification, then oral tranexamic acid for epistaxis not controlled by moisturisers, starting at 500 mg twice a day and increasing to 1 g four times a day or 1.5 g three times a day (caution with past thrombosis). Correct the anaemia together: oral iron, intravenous iron when oral fails or is not tolerated, and transfusion when needed. Oestrogen or tamoxifen thicken the mucosa.",
+     "no": [
+      "Repeated cautery makes HHT worse.",
+      null,
+      "Topical bevacizumab does not work.",
+      "Nasal closure is for transfusion-dependent patients.",
+      "Embolisation gives only temporary benefit."
+     ],
+     "f": [
+      "mg3",
+      "mg4",
+      "mg1"
+     ],
+     "sec": "Management"
+    }
+   ],
+   "take": "Three Curaçao criteria make HHT definite. Screen every patient's lungs and brain, embolise significant pulmonary AVMs, and treat the nose and the haemoglobin together, starting with moisturisers and tranexamic acid."
+  },
+  {
+   "id": "hh2",
+   "title": "A brisk bleed in a known HHT patient",
+   "kind": "On call",
+   "level": "Hard",
+   "stem": "A 56-year-old man with known HHT arrives with a brisk nosebleed that will not stop. The junior doctor plans ribbon gauze packing and wide silver nitrate cautery.",
+   "steps": [
+    {
+     "q": "How should he be packed if pressure fails?",
+     "o": [
+      "Ribbon gauze and wide cautery",
+      "Resorbable pack with antibiotic cover",
+      "Expanding sponge pack",
+      "Posterior pack first",
+      "Bilateral septal cautery"
+     ],
+     "a": 1,
+     "ex": "In HHT, bleeding is almost always from the anterior third, so posterior packs are rarely needed. Use gentle pressure; if packing is needed, use resorbable packs such as Nasopore or Surgicel, or a haemostatic matrix, because removing a conventional pack or an expanding sponge tears other lesions and restarts bleeding. Give antibiotic cover for any pack and avoid cautery of large areas. Repeated packing and wide cautery destroy healthy mucosa, encourage new telangiectasias and can perforate the septum.",
+     "no": [
+      "Removal tears lesions, and wide cautery worsens HHT.",
+      null,
+      "Removing a sponge tears other lesions and restarts bleeding.",
+      "Bleeding is almost always from the anterior third.",
+      "This risks perforation and new lesions."
+     ],
+     "f": [
+      "mg2",
+      "mg1",
+      "cx1",
+      "pt1"
+     ],
+     "sec": "Management"
+    },
+    {
+     "q": "What is the next step if packing fails?",
+     "o": [
+      "Embolise feeders with coils",
+      "Embolise facial and maxillary feeders, no coils",
+      "External carotid ligation",
+      "Repeat packing every day",
+      "Discharge on tranexamic acid"
+     ],
+     "a": 1,
+     "ex": "If packing fails, embolise the facial and maxillary feeders without coils. Embolisation gives only temporary benefit because new collaterals form, so it is reserved for emergencies.",
+     "no": [
+      "Coils are avoided, since they block later access.",
+      null,
+      "Collaterals soon re-supply the nose, and ligation blocks later embolisation.",
+      "Repeated packing worsens HHT.",
+      "He is still bleeding."
+     ],
+     "f": [
+      "mg2",
+      "mg6"
+     ],
+     "sec": "Management"
+    },
+    {
+     "info": "He settles and is listed for treatment.",
+     "q": "Which planned procedure is usually first?",
+     "o": [
+      "Young's procedure",
+      "KTP or argon laser under anaesthesia",
+      "Septodermoplasty",
+      "Sphenopalatine ligation",
+      "Wide bipolar cautery in clinic"
+     ],
+     "a": 1,
+     "ex": "The first intervention is usually an examination under anaesthesia with KTP or argon laser to stage and treat the disease. These green wavelengths are absorbed by haemoglobin; each lesion is circled and then ablated, tranexamic acid and antibiotic cover are given at induction, and no pack is needed. Bipolar diathermy works better than laser in a bloody field. Laser benefit lasts months and is repeated as new lesions appear.",
+     "no": [
+      "Nasal closure is a last resort.",
+      null,
+      "Septodermoplasty follows if laser lasts under about three months.",
+      "HHT is diffuse mucosal disease.",
+      "Wide cautery worsens HHT."
+     ],
+     "f": [
+      "mg5"
+     ],
+     "sec": "Management"
+    },
+    {
+     "info": "After three laser sessions, each controls his bleeding for only about six weeks.",
+     "q": "What is the next step?",
+     "o": [
+      "Laser every two weeks",
+      "Septodermoplasty or IV bevacizumab",
+      "Topical bevacizumab spray",
+      "Oestriol nasal spray",
+      "Embolisation every month"
+     ],
+     "a": 1,
+     "ex": "If laser controls bleeding for less than about three months, move to septodermoplasty or systemic treatment. Septodermoplasty replaces the bleeding anterior septal mucosa with a skin graft, lasts years and halves later laser treatments. Intravenous bevacizumab 5 mg/kg every 2 weeks for 4 to 6 doses, then maintenance, is given at a specialist HHT centre, checking blood pressure and urine protein; oral pomalidomide reduced epistaxis severity in PATH-HHT (144 patients). In the NOSE trial, topical bevacizumab, oestriol and tranexamic acid sprays were no better than placebo.",
+     "no": [
+      "Benefit under about three months means moving on.",
+      null,
+      "It is no better than placebo.",
+      "Topical oestriol was no better than placebo.",
+      "Embolisation gives only temporary benefit."
+     ],
+     "f": [
+      "mg5",
+      "mg6",
+      "mg4",
+      "mg7",
+      "mg3"
+     ],
+     "sec": "Management"
+    },
+    {
+     "info": "Years later he is transfusion-dependent despite systemic treatment, and says he would give up nasal breathing and smell to stop bleeding.",
+     "q": "Which operation suits him?",
+     "o": [
+      "More laser",
+      "Young's procedure",
+      "Septoplasty",
+      "Embolisation",
+      "Turbinate reduction"
+     ],
+     "a": 1,
+     "ex": "Young's procedure closes one or both nostrils by suturing flaps inside the vestibule; the Lund modification uses three vestibular flaps. Bleeding stops in most patients, often permanently, at the price of nasal breathing and smell, so it is offered to transfusion-dependent patients who accept that. Rebleeding after reopening is troublesome.",
+     "no": [
+      "Laser has failed.",
+      null,
+      "Septoplasty does not treat telangiectasias.",
+      "Embolisation gives only temporary benefit.",
+      "This does not treat HHT."
+     ],
+     "f": [
+      "mg6"
+     ],
+     "sec": "Management"
+    }
+   ],
+   "take": "In HHT, pack gently with resorbable material under antibiotic cover, and embolise without coils if packing fails. Start planned care with KTP or argon laser; move to septodermoplasty or bevacizumab if laser lasts under three months, and Young's procedure for the transfusion-dependent."
+  },
+  {
+   "id": "hh3",
+   "title": "An affected parent and a well child",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A mother with definite HHT asks about her 8-year-old son, who has no nosebleeds and no spots. Her own HHT is ACVRL1-related.",
+   "steps": [
+    {
+     "q": "Can the boy be reassured?",
+     "o": [
+      "Yes; no signs in childhood excludes it",
+      "No; offer testing for her mutation",
+      "Yes; boys are rarely affected",
+      "No; start tranexamic acid now",
+      "Yes; HHT skips a generation"
+     ],
+     "a": 1,
+     "ex": "HHT affects about 1 in 5,000 to 10,000 people, men and women equally, and penetrance increases with age, so a child without signs cannot be reassured on examination alone. Genetic testing is mainly used to screen relatives once the family mutation is known.",
+     "no": [
+      "Penetrance increases with age, so signs may appear later.",
+      null,
+      "Men and women are affected equally.",
+      "He has no bleeding to treat.",
+      "It is autosomal dominant."
+     ],
+     "f": [
+      "ep1",
+      "et1",
+      "dx1"
+     ],
+     "sec": "Epidemiology"
+    },
+    {
+     "q": "Which organ's AVMs are characteristically commoner in her HHT type?",
+     "o": [
+      "The lungs, as in type 1",
+      "The liver, as in type 2",
+      "The colon, as in SMAD4",
+      "The spine",
+      "The kidneys"
+     ],
+     "a": 1,
+     "ex": "HHT type 2 (ACVRL1, also called ALK1, chromosome 12q) has commoner hepatic AVMs, which occur in 40-70% overall: usually silent, but they can cause high-output heart failure and portal hypertension, and are assessed by Doppler ultrasound or CT. Lung and brain screening is still needed for everyone, including her son if he carries the mutation.",
+     "no": [
+      "Type 1, endoglin, favours lung and brain AVMs.",
+      null,
+      "SMAD4 is the polyposis overlap.",
+      "Spinal AVMs are rare.",
+      "These are not part of HHT screening."
+     ],
+     "f": [
+      "sb1",
+      "cf3",
+      "dx2"
+     ],
+     "sec": "Subtypes and variants"
+    },
+    {
+     "info": "In the same clinic, a 20-year-old woman with recurrent nosebleeds from both sides also bruises easily and has heavy periods. She has no telangiectasias and no family history of nosebleeds.",
+     "q": "Which diagnosis is likelier than HHT?",
+     "o": [
+      "HHT type 1 with lung disease",
+      "A bleeding disorder such as von Willebrand",
+      "HHT type 2 with liver disease",
+      "A pulmonary arteriovenous malformation",
+      "Juvenile polyposis-HHT overlap"
+     ],
+     "a": 1,
+     "ex": "Other recurrent bleeders include bleeding disorders such as von Willebrand disease and platelet disorders, patients on anticoagulants, and a bleeding nasal tumour when bleeding is one-sided.",
+     "no": [
+      "She has no telangiectasias or family history, and she bruises.",
+      null,
+      "She has no telangiectasias or family history.",
+      "That does not cause nosebleeds and bruising.",
+      "There are no polyps or telangiectasias."
+     ],
+     "f": [
+      "df1"
+     ],
+     "sec": "Differential diagnosis"
+    }
+   ],
+   "take": "No signs in a child of an HHT parent does not exclude it: penetrance rises with age, so test for the family mutation. ACVRL1 (type 2) favours liver AVMs; endoglin (type 1) lung and brain."
+  }
+ ]
+}
