@@ -1,157 +1,476 @@
 {
-"topic":"tmperf",
-"facts":{
-"an1":"The drum has three layers (squamous epithelium, fibrous layer, mucosa); without the fibrous layer it is thin and floppy; the normal right drum shows the handle and lateral process of malleus and a cone of light at five o'clock",
-"tp1":"Traumatic perforation causes: direct (cotton buds, hairpins, syringing), pressure (slap, blast, fall onto water, a kiss on the ear), temporal bone fracture, thermal (welding sparks heal poorly)",
-"tp2":"Sudden pain, a little bleeding, deafness and tinnitus; an irregular or slit-like perforation with clot and in-turned edges",
-"tp3":"Vertigo, sensorineural loss or facial weakness suggests stapes subluxation, perilymph fistula or fracture: urgent assessment and consider exploration",
-"tp4":"Tuning forks, nystagmus and facial nerve in every patient; audiogram repeated after healing (a gap over about 30 to 40 dB suggests ossicular injury); CT if fracture or ossicular injury suspected",
-"tp5":"No drops, no syringing, no water; antibiotics only if infected (quinolone drops, avoiding aminoglycosides); most heal within weeks; large in-turned edges repositioned with a paper patch; myringoplasty if persisting beyond about three months",
-"tp6":"Most heal within three months, small and dry ones faster; in a trial of inverted or everted edges, healing was similar with observation, gelfoam or edge approximation, but faster with intervention",
-"tp7":"Complications: persistent perforation, infection, ossicular dislocation, perilymph fistula, implantation cholesteatoma",
-"rt1":"Retraction: a failing tube lets middle ear gas be absorbed and negative pressure draws the drum in; atrophic areas retract first",
-"rt2":"Signs of retraction: dull drum, broken or absent light reflex, prominent lateral process, foreshortened handle of malleus, prominent malleolar folds",
-"rt3":"Stages: I not touching incus, II touching incus, III on the promontory but liftable (atelectasis), IV adherent (adhesive otitis)",
-"rt4":"Treat the cause (adenoids, sinusitis, allergy); a grommet re-aerates while the drum can still be lifted; deep or uncleanable pockets are excised and reinforced with cartilage; no good trials",
-"rt5":"A deep pocket that collects keratin becomes a cholesteatoma",
-"at1":"Atrophic drum: thin, transparent, no fibrous layer, after healed perforations or long effusion; moves excessively and retracts easily",
-"ty1":"Tympanosclerosis: chalky hyaline and calcified plaques in the fibrous layer and around the ossicles after recurrent otitis media or grommets; drum plaques are silent, ossicular deposits cause a conductive loss hard to correct",
-"br1":"Barotrauma is more likely with a cold, allergy or sleeping through descent",
-"br2":"On descent outside pressure rises; if the tube does not open, at a difference of about 90 mm Hg it locks and swallowing or Valsalva cannot open it",
-"br3":"Severe pain, deafness, tinnitus, sometimes vertigo; retracted congested drum with haemorrhage, later effusion, haemotympanum or perforation",
-"br4":"Otoscopy and history, tuning forks and nystagmus, audiogram for inner-ear symptoms, tympanometry for persistent effusion",
-"br5":"Mild: decongestant, analgesia, gentle Valsalva; persistent: politzerisation or myringotomy, grommet if recurrent; xylometazoline no more than 7 days; pseudoephedrine avoided in hypertension, heart disease, MAOIs and pregnancy",
-"br6":"Prevention: avoid flying with a cold, decongestant about 30 minutes before descent, stay awake, swallow, yawn or Valsalva; do not dive with a cold",
-"br7":"Forceful Valsalva against a locked tube can rupture the round or oval window: sensorineural loss and vertigo from a perilymph fistula; head up, no straining, urgent ENT review",
-"pit":"Pitfalls: syringing or drops into a fresh traumatic perforation, missing a perilymph fistula after a slap or dive, ignoring a deep retraction pocket"
-},
-"cases":[
-{"id":"tp1","title":"Too close to the fireworks","kind":"On call","level":"Medium",
-"stem":"A 22-year-old woman was standing beside a large firework when it exploded last night. Her left ear hurt sharply, bled a little, and now sounds muffled, with ringing. She has no vertigo and her face moves normally. Her friend suggests getting the ear syringed to clear the blood.",
-"steps":[
-{"info":"Otoscopy of the left ear is shown.","img":{"k":"fig:d8-19","mod":"Otoscopy","cap":"A traumatic perforation from blast, with ecchymosis (white arrow head) and tears of the drum (black arrows).","src":"Dhingra, Diseases of Ear, Nose and Throat · figure 8.19"},
-"q":"What is the most appropriate advice now?",
-"o":["Syringe the blood out and start antibiotic drops","Keep the ear dry, with no drops, no syringing and no water; antibiotics only if it becomes infected","Oral antibiotics for a week","Urgent myringoplasty tomorrow","Gentamicin drops to prevent infection"],
-"a":1,
-"ex":"Traumatic perforations follow direct injury (cotton buds, hairpins, careless syringing), pressure (a slap, blast, a fall onto water, a kiss on the ear), temporal bone fracture, or heat (welding sparks, which heal poorly). They cause sudden pain, a little bleeding, deafness and tinnitus, with an irregular or slit-like hole, blood clot and in-turned edges. Keep the ear dry: no drops, no syringing and no water, using cotton wool with petroleum jelly when washing. Give antibiotics only if the ear becomes infected. Syringing or putting drops into a fresh traumatic perforation is a named pitfall.",
-"no":["Syringing or drops into a fresh perforation is a named pitfall.",null,"Prophylactic antibiotics are not routine.","Most perforations heal by themselves.","Avoid aminoglycoside drops in an open ear, and drops are not routine."],
-"f":["tp5","tp1","tp2","pit"],"sec":"Traumatic perforation"},
-{"q":"Which examination findings would change the plan?",
-"o":["Blood in the canal","Vertigo with nystagmus, sensorineural hearing loss or facial weakness, which suggest stapes subluxation, perilymph fistula or fracture","Tinnitus alone","A slit-like perforation","A conductive loss on tuning forks"],
-"a":1,
-"ex":"Check tuning forks, look for nystagmus and test the facial nerve in every patient, and arrange an audiogram when practical. Vertigo, sensorineural hearing loss or facial weakness suggests stapes subluxation, a perilymph fistula or a temporal bone fracture. These need urgent assessment, with exploration considered.",
-"no":["A little blood is expected.",null,"Tinnitus is common in simple perforations.","This is a typical shape.","A conductive loss is expected with a perforation."],
-"f":["tp3","tp4"],"sec":"Traumatic perforation"},
-{"q":"What is the expected course, and when is surgery offered?",
-"o":["Most persist and need surgery","Most heal within weeks; large ones with in-turned edges may be repositioned and splinted with a paper patch, and those persisting beyond about three months are repaired by myringoplasty","Surgery is always needed for blast injuries","They never heal if the edges are turned in","Repair is done at one week"],
-"a":1,
-"ex":"Most perforations heal within weeks. Large ones with in-turned edges may be repositioned and splinted with a paper patch under the microscope. Those that persist beyond about three months are repaired by myringoplasty. In a prospective series, most healed within three months, small perforations closed faster than large ones, and dry ears healed better than wet ones. In a trial of perforations with inverted or everted edges, healing rates were similar with observation, gelfoam patching, and edge approximation with patching, but closure was faster with intervention.",
-"no":["Most heal by themselves.",null,"This is not the rule.","In-turned edges heal at similar rates.","Surgery is for perforations persisting beyond about three months."],
-"f":["tp5","tp6"],"sec":"Traumatic perforation"},
-{"info":"The drum heals by six weeks, but the audiogram shows a 40 dB air-bone gap. CT is done.","img":{"k":"bk3_7b","mod":"CT","cap":"CT, coronal. There was traumatic dislocation of the connection between incus (1) and stapes (2) due to barotrauma caused by sudden displacement of the eardrum. No perforation occurred, although this outcome is often seen in such patients.","src":"Dunnebier, Imaging for Otolaryngologists · Fig. 3.7 b"},
-"q":"What explains the persisting gap?",
-"o":["A normal finding after healing","Ossicular dislocation, which a gap over about 30 to 40 dB after healing suggests","Otosclerosis","Effusion","Noise-induced cochlear loss"],
-"a":1,
-"ex":"Repeat the audiogram after the perforation has healed. A gap over about 30 to 40 dB suggests ossicular injury, and high-resolution CT shows a fracture line, ossicular dislocation or pneumolabyrinth. The complications of traumatic perforation include a persistent perforation, infection, ossicular dislocation, perilymph fistula, and implantation cholesteatoma from squamous epithelium driven into the middle ear.",
-"no":["A healed drum should leave no large gap.",null,"The trauma explains it.","Nothing suggests effusion.","The gap is conductive."],
-"f":["tp4","tp7"],"sec":"Traumatic perforation"}
-],
-"take":"Keep a traumatic perforation dry and leave it alone: most heal. Check for vertigo, sensorineural loss and facial weakness. A gap that remains after healing suggests ossicular injury."},
-
-{"id":"tp2","title":"Spinning after a slap","kind":"On call","level":"Hard",
-"stem":"A 30-year-old man was slapped hard on the right ear two hours ago. There is a small perforation. He feels the room spinning, has horizontal nystagmus, and Weber goes to the left (his good ear).",
-"steps":[
-{"q":"What is the most appropriate response?",
-"o":["Reassure; vertigo is expected with any perforation","Treat as an inner-ear injury (stapes subluxation or perilymph fistula): urgent ENT assessment, audiogram, CT if a fracture is suspected, and consider exploration","Syringe the ear","Myringoplasty in three months only","Oral antibiotics"],
-"a":1,
-"ex":"Weber lateralising away from the injured ear means a sensorineural loss. Vertigo, sensorineural loss or facial weakness after a perforation suggests stapes subluxation, a perilymph fistula or a temporal bone fracture. Arrange urgent assessment and consider exploration. Missing a perilymph fistula in a patient with vertigo after a slap or a dive is a named pitfall.",
-"no":["Vertigo is a red flag.",null,"Syringing a fresh perforation is a named pitfall.","The inner ear may be injured now.","Antibiotics are not the issue."],
-"f":["tp3","pit","tp4"],"sec":"Traumatic perforation"},
-{"info":"Another patient, a welder, has a perforation from a spark of hot slag.",
-"q":"What is special about this kind of perforation?",
-"o":["It always heals within a week","Thermal perforations from welding sparks heal poorly","It needs no follow-up","It is always infected","It causes facial palsy"],
-"a":1,
-"ex":"Thermal perforations, from welding sparks or hot slag, heal poorly.",
-"no":["Thermal perforations heal poorly.",null,"Poor healing means follow-up.","This is not stated.","This is not stated."],
-"f":["tp1"],"sec":"Traumatic perforation"}
-],
-"take":"A perforation with vertigo or sensorineural loss is an inner-ear injury until proven otherwise. Sparks from welding make holes that heal poorly."},
-
-{"id":"tp3","title":"A drum sucked inwards","kind":"Paediatric","level":"Hard",
-"stem":"A 9-year-old girl with a history of glue ear, a blocked nose and large adenoids has had dull hearing in the right ear for a year. The right drum is dull, with an absent light reflex, a prominent lateral process, a foreshortened handle of malleus and prominent malleolar folds.",
-"steps":[
-{"q":"What do these signs mean, and why?",
-"o":["A normal drum","A retracted drum, from a failing Eustachian tube: middle ear gas is absorbed and negative pressure draws the drum in","A bulging drum of acute otitis media","A perforation","Tympanosclerosis"],
-"a":1,
-"ex":"A retracted drum is dull, with a broken or absent light reflex, a prominent lateral process, a foreshortened handle of malleus, and prominent anterior and posterior malleolar folds. When the Eustachian tube fails, middle ear gas is absorbed and negative pressure draws the drum inwards. A normal right drum shows the handle of malleus, the lateral process and a bright cone of light at five o'clock.",
-"no":["These are the signs of retraction.",null,"A bulging drum loses its landmarks and is red.","The drum is intact.","Tympanosclerosis gives chalky plaques."],
-"f":["rt2","rt1","an1"],"sec":"Retraction and atelectasis"},
-{"info":"Endoscopy of the drum is shown. The pars tensa lies on the promontory but lifts off with gentle suction. There is also an attic pocket.","img":{"k":"fig:d8-21","mod":"Otoscopy","cap":"Atelectasis with retraction pockets in the attic (white arrow) and the pars tensa (black arrow).","src":"Dhingra, Diseases of Ear, Nose and Throat · figure 8.21"},
-"q":"How is the pars tensa retraction staged, and what treatment fits?",
-"o":["Stage II; observe only","Stage III (atelectasis); treat the cause of tubal failure (adenoids), and a grommet to re-aerate while the drum can still be lifted","Stage IV; grommet will lift it","Stage I; nothing","Cholesteatoma; mastoidectomy"],
-"a":1,
-"ex":"The stages are: I, retracted but not touching the incus; II, touching the incus; III, lying on the promontory but liftable (atelectasis); IV, adherent to the promontory with no middle ear space (adhesive otitis). Treat the cause of tubal failure (adenoids, sinusitis, allergy). A grommet re-aerates the middle ear while the drum can still be lifted, as in stage III. Grommets, cartilage reinforcement or excision are used for progressive or unstable pockets, but there are no good randomised trials.",
-"no":["Stage II touches the incus but not the promontory.",null,"In stage IV the drum is adherent and cannot be lifted.","Stage I does not touch the incus.","No keratin has collected."],
-"f":["rt3","rt4"],"sec":"Retraction and atelectasis"},
-{"info":"A year later the attic pocket is deep, collects keratin and cannot be cleaned in clinic.",
-"q":"What is the risk, and the treatment?",
-"o":["None; leave it","It will become a cholesteatoma; excise the pocket and reinforce the drum with cartilage","It will heal by itself","A course of antibiotic drops","Myringotomy"],
-"a":1,
-"ex":"A deep pocket that collects keratin becomes a cholesteatoma. Deep pockets that collect keratin, or cannot be cleaned, are excised and reinforced with cartilage. Ignoring a deep retraction pocket until it becomes a cholesteatoma is a named pitfall.",
-"no":["Ignoring a deep pocket is a named pitfall.",null,"Keratin-collecting pockets do not heal.","Drops do not reverse a pocket.","A myringotomy does not deal with a deep pocket."],
-"f":["rt5","rt4","pit"],"sec":"Retraction and atelectasis"},
-{"info":"Her other drum has a thin, transparent segment that balloons in and out with Valsalva.",
-"q":"What is this?",
-"o":["A perforation","An atrophic segment without a fibrous layer, after healed perforations or long-standing effusion","Tympanosclerosis","A cholesteatoma","A normal finding"],
-"a":1,
-"ex":"An atrophic drum is a thin, transparent segment without a fibrous layer, after healed perforations or long-standing effusion. It moves excessively and retracts easily, and atrophic areas are the first to retract. The fibrous layer gives the drum its strength and shape. When it is lost after healing, the drum becomes thin and floppy.",
-"no":["The membrane is intact.",null,"Tympanosclerosis gives white plaques.","There is no keratin.","This is a scar."],
-"f":["at1","an1","rt1"],"sec":"Atrophy and tympanosclerosis"}
-],
-"take":"A dull drum with a short malleus handle and a prominent lateral process is retracted. A grommet helps while it can still be lifted, and pockets that collect keratin must come out."},
-
-{"id":"tp4","title":"Chalky patches","kind":"Clinic","level":"Medium",
-"stem":"A 40-year-old man had many ear infections and two sets of grommets as a child. He has a persistent dry perforation and wants it repaired.",
-"steps":[
-{"info":"His drum is shown.","img":{"k":"fig:d8-22","mod":"Otoscopy","cap":"Tympanosclerosis with a central perforation: chalky plaques lie in front of and behind the hole.","src":"Dhingra, Diseases of Ear, Nose and Throat · figure 8.22"},
-"q":"What are the white plaques, and what do they mean for him?",
-"o":["Cholesteatoma; urgent mastoidectomy","Tympanosclerosis: hyaline and calcified plaques in the fibrous layer after recurrent otitis media or grommets; on the drum they are usually silent, but deposits around the ossicles can fix them and cause a conductive loss that is hard to correct surgically","Fungal infection","Normal ageing","Retraction pockets"],
-"a":1,
-"ex":"Tympanosclerosis forms chalky white hyaline and calcified plaques in the fibrous layer of the drum, and sometimes in the middle ear around the ossicles, after recurrent otitis media or grommets. Plaques on the drum usually cause no symptoms. Deposits around the ossicles can fix them and cause a conductive loss that is difficult to correct surgically.",
-"no":["The plaques lie in the drum, not as keratin in the middle ear.",null,"There are no spores.","This is a scar of past disease.","Retraction pockets are inward folds, not plaques."],
-"f":["ty1"],"sec":"Atrophy and tympanosclerosis"}
-],
-"take":"Chalky plaques after childhood ear disease are tympanosclerosis. On the drum they do not matter, but around the ossicles they can cause a conductive loss that surgery struggles to fix."},
-
-{"id":"tp5","title":"Landing with a cold","kind":"Clinic","level":"Medium",
-"stem":"A 30-year-old woman flew home with a heavy cold and slept through the descent. On landing she had severe pain in the left ear, deafness and tinnitus. The next day the left drum is retracted and congested, with haemorrhage into it, and there is a flat tympanogram.",
-"steps":[
-{"q":"Why did her ear fail to equalise?",
-"o":["The drum is too thick","As outside pressure rose on descent, her blocked tube did not open; once the difference reached about 90 mm Hg the tube locked, so swallowing and Valsalva could no longer open it","The cold infected the cochlea","The cabin pressure fell on descent","Her tube was too wide"],
-"a":1,
-"ex":"On descent in an aircraft, or when diving, outside pressure rises. If the Eustachian tube does not open, middle ear pressure falls relative to it. Once the difference reaches about 90 mm Hg, the soft tissues at the pharyngeal end of the tube are pushed together and the tube *locks*. A cold, allergy or sleeping through descent make this more likely. Barotrauma causes severe pain, deafness, tinnitus and sometimes vertigo. The drum is retracted and congested with haemorrhage, and later there may be an effusion, haemotympanum or a perforation.",
-"no":["This is not the mechanism.",null,"This is a middle ear pressure injury.","Pressure rises on descent.","The problem is a tube that will not open."],
-"f":["br2","br1","br3"],"sec":"Barotrauma"},
-{"q":"What is the most appropriate treatment?",
-"o":["Antibiotics","Decongestant spray (for example xylometazoline for no more than 7 days), analgesia and gentle Valsalva; politzerisation or myringotomy if the effusion persists, and a grommet for recurrent problems","Forceful Valsalva as often as possible","Immediate grommet","Steroid ear drops"],
-"a":1,
-"ex":"Mild cases are treated with decongestant drops or spray, analgesia and gentle Valsalva. Persistent effusion or failure calls for politzerisation or myringotomy, and a grommet for recurrent problems. Use xylometazoline 0.1% for no more than 7 days, because of rebound congestion. Oral pseudoephedrine is avoided in hypertension, heart disease, MAOI use and pregnancy. Check tuning forks and look for nystagmus, and arrange an audiogram if she has inner-ear symptoms.",
-"no":["This is not an infection.",null,"Forceful Valsalva against a locked tube can rupture a window.","A grommet is for recurrent problems.","Steroid drops do not open the tube."],
-"f":["br5","br4"],"sec":"Barotrauma"},
-{"q":"She flies often. What prevention advice is right?",
-"o":["Fly with a cold, but take antibiotics","Avoid flying with a cold; use a decongestant spray about 30 minutes before descent; stay awake on descent and swallow, yawn or do Valsalva repeatedly","Sleep through every descent","Use ear plugs only","Take pseudoephedrine every day"],
-"a":1,
-"ex":"Avoid flying with a cold, use a decongestant spray about 30 minutes before descent, stay awake on descent, and swallow, yawn or perform Valsalva repeatedly. Do not dive with a cold.",
-"no":["Flying with a cold raises the risk.",null,"Sleeping through descent raises the risk.","This is not the advice given.","Daily decongestants are not advised."],
-"f":["br6"],"sec":"Barotrauma"},
-{"info":"Her brother, a diver, forced repeated hard Valsalva manoeuvres against a blocked ear while descending. He now has vertigo and a sensorineural loss in that ear.",
-"q":"What has happened, and what is the plan?",
-"o":["Simple middle ear barotrauma; decongestants","Inner-ear barotrauma: a ruptured round or oval window (perilymph fistula); bed rest with the head up, no straining, and urgent ENT review for possible exploration","Otitis externa","Ménière's disease","Benign positional vertigo"],
-"a":1,
-"ex":"Forceful Valsalva against a locked tube can rupture the round or oval window, causing sensorineural loss and vertigo: a perilymph fistula, which may need exploration. Manage with bed rest, the head up and no straining, with urgent ENT review.",
-"no":["The sensorineural loss means the inner ear is involved.",null,"This is not a canal infection.","The timing ties it to the dive.","The sensorineural loss does not fit positional vertigo."],
-"f":["br7","pit"],"sec":"Barotrauma"}
-],
-"take":"Barotrauma comes from a tube that locks on descent. Treat with decongestants and gentle autoinflation, prevent it by not flying with a cold, and treat vertigo with sensorineural loss after forceful Valsalva as a fistula."}
-]
+ "topic": "tmperf",
+ "facts": {
+  "an1": "The drum has three layers (squamous epithelium, fibrous layer, mucosa); without the fibrous layer it is thin and floppy; the normal right drum shows the handle and lateral process of malleus and a cone of light at five o'clock",
+  "tp1": "Traumatic perforation causes: direct (cotton buds, hairpins, syringing), pressure (slap, blast, fall onto water, a kiss on the ear), temporal bone fracture, thermal (welding sparks heal poorly)",
+  "tp2": "Sudden pain, a little bleeding, deafness and tinnitus; an irregular or slit-like perforation with clot and in-turned edges",
+  "tp3": "Vertigo, sensorineural loss or facial weakness suggests stapes subluxation, perilymph fistula or fracture: urgent assessment and consider exploration",
+  "tp4": "Tuning forks, nystagmus and facial nerve in every patient; audiogram repeated after healing (a gap over about 30 to 40 dB suggests ossicular injury); CT if fracture or ossicular injury suspected",
+  "tp5": "No drops, no syringing, no water; antibiotics only if infected (quinolone drops, avoiding aminoglycosides); most heal within weeks; large in-turned edges repositioned with a paper patch; myringoplasty if persisting beyond about three months",
+  "tp6": "Most heal within three months, small and dry ones faster; in a trial of inverted or everted edges, healing was similar with observation, gelfoam or edge approximation, but faster with intervention",
+  "tp7": "Complications: persistent perforation, infection, ossicular dislocation, perilymph fistula, implantation cholesteatoma",
+  "rt1": "Retraction: a failing tube lets middle ear gas be absorbed and negative pressure draws the drum in; atrophic areas retract first",
+  "rt2": "Signs of retraction: dull drum, broken or absent light reflex, prominent lateral process, foreshortened handle of malleus, prominent malleolar folds",
+  "rt3": "Stages: I not touching incus, II touching incus, III on the promontory but liftable (atelectasis), IV adherent (adhesive otitis)",
+  "rt4": "Treat the cause (adenoids, sinusitis, allergy); a grommet re-aerates while the drum can still be lifted; deep or uncleanable pockets are excised and reinforced with cartilage; no good trials",
+  "rt5": "A deep pocket that collects keratin becomes a cholesteatoma",
+  "at1": "Atrophic drum: thin, transparent, no fibrous layer, after healed perforations or long effusion; moves excessively and retracts easily",
+  "ty1": "Tympanosclerosis: chalky hyaline and calcified plaques in the fibrous layer and around the ossicles after recurrent otitis media or grommets; drum plaques are silent, ossicular deposits cause a conductive loss hard to correct",
+  "br1": "Barotrauma is more likely with a cold, allergy or sleeping through descent",
+  "br2": "On descent outside pressure rises; if the tube does not open, at a difference of about 90 mm Hg it locks and swallowing or Valsalva cannot open it",
+  "br3": "Severe pain, deafness, tinnitus, sometimes vertigo; retracted congested drum with haemorrhage, later effusion, haemotympanum or perforation",
+  "br4": "Otoscopy and history, tuning forks and nystagmus, audiogram for inner-ear symptoms, tympanometry for persistent effusion",
+  "br5": "Mild: decongestant, analgesia, gentle Valsalva; persistent: politzerisation or myringotomy, grommet if recurrent; xylometazoline no more than 7 days; pseudoephedrine avoided in hypertension, heart disease, MAOIs and pregnancy",
+  "br6": "Prevention: avoid flying with a cold, decongestant about 30 minutes before descent, stay awake, swallow, yawn or Valsalva; do not dive with a cold",
+  "br7": "Forceful Valsalva against a locked tube can rupture the round or oval window: sensorineural loss and vertigo from a perilymph fistula; head up, no straining, urgent ENT review",
+  "pit": "Pitfalls: syringing or drops into a fresh traumatic perforation, missing a perilymph fistula after a slap or dive, ignoring a deep retraction pocket"
+ },
+ "cases": [
+  {
+   "id": "tp1",
+   "title": "Too close to the fireworks",
+   "kind": "On call",
+   "level": "Medium",
+   "stem": "A 22-year-old woman was standing beside a large firework when it exploded last night. Her right ear hurt sharply, bled a little, and now sounds muffled, with ringing. She has no vertigo and her face moves normally. Her friend suggests getting the ear syringed to clear the blood.",
+   "steps": [
+    {
+     "info": "Otoscopy of the right ear is shown.",
+     "img": {
+      "k": "fig:d8-19",
+      "mod": "Otoscopy",
+      "cap": "A traumatic perforation from blast, with ecchymosis (white arrow head) and tears of the drum (black arrows).",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 8.19"
+     },
+     "q": "What is the most appropriate advice now?",
+     "o": [
+      "Syringe the blood out; antibiotic drops",
+      "Keep it dry; no drops or syringing",
+      "Oral antibiotics for a week",
+      "Urgent myringoplasty tomorrow",
+      "Gentamicin drops to prevent infection"
+     ],
+     "a": 1,
+     "ex": "Traumatic perforations follow direct injury (cotton buds, hairpins, careless syringing), pressure (a slap, blast, a fall onto water, a kiss on the ear), temporal bone fracture, or heat (welding sparks, which heal poorly). They cause sudden pain, a little bleeding, deafness and tinnitus, with an irregular or slit-like hole, blood clot and in-turned edges. Keep the ear dry: no drops, no syringing and no water, using cotton wool with petroleum jelly when washing. Give antibiotics only if the ear becomes infected. Syringing or putting drops into a fresh traumatic perforation is a named pitfall.",
+     "no": [
+      "Syringing or drops into a fresh perforation is a named pitfall.",
+      null,
+      "Prophylactic antibiotics are not routine.",
+      "Most perforations heal by themselves.",
+      "Avoid aminoglycoside drops in an open ear, and drops are not routine."
+     ],
+     "f": [
+      "tp5",
+      "tp1",
+      "tp2",
+      "pit"
+     ],
+     "sec": "Traumatic perforation"
+    },
+    {
+     "q": "Which examination findings would change the plan?",
+     "o": [
+      "A little blood in the canal",
+      "Vertigo, sensorineural loss or facial weakness",
+      "Tinnitus on its own",
+      "A slit-like perforation shape",
+      "A conductive loss on tuning forks"
+     ],
+     "a": 1,
+     "ex": "Check tuning forks, look for nystagmus and test the facial nerve in every patient, and arrange an audiogram when practical. Vertigo, sensorineural hearing loss or facial weakness suggests stapes subluxation, a perilymph fistula or a temporal bone fracture. These need urgent assessment, with exploration considered.",
+     "no": [
+      "A little blood is expected.",
+      null,
+      "Tinnitus is common in simple perforations.",
+      "This is a typical shape.",
+      "A conductive loss is expected with a perforation."
+     ],
+     "f": [
+      "tp3",
+      "tp4"
+     ],
+     "sec": "Traumatic perforation"
+    },
+    {
+     "q": "What is the expected course, and when is surgery offered?",
+     "o": [
+      "Most persist and need surgery",
+      "Most heal; repair if persisting at 3 months",
+      "Blast injuries always need surgery",
+      "In-turned edges never heal",
+      "Repair at one week"
+     ],
+     "a": 1,
+     "ex": "Most perforations heal within weeks. Large ones with in-turned edges may be repositioned and splinted with a paper patch under the microscope. Those that persist beyond about three months are repaired by myringoplasty. In a prospective series, most healed within three months, small perforations closed faster than large ones, and dry ears healed better than wet ones. In a trial of perforations with inverted or everted edges, healing rates were similar with observation, gelfoam patching, and edge approximation with patching, but closure was faster with intervention.",
+     "no": [
+      "Most heal by themselves.",
+      null,
+      "This is not the rule.",
+      "In-turned edges heal at similar rates.",
+      "Surgery is for perforations persisting beyond about three months."
+     ],
+     "f": [
+      "tp5",
+      "tp6"
+     ],
+     "sec": "Traumatic perforation"
+    },
+    {
+     "info": "The drum heals by six weeks, but the audiogram shows a 40 dB air-bone gap. CT is done.",
+     "img": {
+      "k": "bk3_7b",
+      "mod": "CT",
+      "cap": "CT, coronal. Traumatic dislocation of the connection between incus (1) and stapes (2).",
+      "src": "Dunnebier, Imaging for Otolaryngologists · Fig. 3.7 b"
+     },
+     "q": "What explains the persisting gap?",
+     "o": [
+      "A normal finding after healing",
+      "Ossicular dislocation",
+      "Otosclerosis",
+      "A middle ear effusion",
+      "Noise-induced cochlear loss"
+     ],
+     "a": 1,
+     "ex": "Repeat the audiogram after the perforation has healed. A gap over about 30 to 40 dB suggests ossicular injury, and high-resolution CT shows a fracture line, ossicular dislocation or pneumolabyrinth. The complications of traumatic perforation include a persistent perforation, infection, ossicular dislocation, perilymph fistula, and implantation cholesteatoma from squamous epithelium driven into the middle ear.",
+     "no": [
+      "A healed drum should leave no large gap.",
+      null,
+      "The trauma explains it.",
+      "Nothing suggests effusion.",
+      "The gap is conductive."
+     ],
+     "f": [
+      "tp4",
+      "tp7"
+     ],
+     "sec": "Traumatic perforation"
+    }
+   ],
+   "take": "Keep a traumatic perforation dry and leave it alone: most heal. Check for vertigo, sensorineural loss and facial weakness. A gap that remains after healing suggests ossicular injury."
+  },
+  {
+   "id": "tp2",
+   "title": "Spinning after a slap",
+   "kind": "On call",
+   "level": "Hard",
+   "stem": "A 30-year-old man was slapped hard on the right ear two hours ago. There is a small perforation. He feels the room spinning, has horizontal nystagmus, and Weber goes to the left (his good ear).",
+   "steps": [
+    {
+     "q": "What is the most appropriate response?",
+     "o": [
+      "Reassure; vertigo is expected",
+      "Urgent ENT review for an inner-ear injury",
+      "Syringe the ear",
+      "Myringoplasty in three months only",
+      "Oral antibiotics"
+     ],
+     "a": 1,
+     "ex": "Weber lateralising away from the injured ear means a sensorineural loss. Vertigo, sensorineural loss or facial weakness after a perforation suggests stapes subluxation, a perilymph fistula or a temporal bone fracture. Arrange urgent assessment and consider exploration. Missing a perilymph fistula in a patient with vertigo after a slap or a dive is a named pitfall.",
+     "no": [
+      "Vertigo is a red flag.",
+      null,
+      "Syringing a fresh perforation is a named pitfall.",
+      "The inner ear may be injured now.",
+      "Antibiotics are not the issue."
+     ],
+     "f": [
+      "tp3",
+      "pit",
+      "tp4"
+     ],
+     "sec": "Traumatic perforation"
+    },
+    {
+     "info": "Another patient, a welder, has a perforation from a spark of hot slag.",
+     "q": "What is special about this kind of perforation?",
+     "o": [
+      "It heals within a week",
+      "It heals poorly",
+      "It needs no follow-up",
+      "It heals faster than a slap perforation",
+      "It needs immediate grafting"
+     ],
+     "a": 1,
+     "ex": "Thermal perforations, from welding sparks or hot slag, heal poorly.",
+     "no": [
+      "Thermal perforations heal poorly.",
+      null,
+      "Poor healing means follow-up.",
+      "Thermal perforations heal worse.",
+      "Most are watched first; poor healing means follow-up."
+     ],
+     "f": [
+      "tp1"
+     ],
+     "sec": "Traumatic perforation"
+    }
+   ],
+   "take": "A perforation with vertigo or sensorineural loss is an inner-ear injury until proven otherwise. Sparks from welding make holes that heal poorly."
+  },
+  {
+   "id": "tp3",
+   "title": "A drum sucked inwards",
+   "kind": "Paediatric",
+   "level": "Hard",
+   "stem": "A 9-year-old girl with a history of glue ear, a blocked nose and large adenoids has had dull hearing in the right ear for a year. The right drum is dull, with an absent light reflex, a prominent lateral process, a foreshortened handle of malleus and prominent malleolar folds.",
+   "steps": [
+    {
+     "q": "What do these signs mean, and why?",
+     "o": [
+      "A normal drum",
+      "Retraction from tubal failure",
+      "The bulging drum of acute otitis media",
+      "A perforation",
+      "Tympanosclerosis"
+     ],
+     "a": 1,
+     "ex": "A retracted drum is dull, with a broken or absent light reflex, a prominent lateral process, a foreshortened handle of malleus, and prominent anterior and posterior malleolar folds. When the Eustachian tube fails, middle ear gas is absorbed and negative pressure draws the drum inwards. A normal right drum shows the handle of malleus, the lateral process and a bright cone of light at five o'clock.",
+     "no": [
+      "These are the signs of retraction.",
+      null,
+      "A bulging drum loses its landmarks and is red.",
+      "The drum is intact.",
+      "Tympanosclerosis gives chalky plaques."
+     ],
+     "f": [
+      "rt2",
+      "rt1",
+      "an1"
+     ],
+     "sec": "Retraction and atelectasis"
+    },
+    {
+     "info": "Endoscopy of the drum is shown. The pars tensa lies on the promontory but lifts off with gentle suction. There is also an attic pocket. Neither pocket holds keratin.",
+     "img": {
+      "k": "fig:d8-21",
+      "mod": "Otoscopy",
+      "cap": "Atelectasis with retraction pockets in the attic (white arrow) and the pars tensa (black arrow).",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 8.21"
+     },
+     "q": "How is the pars tensa retraction staged, and what treatment fits?",
+     "o": [
+      "Stage II; observe only",
+      "Stage III; grommet while it lifts",
+      "Stage IV; a grommet will lift it",
+      "Stage I; nothing",
+      "Cholesteatoma; mastoidectomy"
+     ],
+     "a": 1,
+     "ex": "The stages are: I, retracted but not touching the incus; II, touching the incus; III, lying on the promontory but liftable (atelectasis); IV, adherent to the promontory with no middle ear space (adhesive otitis). Treat the cause of tubal failure (adenoids, sinusitis, allergy). A grommet re-aerates the middle ear while the drum can still be lifted, as in stage III. Grommets, cartilage reinforcement or excision are used for progressive or unstable pockets, but there are no good randomised trials.",
+     "no": [
+      "Stage II touches the incus but not the promontory.",
+      null,
+      "In stage IV the drum is adherent; a grommet will not help.",
+      "Stage I does not touch the incus.",
+      "No keratin has collected."
+     ],
+     "f": [
+      "rt3",
+      "rt4"
+     ],
+     "sec": "Retraction and atelectasis"
+    },
+    {
+     "info": "A year later the attic pocket is deep, collects keratin and cannot be cleaned in clinic.",
+     "q": "What is the risk, and the treatment?",
+     "o": [
+      "None; leave it",
+      "Cholesteatoma; excise and reinforce",
+      "It will heal by itself",
+      "A course of antibiotic drops",
+      "Grommet alone"
+     ],
+     "a": 1,
+     "ex": "A deep pocket that collects keratin becomes a cholesteatoma. Deep pockets that collect keratin, or cannot be cleaned, are excised and reinforced with cartilage. Ignoring a deep retraction pocket until it becomes a cholesteatoma is a named pitfall.",
+     "no": [
+      "Ignoring a deep pocket is a named pitfall.",
+      null,
+      "Keratin-collecting pockets do not heal.",
+      "Drops do not reverse a pocket.",
+      "A grommet does not deal with a deep keratin-collecting pocket."
+     ],
+     "f": [
+      "rt5",
+      "rt4",
+      "pit"
+     ],
+     "sec": "Retraction and atelectasis"
+    },
+    {
+     "info": "Her other drum has a thin, transparent segment that balloons in and out with Valsalva.",
+     "q": "What is this?",
+     "o": [
+      "A perforation",
+      "An atrophic, two-layer segment",
+      "Tympanosclerosis",
+      "A cholesteatoma",
+      "A retraction pocket"
+     ],
+     "a": 1,
+     "ex": "An atrophic drum is a thin, transparent segment without a fibrous layer, after healed perforations or long-standing effusion. It moves excessively and retracts easily, and atrophic areas are the first to retract. The fibrous layer gives the drum its strength and shape. When it is lost after healing, the drum becomes thin and floppy.",
+     "no": [
+      "The membrane is intact.",
+      null,
+      "Tympanosclerosis gives white plaques.",
+      "There is no keratin.",
+      "A pocket is a fold that does not balloon outwards on Valsalva."
+     ],
+     "f": [
+      "at1",
+      "an1",
+      "rt1"
+     ],
+     "sec": "Atrophy and tympanosclerosis"
+    }
+   ],
+   "take": "A dull drum with a short malleus handle and a prominent lateral process is retracted. A grommet helps while it can still be lifted, and pockets that collect keratin must come out."
+  },
+  {
+   "id": "tp4",
+   "title": "Chalky patches",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 40-year-old man had many ear infections and two sets of grommets as a child. He has a persistent dry perforation and wants it repaired.",
+   "steps": [
+    {
+     "info": "His drum is shown.",
+     "img": {
+      "k": "fig:d8-22",
+      "mod": "Otoscopy",
+      "cap": "Tympanosclerosis with a central perforation: chalky plaques lie in front of and behind the hole.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 8.22"
+     },
+     "q": "What are the white plaques, and what do they mean for him?",
+     "o": [
+      "Cholesteatoma; mastoidectomy",
+      "Tympanosclerosis; usually silent",
+      "Fungal infection",
+      "Normal ageing",
+      "Retraction pockets"
+     ],
+     "a": 1,
+     "ex": "Tympanosclerosis forms chalky white hyaline and calcified plaques in the fibrous layer of the drum, and sometimes in the middle ear around the ossicles, after recurrent otitis media or grommets. Plaques on the drum usually cause no symptoms. Deposits around the ossicles can fix them and cause a conductive loss that is difficult to correct surgically.",
+     "no": [
+      "The plaques lie in the drum, not as keratin in the middle ear.",
+      null,
+      "There are no spores.",
+      "This is a scar of past disease.",
+      "Retraction pockets are inward folds, not plaques."
+     ],
+     "f": [
+      "ty1"
+     ],
+     "sec": "Atrophy and tympanosclerosis"
+    }
+   ],
+   "take": "Chalky plaques after childhood ear disease are tympanosclerosis. On the drum they do not matter, but around the ossicles they can cause a conductive loss that surgery struggles to fix."
+  },
+  {
+   "id": "tp5",
+   "title": "Landing with a cold",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 30-year-old woman flew home with a heavy cold and slept through the descent. On landing she had severe pain in the left ear, deafness and tinnitus. The next day the left drum is retracted and congested, with haemorrhage into it, and there is a flat tympanogram.",
+   "steps": [
+    {
+     "q": "Why did her ear fail to equalise?",
+     "o": [
+      "The drum is too thick",
+      "The tube locked at about 90 mm Hg",
+      "The cold infected the cochlea",
+      "Cabin pressure fell on descent",
+      "Her tube was too wide"
+     ],
+     "a": 1,
+     "ex": "On descent in an aircraft, or when diving, outside pressure rises. If the Eustachian tube does not open, middle ear pressure falls relative to it. Once the difference reaches about 90 mm Hg, the soft tissues at the pharyngeal end of the tube are pushed together and the tube *locks*. A cold, allergy or sleeping through descent make this more likely. Barotrauma causes severe pain, deafness, tinnitus and sometimes vertigo. The drum is retracted and congested with haemorrhage, and later there may be an effusion, haemotympanum or a perforation.",
+     "no": [
+      "Drum thickness does not stop equalisation.",
+      null,
+      "This is a middle ear pressure injury.",
+      "Pressure rises on descent.",
+      "The problem is a tube that will not open."
+     ],
+     "f": [
+      "br2",
+      "br1",
+      "br3"
+     ],
+     "sec": "Barotrauma"
+    },
+    {
+     "q": "What is the most appropriate treatment?",
+     "o": [
+      "A course of oral antibiotics",
+      "Decongestant, analgesia, gentle Valsalva",
+      "Forceful Valsalva as often as possible",
+      "Immediate grommet insertion",
+      "Steroid ear drops"
+     ],
+     "a": 1,
+     "ex": "Mild cases are treated with decongestant drops or spray, analgesia and gentle Valsalva. Persistent effusion or failure calls for politzerisation or myringotomy, and a grommet for recurrent problems. Use xylometazoline 0.1% for no more than 7 days, because of rebound congestion. Oral pseudoephedrine is avoided in hypertension, heart disease, MAOI use and pregnancy. Check tuning forks and look for nystagmus, and arrange an audiogram if she has inner-ear symptoms.",
+     "no": [
+      "This is not an infection.",
+      null,
+      "Forceful Valsalva against a locked tube can rupture a window.",
+      "A grommet is for recurrent problems.",
+      "Steroid drops do not open the tube."
+     ],
+     "f": [
+      "br5",
+      "br4"
+     ],
+     "sec": "Barotrauma"
+    },
+    {
+     "q": "She flies often. What prevention advice is right?",
+     "o": [
+      "Fly with a cold, with antibiotics",
+      "Decongestant 30 minutes before descent",
+      "Sleep through every descent",
+      "Ear plugs only",
+      "Daily pseudoephedrine"
+     ],
+     "a": 1,
+     "ex": "Avoid flying with a cold, use a decongestant spray about 30 minutes before descent, stay awake on descent, and swallow, yawn or perform Valsalva repeatedly. Do not dive with a cold.",
+     "no": [
+      "Flying with a cold raises the risk.",
+      null,
+      "Sleeping through descent raises the risk.",
+      "Ear plugs alone do not open the tube; a decongestant and active equalising are advised.",
+      "Daily decongestants are not advised."
+     ],
+     "f": [
+      "br6"
+     ],
+     "sec": "Barotrauma"
+    },
+    {
+     "info": "Her brother, a diver, forced repeated hard Valsalva manoeuvres against a blocked ear while descending. He now has vertigo and a sensorineural loss in that ear.",
+     "q": "What has happened, and what is the plan?",
+     "o": [
+      "Middle ear barotrauma; decongestants",
+      "Window rupture; head up, urgent ENT",
+      "Otitis externa",
+      "Ménière's disease",
+      "Benign positional vertigo"
+     ],
+     "a": 1,
+     "ex": "Forceful Valsalva against a locked tube can rupture the round or oval window, causing sensorineural loss and vertigo: a perilymph fistula, which may need exploration. Manage with bed rest, the head up and no straining, with urgent ENT review.",
+     "no": [
+      "The sensorineural loss means the inner ear is involved.",
+      null,
+      "This is not a canal infection.",
+      "The timing ties it to the dive.",
+      "The sensorineural loss does not fit positional vertigo."
+     ],
+     "f": [
+      "br7",
+      "pit"
+     ],
+     "sec": "Barotrauma"
+    }
+   ],
+   "take": "Barotrauma comes from a tube that locks on descent. Treat with decongestants and gentle autoinflation, prevent it by not flying with a cold, and treat vertigo with sensorineural loss after forceful Valsalva as a fistula."
+  }
+ ]
 }

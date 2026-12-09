@@ -37,7 +37,7 @@
    "title": "I can hear you but not understand you",
    "kind": "Clinic",
    "level": "Hard",
-   "stem": "A 52-year-old teacher has noticed over two years that she cannot follow phone calls with her left ear, though she can tell someone is speaking. She has constant ringing in that ear and feels slightly off balance in the dark, but has never had true spinning. Her drums are normal. The audiogram shows left thresholds around 40 dB and right around 15 dB, with left speech discrimination of 40%.",
+   "stem": "A 52-year-old teacher has noticed over two years that she cannot follow phone calls with her right ear, though she can tell someone is speaking. She has constant ringing in that ear and feels slightly off balance in the dark, but has never had true spinning. Her drums are normal. The audiogram shows right thresholds around 40 dB and left around 15 dB, with right speech discrimination of 40%.",
    "steps": [
     {
      "q": "What is the most important next step?",
@@ -69,9 +69,9 @@
     {
      "q": "Which audiological findings would support a retrocochlear lesion?",
      "o": [
-      "A rising low-frequency loss with recruitment",
-      "Poor discrimination, roll-over, an absent or decaying stapedial reflex, and abnormal tone decay",
-      "Carhart's notch",
+      "Rising low-tone loss with recruitment",
+      "Roll-over and stapedial reflex decay",
+      "Carhart's notch at 2 kHz",
       "A type B tympanogram",
       "A 4 kHz noise notch"
      ],
@@ -100,8 +100,8 @@
      "q": "What is the most appropriate management for this small tumour confined to the canal?",
      "o": [
       "Urgent translabyrinthine surgery",
-      "Observation with MRI at six months, then yearly while stable, treating only if it grows",
-      "Conventional external beam radiotherapy",
+      "Observation with serial MRI",
+      "External beam radiotherapy",
       "Bevacizumab",
       "Discharge; it will never grow"
      ],
@@ -126,7 +126,7 @@
      "q": "She asks whether radiosurgery now would be better than waiting. What did the V-REX trial show?",
      "o": [
       "Radiosurgery greatly improved hearing",
-      "In 100 patients, tumour volume fell with upfront radiosurgery and rose with waiting (42% of the waiting group later needed treatment), but 25 of 26 secondary outcomes, including hearing, balance and quality of life, did not differ",
+      "Smaller tumours, but similar hearing and QoL",
       "Waiting caused more facial palsy",
       "Radiosurgery caused frequent complications",
       "Both arms needed surgery"
@@ -150,9 +150,9 @@
      "q": "If she chooses radiosurgery, what should she be told?",
      "o": [
       "Her hearing will be preserved",
-      "A single session (usually 11 to 14 Gy at the margin) controls growth in 90 to 95%; a temporary swelling in the first year is not failure; hearing is not reliably preserved; the facial nerve risk is about 1%; and surgery after failed radiosurgery has worse facial results",
+      "Control in 90 to 95%; hearing at risk",
       "It removes the tumour completely",
-      "It needs many weeks of daily treatment",
+      "It needs weeks of daily treatment",
       "Malignant change is common"
      ],
      "a": 1,
@@ -160,7 +160,7 @@
      "no": [
       "Promising hearing preservation is a named pitfall.",
       null,
-      "It controls growth. It does not remove the tumour.",
+      "It controls growth; it does not remove the tumour.",
       "It is a single session.",
       "Malignant change is about 1 in 1000."
      ],
@@ -173,11 +173,11 @@
     {
      "q": "She asks whether it is cancer.",
      "o": [
-      "It is a malignant tumour of the nerve",
-      "It is a benign tumour of Schwann cells, usually from the vestibular nerve; it makes up 8 to 10% of intracranial and about 80% of angle tumours; under the microscope it shows Antoni A and B patterns",
-      "It is a neuroma of the cochlear nerve",
-      "It is a meningioma",
-      "It is a cyst"
+      "A malignant nerve tumour",
+      "A benign Schwann cell tumour",
+      "A neuroma of the cochlear nerve",
+      "A meningioma",
+      "A simple cyst"
      ],
      "a": 1,
      "ex": "A vestibular schwannoma is a benign tumour of Schwann cells, usually from the vestibular division of the eighth nerve. *Acoustic neuroma* is the traditional, inaccurate name: it is rarely acoustic and never a neuroma. It accounts for 8 to 10% of intracranial tumours and about 80% of cerebellopontine angle tumours, usually presenting between 40 and 60. Histology shows *Antoni A* (compact spindle cells with palisading nuclei, forming Verocay bodies) and *Antoni B* (loose, cystic tissue).",
@@ -208,8 +208,8 @@
     {
      "q": "Which sign is often the earliest of fifth nerve involvement, and what does the numb posterior meatal wall show?",
      "o": [
-      "Jaw weakness; a seventh nerve motor palsy",
-      "A reduced corneal reflex; Hitselberger's sign, from the sensory fibres of the seventh nerve, which fail before the motor fibres",
+      "Jaw weakness; facial motor palsy",
+      "Reduced corneal reflex; Hitselberger's sign",
       "Facial numbness; ninth nerve involvement",
       "Diplopia; sixth nerve palsy",
       "Hoarseness; tenth nerve palsy"
@@ -217,7 +217,7 @@
      "a": 1,
      "ex": "At around 2.5 cm the fifth nerve is involved: a reduced corneal reflex is often the earliest sign, followed by facial numbness, which is present in only 7 to 9% at diagnosis. In the seventh nerve the sensory fibres fail first: numbness of the posterior meatal wall (Hitselberger's sign), loss of taste and reduced lacrimation. Motor weakness of the face comes late, in only about 5% at presentation, even with large tumours.",
      "no": [
-      "Jaw weakness is not the early sign.",
+      "Jaw weakness is not the early sign, and the posterior meatal wall is sensory.",
       null,
       "Facial numbness comes later, and is a fifth nerve sign.",
       "This is not the described sequence.",
@@ -234,16 +234,16 @@
      "img": {
       "k": "bk5_7a",
       "mod": "MRI T1+Gd",
-      "cap": "T1-weighted MRI with gadolinium, coronal. Same schwannoma (1) with some cystic components, this image shows its superior extension and the severe compression and displacement of the brainstem (2). The dilated ventricles (3) indicate hydrocephalus due to obstruction with loss of the normal cortical appearance (4).",
+      "cap": "T1-weighted MRI with gadolinium, coronal. Large schwannoma (1) with cystic components, compressing and displacing the brainstem (2); dilated ventricles (3) indicate obstructive hydrocephalus.",
       "src": "Dunnebier, Imaging for Otolaryngologists · Fig. 5.7 a"
      },
      "q": "What is the priority?",
      "o": [
-      "Lumbar puncture to measure CSF protein",
-      "Urgent neurosurgical review for hydrocephalus and brainstem compression; avoid lumbar puncture",
+      "Lumbar puncture for CSF protein",
+      "Urgent neurosurgery; no lumbar puncture",
       "Outpatient radiosurgery",
       "Observation with MRI in six months",
-      "Hearing aid"
+      "A hearing aid"
      ],
      "a": 1,
      "ex": "Headache, vomiting, ataxia or papilloedema with a large tumour means hydrocephalus or brainstem compression, which needs urgent neurosurgical review. A large tumour over 4 cm compresses the brainstem and fourth ventricle. CSF protein is raised, but a lumbar puncture with a large tumour risks herniation and is a named pitfall. The ninth and tenth nerves may also be affected, causing dysphagia, hoarseness and a reduced gag.",
@@ -266,7 +266,7 @@
      "q": "What is the definitive plan for this tumour?",
      "o": [
       "Radiosurgery alone",
-      "Surgery (for example translabyrinthine, which removes a tumour of any size with the best view of the facial nerve, at the cost of hearing), sometimes planned as near-total removal with radiosurgery to the remnant",
+      "Surgery, e.g. translabyrinthine",
       "Bevacizumab",
       "Observation",
       "Conventional radiotherapy"
@@ -291,7 +291,7 @@
      "q": "Which risks belong in his consent?",
      "o": [
       "None beyond a scar",
-      "Facial palsy, loss of hearing in that ear (sacrificed by the translabyrinthine route), CSF leak and meningitis",
+      "Facial palsy, deaf ear, CSF leak",
       "Only temporary vertigo",
       "Blindness in most patients",
       "Loss of smell"
@@ -325,7 +325,7 @@
      "q": "Which approach best fits a small canal tumour with excellent hearing?",
      "o": [
       "Translabyrinthine",
-      "Middle fossa, which preserves hearing in 60 to 70%, though the facial nerve lies over the tumour and is at greater risk",
+      "Middle fossa",
       "Radiosurgery, which guarantees hearing",
       "Labyrinthectomy",
       "Subtotal removal without exposure"
@@ -348,10 +348,10 @@
      "q": "How would the retrosigmoid approach compare?",
      "o": [
       "It always sacrifices hearing",
-      "It can preserve hearing for tumours under about 2 cm that do not fill the lateral third of the canal (useful hearing kept in 57% of intracanalicular tumours, 37% under 2 cm and 12% over 2 cm), with more postoperative headache; no approach is clearly better for facial function",
-      "It is only for tumours over 4 cm",
+      "Hearing possible if small; more headache",
+      "Only for tumours over 4 cm",
       "It has no headache risk",
-      "It gives the best facial outcome of all"
+      "The best facial outcome of all"
      ],
      "a": 1,
      "ex": "The retrosigmoid route goes through the posterior fossa behind the sigmoid sinus. It can preserve hearing for tumours under about 2 cm that do not fill the lateral third of the canal, and postoperative headache is commoner. No approach has been shown clearly superior for facial function.",
@@ -371,10 +371,10 @@
      "info": "Another patient with an asymmetric loss has a cardiac device that rules out MRI.",
      "q": "What can be used instead, and with what limitation?",
      "o": [
-      "Nothing; observe",
-      "Auditory brainstem response (a prolonged inter-aural wave V latency or I-V interval) or contrast CT; both miss small tumours",
-      "Plain skull X-ray",
-      "Lumbar puncture",
+      "Nothing; observe without imaging",
+      "ABR or contrast CT; both miss small ones",
+      "Plain skull X-rays of the canals",
+      "Lumbar puncture for CSF protein",
       "Electrocochleography"
      ],
      "a": 1,
@@ -406,8 +406,8 @@
      "q": "What is the diagnosis, and its genetics?",
      "o": [
       "Sporadic bilateral schwannomas",
-      "Neurofibromatosis type 2: autosomal dominant, from loss of the NF2 gene on chromosome 22",
-      "Neurofibromatosis type 1 on chromosome 17",
+      "NF2: dominant, chromosome 22",
+      "NF1 on chromosome 17",
       "Von Hippel-Lindau disease",
       "Otosclerosis"
      ],
@@ -431,11 +431,11 @@
      "info": "One tumour is growing and his hearing is falling.",
      "q": "Which medical treatment may help, and how is hearing restored if lost?",
      "o": [
-      "Steroids long term",
-      "Bevacizumab (5 mg/kg every 2 weeks or 7.5 mg/kg every 3 weeks, with blood pressure and urine protein checks) may shrink tumours and improve hearing; an auditory brainstem implant or cochlear implant can restore some hearing",
-      "Betahistine",
-      "No option exists",
-      "Sodium fluoride"
+      "Long-term oral steroids",
+      "Bevacizumab; implants if hearing is lost",
+      "Betahistine at high dose",
+      "Nothing; await total deafness",
+      "Sodium fluoride to stabilise hearing"
      ],
      "a": 1,
      "ex": "No drug shrinks a sporadic tumour. In NF2, bevacizumab may shrink tumours and improve hearing. It is given for at least 6 months, then as maintenance about every 4 weeks, with blood pressure and urine protein checked. An auditory brainstem implant or a cochlear implant can restore some hearing. A sudden drop in hearing in the tumour ear is treated with steroids, as for sudden hearing loss.",
@@ -460,7 +460,7 @@
    "title": "Not every angle mass is a schwannoma",
    "kind": "Clinic",
    "level": "Hard",
-   "stem": "Two patients have masses in the cerebellopontine angle on MRI.",
+   "stem": "Three patients are seen; two have masses in the cerebellopontine angle on MRI.",
    "steps": [
     {
      "info": "The first has a mass that does not enhance with gadolinium but is bright on diffusion-weighted imaging.",
@@ -491,7 +491,7 @@
      "q": "What does the early facial palsy suggest?",
      "o": [
       "A typical vestibular schwannoma",
-      "Something other than a vestibular schwannoma, such as a facial nerve schwannoma, a meningioma or a malignant tumour",
+      "A facial schwannoma or other tumour",
       "Bell's palsy only",
       "Ménière's disease",
       "NF2"
@@ -516,10 +516,10 @@
      "q": "What is the lesson?",
      "o": [
       "Sudden loss never has a tumour cause",
-      "About one in ten schwannomas presents as sudden hearing loss, so every sudden sensorineural loss needs an MRI",
+      "MRI for every sudden loss",
       "CT is enough",
       "Steroids exclude a tumour",
-      "Only bilateral sudden loss needs imaging"
+      "Only bilateral loss needs imaging"
      ],
      "a": 1,
      "ex": "About one in ten schwannomas presents as sudden hearing loss. Attributing sudden hearing loss to a virus without imaging is a named pitfall.",

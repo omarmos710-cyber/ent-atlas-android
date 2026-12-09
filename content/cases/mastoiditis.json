@@ -29,7 +29,7 @@
   "ab3": "Severe penicillin allergy: levofloxacin 10 mg/kg (maximum 500 mg) twice daily under 5 years, once daily from 5; discuss with microbiology",
   "ab4": "Chronic ear or Pseudomonas: piperacillin-tazobactam 90 mg/kg (maximum 4.5 g) every 6 to 8 hours; oral step-down co-amoxiclav or high-dose amoxicillin, total about 14 days; regular analgesia",
   "my1": "Wide myringotomy with a grommet drains and gives pus for culture; uncomplicated disease without coalescence often settles with antibiotics and myringotomy",
-  "su1": "Cortical mastoidectomy for: subperiosteal abscess, coalescence, sagging canal wall or reservoir sign, no improvement after 48 hours, any complication, cholesteatoma",
+  "su1": "Cortical mastoidectomy for: subperiosteal abscess, coalescence, sagging canal wall or reservoir sign, no improvement after 48 hours, any complication; underlying cholesteatoma needs a formal canal wall up or down operation",
   "su2": "Cortical (Schwartze) mastoidectomy removes diseased cells and opens the antrum, leaving canal wall and ossicles intact",
   "su3": "Infant mastoid is small and vascular, landmarks poor, facial nerve exits superficially",
   "ev1": "Systematic review (21 studies, 564 children): cure 96% medical, 96% conservative surgery, 89% mastoidectomy; needle aspiration avoided mastoidectomy in most children",
@@ -117,7 +117,7 @@
      "q": "Which statement about these canal findings is correct?",
      "o": [
       "They are typical of otitis externa",
-      "The sagging posterosuperior wall comes from periostitis over the antrum, and the refilling canal is the reservoir sign; both favour mastoiditis",
+      "Sagging wall and reservoir sign: mastoiditis",
       "The reservoir sign means a furuncle",
       "Pulsatile discharge excludes mastoiditis",
       "They mean the infection is settling"
@@ -140,18 +140,18 @@
     {
      "q": "What is the most appropriate initial management?",
      "o": [
-      "Oral co-amoxiclav and review in clinic",
-      "Admit, take blood cultures, start IV ceftriaxone, examine the facial nerve, balance, neck and neurology, and perform a wide myringotomy with a grommet, sending the pus for culture",
-      "Contrast CT before any treatment, then decide",
+      "Oral co-amoxiclav; review in clinic",
+      "Admit, IV ceftriaxone, myringotomy, contrast CT",
+      "CT first; treatment after the scan",
       "Immediate radical mastoidectomy",
-      "Analgesia and observation for 48 hours"
+      "Analgesia and observe for 48 hours"
      ],
      "a": 1,
-     "ex": "Admit. Take a full blood count, inflammatory markers and blood cultures (normal markers do not exclude the diagnosis). Start an intravenous third-generation cephalosporin: ceftriaxone 50 to 75 mg/kg once daily, maximum 2 g. Examine the facial nerve, balance, neck and neurology in every patient. A wide myringotomy with a grommet drains the middle ear and gives pus for culture. Call your senior for an abscess, coalescence, or no response at 24 to 48 hours.",
+     "ex": "Admit. Take a full blood count, inflammatory markers and blood cultures (normal markers do not exclude the diagnosis). Start an intravenous third-generation cephalosporin: ceftriaxone 50 to 75 mg/kg once daily, maximum 2 g. Examine the facial nerve, balance, neck and neurology in every patient. A wide myringotomy with a grommet drains the middle ear and gives pus for culture. Because he has a subperiosteal abscess, arrange contrast CT of the temporal bones and brain, without delaying treatment. Call your senior for an abscess, coalescence, or no response at 24 to 48 hours.",
      "no": [
       "Oral treatment at home is not enough for acute mastoiditis.",
       null,
-      "CT is not needed in every child. It is for a suspected complication, or no improvement in 48 hours, and it must not delay treatment.",
+      "CT is indicated because an abscess is present, but it must not delay admission, cultures, IV antibiotics and myringotomy.",
       "Radical surgery is not the operation for acute mastoiditis.",
       "Observation is not safe in acute mastoiditis."
      ],
@@ -169,8 +169,8 @@
      "q": "What does recent evidence support for the abscess?",
      "o": [
       "Cortical mastoidectomy in every case",
-      "Needle aspiration or incision, with myringotomy and IV antibiotics, and cortical mastoidectomy if it fails or the abscess recurs",
-      "Antibiotics alone, never draining the abscess",
+      "Aspiration or incision first",
+      "Antibiotics alone, never draining",
       "Radical mastoidectomy",
       "Incision through the canal wall"
      ],
@@ -193,11 +193,11 @@
     {
      "q": "His parents ask whether every ear infection should be treated with antibiotics to prevent mastoiditis.",
      "o": [
-      "Yes. Antibiotics for every otitis media would prevent it",
-      "No. Mastoiditis is rare, and avoiding antibiotics for uncomplicated otitis media raises its incidence only slightly",
+      "Yes; antibiotics would prevent it",
+      "No; mastoiditis is rare",
       "Yes, but only in children under four",
-      "No, because antibiotics cause mastoiditis",
-      "Yes, if a child has had one episode before"
+      "No; antibiotics cause mastoiditis",
+      "Yes, after one previous episode"
      ],
      "a": 1,
      "ex": "Mastoiditis is rare. In large population studies, avoiding antibiotics for uncomplicated otitis media raises its incidence only slightly, so preventing it is not a reason to treat every ear infection.",
@@ -227,9 +227,9 @@
      "q": "When is contrast CT indicated in acute mastoiditis?",
      "o": [
       "In every child at admission",
-      "When an abscess or other complication is suspected, or there is no improvement within 48 hours",
+      "Suspected complication, or no better at 48 h",
       "Only after mastoidectomy",
-      "Never: MRI is always used instead",
+      "Never; MRI is always used instead",
       "Only if the white cell count is normal"
      ],
      "a": 1,
@@ -281,14 +281,14 @@
      },
      "q": "What does the CT show, and what follows?",
      "o": [
-      "Normal aerated mastoid; continue antibiotics",
-      "Coalescence, with the septa destroyed into one cavity; cortical mastoidectomy is indicated",
-      "An opaque mastoid only; no change",
+      "Normal mastoid; continue antibiotics",
+      "Coalescence; cortical mastoidectomy",
+      "Simple opacity; no change",
       "Cholesteatoma; radical mastoidectomy",
       "Otitis externa; topical drops"
      ],
      "a": 1,
-     "ex": "In coalescent mastoiditis the bony septa between the air cells have been destroyed, turning the cells into a single cavity full of pus. Two processes do this: pus under pressure causes ischaemic necrosis of the thin septa, and inflamed mucosa activates osteoclasts that resorb bone (*hyperaemic decalcification*). Coalescence, and no improvement after 48 hours of adequate treatment, are both indications for cortical mastoidectomy.",
+     "ex": "In coalescent mastoiditis the bony septa between the air cells have been destroyed, turning the cells into a single cavity full of pus. Two processes do this: pus under pressure causes ischaemic necrosis of the thin septa, and inflamed mucosa activates osteoclasts that resorb bone (hyperaemic decalcification). Coalescence, and no improvement after 48 hours of adequate treatment, are both indications for cortical mastoidectomy. The report also notes a dehiscent sigmoid plate, which warrants MRI with venography to look for a perisinus abscess or thrombosis.",
      "no": [
       "The trabeculae are lost.",
       null,
@@ -307,10 +307,10 @@
     {
      "q": "Which operation is planned?",
      "o": [
-      "Radical mastoidectomy, removing the canal wall and ossicles",
-      "Cortical (Schwartze) mastoidectomy, opening the antrum and leaving the canal wall and ossicles intact",
+      "Radical mastoidectomy",
+      "Cortical (Schwartze) mastoidectomy",
       "Myringoplasty",
-      "Canal wall down mastoidectomy with meatoplasty",
+      "Canal wall down mastoidectomy",
       "Tympanotomy alone"
      ],
      "a": 1,
@@ -330,10 +330,10 @@
     {
      "q": "After surgery she improves quickly. Cultures were negative. How long should antibiotics continue, and which organism must they cover?",
      "o": [
-      "Stop at discharge; no organism matters",
-      "About two weeks in total (IV then oral step-down), covering *Streptococcus pneumoniae* first",
+      "Stop at discharge",
+      "About two weeks; cover pneumococcus",
       "Six weeks of IV treatment",
-      "Three days, covering *Pseudomonas*",
+      "Three days; cover Pseudomonas",
       "Lifelong prophylaxis"
      ],
      "a": 1,
@@ -342,7 +342,7 @@
       "Treatment continues after discharge.",
       null,
       "This is far longer than needed with source control.",
-      "Pseudomonas cover is for the *chronic* ear.",
+      "Pseudomonas cover is for the chronic ear.",
       "There is no such recommendation."
      ],
      "f": [
@@ -397,18 +397,18 @@
      },
      "q": "Why was MRI with venography the right test here?",
      "o": [
-      "It is cheaper than CT",
-      "It is more sensitive than CT for intracranial spread and sigmoid sinus thrombosis",
-      "It is the first test for every case of mastoiditis",
+      "It avoids radiation, the main reason",
+      "Better for intracranial spread and thrombosis",
+      "It is the first test in every case",
       "It shows bone erosion better than CT",
-      "It replaces the need for a clinical examination"
+      "It replaces clinical examination"
      ],
      "a": 1,
      "ex": "MRI with contrast and MR venography is more sensitive than CT for intracranial spread and sigmoid sinus thrombosis, so it is the test when either is suspected. Masked mastoiditis may hide an extradural or perisinus abscess. Up to one in ten patients with mastoiditis develop an intracranial complication, even on intravenous antibiotics.",
      "no": [
-      "Cost is not the reason.",
+      "Radiation is not the reason; sensitivity for intracranial spread is.",
       null,
-      "Mastoiditis is a clinical diagnosis, and CT is used for suspected complications or failure to improve.",
+      "Mastoiditis is a clinical diagnosis; CT is used for suspected complications or failure to improve.",
       "CT shows the bone better: coalescence and cortical erosion.",
       "Imaging never replaces examination."
      ],
@@ -460,9 +460,9 @@
      "o": [
       "Incision of the neck alone",
       "Needle aspiration of the neck mass",
-      "Cortical mastoidectomy, finding the fistula at the tip, and draining the neck through a separate incision",
+      "Mastoidectomy plus neck drainage",
       "IV antibiotics without surgery",
-      "Excision of the neck mass as a branchial cyst"
+      "Excision as a branchial cyst"
      ],
      "a": 2,
      "ex": "A Bezold abscess is treated by cortical mastoidectomy, finding the fistula at the tip, and draining the neck through a separate incision. The differential of the neck mass includes upper jugular lymphadenitis, a parotid mass, an infected branchial cyst, a parapharyngeal abscess and jugular vein thrombosis.",
@@ -593,10 +593,10 @@
    "title": "Not every swelling behind the ear",
    "kind": "Clinic",
    "level": "Medium",
-   "stem": "Three patients are referred to clinic as \"?mastoiditis\" because of a swelling behind the ear.",
+   "stem": "Two patients are referred to clinic as \"?mastoiditis\" because of a swelling behind the ear.",
    "steps": [
     {
-     "info": "A 28-year-old swimmer has severe pain on moving the pinna and pressing the tragus, a swollen canal, and a tender swelling behind the ear. The drum is normal, and there is no mucoid discharge. She had no preceding ear infection.",
+     "info": "A 28-year-old has a small, very tender boil at the entrance of the right ear canal, severe pain on moving the pinna and pressing the tragus, and a tender swelling behind the ear. The drum is normal, and there is no mucoid discharge. She had no preceding ear infection.",
      "q": "What is the most likely diagnosis?",
      "o": [
       "Acute mastoiditis",
@@ -658,7 +658,7 @@
      "q": "Which antibiotic plan fits a chronic ear?",
      "o": [
       "Ceftriaxone alone",
-      "Add or switch to piperacillin-tazobactam 90 mg/kg every 6 to 8 hours, guided by culture",
+      "Piperacillin-tazobactam, guided by culture",
       "Oral amoxicillin",
       "Levofloxacin once daily",
       "No antibiotics until surgery"
@@ -668,8 +668,8 @@
      "no": [
       "Ceftriaxone alone does not give anti-pseudomonal cover.",
       null,
-      "Oral treatment is not enough, and amoxicillin does not cover *Pseudomonas*.",
-      "Levofloxacin is the choice for severe penicillin allergy.",
+      "Oral treatment is not enough, and amoxicillin does not cover Pseudomonas.",
+      "He has no penicillin allergy; levofloxacin is kept for anaphylaxis, and piperacillin-tazobactam is the listed anti-pseudomonal choice.",
       "Antibiotics start at once."
      ],
      "f": [
@@ -680,43 +680,44 @@
      "sec": "Management"
     },
     {
-     "q": "Is surgery indicated?",
+     "q": "Which operation does his cholesteatoma need?",
      "o": [
-      "No; antibiotics alone",
-      "Yes; cholesteatoma and any complication are indications for cortical mastoidectomy",
-      "Only if the hearing is normal",
-      "Only after six months",
-      "Only if he is under four"
+      "Antibiotics alone",
+      "Canal wall up or down mastoidectomy",
+      "Cortical mastoidectomy alone",
+      "Myringotomy and grommet only",
+      "Surgery only after six months"
      ],
      "a": 1,
-     "ex": "The indications for cortical mastoidectomy are a subperiosteal abscess, coalescence on CT, sagging of the posterosuperior canal wall or a positive reservoir sign, no improvement after 48 hours of adequate treatment, and any complication or cholesteatoma. Facial palsy and labyrinthitis are complications, and like any complication each is an indication for cortical mastoidectomy.",
+     "ex": "The indications for cortical mastoidectomy are a subperiosteal abscess, coalescence on CT, sagging of the posterosuperior canal wall or a positive reservoir sign, no improvement after 48 hours of adequate treatment, and any complication. Cholesteatoma behind the mastoiditis needs a formal canal wall up or canal wall down operation that removes the disease, not a cortical mastoidectomy alone. Facial palsy and labyrinthitis are complications, and each is an indication for surgery.",
      "no": [
       "Cholesteatoma is an indication for surgery.",
       null,
-      "Hearing does not decide this.",
-      "There is no such waiting period.",
-      "Age does not decide this."
+      "A cortical operation leaves disease in the attic and middle ear.",
+      "This does not remove cholesteatoma.",
+      "There is no such waiting period."
      ],
      "f": [
       "su1",
       "cx8"
      ],
-     "sec": "Management"
+     "sec": "Management",
+     "info": "CT confirms an attic cholesteatoma reaching the antrum."
     },
     {
      "info": "On the same ward, a 3-year-old girl with acute mastoiditis had anaphylaxis to amoxicillin last year.",
      "q": "Which intravenous regimen is appropriate for her?",
      "o": [
-      "Ceftriaxone 50 to 75 mg/kg",
+      "Ceftriaxone 50 to 75 mg/kg once daily",
       "Ampicillin-sulbactam",
-      "Levofloxacin 10 mg/kg twice daily, after discussion with microbiology",
+      "Levofloxacin 10 mg/kg twice daily",
       "Levofloxacin 10 mg/kg once daily",
       "Piperacillin-tazobactam"
      ],
      "a": 2,
      "ex": "In severe penicillin allergy (anaphylaxis), give levofloxacin 10 mg/kg (maximum 500 mg), twice daily under 5 years and once daily from 5 years, and discuss with microbiology.",
      "no": [
-      "After anaphylaxis to a penicillin, the table gives levofloxacin.",
+      "After penicillin anaphylaxis this pathway avoids beta-lactams and uses levofloxacin, after discussion with microbiology.",
       "Ampicillin is a penicillin.",
       null,
       "Once daily is the dose from 5 years. She is 3.",
@@ -733,9 +734,9 @@
      "q": "What is the key anatomical danger in an infant?",
      "o": [
       "The sigmoid sinus lies laterally",
-      "The facial nerve exits superficially, and the mastoid is small and vascular with poor landmarks",
-      "The tip is fully pneumatised",
-      "The carotid artery lies under the skin",
+      "A superficial facial nerve",
+      "A fully pneumatised mastoid tip",
+      "The carotid lies under the skin",
       "There is no particular danger"
      ],
      "a": 1,
@@ -743,7 +744,7 @@
      "no": [
       "This is not the infant-specific danger described.",
       null,
-      "The infant tip is small and poorly developed. Bezold abscesses occur in adults and older children with a pneumatised tip.",
+      "The infant tip is small and poorly developed.",
       "This is not a described danger.",
       "The superficial facial nerve is the danger."
      ],

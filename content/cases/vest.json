@@ -54,7 +54,7 @@
      "sec": "Overview"
     },
     {
-     "q": "Which tests confirm it, and what does each measure?",
+     "q": "Which tests confirm the weak side?",
      "o": [
       "Audiogram and tympanometry",
       "vHIT and calorics",
@@ -102,7 +102,7 @@
       null,
       "The left responses are the smaller ones.",
       "The right responses are normal in size.",
-      "Jongkees' formula here measures canal paresis, which is the key finding."
+      "Right-beating (RW + LC = 40) and left-beating (LW + RC = 40) responses are equal, so there is no directional preponderance."
      ],
      "f": [
       "c1",
@@ -203,7 +203,7 @@
       "Failure of fixation suppression",
       "A unilateral canal paresis",
       "Nystagmus beating away from the weak side",
-      "Reduced calorics on one side"
+      "Nystagmus stronger behind Frenzel glasses"
      ],
      "a": 1,
      "ex": "Electronystagmography and videonystagmography record eye movements during calorics, positional tests, saccades, pursuit and optokinetic testing. Central signs are direction-changing nystagmus, failure of fixation suppression, abnormal saccades and pursuit, and hyperactive calorics. Fixation suppressing the nystagmus is peripheral. Missing central signs because the eyes were tested only with fixation is a named pitfall.",
@@ -212,7 +212,7 @@
       null,
       "This is peripheral.",
       "This is peripheral.",
-      "This is peripheral."
+      "Removing fixation increases peripheral nystagmus; this is peripheral."
      ],
      "f": [
       "e1",
@@ -230,15 +230,15 @@
       "Air calorics at 44 and 30 degrees only",
       "Water at 44 degrees for 5 minutes",
       "The fistula test",
-      "A Dix-Hallpike test"
+      "Standard bithermal water calorics"
      ],
      "a": 0,
      "no": [
       null,
       "Air calorics work, but the Kobrak test is the simple bedside check for a dead labyrinth.",
       "Prolonged hot water is not a caloric protocol.",
-      "The fistula test needs a working labyrinth and an opening in it.",
-      "The Dix-Hallpike tests for BPPV."
+      "The fistula test needs a working labyrinth and an opening in it, and is not a caloric test.",
+      "These take longer and need a laboratory; the Kobrak iced-water test is the quick bedside check with an intact drum."
      ],
      "ex": "The Kobrak test uses small volumes of iced water, increasing from 5 mL, in an ear with an intact drum. No response suggests a dead labyrinth. Water must never be used with a perforation; use air.",
      "f": [
@@ -343,7 +343,7 @@
       "Falling goes towards the slow phase",
       "Midline cerebellar disease causes dysmetria",
       "Romberg tests only the cerebellum",
-      "Past-pointing is a normal finding"
+      "Hemisphere disease gives truncal ataxia"
      ],
      "a": 1,
      "ex": "Romberg, tandem walking, Unterberger's stepping test and past-pointing test balance. Falling and past-pointing go towards the side of the slow phase. Cerebellar hemisphere disease causes dysmetria, dysdiadochokinesia and rebound. Midline disease causes a wide gait and truncal ataxia.",
@@ -352,7 +352,7 @@
       null,
       "Dysmetria is hemisphere disease; midline gives truncal ataxia.",
       "Romberg tests proprioception and vestibular input.",
-      "It is abnormal."
+      "Hemisphere disease gives dysmetria, dysdiadochokinesia and rebound; truncal ataxia is midline."
      ],
      "f": [
       "b6"

@@ -34,9 +34,9 @@
      "info": "With a 512 Hz fork, Weber goes to the left ear, and Rinne is positive on the right.",
      "q": "What do the forks show?",
      "o": [
-      "A right conductive loss, fitting tube dysfunction",
-      "A right sensorineural loss, which with this history is sudden sensorineural hearing loss until proven otherwise",
-      "A left conductive loss",
+      "Right conductive loss; tube dysfunction",
+      "Right sensorineural loss",
+      "Left conductive loss",
       "Normal hearing",
       "Wax in the right ear"
      ],
@@ -67,9 +67,9 @@
      },
      "q": "Which definition confirms sudden sensorineural hearing loss?",
      "o": [
-      "Any loss over a month",
-      "A loss of 30 dB or more over at least three contiguous frequencies, developing within three days",
-      "A 10 dB loss at one frequency",
+      "Any loss developing over a month",
+      "30 dB over three frequencies in 3 days",
+      "10 dB at a single frequency",
       "An air-bone gap at several frequencies",
       "A loss only at 4 kHz"
      ],
@@ -92,8 +92,8 @@
     {
      "q": "What is the most appropriate treatment today?",
      "o": [
-      "Wait for the MRI result before treating",
-      "Prednisolone 1 mg/kg (up to about 60 mg) a day for 7 to 14 days, then tapered, after checking glucose and blood pressure",
+      "Wait for the MRI before treating",
+      "Oral prednisolone 1 mg/kg, then taper",
       "Aciclovir with prednisolone",
       "Betahistine",
       "Continue the decongestant"
@@ -118,7 +118,7 @@
      "q": "A colleague suggests a much higher steroid dose \"to be sure\". What does the evidence say?",
      "o": [
       "Higher doses double recovery",
-      "In the HODOKORT trial (325 patients), higher-dose glucocorticoids were no better than the standard dose at 30 days, and caused more hyperglycaemia and hypertension",
+      "No better, with more side effects",
       "Higher doses are safer",
       "Higher doses are needed after six weeks",
       "There is no evidence either way"
@@ -141,9 +141,9 @@
     {
      "q": "Which investigations should follow?",
      "o": [
-      "A panel of blood tests for everyone and a CT",
-      "MRI of the internal auditory canals with gadolinium once the acute phase allows (auditory brainstem response if MRI is impossible); blood tests only if the history points to a cause",
-      "No further tests if he recovers",
+      "Blood panel and CT for everyone",
+      "Gadolinium MRI of the internal canals",
+      "No tests if he recovers",
       "CT of the temporal bones",
       "Exploratory tympanotomy"
      ],
@@ -167,10 +167,10 @@
      "q": "He asks about his chances of recovery. Which statement is accurate?",
      "o": [
       "Everyone recovers fully",
-      "Between a third and two-thirds recover partly or fully, mostly within the first two weeks; recovery after three months is unusual; a mild loss, low or mid frequencies, no vertigo, younger age and early treatment are better signs",
-      "Recovery usually begins after three months",
+      "A third to two-thirds recover",
+      "Recovery begins after three months",
       "Vertigo improves the outlook",
-      "High-frequency losses recover best"
+      "High-frequency losses do best"
      ],
      "a": 1,
      "ex": "Between a third and two-thirds of patients recover partly or fully, much of it spontaneously and mostly within the first two weeks. Recovery after three months is unusual. A mild loss, low or mid frequencies, no vertigo, younger age, early treatment and early recovery are better signs. A severe or total loss, high or flat frequencies, vertigo, older age, late treatment and no recovery by two weeks are worse.",
@@ -200,8 +200,8 @@
      "q": "Which first-line treatment fits her best?",
      "o": [
       "High-dose oral prednisolone",
-      "Intratympanic steroid (dexamethasone or methylprednisolone) every 3 to 7 days for 3 to 4 injections",
-      "No treatment because of her diabetes",
+      "Intratympanic steroid injections",
+      "No treatment, given her diabetes",
       "Oral aciclovir",
       "Carbogen inhalation"
      ],
@@ -224,10 +224,10 @@
      "q": "Which further option is supported?",
      "o": [
       "Antivirals",
-      "Hyperbaric oxygen, an option within two weeks of onset or within a month as salvage, with a modest gain of about 10 dB in a meta-analysis",
+      "Hyperbaric oxygen as salvage",
       "Vasodilators",
       "Bed rest and a low-salt diet",
-      "Nothing further can ever help"
+      "Nothing further can help"
      ],
      "a": 1,
      "ex": "Hyperbaric oxygen is an option alongside steroids if it can be started within two weeks of onset, or within a month as salvage. Adding it to medical treatment improved hearing by about 10 dB in a meta-analysis of three trials, but access and cost limit it. Intratympanic steroid is also used as salvage, within two to six weeks of onset, when oral treatment has failed.",
@@ -235,7 +235,7 @@
       "Antivirals are not recommended.",
       null,
       "Vasodilators are not recommended.",
-      "Bed rest and a low-salt diet have not beaten natural recovery.",
+      "These have not beaten natural recovery.",
       "Salvage options exist."
      ],
      "f": [
@@ -248,10 +248,10 @@
      "q": "She has read online about antivirals and vasodilators. What is the guidance?",
      "o": [
       "Both are standard",
-      "They have no proven benefit and are not recommended; the books differ (Dhingra lists carbogen, low salt and hyperbaric oxygen; Lee and the American guideline find no evidence for antivirals)",
+      "Neither has proven benefit",
       "Antivirals are first line",
-      "Vasodilators are used in every case",
-      "They are recommended for diabetics"
+      "Vasodilators in every case",
+      "Recommended for diabetics"
      ],
      "a": 1,
      "ex": "Antivirals, vasodilators, vasoactive drugs and antioxidants have no proven benefit and are not recommended. Older adjuncts such as bed rest, carbogen, dextran and a low-salt diet have not beaten natural recovery. The books differ. Dhingra lists carbogen, low salt and hyperbaric oxygen, while noting that nothing has proven better than spontaneous recovery. Lee recommends steroids and finds no evidence for antivirals. The American guideline (2019) offers steroids within two weeks, intratympanic salvage at two to six weeks and hyperbaric oxygen as an option, and does not recommend antivirals, vasodilators or routine CT.",
@@ -278,10 +278,10 @@
      "q": "What does this teach?",
      "o": [
       "MRI was unnecessary",
-      "Every patient with sudden sensorineural loss has an MRI, because a minority have a serious cause such as vestibular schwannoma",
+      "MRI for every sudden loss",
       "The tumour is unrelated",
       "CT would have shown it better",
-      "Treatment should have waited for the MRI"
+      "Treatment should wait for MRI"
      ],
      "a": 1,
      "ex": "Most cases are idiopathic, but a minority have a serious underlying cause, including vestibular schwannoma and posterior circulation stroke, so every patient has an MRI. The causes to exclude include infection (mumps, measles, zoster, meningitis, syphilis, HIV), trauma, vascular events (AICA stroke, leukaemia, sickle cell, polycythaemia), otological disease (Ménière's disease, Cogan syndrome, enlarged vestibular aqueduct), tumours, ototoxic drugs, multiple sclerosis, autoimmune disease and non-organic loss.",
@@ -302,16 +302,16 @@
      "info": "Her hearing does not recover in that ear.",
      "q": "What rehabilitation can be offered?",
      "o": [
-      "Nothing",
-      "A CROS aid, a bone-conduction device or a cochlear implant for single-sided deafness, tinnitus counselling, and advice to protect the other ear from noise and ototoxic drugs",
-      "Repeat steroids every month",
-      "Grommet",
-      "A hearing aid in the good ear only"
+      "A conventional aid in the deaf ear",
+      "CROS, bone conduction or an implant",
+      "Monthly repeat steroids",
+      "A grommet",
+      "An aid in the good ear only"
      ],
      "a": 1,
      "ex": "If recovery is poor, offer a hearing aid for a partial loss, or a CROS aid, bone-conduction device or cochlear implant for single-sided deafness, with tinnitus counselling as needed. Repeat the audiogram during and at the end of treatment, and counsel the patient to protect the other ear from noise and ototoxic drugs.",
      "no": [
-      "Options exist.",
+      "A dead ear cannot use amplification.",
       null,
       "Repeated courses are not the plan.",
       "A grommet does not treat sensorineural loss.",
@@ -336,8 +336,8 @@
      "info": "A 67-year-old smoker with hypertension has sudden right deafness, severe vertigo, cannot walk unaided, has right facial weakness and right-sided ataxia.",
      "q": "What is the priority?",
      "o": [
-      "Oral steroids and audiogram tomorrow",
-      "Treat as a posterior circulation (anterior inferior cerebellar artery) stroke",
+      "Oral steroids; audiogram tomorrow",
+      "Treat as an AICA stroke",
       "Reassure; vestibular neuritis",
       "Epley manoeuvre",
       "Intratympanic steroid"
@@ -360,14 +360,14 @@
      "sec": "Management"
     },
     {
-     "info": "A 30-year-old has lost hearing in both ears over two days.",
+     "info": "A 30-year-old has lost hearing in both ears over two days. There has been no noise exposure.",
      "q": "What does loss in both ears at once suggest?",
      "o": [
       "Simple idiopathic loss",
-      "A systemic, infective, autoimmune or central cause needing urgent investigation (including syphilis and autoimmune tests)",
-      "Wax",
+      "A systemic or central cause",
+      "Bilateral wax",
       "Noise exposure",
-      "Nothing; treat as one-sided"
+      "Treat each ear as one-sided"
      ],
      "a": 1,
      "ex": "Sudden sensorineural loss affects about 5 to 27 per 100,000 people a year, rising with age, equally in men and women. It is almost always one-sided. Simultaneous loss in both ears is rare, and points to a systemic or central cause needing urgent investigation. Blood tests (syphilis serology, autoimmune tests) are justified here.",
@@ -389,11 +389,11 @@
      "info": "A 40-year-old felt a pop in the ear while straining to lift a heavy box, followed by sudden loss and unsteadiness.",
      "q": "What should be considered?",
      "o": [
-      "Spontaneous idiopathic loss only",
-      "A perilymph fistula, after heavy lifting or straining; exploration is considered only when a fistula is strongly suspected",
+      "Spontaneous idiopathic loss",
+      "A perilymph fistula",
       "Ménière's disease",
       "Otosclerosis",
-      "Wax"
+      "Vestibular neuritis"
      ],
      "a": 1,
      "ex": "A leak at the oval or round window may follow stapes surgery, barotrauma, heavy lifting or straining. Spontaneous fistula is possible but probably over-diagnosed. Exploratory tympanotomy is done only when a fistula is strongly suspected, after trauma or straining.",
@@ -402,7 +402,7 @@
       null,
       "Ménière's disease does not begin with a pop on straining.",
       "Otosclerosis is a slow, conductive loss.",
-      "Wax does not cause unsteadiness."
+      "Neuritis does not cause hearing loss or follow a pop."
      ],
      "f": [
       "c2"
@@ -410,7 +410,7 @@
      "sec": "Etiology"
     },
     {
-     "info": "A 45-year-old has a sudden low-frequency loss in the left ear. It recovered last month and has returned, with attacks of rotatory vertigo and a roaring tinnitus.",
+     "info": "A 45-year-old has a sudden low-frequency loss in the left ear. It recovered last month and has returned, with attacks of rotatory vertigo and a roaring tinnitus. Neurological examination is normal.",
      "q": "Which diagnosis fits best?",
      "o": [
       "Idiopathic sudden loss",
@@ -424,7 +424,7 @@
      "no": [
       "The fluctuation and vertigo attacks point elsewhere.",
       null,
-      "A schwannoma is excluded by MRI, and fluctuation with attacks is typical of Ménière's disease.",
+      "Fluctuation with vertigo attacks is typical of Ménière's disease; MRI is still needed to exclude a schwannoma.",
       "The history is consistent.",
       "There are no neurological signs."
      ],
@@ -437,10 +437,10 @@
      "q": "A student asks why the idiopathic form happens. Which statement is accurate?",
      "o": [
       "It is always viral",
-      "Three theories compete: viral cochleitis or neuritis (seasonal clusters), vascular occlusion of the labyrinthine artery (an end artery), and rupture of the cochlear membranes or round window",
+      "Viral, vascular or membrane rupture",
       "It is always a stroke",
       "It is always autoimmune",
-      "Its cause is known in most cases"
+      "The cause is usually known"
      ],
      "a": 1,
      "ex": "Three theories compete, and each may be right for some patients. The viral theory (cochleitis or neuritis) is supported by seasonal clusters and viral serology. The vascular theory involves thrombosis, embolism, spasm or haemorrhage in the labyrinthine artery, an end artery. The third is rupture of the cochlear membranes or the round window, letting perilymph leak. Most cases have no identifiable cause.",

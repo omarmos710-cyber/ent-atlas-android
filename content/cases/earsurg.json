@@ -31,7 +31,7 @@
      "o": [
       "Operate next week as planned",
       "Control the nasal allergy first",
-      "Wait until the ear discharges again",
+      "Repair now with a cartilage graft",
       "Repair now, since the gap is small",
       "Fit a hearing aid; never repair"
      ],
@@ -40,7 +40,7 @@
      "no": [
       "His allergy is uncontrolled, which contraindicates repair.",
       null,
-      "Active discharge is itself a contraindication.",
+      "Graft choice does not remove the contraindication of an uncontrolled nose.",
       "A small gap does not override an uncontrolled nose.",
       "Repair is appropriate once the nose is controlled."
      ],
@@ -243,7 +243,7 @@
      "no": [
       "Under two the mastoid tip is absent and the facial nerve superficial.",
       null,
-      "The mastoid needs a postaural approach.",
+      "In an infant the bony canal is undeveloped and endaural access is poor; a postaural incision is used.",
       "The mastoid cannot be reached through the canal.",
       "The facial nerve is superficial there in infants."
      ],
@@ -348,20 +348,20 @@
      },
      "q": "Which complications should his parents know about?",
      "o": [
-      "No complications are expected",
+      "Facial nerve injury",
       "Tympanosclerosis and persistent perforation",
-      "Facial palsy is common",
+      "Ossicular dislocation in most",
       "Permanent sensorineural loss",
       "Cholesteatoma in most"
      ],
      "a": 1,
      "ex": "The complications of myringotomy and grommets are injury to the ossicles or a high jugular bulb, persistent perforation, tube blockage or extrusion, otorrhoea, granuloma and tympanosclerosis. Keep water out while a tube is healing.",
      "no": [
-      "Several are known.",
+      "Grommets are placed anteroinferiorly in the drum, away from the facial nerve.",
       null,
-      "This is not a listed complication.",
-      "This is not a listed complication.",
-      "This is not a listed complication."
+      "Ossicle injury is a rare risk, not common.",
+      "Grommets do not enter the inner ear; sensorineural loss is not an expected risk.",
+      "Cholesteatoma is not a common consequence."
      ],
      "f": [
       "g2",

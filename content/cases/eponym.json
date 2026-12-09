@@ -137,9 +137,9 @@
      "q": "Name the signs and lesions.",
      "o": [
       "Schwartze sign; Carhart's notch",
-      "Rising sun with Brown's sign; Hitselberger's sign",
+      "Brown's (glomus); Hitselberger's (schwannoma)",
       "Hennebert's sign; Tullio phenomenon",
-      "Rising sun; Griesinger's sign",
+      "Rising sun; Griesinger's (sinus thrombosis)",
       "Brown's sign; Bell's phenomenon"
      ],
      "a": 1,
@@ -161,10 +161,10 @@
      "q": "Name the signs and their causes.",
      "o": [
       "Brown's sign and Bell's phenomenon",
-      "Hennebert's sign and the Tullio phenomenon",
+      "Hennebert and Tullio: an open labyrinth",
       "Schwartze sign and Carhart's notch",
       "Reservoir sign and light-house sign",
-      "Hitselberger's sign and Tullio phenomenon"
+      "Hitselberger and Tullio: a schwannoma"
      ],
      "a": 1,
      "ex": "Hennebert's sign is a positive fistula test with an intact drum, seen in congenital syphilis, Ménière's disease and superior canal dehiscence. The Tullio phenomenon is vertigo triggered by loud sound, in superior canal dehiscence, perilymph fistula and hydrops.",
@@ -173,7 +173,7 @@
       null,
       "These are otosclerosis signs.",
       "These belong to mastoiditis.",
-      "Hitselberger's sign is canal numbness in schwannoma."
+      "Hitselberger's sign is canal numbness in schwannoma; it is not pressure vertigo."
      ],
      "f": [
       "l1"
@@ -227,7 +227,7 @@
      "a": 1,
      "ex": "Ramsay Hunt syndrome is herpes zoster oticus with facial palsy, often with hearing loss and vertigo. Bogorad syndrome (crocodile tears) is tearing while eating after facial nerve regeneration. Frey syndrome is gustatory sweating after parotid surgery. Bannwarth syndrome is facial palsy in Lyme meningoradiculitis. Bell's phenomenon is the eye rolling up and out when the patient tries to close it.",
      "no": [
-      "The first three are in the wrong order.",
+      "Ramsay Hunt and Frey are swapped.",
       null,
       "Tears on eating are Bogorad; sweating is Frey.",
       "These are different syndromes.",
@@ -266,7 +266,7 @@
       null,
       "These are different syndromes.",
       "The order is wrong.",
-      "These are Ménière's variants."
+      "Lermoyez and Tumarkin are Ménière's variants; neither has eye or bone signs."
      ],
      "f": [
       "ie1"
@@ -322,7 +322,7 @@
      "sec": "Syndromes"
     },
     {
-     "info": "A man with a jugular foramen tumour has hoarseness, dysphagia, shoulder weakness and tongue deviation, with a Horner syndrome on the same side.",
+     "info": "A man with a tumour extending from the jugular foramen into the retrostyloid space has hoarseness, dysphagia, shoulder weakness and tongue deviation, with a Horner syndrome on the same side.",
      "q": "Which syndrome is this?",
      "o": [
       "Vernet (IX, X, XI)",
@@ -403,7 +403,7 @@
      "sec": "Spaces and landmarks"
     },
     {
-     "q": "A patient coughs when the canal is cleaned, and another has referred ear pain from the throat with a glomus tympanicum. Which nerves?",
+     "q": "A patient coughs when the canal is cleaned, and another has a glomus tympanicum on the promontory. Which nerves?",
      "o": [
       "Jacobson's, then Arnold's",
       "Arnold's, then Jacobson's",
@@ -431,8 +431,8 @@
       "Use only the eponym",
       "Current term, with the eponym in brackets",
       "Avoid eponyms entirely",
-      "Wegener's is still the official name",
-      "Keratocystic odontogenic tumour is current"
+      "Eponym first, current term in brackets",
+      "Use whichever the examiner used"
      ],
      "a": 1,
      "ex": "Several eponyms have been replaced by descriptive terms, and examiners expect both. Wegener's granulomatosis is now granulomatosis with polyangiitis (since 2011). Vocal cord dysfunction is inducible laryngeal obstruction. Spasmodic dysphonia is increasingly called laryngeal dystonia (Simonyan et al., 2021). Keratocystic odontogenic tumour has returned to odontogenic keratocyst in the 2017 and 2022 WHO classifications. Use the current term and give the eponym in brackets.",
@@ -440,8 +440,8 @@
       "Examiners expect the current term too.",
       null,
       "Examiners expect both.",
-      "It was renamed in 2011.",
-      "It returned to odontogenic keratocyst."
+      "Lead with the current term.",
+      "Give the current term with the eponym in brackets."
      ],
      "f": [
       "u1"
