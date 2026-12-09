@@ -69,6 +69,7 @@ const server = http.createServer((req, res) => {
   for (const t of ["cl:t-tonsil", "cl:t-lxanat", "cl:t-im_tb"]) await open(t, t => go(t), t);
   // the clinical case bank: a topic's case list, its coverage map, and a case played through every decision
   const caseTopic = await page.evaluate(() => Object.keys(window.CASEIDX || {})[0] || "");
+  if (!caseTopic) throw new Error("case bank index (hub/cases/index.js) did not load");
   let caseScreens = 0;
   if (caseTopic) {
     for (const t of ["hub:case", "hub:kt-" + caseTopic, "hub:kc-" + caseTopic]) await open(t, t => go(t), t);
