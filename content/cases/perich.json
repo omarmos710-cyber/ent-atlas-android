@@ -51,7 +51,7 @@
       "Cellulitis may involve the lobule; hers is spared.",
       null,
       "She is tender and hot, not itchy.",
-      "Erysipelas has a sharp raised edge and may spread to the face.",
+      "Erysipelas involves the lobule and has a sharp raised edge; her lobule is normal.",
       "Gout causes tophi on the helix."
      ],
      "f": [
@@ -96,7 +96,7 @@
       "Continue oral antibiotics and wait",
       "Incise, drain and apply a bolster",
       "Needle aspiration, no dressing",
-      "Excise the whole pinna",
+      "Aspirate; continue oral ciprofloxacin",
       "Warm compresses"
      ],
      "a": 1,
@@ -105,7 +105,7 @@
       "Pus left in place kills the cartilage.",
       null,
       "Without a bolster, the collection re-forms.",
-      "Only dead cartilage is removed.",
+      "Aspiration without a bolster lets pus re-form; incise, drain and bolster.",
       "Pus needs drainage."
      ],
      "f": [
@@ -149,7 +149,7 @@
    "title": "A red ear with a sharp edge",
    "kind": "Clinic",
    "level": "Medium",
-   "stem": "A 60-year-old man has a red, swollen left ear, including the lobule, after scratching it. The redness has a sharply defined, raised edge spreading onto the cheek. He has a fever. He is allergic to penicillin.",
+   "stem": "A 60-year-old man has a red, swollen left ear, including the lobule, after scratching it. The redness has a sharply defined, raised edge spreading onto the cheek. There are no vesicles or nodules. He has a fever. He is allergic to penicillin.",
    "steps": [
     {
      "q": "What is the diagnosis, and the treatment?",
@@ -223,7 +223,7 @@
       "Facial nerve decompression",
       "Prednisolone, valaciclovir, eye care",
       "Antibiotics",
-      "Observation",
+      "Aciclovir alone",
       "Steroids alone, no eye care"
      ],
      "a": 1,
@@ -232,7 +232,7 @@
       "The damage is diffuse, so decompression is not advised.",
       null,
       "This is a viral infection.",
-      "Treatment should start early.",
+      "Steroids and eye care are needed too.",
       "The eye must be protected."
      ],
      "f": [
@@ -247,7 +247,7 @@
       "About 60% recover with treatment",
       "Everyone recovers fully",
       "No one recovers",
-      "It depends only on age"
+      "The same as Bell's palsy"
      ],
      "a": 1,
      "ex": "The prognosis is worse than in Bell's palsy. Even with treatment only about 60% regain normal facial function, and without it only about 20% recover completely.",
@@ -256,7 +256,7 @@
       null,
       "Many do not recover fully.",
       "Many do recover.",
-      "This is not described."
+      "Recovery is worse than in Bell's palsy."
      ],
      "f": [
       "hz3"
@@ -280,7 +280,7 @@
       "Relapsing polychondritis; airway check",
       "Granulomatosis; no airway risk",
       "Cellulitis; flucloxacillin",
-      "Gout; allopurinol"
+      "Chondrodermatitis; pressure relief"
      ],
      "a": 1,
      "ex": "Relapsing polychondritis causes recurrent painful red swelling of the pinna sparing the lobule, often both ears, with nasal (saddle nose), laryngeal and tracheal cartilage involvement that can threaten the airway. Recurrent or bilateral perichondritis, or involvement of the nose and eyes, calls for inflammatory markers and rheumatology review. Airway involvement needs urgent assessment by flexible laryngoscopy, CT of the trachea and lung function, and may need a tracheostomy or stents.",
@@ -289,7 +289,7 @@
       null,
       "Her airway is at risk.",
       "This is not an infection.",
-      "Gout causes tophi."
+      "Chondrodermatitis is a single painful helical nodule, not bilateral inflammation with the nose."
      ],
      "f": [
       "rp1",
@@ -304,7 +304,7 @@
       "Antibiotics",
       "Steroids with methotrexate",
       "Surgery to the pinna",
-      "No treatment",
+      "NSAIDs alone",
       "Antivirals"
      ],
      "a": 1,
@@ -313,7 +313,7 @@
       "This is not infective.",
       null,
       "This is an autoimmune disease.",
-      "It threatens the airway.",
+      "NSAIDs alone do not control airway-threatening disease.",
       "This is not viral."
      ],
      "f": [
@@ -345,7 +345,7 @@
      "no": [
       "The pressure history fits chondrodermatitis; gout gives tophi.",
       null,
-      "There is no infection.",
+      "A small pressure nodule is not a red, hot, swollen pinna.",
       "This is a single painful nodule.",
       "It needs histology if it persists."
      ],

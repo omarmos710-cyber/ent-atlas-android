@@ -69,8 +69,8 @@
       "Only about 30% are pneumatised.",
       null,
       "Spread is along air cells.",
-      "This is not the route.",
-      "This is not the route."
+      "The Eustachian tube does not reach the apex air cells.",
+      "Infection follows air cell tracts, not the facial canal."
      ],
      "f": [
       "e1",
@@ -86,7 +86,7 @@
       "cap": "MRI, T1-weighted with gadolinium enhancement, axial. There is abnormal enhancement of the contours of the clivus (1) with central hypointensity (probably necrosis) and air bubbles (2). Also, the petrous apices are enhanced (3). Note the trapped fluid in the left mastoid is also showing enhancement (4). The imaging findings are indicative of a widespread infectious process.",
       "src": "Dunnebier, Imaging for Otolaryngologists · Fig. 5.22 c"
      },
-     "q": "What imaging and tests are needed?",
+     "q": "What imaging is needed?",
      "o": [
       "Plain skull X-ray",
       "Both HRCT and contrast MRI",
@@ -116,7 +116,7 @@
       "IV ceftriaxone with grommet",
       "Oral amoxicillin at home",
       "Steroids alone",
-      "Observation"
+      "Oral co-amoxiclav after a grommet"
      ],
      "a": 1,
      "ex": "Admit for prolonged intravenous antibiotics that cover the organisms of otitis media and penetrate bone, and treat the middle ear source with myringotomy or mastoidectomy. After acute otitis media, give ceftriaxone 50 to 75 mg/kg IV once daily (maximum 2 g), adding metronidazole if anaerobes are suspected. Continue intravenous treatment until clinically and biochemically settled, then oral, often 3 to 6 weeks in total for bone infection, guided by CRP and imaging. Modern series show most cases respond to antibiotics with myringotomy or grommet, or cortical mastoidectomy, and apical drainage is kept for failure of medical treatment.",
@@ -125,7 +125,7 @@
       null,
       "This is a bone infection needing IV treatment.",
       "Steroids do not treat infection.",
-      "He has a cranial nerve palsy."
+      "A cranial nerve palsy from bone infection needs IV antibiotics."
      ],
      "f": [
       "m1",
@@ -172,7 +172,7 @@
     {
      "q": "What should you suspect even though the full triad is absent?",
      "o": [
-      "Nothing; the cavity is clean",
+      "Recurrent cholesteatoma in the cavity",
       "Petrous apicitis",
       "Migraine",
       "Temporomandibular joint pain",
@@ -181,7 +181,7 @@
      "a": 1,
      "ex": "Suspect petrous apicitis when discharge or deep pain persists despite an adequate mastoidectomy. The full triad is uncommon today, and often only one or two features are present. Waiting for the full triad is a named pitfall.",
      "no": [
-      "Persisting pain needs explanation.",
+      "Retro-orbital pain with a discharging ear points to the apex, not the cavity.",
       null,
       "The history points to the ear.",
       "The pain is deep and retro-orbital.",
@@ -195,7 +195,7 @@
      "sec": "Clinical features"
     },
     {
-     "info": "Imaging shows an apical abscess with bone necrosis that has not responded to antibiotics.",
+     "info": "Imaging shows an apical abscess with bone necrosis, lying lateral to the carotid, that has not responded to antibiotics.",
      "q": "Which surgical route suits him?",
      "o": [
       "Middle fossa, to preserve hearing",
@@ -245,7 +245,7 @@
       "She has no infection and the bone is normal.",
       null,
       "A granuloma does not suppress with fat saturation, and it expands bone.",
-      "Cholesteatoma restricts diffusion.",
+      "Cholesteatoma is dark on T1.",
       "Chordoma destroys bone."
      ],
      "f": [
@@ -277,7 +277,7 @@
       "Cholesteatoma is dark on T1 and restricts diffusion.",
       null,
       "Marrow suppresses with fat saturation.",
-      "There is no infection.",
+      "Apicitis is dark on T1 and destroys the air cell septa.",
       "Effusion is dark on T1."
      ],
      "f": [
@@ -287,7 +287,7 @@
      "sec": "Differential diagnosis"
     },
     {
-     "info": "A 55-year-old has an apex lesion with hoarseness, dysphagia and a wasted tongue, and a unilateral middle ear effusion.",
+     "info": "A 55-year-old has an apex lesion with hoarseness, dysphagia and a wasted tongue, and a unilateral middle ear effusion. He is afebrile, with no ear pain or discharge.",
      "q": "What does this combination raise concern for?",
      "o": [
       "Apical effusion only",
@@ -303,7 +303,7 @@
       null,
       "Marrow causes no palsies.",
       "These palsies need malignancy excluded.",
-      "There is no infection."
+      "There is no ear infection or fever to suggest apicitis."
      ],
      "f": [
       "df1",

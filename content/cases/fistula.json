@@ -19,7 +19,7 @@
   "pf1": "Perilymph fistula: after stapes surgery, barotrauma, diving, lifting, straining or head injury; at the annular ligament or round window; spontaneous fistula is controversial",
   "pf2": "Fluctuating or sudden loss, roaring tinnitus, disequilibrium, positive fistula test (Hennebert); a penetrating injury with vertigo and loss suggests stapes subluxation",
   "pf3": "Bed rest for 7 to 10 days with the head raised, no straining, stool softeners; explore and patch the window if hearing worsens or symptoms persist",
-  "vi1": "Viral: mumps (usually one-sided profound loss), measles, rubella; congenital CMV is the commonest non-syndromic congenital sensorineural loss and may progress after a normal newborn screen",
+  "vi1": "Viral: mumps (usually one-sided profound loss), measles, rubella; congenital CMV is the commonest non-genetic congenital sensorineural loss and may progress after a normal newborn screen",
   "sy1": "Late congenital syphilis at 8 to 20: bilateral sudden or fluctuating loss with vertigo and Hennebert's sign; serology; procaine penicillin with probenecid for 14 days (or doxycycline) with prednisolone starting 24 hours before, managed as neurosyphilis",
   "pit": "Pitfalls: reassurance from a negative fistula test, no hearing test after meningitis, missing late congenital syphilis in a young adult"
  },
@@ -127,7 +127,7 @@
       "Stripping and leaving the fistula open risks the hearing.",
       null,
       "The cholesteatoma must be removed.",
-      "This is not a technique.",
+      "Canal plugging is for dehiscence; here the matrix is removed and the fistula sealed.",
       "Gentamicin would destroy the labyrinth."
      ],
      "f": [
@@ -150,8 +150,8 @@
      "no": [
       "These do not cause a positive fistula test.",
       null,
-      "This is not a cause.",
-      "This is not a cause.",
+      "Otitis externa does not open the labyrinth to pressure.",
+      "Presbycusis does not open the labyrinth to pressure.",
       "This is not a listed cause."
      ],
      "f": [
@@ -200,7 +200,7 @@
      "info": "Overnight he becomes toxic, with total deafness in the left ear, vomiting, and nystagmus now beating towards the right ear.",
      "q": "What has happened, and what follows?",
      "o": [
-      "Recovery",
+      "Viral neuritis, unrelated to the ear",
       "Suppurative labyrinthitis; dead ear",
       "Serous labyrinthitis improving",
       "Benign positional vertigo",
@@ -209,7 +209,7 @@
      "a": 1,
      "ex": "Suppurative labyrinthitis means bacteria and pus in the labyrinth, with total, permanent loss of hearing and vestibular function. It causes severe vertigo with nausea and vomiting, nystagmus beating towards the *healthy* ear (the labyrinth has failed), total deafness in the ear, and a toxic patient. The vertigo settles over three to six weeks as the brain compensates. Treat with intravenous antibiotics and removal of the middle ear source, and rarely drainage of the labyrinth if it is feeding an intracranial infection. Serous and suppurative labyrinthitis differ in cause (toxins or bacteria), nystagmus direction, hearing (partial and recovering, or total and permanent), the patient (unwell or toxic) and outcome (recovery, or a dead ear with ossification).",
      "no": [
-      "He is worse, and deaf.",
+      "He has an infected ear, and total deafness means the labyrinth, not the vestibular nerve alone.",
       null,
       "The reversal of the nystagmus and the total loss mean suppuration.",
       "This is not positional.",
@@ -257,7 +257,7 @@
     {
      "q": "Which statement about meningitis and the ear is correct?",
      "o": [
-      "Meningitis never affects hearing",
+      "Meningococcus carries the highest risk",
       "Pneumococcus deafens about 20%",
       "Only meningococcus causes deafness",
       "Deafness always recovers",
@@ -266,7 +266,7 @@
      "a": 1,
      "ex": "Bacteria spread from the subarachnoid space through the cochlear aqueduct or the internal auditory canal. *Streptococcus pneumoniae*, *Haemophilus influenzae* and *Neisseria meningitidis* are the organisms, and pneumococcus carries the highest risk of deafness, around 20%.",
      "no": [
-      "Deafness is a common sequel.",
+      "Pneumococcus carries the highest risk.",
       null,
       "Pneumococcus carries the highest risk.",
       "Ossification can make it permanent.",
@@ -319,16 +319,16 @@
      },
      "q": "What could have reduced the risk of hearing loss during the meningitis?",
      "o": [
-      "Nothing could have helped",
+      "Gentamicin with the antibiotics",
       "Dexamethasone with the antibiotics",
       "Aminoglycoside ear drops",
       "Betahistine during the illness",
       "Early grommet insertion"
      ],
      "a": 1,
-     "ex": "Steroids reduce hearing loss in *H. influenzae* and pneumococcal meningitis. Meningitis is treated as bacterial meningitis, with dexamethasone 10 mg every 6 hours for 4 days.",
+     "ex": "Steroids reduce hearing loss in *H. influenzae* and pneumococcal meningitis. Meningitis is treated as bacterial meningitis, with dexamethasone started before or with the first antibiotic dose: 10 mg every 6 hours for 4 days in adults, 0.15 mg/kg (maximum 10 mg) in children.",
      "no": [
-      "Steroids help.",
+      "Gentamicin is ototoxic; steroids are what reduce hearing loss.",
       null,
       "These do not prevent this.",
       "This is not a preventive treatment.",
@@ -383,7 +383,7 @@
       "Stapes subluxation into the vestibule",
       "Otitis externa",
       "Wax impaction",
-      "Bell's palsy"
+      "Labyrinthine concussion only"
      ],
      "a": 1,
      "ex": "A penetrating ear injury with vertigo and hearing loss suggests stapes subluxation into the vestibule.",
@@ -392,7 +392,7 @@
       null,
       "There is no infection.",
       "Wax does not cause this.",
-      "This is not a facial problem."
+      "Sharp pain from a deep cotton bud with vertigo points to stapes displacement, which must be explored."
      ],
      "f": [
       "pf2"
@@ -445,11 +445,11 @@
       "Measles is the commonest congenital cause"
      ],
      "a": 1,
-     "ex": "Viral labyrinthitis follows mumps (usually a one-sided profound loss), measles, rubella and cytomegalovirus. CMV is the commonest non-syndromic cause of congenital sensorineural hearing loss, and the loss may progress after a normal newborn screen.",
+     "ex": "Viral labyrinthitis follows mumps (usually a one-sided profound loss), measles, rubella and cytomegalovirus. CMV is the commonest non-genetic cause of congenital sensorineural hearing loss, and the loss may progress after a normal newborn screen.",
      "no": [
       "Mumps usually causes a one-sided profound loss.",
       null,
-      "CMV is the commonest non-syndromic cause.",
+      "CMV is the commonest non-genetic cause.",
       "The loss may progress after a normal screen.",
       "CMV is the commonest."
      ],

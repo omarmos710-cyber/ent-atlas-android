@@ -181,7 +181,7 @@
      "q": "How is her tumour treated?",
      "o": [
       "Radiotherapy first in every patient",
-      "Surgery by an approach fitted to its extent",
+      "Surgery by a hypotympanic or mastoid route",
       "Observation at any age",
       "Laser through the drum in clinic",
       "Chemotherapy"
@@ -192,7 +192,7 @@
       "Radiotherapy suits the elderly, the unfit, residual tumour, and tumours where surgery would cost cranial nerves.",
       null,
       "Observation is for slow tumours in the elderly.",
-      "This is not described.",
+      "A tumour filling the middle ear cannot be removed through the drum.",
       "Chemotherapy is not used."
      ],
      "f": [
@@ -278,7 +278,7 @@
      "a": 1,
      "ex": "Stereotactic radiosurgery or fractionated radiotherapy arrests growth in about 90 to 94%, though the tumour remains. A meta-analysis found tumour control in about 95% of jugular paragangliomas after radiosurgery, with fewer new cranial neuropathies than surgery. It suits the elderly, the unfit, residual disease, and tumours where surgery would cost the lower cranial nerves. Alpha-blockade continues, as radiotherapy does not promptly abolish secretion. Slow-growing, non-secreting tumours in elderly patients may simply be watched. Surgery is kept for tympanic tumours and selected young patients.",
      "no": [
-      "Surgery risks further lower cranial nerve loss.",
+      "At her age, radical surgery carries high morbidity; radiosurgery controls most tumours with fewer new nerve palsies.",
       null,
       "Chemotherapy is not used.",
       "Biopsy risks bleeding.",
@@ -319,7 +319,7 @@
      "o": [
       "None, because they are benign",
       "Nerve palsies; metastasis with SDHB",
-      "Conversion to squamous carcinoma",
+      "Palsies arise only after surgery",
       "Cholesteatoma formation",
       "Otosclerosis"
      ],
@@ -328,9 +328,9 @@
      "no": [
       "Benign tumours still cause harm.",
       null,
-      "This is not described.",
-      "This is not described.",
-      "This is not described."
+      "Jugulare tumours cause palsies themselves.",
+      "Cholesteatoma is not a complication of these tumours.",
+      "Otosclerosis is unrelated."
      ],
      "f": [
       "g14",
@@ -355,7 +355,7 @@
       "Biopsy the non-healing granulation",
       "Mastoidectomy without biopsy",
       "Steroid drops",
-      "Reassure"
+      "Mastoid CT and review in three months"
      ],
      "a": 1,
      "ex": "Squamous cell carcinoma affects adults of 40 to 60, about three-quarters with a long history of chronic ear discharge. It gives a bloodstained, foul discharge, deep boring pain (especially at night), and friable granulation or a polyp that bleeds on touch. Later come facial palsy, vertigo, trismus and a neck or parotid mass. It is easily mistaken for chronic otitis media or otitis externa. Biopsy any non-healing, bleeding granulation in a chronic ear. Treating a bleeding, painful ear as chronic otitis media for months is a named pitfall.",
@@ -364,7 +364,7 @@
       null,
       "The diagnosis comes first.",
       "Steroid drops do not treat a carcinoma.",
-      "His symptoms need a diagnosis."
+      "Non-healing granulation needs a biopsy now."
      ],
      "f": [
       "c1",
@@ -404,11 +404,11 @@
      "info": "Imaging shows the tumour has entered the middle ear (T3), with a single neck node.",
      "q": "What is the treatment, and the outlook?",
      "o": [
-      "Sleeve resection of the canal",
-      "Subtotal resection, then chemoradiotherapy",
-      "Drops and observation",
-      "Radiotherapy alone in a fit patient",
-      "Lateral temporal bone resection alone"
+      "Sleeve resection; good outlook",
+      "Subtotal resection, neck, PORT; poor outlook",
+      "Drops and observation; good outlook",
+      "Radiotherapy alone; excellent outlook",
+      "Lateral resection alone; good outlook"
      ],
      "a": 1,
      "ex": "T1 tumours need a lateral temporal bone resection (sleeve resection only for the most limited canal tumours). T2 adds parotidectomy and selective neck dissection, with postoperative radiotherapy for most. T3 and T4 need a subtotal temporal bone resection, parotidectomy, neck dissection and reconstruction, then postoperative radiotherapy with concurrent cisplatin for high-risk features. Radical radiotherapy, with or without chemotherapy, is for unresectable disease or unfit patients. The outlook is poor once the middle ear and beyond are involved. The dura usually resists invasion.",
@@ -490,7 +490,7 @@
      "no": [
       "In VHL, a Ménière's-like picture needs this tumour excluded.",
       null,
-      "MRI separates them.",
+      "In VHL, a Ménière's-like picture with sudden loss points to a sac tumour.",
       "A glomus tumour gives pulsatile tinnitus.",
       "Otosclerosis gives a slowly progressive conductive loss, not this picture."
      ],
@@ -579,7 +579,7 @@
       "Chondrosarcoma; observation",
       "Chordoma; resection and proton therapy",
       "Glomus jugulare; embolisation",
-      "Meningioma; nothing",
+      "Meningioma; observation",
       "Metastasis only"
      ],
      "a": 1,
