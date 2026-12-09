@@ -31,9 +31,9 @@
      "q": "What must be done before treating the ear?",
      "o": [
       "Grommet straight away",
-      "Endoscopy of the nasopharynx to exclude carcinoma (with biopsy and MRI if there is a lesion), with tympanometry and an audiogram",
-      "Nasal steroids and review in a year",
-      "Balloon dilation",
+      "Endoscopy of the nasopharynx",
+      "Nasal steroids; review in a year",
+      "Balloon dilation of the tube",
       "Valsalva several times a day"
      ],
      "a": 1,
@@ -59,10 +59,10 @@
      "q": "Which statement about the tube is correct?",
      "o": [
       "It is open at rest",
-      "The adult tube is about 36 mm, runs at about 45 degrees, is bony in its posterolateral third and cartilaginous in its anteromedial two-thirds, with the isthmus at the junction; tensor veli palatini opens it on swallowing",
+      "Tensor veli palatini opens it",
       "Levator alone opens it",
       "It is horizontal in adults",
-      "It is all bony"
+      "It is entirely bony"
      ],
      "a": 1,
      "ex": "The tube's functions are ventilation, protection and clearance. The adult tube is about 36 mm long, running downwards, forwards and medially at about 45 degrees. The posterolateral third is bony and the anteromedial two-thirds cartilaginous, and the narrowest point, the isthmus, lies at their junction. It is closed at rest. Tensor veli palatini opens it during swallowing and yawning, helped by levator veli palatini. The pharyngeal opening lies behind the inferior turbinate, bounded by the torus tubarius, with the fossa of Rosenmüller behind it.",
@@ -88,12 +88,12 @@
     },
     {
      "info": "After three months of autoinflation and treatment of mild rhinitis, he still has dysfunction confirmed by symptoms, examination and tympanometry.",
-     "q": "What option has trial evidence?",
+     "q": "Which further treatment has randomised-trial support for his persistent obstructive dysfunction?",
      "o": [
       "Long-term decongestants",
-      "Balloon dilation of the cartilaginous tube for selected adults after failed medical treatment (tympanogram normalised in 52% versus 14% at six weeks), or a grommet for persistent effusion",
+      "Balloon dilation of the tube",
       "Nasal steroids indefinitely",
-      "Adenoidectomy in an adult",
+      "Adenoidectomy",
       "Tube plugging"
      ],
      "a": 1,
@@ -102,7 +102,7 @@
       "Decongestants are for no more than 7 days.",
       null,
       "Steroids have little effect without nasal disease.",
-      "Adenoids are not the issue in adults.",
+      "Adenoid hypertrophy is uncommon in adults, and his nasopharynx is normal.",
       "Plugging is for patulous tube."
      ],
      "f": [
@@ -112,22 +112,22 @@
      "sec": "Obstructive dysfunction"
     },
     {
-     "q": "What damage can persistent obstruction cause, and where?",
+     "q": "What damage can persistent obstruction cause?",
      "o": [
-      "None",
-      "Effusion, atelectasis, retraction pockets, cholesteatoma and ossicular erosion; block at the tube gives total pars tensa atelectasis, in the middle ear a posterior pocket, at the tympanic isthmi an attic pocket, and at the aditus cholesterol granuloma in the mastoid",
-      "Only otitis externa",
-      "Sensorineural loss only",
-      "Facial palsy"
+      "Otosclerosis of the stapes",
+      "Retraction pockets and cholesteatoma",
+      "Recurrent otitis externa",
+      "Sensorineural loss alone",
+      "A lower motor neurone facial palsy"
      ],
      "a": 1,
      "ex": "Complications are negative pressure, effusion, atelectasis, retraction pockets and cholesteatoma, and ossicular erosion. Where the block is predicts the damage: the tube itself gives total atelectasis of the pars tensa; the middle ear a posterior retraction pocket; the tympanic isthmi an attic retraction pocket; and the aditus a cholesterol granuloma in the mastoid.",
      "no": [
-      "Persistent obstruction causes damage.",
+      "Otosclerosis is a separate bone disease, not a result of tube obstruction.",
       null,
-      "This is not a complication.",
+      "This is a canal infection, not a tube complication.",
       "The loss is conductive.",
-      "This is not described."
+      "Facial palsy is not a direct effect of tube obstruction."
      ],
      "f": [
       "o6"
@@ -147,11 +147,11 @@
     {
      "q": "Which explanation is correct?",
      "o": [
-      "Children's tubes are longer and steeper",
-      "The infant tube is about half the adult length, nearly horizontal (about 10 degrees), wider, with floppy cartilage and little elastin, so it refluxes secretions; in cleft palate the tensor is poorly anchored; function nears the adult pattern by about seven to ten",
+      "Longer and steeper tubes",
+      "A short, flat, floppy tube",
       "Children have no tensor muscle",
-      "Only adenoids matter",
-      "The tube is closed permanently in children"
+      "Only the adenoids matter",
+      "The tube is closed permanently"
      ],
      "a": 1,
      "ex": "The infant tube is about half the adult length, nearly horizontal (about 10 degrees), wider, with floppy cartilage and little elastin. It refluxes nasopharyngeal secretions and protects the middle ear poorly, which explains the frequency of otitis media in children. Function approaches the adult pattern by about age seven to ten. Functional obstruction comes from floppy cartilage or a weak tensor: in infants, in cleft palate (the tensor is poorly anchored) and in Down syndrome (poor muscle tone). Adenoid hypertrophy also obstructs the tube and harbours bacteria.",
@@ -159,7 +159,7 @@
       "They are shorter and more horizontal.",
       null,
       "The tensor is present but poorly anchored in cleft palate.",
-      "Function matters too.",
+      "Tube anatomy and function matter too.",
       "It is not permanently closed."
      ],
      "f": [
@@ -171,16 +171,16 @@
     {
      "q": "Which tube test is useful in a young child?",
      "o": [
-      "Catheterisation without care",
-      "Politzer test: air from a Politzer bag into the nose while the child swallows or says 'hick'",
+      "Tympanometry alone",
+      "The Politzer test",
       "Valsalva in every child",
-      "Dye test only",
+      "A dye test alone",
       "Sonotubometry first"
      ],
      "a": 1,
      "ex": "The Politzer test, with air from a Politzer bag into the nose while the child swallows or says *hick*, is useful in children. Valsalva inflates the middle ear, but only about 65% of normal people can do it. Toynbee's test (swallowing with the nose pinched) creates negative pressure. Catheterisation passes a catheter along the nasal floor into the tubal opening while listening with an auscultation tube, and is done gently, as it can injure the opening. Tympanometry shows negative pressure or a flat curve, and the inflation-deflation test assesses function through an intact or perforated drum. Avoid Valsalva with an infected nose or an atrophic drum, a named pitfall.",
      "no": [
-      "Catheterisation can injure the opening.",
+      "Tympanometry shows pressure, not active tube opening.",
       null,
       "Many cannot perform Valsalva.",
       "This is not the bedside test.",
@@ -203,20 +203,20 @@
    "stem": "A 29-year-old has lost 15 kg on a strict diet. She now hears her own voice and breathing loudly in the right ear, which is relieved when she lies down or puts her head between her knees. She has been using a decongestant spray for 'blocked ears'.",
    "steps": [
     {
-     "q": "What is the diagnosis, and what will examination show?",
+     "q": "What is the diagnosis?",
      "o": [
-      "Obstructive dysfunction",
-      "Patulous Eustachian tube, from rapid weight loss removing the fat pad: autophony relieved by lying down, and the drum moving in and out with respiration while she breathes through one nostril, with tympanometry fluctuating with breathing",
+      "Obstructive tube dysfunction",
+      "Patulous Eustachian tube",
       "Otosclerosis",
-      "Wax",
-      "Ménière's"
+      "Impacted wax",
+      "Ménière's disease"
      ],
      "a": 1,
      "ex": "Causes of a patulous tube are idiopathic, rapid weight loss (removing the fat pad around the tube), the last trimester of pregnancy, oral contraceptives, and neurological disease such as multiple sclerosis or stroke. It causes *autophony*: the patient hears their own voice and breathing loudly, relieved by lying down or putting the head between the knees, as venous congestion closes the tube. The drum moves in and out with respiration, best seen while the patient breathes forcefully through one nostril. Tympanometry during breathing shows a trace that fluctuates with respiration.",
      "no": [
-      "Lying down relieves it, which is the opposite.",
+      "Obstruction gives fullness and muffling, not autophony of voice and breathing relieved by lying down.",
       null,
-      "This is not otosclerosis.",
+      "Otosclerosis does not give autophony relieved by lying down.",
       "Wax does not cause autophony.",
       "There are no attacks."
      ],
@@ -227,18 +227,18 @@
      "sec": "Patulous tube"
     },
     {
-     "q": "Which other cause of autophony must be excluded, and how?",
+     "q": "Which other cause of autophony must be excluded?",
      "o": [
-      "None",
-      "Superior canal dehiscence, which gives vertigo or a conductive gap with an intact stapedial reflex: audiogram with stapedial reflexes, and CT if suspected",
-      "Vestibular schwannoma only",
+      "Middle ear effusion",
+      "Superior canal dehiscence",
+      "Vestibular schwannoma",
       "Otitis externa",
       "Presbycusis"
      ],
      "a": 1,
      "ex": "Superior canal dehiscence also causes autophony, but with vertigo or a conductive gap and an intact stapedial reflex. An audiogram with stapedial reflexes, and CT if dehiscence is suspected, exclude it.",
      "no": [
-      "Another cause exists.",
+      "An effusion gives fullness, not autophony of voice and breathing.",
       null,
       "This is not a cause of autophony.",
       "This is not a cause.",
@@ -253,10 +253,10 @@
      "q": "How is she treated?",
      "o": [
       "Continue the decongestant",
-      "Stop the decongestant (it makes a patulous tube worse), reassure (most settle), regain weight, saline drops with the head tilted; a grommet, filler injection or plugging if persistent; balloon dilation is not for patulous tube",
+      "Stop the decongestant; regain weight",
       "Balloon dilation",
       "Grommet at once",
-      "Steroids"
+      "Oral steroids"
      ],
      "a": 1,
      "ex": "Reassure, because most acute cases settle on their own. Stop decongestants, regain lost weight, and use sniffing or lying down during attacks. Saline nasal drops with the head tilted help, and oestrogen-containing medicines should be stopped if implicated. Persistent cases may need a grommet (which dampens drum movement), filler injection at the tubal orifice, cautery, or tube plugging. Balloon dilation is not for patulous tube. Treating a patulous tube with decongestants is a named pitfall.",
@@ -287,7 +287,7 @@
      "q": "What happened?",
      "o": [
       "Acute otitis media unrelated to flying",
-      "Barotrauma: on descent a tube that fails to open can lock once the pressure difference reaches about 90 mm Hg, causing pain, effusion, haemorrhage or perforation; xylometazoline for no more than 7 days helps for colds and flights",
+      "Barotrauma from a locked tube",
       "Patulous tube",
       "Otitis externa",
       "Ménière's attack"
@@ -298,8 +298,8 @@
       "The trigger was descent.",
       null,
       "A patulous tube is open, not locked.",
-      "The canal is normal.",
-      "There is no vertigo attack."
+      "Pain starting on descent with fluid behind the drum is a middle ear problem, not a canal infection.",
+      "Ménière's gives episodic vertigo with fluctuating hearing, not pain triggered by descent."
      ],
      "f": [
       "b1",
@@ -308,7 +308,7 @@
      "sec": "Barotrauma"
     }
    ],
-   "take": "Flying with a cold can lock the tube on descent. Treat with a short course of decongestant, or avoid flying with a cold."
+   "take": "Flying with a cold can lock the tube on descent. Avoid flying with a cold; a decongestant for no more than 7 days helps prevent it."
   }
  ]
 }

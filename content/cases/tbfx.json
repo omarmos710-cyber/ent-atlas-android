@@ -71,7 +71,7 @@
      "q": "How is this fracture best described, and why?",
      "o": [
       "Transverse, capsule-violating",
-      "Longitudinal, otic capsule sparing",
+      "Longitudinal, capsule-sparing: side blow",
       "Mixed and untreatable",
       "A Battle's fracture",
       "No fracture"
@@ -79,7 +79,7 @@
      "a": 1,
      "ex": "Longitudinal fractures (about 80%) usually follow a blow to the side of the head and run along the petrous bone, through the canal wall, tegmen and middle ear, tending to spare the otic capsule. Transverse fractures (about 20%) follow a blow to the back of the head and cross the petrous bone through the vestibule, cochlea or internal auditory canal. The modern scheme asks whether the otic capsule is broken. Capsule-sparing fractures are by far the commonest, while violating fractures (about 6%) are much more likely to cause facial palsy, sensorineural loss, CSF leak and meningitis. In a review of 820 fractures, capsule-violating fractures had far more complications, and later comparisons showed that this scheme predicts outcome better than the old one. Dhingra teaches the old scheme, Lee the capsule scheme. Battle's sign, bruising over the mastoid after a day or two, is a sign of a base of skull fracture. HRCT is done for every patient, with CT angiography if the carotid canal is involved.",
      "no": [
-      "The report says capsule-sparing and longitudinal.",
+      "A side blow with a bleeding ear and a normal face fits a longitudinal, capsule-sparing fracture.",
       null,
       "It has a clear type.",
       "Battle's sign is bruising, not a fracture type.",
@@ -128,7 +128,7 @@
       "Delayed palsy; steroids and serial ENoG",
       "Unrelated Bell's palsy",
       "Transection; nerve graft",
-      "No treatment or follow-up"
+      "Steroids alone, no follow-up"
      ],
      "a": 1,
      "ex": "About a quarter of fractures cause facial palsy: about half of transverse fractures and 10 to 20% of longitudinal ones. In about three-quarters the onset is delayed, by one to sixteen days. A delayed palsy suggests oedema and predicts a good recovery, and is managed with steroids and observation, with serial ENoG. An immediate complete palsy suggests transection or a bone spicule in the nerve. During recovery, the Sunnybrook scale records synkinesis better than House-Brackmann.",
@@ -137,7 +137,7 @@
       null,
       "It follows the fracture.",
       "A delayed palsy is not transection.",
-      "He needs treatment and follow-up."
+      "A delayed palsy needs serial ENoG as well as steroids."
      ],
      "f": [
       "cf6",
@@ -168,7 +168,7 @@
       null,
       "Reconstruction is possible.",
       "Stapedectomy is for otosclerosis.",
-      "There is no effusion."
+      "A grommet does not repair an ossicular injury."
      ],
      "f": [
       "m4",
@@ -283,9 +283,9 @@
      "no": [
       "Prophylactic antibiotics do not prevent meningitis, and most leaks stop on their own.",
       null,
-      "This is not the management.",
+      "Packing does not seal a temporal bone leak and risks infection.",
       "Nose blowing is avoided.",
-      "This is not the management."
+      "A lumbar drain, not repeated punctures, is for persistent leaks."
      ],
      "f": [
       "m2"
@@ -321,7 +321,7 @@
      "info": "The CT also shows the fracture running into the carotid canal.",
      "q": "What additional test is needed?",
      "o": [
-      "None",
+      "MRI of the brain",
       "CT angiography",
       "Plain skull X-ray",
       "Lumbar puncture",
@@ -330,7 +330,7 @@
      "a": 1,
      "ex": "CT angiography is added when the fracture crosses the carotid canal, to look for carotid dissection or injury.",
      "no": [
-      "Carotid injury must be excluded.",
+      "MRI does not show the carotid as quickly or reliably as CT angiography.",
       null,
       "Plain films are not the test.",
       "A lumbar puncture does not show the carotid.",
@@ -348,7 +348,7 @@
       "It heals with strong bone",
       "Capsule heals by fibrous union only",
       "It always causes cholesteatoma",
-      "No problems after healing",
+      "It heals with bone in weeks",
       "Only the hearing loss"
      ],
      "a": 1,
@@ -381,9 +381,9 @@
      "no": [
       "Long-term sedatives slow compensation.",
       null,
-      "This is not indicated.",
+      "Compensation usually occurs; ablation is not needed acutely.",
       "Rehabilitation, not rest, aids compensation.",
-      "This is not the management."
+      "Long-term vestibular drugs slow compensation; rehabilitation is the treatment."
      ],
      "f": [
       "m5"

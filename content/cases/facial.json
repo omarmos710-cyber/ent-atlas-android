@@ -45,7 +45,7 @@
    "title": "A crooked face on waking",
    "kind": "Clinic",
    "level": "Medium",
-   "stem": "A 34-year-old woman, 30 weeks pregnant, had aching behind her left ear yesterday. This morning the left side of her face drooped. She cannot raise her left eyebrow or close the left eye fully, and her smile is lopsided. Ear, parotid, neck and the other cranial nerves are normal. She has no rash, and her hearing is normal.",
+   "stem": "A 34-year-old woman, 30 weeks pregnant, had aching behind her left ear yesterday. This morning the left side of her face drooped. She cannot raise her left eyebrow or close the left eye fully, and her smile is lopsided. She has no rash, and her hearing is normal.",
    "steps": [
     {
      "info": "Patient A in this picture has the same pattern of palsy (left side).",
@@ -59,7 +59,7 @@
      "o": [
       "An upper motor neurone lesion",
       "A lower motor neurone lesion",
-      "Nothing; the forehead is always affected",
+      "Bell's palsy cannot involve the forehead",
       "A lesion of the chorda tympani only",
       "A primary muscle disease"
      ],
@@ -68,7 +68,7 @@
      "no": [
       "A central lesion spares the forehead.",
       null,
-      "The forehead is spared in central lesions.",
+      "Bell's palsy is a lower motor neurone palsy and involves the forehead.",
       "The chorda carries taste, not motor fibres.",
       "The history fits a nerve palsy."
      ],
@@ -86,7 +86,7 @@
       "Examine ear, parotid, neck, cranial nerves",
       "Lumbar puncture",
       "Electroneuronography on day 1",
-      "Nothing; the history is enough"
+      "Steroids first, examine at review"
      ],
      "a": 1,
      "ex": "Bell's palsy is a diagnosis of exclusion: examine the ear, parotid, neck and other cranial nerves first. The American guideline advises against routine laboratory tests and imaging at presentation, and against electrodiagnostic testing in incomplete palsy. Image, or refer, if the palsy is atypical: slow onset, no recovery at all by three to four months, recurrence on the same side, other cranial nerve signs, or a parotid mass. Calling it Bell's palsy without looking in the ear or feeling the parotid is a named pitfall.",
@@ -95,7 +95,7 @@
       null,
       "There is no indication.",
       "ENoG starts from about day 3, in a complete palsy.",
-      "Examination is essential."
+      "Examination comes before the label."
      ],
      "f": [
       "b3",
@@ -125,7 +125,8 @@
      "f": [
       "dx2"
      ],
-     "sec": "Diagnosis"
+     "sec": "Diagnosis",
+     "info": "Ear, parotid, neck and the other cranial nerves are normal."
     },
     {
      "q": "What is the most appropriate treatment?",
@@ -206,7 +207,7 @@
      "sec": "Diagnosis"
     },
     {
-     "q": "What is her likely outcome?",
+     "q": "What is the overall outlook in Bell's palsy?",
      "o": [
       "Most never recover",
       "About 85 to 90% recover fully",
@@ -230,13 +231,13 @@
     },
     {
      "info": "A year later her face moves well, but her left eye closes whenever she smiles, and her eye waters when she eats.",
-     "q": "What are these, and how is the first treated?",
+     "q": "What are these?",
      "o": [
-      "Recurrent Bell's palsy; more steroids",
-      "Synkinesis; physiotherapy and botulinum",
-      "Hemifacial spasm; decompression",
-      "Exposure keratitis",
-      "A new tumour"
+      "Recurrent Bell's palsy on the same side",
+      "Synkinesis and crocodile tears",
+      "Hemifacial spasm and dry eye",
+      "Exposure keratitis with reflex tearing",
+      "A new tumour along the nerve"
      ],
      "a": 1,
      "ex": "Synkinesis is the eye closing when the patient smiles, from aberrant regeneration, and it is treated with physiotherapy and botulinum toxin. Crocodile tears (Bogorad syndrome) are tearing while eating, as salivary fibres regrow into the lacrimal pathway. Other complications are exposure keratitis, contracture and hemifacial spasm, and psychological distress.",
@@ -464,7 +465,7 @@
      "q": "What is the plan?",
      "o": [
       "Observe with steroids",
-      "Explore and decompress or repair",
+      "ENoG; explore if over 90%",
       "Antivirals",
       "Botulinum toxin",
       "Physiotherapy only"
@@ -489,7 +490,7 @@
      "q": "What does the Sunderland grade predict, and how is it repaired?",
      "o": [
       "Grade 1; full recovery",
-      "Grade 5; cable graft",
+      "Grade 5, no recovery; cable graft",
       "Grade 2; slow recovery",
       "Grade 3; synkinesis only",
       "No repair is possible"
@@ -526,7 +527,7 @@
       null,
       "This is not an infection; release of packing comes first.",
       "Releasing the packing comes first.",
-      "Botulinum toxin does not treat a palsy."
+      "Toxin to the normal side is a late measure for symmetry, not the first step."
      ],
      "f": [
       "tr3"
@@ -591,8 +592,8 @@
       "A benign tumour does not usually paralyse the nerve.",
       null,
       "Bell's palsy does not cause a lump.",
-      "This is not described.",
-      "This is not described."
+      "Sialadenitis is tender and rarely paralyses the nerve.",
+      "A lipoma is soft and does not paralyse the nerve."
      ],
      "f": [
       "tu1",
@@ -632,7 +633,7 @@
       "Lyme, Guillain-Barré, sarcoid",
       "Stroke only",
       "Cholesteatoma only",
-      "Nothing; reassure"
+      "Bilateral Bell's palsy; steroids only"
      ],
      "a": 1,
      "ex": "Bilateral palsy suggests Lyme disease, Guillain-Barré, sarcoidosis, leukaemia, Möbius syndrome, HIV, neurofibromatosis 2 or bilateral fractures. Check glucose, Lyme serology where endemic, ACE and a chest film (sarcoid), and HIV.",
@@ -641,7 +642,7 @@
       null,
       "A stroke rarely does this.",
       "This is not the pattern of cholesteatoma.",
-      "Bilateral palsy needs investigating."
+      "Bilateral palsy needs a systemic cause looked for."
      ],
      "f": [
       "bi1"
@@ -665,7 +666,7 @@
       "Free gracilis transfer",
       "A nerve transfer (masseteric)",
       "Primary anastomosis",
-      "Wait five years",
+      "Wait for spontaneous recovery",
       "Botulinum toxin"
      ],
      "a": 1,
@@ -684,7 +685,7 @@
     },
     {
      "info": "The second has had a complete palsy for six years, with atrophied muscles, and wants to smile.",
-     "q": "Which statement about muscle transfer is correct?",
+     "q": "Which procedures can restore her smile?",
      "o": [
       "Nerve transfer alone is enough",
       "Temporalis or free gracilis transfer",
@@ -722,7 +723,7 @@
       null,
       "Decompression does not close the eye.",
       "This is not an infection.",
-      "Botulinum toxin does not close a paralysed eye."
+      "Toxin in the lower lid weakens it further; protective ptosis needs levator injection and is temporary."
      ],
      "f": [
       "m1"
@@ -750,7 +751,7 @@
      "q": "What is this, and its usual cause and treatment?",
      "o": [
       "Synkinesis; physiotherapy",
-      "Hemifacial spasm; vascular loop",
+      "Hemifacial spasm; loop; toxin or MVD",
       "Focal epilepsy; antiepileptics",
       "Ramsay Hunt; antivirals",
       "Tetany; calcium"
@@ -761,7 +762,7 @@
       "Synkinesis follows a palsy, as movement in one area triggers another.",
       null,
       "This is not epilepsy.",
-      "There are no vesicles.",
+      "Ramsay Hunt causes weakness, not spasm.",
       "This is not tetany."
      ],
      "f": [
@@ -775,7 +776,7 @@
      "q": "How are they managed?",
      "o": [
       "Both with steroids alone",
-      "Myringotomy; urgent exploration",
+      "Antibiotics, myringotomy; urgent exploration",
       "Both with observation",
       "Both with nerve grafts",
       "Both with antivirals"
