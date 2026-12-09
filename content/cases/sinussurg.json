@@ -1,0 +1,564 @@
+{
+ "topic": "sinussurg",
+ "facts": {
+  "ov1": "Danger areas: lamina papyracea (orbit), cribriform plate and thin lateral lamella (CSF), anterior ethmoidal artery in the skull base (orbital haematoma), optic nerve and carotid in the sphenoid and Onodi cells, nasolacrimal duct in front of the maxillary ostium",
+  "en1": "Diagnostic endoscopy for every chronic nasal complaint, after topical decongestant and 4% lignocaine with vasoconstrictor, using a 4 mm 0° or 30° scope in three passes: floor to nasopharynx (Eustachian tube, Rosenmüller fossa), between middle and inferior turbinates to sphenoethmoidal recess, and under the middle turbinate into the middle meatus",
+  "ap1": "Antral puncture: for chronic or subacute maxillary sinusitis or specimens, not acute disease (osteomyelitis); Lichtwitz trocar through the inferior meatal wall 1.5 to 2 cm behind the front of the inferior turbinate, aimed at the ipsilateral ear, warm saline irrigation; amber fluid with cholesterol is a cyst, mucopus blobs hyperplastic sinusitis, foul pus suppuration; complications cheek swelling, orbital injury, posterior wall puncture, bleeding, fatal air embolism (never blow air)",
+  "ap2": "Inferior meatal antrostomy fails because mucociliary clearance carries mucus to the natural ostium; obsolete; risks bleeding and nasolacrimal injury",
+  "cl1": "Caldwell-Luc: anterior wall opened in the canine fossa via a sublabial incision with a nasoantral window; indications irreversible disease, foreign bodies and roots, dental cysts, oroantral fistula, tumour biopsy, recurrent antrochoanal polyp, fractures, access to ethmoids or pterygopalatine fossa; avoided under about 17 (developing teeth); complications bleeding, cheek and tooth numbness, nasolacrimal injury, sublabial fistula, osteomyelitis; now mostly endoscopic",
+  "sp1": "Submucous resection raises bilateral flaps and removes deformed cartilage and bone leaving dorsal and caudal struts, not before about 17; complications supratip depression, columellar retraction, flapping septum, perforation; septoplasty uses a Killian or hemitransfixion incision, one flap, limited removal and repositioning on the maxillary crest, possible in children",
+  "sp2": "Septoplasty indications: obstruction, septorhinoplasty, spur epistaxis, sinusitis or contact headache, access for sinus, lacrimal or pituitary surgery, sleep-disordered breathing; complications bleeding, haematoma, abscess, perforation, saddle, columellar retraction, synechiae, anosmia, rarely CSF leak; turbinate reduction preserves mucosa",
+  "fs1": "Functional endoscopic sinus surgery removes ostiomeatal disease and enlarges natural ostia preserving mucosa; indications CRS after failed medical treatment, recurrent acute sinusitis, complications, fungal disease, antrochoanal polyp, extended procedures (CSF leak, decompression, DCR, sphenopalatine ligation, choanal atresia, tumours)",
+  "fs2": "Appropriateness (RAND): Lund-Mackay at least 1, at least eight weeks of topical steroid plus a short systemic steroid (polyps) or antibiotic (no polyps), and SNOT-22 of 20 or more after it; up to one in three do not improve meaningfully; preoperative SNOT-22 best predicts benefit; delaying surgery with repeated medical rounds may worsen results",
+  "fs3": "Review CT before every operation with the CLOSE checklist: cribriform plate, lamina papyracea, Onodi cell, sphenoid and carotid, ethmoidal artery",
+  "fs4": "Steps: medialise the middle turbinate (trim a concha bullosa), uncinectomy, middle meatal antrostomy at the natural ostium behind the lower uncinate, bullectomy, posterior ethmoidectomy through the lower medial ground lamella (beware Onodi), frontal recess and sinusotomy (lateral to the turbinate attachment, in front of the anterior ethmoidal artery, behind the agger nasi, preserving mucosa), sphenoidotomy at the natural ostium about 1 cm above the choana medial to the superior turbinate; Wigand posterior-to-anterior for extensive polyposis and revision",
+  "fs5": "Revisions show residual uncinate, a separate antrostomy missing the natural ostium (recirculation) and residual anterior cells; polyps do better with complete surgery; TIVA gives a drier field; routine preoperative steroids and antibiotics unnecessary; image guidance useful in revisions but not shown to reduce complications; steroid-eluting stents in selected patients",
+  "fs6": "Frontal: Draf I recess clearance, IIa and IIb enlarged ostium, III modified Lothrop across the midline; external trephine, Lynch-Howarth, osteoplastic flap, cranialisation; balloon sinuplasty dilates natural ostia only, not the ethmoids, for limited disease without polyps (no good evidence against surgery)",
+  "fs7": "After surgery: saline, steroid sprays, antibiotics as needed, weekly endoscopic cleaning and division of adhesions; revision about 11% at three years and 19% at five",
+  "fs8": "Complications: minor (synechiae, crusting, bleeding, turbinate lateralisation, bruising, lid emphysema, dental pain), orbital (lamina breach, haematoma from the anterior ethmoidal artery, medial rectus injury, epiphora, blindness), intracranial (CSF leak, meningitis, pneumocephalus), vascular (carotid, sphenopalatine, ethmoidal), anosmia, frontal stenosis and mucocele",
+  "fs9": "Orbital haematoma during surgery: assess vision, pupils and pressure; if tense with falling vision, stop, remove packs and do lateral canthotomy and cantholysis at once, then medical treatment and decompression",
+  "sb1": "Extended endonasal approaches reach the sella, anterior skull base, clivus and pterygopalatine and infratemporal fossae; layered closure with the nasoseptal flap on the posterior septal artery has greatly reduced CSF leaks",
+  "oa1": "Oroantral fistula: after extraction of the second premolar or upper molars (especially with apical abscess), failed Caldwell-Luc incision, carcinoma, fractures, osteitis; fluids regurgitate into the nose, foul discharge, cannot use a straw or wind instrument, probe passes into the antrum",
+  "oa2": "Fistula treatment: fresh small fistula without infection or root, suture gum margins and give antibiotics; chronic or large, treat sinusitis (antrostomy, remove root), excise the track and close with buccal advancement or palatal rotation flap; obturator after cancer surgery",
+  "ev1": "Evidence: MACRO showed surgery improved symptoms and quality of life at six months versus placebo while clarithromycin did not; NAIROS and the Dutch trial showed septoplasty beat medical treatment (SNOT-22 20 points better)",
+  "pt1": "Pitfalls: operating without reviewing the CT for dangerous variants, a second maxillary opening missing the natural ostium (recirculation), stripping frontal recess mucosa"
+ },
+ "cases": [
+  {
+   "id": "ss1",
+   "title": "Listing for sinus surgery",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 44-year-old woman has chronic rhinosinusitis without polyps. She has used a steroid spray correctly for ten weeks and had a short course of antibiotics. Her SNOT-22 is 48, and CT shows maxillary and anterior ethmoid disease with a Lund-Mackay score of 8.",
+   "steps": [
+    {
+     "q": "Does she meet the minimum criteria for surgery?",
+     "o": [
+      "No; she needs a year of steroid spray first",
+      "Yes: CT score, treatment trial and SNOT-22",
+      "No; her SNOT-22 is too low",
+      "No; polyps are required",
+      "Not yet; a second antibiotic course first"
+     ],
+     "a": 1,
+     "ex": "An international RAND consensus defined minimum criteria for adults with uncomplicated CRS: a Lund-Mackay score of at least 1, at least eight weeks of topical steroid plus a short course of systemic steroid (with polyps) or antibiotics (without polyps), and a SNOT-22 of 20 or more afterwards. Up to one in three patients do not improve meaningfully, and the preoperative SNOT-22 is the best predictor of benefit; repeated medical rounds that delay surgery in those who qualify may worsen the result. In MACRO, surgery improved symptoms and quality of life at six months versus placebo, while clarithromycin did not. Indications also include recurrent acute sinusitis, complications, fungal disease and antrochoanal polyp.",
+     "no": [
+      "Eight weeks of treatment is the minimum, and delay may worsen results.",
+      null,
+      "The threshold is 20 or more, and hers is well above it.",
+      "Surgery is for CRS with or without polyps.",
+      "She has completed the minimum trial, and more rounds may worsen results."
+     ],
+     "f": [
+      "fs2",
+      "fs1",
+      "ev1"
+     ],
+     "sec": "Endoscopic sinus surgery"
+    },
+    {
+     "q": "What must be checked on the CT before operating?",
+     "o": [
+      "Only the extent of disease",
+      "The CLOSE checklist",
+      "The dental roots alone",
+      "Nothing; image guidance will show it",
+      "Only the frontal sinuses"
+     ],
+     "a": 1,
+     "ex": "Review the CT systematically before every operation with the CLOSE checklist: cribriform plate, lamina papyracea, Onodi cell, sphenoid and carotid, and ethmoidal artery. The danger areas are the lamina papyracea (orbit), the cribriform plate and its thin lateral lamella (CSF leak), the anterior ethmoidal artery in the skull base (orbital haematoma), the optic nerve and carotid in the sphenoid and Onodi cells, and the nasolacrimal duct in front of the maxillary ostium. Operating without this review is a named pitfall.",
+     "no": [
+      "The dangerous variants must also be checked.",
+      null,
+      "The skull base and orbit matter more.",
+      "Image guidance does not replace CT review.",
+      "Every danger area is checked."
+     ],
+     "f": [
+      "fs3",
+      "ov1",
+      "pt1"
+     ],
+     "sec": "Endoscopic sinus surgery"
+    },
+    {
+     "q": "Where should the maxillary antrostomy be made?",
+     "o": [
+      "In the inferior meatus",
+      "At the natural ostium, behind the lower uncinate",
+      "Through the canine fossa",
+      "A second opening beside the natural ostium",
+      "In front of the uncinate, by the lacrimal bone"
+     ],
+     "a": 1,
+     "ex": "The steps run anterior to posterior: medialise the middle turbinate (trimming a concha bullosa by removing its lateral lamella), uncinectomy, then middle meatal antrostomy by finding and enlarging the natural maxillary ostium, behind the lower uncinate above the inferior turbinate. A separate opening that misses the natural ostium causes mucus recirculation, a named pitfall and a common finding at revision along with a residual uncinate and anterior cells. Bullectomy, posterior ethmoidectomy through the lower medial ground lamella (beware an Onodi cell), frontal recess clearance and sphenoidotomy follow.",
+     "no": [
+      "Mucus is cleared to the natural ostium, so this fails.",
+      null,
+      "That is Caldwell-Luc.",
+      "This causes recirculation.",
+      "The nasolacrimal duct lies in front of the ostium and is injured there."
+     ],
+     "f": [
+      "fs4",
+      "fs5",
+      "pt1"
+     ],
+     "sec": "Endoscopic sinus surgery"
+    },
+    {
+     "info": "During the anterior ethmoidectomy, her left eye becomes tense and proptosed, and the pupil is now sluggish.",
+     "q": "What is done?",
+     "o": [
+      "Finish the operation, then review",
+      "Stop, remove packs, canthotomy and cantholysis",
+      "Pack the nose tighter",
+      "Wait for a CT scan",
+      "Ice packs only"
+     ],
+     "a": 1,
+     "ex": "Proptosis during or after surgery needs urgent assessment of vision, pupils and intraocular pressure. A tense eye with raised pressure and falling vision means orbital haematoma (often from the anterior ethmoidal artery): stop, remove packs and perform a lateral canthotomy and cantholysis at once, then consider medical treatment and orbital decompression. Other complications include lamina breach, medial rectus injury, epiphora, blindness, CSF leak, meningitis, carotid injury, anosmia and frontal stenosis.",
+     "no": [
+      "Minutes count.",
+      null,
+      "This raises orbital pressure.",
+      "Do not delay decompression.",
+      "Decompression is needed."
+     ],
+     "f": [
+      "fs9",
+      "fs8"
+     ],
+     "sec": "Endoscopic sinus surgery"
+    },
+    {
+     "info": "The haematoma is released and her vision recovers; the surgery is completed at a later date.",
+     "q": "What does aftercare involve, and how often is revision needed?",
+     "o": [
+      "Nothing; surgery cures CRS for good",
+      "Saline, steroids, cleaning; about 11% revised by 3 years",
+      "Long-term antibiotics; revision almost never needed",
+      "Packing for a month; revision rare",
+      "Nasal steroids only; revision in nearly all"
+     ],
+     "a": 1,
+     "ex": "After surgery: saline irrigation, steroid sprays for polyposis or allergy, antibiotics as needed, and endoscopic cleaning of crusts and division of adhesions at weekly visits until the cavity heals. Revision rates are about 11% at three years and 19% at five in reported series. Polyp disease does better with more complete surgery; total intravenous anaesthesia gives a drier field; routine preoperative steroids and antibiotics are not needed; image guidance helps in revisions but has not been shown to reduce complications.",
+     "no": [
+      "Aftercare and medical treatment continue.",
+      null,
+      "Antibiotics are as needed only, and revision is common.",
+      "Weekly cleaning is used, and revision is common.",
+      "About 11% are revised by three years."
+     ],
+     "f": [
+      "fs7",
+      "fs5"
+     ],
+     "sec": "Endoscopic sinus surgery"
+    }
+   ],
+   "take": "Operate on CRS when the RAND minimum is met (CT score at least 1, eight weeks of treatment, SNOT-22 of 20 or more). Review the CT with CLOSE, open the natural maxillary ostium (never a second hole), and decompress an orbital haematoma at once with canthotomy."
+  },
+  {
+   "id": "ss2",
+   "title": "The three passes",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A trainee is about to perform diagnostic nasal endoscopy on a patient with chronic nasal blockage.",
+   "steps": [
+    {
+     "info": "The left middle meatus is shown.",
+     "img": {
+      "k": "fig:d90-2",
+      "mod": "Endoscopic photo",
+      "cap": "Endoscopic view of the left nasal cavity showing the uncinate process, with sites for injection on the lateral wall and middle turbinate.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 90.2"
+     },
+     "q": "Which structures does the third pass examine?",
+     "o": [
+      "Eustachian tube and Rosenmüller fossa",
+      "Middle meatus: uncinate, bulla, hiatus",
+      "Sphenoethmoidal recess",
+      "Inferior meatus only",
+      "The oropharynx"
+     ],
+     "a": 1,
+     "ex": "After topical decongestant and anaesthetic (4% lignocaine with a vasoconstrictor), a 4 mm 0° or 30° rigid scope makes three passes: first along the floor to the nasopharynx (inferior turbinate and meatus, Eustachian tube, fossa of Rosenmüller); second between the middle and inferior turbinates to the sphenoethmoidal recess and superior meatus; third under the middle turbinate into the middle meatus (uncinate, bulla, hiatus semilunaris, accessory ostia). Endoscopy is indicated for every chronic nasal complaint and allows biopsies and swabs under vision.",
+     "no": [
+      "That is the first pass along the floor.",
+      null,
+      "That is the second pass.",
+      "That is the first pass.",
+      "This is beyond the nose."
+     ],
+     "f": [
+      "en1"
+     ],
+     "sec": "Diagnostic nasal endoscopy"
+    }
+   ],
+   "take": "Diagnostic endoscopy makes three passes: floor to nasopharynx, between the turbinates to the sphenoethmoidal recess, and under the middle turbinate into the middle meatus."
+  },
+  {
+   "id": "ss3",
+   "title": "The old maxillary operations",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "An examiner shows a picture of a trocar in the inferior meatus and asks about antral puncture.",
+   "steps": [
+    {
+     "q": "When is antral puncture contraindicated?",
+     "o": [
+      "Chronic maxillary sinusitis",
+      "Acute sinusitis",
+      "To obtain a specimen for cytology",
+      "Subacute sinusitis",
+      "Suspected antral cyst"
+     ],
+     "a": 1,
+     "ex": "Antral puncture is for chronic or subacute maxillary sinusitis, to confirm the diagnosis and wash out pus, or to obtain a specimen for culture or cytology. It is contraindicated in acute sinusitis for fear of osteomyelitis.",
+     "no": [
+      "That is an indication.",
+      null,
+      "That is an indication.",
+      "That is an indication.",
+      "Puncture can show a cyst."
+     ],
+     "f": [
+      "ap1"
+     ],
+     "sec": "Old maxillary operations"
+    },
+    {
+     "info": "The procedure is shown.",
+     "img": {
+      "k": "fig:d84-1",
+      "mod": "Diagram",
+      "cap": "Antral puncture through the inferior meatus.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 84.1"
+     },
+     "q": "Where is the trocar placed, and in which direction?",
+     "o": [
+      "Middle meatus, towards the eye",
+      "Inferior meatus, 1.5 to 2 cm back, towards the ear",
+      "Canine fossa, towards the orbit",
+      "Inferior meatus, towards the orbit",
+      "Through the palate"
+     ],
+     "a": 1,
+     "ex": "Antral (proof) puncture is for chronic or subacute maxillary sinusitis, to confirm the diagnosis, wash out pus or obtain a specimen; it is contraindicated in acute sinusitis for fear of osteomyelitis. Under local anaesthesia a Lichtwitz trocar and cannula pierce the lateral wall of the inferior meatus 1.5 to 2 cm behind the front of the inferior turbinate, directed towards the ear on the same side, and the sinus is irrigated with warm saline.",
+     "no": [
+      "It goes through the inferior meatus towards the ear.",
+      null,
+      "That is the Caldwell-Luc route.",
+      "Aiming at the orbit risks orbital injury.",
+      "This is not the route."
+     ],
+     "f": [
+      "ap1"
+     ],
+     "sec": "Old maxillary operations"
+    },
+    {
+     "info": "Thin amber fluid with glistening cholesterol crystals returns.",
+     "q": "What does it mean, and what must never be done?",
+     "o": [
+      "Suppuration; blow air to clear it",
+      "A cyst; never blow air into the antrum",
+      "Hyperplastic sinusitis; blow air",
+      "CSF leak; continue irrigating",
+      "Normal return; repeat weekly"
+     ],
+     "a": 1,
+     "ex": "Thin amber fluid with cholesterol crystals means a cyst; blobs of mucopus mean hyperplastic sinusitis; foul pus means suppuration. Complications are cheek swelling (cannula in the soft tissue), orbital injury through the roof, puncture of the posterior wall, bleeding and, rarely, fatal air embolism, so air is never blown into the antrum.",
+     "no": [
+      "Air can cause fatal embolism.",
+      null,
+      "Air can cause fatal embolism.",
+      "Amber fluid with cholesterol is a cyst.",
+      "It indicates a cyst."
+     ],
+     "f": [
+      "ap1"
+     ],
+     "sec": "Old maxillary operations"
+    },
+    {
+     "q": "Why was inferior meatal antrostomy abandoned?",
+     "o": [
+      "It always bled heavily",
+      "Cilia clear mucus to the natural ostium",
+      "It damaged the teeth",
+      "It caused CSF leaks",
+      "It was too difficult"
+     ],
+     "a": 1,
+     "ex": "Inferior meatal antrostomy fails because mucociliary clearance carries mucus to the natural ostium, not to a new opening; it also risks bleeding and nasolacrimal duct injury, and is now obsolete.",
+     "no": [
+      "The main reason is physiological.",
+      null,
+      "That is Caldwell-Luc.",
+      "This was not the reason.",
+      "It failed physiologically."
+     ],
+     "f": [
+      "ap2"
+     ],
+     "sec": "Old maxillary operations"
+    },
+    {
+     "q": "Which statement about Caldwell-Luc is correct?",
+     "o": [
+      "It is the routine first-line sinus operation",
+      "Avoided under about 17, for the teeth",
+      "It uses an incision in the face",
+      "It never causes numbness",
+      "It cannot reach the pterygopalatine fossa"
+     ],
+     "a": 1,
+     "ex": "The Caldwell-Luc operation opens the maxillary sinus through its anterior wall in the canine fossa via a sublabial incision, with a nasoantral window. Historical and current indications include irreversible disease, foreign bodies and roots, dental cysts, oroantral fistula, antral tumour biopsy, recurrent antrochoanal polyp, fractures, and access to the ethmoids or pterygopalatine fossa. It is avoided in children under about 17, whose developing teeth lie in the anterior wall. Complications are bleeding, cheek and tooth numbness, nasolacrimal injury, sublabial fistula and rarely osteomyelitis. Most indications are now endoscopic.",
+     "no": [
+      "Most indications are now endoscopic.",
+      null,
+      "It uses a sublabial incision.",
+      "Infraorbital and alveolar numbness occur.",
+      "It gives access to it."
+     ],
+     "f": [
+      "cl1"
+     ],
+     "sec": "Old maxillary operations"
+    }
+   ],
+   "take": "Antral puncture goes through the inferior meatus towards the ipsilateral ear; amber cholesterol fluid is a cyst, and air is never blown in. Inferior antrostomy fails because cilia drain to the natural ostium; Caldwell-Luc is avoided in children."
+  },
+  {
+   "id": "ss4",
+   "title": "Water coming out of the nose",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 45-year-old man had his upper left first molar extracted ten days ago. Since then, tea comes out of his left nostril when he drinks, and he cannot use a straw.",
+   "steps": [
+    {
+     "q": "What is it?",
+     "o": [
+      "Cleft palate",
+      "Oroantral fistula",
+      "CSF rhinorrhoea",
+      "Sinusitis alone",
+      "Nasal foreign body"
+     ],
+     "a": 1,
+     "ex": "An oroantral fistula follows extraction of the second premolar or upper molars, whose roots lie close to the sinus floor (especially with an apical abscess), or a failed Caldwell-Luc incision, carcinoma, fractures or osteitis. Fluids and food regurgitate into the nose, a foul discharge comes from the infected sinus, and the patient cannot drink through a straw or blow a wind instrument; a probe passes from the socket into the antrum.",
+     "no": [
+      "This is acquired after extraction.",
+      null,
+      "The fluid is what he drinks.",
+      "Fluid passing from mouth to nose means a fistula.",
+      "A foreign body does not make drinks pass from mouth to nose."
+     ],
+     "f": [
+      "oa1"
+     ],
+     "sec": "Oroantral fistula"
+    },
+    {
+     "info": "Six weeks later it persists, with foul discharge, and X-ray shows a root fragment in the sinus.",
+     "q": "How is it treated?",
+     "o": [
+      "Suture the gum margins; antibiotics",
+      "Clear sinus and root, excise track, flap",
+      "Leave it to close on its own",
+      "A palatal obturator for life",
+      "A long course of antibiotics alone"
+     ],
+     "a": 1,
+     "ex": "A fresh, small fistula without infection or a retained root is closed by suturing the gum margins with antibiotics. A chronic or large fistula needs the sinusitis treated (endoscopic antrostomy and removal of any root), excision of the epithelialised track and closure with a buccal advancement or palatal rotation flap; an obturator is used after cancer surgery.",
+     "no": [
+      "That suits a fresh, small, clean fistula.",
+      null,
+      "A chronic infected fistula will not close.",
+      "That is for after cancer surgery.",
+      "The track and root must be dealt with."
+     ],
+     "f": [
+      "oa2"
+     ],
+     "sec": "Oroantral fistula"
+    }
+   ],
+   "take": "Fluid from mouth to nose after an upper molar extraction is an oroantral fistula: suture a fresh clean one; for a chronic one, clear the sinus and root, excise the track and close with a flap."
+  },
+  {
+   "id": "ss5",
+   "title": "Septal surgery choices",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 30-year-old man had a submucous resection of his septum at 16 abroad. He now has a sunken area just above his nasal tip and his columella has pulled back.",
+   "steps": [
+    {
+     "info": "The struts that should be preserved are shown.",
+     "img": {
+      "k": "fig:d87-2",
+      "mod": "Diagram",
+      "cap": "The dorsal and caudal struts that must be preserved to avoid a supratip depression.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 87.2"
+     },
+     "q": "Why did this happen?",
+     "o": [
+      "Normal ageing",
+      "Loss of dorsal and caudal support",
+      "Allergic rhinitis",
+      "Septoplasty technique",
+      "A missed nasal fracture"
+     ],
+     "a": 1,
+     "ex": "Submucous resection raises flaps on both sides and removes deformed cartilage and bone, leaving only dorsal and caudal struts; it is not done before about 17. Inadequate struts cause supratip depression, columellar retraction, a flapping septum and perforation. Septoplasty, which has replaced it, raises one flap through a Killian (or hemitransfixion for caudal deviation) incision, removes little, and straightens the rest by scoring, cross-hatching, shaving or repositioning on the maxillary crest; it can be done in children and is easier to revise.",
+     "no": [
+      "It follows over-resection.",
+      null,
+      "This is structural.",
+      "He had a submucous resection.",
+      "It followed septal surgery."
+     ],
+     "f": [
+      "sp1"
+     ],
+     "sec": "Septal and turbinate surgery"
+    },
+    {
+     "q": "Why was his age at operation a problem?",
+     "o": [
+      "He was too old for septoplasty",
+      "SMR is avoided before about 17",
+      "Local anaesthesia was used",
+      "Septoplasty is banned in teenagers",
+      "His turbinates were too large"
+     ],
+     "a": 1,
+     "ex": "Submucous resection is not done before about 17 because of the growing septum; conservative septoplasty can be done in children with severe obstruction. Turbinate surgery should preserve mucosa to avoid an empty nose.",
+     "no": [
+      "Septoplasty can be done at any age.",
+      null,
+      "Anaesthesia is not the issue.",
+      "Septoplasty can be done in children.",
+      "The issue is growth and support."
+     ],
+     "f": [
+      "sp1",
+      "sp2"
+     ],
+     "sec": "Septal and turbinate surgery"
+    },
+    {
+     "q": "Which is an indication for septoplasty?",
+     "o": [
+      "Allergic rhinitis alone",
+      "Access for endoscopic sinus surgery",
+      "Saddle nose",
+      "Atrophic rhinitis",
+      "Every minor deviation"
+     ],
+     "a": 1,
+     "ex": "Septoplasty is indicated for obstruction from a deviated septum, as part of septorhinoplasty, epistaxis from a spur, sinusitis or contact headache from deviation, access for endoscopic sinus, lacrimal or pituitary surgery, and sleep-disordered breathing. Complications include bleeding, haematoma, abscess, perforation, saddle nose, columellar retraction, synechiae, anosmia and rarely CSF leak. NAIROS and a Dutch trial showed septoplasty beats medical treatment. Turbinate reduction preserves mucosa to avoid an empty nose.",
+     "no": [
+      "Rhinitis is treated medically.",
+      null,
+      "That needs augmentation.",
+      "Narrowing, not widening, helps that.",
+      "Symptomless deviations need nothing."
+     ],
+     "f": [
+      "sp2",
+      "ev1"
+     ],
+     "sec": "Septal and turbinate surgery"
+    }
+   ],
+   "take": "Submucous resection without adequate struts leaves a supratip depression and columellar retraction; septoplasty preserves cartilage and can be done in children."
+  },
+  {
+   "id": "ss6",
+   "title": "Frontal, sphenoid and skull base",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 52-year-old with recurrent frontal sinusitis after two endoscopic frontal sinusotomies needs a wider frontal drainage.",
+   "steps": [
+    {
+     "q": "Which procedure joins both frontal sinuses?",
+     "o": [
+      "Draf I recess clearance",
+      "Draf III (modified Lothrop)",
+      "Draf IIa ostial enlargement",
+      "Frontal balloon sinuplasty",
+      "External frontal trephine"
+     ],
+     "a": 1,
+     "ex": "Draf I clears the frontal recess, Draf IIa and IIb enlarge the frontal ostium, and Draf III (the endoscopic modified Lothrop) joins both frontal sinuses across the midline. External options are trephination, Lynch-Howarth frontoethmoidectomy, the osteoplastic flap with obliteration, and cranialisation after posterior wall fractures. Balloon sinuplasty dilates natural ostia, cannot treat the ethmoids and suits only limited disease without polyps; a Cochrane review found no good evidence comparing it with surgery. Stripping frontal recess mucosa causes stenosis.",
+     "no": [
+      "That only clears the frontal recess.",
+      null,
+      "That enlarges one ostium.",
+      "It dilates ostia only, for limited disease.",
+      "That is an external drainage."
+     ],
+     "f": [
+      "fs6",
+      "pt1"
+     ],
+     "sec": "Endoscopic sinus surgery"
+    },
+    {
+     "info": "Another patient needs a sphenoidotomy.",
+     "q": "Where is the sphenoid opened?",
+     "o": [
+      "Through the lateral sphenoid wall",
+      "At its natural ostium near the choana",
+      "Through the cribriform plate",
+      "Through a posterior Onodi cell",
+      "Through the vomer and rostrum only"
+     ],
+     "a": 1,
+     "ex": "Sphenoidotomy is made through the natural ostium about 1 cm above the choana, medial to the superior turbinate. The optic nerve and carotid run in the lateral sphenoid and Onodi cells. The posterior-to-anterior (Wigand) technique starts at the sphenoid and follows the skull base forwards, for extensive polyposis and revisions.",
+     "no": [
+      "The carotid and optic nerve lie there.",
+      null,
+      "That causes a CSF leak.",
+      "The optic nerve may run in the wall of an Onodi cell.",
+      "The natural ostium is used."
+     ],
+     "f": [
+      "fs4",
+      "ov1"
+     ],
+     "sec": "Endoscopic sinus surgery"
+    },
+    {
+     "info": "A pituitary tumour is removed through the nose.",
+     "q": "What has reduced CSF leaks after extended endonasal surgery?",
+     "o": [
+      "Fat packing alone",
+      "The pedicled nasoseptal flap",
+      "Lumbar drains in all",
+      "Avoiding closure",
+      "Antibiotics"
+     ],
+     "a": 1,
+     "ex": "Extended endonasal approaches reach the sella, anterior skull base and cribriform plate, clivus and the pterygopalatine and infratemporal fossae. The defect is closed in layers, and the nasoseptal flap on the posterior septal artery has greatly reduced postoperative CSF leaks.",
+     "no": [
+      "Layered closure with a vascularised flap is key.",
+      null,
+      "Not routinely.",
+      "Layered closure is needed.",
+      "Antibiotics do not seal leaks."
+     ],
+     "f": [
+      "sb1"
+     ],
+     "sec": "Endoscopic skull base surgery"
+    }
+   ],
+   "take": "Draf III joins both frontal sinuses; open the sphenoid at its natural ostium, medial to the superior turbinate; close skull base defects with a nasoseptal flap."
+  }
+ ]
+}

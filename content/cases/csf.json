@@ -1,0 +1,334 @@
+{
+ "topic": "csf",
+ "facts": {
+  "sm1": "CSF rhinorrhoea is CSF leaking into the nose through a dural and bony skull base defect; ascending infection causes often pneumococcal, recurrent meningitis and air may enter (pneumocephalus); about 80% follow trauma; spontaneous leaks often reflect idiopathic intracranial hypertension",
+  "et1": "Causes: accidental trauma (anterior skull base and temporal bone fractures), surgery (sinus, pituitary, skull base; the lateral lamella of the cribriform plate is the weak spot), erosion (mucoceles, polyposis, fungal disease, osteomyelitis), tumours, congenital meningocele and encephalocele, spontaneous raised pressure",
+  "et2": "Spontaneous adult leaks: idiopathic intracranial hypertension in obese middle-aged women, empty sella on MRI, small encephaloceles in the cribriform plate or lateral sphenoid recess; they recur unless pressure is treated",
+  "pa1": "CSF is made by the choroid plexuses at about 20 mL an hour (350 to 500 mL a day) and absorbed by arachnoid villi; volume 90 to 150 mL, replaced three to five times a day; lumbar pressure 60 to 250 mm of water, rising with coughing, sneezing, blowing, straining and lifting",
+  "pa2": "Sites: cribriform plate (commonest), ethmoid roof, frontal sinus (anterior fossa); sphenoid (middle fossa); after temporal bone fracture CSF passes down the Eustachian tube (otorhinorrhoea); a deep Keros 3 olfactory fossa has a long thin lateral lamella, the commonest site of surgical injury",
+  "cf1": "Clear watery one-sided discharge increasing on bending, straining or lifting, the morning reservoir sign of sphenoid leaks, salty or sweet taste, cannot be sniffed back; headaches, post-traumatic anosmia, previous meningitis; endoscopy may show fluid or an encephalocele",
+  "dx1": "Confirm with beta-2 transferrin (CSF, perilymph and aqueous only; a few drops) or beta-trace protein; glucose testing is unreliable and not recommended; the halo (double ring) sign suggests but does not prove CSF",
+  "dx2": "Localise: high-resolution CT of the skull base first; heavily T2-weighted MRI for fluid through the defect, encephalocele and empty sella; CT cisternography if active but unlocalised; intrathecal dilute fluorescein (off-label, with consent) seen green under blue light; opening pressure, BMI and fundoscopy in spontaneous leaks",
+  "df1": "CSF versus secretion: CSF follows trauma or surgery, drips on bending and cannot be sniffed back, is thin and clear, leaves the handkerchief soft, has more glucose (unreliable) and contains beta-2 transferrin; nasal secretion is continuous, can be sniffed back, stiffens the handkerchief",
+  "mg1": "Conservative care for early traumatic leaks: bed rest head up, stool softener, no nose blowing, sneezing with open mouth, no straining for 7 to 14 days; acetazolamide (for example 250 mg two to four times a day) reduces production; lumbar drain lowers pressure; most close within one to two weeks; prophylactic antibiotics not recommended (Cochrane); pneumococcal vaccination advised",
+  "mg2": "Repair for leaks persisting beyond one to two weeks, recurrent, surgical (recognised at the time), spontaneous, with meningitis, a large defect or an encephalocele",
+  "mg3": "Endoscopic repair is standard, over 90% successful first time (about 97% after revision, regardless of graft): expose, strip mucosa from the edges, reduce or cauterise an encephalocele, close in layers with an inlay graft (fascia, fat, dural substitute), onlay graft and, for large defects, the nasoseptal flap on the posterior septal artery, with glue and packing; craniotomy for very large defects, multiple fractures or brain injury; external approach for high frontal leaks",
+  "mg4": "Afterwards: head up, no straining, stool softeners and no nose blowing for weeks; treat raised pressure in spontaneous leaks (weight loss, acetazolamide, shunt); meningitis is treated as bacterial meningitis, then repaired; little evidence for routine lumbar drains or long antibiotics after repair",
+  "cx1": "Complications: meningitis (often pneumococcal, recurrent) and pneumocephalus",
+  "pt1": "Pitfalls: treating a one-sided clear drip as rhinitis, relying on glucose, repairing a spontaneous leak without treating raised pressure"
+ },
+ "cases": [
+  {
+   "id": "cs1",
+   "title": "A drip that comes when she bends",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 47-year-old woman with a body mass index of 38 has had clear, watery fluid dripping from her right nostril for three months, worse when she bends forward and first thing in the morning. It tastes salty. She has daily headaches and had meningitis last year. Her GP diagnosed rhinitis.",
+   "steps": [
+    {
+     "q": "How is CSF confirmed?",
+     "o": [
+      "Glucose test strip",
+      "Beta-2 transferrin on the fluid",
+      "The halo sign",
+      "Nasal smear for eosinophils",
+      "Allergy tests"
+     ],
+     "a": 1,
+     "ex": "Beta-2 transferrin, a protein found only in CSF, perilymph and aqueous humour, is the specific and sensitive test, needing only a few drops; beta-trace protein is an alternative. Glucose testing is unreliable and not recommended. CSF drips on bending or straining, cannot be sniffed back, is thin and clear, and leaves a handkerchief soft, unlike nasal mucus. Treating a one-sided clear drip as rhinitis is a named pitfall.",
+     "no": [
+      "Glucose testing is unreliable and no longer recommended.",
+      null,
+      "It only suggests CSF.",
+      "That is for NARES.",
+      "These do not identify CSF."
+     ],
+     "f": [
+      "dx1",
+      "df1",
+      "cf1",
+      "pt1"
+     ],
+     "sec": "Diagnosis"
+    },
+    {
+     "info": "Beta-2 transferrin is positive.",
+     "q": "How is the leak located?",
+     "o": [
+      "Plain skull X-ray",
+      "High-resolution CT, then T2 MRI",
+      "Intrathecal fluorescein first",
+      "Endoscopy alone",
+      "PET-CT"
+     ],
+     "a": 1,
+     "ex": "High-resolution CT of the skull base in fine coronal and axial slices is the first localising test, showing bony defects in the cribriform plate, ethmoid roof, frontal and sphenoid sinuses. Heavily T2-weighted MRI shows fluid tracking through the defect, any encephalocele and an empty sella, without injections. CT cisternography helps when the leak is active but not localised, and dilute intrathecal fluorescein (off-label, with consent) shows the site green under blue light at surgery. The morning gush is the reservoir sign, typical of sphenoid leaks.",
+     "no": [
+      "High-resolution CT is first.",
+      null,
+      "Fluorescein is for surgery or unclear cases.",
+      "Imaging is needed to find the defect.",
+      "This is not used."
+     ],
+     "f": [
+      "dx2",
+      "cf1",
+      "pa2"
+     ],
+     "sec": "Diagnosis"
+    },
+    {
+     "info": "MRI of a similar patient is shown: an empty sella is also present.",
+     "img": {
+      "k": "dk947_3",
+      "mod": "MRI T2",
+      "cap": "Coronal T2 MR shows the lateral sphenoid sinus filled with CSF, with an osseous defect in the lateral sphenoid roof and brain herniating through it, in a spontaneous CSF leak.",
+      "src": "Koch et al., Diagnostic Imaging: Head and Neck, 3rd ed. · p. 920"
+     },
+     "q": "What underlies her leak, and what else is checked?",
+     "o": [
+      "Trauma; no further tests",
+      "Idiopathic intracranial hypertension; opening pressure",
+      "Pituitary tumour; hormones only",
+      "Allergic rhinitis; skin tests",
+      "Congenital encephalocele; nothing else"
+     ],
+     "a": 1,
+     "ex": "About 80% of leaks follow trauma, but spontaneous adult leaks are often due to idiopathic intracranial hypertension: typically obese middle-aged women, with an empty sella on MRI and small encephaloceles in the cribriform plate or lateral sphenoid recess. Check the opening pressure at lumbar puncture, BMI and fundoscopy. These leaks recur unless the pressure is treated. Other causes are surgery, erosion by mucoceles, polyps or fungal disease, tumours and congenital defects.",
+     "no": [
+      "There is no trauma.",
+      null,
+      "The empty sella reflects raised pressure.",
+      "This is a CSF leak.",
+      "Raised pressure must be sought and treated."
+     ],
+     "f": [
+      "et2",
+      "sm1",
+      "et1",
+      "dx2"
+     ],
+     "sec": "Etiology"
+    },
+    {
+     "q": "How is it repaired?",
+     "o": [
+      "Conservative care for weeks",
+      "Endoscopic layered repair",
+      "Packing the sphenoid with gauze",
+      "Craniotomy for every leak",
+      "Lumbar drain alone"
+     ],
+     "a": 1,
+     "ex": "Spontaneous, persistent, recurrent and recognised surgical leaks, meningitis, large defects and encephaloceles are repaired. Endoscopic repair is standard, succeeding at the first attempt in about 90% (about 97% after revision), regardless of graft material: expose the defect, strip mucosa from its edges, reduce or cauterise any encephalocele, and close in layers with an inlay graft (fascia, fat or dural substitute), an onlay graft and, for large defects, a nasoseptal flap, supported by glue and packing. Craniotomy is for very large defects, multiple fractures or brain injury.",
+     "no": [
+      "Spontaneous leaks are repaired.",
+      null,
+      "A layered graft repair is needed.",
+      "Endoscopic repair is standard.",
+      "The defect must be closed."
+     ],
+     "f": [
+      "mg2",
+      "mg3"
+     ],
+     "sec": "Management"
+    },
+    {
+     "q": "What prevents recurrence afterwards?",
+     "o": [
+      "Long-term antibiotics",
+      "Treat pressure: weight loss, acetazolamide",
+      "Routine lumbar drain for a month",
+      "Nothing more",
+      "Nasal steroid spray"
+     ],
+     "a": 1,
+     "ex": "After repair: bed rest with the head up, avoid straining, stool softeners and no nose blowing for several weeks. In spontaneous leaks treat raised pressure with weight loss, acetazolamide and sometimes a shunt; repairing a spontaneous leak without treating the pressure is a named pitfall. There is little evidence for routine lumbar drains or prolonged antibiotics after repair. Pneumococcal vaccination is advised because meningitis, often pneumococcal and recurrent, is the main danger.",
+     "no": [
+      "There is little evidence for this.",
+      null,
+      "Little evidence supports routine drains.",
+      "Untreated pressure causes recurrence.",
+      "This does not lower pressure."
+     ],
+     "f": [
+      "mg4",
+      "pt1",
+      "cx1",
+      "mg1"
+     ],
+     "sec": "Management"
+    }
+   ],
+   "take": "A clear one-sided drip worse on bending is CSF until beta-2 transferrin says otherwise. Locate it with CT and T2 MRI, look for idiopathic intracranial hypertension in spontaneous leaks, repair endoscopically in layers, and treat the pressure afterwards."
+  },
+  {
+   "id": "cs2",
+   "title": "Clear fluid after a crash",
+   "kind": "On call",
+   "level": "Medium",
+   "stem": "A 28-year-old cyclist has an anterior skull base fracture after hitting a car. Two days later he has clear fluid dripping from his left nostril. Blood-stained drops on a tissue show a central red spot with a clear outer ring.",
+   "steps": [
+    {
+     "q": "What does the ring sign mean?",
+     "o": [
+      "It proves the fluid is CSF",
+      "It suggests CSF; confirm with beta-2 transferrin",
+      "It excludes a CSF leak",
+      "It shows a nasal bone fracture only",
+      "It means meningitis has started"
+     ],
+     "a": 1,
+     "ex": "After trauma, blood-stained fluid on filter paper may give a central red spot with a clear outer ring (the double ring, target or halo sign); it suggests, but does not prove, CSF. Beta-2 transferrin confirms it. About 80% of leaks follow trauma, mostly fractures of the anterior skull base.",
+     "no": [
+      "It suggests but does not prove CSF.",
+      null,
+      "It suggests CSF.",
+      "It relates to fluid, not bone.",
+      "It is a sign of a possible leak."
+     ],
+     "f": [
+      "dx1",
+      "sm1",
+      "et1"
+     ],
+     "sec": "Diagnosis"
+    },
+    {
+     "info": "Beta-2 transferrin is positive.",
+     "q": "How is it managed first?",
+     "o": [
+      "Immediate endoscopic repair",
+      "Head up, no straining or blowing, stool softener",
+      "Prophylactic antibiotics for two weeks",
+      "Nasal packing",
+      "Discharge with no advice"
+     ],
+     "a": 1,
+     "ex": "For early traumatic leaks: bed rest with the head raised, stool softeners, no nose blowing, sneezing through an open mouth and no straining, for 7 to 14 days. Acetazolamide (for example 250 mg two to four times a day, checking electrolytes) reduces CSF production, and a lumbar drain lowers pressure. Most traumatic leaks close within one to two weeks. Prophylactic antibiotics are not recommended (a Cochrane review found no reduction in meningitis); pneumococcal vaccination is advised. CSF pressure rises with coughing, sneezing, nose blowing, straining and lifting (normal lumbar pressure 60 to 250 mm of water).",
+     "no": [
+      "Most traumatic leaks stop with conservative care.",
+      null,
+      "Not recommended; they do not prevent meningitis.",
+      "This is not the treatment.",
+      "He needs conservative care and review."
+     ],
+     "f": [
+      "mg1",
+      "pa1"
+     ],
+     "sec": "Management"
+    },
+    {
+     "info": "At two and a half weeks the leak persists, and he develops fever, headache and neck stiffness.",
+     "q": "What now?",
+     "o": [
+      "Continue bed rest for months",
+      "Treat meningitis, then repair the leak",
+      "Repair at once, before antibiotics",
+      "Antibiotics only; leave the leak",
+      "Lumbar drain alone"
+     ],
+     "a": 1,
+     "ex": "A leak persisting beyond about one to two weeks, or complicated by meningitis, needs repair. Meningitis is treated as bacterial meningitis, then the leak is closed, usually endoscopically. Pneumocephalus is the other complication.",
+     "no": [
+      "Persistence beyond one to two weeks needs repair.",
+      null,
+      "Meningitis is treated first.",
+      "The leak must be closed.",
+      "The defect needs repair."
+     ],
+     "f": [
+      "mg2",
+      "mg4",
+      "cx1"
+     ],
+     "sec": "Management"
+    }
+   ],
+   "take": "Most traumatic CSF leaks stop with head-up rest and no straining within two weeks; no prophylactic antibiotics, but pneumococcal vaccine. Repair if it persists or causes meningitis, after treating the meningitis."
+  },
+  {
+   "id": "cs3",
+   "title": "A leak during sinus surgery",
+   "kind": "On call",
+   "level": "Hard",
+   "stem": "During a left anterior ethmoidectomy in a patient whose CT showed a deep olfactory fossa, clear fluid begins to well up near the skull base medially.",
+   "steps": [
+    {
+     "q": "Where is the injury most likely, and why?",
+     "o": [
+      "The frontal sinus; thin walls",
+      "The lateral lamella; deep Keros 3 fossa",
+      "The sphenoid roof; Onodi cell",
+      "The lamina papyracea; orbit",
+      "The vomer"
+     ],
+     "a": 1,
+     "ex": "Leaks arise from the cribriform plate (commonest), ethmoid roof or frontal sinus in the anterior fossa, and through the sphenoid from the middle fossa; after temporal bone fracture CSF can pass down the Eustachian tube (otorhinorrhoea). A deep olfactory fossa (Keros 3) has a long, thin lateral lamella of the cribriform plate, the commonest site of surgical injury in ethmoid surgery.",
+     "no": [
+      "The lateral lamella is the weak spot in ethmoid surgery.",
+      null,
+      "The ethmoid roof medially is the site here.",
+      "That leaks fat, not CSF.",
+      "This is not near the skull base."
+     ],
+     "f": [
+      "pa2",
+      "et1"
+     ],
+     "sec": "Pathophysiology"
+    },
+    {
+     "q": "What should be done?",
+     "o": [
+      "Pack and repair if it persists for weeks",
+      "Repair at the time, in layers",
+      "Abandon and refer for craniotomy",
+      "Start prophylactic antibiotics only",
+      "Ignore a small leak"
+     ],
+     "a": 1,
+     "ex": "A surgical leak recognised at the time is repaired at once endoscopically: strip the mucosa from the edges and close in layers with an inlay graft (fascia, fat or dural substitute) and an onlay graft, using a vascularised nasoseptal (Hadad-Bassagasteguy) flap on the posterior septal artery for large defects; this flap brought leak rates after extended skull base surgery to about 5%. Fibrin glue and absorbable packing support the repair.",
+     "no": [
+      "A leak recognised at surgery is repaired at the time.",
+      null,
+      "Endoscopic repair is standard.",
+      "The defect is repaired.",
+      "It is an open door to meningitis."
+     ],
+     "f": [
+      "mg3",
+      "mg2"
+     ],
+     "sec": "Management"
+    },
+    {
+     "q": "Which statement about CSF physiology is correct?",
+     "o": [
+      "About 500 mL is present at any time",
+      "Made at about 20 mL an hour",
+      "Absorbed by the choroid plexus",
+      "Replaced once a week",
+      "Normal lumbar pressure is near zero"
+     ],
+     "a": 1,
+     "ex": "CSF is secreted by the choroid plexuses at about 20 mL an hour (350 to 500 mL a day) and absorbed by the arachnoid villi into the venous sinuses; the total volume is 90 to 150 mL, replaced three to five times a day. Normal lumbar pressure is 60 to 250 mm of water.",
+     "no": [
+      "Total volume is 90 to 150 mL.",
+      null,
+      "It is absorbed by arachnoid villi.",
+      "It is replaced three to five times a day.",
+      "Normal is 60 to 250 mm of water."
+     ],
+     "f": [
+      "pa1"
+     ],
+     "sec": "Pathophysiology"
+    }
+   ],
+   "take": "In ethmoid surgery the lateral lamella of a deep (Keros 3) olfactory fossa is the weak spot; a leak seen at surgery is repaired at once in layers."
+  }
+ ]
+}

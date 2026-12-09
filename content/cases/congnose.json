@@ -1,0 +1,448 @@
+{
+ "topic": "congnose",
+ "facts": {
+  "sm1": "Newborns breathe preferentially through the nose for weeks to months, so bilateral obstruction causes distress at birth; midline masses risk meningitis and CSF leak",
+  "em1": "Midline masses: a dural projection through the foramen caecum or fonticulus frontalis normally regresses; if not, a dermoid, glioma or encephalocele remains, sometimes with an intracranial connection; about 1 in 20,000 to 40,000 births",
+  "dd1": "Dermoid firm, non-pulsatile, Furstenberg negative, often a pit or hair, sometimes intracranial; glioma firm, non-pulsatile, Furstenberg negative, stalk in about 15 to 20%; encephalocele soft, pulsatile, compressible, Furstenberg positive, always connected with CSF; image (MRI with CT) before any biopsy or removal",
+  "ca1": "Choanal atresia: persistent bucconasal membrane; unilateral commoner and may go unnoticed until adulthood; complete or incomplete; bony (about 90% in older texts) but mostly mixed in modern series, or membranous",
+  "ca2": "Associations, especially bilateral: CHARGE (coloboma, heart, atresia, retarded growth, genital and ear anomalies; about half bilateral), Treacher Collins, Crouzon, Apert; unilateral usually isolated; every bilateral case needs echocardiogram, eyes, hearing and genetics (CHD7)",
+  "ca3": "Bilateral: cyclical cyanosis (blue at rest and feeding, pink when crying) and feeding difficulty; unilateral: one-sided obstruction and thick discharge, often found later",
+  "ca4": "Diagnosis: mucoid discharge without bubbles, a 6 to 8 French catheter will not pass beyond about 3 cm, methylene blue fails to reach the pharynx, no misting, flexible endoscopy; axial CT after suction and decongestion is definitive (plate, posterior narrowing, thick vomer, bony or membranous); in unilateral atresia keep CT for surgical planning",
+  "ca5": "Emergency airway: oral airway or McGovern nipple, orogastric feeding, intubation if needed; repair: endoscopic transnasal drilling of the plate and posterior vomer with or without flaps and stents (standard), transpalatal for exposure but risks palatal growth; unilateral repaired electively",
+  "ca6": "After repair restenosis is common: review, dilatation, revision; suction, saline and topical steroids; stents (two to six weeks) gave 65% versus 64% success with alar injury and vestibular stenosis, so routine stenting is declining and not worthwhile unilaterally; mitomycin C has not been shown to prevent restenosis",
+  "pa1": "Pyriform aperture stenosis: bony overgrowth of the maxillary nasal processes, presenting like bilateral atresia but at the front; endoscopy and CT distinguish them; a single central incisor suggests holoprosencephaly, needing pituitary and brain assessment; mild cases medical, sublabial drilling for persistent distress or sleep, growth or feeding problems",
+  "de1": "Dermoid: commonest midline mass, firm, non-tender, from glabella to columella, often with a hair-bearing pit, recurrently infected; simple, with a sinus under the nasal bones, or with a tract to the dura or intradural; complete excision of cyst, tract and involved bone, cartilage and septum, often by open rhinoplasty, with neurosurgery if the dura is reached",
+  "de2": "Before any biopsy or excision: MRI with fine-cut CT for a tract to the foramen caecum, bifid crista galli or enlarged foramen caecum; biopsy or aspiration is not done; histology after excision is definitive",
+  "gl1": "Glioma: ectopic glial tissue, not a true tumour; about 60% extranasal (firm reddish swelling with telangiectasias), 30% intranasal (pale polypoid mass mistaken for a polyp), 10% both; fibrous stalk in 15 to 20%; external excision, craniotomy if connected",
+  "en1": "Encephalocele: meninges or meninges with brain through a skull base defect, soft, bluish, pulsatile, compressible, swelling with crying or jugular compression (Furstenberg), may transilluminate; sincipital (nasofrontal, nasoethmoidal, naso-orbital) outside the nose, basal (transethmoidal, sphenoethmoidal, transsphenoidal, sphenomaxillary) inside, mistaken for a polyp; stalk divided and dural and bony defect repaired",
+  "nl1": "Nasolacrimal duct cyst: dilatation of the lower duct when Hasner's valve fails to open, a bluish swelling under the inferior turbinate; bilateral cysts can obstruct a newborn; endoscopic marsupialisation",
+  "ot1": "Nasal tip haemangioma grows in the first year and regresses over years, propranolol for problem lesions; rare: arhinia, proboscis lateralis, bifid nose, atresia of the nares; conservative septoplasty in children appears safe; adenoids are largest absolutely at 6 to 10 years but most obstructive at 2 to 6",
+  "pt1": "Pitfalls: missing unilateral atresia in a child with one-sided discharge, taking a child's nasal mass for a polyp, forgetting CHARGE anomalies"
+ },
+ "cases": [
+  {
+   "id": "cg1",
+   "title": "A newborn who turns blue when quiet",
+   "kind": "On call",
+   "level": "Hard",
+   "stem": "A baby girl born an hour ago keeps turning blue while asleep and while trying to feed, and pinks up whenever she cries. She has a heart murmur and a notch in her left iris.",
+   "steps": [
+    {
+     "q": "What is the most likely cause of her cyanosis?",
+     "o": [
+      "Cyanotic heart disease alone",
+      "Bilateral choanal atresia",
+      "Laryngomalacia",
+      "Unilateral choanal atresia",
+      "Pyriform aperture stenosis"
+     ],
+     "a": 1,
+     "ex": "Newborns breathe preferentially through the nose, so bilateral choanal atresia gives respiratory distress at birth: cyclical cyanosis, blue at rest or feeding and pink when crying (the baby mouth-breathes while crying), with difficulty feeding. Unilateral atresia causes one-sided obstruction and discharge, often found later.",
+     "no": [
+      "Cyanosis relieved by crying points to the nose.",
+      null,
+      "That causes stridor, not cyclical cyanosis.",
+      "One-sided atresia does not cause distress at birth.",
+      "Much rarer; her coloboma and murmur point to CHARGE, which includes choanal atresia."
+     ],
+     "f": [
+      "ca3",
+      "sm1"
+     ],
+     "sec": "Choanal atresia"
+    },
+    {
+     "q": "What is done first?",
+     "o": [
+      "Urgent tracheostomy",
+      "Oral airway or McGovern nipple",
+      "Immediate transpalatal repair",
+      "Nasal decongestant drops",
+      "Nasal CPAP"
+     ],
+     "a": 1,
+     "ex": "An oral airway, or a feeding nipple with the end cut off taped in the mouth (McGovern's technique), keeps the mouth open and avoids tracheostomy; feed by orogastric tube and intubate if needed. Then try to pass a catheter through each side, arrange CT after suction and decongestion, and look for CHARGE anomalies.",
+     "no": [
+      "An oral airway usually avoids tracheostomy.",
+      null,
+      "Secure the airway first.",
+      "These do not open a bony plate.",
+      "Nasal prongs cannot pass a blocked choana; secure an oral airway."
+     ],
+     "f": [
+      "ca5"
+     ],
+     "sec": "Choanal atresia"
+    },
+    {
+     "info": "A 6 French catheter stops about 3 cm into each nostril. CT of a similar neonate is shown.",
+     "img": {
+      "k": "dk700_1",
+      "mod": "CT",
+      "cap": "Axial bone CT in a neonate with severe respiratory distress demonstrates bilateral choanal atresia, with thick bony atresia on the left and near-complete bony bridge on the right.",
+      "src": "Koch et al., Diagnostic Imaging: Head and Neck, 3rd ed. · p. 673"
+     },
+     "q": "Which test is definitive and plans repair?",
+     "o": [
+      "Plain skull X-ray",
+      "Axial CT after suction and decongestion",
+      "MRI of the brain",
+      "Ultrasound of the nose",
+      "Methylene blue alone"
+     ],
+     "a": 1,
+     "ex": "Bedside signs are mucoid discharge without air bubbles, failure to pass a soft 6 to 8 French catheter more than about 3 cm, methylene blue not reaching the pharynx, and no misting under the nostril; flexible endoscopy shows the plate. Axial CT after suction and decongestion is definitive, showing the atretic plate, narrowing of the posterior cavity and a thickened vomer, and separating bony from membranous atresia. It arises from a persistent bucconasal membrane; older texts call 90% bony, but modern series show most are mixed.",
+     "no": [
+      "CT is the definitive test.",
+      null,
+      "CT shows the bony plate.",
+      "This is not used.",
+      "It is a bedside sign, not confirmation."
+     ],
+     "f": [
+      "ca4",
+      "ca1"
+     ],
+     "sec": "Choanal atresia"
+    },
+    {
+     "q": "What else must be looked for, and how?",
+     "o": [
+      "Nothing; atresia is isolated",
+      "CHARGE: echo, eyes, hearing, CHD7",
+      "Cystic fibrosis: sweat test",
+      "Down syndrome: karyotype only",
+      "Pierre Robin: jaw X-ray"
+     ],
+     "a": 1,
+     "ex": "Associated anomalies are common with bilateral atresia: CHARGE syndrome (coloboma, heart defects, choanal atresia, retarded growth and development, genital and ear anomalies), in which about half have bilateral atresia; Treacher Collins; and rarely Crouzon and Apert. Every bilateral case needs an echocardiogram, eye examination, hearing tests and genetics (CHD7). Forgetting CHARGE anomalies is a named pitfall.",
+     "no": [
+      "Bilateral atresia often has associated anomalies.",
+      null,
+      "This is not the association.",
+      "Her features suggest CHARGE.",
+      "Her features suggest CHARGE."
+     ],
+     "f": [
+      "ca2",
+      "pt1"
+     ],
+     "sec": "Choanal atresia"
+    },
+    {
+     "q": "Which statement about repair is correct?",
+     "o": [
+      "Transpalatal repair is standard now",
+      "Stents do not improve success",
+      "Mitomycin C prevents restenosis",
+      "Restenosis is rare",
+      "Stents are needed for unilateral repair"
+     ],
+     "a": 1,
+     "ex": "Endoscopic transnasal repair with a drill removes the atretic plate and the posterior vomer, with or without mucosal flaps; transpalatal repair gives better exposure but risks palatal growth. Restenosis is common, so regular review, dilatation and revision may be needed, with suction, saline and topical steroids. A meta-analysis found 65% success with stents and 64% without, with stent complications (alar injury, vestibular stenosis, blockage), so routine stenting is declining; mitomycin C has not been shown to prevent restenosis.",
+     "no": [
+      "Endoscopic transnasal repair is standard.",
+      null,
+      "It has not been shown to.",
+      "Restenosis is common.",
+      "Unilateral stenting is not worthwhile."
+     ],
+     "f": [
+      "ca5",
+      "ca6"
+     ],
+     "sec": "Choanal atresia"
+    }
+   ],
+   "take": "A newborn who is blue when quiet and pink when crying has bilateral choanal atresia until proven otherwise: oral airway or McGovern nipple, CT, and a CHARGE work-up. Repair endoscopically; stents do not improve success."
+  },
+  {
+   "id": "cg2",
+   "title": "Thick discharge from one side since infancy",
+   "kind": "Paediatric",
+   "level": "Medium",
+   "stem": "A 9-year-old has had thick discharge and complete blockage of the right side of his nose for as long as his parents can remember. Antibiotics have never helped. A catheter will not pass beyond 3 cm on the right.",
+   "steps": [
+    {
+     "q": "What is the likely diagnosis, and when is CT done?",
+     "o": [
+      "Foreign body; remove in clinic",
+      "Unilateral atresia; CT for planning",
+      "Adenoids; adenoidectomy",
+      "Bilateral atresia; urgent airway",
+      "Antrochoanal polyp; steroid spray"
+     ],
+     "a": 1,
+     "ex": "Unilateral atresia is commoner than bilateral, usually isolated, and causes one-sided obstruction with persistent thick discharge, often discovered in later childhood. CT is best kept for planning once surgery is decided, to avoid repeated radiation and sedation, and repair is elective. Missing unilateral atresia in a child with one-sided discharge is a named pitfall.",
+     "no": [
+      "Lifelong blockage with a blocked catheter suggests atresia.",
+      null,
+      "Adenoids block both sides.",
+      "He breathes through the left side.",
+      "The catheter stops at the choana from birth."
+     ],
+     "f": [
+      "ca1",
+      "ca3",
+      "ca4",
+      "ca5",
+      "pt1"
+     ],
+     "sec": "Choanal atresia"
+    }
+   ],
+   "take": "One-sided lifelong discharge and blockage in a child can be unilateral choanal atresia: CT when surgery is planned, and elective repair."
+  },
+  {
+   "id": "cg3",
+   "title": "A newborn blocked at the front",
+   "kind": "On call",
+   "level": "Hard",
+   "stem": "A newborn has noisy breathing and desaturates when feeding. A fine catheter cannot be passed even 1 cm into either nostril. CT shows narrowing of the bony nasal entrance.",
+   "steps": [
+    {
+     "info": "CT also shows this.",
+     "img": {
+      "k": "bk7_15b",
+      "mod": "CT",
+      "cap": "CT, axial. Note the single central megaincisor in the upper jaw (2).",
+      "src": "Dunnebier, Imaging for Otolaryngologists · Fig. 7.15 b"
+     },
+     "q": "What is it, and what else must be assessed?",
+     "o": [
+      "Choanal atresia; CHARGE screen",
+      "Pyriform aperture stenosis; brain and pituitary",
+      "Nasal dermoid; MRI",
+      "Pyriform aperture stenosis; nothing more",
+      "Turbinate hypertrophy; steroids"
+     ],
+     "a": 1,
+     "ex": "Pyriform aperture stenosis is narrowing of the bony nasal entrance from overgrowth of the nasal processes of the maxilla; it presents like bilateral choanal atresia (a catheter cannot be passed) but at the front, and endoscopy and CT tell them apart. Mid-nasal stenosis can coexist. A single central maxillary incisor suggests holoprosencephaly, so pituitary and brain assessment is needed. It is diagnosed on axial CT when the aperture is under about 11 mm in a term neonate. Mild cases are managed medically; sublabial drilling is reserved for persistent respiratory distress or problems with sleep, growth or feeding.",
+     "no": [
+      "The block is at the front of the nose.",
+      null,
+      "The bony entrance is narrowed.",
+      "A single central incisor needs brain and pituitary assessment.",
+      "The bony aperture is narrowed."
+     ],
+     "f": [
+      "pa1"
+     ],
+     "sec": "Pyriform aperture stenosis"
+    }
+   ],
+   "take": "A newborn blocked at the very front of the nose has pyriform aperture stenosis; a single central incisor means brain and pituitary assessment."
+  },
+  {
+   "id": "cg4",
+   "title": "A lump on a child's nose",
+   "kind": "Paediatric",
+   "level": "Hard",
+   "stem": "A 3-year-old has a firm, non-tender lump on the bridge of her nose with a tiny midline pit from which a hair protrudes. It has become infected twice. It does not change when she cries.",
+   "steps": [
+    {
+     "q": "What is it, and what must not be done?",
+     "o": [
+      "Encephalocele; aspirate it",
+      "Dermoid; no biopsy before imaging",
+      "Sebaceous cyst; excise in clinic",
+      "Glioma; biopsy it",
+      "Haemangioma; propranolol"
+     ],
+     "a": 1,
+     "ex": "A dermoid is the commonest midline nasal mass: firm, non-tender, non-pulsatile and non-compressible, anywhere from glabella to columella, often with a midline pit that may sprout a hair, and prone to repeated infection. A midline nasal mass in a child may connect with the brain, so biopsy, aspiration or simple removal risks CSF leak and meningitis; image first. A dural projection through the foramen caecum or fonticulus frontalis normally regresses; if it does not, a dermoid, glioma or encephalocele results (about 1 in 20,000 to 40,000 births).",
+     "no": [
+      "It does not swell with crying, and nothing is aspirated.",
+      null,
+      "A midline pit with hair is a dermoid, which may reach the dura.",
+      "Midline masses are not biopsied.",
+      "It is firm with a pit and hair."
+     ],
+     "f": [
+      "de1",
+      "dd1",
+      "em1"
+     ],
+     "sec": "Nasal dermoid"
+    },
+    {
+     "info": "The types of dermoid are shown.",
+     "img": {
+      "k": "fig:d25-3",
+      "mod": "Diagram",
+      "cap": "Types of nasal dermoid: (A) simple, (B) with an external pit, lying deep to the nasal bones, (C) with a connection to the dura, (D) intradural.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 25.3"
+     },
+     "q": "Which imaging, and what suggests intracranial extension?",
+     "o": [
+      "Plain X-ray; nasal bone fracture",
+      "MRI with CT; tract to a wide foramen caecum",
+      "Ultrasound; a cystic lesion",
+      "CT alone; any soft tissue",
+      "No imaging; excise"
+     ],
+     "a": 1,
+     "ex": "MRI, with fine-cut CT for the bone, is obtained before any biopsy or excision; a tract to the foramen caecum, a bifid crista galli or an enlarged foramen caecum suggests intracranial extension. Dermoids may be simple, have a sinus running under the nasal bones to the upper septum, or a tract to the dura, or extend intradurally.",
+     "no": [
+      "Plain films do not show the tract.",
+      null,
+      "Ultrasound does not show the skull base.",
+      "MRI is needed for the tract and dura.",
+      "Imaging comes first."
+     ],
+     "f": [
+      "de2",
+      "de1"
+     ],
+     "sec": "Nasal dermoid"
+    },
+    {
+     "info": "MRI shows a tract running to the dura.",
+     "q": "How is it treated?",
+     "o": [
+      "Excise the skin pit only",
+      "Cyst and tract out, with neurosurgery",
+      "Long-term antibiotics alone",
+      "Incise and drain each infection",
+      "Endoscopic excision of the nasal part only"
+     ],
+     "a": 1,
+     "ex": "Complete excision of the cyst, the tract and any involved bone, cartilage and septum, often by an open rhinoplasty approach, with combined neurosurgical repair when the tract reaches the dura. Histology of the excised mass is definitive.",
+     "no": [
+      "The cyst, tract and involved tissue must go.",
+      null,
+      "It recurs without excision.",
+      "Excision is needed.",
+      "The intracranial tract must be removed with neurosurgical repair."
+     ],
+     "f": [
+      "de1",
+      "de2"
+     ],
+     "sec": "Nasal dermoid"
+    },
+    {
+     "info": "Another child has a firm, reddish swelling on the side of the nose with fine telangiectasias, present unchanged since birth, with no pit and no change with crying.",
+     "img": {
+      "k": "fig:d25-4a",
+      "mod": "Clinical photo",
+      "cap": "Extranasal glioma on the right side of a child's nose.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 25.4"
+     },
+     "q": "What is it, and how is it managed?",
+     "o": [
+      "Dermoid; open rhinoplasty",
+      "Glioma; image, then excise",
+      "Encephalocele; aspirate",
+      "Haemangioma; propranolol",
+      "Polyp; simple polypectomy"
+     ],
+     "a": 1,
+     "ex": "A glioma is ectopic glial tissue, not a true tumour: about 60% extranasal (a firm, reddish swelling on the bridge or side of the nose with telangiectasias), 30% intranasal (a pale, firm polypoid mass mistaken for a polyp) and 10% both. About 15 to 20% have a fibrous stalk to the dura. It is non-pulsatile and non-compressible (Furstenberg negative). Treatment is complete excision by an external approach, with craniotomy if there is an intracranial connection.",
+     "no": [
+      "There is no pit, and it is reddish with telangiectasia.",
+      null,
+      "It is firm and does not swell with crying.",
+      "A haemangioma is a soft strawberry lesion that grows then regresses; this is firm and unchanged.",
+      "Taking a child's nasal mass for a polyp is a pitfall."
+     ],
+     "f": [
+      "gl1",
+      "dd1",
+      "pt1"
+     ],
+     "sec": "Nasal glioma"
+    },
+    {
+     "info": "A 2-year-old has a soft, bluish intranasal mass that enlarges when he cries. CT of a similar patient is shown.",
+     "img": {
+      "k": "bk5_27a",
+      "mod": "CT",
+      "cap": "CT, coronal. The left nasal cavity is filled with a soft-tissue mass (1) that seems to be connected to brain through a defect in the roof of the ethmoid (2).",
+      "src": "Dunnebier, Imaging for Otolaryngologists · Fig. 5.27 a"
+     },
+     "q": "What is it?",
+     "o": [
+      "Nasal polyp",
+      "Basal encephalocele",
+      "Glioma",
+      "Dermoid",
+      "Antrochoanal polyp"
+     ],
+     "a": 1,
+     "ex": "An encephalocele is a herniation of meninges, or meninges with brain, through a skull base defect, communicating with the subarachnoid space: soft, bluish, pulsatile, compressible, enlarging on crying or jugular compression (Furstenberg sign) and sometimes transilluminating. Sincipital forms present outside the nose (nasofrontal, nasoethmoidal, naso-orbital); basal forms present inside the nose or nasopharynx (transethmoidal, sphenoethmoidal, transsphenoidal, sphenomaxillary) and are often mistaken for polyps. Treatment divides the stalk, excises the extracranial part and repairs the dural and bony defect.",
+     "no": [
+      "A polypoid mass in a young child connected to the brain is an encephalocele.",
+      null,
+      "A glioma is not pulsatile or compressible.",
+      "A dermoid is firm with no CSF connection.",
+      "The CT shows a skull base defect."
+     ],
+     "f": [
+      "en1",
+      "dd1"
+     ],
+     "sec": "Encephalocele"
+    }
+   ],
+   "take": "Never biopsy a midline nasal mass in a child: image with MRI and CT first. A pit with hair is a dermoid; a firm reddish lump is a glioma; a soft, pulsatile mass that swells with crying is an encephalocele."
+  },
+  {
+   "id": "cg5",
+   "title": "Other newborn nasal swellings",
+   "kind": "Paediatric",
+   "level": "Medium",
+   "stem": "A 2-week-old baby has noisy breathing. Endoscopy shows a smooth, bluish swelling under each inferior turbinate.",
+   "steps": [
+    {
+     "q": "What is it, and how is it treated?",
+     "o": [
+      "Encephalocele; craniotomy",
+      "Nasolacrimal duct cysts; marsupialise",
+      "Choanal atresia; drilling",
+      "Haemangiomas; propranolol",
+      "Polyps; steroids"
+     ],
+     "a": 1,
+     "ex": "A nasolacrimal duct cyst is a cystic dilatation of the lower nasolacrimal duct when Hasner's valve fails to open: a bluish swelling under the inferior turbinate. Bilateral cysts can obstruct a newborn's breathing. Small asymptomatic cysts may resolve; otherwise treatment is endoscopic marsupialisation, often combined with lacrimal probing.",
+     "no": [
+      "It lies under the inferior turbinate.",
+      null,
+      "The swellings are under the turbinates.",
+      "These are cysts of the lacrimal duct.",
+      "These are cysts."
+     ],
+     "f": [
+      "nl1"
+     ],
+     "sec": "Nasolacrimal duct cyst"
+    },
+    {
+     "info": "Another 3-month-old has a soft, red, strawberry swelling of the nasal tip that has grown since birth.",
+     "q": "How is it managed?",
+     "o": [
+      "Immediate excision",
+      "Early referral; start propranolol",
+      "Radiotherapy",
+      "Observe until it regresses",
+      "Steroid injection always"
+     ],
+     "a": 1,
+     "ex": "A nasal tip haemangioma is a strawberry swelling that grows in the first year and regresses over several years, but the nasal tip is a high-risk site for permanent disfigurement, so refer early and start propranolol during the growth phase, ideally before about 5 months (AAP 2019). Rare anomalies include arhinia, proboscis lateralis, bifid nose and atresia of the nares. Conservative septoplasty for significant obstruction in children appears safe, and adenoids are most obstructive relative to the nasopharynx at 2 to 6 years.",
+     "no": [
+      "Propranolol, not excision, is first line.",
+      null,
+      "This is not used.",
+      "Nasal tip lesions risk permanent disfigurement; treat while still growing.",
+      "Propranolol is used for problem lesions."
+     ],
+     "f": [
+      "ot1"
+     ],
+     "sec": "Other anomalies"
+    }
+   ],
+   "take": "Bluish swellings under the inferior turbinates in a newborn are nasolacrimal duct cysts: marsupialise them. Nasal tip haemangiomas regress; use propranolol for problem lesions."
+  }
+ ]
+}
