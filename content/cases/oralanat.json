@@ -1,0 +1,319 @@
+{
+ "topic": "oralanat",
+ "facts": {
+  "bd1": "Oral cavity runs from the vermilion border to the oropharyngeal isthmus (junction of hard and soft palate, circumvallate papillae, anterior pillars and retromolar trigones); soft palate, tonsils, base of tongue and valleculae are oropharynx, staged and treated differently",
+  "bd2": "Subsites: lips, buccal mucosa (to pterygomandibular raphe), alveolar ridges, retromolar trigone (over the front of the ramus, base behind last molar, apex at maxillary tuberosity), hard palate, oral tongue (anterior two-thirds), floor of mouth (with frenulum and sublingual papillae); see the anterior floor with tongue to palate, lateral floor with a depressor, always palpate bimanually; functions: intake, chewing, oral phase, speech, protection",
+  "lp1": "Vermilion: thinly keratinised epithelium without hair or sebaceous glands; muscles all facial nerve: orbicularis oris sphincter, modiolus where orbicularis, buccinator, levator and depressor anguli oris, zygomaticus major and risorius meet, plus elevators and depressors; sensation upper lip infraorbital (V2), lower lip mental (V3); superior and inferior labial arteries; lower lip lymph to submandibular and midline submental, may cross midline; upper lip to submandibular, preauricular, infraparotid",
+  "th1": "Tooth: enamel (ameloblasts), dentine (odontoblasts, sensitive), pulp, cementum with periodontal ligament; 20 deciduous (no premolars) and 32 permanent (two incisors, one canine, two premolars, three molars per quadrant); attached gingiva and looser alveolar mucosa",
+  "th2": "Muscles of mastication all V3: masseter (zygomatic arch to angle; elevates), temporalis (to coronoid; elevates and retracts), lateral pterygoid (to condyle; opens, protrudes, side to side), medial pterygoid (to medial angle; elevates, side to side); infiltration causes trismus",
+  "tg1": "Sulcus terminalis and circumvallate V separate oral tongue from base; foramen caecum at the apex is where the thyroid descends (lingual thyroid, thyroglossal cyst); lingual tonsil and valleculae are oropharynx; papillae filiform (no taste), fungiform (tip), foliate (lateral), circumvallate (eight to twelve, taste buds in walls)",
+  "tg2": "Intrinsic muscles change shape; extrinsic: genioglossus (protrudes, bulk), hyoglossus, styloglossus (XII) and palatoglossus (vagus via pharyngeal plexus); LMN XII lesion: tongue deviates to the paralysed side with wasting and fasciculation",
+  "tg3": "Oral tongue: general sensation lingual nerve (V3), taste chorda tympani (VII) to geniculate ganglion and nucleus solitarius; base: IX for both; epiglottis and valleculae a little taste by internal laryngeal (X); five tastes sweet, sour, salty, bitter, umami; referred otalgia via V3 auriculotemporal and IX Jacobson's nerve",
+  "tg4": "Lingual artery (second anterior branch of external carotid, after superior thyroid); lingual vein and vena comitans of XII; lymph tip to submental and jugulo-omohyoid, lateral border to ipsilateral submandibular and deep cervical (sometimes skipping to level IV), central and base to both sides",
+  "pf1": "Hard palate: palatine processes of maxillae and horizontal plates of palatine bones, mucoperiosteum; incisive foramen (nasopalatine), greater palatine foramen medial to second or third molar (pedicle of palatal flaps), lesser palatine foramina; sensation nasopalatine and greater palatine (V2); lymph upper deep cervical and lateral retropharyngeal, front to submandibular",
+  "pf2": "Floor: mylohyoid is the diaphragm; above it sublingual glands, submandibular duct, lingual nerve looping beneath the duct, hypoglossal nerve; anterior floor drains to submandibular nodes crossing midline freely, posterior to upper deep cervical",
+  "pf3": "Saliva one to one and a half litres a day; at rest about two-thirds submandibular, stimulated more than half parotid; Stensen duct opposite upper second molar, Wharton beside the frenulum, sublingual many small ducts; minor glands line lips, cheeks, palate, tongue and give palatal salivary tumours",
+  "ly1": "Drainage: buccal mucosa and alveolar ridges to submental and submandibular; TNM uses depth of invasion (5 and 10 mm) so tissue thickness matters; elective neck dissection improved survival over watchful waiting in early oral cancer (D'Cruz 2015); lingual nerve near the lingual cortex of the third molar, injured in a small percentage of third molar removals and at risk in submandibular gland excision",
+  "pt1": "Pitfalls: calling base of tongue or tonsil oral cavity, forgetting lateral tongue can skip to level IV, inspecting the floor of mouth without palpating it"
+ },
+ "cases": [
+  {
+   "id": "oa1",
+   "title": "Ulcer on the side of the tongue",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 58-year-old smoker has a painful ulcer on the left lateral border of the oral tongue for six weeks and aches in the left ear. Otoscopy is normal.",
+   "steps": [
+    {
+     "q": "Why does his ear hurt?",
+     "o": [
+      "Otitis externa",
+      "Referred via V3 (lingual and auriculotemporal)",
+      "Facial nerve irritation",
+      "Eustachian tube blockage",
+      "Temporomandibular arthritis"
+     ],
+     "a": 1,
+     "ex": "The lingual nerve and auriculotemporal nerve are both branches of V3, and the glossopharyngeal nerve also supplies the middle ear through Jacobson's nerve, so a cancer of the tongue or tonsil often presents as earache with a normal ear. The oral tongue has general sensation from the lingual nerve and taste from the chorda tympani (VII) to the geniculate ganglion and nucleus solitarius; the base of tongue has both from IX; the epiglottis and valleculae have a little taste via the internal laryngeal nerve.",
+     "no": [
+      "The ear is normal; the pain is referred.",
+      null,
+      "VII carries taste, not this pain.",
+      "The tube and drum are normal.",
+      "No jaw symptoms are given; a six-week ulcer in a smoker is the source until proven otherwise."
+     ],
+     "f": [
+      "tg3"
+     ],
+     "sec": "The tongue"
+    },
+    {
+     "info": "The subsites are shown.",
+     "img": {
+      "k": "fig:d42-1",
+      "mod": "Diagram",
+      "cap": "The subsites of the oral cavity: lip, buccal mucosa, gingiva, retromolar trigone, hard palate, oral tongue and floor of mouth.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 42.1"
+     },
+     "q": "Is this lesion in the oral cavity or oropharynx, and why does it matter?",
+     "o": [
+      "Oropharynx; staged with the tonsil",
+      "Oral cavity; staged and treated differently",
+      "Oropharynx; it is behind the papillae",
+      "Oral cavity; staged with tongue base",
+      "Oropharynx; it lies at the isthmus"
+     ],
+     "a": 1,
+     "ex": "The oral cavity runs from the vermilion border to the oropharyngeal isthmus: the junction of the hard and soft palate above, the circumvallate papillae below, and the anterior pillars and retromolar trigones at the sides. The soft palate, tonsils, base of tongue and valleculae are oropharynx, staged and treated differently. Subsites are lips, buccal mucosa, alveolar ridges, retromolar trigone, hard palate, oral tongue and floor of mouth. Calling the tongue base or tonsil oral cavity is a named pitfall.",
+     "no": [
+      "The lateral border of the anterior two-thirds is oral tongue.",
+      null,
+      "It is in front of the circumvallate papillae.",
+      "The tongue base is oropharynx and is staged separately.",
+      "The lateral border of the anterior two-thirds is in front of the isthmus."
+     ],
+     "f": [
+      "bd1",
+      "bd2",
+      "pt1"
+     ],
+     "sec": "Boundaries"
+    },
+    {
+     "q": "Where does lymph from the lateral tongue drain, and what trap exists?",
+     "o": [
+      "Submental nodes only (level IA)",
+      "Same-side level I and II, may skip to IV",
+      "Both sides of the neck always",
+      "Retropharyngeal nodes first",
+      "Preauricular and parotid nodes"
+     ],
+     "a": 1,
+     "ex": "Lymph from the tip goes to the submental and jugulo-omohyoid nodes; the lateral border to the ipsilateral submandibular and deep cervical nodes, sometimes skipping straight to level IV; the central tongue and base to both sides. Forgetting skip metastases to level IV is a named pitfall. Because TNM uses depth of invasion (5 and 10 mm), tissue thickness matters, and in early oral cancer elective neck dissection improved survival over watchful waiting. The tongue is supplied by the lingual artery, the second anterior branch of the external carotid (after the superior thyroid).",
+     "no": [
+      "Submental is part of the tip's drainage; the lateral border goes to same-side level I and II.",
+      null,
+      "That is the central tongue and base.",
+      "That is the palate.",
+      "That is the upper lip."
+     ],
+     "f": [
+      "tg4",
+      "ly1",
+      "pt1"
+     ],
+     "sec": "Lymphatic drainage"
+    },
+    {
+     "q": "After a later neck dissection his tongue deviates to the left on protrusion. Why?",
+     "o": [
+      "Right hypoglossal palsy",
+      "Left hypoglossal palsy",
+      "Left lingual nerve injury",
+      "Chorda tympani injury",
+      "Glossopharyngeal injury"
+     ],
+     "a": 1,
+     "ex": "With a lower motor neurone lesion the protruded tongue deviates towards the paralysed side, pushed across by the healthy genioglossus, and the paralysed half wastes and fasciculates. Genioglossus (protrusion, the bulk), hyoglossus and styloglossus are supplied by the hypoglossal nerve; palatoglossus by the vagus through the pharyngeal plexus. Intrinsic muscles change the tongue's shape.",
+     "no": [
+      "It deviates towards the paralysed side.",
+      null,
+      "That causes numbness, not deviation.",
+      "That affects taste.",
+      "That affects posterior sensation."
+     ],
+     "f": [
+      "tg2"
+     ],
+     "sec": "The tongue"
+    }
+   ],
+   "take": "Earache with a normal ear and a tongue ulcer is referred pain via V3 and IX. The lateral tongue is oral cavity and can skip to level IV, and the protruded tongue deviates towards a hypoglossal palsy."
+  },
+  {
+   "id": "oa2",
+   "title": "Lip, floor and palate",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "Several patients with oral cavity lesions are examined.",
+   "steps": [
+    {
+     "q": "A lesion of the midline lower lip. Where are its first nodes?",
+     "o": [
+      "Preauricular nodes",
+      "Submental; may cross midline",
+      "Retropharyngeal nodes",
+      "Same-side level IV only",
+      "Parotid nodes"
+     ],
+     "a": 1,
+     "ex": "The lower lip drains to the submandibular nodes, its midline also to the submental nodes, and it may cross the midline; the upper lip drains to submandibular, preauricular and infraparotid nodes. Sensation is infraorbital (V2) for the upper lip and mental (V3) for the lower; the labial arteries come from the facial artery. The vermilion is thinly keratinised epithelium without hair or sebaceous glands. All lip muscles are supplied by the facial nerve: orbicularis oris forms the sphincter, and several muscles (orbicularis, buccinator, levator and depressor anguli oris, zygomaticus major, risorius) meet at the modiolus.",
+     "no": [
+      "That is upper lip drainage.",
+      null,
+      "That is the palate.",
+      "Not for the lip.",
+      "That is upper lip."
+     ],
+     "f": [
+      "lp1"
+     ],
+     "sec": "The lips"
+    },
+    {
+     "q": "How is a small floor-of-mouth cancer best found?",
+     "o": [
+      "Inspection with a light only",
+      "Tongue up, bimanual palpation",
+      "Mirror examination of the floor",
+      "CT of the floor only",
+      "Intraoral ultrasound only"
+     ],
+     "a": 1,
+     "ex": "The anterior floor is seen best with the tongue tip lifted to the palate, the lateral floor with a depressor pushing the tongue away, and the floor is always palpated bimanually; inspecting without palpating is a named pitfall. The mylohyoid forms the diaphragm of the floor; above it lie the sublingual glands, submandibular duct, lingual nerve looping beneath the duct, and the hypoglossal nerve. The anterior floor drains to the submandibular nodes and crosses the midline freely; the posterior floor to the upper deep cervical nodes.",
+     "no": [
+      "Small cancers here are felt before they are seen.",
+      null,
+      "Direct view and palpation are used.",
+      "Clinical examination comes first.",
+      "Palpation detects small lesions."
+     ],
+     "f": [
+      "bd2",
+      "pf2",
+      "pt1"
+     ],
+     "sec": "Palate and floor"
+    },
+    {
+     "q": "A palatal swelling arises from minor salivary glands. Which statement is right?",
+     "o": [
+      "The palate lacks salivary glands",
+      "Greater palatine vessels; deep cervical and retropharyngeal lymph",
+      "The incisive foramen carries the greater palatine nerve",
+      "Hard palate sensation is from V3",
+      "The incisive foramen is the flap pedicle"
+     ],
+     "a": 1,
+     "ex": "The hard palate is formed by the palatine processes of the maxillae and horizontal plates of the palatine bones, with mucoperiosteum. The incisive foramen carries the nasopalatine nerve and vessels; the greater palatine foramen, medial to the second or third molar, carries the greater palatine nerve and vessels, the pedicle of palatal flaps; the lesser palatine foramina go to the soft palate. Sensation is V2; lymph drains to the upper deep cervical and lateral retropharyngeal nodes, the front also to submandibular. Saliva is one to one and a half litres a day, about two-thirds from the submandibular glands at rest and more than half from the parotids when stimulated; Stensen's duct opens opposite the upper second molar and Wharton's beside the frenulum; minor glands line the lips, cheeks, palate and tongue.",
+     "no": [
+      "Minor glands line the palate and give its salivary tumours.",
+      null,
+      "It carries the nasopalatine nerve.",
+      "Sensation is V2 (greater palatine and nasopalatine).",
+      "It carries the nasopalatine nerve; the greater palatine is the pedicle."
+     ],
+     "f": [
+      "pf1",
+      "pf3"
+     ],
+     "sec": "Palate and floor"
+    },
+    {
+     "q": "After a lower third molar removal a patient has a numb tongue. Which nerve, and why?",
+     "o": [
+      "Inferior alveolar; it supplies the tongue",
+      "Lingual nerve; close to the lingual cortex",
+      "Hypoglossal; it gives sensation",
+      "Chorda tympani alone; touch",
+      "Glossopharyngeal; it supplies the tip"
+     ],
+     "a": 1,
+     "ex": "The lingual nerve carries touch, pain and temperature from the anterior two-thirds, and chorda tympani fibres travelling with it mean taste may also be lost. It lies close to the lingual cortex of the third molar and is injured in a small percentage of lower third molar removals; it is also at risk in submandibular gland excision.",
+     "no": [
+      "It supplies the lower teeth and lip.",
+      null,
+      "XII is motor.",
+      "It carries taste.",
+      "IX supplies the base."
+     ],
+     "f": [
+      "ly1"
+     ],
+     "sec": "Lymphatic drainage"
+    }
+   ],
+   "take": "The midline lower lip drains to submental nodes and crosses the midline, and the floor of mouth must always be palpated. Palatal salivary tumours arise from minor glands, and the lingual nerve hugs the third molar."
+  },
+  {
+   "id": "oa3",
+   "title": "Teeth, jaws and the tongue's surface",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A dental and ENT anatomy teaching clinic uses patients to illustrate points.",
+   "steps": [
+    {
+     "q": "A child aged four has 20 teeth. Which teeth are absent in the deciduous set?",
+     "o": [
+      "Canines",
+      "Premolars",
+      "Molars",
+      "Incisors",
+      "Lateral incisors"
+     ],
+     "a": 1,
+     "ex": "There are twenty deciduous teeth (no premolars) and thirty-two permanent teeth: in each quadrant two incisors, one canine, two premolars and three molars, the third being the wisdom tooth. Enamel is laid down by ameloblasts; dentine, formed throughout life by odontoblasts, is sensitive; the pulp holds vessels and nerves; cementum anchors the root through the periodontal ligament. The attached gingiva is bound to bone, the looser alveolar mucosa beyond it.",
+     "no": [
+      "Deciduous teeth include canines.",
+      null,
+      "Deciduous molars exist.",
+      "Deciduous incisors exist.",
+      "Each deciduous quadrant has central and lateral incisors."
+     ],
+     "f": [
+      "th1"
+     ],
+     "sec": "Teeth, gums and jaws"
+    },
+    {
+     "q": "Which muscle of mastication opens the jaw?",
+     "o": [
+      "Masseter",
+      "Lateral pterygoid",
+      "Temporalis",
+      "Medial pterygoid",
+      "Buccinator"
+     ],
+     "a": 1,
+     "ex": "All muscles of mastication are supplied by V3. Masseter elevates the mandible; temporalis elevates and retracts; the lateral pterygoid opens the mouth, protrudes and moves the jaw side to side; the medial pterygoid elevates and moves it side to side. Infiltration of these muscles by infection or cancer produces trismus, mainly through involvement of the elevators, especially the medial pterygoid; the suprahyoid muscles (digastric, geniohyoid, mylohyoid) assist opening.",
+     "no": [
+      "It elevates.",
+      null,
+      "It elevates and retracts.",
+      "It elevates.",
+      "It is a facial muscle."
+     ],
+     "f": [
+      "th2"
+     ],
+     "sec": "Teeth, gums and jaws"
+    },
+    {
+     "q": "A midline lump at the back of the tongue in a child is a lingual thyroid. Where does it arise?",
+     "o": [
+      "Vallecula",
+      "Foramen caecum",
+      "Fungiform papillae",
+      "Lingual frenulum",
+      "Foliate papillae"
+     ],
+     "a": 1,
+     "ex": "The sulcus terminalis and the V of circumvallate papillae divide the oral tongue from the base; at the apex lies the foramen caecum, from which the thyroid descends, so a lingual thyroid or thyroglossal cyst begins here. Filiform papillae are most numerous and have no taste buds; fungiform lie mostly at the tip; foliate on the lateral border; circumvallate number eight to twelve with taste buds in their walls. The five tastes are sweet, sour, salty, bitter and umami.",
+     "no": [
+      "The vallecula is behind the tongue base, not the site of thyroid descent.",
+      null,
+      "These are at the tip.",
+      "That is under the tongue.",
+      "These are on the lateral border."
+     ],
+     "f": [
+      "tg1",
+      "tg3"
+     ],
+     "sec": "The tongue"
+    }
+   ],
+   "take": "Deciduous teeth have no premolars, the lateral pterygoid is the only muscle of mastication that opens the mouth, and a lingual thyroid sits at the foramen caecum."
+  }
+ ]
+}
