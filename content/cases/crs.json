@@ -1,0 +1,508 @@
+{
+ "topic": "crs",
+ "facts": {
+  "sm1": "Chronic rhinosinusitis: inflammation for 12 weeks or more with at least two cardinal symptoms, one of them blockage or discharge, plus endoscopic or CT evidence; with or without polyps; classified by mechanism (EPOS 2020)",
+  "et1": "Anatomical variants narrowing the ostiomeatal complex: septal deviation, concha bullosa, paradoxical middle turbinate, Haller cells, agger nasi cells, uncinate variants",
+  "et2": "Mucociliary failure: infection, smoking, pollution; primary ciliary dyskinesia (Kartagener with situs inversus and bronchiectasis), cystic fibrosis (thick mucus), Young syndrome (sinopulmonary disease with azoospermia)",
+  "et3": "Host and environment: allergy, asthma (about half), aspirin sensitivity, immune deficiency, smoking, dusts, dental infection, osteitis; biofilms resist antibiotics; organisms polymicrobial (S. aureus including MRSA, Pseudomonas, Klebsiella, E. coli, anaerobes)",
+  "pa1": "Vicious cycle: ostial obstruction causes stasis, low oxygen and infection, which damage cilia and swell mucosa, blocking the ostium further",
+  "cf1": "Cardinal symptoms: blockage, anterior or posterior discharge, facial pain or pressure, reduced smell; signs: middle meatal oedema, polyps or mucopus on endoscopy, or CT mucosal change",
+  "dx1": "Endoscopy before and after decongestion (Lund-Kennedy); non-contrast CT in three planes is the gold standard (Lund-Mackay), used when endoscopy is unclear and before surgery, after failed medical treatment; incidental retention cysts in 10 to 15% and thickening in a quarter, normal scores up to about 4, above 5 suggests disease; MRI is too sensitive",
+  "dx2": "Other tests: allergy, sweat test or genetics in children, ciliary studies, immunoglobulins, eosinophils, ANCA, middle meatal culture; SNOT-22 measures burden; contrast MRI for unilateral disease, erosion or complications; biopsy unilateral masses",
+  "df1": "Differential: mucus blob, hypertrophied middle turbinate, angiofibroma, inverted papilloma, malignancy; a unilateral polyp in an adult needs histology (inverted papilloma, carcinoma, esthesioneuroblastoma, encephalocele)",
+  "sb1": "CRS without polyps is more often neutrophilic and infective; with polyps usually type 2 (IL-4, IL-5, IL-13) with asthma; EPOS 2020: primary localised (isolated sphenoid, allergic fungal), primary diffuse type 2 or non-type 2, secondary (odontogenic, tumour, immunodeficiency, ciliary dyskinesia, cystic fibrosis, EGPA); localised non-type 2 has the best prognosis; central compartment atopic disease centres on the middle turbinate head and superior septum; eosinophils above 0.25 x 10⁹/L support type 2, above 0.45 predict recurrence",
+  "ap1": "Antrochoanal (Killian's) polyp: children and young adults, single and one-sided, from the maxillary sinus near the accessory ostium, with antral, choanal and nasal parts, growing back to the choana and behind the soft palate, hyponasal voice; CT shows an opaque antrum; endoscopic removal including the antral attachment, avoiding Caldwell-Luc in children; recurrence uncommon if complete",
+  "ep1": "Ethmoidal polyps: adults, multiple, bilateral, from the lateral wall and middle meatus (not septum or floor), smooth, pale, insensitive, not bleeding; associated with CRS, NARES, asthma (about 7% of asthmatics), aspirin intolerance (about a third have polyps; Samter's triad), cystic fibrosis (about 20%; sweat test in a child), allergic fungal sinusitis, Kartagener, Young, EGPA, mastocytosis; long-standing disease widens the nose (frog face, Woakes)",
+  "ch1": "Old sinus-specific names: chronic maxillary sinusitis often dental, now middle meatal antrostomy; frontal sinusitis by frontal sinusotomy up to Draf III, external procedures for failures; ethmoiditis and sphenoiditis by endoscopic ethmoidectomy and sphenoidotomy",
+  "mg1": "Without polyps: high-volume saline (about 150 to 250 ml each side), intranasal steroids with correct head-down technique after decongestion, culture-guided antibiotics for exacerbations; long-term macrolides no longer routine (MACRO: three months of clarithromycin no better than placebo); treat allergy",
+  "mg2": "With polyps: long-term steroid sprays or drops (mometasone 2 sprays each nostril once daily, twice for polyps; fluticasone 400 microgram nasule; betamethasone drops short-term), at least 3 months before judging; short oral prednisolone (25 to 50 mg for about 2 weeks) limited to 1 or 2 courses a year; doxycycline 200 mg then 100 mg daily for 20 days; treat asthma; montelukast and aspirin desensitisation after surgery for aspirin-exacerbated disease",
+  "mg3": "Biologics (dupilumab 300 mg every 2 weeks, mepolizumab 100 mg every 4 weeks, omalizumab) for bilateral polyps after surgery or if unfit, with at least three of: type 2 evidence (tissue eosinophils 10 or more per high-power field, blood eosinophils 0.25 or more, IgE 100 or more), systemic steroids (two or more courses a year), SNOT-22 40 or more, anosmia, asthma on inhaled steroids; review at 16 weeks and one year",
+  "mg4": "Endoscopic sinus surgery for symptoms despite adequate medical treatment (usually at least eight weeks): removes polyps, opens ostia, corrects anatomy, creating access for topical steroids; wide neo-sinus for diffuse type 2 disease, limited for localised; medicines continue; revision common in polyposis; wide dependent drainage in CF and ciliary disease; MACRO showed surgery improved symptoms and quality of life at six months; dupilumab reduced polyp size and need for steroids or surgery; saline supported by Cochrane",
+  "cx1": "An acute exacerbation is a sudden worsening that returns to baseline after treatment",
+  "pt1": "Pitfalls: repeated antibiotics without steroids or saline, calling a one-sided polyp benign without histology, operating before proper medical treatment, forgetting the sweat test in a child with polyps"
+ },
+ "cases": [
+  {
+   "id": "cr1",
+   "title": "Blocked, no smell, and asthma",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 46-year-old man with asthma has had a blocked nose on both sides and no sense of smell for over a year. His chest tightened badly after ibuprofen last winter. Endoscopy shows pale, grape-like masses filling both middle meatuses.",
+   "steps": [
+    {
+     "info": "Endoscopy of a similar patient is shown.",
+     "img": {
+      "k": "fig:d32-4",
+      "mod": "Endoscopic photo",
+      "cap": "Multiple polyps on endoscopy.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 32.4"
+     },
+     "q": "Does he meet the criteria for chronic rhinosinusitis?",
+     "o": [
+      "No; facial pain is required",
+      "Yes: over 12 weeks, two symptoms, endoscopic polyps",
+      "No; CT is always required",
+      "Yes, after 4 weeks of symptoms",
+      "No; smell loss does not count"
+     ],
+     "a": 1,
+     "ex": "Chronic rhinosinusitis is inflammation of the nose and sinuses for 12 weeks or more, with at least two cardinal symptoms (blockage or congestion, anterior or posterior discharge, facial pain or pressure, reduced smell), one of which must be blockage or discharge, plus objective evidence: endoscopy showing oedema, polyps or mucopus in the middle meatus, or CT changes. It occurs with or without polyps.",
+     "no": [
+      "Pain is one cardinal symptom but not required.",
+      null,
+      "Endoscopy or CT provides the objective evidence.",
+      "It requires 12 weeks or more.",
+      "Reduced smell is a cardinal symptom."
+     ],
+     "f": [
+      "sm1",
+      "cf1"
+     ],
+     "sec": "Summary"
+    },
+    {
+     "q": "What links his polyps, asthma and ibuprofen reaction?",
+     "o": [
+      "Kartagener syndrome with immotile cilia",
+      "Samter's triad (aspirin-exacerbated disease)",
+      "Allergic fungal sinusitis",
+      "Cystic fibrosis in adult life",
+      "Young syndrome with azoospermia"
+     ],
+     "a": 1,
+     "ex": "Samter's triad (aspirin-exacerbated respiratory disease) is polyps, asthma and aspirin sensitivity; about a third of people with aspirin intolerance have polyps, and about 7% of asthmatics have polyps. CRS with polyps is usually type 2 (eosinophilic) inflammation driven by IL-4, IL-5 and IL-13, often with asthma; diffuse type 2 disease tends to recur. Ethmoidal polyps arise from the lateral wall and middle meatus, are smooth, pale and insensitive, and do not bleed.",
+     "no": [
+      "That has situs inversus and immotile cilia.",
+      null,
+      "It does not explain asthma with an NSAID reaction.",
+      "It does not explain the NSAID reaction, and he has no lung or gut history.",
+      "That pairs sinopulmonary disease with azoospermia."
+     ],
+     "f": [
+      "ep1",
+      "sb1",
+      "et3"
+     ],
+     "sec": "Subtypes and variants"
+    },
+    {
+     "q": "What is his first-line treatment?",
+     "o": [
+      "Repeated antibiotic courses",
+      "Saline and steroid drops or spray, 3 months",
+      "Immediate sinus surgery",
+      "Long-term clarithromycin",
+      "Monthly oral steroids"
+     ],
+     "a": 1,
+     "ex": "High-volume saline irrigation (about 150 to 250 ml each side) once or twice a day, then intranasal steroid with a head-down technique after decongestion: mometasone 50 micrograms, 2 sprays each nostril once daily, increased to twice daily for polyps, switching to fluticasone 400 microgram nasules if spray is not enough (betamethasone drops only for short courses). Give at least 3 months before judging. Treat the asthma with the respiratory team. Repeated antibiotics without steroids or saline is a named pitfall.",
+     "no": [
+      "Repeated antibiotics without steroids and saline are a pitfall.",
+      null,
+      "Medical treatment comes first.",
+      "It was no better than placebo.",
+      "Limit to 1 or 2 courses a year."
+     ],
+     "f": [
+      "mg2",
+      "mg1",
+      "pt1"
+     ],
+     "sec": "Management"
+    },
+    {
+     "info": "After three months he is better but still blocked, and his daughter's wedding is in a month.",
+     "q": "Which short-term options can shrink the polyps?",
+     "o": [
+      "Prednisolone every month",
+      "Short prednisolone; or 20 days of doxycycline",
+      "Topical antibiotics",
+      "Decongestant drops long term",
+      "Antihistamine alone"
+     ],
+     "a": 1,
+     "ex": "A short oral prednisolone course (trials used 25 to 50 mg daily for about 2 weeks) shrinks polyps for a few weeks; EPOS 2020 limits courses to 1 or 2 a year, checking bone, glucose and eyes. Doxycycline 200 mg on day 1 then 100 mg daily for 20 days reduces polyp size modestly.",
+     "no": [
+      "Courses are limited to 1 or 2 a year.",
+      null,
+      "These do not shrink polyps.",
+      "These cause rebound.",
+      "This does not shrink polyps."
+     ],
+     "f": [
+      "mg2"
+     ],
+     "sec": "Management"
+    },
+    {
+     "info": "His symptoms persist despite eight more weeks of correct treatment.",
+     "img": {
+      "k": "dk735_1",
+      "mod": "CT",
+      "cap": "Coronal bone CT shows the classic appearance of sinonasal polyposis.",
+      "src": "Koch et al., Diagnostic Imaging: Head and Neck, 3rd ed. · p. 708"
+     },
+     "q": "When is CT used, and what does it show?",
+     "o": [
+      "As a screen before any treatment",
+      "After failed treatment, mapping for surgery",
+      "MRI is preferred for chronic sinusitis",
+      "Any thickening proves disease",
+      "A Lund-Mackay score of 2 confirms disease"
+     ],
+     "a": 1,
+     "ex": "Non-contrast CT in three planes is the gold standard: it shows extent (Lund-Mackay), anatomical variants and bony erosion and maps the anatomy for surgery. It is used when endoscopy is unclear and before any operation, after failed medical treatment, not as a screen. Retention cysts occur in 10 to 15% and mucosal thickening in a quarter of normal people, who score up to about 4; a score above 5 strongly suggests disease. MRI is too sensitive, showing thickening in about half the population. SNOT-22 measures symptom burden.",
+     "no": [
+      "It follows failed medical treatment, before surgery.",
+      null,
+      "MRI is too sensitive.",
+      "Incidental thickening is common.",
+      "Normal people score up to about 4."
+     ],
+     "f": [
+      "dx1",
+      "dx2"
+     ],
+     "sec": "Diagnosis"
+    },
+    {
+     "q": "What does surgery aim to do in his diffuse type 2 disease?",
+     "o": [
+      "Radical stripping of all mucosa",
+      "A wide cavity that topical steroid can reach",
+      "Only polypectomy",
+      "Caldwell-Luc antrostomy",
+      "Limited ostial opening"
+     ],
+     "a": 1,
+     "ex": "Endoscopic sinus surgery is for symptoms that persist despite adequate medical treatment (usually at least eight weeks of saline and steroids). It removes polyps, opens the natural ostia and corrects anatomy. For diffuse type 2 disease the aim is a complete, wide neo-sinus that topical steroids can reach; limited opening suits localised disease. Medical treatment continues and revision is common in polyposis. In the MACRO trial surgery improved symptoms and quality of life at six months. Operating before proper medical treatment is a named pitfall.",
+     "no": [
+      "Mucosa is preserved, and medicines continue.",
+      null,
+      "A complete, wide cavity is the aim.",
+      "This has been replaced by endoscopic surgery.",
+      "That suits localised disease."
+     ],
+     "f": [
+      "mg4",
+      "pt1"
+     ],
+     "sec": "Management"
+    },
+    {
+     "info": "A year after surgery his polyps recur. His blood eosinophils are 0.6 x 10⁹/L, he needed two steroid courses this year, SNOT-22 is 58, and he cannot smell.",
+     "q": "Does he qualify for a biologic?",
+     "o": [
+      "No; biologics are for asthma only",
+      "Yes: three or more criteria after surgery",
+      "No; he must have three operations first",
+      "Yes, before any surgery",
+      "No; his eosinophils are too low"
+     ],
+     "a": 1,
+     "ex": "EPOS 2020 indicates biologics for bilateral polyps after sinus surgery (or if unfit) with at least three of: type 2 evidence (tissue eosinophils 10 or more per high-power field, blood eosinophils 0.25 x 10⁹/L or more, or total IgE 100 or more), systemic steroids (two or more courses a year), SNOT-22 of 40 or more, anosmia, and asthma needing inhaled steroids. Dupilumab 300 mg every 2 weeks (or mepolizumab 100 mg every 4 weeks, or omalizumab) is reviewed at 16 weeks and one year; dupilumab reduced polyp size and the need for steroids or surgery in phase 3 trials. For aspirin-exacerbated disease, montelukast 10 mg and aspirin desensitisation after surgery are options.",
+     "no": [
+      "They are indicated for polyps.",
+      null,
+      "Surgery or being unfit is required, not three operations.",
+      "Biologics follow surgery unless unfit.",
+      "The threshold is 0.25 x 10⁹/L, and his are well above it."
+     ],
+     "f": [
+      "mg3",
+      "mg2",
+      "mg4"
+     ],
+     "sec": "Management"
+    }
+   ],
+   "take": "CRS needs 12 weeks of symptoms plus objective evidence. Polyps with asthma and NSAID sensitivity are Samter's triad. Start with saline and correctly used steroids; CT after failed treatment; surgery for a wide cavity; biologics for recurrent type 2 polyps meeting three criteria."
+  },
+  {
+   "id": "cr2",
+   "title": "A one-sided polyp in a teenager",
+   "kind": "Paediatric",
+   "level": "Medium",
+   "stem": "A 14-year-old boy has a blocked left nose that is now blocking both sides, with a nasal voice. Examination shows a smooth, pale mass hanging behind his soft palate. He has had no nosebleeds.",
+   "steps": [
+    {
+     "info": "A similar polyp is shown, and after removal.",
+     "img": {
+      "k": "fig:d32-2",
+      "mod": "Clinical photo",
+      "cap": "An antrochoanal polyp hanging into the oropharynx behind the soft palate, and the polyp after removal.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 32.2"
+     },
+     "q": "What is it?",
+     "o": [
+      "Ethmoidal polyposis",
+      "Antrochoanal polyp",
+      "Angiofibroma",
+      "Adenoid hypertrophy",
+      "Inverted papilloma"
+     ],
+     "a": 1,
+     "ex": "An antrochoanal (Killian's) polyp affects children and young adults: single and one-sided, it arises near the accessory ostium of the maxillary sinus and grows backwards to the choana, with antral, choanal and nasal parts. It causes one-sided blockage that may become bilateral when the choanal part fills the nasopharynx, with a hyponasal voice, and can hang behind the soft palate. CT shows an opaque antrum and the mass passing through the ostium. Ethmoidal polyps, by contrast, are multiple, bilateral and adult.",
+     "no": [
+      "That is bilateral and multiple in adults.",
+      null,
+      "There are no nosebleeds, and a smooth pale hanging mass is a polyp.",
+      "Adenoids do not hang behind the palate from one side.",
+      "That is an adult disease."
+     ],
+     "f": [
+      "ap1",
+      "ep1"
+     ],
+     "sec": "Subtypes and variants"
+    },
+    {
+     "q": "How is it removed to prevent recurrence?",
+     "o": [
+      "Snare the nasal part only",
+      "Endoscopically, with its antral attachment",
+      "Caldwell-Luc in this child",
+      "Steroid spray only",
+      "Repeated polypectomy"
+     ],
+     "a": 1,
+     "ex": "Endoscopic removal including the antral attachment prevents recurrence. Caldwell-Luc surgery is avoided, especially in children, because it damages the developing teeth.",
+     "no": [
+      "Leaving the antral part causes recurrence.",
+      null,
+      "It damages developing teeth.",
+      "It does not respond to steroids.",
+      "Complete removal prevents recurrence."
+     ],
+     "f": [
+      "ap1"
+     ],
+     "sec": "Subtypes and variants"
+    },
+    {
+     "info": "In the same clinic, a 9-year-old girl with a chronic cough has bilateral nasal polyps.",
+     "q": "What test is essential?",
+     "o": [
+      "Allergy tests only",
+      "Sweat test or CF genetics",
+      "Aspirin challenge",
+      "Biopsy of both sides",
+      "Nasal nitric oxide and ciliary studies only"
+     ],
+     "a": 1,
+     "ex": "Bilateral polyps in a child should prompt a sweat test or CF genetics: about 20% of people with cystic fibrosis have polyps, because the mucus is too thick to move. Forgetting the sweat test in a child with polyps is a named pitfall. In cystic fibrosis, surgery makes wide dependent drainage of the maxillary and sphenoid sinuses.",
+     "no": [
+      "Polyps in a child need cystic fibrosis excluded.",
+      null,
+      "Aspirin sensitivity is an adult association.",
+      "Cystic fibrosis is the key test.",
+      "Cystic fibrosis must be excluded with a sweat test."
+     ],
+     "f": [
+      "ep1",
+      "et2",
+      "dx2",
+      "pt1",
+      "mg4"
+     ],
+     "sec": "Subtypes and variants"
+    }
+   ],
+   "take": "A one-sided polyp hanging behind the palate in a teenager is antrochoanal: remove it endoscopically with its antral attachment. Bilateral polyps in a child mean a sweat test."
+  },
+  {
+   "id": "cr3",
+   "title": "A one-sided polyp in an adult",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 61-year-old woodworker has had a blocked left nose for six months with occasional bloodstained discharge. Endoscopy shows a fleshy, friable polypoid mass on one side only.",
+   "steps": [
+    {
+     "info": "CT of a similar patient is shown.",
+     "img": {
+      "k": "bk7_5",
+      "mod": "CT",
+      "cap": "CT, coronal. Complete opacification of the left maxillary sinus and ethmoid (1) is seen. Medial displacement of the middle turbinate (2) and nasal septum (3), indicates chronic compression of these structures.",
+      "src": "Dunnebier, Imaging for Otolaryngologists · Fig. 7.5"
+     },
+     "q": "What is the next step?",
+     "o": [
+      "Steroid spray and review in a year",
+      "Contrast MRI and biopsy",
+      "Polypectomy and discard the tissue",
+      "Treat as simple polyposis",
+      "Antibiotics"
+     ],
+     "a": 1,
+     "ex": "A unilateral polyp in an adult is not simple polyposis until histology says so: inverted papilloma, carcinoma, esthesioneuroblastoma and encephalocele all present this way. Image unilateral disease, bone erosion or orbital or intracranial signs with contrast MRI (and CT), and biopsy. Calling a one-sided polyp benign without histology is a named pitfall. Wood dust exposure raises the risk of ethmoid adenocarcinoma. The differential of polyps also includes a mucus blob, a hypertrophied middle turbinate and angiofibroma.",
+     "no": [
+      "A unilateral polyp needs histology.",
+      null,
+      "The tissue must go for histology.",
+      "Simple polyposis is bilateral.",
+      "Antibiotics do not exclude a tumour; a one-sided mass needs histology."
+     ],
+     "f": [
+      "df1",
+      "dx2",
+      "pt1"
+     ],
+     "sec": "Differential diagnosis"
+    }
+   ],
+   "take": "A one-sided polyp in an adult is a tumour until histology proves otherwise: contrast imaging and biopsy."
+  },
+  {
+   "id": "cr4",
+   "title": "Pressure and pus without polyps",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 50-year-old woman has had facial pressure, a blocked nose and thick yellow postnasal discharge for six months. She has had five courses of antibiotics. Endoscopy shows mucopus in the middle meatus but no polyps. CT shows a concha bullosa narrowing the ostiomeatal complex.",
+   "steps": [
+    {
+     "info": "The vicious cycle is shown.",
+     "img": {
+      "k": "fig:d37-2",
+      "mod": "Diagram",
+      "cap": "The factors in the vicious cycle of chronic sinusitis.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 37.2"
+     },
+     "q": "Why does her disease persist?",
+     "o": [
+      "Allergic rhinitis alone",
+      "Ostial obstruction, stasis, ciliary damage",
+      "A persistent viral infection",
+      "Too few antibiotic courses",
+      "Her anatomy is entirely normal"
+     ],
+     "a": 1,
+     "ex": "Ostial obstruction leads to stasis, low oxygen and infection; infection and inflammation damage cilia and swell the mucosa, blocking the ostium more. Anatomical variants narrowing the ostiomeatal complex include septal deviation, concha bullosa (a pneumatised middle turbinate), a paradoxical middle turbinate, Haller cells, agger nasi cells and uncinate variants. Biofilms resist antibiotics and keep disease going. CRS without polyps is more often infective and neutrophilic.",
+     "no": [
+      "Several factors drive a vicious cycle.",
+      null,
+      "This is chronic disease.",
+      "She has had five; antibiotics alone do not break the cycle.",
+      "She has a concha bullosa."
+     ],
+     "f": [
+      "pa1",
+      "et1",
+      "et3",
+      "sb1"
+     ],
+     "sec": "Pathophysiology"
+    },
+    {
+     "q": "What should replace further antibiotics?",
+     "o": [
+      "Long-term clarithromycin",
+      "Saline irrigation and intranasal steroid",
+      "A sixth course of amoxicillin",
+      "Oral steroids monthly",
+      "Antifungal spray"
+     ],
+     "a": 1,
+     "ex": "Without polyps, high-volume saline and intranasal steroids with correct technique are the basis. Antibiotics are culture-guided for exacerbations only (an endoscopic middle meatal swab). Long-term low-dose macrolides are no longer recommended routinely: in the MACRO trial three months of clarithromycin was no better than placebo. Treat allergy where present. Organisms in chronic disease are polymicrobial: Staphylococcus aureus (sometimes MRSA), Pseudomonas, Klebsiella, E. coli and anaerobes.",
+     "no": [
+      "MACRO found it no better than placebo.",
+      null,
+      "Repeated antibiotics without steroids or saline are a pitfall.",
+      "These are for polyps, limited to 1 or 2 courses a year.",
+      "This is not indicated."
+     ],
+     "f": [
+      "mg1",
+      "et3",
+      "pt1"
+     ],
+     "sec": "Management"
+    },
+    {
+     "info": "Months later she has a flare with fever and more purulent discharge that settles with treatment.",
+     "q": "What is this episode?",
+     "o": [
+      "A new acute sinusitis cured for good",
+      "An acute exacerbation of CRS",
+      "Treatment failure needing a biologic",
+      "Orbital complication of sinusitis",
+      "An allergic reaction"
+     ],
+     "a": 1,
+     "ex": "An acute exacerbation is a sudden worsening that returns to the chronic baseline after treatment; it is treated with a short culture-guided antibiotic. If symptoms persist despite adequate medical treatment, endoscopic sinus surgery opens the ostia and corrects obstructing anatomy such as a concha bullosa. Old sinus-specific operations (antral washouts, Caldwell-Luc, external frontoethmoidectomy) have been replaced by endoscopic middle meatal antrostomy, frontal sinusotomy up to Draf III, ethmoidectomy and sphenoidotomy.",
+     "no": [
+      "It returns to the chronic baseline.",
+      null,
+      "Biologics are for type 2 polyps.",
+      "There are no eye signs, and it settles back.",
+      "This is infective worsening."
+     ],
+     "f": [
+      "cx1",
+      "mg4",
+      "ch1"
+     ],
+     "sec": "Complications"
+    }
+   ],
+   "take": "In CRS without polyps, break the cycle with saline and steroid spray rather than repeated antibiotics; macrolides are no longer routine. Persisting disease with obstructing anatomy goes to endoscopic surgery."
+  },
+  {
+   "id": "cr5",
+   "title": "Sinusitis with a heart on the wrong side",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 24-year-old man has lifelong sinusitis, a wet cough from bronchiectasis, and a chest X-ray showing his heart on the right.",
+   "steps": [
+    {
+     "q": "What is the likely cause?",
+     "o": [
+      "Cystic fibrosis in an adult",
+      "Primary ciliary dyskinesia (Kartagener)",
+      "Young syndrome with azoospermia",
+      "Allergic fungal sinusitis",
+      "Common variable immunodeficiency"
+     ],
+     "a": 1,
+     "ex": "In primary ciliary dyskinesia the cilia do not beat; Kartagener syndrome combines it with situs inversus and bronchiectasis. Cystic fibrosis makes mucus too thick to move, and Young syndrome combines sinopulmonary disease with azoospermia. Immune deficiency (IgG deficiency, HIV, chemotherapy, transplant drugs) also predisposes. Ciliary studies, immunoglobulins and genetics guide the work-up, and surgery gives wide dependent drainage.",
+     "no": [
+      "Situs inversus points to ciliary dyskinesia.",
+      null,
+      "That has azoospermia without situs inversus.",
+      "This does not explain situs inversus.",
+      "This does not explain situs inversus."
+     ],
+     "f": [
+      "et2",
+      "dx2",
+      "mg4"
+     ],
+     "sec": "Etiology"
+    },
+    {
+     "q": "How does EPOS 2020 class his disease?",
+     "o": [
+      "Primary diffuse type 2",
+      "Secondary chronic rhinosinusitis",
+      "Primary localised",
+      "Central compartment atopic disease",
+      "Allergic fungal sinusitis"
+     ],
+     "a": 1,
+     "ex": "EPOS 2020 classifies by mechanism: primary localised (isolated sphenoid disease, allergic fungal rhinosinusitis), primary diffuse (type 2 or non-type 2), and secondary (odontogenic, tumour, immunodeficiency, primary ciliary dyskinesia, cystic fibrosis, eosinophilic granulomatosis with polyangiitis). Localised non-type 2 disease has the best prognosis. Central compartment atopic disease is allergic inflammation centred on the middle turbinate head and superior septum. Blood eosinophils above 0.25 x 10⁹/L support type 2 disease and above 0.45 predict recurrence.",
+     "no": [
+      "His disease arises from another condition.",
+      null,
+      "It is diffuse and secondary.",
+      "That is allergic disease at the middle turbinate head.",
+      "That is primary localised."
+     ],
+     "f": [
+      "sb1"
+     ],
+     "sec": "Subtypes and variants"
+    }
+   ],
+   "take": "Situs inversus with bronchiectasis and sinusitis is Kartagener syndrome. EPOS 2020 calls it secondary CRS; know the localised, diffuse type 2 and secondary groups."
+  }
+ ]
+}

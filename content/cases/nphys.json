@@ -1,0 +1,666 @@
+{
+ "topic": "nphys",
+ "facts": {
+  "sm1": "Functions of the nose: respiration, air conditioning (filtering, warming, humidifying), protection of the lower airway, vocal resonance, nasal reflexes and olfaction; normal function explains dryness and crusting after excessive turbinate surgery, hypoxia with nasal packs, sinusitis when cilia fail and smell loss with polyps",
+  "rs1": "Nose breathing is natural and mouth breathing learned; a newborn with bilateral choanal atresia can asphyxiate; the nose lets us breathe and eat together; quiet inspiration passes mainly through the middle of the nose with little through the inferior meatus or olfactory cleft, so weak odours are sniffed; on expiration eddies at the limen nasi ventilate the sinuses",
+  "rs2": "The anterior end of the inferior turbinate regulates inflow and the nasal valve is the narrowest point and main resistance; the nasal cycle alternates congestion every 2.5 to 4 hours in Dhingra (two to six hours in about 80% in other accounts) with total airflow constant; rhinomanometry gives resistance from pressure and flow, acoustic rhinometry maps cross-sectional area by reflected sound, peak nasal inspiratory flow is a bedside measure",
+  "ac1": "Vibrissae catch large particles and mucus traps particles down to about 0.5 µm; the vascular mucosa with cavernous sinusoids warms air at 0°C or below to nearly body temperature by the nasopharynx in about a quarter of a second and cools hot air; relative humidity is raised to 75% or more using about a litre of water a day, mostly evaporated; at 50% relative humidity cilia stop within minutes",
+  "ac2": "Bilateral nasal packing lowers oxygen tension (nasopulmonary reflex) and long-standing adenotonsillar obstruction can cause pulmonary hypertension in children",
+  "pr1": "Two-layer mucous blanket (thick mucus over a thin serous layer); cilia beat 10 to 20 times a second with a fast effective and slow recovery stroke, moving the blanket to the nasopharynx at 5 to 10 mm a minute, cleared every 10 to 20 minutes; about 600 to 700 mL of secretion a day",
+  "pr2": "Sinus cilia sweep mucus along fixed paths to the natural ostium even if a second opening exists, which is why endoscopic surgery enlarges natural ostia",
+  "pr3": "Cilia are harmed by drying, heat or cold, smoking, infection, noxious gases, some drugs (topical adrenaline, preservatives) and pH change from about 7; in primary ciliary dyskinesia immotile cilia cause chronic rhinosinusitis, otitis media and bronchiectasis; chemical defences are lysozyme, secretory IgA, IgE and interferon",
+  "pr4": "Sneezing expels irritants followed by a flood of secretions; the saccharin test measures mucociliary transit, a particle on the inferior turbinate normally tasted within about 20 minutes",
+  "vr1": "M, N and NG pass through the nose; obstruction gives hyponasal (denasal) speech with M, N, NG sounding like B, D, G; velopharyngeal insufficiency gives hypernasal speech; reflexes include sneezing, salivary and gastric secretion to food smells, nasobronchial and nasopulmonary reflexes",
+  "ev1": "A clear nose is sensed by trigeminal cool receptors (TRPM8), so menthol feels clearing and radical turbinate surgery can cause empty nose syndrome (ENS6Q); sinus nitric oxide is antiviral and improves ventilation-perfusion matching, low in primary ciliary dyskinesia where nasal nitric oxide is a screening test; olfactory loss predicts Parkinson's disease and dementia",
+  "ep1": "Smell declines with age: most people over 80 have impaired smell and about half are anosmic; smoking and poor nutrition add risk",
+  "et1": "Conductive loss: chronic rhinosinusitis with polyps (commonest treatable cause), allergic and viral rhinitis, septal deviation, turbinate hypertrophy, tumours, atrophic rhinitis",
+  "et2": "Post-viral loss after colds or influenza (parainfluenza 3 especially) and COVID-19, often sudden",
+  "et3": "Head injury causes smell loss in up to 15% of significant injuries by shearing of olfactory fibres at the cribriform plate or frontal contusion, usually anosmia; only about 10% recover fully, though a third to a half notice some improvement over years",
+  "et4": "Tumours (olfactory groove meningioma, olfactory neuroblastoma, frontal lobe tumours), Parkinson's and Alzheimer's disease (smell loss may be first), Kallmann syndrome (anosmia with hypogonadotropic hypogonadism from failed migration of olfactory and GnRH neurons), toxins, drugs, radiation, smoking, hypothyroidism, diabetes, zinc or B12 deficiency",
+  "pa1": "Olfactory epithelium lies over the cribriform plate, upper septum and superior turbinate; bipolar receptor neurons with cilia send axons through the cribriform plate to the olfactory bulb, then the olfactory tract to piriform cortex, amygdala and entorhinal cortex; receptor neurons regenerate throughout life",
+  "pa2": "Taste (sweet, salty, sour, bitter, umami) is carried by VII, IX and X; flavour is taste plus smell, so smell loss is reported as food having no taste; ammonia is not used because it stimulates the trigeminal nerve",
+  "cf1": "Anosmia total loss, hyposmia partial; parosmia a distorted, often unpleasant smell, common during post-viral recovery from misdirected regeneration; phantosmia an odour that is not there, needing exclusion of tumour or temporal lobe epilepsy; ageusia, hypogeusia, dysgeusia for taste",
+  "dx1": "History timing: sudden after a cold or injury, gradual or fluctuating with sinus disease and allergy, lifelong if congenital; separate taste from flavour loss; head, neck and neurological examination including cognition and mood; endoscopy of olfactory cleft and middle meatus, avoiding topical anaesthetic before testing",
+  "dx2": "Smell testing: bedside odours to each nostril with eyes closed and alcohol sniff test; Sniffin' Sticks (threshold, discrimination, identification) or the 40-item UPSIT as validated first-line quantified tests and baseline",
+  "dx3": "CT of the sinuses for inflammatory disease; MRI of the anterior cranial fossa and olfactory bulbs for unclear cause, trauma, phantosmia, neurological signs or unilateral loss; blood tests not routine, only when the history points",
+  "mg1": "Conductive loss: topical steroids (drops head-down, for example betamethasone 0.1% short courses), a short oral steroid course to test reversibility, endoscopic sinus surgery for polyps",
+  "mg2": "Olfactory training: sniff four strong odours (for example rose, lemon, clove, eucalyptus) for about 20 seconds each twice a day for at least 3 to 6 months after post-viral or post-traumatic loss; safety advice (smoke and gas alarms, food dates, hygiene) for every patient; oral steroids for post-viral loss, zinc, vitamin A and theophylline are not recommended routinely",
+  "pt1": "Pearls and pitfalls: lost taste of food usually means lost smell; parosmia during recovery is often good; unexplained phantosmia or smell loss with neurological signs needs MRI; do not miss polyps as a treatable cause"
+ },
+ "cases": [
+  {
+   "id": "np1",
+   "title": "Food tastes of nothing",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 44-year-old teacher says food has tasted of nothing since a COVID-19 infection four months ago. Coffee now smells like rotting rubbish. She can tell sweet from salty. Her nose is not blocked.",
+   "steps": [
+    {
+     "q": "What has she lost, and what is the coffee smell?",
+     "o": [
+      "Taste; dysgeusia",
+      "Smell, giving flavour loss; parosmia",
+      "Smell; phantosmia",
+      "Taste and smell; ageusia",
+      "Nothing organic; a functional complaint"
+     ],
+     "a": 1,
+     "ex": "Taste (sweet, salty, sour, bitter, umami) comes from taste buds supplied by the seventh, ninth and tenth nerves; flavour is taste plus smell, so patients who lose smell say food has no taste. Parosmia is a smell perceived wrongly, often as unpleasant, and is common during recovery from post-viral loss through misdirected regeneration; phantosmia is smelling an odour that is not there. Anosmia is total loss, hyposmia partial. Post-viral loss follows colds, influenza (parainfluenza 3 especially) and COVID-19, often suddenly.",
+     "no": [
+      "She can tell sweet from salty, so taste is intact; the loss is of smell.",
+      null,
+      "Phantosmia is an odour with no source; here a real smell is distorted.",
+      "Ageusia is total taste loss, and her basic tastes are intact.",
+      "Post-viral smell loss with parosmia is a recognised organic disorder."
+     ],
+     "f": [
+      "pa2",
+      "cf1",
+      "et2",
+      "pt1"
+     ],
+     "sec": "Clinical features"
+    },
+    {
+     "q": "What should be done in clinic?",
+     "o": [
+      "CT sinuses and MRI brain for all",
+      "Cleft endoscopy and a validated smell test",
+      "Bloods for zinc, B12 and thyroid",
+      "Ammonia sniff test with endoscopy",
+      "Spray lidocaine, then a smell test"
+     ],
+     "a": 1,
+     "ex": "Every patient has endoscopy of the olfactory cleft and middle meatus, without topical anaesthetic before testing. A validated test (Sniffin' Sticks, testing threshold, discrimination and identification, or the 40-item UPSIT) quantifies the loss and gives a baseline; bedside odours to each nostril and the alcohol sniff test are rough screens. The history guides the rest: sudden after a cold or injury, gradual or fluctuating with sinus disease and allergy, lifelong when congenital; the examination includes cognition and mood.",
+     "no": [
+      "Imaging is chosen by the clinical picture; neither is routine here.",
+      null,
+      "Blood tests are only for when the history points to a cause.",
+      "Ammonia stimulates the trigeminal nerve, so it does not test smell.",
+      "Topical anaesthetic blunts smell and is avoided before testing."
+     ],
+     "f": [
+      "dx1",
+      "dx2",
+      "dx3",
+      "pa2"
+     ],
+     "sec": "Diagnosis"
+    },
+    {
+     "q": "Her endoscopy is normal and testing shows hyposmia. What is the treatment?",
+     "o": [
+      "Oral prednisolone for post-viral loss",
+      "Olfactory training twice daily for months",
+      "Zinc and vitamin A supplements",
+      "Endoscopic sinus surgery",
+      "Theophylline nasal spray"
+     ],
+     "a": 1,
+     "ex": "Olfactory training improves recovery after post-viral and post-traumatic loss: four strong odours (for example rose, lemon, clove, eucalyptus) sniffed for about 20 seconds each, twice a day, for at least 3 to 6 months, as the international consensus recommends. Oral steroids for post-viral loss, zinc, vitamin A and theophylline are not recommended routinely.",
+     "no": [
+      "Oral steroids are not recommended routinely for post-viral loss.",
+      null,
+      "Evidence for these is weak or absent.",
+      "There is no sinus disease to treat.",
+      "This is not recommended routinely."
+     ],
+     "f": [
+      "mg2"
+     ],
+     "sec": "Management"
+    },
+    {
+     "q": "What else must she be told?",
+     "o": [
+      "Parosmia means it will never recover",
+      "Smoke and gas alarms, and check food dates",
+      "Stop training once parosmia starts",
+      "She will need MRI every year",
+      "Avoid strong smells"
+     ],
+     "a": 1,
+     "ex": "Every patient gets safety advice: smoke and gas alarms, food dates and personal hygiene. Parosmia during recovery is often a good sign, because it reflects regenerating receptor neurons, which regenerate throughout life.",
+     "no": [
+      "Parosmia during recovery is often a good sign.",
+      null,
+      "Training continues for months.",
+      "Imaging is not needed for typical post-viral loss.",
+      "Strong smells are the basis of training."
+     ],
+     "f": [
+      "mg2",
+      "pt1",
+      "pa1"
+     ],
+     "sec": "Management"
+    }
+   ],
+   "take": "Food that tastes of nothing usually means lost smell. Test it properly, then use olfactory training rather than steroids or zinc, and always give safety advice."
+  },
+  {
+   "id": "np2",
+   "title": "After the fall",
+   "kind": "On call",
+   "level": "Medium",
+   "stem": "A 30-year-old cyclist was knocked down and struck the back of his head. Three weeks later, at review, he says he cannot smell anything, even petrol. Endoscopy is normal.",
+   "steps": [
+    {
+     "q": "How was his smell lost?",
+     "o": [
+      "Blood in the nose blocking airflow",
+      "Shearing of fibres at the cribriform plate",
+      "Damage to the seventh nerve",
+      "Trigeminal nerve injury",
+      "Post-viral loss"
+     ],
+     "a": 1,
+     "ex": "Head injury causes smell loss in up to 15% of significant injuries, from shearing of the olfactory fibres where they pass through the cribriform plate, or from frontal contusion; it is usually anosmia. A blow to the back of the head can do this by a contrecoup injury. The epithelium lies over the cribriform plate, upper septum and superior turbinate, and bipolar neurons send their axons through the plate to the olfactory bulb, then along the tract to the piriform cortex, amygdala and entorhinal cortex.",
+     "no": [
+      "Endoscopy is normal, so the loss is not conductive.",
+      null,
+      "The seventh nerve carries taste, not smell.",
+      "Trigeminal sensation does not carry smell.",
+      "There is no viral illness; the injury is the cause."
+     ],
+     "f": [
+      "et3",
+      "pa1"
+     ],
+     "sec": "Etiology"
+    },
+    {
+     "q": "Which imaging, if any?",
+     "o": [
+      "Wait a year before any imaging",
+      "MRI of the anterior fossa and olfactory bulbs",
+      "CT sinuses alone",
+      "Plain skull X-ray",
+      "MRI of the internal auditory meatus"
+     ],
+     "a": 1,
+     "ex": "MRI of the anterior cranial fossa and olfactory bulbs is used when the cause is unclear, after trauma, and with phantosmia, neurological signs or one-sided loss. CT of the sinuses is for inflammatory disease.",
+     "no": [
+      "Smell loss after trauma needs MRI now to show contusion or bulb damage.",
+      null,
+      "CT shows inflammatory sinus disease, not the bulbs or a contusion.",
+      "This shows neither the bulbs nor the brain.",
+      "This looks at the wrong part of the skull base."
+     ],
+     "f": [
+      "dx3"
+     ],
+     "sec": "Diagnosis"
+    },
+    {
+     "q": "What is his outlook?",
+     "o": [
+      "Most recover fully within weeks",
+      "Full recovery in about 10%; some improve",
+      "No one improves after trauma",
+      "Recovery is certain with steroids",
+      "It will recover once the bruising settles"
+     ],
+     "a": 1,
+     "ex": "Only about 10% recover fully, though a third to a half notice some improvement over years. Olfactory training is recommended after post-traumatic as well as post-viral loss, with safety advice about smoke and gas alarms and food dates.",
+     "no": [
+      "Only about 10% recover fully.",
+      null,
+      "A third to a half notice some improvement over years.",
+      "Steroids are not a proven treatment for this.",
+      "Sheared fibres take years to recover, if they recover at all."
+     ],
+     "f": [
+      "et3",
+      "mg2"
+     ],
+     "sec": "Etiology"
+    },
+    {
+     "q": "A colleague offers to test his smell with ammonia. Why not?",
+     "o": [
+      "It is too weak an odour",
+      "It stimulates the trigeminal nerve",
+      "It is toxic in any amount",
+      "It only tests taste",
+      "It damages cilia permanently"
+     ],
+     "a": 1,
+     "ex": "Ammonia is not used to test smell because it stimulates the trigeminal nerve, so even an anosmic patient feels it. Validated tests such as Sniffin' Sticks or the UPSIT are used instead.",
+     "no": [
+      "Ammonia is a strong irritant.",
+      null,
+      "The problem is that the test is invalid, not that it is toxic.",
+      "It tests neither taste nor smell reliably.",
+      "Its irritant effect on the trigeminal nerve is the reason."
+     ],
+     "f": [
+      "pa2",
+      "dx2"
+     ],
+     "sec": "Pathophysiology"
+    }
+   ],
+   "take": "Post-traumatic anosmia comes from shearing at the cribriform plate. It needs MRI, and only about 10% recover fully. Never test smell with ammonia."
+  },
+  {
+   "id": "np3",
+   "title": "Blocked and losing smell",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 52-year-old man with asthma has a blocked nose on both sides and a sense of smell that has faded over two years. It is worse when his nose is more blocked and better after a course of prednisolone for his chest.",
+   "steps": [
+    {
+     "info": "Nasal airflow is shown.",
+     "img": {
+      "k": "fig:d24-1",
+      "mod": "Diagram",
+      "cap": "Nasal airflow during (A) inspiration and (B) expiration.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 24.1"
+     },
+     "q": "What type of smell loss is this, and the likely cause?",
+     "o": [
+      "Sensorineural; neurodegeneration",
+      "Conductive; chronic rhinosinusitis with polyps",
+      "Sensorineural; post-viral",
+      "Conductive; septal deviation alone",
+      "Congenital"
+     ],
+     "a": 1,
+     "ex": "In conductive loss, odorants cannot reach the olfactory cleft. Chronic rhinosinusitis with polyps is the commonest treatable cause; others are allergic and viral rhinitis, septal deviation, turbinate hypertrophy, tumours and atrophic rhinitis. A gradual or fluctuating loss suggests sinus disease or allergy. In quiet breathing little air reaches the olfactory cleft, which is why weak odours must be sniffed and why polyps easily cut off smell.",
+     "no": [
+      "It fluctuates with blockage and improves on steroids, which points to a conductive cause.",
+      null,
+      "The loss is gradual and fluctuating, not sudden after a cold.",
+      "Steroid response and asthma point to polyps.",
+      "He could smell before."
+     ],
+     "f": [
+      "et1",
+      "dx1",
+      "rs1",
+      "pt1"
+     ],
+     "sec": "Etiology"
+    },
+    {
+     "q": "Which imaging helps?",
+     "o": [
+      "MRI of the olfactory bulbs",
+      "CT of the sinuses",
+      "No imaging ever",
+      "Plain sinus X-rays",
+      "MRI of the internal auditory meatus"
+     ],
+     "a": 1,
+     "ex": "CT of the sinuses shows olfactory cleft and sinus disease. MRI of the anterior cranial fossa and bulbs is kept for an unclear cause, trauma, phantosmia, neurological signs or one-sided loss.",
+     "no": [
+      "MRI is for an unclear cause; inflammatory disease is shown by CT.",
+      null,
+      "CT shows the extent of disease and is needed before surgery.",
+      "These do not show the olfactory cleft.",
+      "This images the wrong part of the skull base."
+     ],
+     "f": [
+      "dx3"
+     ],
+     "sec": "Diagnosis"
+    },
+    {
+     "q": "How are steroid drops best used?",
+     "o": [
+      "Sniffed in while standing upright",
+      "Head-down, so they reach the cleft",
+      "Lying flat, head on a pillow",
+      "Sprayed upright, as for a nasal spray",
+      "Continuously for years without review"
+     ],
+     "a": 1,
+     "ex": "Topical steroids treat the inflammation; drops in the head-down position (for example betamethasone 0.1% in short courses) reach the olfactory cleft better. A short course of oral steroids tests reversibility, and endoscopic sinus surgery treats polyps.",
+     "no": [
+      "Upright use leaves the drops in the front of the nose.",
+      null,
+      "The head-down position reaches the cleft better.",
+      "A spray used upright mostly coats the front of the nose, not the cleft.",
+      "Betamethasone drops are used in short courses."
+     ],
+     "f": [
+      "mg1"
+     ],
+     "sec": "Management"
+    },
+    {
+     "info": "Sinus mucociliary clearance is shown.",
+     "img": {
+      "k": "fig:d35-4",
+      "mod": "Diagram",
+      "cap": "Mucociliary clearance of the sinuses: (A) maxillary, (B) frontal, (C) ethmoid and sphenoid.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 35.4"
+     },
+     "q": "Why does sinus surgery open the natural ostium rather than make a new hole?",
+     "o": [
+      "New holes heal faster",
+      "Cilia clear only to the natural ostium",
+      "The natural ostium is larger",
+      "New openings always close within weeks",
+      "It is easier to reach"
+     ],
+     "a": 1,
+     "ex": "In each sinus, cilia sweep mucus along fixed paths towards the natural ostium, even if a second opening has been made, so endoscopic surgery enlarges the natural ostia.",
+     "no": [
+      "Healing is not the reason.",
+      null,
+      "Size is not the reason.",
+      "Some stay open, yet mucus still clears to the natural ostium.",
+      "Access is not the reason; cilia carry mucus to the natural ostium."
+     ],
+     "f": [
+      "pr2"
+     ],
+     "sec": "Applied physiology"
+    }
+   ],
+   "take": "Gradual, fluctuating smell loss that improves on steroids is conductive. Polyps are the commonest treatable cause: use steroid drops head-down and open the natural ostia."
+  },
+  {
+   "id": "np4",
+   "title": "Never smelt anything",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 17-year-old boy is referred because he has never been able to smell. His voice has not broken and he has little body hair. His nose looks normal on endoscopy.",
+   "steps": [
+    {
+     "q": "What is the likely diagnosis?",
+     "o": [
+      "Post-viral anosmia",
+      "Kallmann syndrome",
+      "Chronic rhinosinusitis",
+      "Olfactory neuroblastoma",
+      "Head injury"
+     ],
+     "a": 1,
+     "ex": "Kallmann syndrome is congenital anosmia with hypogonadotropic hypogonadism, from failed migration of the olfactory and gonadotropin-releasing hormone neurons. Lifelong loss suggests a congenital cause.",
+     "no": [
+      "The loss is lifelong, not after an infection.",
+      null,
+      "His endoscopy is normal.",
+      "There is no mass, and the loss is lifelong.",
+      "He has never been able to smell, so the loss did not follow an injury."
+     ],
+     "f": [
+      "et4",
+      "dx1"
+     ],
+     "sec": "Etiology"
+    },
+    {
+     "q": "Which imaging is appropriate?",
+     "o": [
+      "CT of the sinuses",
+      "MRI of the olfactory bulbs",
+      "No imaging",
+      "Plain skull X-ray",
+      "MRI of the internal auditory meatus"
+     ],
+     "a": 1,
+     "ex": "MRI of the anterior cranial fossa and olfactory bulbs looks at the bulbs, as it does whenever the cause of smell loss needs confirming; the hypogonadism is managed with the endocrine team.",
+     "no": [
+      "CT is for inflammatory disease.",
+      null,
+      "The cause should be confirmed.",
+      "This shows neither the bulbs nor the brain.",
+      "This images the wrong part of the skull base."
+     ],
+     "f": [
+      "dx3"
+     ],
+     "sec": "Diagnosis"
+    }
+   ],
+   "take": "Lifelong anosmia with delayed puberty suggests Kallmann syndrome, and MRI of the olfactory bulbs is the imaging to use."
+  },
+  {
+   "id": "np5",
+   "title": "A smell of burning",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 68-year-old woman keeps smelling burning toast that no one else can smell. Her husband says she has become forgetful, and her own sense of smell for real odours has been fading for a year.",
+   "steps": [
+    {
+     "q": "What is the burning smell called, and what must be done?",
+     "o": [
+      "Parosmia; olfactory training",
+      "Phantosmia; MRI to exclude a lesion",
+      "Phantosmia; reassure only",
+      "Dysgeusia; check zinc",
+      "Hyposmia; steroid drops"
+     ],
+     "a": 1,
+     "ex": "Phantosmia is smelling an odour that is not there; intracranial causes, a tumour or temporal lobe epilepsy, must be excluded. MRI of the brain, including the anterior cranial fossa, olfactory bulbs and temporal lobes, is used for phantosmia, neurological signs or an unclear cause. Forgetting imaging in unexplained phantosmia is a named pitfall.",
+     "no": [
+      "Parosmia is a real smell distorted; this odour has no source.",
+      null,
+      "Unexplained phantosmia needs imaging.",
+      "Dysgeusia is distorted taste.",
+      "The phantom odour needs investigation first."
+     ],
+     "f": [
+      "cf1",
+      "dx3",
+      "pt1"
+     ],
+     "sec": "Clinical features"
+    },
+    {
+     "q": "Her MRI is normal. What do the smell loss and forgetfulness raise?",
+     "o": [
+      "Normal ageing only; no action",
+      "Early neurodegenerative disease",
+      "Kallmann syndrome",
+      "Polyps",
+      "Post-viral loss"
+     ],
+     "a": 1,
+     "ex": "Smell loss may be the first sign of Parkinson's or Alzheimer's disease, and olfactory loss predicts Parkinson's disease and dementia. Smell also declines with age: most people over 80 have impaired smell and about half are anosmic, with smoking and poor nutrition adding risk. Other causes include olfactory groove meningioma, olfactory neuroblastoma and frontal lobe tumours, toxins, drugs, radiation, hypothyroidism, diabetes and zinc or B12 deficiency.",
+     "no": [
+      "Smell loss with cognitive change may be an early sign of neurodegeneration.",
+      null,
+      "That is congenital.",
+      "Nothing suggests nasal blockage, and polyps do not cause forgetfulness.",
+      "No infection is described, and the loss came on gradually over a year."
+     ],
+     "f": [
+      "et4",
+      "ev1",
+      "ep1"
+     ],
+     "sec": "Etiology"
+    }
+   ],
+   "take": "Phantosmia needs MRI. Smell loss with forgetfulness may be the first sign of neurodegeneration."
+  },
+  {
+   "id": "np6",
+   "title": "Questions on the ward round",
+   "kind": "On call",
+   "level": "Hard",
+   "stem": "On a rhinology ward round the consultant asks the registrar about patients and the physiology behind them.",
+   "steps": [
+    {
+     "q": "An elderly man is drowsy and hypoxic after both sides of his nose were packed. Why?",
+     "o": [
+      "Opioid overdose only",
+      "Nasopulmonary reflex lowers oxygen",
+      "Aspiration of blood only",
+      "Anaemia from the bleed",
+      "Toxic shock syndrome from the pack"
+     ],
+     "a": 1,
+     "ex": "Nasal obstruction alters gas exchange: packing both sides lowers oxygen tension (the nasopulmonary reflex). Long-standing obstruction from adenotonsillar hypertrophy can cause pulmonary hypertension in children. Breathing through the nose is the natural route and mouth breathing is learned; a newborn with bilateral choanal atresia can asphyxiate.",
+     "no": [
+      "Bilateral packing itself lowers oxygen tension.",
+      null,
+      "Packing alone lowers oxygen.",
+      "Anaemia lowers oxygen content, not oxygen saturation or tension.",
+      "Toxic shock causes fever, rash and hypotension, usually after a day or more."
+     ],
+     "f": [
+      "ac2",
+      "rs1",
+      "sm1"
+     ],
+     "sec": "Applied physiology"
+    },
+    {
+     "q": "How does the nose condition inspired air?",
+     "o": [
+      "Humidity barely rises; air stays cool",
+      "Humidity 75% or more; near body heat",
+      "Filters out even the smallest particles",
+      "Its water is mostly swallowed as mucus",
+      "Cilia work best at 50% humidity"
+     ],
+     "a": 1,
+     "ex": "Vibrissae catch large particles and mucus traps particles down to about 0.5 µm. The vascular mucosa with its cavernous sinusoids acts as a radiator: air at 0°C or below reaches nearly body temperature by the nasopharynx about a quarter of a second later, and hot air is cooled. Relative humidity is raised to 75% or more, using about a litre of water a day, mostly evaporated. At 50% relative humidity cilia stop within minutes, so dry air predisposes to infection.",
+     "no": [
+      "Humidity rises to 75% or more and air nears body heat.",
+      null,
+      "Particles smaller than about 0.5 µm pass on to the lungs.",
+      "Most of the litre a day evaporates into the inspired air.",
+      "At 50% relative humidity cilia stop within minutes."
+     ],
+     "f": [
+      "ac1"
+     ],
+     "sec": "Applied physiology"
+    },
+    {
+     "info": "The mucous blanket is shown.",
+     "img": {
+      "k": "fig:d24-2",
+      "mod": "Diagram",
+      "cap": "The conveyor belt of the mucous blanket, carrying trapped organisms and dust to the nasopharynx.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 24.2"
+     },
+     "q": "Which statement about the mucociliary blanket is correct?",
+     "o": [
+      "Cilia beat wholly within the thick mucus",
+      "10 to 20 beats a second; 5 to 10 mm a minute",
+      "Moves towards the vestibule",
+      "Cleared every few hours",
+      "Secreted only during an infection"
+     ],
+     "a": 1,
+     "ex": "Goblet cells and glands secrete a two-layer blanket, thick mucus on top and a thin serous layer beneath. Cilia beat 10 to 20 times a second in the serous layer, with a fast effective stroke reaching the mucus and a slow recovery stroke, moving the blanket towards the nasopharynx at 5 to 10 mm a minute. The sheet is cleared every 10 to 20 minutes and swallowed; about 600 to 700 mL of secretion is made daily.",
+     "no": [
+      "They beat in the thin serous layer; only the effective stroke reaches the mucus.",
+      null,
+      "It moves to the nasopharynx.",
+      "It is cleared every 10 to 20 minutes.",
+      "About 600 to 700 mL is made every day."
+     ],
+     "f": [
+      "pr1"
+     ],
+     "sec": "Applied physiology"
+    },
+    {
+     "q": "A young man has lifelong sinusitis, ear infections and bronchiectasis, and primary ciliary dyskinesia is suspected. Which screening result fits?",
+     "o": [
+      "Raised sweat chloride",
+      "Low nasal nitric oxide",
+      "High nasal nitric oxide",
+      "Saccharin tasted within 5 minutes",
+      "Raised serum IgE"
+     ],
+     "a": 1,
+     "ex": "In primary ciliary dyskinesia immotile cilia cause chronic rhinosinusitis, otitis media and bronchiectasis. Nasal nitric oxide is low and is a screening test; sinus nitric oxide is antiviral and improves ventilation-perfusion matching. The saccharin test measures transit: a particle on the inferior turbinate is normally tasted within about 20 minutes. Cilia are harmed by drying, heat or cold, smoking, infection, noxious gases, some drugs including topical adrenaline and preservatives, and a pH change from about 7. Chemical defences are lysozyme, secretory IgA, IgE and interferon, and sneezing expels irritants followed by a flood of secretions.",
+     "no": [
+      "Raised sweat chloride points to cystic fibrosis, not primary ciliary dyskinesia.",
+      null,
+      "It is low in primary ciliary dyskinesia.",
+      "Transit is prolonged in ciliary disease.",
+      "This is not the screen."
+     ],
+     "f": [
+      "ev1",
+      "pr4",
+      "pr3"
+     ],
+     "sec": "Applied physiology"
+    },
+    {
+     "q": "After radical turbinate surgery a patient's nose feels blocked though it is wide open. Why?",
+     "o": [
+      "The nasal valve has narrowed",
+      "Loss of trigeminal cool receptors (TRPM8)",
+      "Nasal cycle stopped",
+      "Recurrent polyps",
+      "Septal perforation"
+     ],
+     "a": 1,
+     "ex": "The feeling of a clear nose depends on trigeminal cool receptors (TRPM8) sensing airflow, not only on airway size; menthol feels clearing, and radical turbinate surgery can cause empty nose syndrome, assessed with the ENS6Q. Excessive turbinate surgery also causes dryness and crusting.",
+     "no": [
+      "The airway is wide; the problem is sensation.",
+      null,
+      "The nasal cycle does not explain this.",
+      "The nose is wide open.",
+      "Turbinate surgery does not breach the septum; a perforation gives crusting and whistling."
+     ],
+     "f": [
+      "ev1",
+      "sm1"
+     ],
+     "sec": "Applied physiology"
+    },
+    {
+     "q": "A healthy volunteer's nasal resistance switches between sides every few hours while total resistance stays constant. What is this, and what measured it?",
+     "o": [
+      "Allergy; skin prick tests",
+      "Nasal cycle; rhinomanometry",
+      "Valve collapse; CT",
+      "Polyps; acoustic rhinometry only",
+      "Septal deviation; nothing"
+     ],
+     "a": 1,
+     "ex": "The nasal cycle is rhythmic alternating congestion and decongestion every 2.5 to 4 hours in Dhingra (two to six hours, in about 80% of people, in other accounts), with total airflow constant. The anterior end of the inferior turbinate regulates inflow and the nasal valve is the narrowest point and main resistance. Rhinomanometry measures pressure and flow to give resistance, acoustic rhinometry maps cross-sectional area with reflected sound, and peak nasal inspiratory flow is a bedside measure.",
+     "no": [
+      "Allergy would not give regular alternation with constant total resistance in a healthy volunteer.",
+      null,
+      "CT does not measure airflow.",
+      "Polyps do not alternate sides.",
+      "Deviation is fixed, not alternating."
+     ],
+     "f": [
+      "rs2"
+     ],
+     "sec": "Applied physiology"
+    },
+    {
+     "q": "A child with big adenoids says 'Bummy' for 'Mummy'. What is this speech?",
+     "o": [
+      "Hypernasal speech",
+      "Hyponasal speech",
+      "Dysarthria",
+      "Stammer",
+      "Nasal escape from a cleft palate"
+     ],
+     "a": 1,
+     "ex": "The nasal consonants M, N and NG pass through the nose. A blocked nose or nasopharynx causes hyponasal (denasal) speech, so M, N and NG sound like B, D and G; velopharyngeal insufficiency causes hypernasal speech. Nasal reflexes include sneezing, salivary and gastric secretion at the smell of food, and nasobronchial and nasopulmonary reflexes.",
+     "no": [
+      "Hypernasal speech comes from velopharyngeal insufficiency.",
+      null,
+      "This is a neurological speech disorder.",
+      "This is a fluency disorder.",
+      "Nasal escape is hypernasal, from velopharyngeal insufficiency."
+     ],
+     "f": [
+      "vr1"
+     ],
+     "sec": "Applied physiology"
+    }
+   ],
+   "take": "Physiology explains the ward: packing causes hypoxia, dry air stops the cilia, the cilia clear to the natural ostia, nasal nitric oxide is low in ciliary dyskinesia, radical turbinate surgery can cause empty nose syndrome, and adenoids give hyponasal speech."
+  }
+ ]
+}
