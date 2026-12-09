@@ -1,0 +1,457 @@
+{
+ "topic": "vest",
+ "facts": {
+  "ov1": "Canals sense angular acceleration, utricle and saccule linear acceleration and tilt; superior vestibular nerve: lateral and superior canals and utricle; inferior: posterior canal and saccule",
+  "ov2": "Both labyrinths fire equally at rest; nystagmus beats away from a dead labyrinth and towards an irritated one; Ewald: eyes move in the plane of the stimulated canal; ampullopetal flow stimulates more in the lateral canal, the reverse in vertical canals",
+  "ov3": "Tests: calorics each lateral canal at low frequency; rotary chair both together; vHIT all six canals at high frequency; cervical VEMP saccule and inferior nerve; ocular VEMP utricle and superior nerve; posturography use of senses",
+  "b1": "Spontaneous nystagmus with and without fixation (Frenzel); peripheral horizontal-torsional, suppressed by fixation; Alexander's degrees: first only towards the fast phase, second also straight ahead, third all directions",
+  "b2": "Central nystagmus: downbeat craniocervical junction (Chiari, cerebellar degeneration), upbeat brainstem, pure torsional brainstem, pendular MS and congenital",
+  "b3": "Head impulse catch-up saccade means failed VOR; dynamic visual acuity loss of more than five lines suggests bilateral loss",
+  "b4": "Dix-Hallpike: head turned 45 degrees, lie back with head about 20 degrees below horizontal; peripheral latency 2 to 20 seconds, under a minute, fixed towards the undermost ear, fatigues, severe vertigo; central no latency, over a minute, changes, no fatigue, slight vertigo",
+  "b5": "Fistula test positive with lateral canal erosion, fenestration cavity, dehiscence or window leak; false negative with a dead ear or sealing cholesteatoma; Hennebert's sign without fistula in congenital syphilis and some Ménière's",
+  "b6": "Romberg, tandem, Unterberger, past-pointing (falling and past-pointing towards the slow phase); cerebellar hemisphere: dysmetria, dysdiadochokinesia, rebound; midline: wide gait, truncal ataxia",
+  "c1": "Calorics: convection in the lateral canal, head raised 30 degrees to make it vertical; COWS (cold opposite, warm same); canal paresis about 20 to 25% (texts 15 to 30%), directional preponderance over about 25 to 30%, bilateral weakness",
+  "c2": "Jongkees: warm 44 and cool 30 degrees; paresis = [(RW+RC)-(LW+LC)]/total x100; right warm 30, cool 28, left warm 12, cool 10 gives 45% left paresis; very small responses (under about 6 to 8 degrees per second) mean bilateral weakness; failed fixation suppression central",
+  "c3": "Texts differ on duration (Dhingra 40 seconds, Lee 30, questioning directional preponderance); rely on canal paresis; Kobrak iced water from 5 mL; never water with a perforation, use air",
+  "e1": "ENG and VNG record eye movements; central signs: direction-changing nystagmus, failed fixation suppression, abnormal saccades and pursuit, hyperactive calorics",
+  "v1": "vHIT gain normal about 0.8 lateral (0.7 vertical); weak canal low gain with overt and covert saccades; tests six canals at high frequency, complementary to calorics; Ménière's often abnormal calorics with normal vHIT; normal vHIT in acute continuous vertigo suggests central",
+  "vp1": "VEMPs work in deaf ears; dehiscence: low cervical thresholds (often under 70 dB nHL), large ocular amplitude (best screen, 4 kHz); superior neuritis ocular absent, inferior neuritis cervical absent; Ménière's cervical reduced or shifted; schwannoma both often reduced; conductive loss air VEMP lost, bone preserved",
+  "r1": "Rotary chair: both labyrinths, range of frequencies, bilateral loss, children, canals that cannot be irrigated; posturography for rehabilitation and non-organic imbalance",
+  "u1": "Order tests when the side or site is unclear, before a destructive procedure to check the other ear, for rehabilitation, and to monitor gentamicin (daily head impulse and visual acuity); Bárány classification",
+  "u2": "Paresis with directional preponderance away from it suggests Ménière's, towards the same side a schwannoma; fixation suppression peripheral, failure central",
+  "pit": "Pitfalls: water calorics with a perforation, normal tests taken as no disease, missing central signs by testing only with fixation"
+ },
+ "cases": [
+  {
+   "id": "vs1",
+   "title": "Which side is weak?",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 46-year-old had sudden continuous vertigo two weeks ago, now improving. There is second-degree nystagmus beating to the right, suppressed by fixation and stronger behind Frenzel glasses. His hearing is normal.",
+   "steps": [
+    {
+     "q": "What does this tell you about the side and type of lesion?",
+     "o": [
+      "A right irritative labyrinth",
+      "A left paretic labyrinth",
+      "A central lesion",
+      "A right paretic labyrinth",
+      "Bilateral vestibular loss"
+     ],
+     "a": 1,
+     "ex": "At rest both labyrinths fire equally. If one fails, the brain reads the imbalance as turning away from it, so the eyes drift slowly towards the failed side and flick back. Nystagmus therefore beats away from a dead labyrinth (a paretic lesion) and towards an irritated one. Peripheral nystagmus is horizontal-torsional, suppressed by fixation, and stronger looking towards the fast phase. Frenzel glasses remove fixation. By Alexander's law, first-degree nystagmus is present only looking towards the fast phase, second degree also straight ahead, and third degree in all directions. Ewald's laws say the eyes move in the plane of the stimulated canal; in the lateral canal ampullopetal flow stimulates more, and in the vertical canals the reverse.",
+     "no": [
+      "Sudden continuous vertigo improving over two weeks with normal hearing is neuritis: a failed (paretic) labyrinth, not an irritated one.",
+      null,
+      "Fixation suppresses the nystagmus, which is peripheral.",
+      "Nystagmus beats away from a failed labyrinth, so a right-beating nystagmus means the left has failed.",
+      "Bilateral loss gives oscillopsia and imbalance without spontaneous nystagmus."
+     ],
+     "f": [
+      "ov2",
+      "b1"
+     ],
+     "sec": "Overview"
+    },
+    {
+     "q": "Which tests confirm it, and what does each measure?",
+     "o": [
+      "Audiogram and tympanometry",
+      "vHIT and calorics",
+      "MRI of the internal auditory canals",
+      "Rotary chair to find the weak side",
+      "Posturography to find the weak side"
+     ],
+     "a": 1,
+     "ex": "The canals sense angular acceleration, and the utricle and saccule linear acceleration and tilt. The superior vestibular nerve supplies the lateral and superior canals and the utricle, and the inferior nerve the posterior canal and saccule. Calorics test each lateral canal at low frequency, the rotary chair both lateral canals together, and the vHIT each of the six canals at high frequency. Cervical VEMP tests the saccule and inferior nerve, ocular VEMP the utricle and superior nerve, and posturography how the patient uses vestibular, visual and proprioceptive input. In the vHIT, gain (eye velocity over head velocity) is normally about 0.8 or more for lateral canals and 0.7 for vertical. A weak canal has low gain with *overt* saccades (visible at the bedside) and *covert* saccades (seen only on video). A catch-up saccade at the bedside shows a failed vestibulo-ocular reflex.",
+     "no": [
+      "These test hearing and the middle ear, not the vestibular system.",
+      null,
+      "MRI shows structure; it does not measure vestibular function.",
+      "The rotary chair tests both lateral canals together, so it does not lateralise well.",
+      "Posturography shows how senses are used for balance, not which side is weak."
+     ],
+     "f": [
+      "ov3",
+      "ov1",
+      "v1",
+      "b3"
+     ],
+     "sec": "Laboratory tests"
+    },
+    {
+     "info": "Calorics: right warm 30, right cool 28, left warm 12, left cool 10 degrees per second.",
+     "img": {
+      "k": "fig:d6-3",
+      "mod": "Calorigram",
+      "cap": "Calorigrams: (A) normal, (B) left canal paresis, (C) left directional preponderance. (Dhingra's calorigrams plot nystagmus duration; modern labs use slow-phase velocity, as in the data above.)",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 6.3"
+     },
+     "q": "What does Jongkees' formula give?",
+     "o": [
+      "No canal paresis",
+      "A 45% left canal paresis",
+      "A 45% right canal paresis",
+      "Bilateral vestibular weakness",
+      "A directional preponderance only"
+     ],
+     "a": 1,
+     "ex": "Warm (44 °C) or cool (30 °C) water or air sets up convection in the lateral canal, which is made vertical by raising the head 30 degrees. COWS: cold makes nystagmus beat to the opposite side, warm to the same side. Jongkees' formula: canal paresis = [(RW + RC) − (LW + LC)] ÷ (RW + RC + LW + LC) × 100. Here (58 − 22) ÷ 80 × 100 = 45%, a left canal paresis. Most labs use a cut-off of about 20 to 25% (texts quote 15 to 30%). Directional preponderance (over about 25 to 30%) compares right-beating with left-beating responses. Very small responses (under about 6 to 8°/s per irrigation) mean bilateral weakness. Dhingra irrigates for 40 seconds and Lee for 30, and Lee questions the value of directional preponderance, so rely on canal paresis.",
+     "no": [
+      "The difference between the sides is large.",
+      null,
+      "The left responses are the smaller ones.",
+      "The right responses are normal in size.",
+      "Jongkees' formula here measures canal paresis, which is the key finding."
+     ],
+     "f": [
+      "c1",
+      "c2",
+      "c3"
+     ],
+     "sec": "Laboratory tests"
+    },
+    {
+     "q": "Which combination of findings is correctly matched?",
+     "o": [
+      "Paresis with preponderance to the same side: Ménière's",
+      "Paresis with preponderance away from it: Ménière's",
+      "vHIT and calorics always agree",
+      "VEMPs are lost in a deaf ear",
+      "Superior neuritis loses the cervical VEMP"
+     ],
+     "a": 1,
+     "ex": "A canal paresis with directional preponderance away from it suggests Ménière's disease, and preponderance towards the same side a schwannoma. Calorics and vHIT are complementary, and Ménière's often shows abnormal calorics with a normal vHIT. VEMPs work even in deaf ears. Superior nerve neuritis loses the ocular VEMP on the affected side, and inferior nerve neuritis the cervical VEMP. In Ménière's the cervical VEMP may be reduced or absent, or its tuning shifted to higher frequencies. In a schwannoma both are often reduced. A conductive loss abolishes air-conducted VEMPs, while bone-conducted VEMPs are preserved.",
+     "no": [
+      "Preponderance towards the same side suggests a schwannoma.",
+      null,
+      "They test different frequencies; Ménière's often has abnormal calorics with a normal vHIT.",
+      "VEMPs work even in deaf ears.",
+      "The superior nerve carries the utricle, so the ocular VEMP is lost."
+     ],
+     "f": [
+      "u2",
+      "v1",
+      "vp1"
+     ],
+     "sec": "Using the tests"
+    },
+    {
+     "info": "His examiner asks about the physiology behind the caloric test.",
+     "q": "Cold water is run into the right ear of a normal subject. Which way does the nystagmus beat?",
+     "o": [
+      "To the left, away from the cold ear",
+      "To the right, towards the cold ear",
+      "Vertically downwards",
+      "No nystagmus in a normal subject",
+      "To the right, because flow is ampullopetal"
+     ],
+     "a": 0,
+     "no": [
+      null,
+      "Warm water, not cold, makes it beat towards the same side.",
+      "Lateral canal stimulation gives horizontal nystagmus.",
+      "A normal labyrinth responds.",
+      "Cold sets up ampullofugal flow in the lateral canal, which inhibits it."
+     ],
+     "ex": "COWS: cold makes nystagmus beat to the opposite side, warm to the same side. Warm or cool water sets up convection in the lateral canal, which is made vertical by raising the head 30 degrees. Ewald's laws say the eyes move in the plane of the stimulated canal; in the lateral canal ampullopetal flow stimulates more, and in the vertical canals the reverse.",
+     "f": [
+      "c1",
+      "ov2"
+     ],
+     "sec": "Laboratory tests"
+    }
+   ],
+   "take": "Nystagmus beats away from a dead labyrinth. The vHIT tests all six canals at high frequency, calorics test one canal at low frequency, and Jongkees gives the paresis."
+  },
+  {
+   "id": "vs2",
+   "title": "A perforation and a caloric request",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 60-year-old with a dry central perforation in the right ear and recurrent vertigo is booked for calorics.",
+   "steps": [
+    {
+     "q": "How should the caloric test be done?",
+     "o": [
+      "Water irrigation as usual",
+      "Air calorics instead of water",
+      "Skip vestibular testing entirely",
+      "Water at a lower temperature",
+      "Test only the intact left ear"
+     ],
+     "a": 1,
+     "ex": "Don't use water with a perforation; use air. Using water calorics with a perforation is a named pitfall.",
+     "no": [
+      "Water through a perforation risks infection.",
+      null,
+      "Air calorics and other tests are possible.",
+      "Any water risks infection through the perforation.",
+      "Both ears must be compared to find a paresis."
+     ],
+     "f": [
+      "c3",
+      "pit"
+     ],
+     "sec": "Laboratory tests"
+    },
+    {
+     "info": "Videonystagmography is recorded during the test.",
+     "q": "Which finding would suggest a central cause?",
+     "o": [
+      "Nystagmus suppressed by fixation",
+      "Failure of fixation suppression",
+      "A unilateral canal paresis",
+      "Nystagmus beating away from the weak side",
+      "Reduced calorics on one side"
+     ],
+     "a": 1,
+     "ex": "Electronystagmography and videonystagmography record eye movements during calorics, positional tests, saccades, pursuit and optokinetic testing. Central signs are direction-changing nystagmus, failure of fixation suppression, abnormal saccades and pursuit, and hyperactive calorics. Fixation suppressing the nystagmus is peripheral. Missing central signs because the eyes were tested only with fixation is a named pitfall.",
+     "no": [
+      "This is peripheral.",
+      null,
+      "This is peripheral.",
+      "This is peripheral.",
+      "This is peripheral."
+     ],
+     "f": [
+      "e1",
+      "u2",
+      "c2",
+      "pit"
+     ],
+     "sec": "Laboratory tests"
+    },
+    {
+     "info": "A different patient has an intact drum but a possibly dead right labyrinth after meningitis, and needs a quick bedside check of vestibular function.",
+     "q": "Which caloric test suits this?",
+     "o": [
+      "The Kobrak test",
+      "Air calorics at 44 and 30 degrees only",
+      "Water at 44 degrees for 5 minutes",
+      "The fistula test",
+      "A Dix-Hallpike test"
+     ],
+     "a": 0,
+     "no": [
+      null,
+      "Air calorics work, but the Kobrak test is the simple bedside check for a dead labyrinth.",
+      "Prolonged hot water is not a caloric protocol.",
+      "The fistula test needs a working labyrinth and an opening in it.",
+      "The Dix-Hallpike tests for BPPV."
+     ],
+     "ex": "The Kobrak test uses small volumes of iced water, increasing from 5 mL, in an ear with an intact drum. No response suggests a dead labyrinth. Water must never be used with a perforation; use air.",
+     "f": [
+      "c3"
+     ],
+     "sec": "Laboratory tests"
+    }
+   ],
+   "take": "Never use water calorics with a perforation. Failure of fixation suppression on VNG points to a central cause."
+  },
+  {
+   "id": "vs3",
+   "title": "Nystagmus that points to the brain",
+   "kind": "On call",
+   "level": "Hard",
+   "stem": "Several patients are examined in a neuro-otology clinic.",
+   "steps": [
+    {
+     "info": "A 40-year-old with headaches has downbeat nystagmus in primary gaze.",
+     "q": "Where is the lesion likely?",
+     "o": [
+      "The left labyrinth",
+      "The craniocervical junction",
+      "The pons (upbeat territory)",
+      "The utricle",
+      "The vestibular nerve"
+     ],
+     "a": 1,
+     "ex": "Downbeat nystagmus points to the craniocervical junction (Chiari malformation, cerebellar degeneration). Upbeat and pure torsional nystagmus point to the brainstem. Pendular nystagmus suggests multiple sclerosis or congenital nystagmus.",
+     "no": [
+      "Downbeat nystagmus is central.",
+      null,
+      "Upbeat and pure torsional nystagmus point to the brainstem; downbeat points lower.",
+      "This is not otolithic.",
+      "Peripheral nystagmus is horizontal-torsional."
+     ],
+     "f": [
+      "b2"
+     ],
+     "sec": "Bedside examination"
+    },
+    {
+     "info": "A 65-year-old has positional vertigo. On the Dix-Hallpike (head turned 45 degrees, lying back with the head about 20 degrees below horizontal), nystagmus starts immediately, lasts over a minute, changes direction, does not fatigue, and the vertigo is slight.",
+     "img": {
+      "k": "fig:d6-1",
+      "mod": "Diagram",
+      "cap": "The Dix-Hallpike manoeuvre.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 6.1"
+     },
+     "q": "Is this peripheral or central?",
+     "o": [
+      "Peripheral posterior canal BPPV",
+      "Central positional nystagmus",
+      "A normal finding",
+      "Ménière's disease",
+      "Cervical vertigo"
+     ],
+     "a": 1,
+     "ex": "For the Dix-Hallpike, turn the head 45 degrees to one side, then lie the patient back quickly with the head hanging about 20 degrees below horizontal. Peripheral positional nystagmus has a latency of 2 to 20 seconds, lasts under a minute, is fixed towards the undermost ear, fatigues, and causes severe vertigo. Central nystagmus has no latency, lasts over a minute, changes direction, does not fatigue, and causes no or slight vertigo.",
+     "no": [
+      "Every feature is central.",
+      null,
+      "It is abnormal.",
+      "This is positional nystagmus, not an attack.",
+      "Cervical vertigo does not give direction-changing, non-fatiguing positional nystagmus without latency."
+     ],
+     "f": [
+      "b4"
+     ],
+     "sec": "Bedside examination"
+    },
+    {
+     "info": "Another patient's acute continuous vertigo has a normal vHIT.",
+     "q": "What does this imply?",
+     "o": [
+      "Peripheral vestibular neuritis",
+      "A warning sign of a central cause",
+      "Normal; discharge with reassurance",
+      "Posterior canal BPPV",
+      "Bilateral vestibular loss"
+     ],
+     "a": 1,
+     "ex": "A normal vHIT in acute continuous vertigo is a warning sign of a central cause. Taking normal tests as proof of no vestibular disease is a named pitfall.",
+     "no": [
+      "Neuritis gives a low gain on the affected side.",
+      null,
+      "A normal vHIT does not exclude disease.",
+      "BPPV is positional, not continuous.",
+      "Bilateral loss gives low gains on both sides."
+     ],
+     "f": [
+      "v1",
+      "pit"
+     ],
+     "sec": "Laboratory tests"
+    },
+    {
+     "info": "A patient past-points and falls to the right on Romberg and the Unterberger stepping test. Another has a wide-based gait with truncal ataxia but normal finger-nose testing.",
+     "q": "Which statement about balance and cerebellar signs is correct?",
+     "o": [
+      "Falling goes towards the fast phase",
+      "Falling goes towards the slow phase",
+      "Midline cerebellar disease causes dysmetria",
+      "Romberg tests only the cerebellum",
+      "Past-pointing is a normal finding"
+     ],
+     "a": 1,
+     "ex": "Romberg, tandem walking, Unterberger's stepping test and past-pointing test balance. Falling and past-pointing go towards the side of the slow phase. Cerebellar hemisphere disease causes dysmetria, dysdiadochokinesia and rebound. Midline disease causes a wide gait and truncal ataxia.",
+     "no": [
+      "It goes towards the slow phase.",
+      null,
+      "Dysmetria is hemisphere disease; midline gives truncal ataxia.",
+      "Romberg tests proprioception and vestibular input.",
+      "It is abnormal."
+     ],
+     "f": [
+      "b6"
+     ],
+     "sec": "Bedside examination"
+    }
+   ],
+   "take": "Downbeat nystagmus points to the craniocervical junction. Positional nystagmus with no latency and no fatigue is central, and a normal vHIT in acute vertigo is a warning."
+  },
+  {
+   "id": "vs4",
+   "title": "Sound makes her dizzy",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 45-year-old woman becomes dizzy when she hears loud noises or strains, and hears her own pulse. Her audiogram shows a low-frequency air-bone gap with bone conduction better than normal, present stapedial reflexes, and a type A tympanogram.",
+   "steps": [
+    {
+     "q": "Which test best screens for the likely diagnosis?",
+     "o": [
+      "Caloric test",
+      "Ocular VEMP",
+      "Rotary chair",
+      "Posturography",
+      "ABR"
+     ],
+     "a": 1,
+     "ex": "Vestibular evoked myogenic potentials use loud sounds to stimulate the saccule (cervical VEMP, recorded from sternocleidomastoid) and the utricle (ocular VEMP, recorded from the inferior oblique), and work even in deaf ears. In superior canal dehiscence, thresholds are abnormally low and ocular amplitudes high. The ocular VEMP, with large amplitude and low threshold, is the best screening test, and an enlarged ocular VEMP at 4 kHz is highly suggestive. Cervical VEMP thresholds are often under 70 dB nHL.",
+     "no": [
+      "Calorics test the lateral canal, not a dehiscence.",
+      null,
+      "It tests both lateral canals.",
+      "It does not diagnose a dehiscence.",
+      "ABR tests the auditory pathway, not the third window."
+     ],
+     "f": [
+      "vp1"
+     ],
+     "sec": "Laboratory tests"
+    },
+    {
+     "q": "Which statement about the fistula test is correct?",
+     "o": [
+      "A negative test excludes a fistula",
+      "It needs a working labyrinth to be positive",
+      "It is positive only in otosclerosis",
+      "It is most reliable in a dead ear",
+      "It tests cochlear function"
+     ],
+     "a": 1,
+     "ex": "Pressure on the tragus or with a Siegle speculum causes nystagmus when the labyrinth is open: lateral canal erosion, a fenestration cavity, superior canal dehiscence, or a window leak. It needs a working labyrinth, so a dead ear, or cholesteatoma sealing the fistula, gives a false negative. Hennebert's sign is a positive test without a fistula, in congenital syphilis and some Ménière's disease.",
+     "no": [
+      "False negatives occur with a dead ear or sealing cholesteatoma.",
+      null,
+      "Otosclerosis does not cause a positive fistula test.",
+      "A dead ear gives a false negative.",
+      "It tests the vestibular response to pressure."
+     ],
+     "f": [
+      "b5"
+     ],
+     "sec": "Bedside examination"
+    }
+   ],
+   "take": "Sound-induced dizziness with bone conduction better than normal is a superior canal dehiscence. The ocular VEMP is the best screen."
+  },
+  {
+   "id": "vs5",
+   "title": "When to order which test",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A vestibular clinic plans tests for three patients: a child who cannot tolerate irrigation, a man before intratympanic gentamicin for Ménière's disease, and a woman whose imbalance seems out of proportion to her findings.",
+   "steps": [
+    {
+     "q": "Which choices are correct?",
+     "o": [
+      "Calorics for all three",
+      "Chair; check the other ear; posturography",
+      "Posturography for the child",
+      "No tests before gentamicin",
+      "MRI for all three"
+     ],
+     "a": 1,
+     "ex": "The rotary chair tests both labyrinths together over a range of frequencies, and is useful in bilateral loss, in children, and when a canal cannot be irrigated. Posturography shows how the patient uses each sense to balance, and is useful in rehabilitation and in non-organic imbalance. Order vestibular tests when the side or site is unclear, before a destructive procedure to check the other ear, for planning rehabilitation and tracking recovery, and to monitor gentamicin, where daily head impulse and visual acuity testing help detect toxicity. Losing more than five lines of dynamic visual acuity suggests bilateral loss. The Bárány Society's International Classification of Vestibular Disorders gives consensus definitions for BPPV, vestibular migraine, Ménière's disease, persistent postural-perceptual dizziness and bilateral vestibulopathy.",
+     "no": [
+      "The child cannot tolerate irrigation.",
+      null,
+      "Posturography does not suit a child who needs both labyrinths tested.",
+      "The other ear must be checked before a destructive treatment.",
+      "MRI does not test function."
+     ],
+     "f": [
+      "r1",
+      "u1",
+      "b3"
+     ],
+     "sec": "Using the tests"
+    }
+   ],
+   "take": "Use the rotary chair when irrigation is impossible, check the other ear before any destructive treatment, and use posturography for imbalance out of proportion to the findings."
+  }
+ ]
+}

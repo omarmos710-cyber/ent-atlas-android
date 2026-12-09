@@ -33,6 +33,10 @@ def images():
     return json.loads(m.group(1)) if m else {}
 
 
+_LG = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'cases_legacy.txt')
+# Topics written before the option-length rule; each is removed from this file once rewritten.
+LEGACY = set(open(_LG).read().split()) if os.path.exists(_LG) else set()
+
 def validate(topic, d, IMG):
     """Return a list of problems (empty = fine) and the coverage map {fact: [case.step, ...]}."""
     errs, cov = [], {}
@@ -58,6 +62,12 @@ def validate(topic, d, IMG):
                 if any(x is None or not str(x).strip() for j, x in enumerate(no) if j != a):
                     errs.append('%s: every wrong option needs its reason' % w)
             if len(set(o)) != len(o): errs.append('%s: repeated option' % w)
+            if topic not in LEGACY and len(o) == 5 and isinstance(a, int) and 0 <= a < 5:
+                oth = [len(x) for j, x in enumerate(o) if j != a]
+                if len(o[a]) > max(oth) * 1.35 + 12:
+                    errs.append('%s: the answer is much longer than every other option (%d vs %d chars), so it gives itself away' % (w, len(o[a]), max(oth)))
+                if sum(oth) / 4.0 < len(o[a]) * 0.45:
+                    errs.append('%s: the wrong options are much shorter than the answer on average' % w)
             for k in ('q', 'ex', 'sec'):
                 if not s.get(k): errs.append('%s: missing %s' % (w, k))
             if secs is not None and s.get('sec') and s['sec'] not in secs:

@@ -1,0 +1,437 @@
+{
+ "topic": "rehab",
+ "facts": {
+  "ov1": "Device by loss: air aid for sensorineural loss with useful speech; bone-anchored for discharge or atresia; CROS, bone-anchored or implant for single-sided deafness; middle ear implant if an aid is not tolerated; cochlear implant for severe to profound loss with poor speech; brainstem implant without a cochlear nerve or in NF2",
+  "ov2": "Beyond devices: loops, FM and remote microphones, alerting devices, speech reading, auditory training; treating loss may slow cognitive decline (ACHIEVE 2023); aids improve quality of life (Cochrane 2017)",
+  "ov3": "Two ears: head shadow, binaural summation (about 3 dB), squelch in noise, localisation",
+  "ha1": "Microphone, amplifier, receiver, battery, digital frequency shaping and compression; body-worn (rare, powerful), behind-the-ear (most versatile, choice for children as moulds change), receiver-in-canal or open fit (high-frequency loss, no occlusion), in-the-ear styles (cosmetic, mild to moderate, good dexterity)",
+  "ha2": "Does well with discrimination of at least about 50% and a wide dynamic range; recruitment narrows the range (compression helps); occlusion effect reduced by venting at the cost of low-frequency gain; feedback reduced by better moulds and cancellation",
+  "bc1": "Bone conduction bypasses canal and middle ear to both cochleas; headband or spectacle aids; skin-drive (Baha Attract, Adhear) lose energy and are being superseded; direct-drive percutaneous (Baha Connect, Ponto) or active transcutaneous (Bonebridge, Osia)",
+  "bc2": "Indications: chronic discharge, atresia and microtia, conductive or mixed loss unsuitable for surgery, single-sided deafness with a good other ear (about 20 dB or better); headband by about six months in atresia, implant at four to five years",
+  "bc3": "UK criteria: bone conduction in range and stable (no more than 15 dB change at two or more frequencies over two years), failed conventional or CROS aid after four weeks, headband trial at least 14 days; osseointegration about three months, longer in children; failed integration and skin reactions; no localisation",
+  "cr1": "CROS sends sound from the deaf side to the better ear, BiCROS adds amplification; tried first in single-sided deafness; cochlear implant gives better localisation and speech in noise and is increasingly offered",
+  "mi1": "Middle ear implant: transducer on an ossicle or round window (Vibrant Soundbridge floating mass transducer) for moderate to severe sensorineural or mixed loss in adults who cannot wear aids, canal left open",
+  "ci1": "Cochlear implant: microphone and processor, transcutaneous receiver, electrode in the scala tympani stimulating spiral ganglion cells; basal electrodes high pitch, apical low",
+  "ci2": "Adults: NICE 80 dB HL at two or more frequencies with Arthur Boothroyd 50% or less; other sets sentence score 50% or less in the ear, 60% best-aided",
+  "ci3": "Children: severe to profound with little benefit after three to six months of aids, trial waived after meningitis; bilateral simultaneous (also adults with blindness); ideally by about 12 months, from about 9 months",
+  "ci4": "Outcomes depend on duration of deafness and pre-operative scores; postlingual adults do well, early-implanted children join mainstream school, prelingually deaf adults gain mostly awareness (language window to about two years)",
+  "ci5": "Assessment: medical, audiology with aid trial, MRI for the nerve and fluid-filled cochlea, HRCT for anatomy, malformations, narrow canal under 3 mm and hazards, psychology and speech; contraindications: Michel aplasia, complete ossification, absent nerve; retrocochlear disease relative",
+  "ci6": "Operation: cortical mastoidectomy, posterior tympanotomy via facial recess, round window or cochleostomy into scala tympani, slow insertion, sealing, testing; soft surgery (flexible array, round window, slow insertion, no perilymph suction, steroids); drill the basal turn or split array if ossified",
+  "ci7": "Activation at about two to four weeks, mapping and therapy, improving over three to six months; pneumococcal vaccination (a conjugate vaccine such as PCV15, PCV20 or PCV21, then PPSV23 at least eight weeks later where advised) because of meningitis risk",
+  "ci8": "Complications: flap breakdown and extrusion, device failure about 4% (revision), facial injury under 1% and facial stimulation (switch off electrodes), taste change, vertigo, tinnitus, gusher, meningitis; malformations raise facial anomaly, gusher and meningitis risk; auditory neuropathy can do well; treat otitis media promptly",
+  "ab1": "Auditory brainstem implant on the cochlear nucleus through the lateral recess of the fourth ventricle for NF2, cochlear or nerve aplasia, or complete ossification; modest results",
+  "pit": "Pitfalls: aiding an asymmetric loss without excluding a retrocochlear cause, delaying implantation after meningitis, forgetting pneumococcal vaccination"
+ },
+ "cases": [
+  {
+   "id": "rh1",
+   "title": "His first hearing aids",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 72-year-old has a symmetrical bilateral moderate high-frequency sensorineural loss with good low tones and speech discrimination of 80%. He wants one discreet aid.",
+   "steps": [
+    {
+     "q": "What should be advised?",
+     "o": [
+      "One in-the-ear aid in the worse ear",
+      "Bilateral receiver-in-canal or open-fit aids",
+      "Bilateral in-the-ear aids",
+      "Bilateral behind-the-ear aids with closed moulds",
+      "A bone-anchored device"
+     ],
+     "a": 1,
+     "ex": "An air-conduction aid suits sensorineural loss with useful speech understanding. Patients do well with speech discrimination of at least about 50% and a wide dynamic range. Receiver-in-canal and open-fit aids suit high-frequency loss with good low tones and avoid the occlusion effect. Behind-the-ear aids are the most versatile, and the choice for children because the mould can be changed as the ear grows. In-the-ear, in-the-canal and completely-in-canal aids are cosmetic, for mild to moderate loss in adults with good dexterity. Body-worn aids are high powered and now rare. Bilateral fitting gives the head shadow effect, binaural summation (about 3 dB louder), squelch (better hearing in noise) and localisation. Aids have a microphone, amplifier and receiver with digital processing that shapes gain by frequency and compresses loud sounds.",
+     "no": [
+      "He has a symmetrical loss; one aid loses the benefits of two ears, and in-the-ear aids block the canal.",
+      null,
+      "These occlude the canal and suit mild to moderate loss; open fit avoids occlusion when low tones are good.",
+      "Closed moulds occlude a canal whose low tones are good, causing the occlusion effect.",
+      "His canals and middle ears are normal."
+     ],
+     "f": [
+      "ha1",
+      "ha2",
+      "ov3",
+      "ov1"
+     ],
+     "sec": "Hearing aids"
+    },
+    {
+     "info": "He returns saying soft speech is missed but loud sounds are painful, his own voice booms, and the aid whistles.",
+     "q": "What explains each complaint?",
+     "o": [
+      "A faulty aid that needs replacing",
+      "Recruitment, occlusion effect and feedback",
+      "Wax, a blocked vent and a flat battery",
+      "A retrocochlear tumour",
+      "Non-organic loss"
+     ],
+     "a": 1,
+     "ex": "Recruitment is abnormal growth of loudness in a cochlear loss, which narrows the dynamic range: soft sounds are missed but loud sounds are intolerable. Compression circuits help. The occlusion effect is a blocked canal making the patient's own voice boom. Venting reduces it, but also loses low-frequency gain. Feedback is whistling from sound leaking back to the microphone, helped by better moulds and feedback cancellation. Beyond devices, rehabilitation includes loop systems, FM and remote microphones, alerting devices, speech reading and auditory training. A Cochrane review found aids improve quality of life and communication, and in the ACHIEVE trial hearing intervention slowed cognitive decline in older adults at higher risk of dementia.",
+     "no": [
+      "These are expected effects of fitting, each with a fix.",
+      null,
+      "Wax and batteries do not explain intolerance of loud sound.",
+      "These are device and cochlear effects.",
+      "The complaints are real and typical."
+     ],
+     "f": [
+      "ha2",
+      "ov2"
+     ],
+     "sec": "Hearing aids"
+    },
+    {
+     "info": "His wife's audiogram shows a 25 dB asymmetry, worse on the left, with no explanation. She wants an aid.",
+     "q": "What must happen first?",
+     "o": [
+      "Fit the aid and review in a year",
+      "MRI to exclude a retrocochlear cause",
+      "A bone-anchored device on the left",
+      "A CROS aid",
+      "Repeat the audiogram in two years"
+     ],
+     "a": 1,
+     "ex": "Fitting an aid to an asymmetric loss without excluding a retrocochlear cause is a named pitfall.",
+     "no": [
+      "The asymmetry needs investigating first.",
+      null,
+      "This is not indicated.",
+      "The left ear still has usable hearing, and the cause is unknown.",
+      "The asymmetry needs investigating now."
+     ],
+     "f": [
+      "pit"
+     ],
+     "sec": "For the examination"
+    }
+   ],
+   "take": "Use open-fit aids for high-frequency loss, and fit both ears. Recruitment, occlusion and feedback each have a fix. Scan an asymmetric loss before fitting."
+  },
+  {
+   "id": "rh2",
+   "title": "Ears that always discharge",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 50-year-old has bilateral chronic discharging ears after several operations, with a mixed loss. Every air-conduction aid makes the ears discharge. Bone conduction is stable and within the fitting range.",
+   "steps": [
+    {
+     "q": "What device suits her?",
+     "o": [
+      "A cochlear implant",
+      "A bone-conduction device",
+      "A middle ear implant",
+      "A CROS aid",
+      "An auditory brainstem implant"
+     ],
+     "a": 1,
+     "ex": "Bone-conduction devices vibrate the skull directly, reaching both cochleas and bypassing the canal and middle ear. Indications are chronic discharging ears that cannot tolerate an aid, canal atresia and microtia, conductive or mixed loss where surgery is unsuitable, and single-sided deafness with a good other ear (about 20 dB or better). In aural atresia a headband aid is started by about six months, with a definitive implant at about four to five years. UK criteria require a conductive or mixed loss or single-sided deafness, bone conduction in the fitting range and stable (no more than 15 dB change at two or more frequencies over two years), failure of a conventional or CROS aid after at least four weeks, and benefit from a headband trial of at least 14 days.",
+     "no": [
+      "Her cochleas still work; the problem is the discharging canal and middle ear.",
+      null,
+      "Chronic discharge makes the middle ear unsuitable.",
+      "Both ears are affected.",
+      "Her cochlear nerves work."
+     ],
+     "f": [
+      "bc2",
+      "bc3",
+      "ov1"
+     ],
+     "sec": "Bone-conduction devices"
+    },
+    {
+     "info": "The device is shown.",
+     "img": {
+      "k": "fig:d20-3",
+      "mod": "Diagram",
+      "cap": "A bone-anchored device: titanium fixture, abutment and sound processor.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 20.3"
+     },
+     "q": "Which statement about the types and practicalities is correct?",
+     "o": [
+      "Skin-drive devices transmit the most energy",
+      "Osseointegration takes about three months",
+      "Osseointegration takes about a week",
+      "It restores sound localisation",
+      "Children integrate faster than adults"
+     ],
+     "a": 1,
+     "ex": "Conventional bone-conduction aids sit on a headband or spectacles. Skin-drive (passive transcutaneous, magnetic) devices such as Baha Attract and the adhesive Adhear pass vibration through intact skin and lose energy, so they are being superseded. Direct-drive devices are percutaneous, with an abutment through the skin onto an osseointegrated titanium implant (Baha Connect, Ponto), or active transcutaneous, with the vibrator implanted under intact skin (Bonebridge, Osia). Osseointegration takes about three months, longer in children. Complications include failed integration and skin reactions around the abutment. A bone-anchored device does not restore localisation.",
+     "no": [
+      "They lose energy through the skin and are being superseded.",
+      null,
+      "It takes about three months, longer in children.",
+      "A bone-anchored device does not restore localisation.",
+      "Children take longer."
+     ],
+     "f": [
+      "bc1",
+      "bc3"
+     ],
+     "sec": "Bone-conduction devices"
+    }
+   ],
+   "take": "Chronically discharging ears need a bone-conduction device. Run a headband trial first, and allow about three months for osseointegration."
+  },
+  {
+   "id": "rh3",
+   "title": "Deaf in one ear",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 35-year-old has a dead right ear after sudden hearing loss. The left ear is normal. He struggles in noisy meetings and cannot tell where sound comes from.",
+   "steps": [
+    {
+     "q": "What is the first option to try?",
+     "o": [
+      "Nothing helps a dead ear",
+      "A CROS aid first",
+      "A bone-anchored device straight away",
+      "An air-conduction aid in the dead ear",
+      "An auditory brainstem implant"
+     ],
+     "a": 1,
+     "ex": "For single-sided deafness, consider a CROS aid, a bone-anchored device, or a cochlear implant. A CROS aid has a microphone on the deaf side that sends sound wirelessly to the better ear, and BiCROS adds amplification for a better ear that also has some loss. Dhingra says bone-anchored devices have replaced CROS aids, while Lee keeps CROS as an option. In practice a CROS aid is tried first (at least four weeks under UK criteria), a bone-conduction device follows a headband trial, and a cochlear implant, which gives better localisation and speech in noise in comparative studies, is increasingly offered.",
+     "no": [
+      "Several options route sound or restore input.",
+      null,
+      "A CROS aid is tried first, then a headband trial before a bone-conduction implant.",
+      "A dead ear cannot use amplification.",
+      "His cochlear nerve works."
+     ],
+     "f": [
+      "cr1",
+      "ov1"
+     ],
+     "sec": "Bone-conduction devices"
+    },
+    {
+     "info": "A 60-year-old with moderate to severe sensorineural loss cannot wear conventional aids because of recurrent canal eczema.",
+     "q": "What could suit her?",
+     "o": [
+      "A cochlear implant",
+      "A middle ear implant",
+      "An auditory brainstem implant",
+      "No option exists",
+      "An open-fit aid"
+     ],
+     "a": 1,
+     "ex": "A middle ear implant fixes a transducer to an ossicle or the round window, driven electromagnetically or piezoelectrically. The commonest, the Vibrant Soundbridge, has a floating mass transducer that drives the incus, stapes or round window. It suits adults with moderate to severe sensorineural or mixed loss who are unhappy with or cannot wear conventional aids but have a cochlea worth amplifying, and some conductive losses. The canal is left open.",
+     "no": [
+      "Her loss is moderate to severe, not profound with poor discrimination.",
+      null,
+      "Her nerve works.",
+      "A middle ear implant suits this.",
+      "Anything in the canal aggravates the eczema."
+     ],
+     "f": [
+      "mi1"
+     ],
+     "sec": "Middle ear implants"
+    }
+   ],
+   "take": "For single-sided deafness, try CROS first, then a bone-conduction device. A cochlear implant gives the best localisation."
+  },
+  {
+   "id": "rh4",
+   "title": "Profound loss and an implant",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 58-year-old postlingually deafened woman has bilateral profound loss, 90 dB HL at all frequencies, and scores 20% on Arthur Boothroyd words with well-fitted aids.",
+   "steps": [
+    {
+     "q": "Does she meet criteria, and what does the implant stimulate?",
+     "o": [
+      "No; she needs stronger aids",
+      "Yes; it stimulates spiral ganglion cells",
+      "Yes; it stimulates the hair cells",
+      "No; she is too old",
+      "Yes; via an array in the scala vestibuli"
+     ],
+     "a": 1,
+     "ex": "A cochlear implant suits severe to profound loss with poor speech understanding. An external microphone and processor convert sound into electrical patterns, sent across the skin to an internal receiver, which stimulates the spiral ganglion cells through an electrode array in the scala tympani. Place coding is reproduced, with basal electrodes for high pitches and apical for low. NICE TA566 uses severe to profound loss (80 dB HL at two or more frequencies) with inadequate benefit from aids (Arthur Boothroyd words 50% or less). Another widely used set is an aided sentence score of 50% or less in the ear to be implanted and 60% or less best-aided. Duration of deafness and pre-operative speech scores explain most of the variation in outcome, and postlingually deafened adults often achieve high sentence scores.",
+     "no": [
+      "Aids already fail her.",
+      null,
+      "It bypasses the hair cells.",
+      "Age is not a barrier.",
+      "The array sits in the scala tympani."
+     ],
+     "f": [
+      "ci2",
+      "ci1",
+      "ci4",
+      "ov1"
+     ],
+     "sec": "Cochlear implants"
+    },
+    {
+     "q": "Which finding at assessment would contraindicate an implant?",
+     "o": [
+      "Audiogram only",
+      "Complete cochlear ossification",
+      "Age over 50",
+      "A previous tympanoplasty",
+      "Postlingual deafness"
+     ],
+     "a": 1,
+     "ex": "Assessment includes medical review, audiology with an aid trial, MRI to show the cochlear nerve and a fluid-filled cochlea, HRCT for bony anatomy, malformations, a narrow internal auditory canal (under 3 mm) and surgical hazards, and psychological and speech assessment. Contraindications are complete cochlear or labyrinthine aplasia (Michel), complete ossification, and an absent cochlear nerve. Retrocochlear disease is a relative contraindication.",
+     "no": [
+      "Imaging and more are needed.",
+      null,
+      "Age is not a contraindication.",
+      "This is not a contraindication.",
+      "Postlingual adults do best."
+     ],
+     "f": [
+      "ci5"
+     ],
+     "sec": "Cochlear implants"
+    },
+    {
+     "q": "How is the array placed?",
+     "o": [
+      "Through the external canal only",
+      "Mastoid, facial recess, scala tympani",
+      "Through the middle cranial fossa",
+      "Fast insertion to limit trauma",
+      "Suction perilymph before insertion"
+     ],
+     "a": 1,
+     "ex": "The operation is a cortical mastoidectomy, posterior tympanotomy through the facial recess, entry into the scala tympani through the round window or a cochleostomy, slow insertion of the array, sealing, and testing of the device. Dhingra describes a cochleostomy and Lee prefers the round window; both reach the scala tympani. Soft surgery aims to preserve the cochlea and residual hearing: a flexible array, the round window route, slow insertion over minutes to avoid basilar membrane rupture, no suction of perilymph, and steroids. In an ossified cochlea the basal turn is drilled out or a split array used.",
+     "no": [
+      "The route is through the mastoid.",
+      null,
+      "This is not the route.",
+      "Slow insertion over minutes protects the cochlea.",
+      "Suction of perilymph is avoided in soft surgery."
+     ],
+     "f": [
+      "ci6"
+     ],
+     "sec": "Cochlear implants"
+    },
+    {
+     "q": "What happens after surgery?",
+     "o": [
+      "Switched on at once; nothing else",
+      "Activation at two to four weeks; vaccinate",
+      "No vaccination is needed",
+      "Mapping is done once only",
+      "Sound is perfect from activation"
+     ],
+     "a": 1,
+     "ex": "The device is activated at about two to four weeks, followed by repeated mapping of each electrode and intensive auditory therapy, and sound quality improves over three to six months. Implant recipients are vaccinated against pneumococcus (a conjugate vaccine such as PCV15, PCV20 or PCV21, followed where the national schedule advises by PPSV23 at least eight weeks later), because meningitis is commoner in implanted children, especially with malformations or a CSF leak. Forgetting pneumococcal vaccination is a named pitfall.",
+     "no": [
+      "It needs activation and mapping over months.",
+      null,
+      "Meningitis risk means pneumococcal vaccination.",
+      "Mapping is repeated.",
+      "It improves over three to six months."
+     ],
+     "f": [
+      "ci7",
+      "pit"
+     ],
+     "sec": "Cochlear implants"
+    },
+    {
+     "info": "Years later, she bumps her head and the implant stops working. A skull X-ray of a similar case is shown.",
+     "img": {
+      "k": "bk3_40",
+      "mod": "X-ray",
+      "cap": "Dysfunction of the cochlear implant after head trauma. Plain film, lateral skull view. This view demonstrates dislocation of the magnet (1) from its silicone sheet in the middle of the ring (2). The magnet is important for the fixation of the outer transmission coil and adequate transmission of energy and sound information. There is a clear view of the pneumatized and aerated mastoid (3) and the reference electrode (4). The intracochlear electrode is well positioned, although it is not very well seen on this view.",
+      "src": "Dunnebier, Imaging for Otolaryngologists · Fig. 3.40"
+     },
+     "q": "How is a failed device managed?",
+     "o": [
+      "Device failure never happens",
+      "Revision through the same track",
+      "Facial stimulation means removal",
+      "Revision is impossible",
+      "Meningitis is not a risk"
+     ],
+     "a": 1,
+     "ex": "Complications include flap breakdown and device extrusion; device failure, about 4% over a lifetime, revised through the same track; facial nerve injury (under 1%) and facial stimulation, managed by switching off electrodes; taste change, vertigo and tinnitus; CSF gusher, especially with malformations; and meningitis. Inner ear malformations raise the risk of an anomalous facial nerve, gusher and meningitis. Auditory neuropathy can do well with an implant. Acute otitis media in an implanted child is treated promptly, intravenously if severe.",
+     "no": [
+      "It occurs in about 4% over a lifetime.",
+      null,
+      "Electrodes are switched off.",
+      "Revision is through the same track.",
+      "Meningitis is a known risk."
+     ],
+     "f": [
+      "ci8"
+     ],
+     "sec": "Cochlear implants"
+    }
+   ],
+   "take": "An implant is for 80 dB loss with poor aided speech. Insert it gently, vaccinate against pneumococcus, and expect mapping over months."
+  },
+  {
+   "id": "rh5",
+   "title": "After meningitis, and without a nerve",
+   "kind": "Paediatric",
+   "level": "Hard",
+   "stem": "A 2-year-old recovering from pneumococcal meningitis has new bilateral profound loss. Another patient, with neurofibromatosis type 2, has lost both cochlear nerves to tumours and surgery.",
+   "steps": [
+    {
+     "info": "CT of a child implanted late after meningitis is shown.",
+     "img": {
+      "k": "bk3_42",
+      "mod": "CT",
+      "cap": "CT, axial.A mastoidectomy was performed to drain the infection (1). At a later stage, a cochlear implant was inserted in the basal turn of the cochlea (2). The middle and superior cochlear turns show ossification, which was found preoperatively and on this postoperative CT. Hearing results were quite poor, probably due to this partial implantation as well as possible auditory nerve pathology.",
+      "src": "Dunnebier, Imaging for Otolaryngologists · Fig. 3.42"
+     },
+     "q": "How should the child be managed?",
+     "o": [
+      "A three to six month aid trial first",
+      "Implant urgently, both sides",
+      "Wait a year for spontaneous recovery",
+      "A bone-anchored device",
+      "An auditory brainstem implant first"
+     ],
+     "a": 1,
+     "ex": "Children with severe to profound loss and little benefit after a three to six month trial of aids are candidates. The trial is waived after meningitis, when ossification threatens. Children with profound bilateral loss are implanted on both sides simultaneously (NICE also recommends bilateral simultaneous implants for adults with additional disabilities such as blindness). Dhingra implants from twelve months and Lee says earlier is safe and may help language, so in practice implant ideally by about 12 months, from about 9 months in many centres. Children implanted early commonly join mainstream schools, while prelingually deaf adults gain mostly sound awareness, because the window for language (birth to about two years) has passed. Delaying implantation after meningitis is a named pitfall.",
+     "no": [
+      "The trial is waived after meningitis because the cochlea may ossify.",
+      null,
+      "Delay risks ossification.",
+      "The cochleas, not the middle ear, are the problem.",
+      "The cochlear nerve is likely intact."
+     ],
+     "f": [
+      "ci3",
+      "ci4",
+      "pit"
+     ],
+     "sec": "Cochlear implants"
+    },
+    {
+     "q": "What can help the patient with NF2?",
+     "o": [
+      "A cochlear implant",
+      "An auditory brainstem implant",
+      "A powerful hearing aid",
+      "A CROS aid",
+      "No option exists"
+     ],
+     "a": 1,
+     "ex": "An auditory brainstem implant places an electrode on the cochlear nucleus, through the lateral recess of the fourth ventricle, when a cochlear implant cannot work: neurofibromatosis type 2, cochlear or nerve aplasia, or severe or complete cochlear ossification after meningitis or fracture. Results are more modest than with cochlear implants.",
+     "no": [
+      "There is no cochlear nerve to carry the signal.",
+      null,
+      "There is no nerve to carry sound.",
+      "There is no hearing ear.",
+      "A brainstem implant can help."
+     ],
+     "f": [
+      "ab1"
+     ],
+     "sec": "Auditory brainstem implant"
+    }
+   ],
+   "take": "Implant urgently after meningitis, without an aid trial. With no cochlear nerve, only a brainstem implant can help."
+  }
+ ]
+}

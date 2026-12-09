@@ -572,7 +572,8 @@ def hub_files():
     """Practice hub scripts in load order: core, topic list, question banks, then the hub itself."""
     d = os.path.join(WWW, 'hub')
     banks = sorted(f for f in os.listdir(d) if f.startswith('qbank-') and f.endswith('.js'))
-    return ['hub/qcore.js', 'hub/topics.js'] + ['hub/' + f for f in banks], ['hub/hub.js', 'hub/hub.css']
+    cases = ['hub/cases/index.js'] if os.path.exists(os.path.join(d, 'cases', 'index.js')) else []
+    return ['hub/qcore.js', 'hub/topics.js'] + ['hub/' + f for f in banks] + cases, ['hub/hub.js', 'hub/hub.css']
 
 
 def build_hub():
