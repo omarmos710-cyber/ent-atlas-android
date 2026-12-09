@@ -255,6 +255,7 @@ function vHub(arg){const h=HS();if(arg&&TABS.some(t=>t[0]===arg))h.tab=arg;const
  <div class="h-tabs" role="tablist">${TABS.map(([k,l])=>`<button role="tab" aria-selected="${k===tab}" data-htab="${k}">${l}</button>`).join("")}</div>
  <div class="h-list" role="tabpanel">${L[tab].join("")}</div>
  ${tab==="fix"?(W.length?`<section class="h-sec"><div class="h-sech"><h2>Weakest topics</h2><small>tap for 10 questions</small></div>${W.map(w=>bar(kname(w.k),w.s,w.n,`data-hweak="${E(w.k)}"`)).join("")}</section>`:`<p class="h-empty">Answer a few questions and your weakest topics will gather here.</p>`):""}`}
+document.addEventListener("toggle",e=>{const d=e.target;if(d.classList&&d.classList.contains("k-ptop")&&d.open)document.querySelectorAll("details.k-ptop[open]").forEach(x=>{if(x!==d)x.open=false})},true);
 EXTRA.study=vHub;EXTRA.map=vMap;
 
 /* ======================= SETUP SHEETS ======================= */
@@ -280,13 +281,26 @@ function scopeRows(mode,S){const clinOnly=mode!=="mcq";const cnt=s=>mode==="pic"
  if(inA&&!clinOnly){h+=`<div class="h-field"><span class="h-fl">Region</span><div class="h-chips h-tchips">${chip(s==="anat",`data-hs="${mode}|s|anat"`,"Any region")}${REGIONS.filter(r=>!r.id.startsWith("cl-")).map(r=>[r,cnt("r:"+r.id)]).filter(x=>x[1]).map(([r,n])=>chip(s==="r:"+r.id,`data-hs="${mode}|s|r:${r.id}"`,r.name,n)).join("")}</div></div>`}
  return h}
 const opts=(mode,key,label,list,S)=>`<div class="h-field"><span class="h-fl">${label}</span><div class="h-chips">${list.map(([v,l])=>chip(S[key]===v,`data-hs="${mode}|${key}|${v}"`,l)).join("")}</div></div>`;
+/* clinical cases: pick a specialty, then open a topic to see its cases by title, or start a random run */
+function caseSheet(S){const s=S.s,g=s.startsWith("g:")?s.slice(2):s.startsWith("t:")?tgroup(s.slice(2)):"";
+ const cnt=x=>pool("case",Object.assign({},S,{s:x})).length,I=window.CASEIDX||{},h=HS().k||{};
+ let out=`<div class="h-field"><span class="h-fl">Specialty</span><div class="h-chips">${chip(s==="clin","data-hs=\"case|s|clin\"","All",cnt("clin"))}${GK.map(k=>[k,cnt("g:"+k)]).filter(x=>x[1]).map(([k,c])=>chip(k===g,`data-hs="case|s|g:${k}"`,GN[k],c)).join("")}</div></div>`;
+ out+=`<div class="h-field"><span class="h-fl">Random run</span><div class="h-chips">${[[1,"1 case"],[3,"3 cases"],[5,"5 cases"]].map(([v,l])=>chip(S.n===v,`data-hs="case|n|${v}"`,l)).join("")}</div><small class="k-hint">${g?"Mixed from "+E(GN[g]):"Mixed from every specialty"}. Use the button at the bottom.</small></div>`;
+ const tps=g?topics(g).filter(id=>cnt("t:"+id)):[];
+ out+=`<div class="h-field"><span class="h-fl">Choose a case</span>${g?(tps.length?"":`<p class="h-empty">No cases here yet.</p>`):`<p class="k-hint">Pick a specialty above, then open a topic to see its cases by title.</p>`}<div class="k-pick">${tps.map(tp=>{const B=I[tp];
+  if(!B){return `<button class="k-ptop k-plain" data-hgo="case|t:${tp}"><b>${E(tname(tp))}</b><small>${cnt("t:"+tp)} short case${cnt("t:"+tp)>1?"s":""}</small></button>`}
+  const dn=B[4].filter(c=>h["cb-"+tp+"-"+c[0]]).length;
+  return `<details class="k-ptop"><summary><b>${E(tname(tp))}</b><small>${B[0]} cases${dn?` · ${dn} done`:""}</small></summary><div class="k-plist">${B[4].map((c,i)=>{const r=h["cb-"+tp+"-"+c[0]];
+   return `<button class="k-pc" data-kpick="${tp}|${i}"><span class="k-pn">${i+1}</span><span class="k-pt"><b>${E(c[1])}</b><small>${E(c[2])} · ${E(c[3])} · ${c[4]} decision${c[4]>1?"s":""}</small></span>${r?`<em class="h-tag">${r.s}/${r.n}</em>`:""}</button>`}).join("")}
+   <button class="linkbtn k-pall" data-go="hub:kt-${tp}">Topic page: progress and coverage map</button></div></details>`}).join("")}</div></div>`;
+ return out}
 function vSetup(mode){const [t,lede]=MODES[mode];const S=set(mode,DEF[mode]);let body="",n=0,label="";
  if(mode==="pic"){body=`<div class="h-field"><span class="h-fl">Figures</span><div class="h-chips">${[["all","Everything"],["clin","Clinical articles"],["anat","Anatomy atlas"]].concat(GK.map(g=>["g:"+g,GN[g]])).map(([k,l])=>chip(S.s===k,`data-hs="pic|s|${k}"`,l)).join("")}</div></div>`+opts(mode,"n","Questions",[[5,"5"],[10,"10"],[20,"20"]],S);label=`Start · ${S.n} pictures`;n=1}
  else{body=scopeRows(mode,S);const P=pool(mode,S);n=P.length;
   if(mode==="mcq"){body+=opts(mode,"n","Questions",[[5,"5"],[10,"10"],[20,"20"],[40,"40"]],S)+opts(mode,"f","Include",[["mix","All"],["new","Not seen yet"],["miss","Got wrong before"]],S)+opts(mode,"m","Mode",[["prac","Practice: answers as you go"],["timed","Timed: answers at the end"]],S);label=n?`Start · ${Math.min(S.n,n)} of ${n} questions`:"No questions match"}
   if(mode==="viva"){body+=opts(mode,"n","Questions",[[5,"5"],[10,"10"],[15,"15"]],S)+opts(mode,"t","Time per question",[[60,"1 min"],[90,"1½ min"],[120,"2 min"],[0,"No timer"]],S);label=n?`Start · ${Math.min(S.n,n)} of ${n} questions`:"No viva questions here yet"}
   if(mode==="essay"){body+=opts(mode,"t","Time",[[10,"10 min"],[15,"15 min"],[20,"20 min"],[0,"No timer"]],S);label=n?`Start · 1 of ${n} essays`:"No essays here yet"}
-  if(mode==="case"){body+=opts(mode,"n","Cases",[[1,"1"],[3,"3"],[5,"5"]],S);label=n?`Start · ${Math.min(S.n,n)} of ${n} cases`:"No cases here yet"}}
+  if(mode==="case"){body=caseSheet(S);label=n?`Random · ${Math.min(S.n,n)} of ${n} cases`:"No cases here yet"}}
  V().innerHTML=`<div class="hero"><span class="eyebrow"><button class="linkbtn h-up" data-go="study">Practise</button></span><h1>${t}</h1><p class="lede">${lede}</p></div>
  <section class="h-sheet">${body}</section><div class="qfoot2"><button class="btn primary wide" data-hstart="${mode}" ${n?"":"disabled"}>${E(label)}</button></div>`}
 function startMode(mode){const S=set(mode,DEF[mode]);
@@ -500,10 +514,11 @@ function vKCov(tp){const I=KB(tp);if(!I)return go("hub:case");
  const ids=Object.keys(B.facts);
  V().innerHTML=`<div class="hero"><span class="eyebrow"><button class="linkbtn h-up" data-go="hub:kt-${E(tp)}">${E(tname(tp))} · cases</button></span><h1>Coverage map</h1><p class="lede">The article split into ${ids.length} teaching points. Each shows the case and decision that test it: 5.3 means case 5, decision 3.</p></div>
  <section class="h-sec k-cov">${ids.map(f=>`<div class="k-fact"><span>${kmd(B.facts[f])}</span><em>${(B.cov[f]||[]).join(" · ")}</em></div>`).join("")}</section>`}
-function kStart(tp,list){kLoad([tp]).then(()=>{CS={c:list.map(i=>kFull({tp,i})).filter(Boolean),ci:0,qi:0,ans:{},title:tname(tp),back:"hub:kt-"+tp,hide:!!HS().khide};go("hub:caserun")}).catch(()=>toast("The cases could not load. Check your connection and try again."))}
+function kStart(tp,list,back){kLoad([tp]).then(()=>{CS={c:list.map(i=>kFull({tp,i})).filter(Boolean),ci:0,qi:0,ans:{},title:tname(tp),back:back||"hub:kt-"+tp,hide:!!HS().khide};go("hub:caserun")}).catch(()=>toast("The cases could not load. Check your connection and try again."))}
 /* runs before the hub's own click handler (window capture comes first), so a finished case can return to its topic list */
 addEventListener("click",e=>{const T=x=>e.target.closest(x);let b;
  if(b=T("[data-kone]")){e.preventDefault();const [tp,i]=b.dataset.kone.split("|");kStart(tp,[+i]);return}
+ if(b=T("[data-kpick]")){e.preventDefault();const [tp,i]=b.dataset.kpick.split("|");kStart(tp,[+i],"hub:case");return}
  if(b=T("[data-kall]")){e.preventDefault();const tp=b.dataset.kall;kStart(tp,KB(tp)[4].map((_,i)=>i));return}
  if(!CS)return;
  if(T("[data-kstem]")){CS.open=1;vKase();return}
