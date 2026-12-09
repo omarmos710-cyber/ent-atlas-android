@@ -1,0 +1,639 @@
+{
+ "topic": "deepneck",
+ "facts": {
+  "sm1": "Deaths from deep neck infection come from a lost airway, spread to the mediastinum and an eroded or thrombosed great vessel: secure the airway, contrast CT, broad-spectrum antibiotics with anaerobic cover, drain the pus",
+  "an1": "Deep cervical fascia: superficial (investing) layer enclosing sternomastoid, trapezius, submandibular and parotid glands; middle (visceral) layer around larynx, trachea, pharynx, oesophagus and thyroid (buccopharyngeal part over the constrictors); deep layer = prevertebral fascia with the alar fascia in front; all three form the carotid sheath",
+  "an2": "Spaces: parotid, submandibular (sublingual, submandibular, submental), peritonsillar, parapharyngeal, retropharyngeal (behind buccopharyngeal, in front of alar fascia, skull base to about T2), danger (between alar and prevertebral, to the diaphragm), prevertebral (to the coccyx; TB and spinal infection), visceral (into mediastinum; oesophageal perforation, thyroiditis, surgery), carotid sheath, masticator (second and third molars)",
+  "an3": "Routes to the chest: retropharyngeal to superior mediastinum, danger space to the diaphragm, carotid sheath (Lincoln highway) to the root of the neck; the parapharyngeal space connects with retropharyngeal, submandibular, parotid, carotid and visceral spaces (crossroads)",
+  "et1": "Sources: dental commonest in adults, pharyngeal and tonsillar in children; also nodes, sinusitis, Bezold, sialadenitis, trauma, intubation, endoscopy, foreign bodies, IV drug injection, infected congenital cysts; an adult neck abscess may be a necrotic metastasis from oropharyngeal cancer",
+  "et2": "Organisms: mixed aerobic and anaerobic mouth flora (viridans and group A streptococci, peptostreptococci, staphylococci, Bacteroides, Fusobacterium); MRSA common in infants; Gram-negatives in diabetics and immunosuppressed; TB and actinomycosis in chronic abscesses",
+  "dx1": "Assessment: history of pain, fever, odynophagia, drooling, voice change, trismus, breathing difficulty, recent dental work, trauma, intubation, diabetes; examine teeth, floor of mouth, tonsils, posterior wall, trismus, crepitus, cranial nerves; flexible endoscopy for voice change, dyspnoea, stridor or unexplained dysphagia; saturation can be normal with a critical airway; bloods incl. glucose, HbA1c, cultures",
+  "dx2": "Imaging: contrast CT is key (spaces, abscess versus phlegmon, gas, mediastinitis, jugular thrombosis; clinical examination misjudges spaces); lateral neck X-ray shows prevertebral swelling (over about 7 mm at C2 in adults, more than half a vertebral body in children); chest film for mediastinitis and aspiration; ultrasound in children and to guide aspiration; MRI and MR angiography for intracranial or vascular complications; OPG for dental source; pus culture",
+  "mg1": "Airway first: sit up, humidified oxygen, steroids and nebulised adrenaline buy time; if narrowed by more than half secure by awake fibreoptic intubation or tracheostomy under local anaesthesia; never paralyse a patient whose airway you cannot see; never send a threatened airway to CT unaccompanied",
+  "mg2": "IV fluids; IV antibiotics at once: co-amoxiclav 1.2 g IV every 8 hours or ceftriaxone 2 g daily with metronidazole 500 mg every 8 hours, often 10 to 14 days total; clindamycin 600 to 900 mg IV every 8 hours in allergy and small children; vancomycin for MRSA; antipseudomonal or piperacillin-tazobactam 4.5 g every 8 hours in immunosuppression, diabetes or necrotising infection; children co-amoxiclav 30 mg/kg every 8 hours (maximum 1.2 g) or ceftriaxone 50 to 80 mg/kg with metronidazole; dexamethasone 8 mg IV every 8 hours and nebulised adrenaline 1:1000 5 ml buy time; adjust to cultures",
+  "mg3": "Drain when there is an abscess in a fascial space, gas, a threatened airway, or no improvement after 48 to 72 hours; small contained abscesses and phlegmon, especially in children, often settle on antibiotics; remove the source; control diabetes (more multi-space spread, complications and Klebsiella)",
+  "mg4": "Image-guided aspiration suits a single unilocular abscess in a stable patient; multi-space, multiloculated, gas-forming collections or a threatened airway need open drainage",
+  "ev1": "Evidence: a systematic review of 60 adult studies found contrast CT in 78% and open drainage usual with almost no randomised evidence; in children antibiotics alone may treat selected abscesses (weak evidence); diabetes doubled multi-space spread (risk ratio 1.96) and complications (2.42) with more Klebsiella",
+  "cx1": "Mediastinitis from retropharyngeal or danger spaces: chest pain, dyspnoea, tachycardia, wide mediastinum; high mortality; combined cervical and thoracic drainage improves survival",
+  "cx2": "Lemierre syndrome: septic thrombophlebitis of the internal jugular after pharyngitis, usually Fusobacterium necrophorum; swinging fevers, tenderness along sternomastoid, septic emboli to lungs and joints; filling defect on contrast CT; two to three weeks of IV antibiotics; anticoagulation debated; ligation if deteriorating",
+  "cx3": "Carotid erosion (mycotic pseudoaneurysm or rupture): sentinel bleed from mouth, nose or ear, pulsatile swelling, Horner syndrome or lower cranial nerve palsies; angiography then ligation or stenting",
+  "cx4": "Necrotising fasciitis in elderly, diabetic and immunosuppressed, usually dental: spreading peau d'orange erythema, crepitus, gas on CT; resuscitation, broad antibiotics, repeated debridement to bleeding tissue; cavernous sinus thrombosis from upper teeth or face via valveless ophthalmic veins: fever, orbital pain, proptosis, ophthalmoplegia, dilated pupil",
+  "cx5": "After an adult neck abscess settles, examine the upper aerodigestive tract: a cystic abscess may be a necrotic node from HPV oropharyngeal cancer or an infected branchial cyst hiding one",
+  "lu1": "Ludwig anatomy: sublingual (above mylohyoid), submandibular (below mylohyoid) and submental spaces; roots of premolars and first molar above the mylohyoid line drain to the sublingual space, second and third molars below to the submandibular space; spaces communicate behind the mylohyoid and across the midline",
+  "lu2": "Ludwig's angina: rapidly spreading bilateral cellulitis of submandibular, sublingual and submental spaces usually without a discrete abscess; dental in about 80%, also sialadenitis, floor of mouth injury, mandibular fracture; odynophagia, drooling, trismus, raised floor of mouth pushing the tongue up and back, woody bilateral swelling, muffled voice, sitting forward",
+  "lu3": "Ludwig management: secure the airway (awake fibreoptic or tracheostomy under LA) before it is lost; never lie flat or sedate; IV antibiotics and steroids; drain intraorally if sublingual only, externally via transverse submandibular incision opening the mylohyoid for submandibular and submental involvement, often serous fluid yet decompression relieves the airway; extract the tooth; complications spread to deep spaces and mediastinum, obstruction, septicaemia, aspiration",
+  "rp1": "Retropharyngeal space between buccopharyngeal and alar fascia, divided by a midline raphe into spaces of Gillette with nodes draining nose, sinuses, adenoids, nasopharynx and middle ear that regress after about four or five years; acute abscess mostly under three to five from node suppression; adults from penetrating injury (fish bones, instruments), rarely mastoid pus",
+  "rp2": "Acute retropharyngeal abscess: fever, irritability, refusal to feed, dysphagia, drooling, stridor, croupy cough, torticollis and neck stiffness with head extended (torticollis best single indicator in children), bulge to one side of the midline posterior wall; lateral X-ray with neck extended shows wide prevertebral shadow, sometimes gas; contrast CT separates abscess from phlegmon and shows extension",
+  "rp3": "Treatment: IV antibiotics, many small abscesses resolve; drain a definite abscess transorally supine head low with gag and suction, aspirate first, vertical incision over the fluctuant point avoiding the carotid laterally; gentle intubation and pharyngeal pack; tracheostomy if airway compromised; low or extensive abscesses drained through the neck",
+  "cr1": "Chronic retropharyngeal abscess is tuberculous: midline from cervical spine caries (behind prevertebral fascia) or lateral from TB retropharyngeal nodes; mild dysphagia, fluctuant posterior wall swelling, TB nodes; X-rays show spinal disease; drain through the neck (anterior sternomastoid border low, posterior high), never through the mouth with spinal disease; antituberculous treatment with the spinal surgeon",
+  "pp1": "Parapharyngeal space: inverted pyramid from skull base to hyoid; medial buccopharyngeal fascia, lateral medial pterygoid, ramus and deep parotid, behind prevertebral fascia; styloid divides prestyloid (tonsillar fossa, medial pterygoid) from poststyloid (ICA, IJV, IX to XII, sympathetic trunk, upper deep nodes); sources tonsils, adenoids, ruptured quinsy, last lower molar, Bezold, petrositis, parotid, adjacent spaces, injury including local anaesthetic injection",
+  "pp2": "Anterior compartment: tonsil and fossa prolapse medially, marked trismus, swelling behind the angle, severe odynophagia; posterior: bulge behind the posterior pillar, IX to XII palsies and Horner, parotid swelling, little trismus; both fever, toxaemia, sore throat, torticollis",
+  "pp3": "Parapharyngeal drainage under GA (tracheostomy first if trismus severe) via horizontal incision 2 to 3 cm below the angle, blunt dissection along the medial pterygoid to the styloid, drain left; never transoral because great vessels lie in its wall; complications laryngeal oedema, jugular thrombophlebitis, retropharyngeal and mediastinal spread, carotid aneurysm and blow-out",
+  "pa1": "Parotid abscess: dehydrated, postoperative or debilitated patients with poor oral hygiene, ascending S. aureus via Stensen's duct five to seven days after surgery; red, indurated, tender gland, fluctuation hard to feel, pus from duct; ultrasound or CT shows loculi; rehydrate, sialogogues, IV antibiotics, drain via parotidectomy incision opening loculi bluntly in the line of facial nerve branches; pus can break into the parapharyngeal space",
+  "ms1": "Masticator space: between investing fascia layers around masseter, pterygoids, temporalis, with ramus, maxillary artery, inferior alveolar nerve; masseteric, pterygomandibular and temporal parts; from second and third molars; marked trismus cardinal; drained lateral to the retromolar trigone or above the zygomatic arch for the temporal space",
+  "pt1": "Pitfalls: threatened airway to the CT scanner unaccompanied, incising a parapharyngeal swelling through the mouth, draining a tuberculous prevertebral abscess transorally, calling a cystic adult neck mass an abscess without seeking a primary"
+ },
+ "cases": [
+  {
+   "id": "dn1",
+   "title": "A woody neck",
+   "kind": "On call",
+   "level": "Hard",
+   "stem": "A 41-year-old man with poorly controlled diabetes has had toothache in a lower left third molar for a week. Overnight both sides under his jaw have become hard and tender. He sits leaning forward, drooling, with a muffled voice; his floor of mouth is raised and his tongue pushed up. Saturation is 97% on air.",
+   "steps": [
+    {
+     "info": "A child with the same condition is shown.",
+     "img": {
+      "k": "fig:d52-3",
+      "mod": "Clinical photo",
+      "cap": "Ludwig's angina in a seven-year-old child.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 52.3"
+     },
+     "q": "What is the diagnosis, and why did a lower molar cause it?",
+     "o": [
+      "Submandibular sialadenitis; duct stone",
+      "Ludwig's angina; third molar roots lie below the mylohyoid",
+      "Ludwig's angina; premolar roots drain below",
+      "Quinsy; tonsillar crypt",
+      "Parotid abscess; Stensen's duct"
+     ],
+     "a": 1,
+     "ex": "Ludwig's angina is a rapidly spreading cellulitis of the submandibular, sublingual and submental spaces on both sides, usually without a discrete abscess; dental infection accounts for about 80%. The roots of the premolars and first molar lie above the mylohyoid line and drain into the sublingual space; those of the second and third molars lie below it and drain into the submandibular space, and the spaces communicate behind the mylohyoid and across the midline. Features: odynophagia, drooling, trismus, a raised floor of mouth pushing the tongue up and back, a woody-hard bilateral swelling, a muffled voice, sitting forward. Dental infection is the commonest source in adults.",
+     "no": [
+      "Bilateral woody swelling with a raised floor of mouth is Ludwig's angina.",
+      null,
+      "Premolar roots lie above the mylohyoid and drain to the sublingual space.",
+      "Quinsy is one-sided with a palatal bulge.",
+      "The swelling is below the jaw, not over the parotid."
+     ],
+     "f": [
+      "lu1",
+      "lu2",
+      "et1"
+     ],
+     "sec": "Ludwig's angina"
+    },
+    {
+     "q": "His saturation is normal. What is the priority?",
+     "o": [
+      "CT scan first; the airway is fine",
+      "Secure the airway awake, with the team present",
+      "Nasendoscopy, then observe on a ward",
+      "Rapid sequence induction in the emergency room",
+      "Oral antibiotics and review tomorrow"
+     ],
+     "a": 1,
+     "ex": "Airway first: sit him up, give humidified oxygen; steroids (dexamethasone 8 mg IV every 8 hours in adults) and nebulised adrenaline 1:1000 (5 ml) buy time. Flexible endoscopy is done for voice change, dyspnoea, stridor or unexplained dysphagia, and saturation can be normal with a critical airway. If the airway is narrowed by more than half, secure it by awake fibreoptic intubation or tracheostomy under local anaesthesia; never paralyse a patient whose airway cannot be seen, and never lie down a patient with Ludwig's angina. Sending a threatened airway to CT unaccompanied is a named pitfall.",
+     "no": [
+      "Saturation can be normal with a critical airway; a threatened airway is never sent to CT alone.",
+      null,
+      "Ludwig's with drooling and a raised floor of mouth needs the airway secured before it is lost.",
+      "Never paralyse a patient whose airway you cannot see.",
+      "This is an airway emergency needing IV treatment."
+     ],
+     "f": [
+      "mg1",
+      "lu3",
+      "dx1",
+      "pt1",
+      "sm1"
+     ],
+     "sec": "Management"
+    },
+    {
+     "q": "Which antibiotics, given his diabetes?",
+     "o": [
+      "Oral penicillin V at home",
+      "IV piperacillin-tazobactam; tight glucose",
+      "IV metronidazole on its own",
+      "IV vancomycin on its own",
+      "No antibiotics until pus is cultured"
+     ],
+     "a": 1,
+     "ex": "IV antibiotics start at once, broad-spectrum with anaerobic cover: co-amoxiclav 1.2 g IV every 8 hours, or ceftriaxone 2 g daily with metronidazole 500 mg every 8 hours; clindamycin in allergy; vancomycin for MRSA. In diabetes or necrotising infection cover is broadened (for example piperacillin-tazobactam 4.5 g every 8 hours) with tight glucose control, because diabetics have more multi-space spread and complications and more often grow Klebsiella pneumoniae (a meta-analysis found risk ratios of 1.96 and 2.42). Mouth flora are mixed: streptococci, peptostreptococci, staphylococci, Bacteroides and Fusobacterium.",
+     "no": [
+      "Severe infection needs IV broad-spectrum cover.",
+      null,
+      "Aerobes, including Klebsiella, must be covered.",
+      "This misses Gram-negatives and anaerobes.",
+      "Antibiotics start at once."
+     ],
+     "f": [
+      "mg2",
+      "mg3",
+      "et2",
+      "ev1"
+     ],
+     "sec": "Management"
+    },
+    {
+     "q": "Despite 48 hours of IV antibiotics and extraction of the tooth, the bilateral submandibular and submental swelling is worse; CT shows no discrete abscess. What now?",
+     "o": [
+      "Wait for a collection to form",
+      "External decompression below the mandible",
+      "Intraoral drainage of the sublingual space only",
+      "Change antibiotics and wait a week",
+      "Needle aspiration in clinic"
+     ],
+     "a": 1,
+     "ex": "Drainage is intraoral if confined to the sublingual space, and external for submandibular and submental involvement, through a transverse incision below the mandible with blunt opening of the mylohyoid; often only serous fluid is found, yet decompression relieves the airway. The offending tooth is extracted. Contrast CT shows the spaces, abscess against phlegmon, gas and mediastinal spread, and clinical examination alone misjudges the spaces; an orthopantomogram finds the dental source.",
+     "no": [
+      "Decompression relieves the swelling even when only serous fluid is found; waiting after failure to improve is unsafe.",
+      null,
+      "External drainage is needed for submandibular and submental involvement.",
+      "Failure to improve after 48 to 72 hours is an indication for drainage.",
+      "Multi-space infection needs open decompression."
+     ],
+     "f": [
+      "lu3",
+      "dx2",
+      "mg3"
+     ],
+     "sec": "Ludwig's angina"
+    },
+    {
+     "q": "Despite this he develops crepitus and spreading orange-peel redness over the chest wall. What now?",
+     "o": [
+      "Continue the same antibiotics",
+      "Resuscitate and debride repeatedly to bleeding tissue",
+      "Add IV clindamycin and reassess tomorrow",
+      "Ultrasound-guided needle aspiration",
+      "Hyperbaric oxygen instead of surgery"
+     ],
+     "a": 1,
+     "ex": "Necrotising fasciitis occurs in the elderly, diabetic and immunosuppressed, usually from a dental source: spreading oedematous peau d'orange erythema with crepitus and gas on CT. Treatment is resuscitation, broad-spectrum antibiotics and repeated debridement to bleeding tissue; urgent contrast CT of the neck and chest looks for descending mediastinitis. Spread to the parapharyngeal and retropharyngeal spaces and the mediastinum, airway obstruction, septicaemia and aspiration pneumonia are the other complications of Ludwig's angina.",
+     "no": [
+      "Necrotising fasciitis needs debridement.",
+      null,
+      "Necrotising fasciitis needs urgent debridement; antibiotics alone fail.",
+      "Necrotic tissue must be excised.",
+      "Debridement is essential."
+     ],
+     "f": [
+      "cx4",
+      "lu3"
+     ],
+     "sec": "Complications"
+    }
+   ],
+   "take": "In Ludwig's angina the airway comes first: keep him sitting up, intubate awake or perform a tracheostomy under local anaesthetic, and never send him to the scanner alone. Then give broad IV antibiotics, decompress externally and remove the tooth."
+  },
+  {
+   "id": "dn2",
+   "title": "The stiff-necked toddler",
+   "kind": "On call",
+   "level": "Hard",
+   "stem": "A 2-year-old boy has had a cold for a week. He is now febrile, irritable, refusing feeds and drooling, holds his head stiffly extended and has noisy breathing with a croupy cough. There is a bulge to the right of the midline on the posterior pharyngeal wall.",
+   "steps": [
+    {
+     "q": "What is the likely diagnosis, and its cause?",
+     "o": [
+      "Croup; parainfluenza",
+      "Retropharyngeal abscess; suppurating nodes",
+      "Epiglottitis; H. influenzae",
+      "Quinsy; crypta magna",
+      "Retropharyngeal abscess; fish bone"
+     ],
+     "a": 1,
+     "ex": "The retropharyngeal space lies between the buccopharyngeal fascia in front and the alar fascia behind; a midline raphe divides it into the spaces of Gillette, each with retropharyngeal nodes draining the nose, sinuses, adenoids, nasopharynx and middle ear, which regress after about four or five years. Acute abscess occurs mostly under three to five years from suppuration of these nodes; in adults it follows penetrating injury (fish bones, instruments). Features: fever, irritability, refusal to feed, drooling, stridor, croupy cough, torticollis and a stiff, extended neck (the best single indicator in children), and a bulge to one side of the midline. Pharyngeal and tonsillar infection is the usual source in children.",
+     "no": [
+      "Croup does not give a posterior wall bulge and torticollis.",
+      null,
+      "The bulge is on the posterior wall.",
+      "Quinsy is in young adults with a palatal bulge.",
+      "Penetrating injury is the cause in adults; in toddlers nodes suppurate."
+     ],
+     "f": [
+      "rp1",
+      "rp2",
+      "et1"
+     ],
+     "sec": "Acute retropharyngeal abscess"
+    },
+    {
+     "info": "A lateral radiograph of a retropharyngeal abscess is shown.",
+     "img": {
+      "k": "fig:d52-7",
+      "mod": "X-ray",
+      "cap": "Retropharyngeal abscess: widening of the prevertebral space with gas (arrow) on a lateral radiograph.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 52.7"
+     },
+     "q": "What does the lateral neck radiograph show?",
+     "o": [
+      "A thumb sign at the epiglottis",
+      "Prevertebral widening with gas",
+      "A steeple sign",
+      "Enlarged adenoid pad only",
+      "A radiopaque coin"
+     ],
+     "a": 1,
+     "ex": "A lateral soft tissue radiograph, taken with the neck extended, shows widening of the prevertebral shadow (more than half a vertebral body in children; over about 7 mm at C2 in adults), sometimes with gas or a fluid level. Contrast CT shows the abscess, distinguishes it from phlegmon and shows extension below the hyoid or into the mediastinum; ultrasound helps with superficial collections in children.",
+     "no": [
+      "That is epiglottitis.",
+      null,
+      "That is croup.",
+      "The adenoid is in the nasopharynx; the sign here is a widened prevertebral shadow.",
+      "There is no foreign body."
+     ],
+     "f": [
+      "rp2",
+      "dx2"
+     ],
+     "sec": "Diagnosis"
+    },
+    {
+     "q": "CT shows a small phlegmon without a drainable collection. What is started?",
+     "o": [
+      "Immediate external drainage",
+      "IV co-amoxiclav 30 mg/kg 8-hourly and observe",
+      "Oral amoxicillin at home with review",
+      "IV dexamethasone on its own",
+      "Oral ciprofloxacin for a week"
+     ],
+     "a": 1,
+     "ex": "Children get co-amoxiclav 30 mg/kg IV every 8 hours (maximum 1.2 g), or ceftriaxone 50 to 80 mg/kg daily with metronidazole; clindamycin suits penicillin allergy and small children; MRSA is common in infants. Small contained abscesses and phlegmon, especially in children, often settle on antibiotics alone, and pooled studies suggest this can be safe in selected children, though the evidence is weak. Drainage is for a fascial-space abscess, gas, a threatened airway or no improvement after 48 to 72 hours.",
+     "no": [
+      "Small phlegmons in children often settle on antibiotics.",
+      null,
+      "He needs admission and IV treatment.",
+      "Antibiotics are the treatment.",
+      "Anaerobes and streptococci need cover."
+     ],
+     "f": [
+      "mg2",
+      "mg3",
+      "ev1",
+      "et2"
+     ],
+     "sec": "Management"
+    },
+    {
+     "q": "Two days later CT shows a definite abscess above the hyoid, medial to the great vessels. How is it drained?",
+     "o": [
+      "Through the neck in every child",
+      "Transorally, head low, aspirate first",
+      "Sitting upright with no suction",
+      "Through a parotidectomy incision",
+      "Needle aspiration through the neck"
+     ],
+     "a": 1,
+     "ex": "A definite abscess is drained transorally with the child supine and head low, mouth held open by a gag and suction ready: aspirate first to relieve pressure, then a vertical incision over the most fluctuant point, avoiding the carotid laterally. Intubate gently to avoid rupture and pack the pharynx; tracheostomy if the airway is compromised; low or extensive abscesses are drained through the neck.",
+     "no": [
+      "Transoral drainage suits a high abscess in a child.",
+      null,
+      "Head low with suction ready prevents aspiration.",
+      "That approach is for parotid abscess.",
+      "Transoral drainage is standard for a high abscess."
+     ],
+     "f": [
+      "rp3"
+     ],
+     "sec": "Acute retropharyngeal abscess"
+    },
+    {
+     "q": "Why does this space matter for the chest?",
+     "o": [
+      "It ends at the level of the hyoid",
+      "Reaches the mediastinum; danger space lies behind",
+      "It is sealed off from all other spaces",
+      "It contains the carotid artery",
+      "It drains into the parotid space"
+     ],
+     "a": 1,
+     "ex": "The retropharyngeal space reaches the superior mediastinum (about T2); the danger space, between the alar and prevertebral fascia, runs behind it to the diaphragm; the prevertebral space runs to the coccyx; and the carotid sheath carries infection to the root of the neck. Mediastinitis presents with chest pain, dyspnoea, tachycardia and a wide mediastinum, carries high mortality, and survival improves with combined cervical and thoracic drainage. The deep fascia has superficial, middle (visceral) and deep (prevertebral, with alar) layers, all contributing to the carotid sheath.",
+     "no": [
+      "It runs to the mediastinum.",
+      null,
+      "It connects with other spaces.",
+      "The carotid lies in its own sheath.",
+      "It does not."
+     ],
+     "f": [
+      "an3",
+      "an1",
+      "an2",
+      "cx1"
+     ],
+     "sec": "Applied anatomy"
+    }
+   ],
+   "take": "A toddler with torticollis, drooling and a bulge to one side of the posterior pharyngeal wall has a retropharyngeal abscess. A phlegmon is treated with IV antibiotics, while an abscess is drained through the mouth with the head low and suction ready."
+  },
+  {
+   "id": "dn3",
+   "title": "Trismus and a swollen neck",
+   "kind": "On call",
+   "level": "Hard",
+   "stem": "A 29-year-old woman had a left quinsy that burst a week ago. She now has a high fever, cannot open her mouth more than a finger's width, and has a tender swelling behind the angle of the left jaw. Her left tonsil is pushed medially.",
+   "steps": [
+    {
+     "info": "A CT from a similar patient is shown.",
+     "img": {
+      "k": "bk9_6",
+      "mod": "CT",
+      "cap": "Axial contrast CT: the left pharyngeal wall bulges from a parapharyngeal abscess (1) spreading into the deeper neck (2, 3); compare the normal parapharyngeal fat on the right (4), effaced on the left.",
+      "src": "Dunnebier, Imaging for Otolaryngologists · Fig. 9.6"
+     },
+     "q": "Which space is infected, and which compartment?",
+     "o": [
+      "Peritonsillar only",
+      "Parapharyngeal, prestyloid compartment",
+      "Parapharyngeal, poststyloid compartment",
+      "Retropharyngeal",
+      "Masticator only"
+     ],
+     "a": 1,
+     "ex": "The parapharyngeal space is an inverted pyramid from the skull base to the hyoid: medially the buccopharyngeal fascia, laterally the medial pterygoid, ramus and deep parotid, behind the prevertebral fascia. The styloid divides it into a prestyloid compartment (tonsillar fossa, medial pterygoid) and a poststyloid compartment (internal carotid, internal jugular, IX to XII, sympathetic trunk, upper deep nodes). Anterior disease gives the triad of medial prolapse of the tonsil, marked trismus and swelling behind the angle, with severe odynophagia; posterior disease gives a bulge behind the posterior pillar, IX to XII palsies, Horner syndrome and parotid swelling with little trismus. Sources include the tonsils, a ruptured quinsy, the last lower molar, Bezold abscess, the parotid and penetrating injury, including local anaesthetic injection; it connects with the retropharyngeal, submandibular, parotid, carotid and visceral spaces.",
+     "no": [
+      "Swelling behind the angle with marked trismus means spread to the parapharyngeal space.",
+      null,
+      "Poststyloid disease gives cranial nerve palsies and little trismus.",
+      "That gives a posterior wall bulge.",
+      "Tonsillar prolapse points to the parapharyngeal space."
+     ],
+     "f": [
+      "pp1",
+      "pp2",
+      "an3"
+     ],
+     "sec": "Parapharyngeal abscess"
+    },
+    {
+     "q": "CT shows the collection extending lateral and posterior to the carotid sheath. How is it drained?",
+     "o": [
+      "Through the tonsillar fossa",
+      "External incision below the angle of the jaw",
+      "Needle aspiration at the bedside",
+      "Through the posterior pillar under local",
+      "Via a formal parotidectomy incision"
+     ],
+     "a": 1,
+     "ex": "Drainage is under general anaesthesia (tracheostomy first if trismus is severe) through a horizontal incision 2 to 3 cm below the angle of the mandible, dissecting bluntly along the inner surface of the medial pterygoid towards the styloid process, leaving a drain. Never drain a parapharyngeal abscess through the mouth, for the great vessels lie in its wall. Image-guided aspiration suits only a single unilocular abscess in a stable patient.",
+     "no": [
+      "The great vessels lie in its wall; never drain it through the mouth.",
+      null,
+      "With spread beyond the parapharyngeal space and marked trismus, open drainage under GA is needed.",
+      "Never transoral.",
+      "That is for parotid abscess."
+     ],
+     "f": [
+      "pp3",
+      "mg4",
+      "pt1"
+     ],
+     "sec": "Parapharyngeal abscess"
+    },
+    {
+     "q": "A week later she has a small bleed from the mouth and a pulsatile neck swelling. What is feared, and what next?",
+     "o": [
+      "Secondary tonsil bleed; gargles",
+      "Carotid pseudoaneurysm; urgent angiography",
+      "Lemierre syndrome; anticoagulate",
+      "Granulation bleed; cauterise in clinic",
+      "Recurrent abscess; incise in clinic"
+     ],
+     "a": 1,
+     "ex": "Carotid erosion, a mycotic pseudoaneurysm or rupture, follows retropharyngeal or parapharyngeal infection. Warnings are a sentinel bleed from the mouth, nose or ear, a pulsatile swelling, Horner syndrome or lower cranial nerve palsies. Angiography is followed by ligation or stenting. Other complications are laryngeal oedema, jugular thrombophlebitis and spread to the retropharyngeal space and mediastinum.",
+     "no": [
+      "A sentinel bleed with a pulsatile mass suggests carotid erosion.",
+      null,
+      "Pulsatile swelling and a sentinel bleed point to the carotid.",
+      "A pulsatile swelling with a sentinel bleed after deep infection is carotid until proven otherwise.",
+      "Incising a pseudoaneurysm is catastrophic."
+     ],
+     "f": [
+      "cx3",
+      "pp3"
+     ],
+     "sec": "Complications"
+    }
+   ],
+   "take": "Medial prolapse of the tonsil, trismus and a swelling behind the angle mean a prestyloid parapharyngeal abscess. Drain it through the neck and never through the mouth, and treat a sentinel bleed as carotid erosion."
+  },
+  {
+   "id": "dn4",
+   "title": "After a sore throat",
+   "kind": "On call",
+   "level": "Hard",
+   "stem": "An 18-year-old student had a sore throat ten days ago. He now has swinging fevers and rigors, tenderness along the right sternomastoid, pleuritic chest pain and a painful knee. Chest X-ray shows several small cavitating nodules.",
+   "steps": [
+    {
+     "q": "What is the likely diagnosis and organism?",
+     "o": [
+      "Lobar pneumonia; pneumococcus",
+      "Lemierre syndrome; Fusobacterium necrophorum",
+      "Tuberculosis; mycobacteria",
+      "Glandular fever; EBV",
+      "Endocarditis; Staphylococcus"
+     ],
+     "a": 1,
+     "ex": "Lemierre syndrome is septic thrombophlebitis of the internal jugular vein after pharyngitis, usually with Fusobacterium necrophorum: swinging fevers, tenderness along the sternomastoid, and septic emboli to the lungs and joints.",
+     "no": [
+      "Cavitating nodules with jugular tenderness suggest septic emboli.",
+      null,
+      "The acute septic course after pharyngitis points elsewhere.",
+      "EBV does not cause septic emboli.",
+      "The jugular tenderness after pharyngitis points to Lemierre."
+     ],
+     "f": [
+      "cx2"
+     ],
+     "sec": "Complications"
+    },
+    {
+     "q": "How is it confirmed and treated?",
+     "o": [
+      "Throat swab; oral penicillin for a week",
+      "Contrast CT; IV antibiotics for weeks",
+      "Ultrasound; immediate ligation",
+      "MRI only; anticoagulation alone",
+      "Blood cultures; no imaging"
+     ],
+     "a": 1,
+     "ex": "Contrast CT shows a filling defect in the vein, and anaerobic blood cultures often grow Fusobacterium. Treatment is two to three weeks of IV antibiotics (for example piperacillin-tazobactam, or ceftriaxone with metronidazole); anticoagulation is debated; ligation if the patient deteriorates. MRI and MR angiography help with intracranial or vascular complications.",
+     "no": [
+      "Contrast CT confirms it, and treatment is weeks of IV antibiotics.",
+      null,
+      "Ligation is for deterioration.",
+      "Antibiotics are the treatment; anticoagulation is debated.",
+      "CT shows the filling defect."
+     ],
+     "f": [
+      "cx2",
+      "dx2"
+     ],
+     "sec": "Complications"
+    },
+    {
+     "q": "A 60-year-old with an upper molar abscess becomes febrile with orbital pain, proptosis, ophthalmoplegia and a dilated pupil; within a day the other eye is affected. Why?",
+     "o": [
+      "Orbital cellulitis from ethmoiditis",
+      "Cavernous sinus thrombosis via valveless veins",
+      "Posterior communicating aneurysm",
+      "Thyroid eye disease flaring",
+      "Ophthalmoplegic migraine"
+     ],
+     "a": 1,
+     "ex": "Infection from the upper teeth or face can track back through the valveless ophthalmic veins to the cavernous sinus: fever, orbital pain, proptosis, ophthalmoplegia and a dilated pupil.",
+     "no": [
+      "Involvement of both eyes means cavernous sinus thrombosis, not orbital cellulitis.",
+      null,
+      "An aneurysm gives a painful third nerve palsy without fever or proptosis.",
+      "The acute septic course points elsewhere.",
+      "There is fever and a septic source."
+     ],
+     "f": [
+      "cx4"
+     ],
+     "sec": "Complications"
+    }
+   ],
+   "take": "Swinging fevers, jugular tenderness and cavitating lung nodules after a sore throat are Lemierre syndrome. Confirm it with contrast CT and treat with weeks of IV antibiotics."
+  },
+  {
+   "id": "dn5",
+   "title": "Five more necks",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "Five patients with neck infections are discussed at the morning meeting.",
+   "steps": [
+    {
+     "info": "A similar patient is shown.",
+     "img": {
+      "k": "fig:d52-8",
+      "mod": "Clinical photo",
+      "cap": "(A) A tuberculous prevertebral abscess seen in the oropharynx. (B) Radiograph of the same.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 52.8"
+     },
+     "q": "A 48-year-old with cervical spine tuberculosis has a midline fluctuant posterior pharyngeal swelling. How is it drained?",
+     "o": [
+      "Transorally under local",
+      "Through the neck, with antituberculous treatment",
+      "Needle through the mouth daily",
+      "No drainage; steroids",
+      "Transorally with a pharyngeal pack"
+     ],
+     "a": 1,
+     "ex": "A chronic retropharyngeal (prevertebral) abscess is tuberculous: midline from caries of the cervical spine behind the prevertebral fascia, or to one side from tuberculous nodes. It causes discomfort, mild dysphagia, a fluctuant posterior wall swelling and tuberculous nodes; radiographs show the spine. Drain through the neck (anterior border of sternomastoid for a low abscess, posterior border for a high one), never through the mouth when the spine is involved, with antituberculous treatment and the spinal surgeon; treatment lasts 6 months or more if the spine is involved.",
+     "no": [
+      "Transoral drainage of a spinal tuberculous abscess is a named pitfall.",
+      null,
+      "The mouth is avoided when the spine is involved.",
+      "It needs drainage and antituberculous drugs.",
+      "Never through the mouth with spinal disease."
+     ],
+     "f": [
+      "cr1",
+      "mg2",
+      "pt1"
+     ],
+     "sec": "Chronic retropharyngeal (prevertebral) abscess"
+    },
+    {
+     "q": "An elderly, dehydrated man has a hot, hard parotid five days after a hip operation. Pus comes from the duct. How is it managed?",
+     "o": [
+      "Incise over the most fluctuant point",
+      "Rehydrate, IV antibiotics, drain via parotid incision",
+      "Oral antibiotics only at home",
+      "Total parotidectomy straight away",
+      "Sialendoscopy and duct dilatation"
+     ],
+     "a": 1,
+     "ex": "Parotid abscess affects dehydrated, postoperative or debilitated patients with poor oral hygiene: infection ascends Stensen's duct, usually Staphylococcus aureus. Five to seven days after an operation the gland becomes red, indurated and tender; fluctuation is hard to feel through the thick capsule; pus can be expressed from the duct; ultrasound or CT shows the loculi. Rehydrate, stimulate saliva, give IV antibiotics, and drain through a parotidectomy incision, opening loculi bluntly in the line of the facial nerve branches. The thin deep fascia lets pus break into the parapharyngeal space.",
+     "no": [
+      "Fluctuation is hard to feel; drainage is through a parotidectomy incision.",
+      null,
+      "He needs rehydration, IV antibiotics and often drainage.",
+      "Loculi are opened bluntly; the gland is not removed.",
+      "Instrumenting an acutely infected duct does not drain loculated pus."
+     ],
+     "f": [
+      "pa1"
+     ],
+     "sec": "Parotid abscess"
+    },
+    {
+     "info": "The space is shown.",
+     "img": {
+      "k": "fig:d52-10",
+      "mod": "Diagram",
+      "cap": "The masticator space and its three parts: masseteric, pterygomandibular and temporal.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 52.10"
+     },
+     "q": "A man with an infected lower third molar has severe trismus and swelling over the ramus. Which space, and where is it drained?",
+     "o": [
+      "Parotid; through Stensen's duct",
+      "Masticator; lateral to the retromolar trigone",
+      "Retropharyngeal; transorally",
+      "Submental; under the chin",
+      "Parapharyngeal; incision below the angle"
+     ],
+     "a": 1,
+     "ex": "The masticator space lies between the layers of the investing fascia around the masseter, pterygoids and temporalis, with the ramus, maxillary artery and inferior alveolar nerve; its parts are masseteric, pterygomandibular and temporal. Infection of the second and third molars is the usual source, and marked trismus is the cardinal sign. It is drained through an incision lateral to the retromolar trigone, or above the zygomatic arch for the temporal space.",
+     "no": [
+      "The molar source and trismus point to the masticator space.",
+      null,
+      "The posterior wall is not involved.",
+      "The swelling is over the ramus.",
+      "There is no tonsillar prolapse; trismus with swelling over the ramus means the masticator space."
+     ],
+     "f": [
+      "ms1",
+      "an2"
+     ],
+     "sec": "Masticator space infection"
+    },
+    {
+     "q": "A 52-year-old non-smoker's neck 'abscess' was drained and settled. What next?",
+     "o": [
+      "Discharge, since the abscess has healed",
+      "Examine the upper aerodigestive tract for a primary",
+      "A second course of antibiotics",
+      "Thyroid isotope scan",
+      "Reassure; branchial cysts are benign"
+     ],
+     "a": 1,
+     "ex": "After the infection settles, examine the upper aerodigestive tract: a cystic 'abscess' in an adult may be a necrotic node from an HPV-related oropharyngeal cancer, or an infected branchial cyst hiding one. Calling a cystic adult neck mass an abscess without looking for a primary is a named pitfall.",
+     "no": [
+      "A cystic adult neck mass may hide a cancer.",
+      null,
+      "The concern is malignancy.",
+      "The concern is an oropharyngeal primary.",
+      "A branchial cyst in an adult may hide a primary."
+     ],
+     "f": [
+      "cx5",
+      "et1",
+      "pt1"
+     ],
+     "sec": "Complications"
+    },
+    {
+     "q": "A stable patient has a single unilocular abscess on CT. What is an option?",
+     "o": [
+      "Open drainage is always required",
+      "Ultrasound- or CT-guided aspiration",
+      "Antibiotics are never needed",
+      "Aspiration also suits gas-forming collections",
+      "Randomised trials prove aspiration is best"
+     ],
+     "a": 1,
+     "ex": "Ultrasound- or CT-guided aspiration, repeated if needed, suits a single unilocular abscess in a stable patient, avoids an incision and gives pus for culture; multi-space, multiloculated or gas-forming collections and a threatened airway need open drainage. A review of 60 adult studies found contrast CT used in 78% and open drainage the usual treatment, with almost no randomised evidence.",
+     "no": [
+      "A single unilocular abscess in a stable patient can be aspirated.",
+      null,
+      "Antibiotics are always given.",
+      "Gas, multiloculation and a threatened airway need open drainage.",
+      "There is almost no randomised evidence."
+     ],
+     "f": [
+      "mg4",
+      "ev1"
+     ],
+     "sec": "Management"
+    }
+   ],
+   "take": "Drain a tuberculous prevertebral abscess through the neck, a parotid abscess through a parotidectomy incision, and the masticator space beside the retromolar trigone. Look for a primary cancer behind any adult neck abscess."
+  }
+ ]
+}

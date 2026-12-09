@@ -1,0 +1,385 @@
+{
+ "topic": "pouch",
+ "facts": {
+  "sm1": "Dysphagia is a symptom, never a diagnosis, and in an adult cancer until proven otherwise",
+  "df1": "Dysphagia is difficulty swallowing; odynophagia pain on swallowing; globus a lump feeling between meals without difficulty with food; aspiration passage below the vocal folds",
+  "lv1": "Oral dysphagia: poor lip seal, chewing or bolus control, drooling (stroke, facial palsy, tongue surgery, neuromuscular); oropharyngeal: difficulty starting, coughing or choking on swallowing, nasal regurgitation (stroke, MND, myasthenia, Parkinson, head and neck cancer, cricopharyngeal dysfunction, pouch); oesophageal: food sticking behind the sternum seconds after swallowing (strictures, rings, webs, achalasia, spasm, tumours, extrinsic compression)",
+  "ca1": "Causes: lumen (foreign body, bolus); wall inflammation (pharyngitis, tonsillitis, quinsy, oesophagitis: reflux, candida, herpes, eosinophilic, pill, caustic), tumour, structural (pouch, Plummer-Vinson web, Schatzki ring, strictures), motility (achalasia, spasm, presbyoesophagus, scleroderma, polymyositis); outside (goitre, osteophytes, mediastinal masses, aortic aneurysm, aberrant right subclavian = dysphagia lusoria); neurological (stroke, MND, MS, Parkinson, myasthenia, bulbar and pseudobulbar palsy, vagal palsy)",
+  "rf1": "Red flags: progressive dysphagia for solids then liquids, weight loss, odynophagia, haematemesis or haemoptysis, voice change, referred otalgia, neck mass, or age over fifty with new dysphagia: urgent endoscopy",
+  "ev1": "Evaluation: history (level, solids or liquids, progression, regurgitation, cough with eating, weight, voice, heartburn, neurology), examination with flexible laryngoscopy (pooling, cord movement, sensation); videofluoroscopy (oral and pharyngeal phases, penetration, aspiration, postures and textures); FEES; barium swallow (pouches, webs, rings, strictures, motility); rigid, flexible or transnasal oesophagoscopy with biopsy (transnasal also allows dilatation and tube placement); manometry; CT for tumours and compression",
+  "mg1": "Oropharyngeal dysfunction: tongue base weakness (vallecular residue; chin tuck, exercises); sensory loss (silent aspiration of thin liquids; thickened fluids, head turned to weak side); vocal fold palsy (aspiration, breathy voice; medialisation); poor laryngeal elevation (Mendelsohn manoeuvre, exercises, stimulation); failed sphincter opening (bar or pouch; dilatation, botulinum, myotomy); SLT guides postures, textures and exercises; gastrostomy if unsafe",
+  "dd1": "Plummer-Vinson postcricoid web predisposes to postcricoid carcinoma; Schatzki rings, strictures, achalasia, spasm, eosinophilic oesophagitis and extrinsic compression are other causes",
+  "pp1": "Pharyngeal pouch (Zenker, hypopharyngeal diverticulum) is a pulsion diverticulum of mucosa through Killian's dehiscence between oblique thyropharyngeus and transverse cricopharyngeus, the two parts of the inferior constrictor; other sites Killian-Jamieson area and Laimer's dehiscence",
+  "pp2": "Cause: incoordination of pharyngeal contraction and cricopharyngeal relaxation, failed sphincter opening (fibrosis, poor elevation) and raised pressure, perhaps reflux; elderly usually over sixty, men more; begins in the midline behind the oesophagus, enlarges down to the left, its mouth comes into line with the pharynx so food enters preferentially",
+  "pp3": "Features: dysphagia after a few swallows, progressive; gurgling (borborygmi); left neck swelling emptying on pressure; regurgitation of undigested food hours later and at night with nocturnal cough and aspiration pneumonia; halitosis, weight loss; associated hiatus hernia; rarely carcinoma",
+  "pp4": "Diagnosis: barium swallow (lateral view) shows sac at C5 to C6 and size; endoscopy risks perforation but is needed if carcinoma suspected (bleeding, pain, changed symptoms, irregular sac; about 1%); nasogastric tubes passed with care; nasendoscopy for pooling and cords; chest X-ray for aspiration; videofluoroscopy or manometry in selected cases",
+  "pp5": "Endoscopic stapling diverticulotomy (divide the bar containing cricopharyngeus with a linear stapler via Weerda diverticuloscope) is now commonest, first line for medium and large pouches in fit patients; Dohlman or CO2 laser for poor-risk elderly; endoscopic methods quick with early eating but less effective for very small pouches (under about 2 to 3 cm) and impossible if the neck cannot extend or mouth open; small pouches by laser or open myotomy with diverticulectomy or inversion; flexible endoscopic septotomy including Z-POEM for frail patients; small asymptomatic pouches watched",
+  "pp6": "External: incision along anterior sternomastoid border, usually left; excise, invert or suspend (diverticulopexy), always with cricopharyngeal myotomy to prevent recurrence and fistula",
+  "pp7": "Network meta-analysis (nine cohorts, 903 patients): fewer persistent or recurrent symptoms after open diverticulectomy than laser, no difference between laser and stapling; stapling quicker with shorter stay but more recurrences; complications mediastinitis from perforation, pharyngocutaneous fistula, recurrent laryngeal palsy, recurrence, incomplete division",
+  "cp1": "Upper oesophageal sphincter: lower inferior constrictor, cricopharyngeus, upper oesophagus; cricopharyngeal dysfunction = poor opening or relaxation; a bar at C5 to C6 is seen in up to a third of asymptomatic elderly, so match to symptoms; high-resolution manometry with videofluoroscopy showing normal contraction against high residual pressure predicts benefit",
+  "cp2": "Treatment: SLT for all; botulinum toxin into cricopharyngeus (about 10 to 100 units in series; weeks to months; can briefly worsen aspiration); dilatation temporary; cricopharyngeal myotomy most durable",
+  "pt1": "Pitfalls: passing a rigid oesophagoscope blindly with a pouch, excising a pouch without myotomy, attributing progressive dysphagia in an older smoker to age without endoscopy"
+ },
+ "cases": [
+  {
+   "id": "pc1",
+   "title": "Gurgling and yesterday's lunch",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 74-year-old man has had worsening difficulty swallowing for two years. After a few mouthfuls food sticks in his throat; his neck gurgles when he drinks, he brings up undigested food hours after meals and wakes coughing at night. His wife complains of his breath. He has lost 4 kg.",
+   "steps": [
+    {
+     "q": "What is the likely diagnosis, and through which weakness?",
+     "o": [
+      "Achalasia; lower sphincter",
+      "Pharyngeal pouch; Killian's dehiscence",
+      "Pharyngeal pouch; Laimer's dehiscence",
+      "Plummer-Vinson web; postcricoid",
+      "Globus; no lesion"
+     ],
+     "a": 1,
+     "ex": "A pharyngeal (Zenker) pouch is a pulsion diverticulum of mucosa through Killian's dehiscence, the weak triangle between the oblique thyropharyngeus and the transverse cricopharyngeus, the two parts of the inferior constrictor. It affects the elderly, usually over sixty, men more than women. Dysphagia appears after a few swallows once the pouch fills and is progressive; there is gurgling (borborygmi), a left neck swelling that empties with pressure, regurgitation of undigested food, sometimes hours later and at night, with nocturnal cough and aspiration pneumonia, halitosis and weight loss.",
+     "no": [
+      "Achalasia gives retrosternal sticking; sticking in the throat after a few mouthfuls with neck gurgling points to a pharyngeal sac.",
+      null,
+      "Laimer's area lies below cricopharyngeus; the classic pouch is through Killian's.",
+      "Webs do not cause gurgling and delayed regurgitation of undigested food.",
+      "Globus is a lump feeling between meals without difficulty with food."
+     ],
+     "f": [
+      "pp1",
+      "pp2",
+      "pp3",
+      "df1"
+     ],
+     "sec": "Pharyngeal pouch"
+    },
+    {
+     "info": "The test that confirmed it is shown.",
+     "img": {
+      "k": "bk9_36b",
+      "mod": "Barium swallow",
+      "cap": "Lateral barium swallow: contrast passes from the oropharynx (1) to the oesophagus (2), with stasis in a posteriorly placed diverticulum (3) just above cricopharyngeus.",
+      "src": "Dunnebier, Imaging for Otolaryngologists · Fig. 9.36 b"
+     },
+     "q": "Which test confirms it, and which must be done with care?",
+     "o": [
+      "Rigid oesophagoscopy first",
+      "Lateral barium swallow; careful endoscopy",
+      "CT neck first",
+      "Manometry first",
+      "Flexible nasendoscopy alone"
+     ],
+     "a": 1,
+     "ex": "A barium swallow, best in the lateral view, shows the sac at C5 to C6 behind the oesophagus and its size. Endoscopy risks entering and perforating the sac but is needed if carcinoma is suspected (bleeding, pain, a change in symptoms or an irregular sac; carcinoma occurs in about 1%). Nasendoscopy shows pooling and vocal fold movement, a chest X-ray aspiration. Passing a rigid oesophagoscope blindly is a named pitfall.",
+     "no": [
+      "Blind passage risks entering and perforating the sac.",
+      null,
+      "Barium swallow is first line.",
+      "Manometry is for selected motility questions.",
+      "Nasendoscopy shows pooling and cord movement but cannot show the sac."
+     ],
+     "f": [
+      "pp4",
+      "pt1"
+     ],
+     "sec": "Pharyngeal pouch"
+    },
+    {
+     "info": "The anatomy is shown.",
+     "img": {
+      "k": "fig:d54-1",
+      "mod": "Diagram",
+      "cap": "A hypopharyngeal (Zenker) diverticulum herniating through Killian's dehiscence.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 54.1"
+     },
+     "q": "Why does food enter the sac rather than the oesophagus as it grows?",
+     "o": [
+      "The sac has peristalsis",
+      "Its mouth comes into line with the pharynx",
+      "The oesophagus is blocked by tumour",
+      "Gravity in the lying position only",
+      "Reflux fills it from below"
+     ],
+     "a": 1,
+     "ex": "The pouch begins in the midline, lies first behind the oesophagus, then enlarges downwards and comes to lie to its left. Its mouth comes into line with the pharynx while the oesophageal opening is pushed forward, so food enters the sac preferentially. Incoordination between pharyngeal contraction and cricopharyngeal relaxation, failure of the sphincter to open and raised pressure above it are thought to cause it; reflux may contribute.",
+     "no": [
+      "It has no muscle wall.",
+      null,
+      "There is no tumour.",
+      "It also fills when upright.",
+      "Food enters from above."
+     ],
+     "f": [
+      "pp2"
+     ],
+     "sec": "Pharyngeal pouch"
+    },
+    {
+     "q": "He is fit, can extend his neck, and the pouch is 4 cm. What is the usual operation?",
+     "o": [
+      "Excision alone without myotomy",
+      "Endoscopic stapling diverticulotomy",
+      "Watch and wait",
+      "Dilatation of the lower sphincter",
+      "Cricopharyngeal botulinum toxin alone"
+     ],
+     "a": 1,
+     "ex": "Endoscopic stapling diverticulotomy divides the party wall (the diverticular bar containing cricopharyngeus) with a linear stapler through a Weerda diverticuloscope; the pouch joins the oesophagus and the muscle is divided at once. It is now the commonest operation and first line for medium and large pouches in fit patients: quick, with early eating, but less effective for very small pouches (under about 2 to 3 cm) and impossible if the neck cannot extend or the mouth open. Dohlman's or CO2 laser division suits poor-risk elderly patients; flexible septotomy, including Z-POEM, is offered to frail patients. Small asymptomatic pouches are watched.",
+     "no": [
+      "Excision without myotomy invites recurrence and fistula.",
+      null,
+      "He is symptomatic.",
+      "The problem is the upper sphincter.",
+      "Botulinum lasts only weeks to months and leaves the sac."
+     ],
+     "f": [
+      "pp5"
+     ],
+     "sec": "Pharyngeal pouch"
+    },
+    {
+     "q": "A different patient cannot extend her neck. If an open operation is chosen, what is essential?",
+     "o": [
+      "Excision only",
+      "Cricopharyngeal myotomy with any sac procedure",
+      "Right-sided approach always",
+      "Diverticulopexy alone without myotomy",
+      "Inversion of the sac alone"
+     ],
+     "a": 1,
+     "ex": "Through an incision along the anterior border of sternomastoid, usually on the left, the pouch is excised, inverted or suspended (diverticulopexy), always with cricopharyngeal myotomy to prevent recurrence. Whatever is done to the sac, dividing cricopharyngeus treats the cause. A network meta-analysis of nine cohort studies (903 patients) found fewer persistent or recurrent symptoms after open diverticulectomy than laser, with no difference between laser and stapling; stapling is quicker but recurs more. Complications include mediastinitis from perforation, pharyngocutaneous fistula, recurrent laryngeal nerve palsy, recurrence and, with endoscopic methods, incomplete division.",
+     "no": [
+      "Myotomy treats the cause.",
+      null,
+      "It is usually from the left.",
+      "Suspension without dividing cricopharyngeus invites recurrence.",
+      "Any sac procedure needs myotomy to treat the cause."
+     ],
+     "f": [
+      "pp6",
+      "pp7",
+      "pt1"
+     ],
+     "sec": "Pharyngeal pouch"
+    }
+   ],
+   "take": "Gurgling, delayed regurgitation and night cough in an old man mean a pharyngeal pouch. Confirm it on a lateral barium swallow, staple medium and large pouches, and always divide cricopharyngeus."
+  },
+  {
+   "id": "pc2",
+   "title": "Difficulty swallowing in an older smoker",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 63-year-old smoker has had difficulty swallowing for three months, first with meat and now with soft food. He has lost 6 kg and his right ear aches when he swallows. His GP thinks it is 'just age'.",
+   "steps": [
+    {
+     "q": "What does this history demand?",
+     "o": [
+      "Reassurance; dysphagia is common in age",
+      "Urgent endoscopy for malignancy",
+      "Speech therapy alone",
+      "Proton pump inhibitor and review in six months",
+      "Thickened fluids only"
+     ],
+     "a": 1,
+     "ex": "Dysphagia is a symptom, never a diagnosis, and in an adult it is cancer until proven otherwise. Red flags are progressive dysphagia for solids then liquids, weight loss, odynophagia, haematemesis or haemoptysis, voice change, referred otalgia, a neck mass, or new dysphagia over fifty: urgent endoscopy. Attributing progressive dysphagia in an older smoker to age is a named pitfall.",
+     "no": [
+      "Progressive dysphagia with weight loss in a smoker is cancer until proven otherwise.",
+      null,
+      "Malignancy must be excluded first.",
+      "Red flags need urgent endoscopy.",
+      "The cause must be found."
+     ],
+     "f": [
+      "sm1",
+      "rf1",
+      "pt1"
+     ],
+     "sec": "Diagnosis"
+    },
+    {
+     "q": "Where is the hold-up likely to be if food sticks behind the sternum seconds after swallowing?",
+     "o": [
+      "Oral phase",
+      "Oesophageal",
+      "Oropharyngeal",
+      "Nasopharyngeal",
+      "Laryngeal"
+     ],
+     "a": 1,
+     "ex": "Oral dysphagia: poor lip seal, chewing or bolus control and drooling (stroke, facial palsy, tongue surgery, neuromuscular disease). Oropharyngeal: difficulty starting a swallow, coughing or choking at once, nasal regurgitation (stroke, motor neurone disease, myasthenia, Parkinson disease, head and neck cancer, cricopharyngeal dysfunction, pouch). Oesophageal: food sticking behind the sternum seconds after swallowing (strictures, rings, webs, achalasia, spasm, tumours, extrinsic compression).",
+     "no": [
+      "Oral problems give drooling and poor bolus control.",
+      null,
+      "That gives difficulty starting and coughing at once.",
+      "That causes nasal regurgitation.",
+      "That causes aspiration and voice change."
+     ],
+     "f": [
+      "lv1"
+     ],
+     "sec": "Diagnosis"
+    },
+    {
+     "q": "Which cause sits outside the wall?",
+     "o": [
+      "Achalasia of the lower sphincter",
+      "Aberrant right subclavian artery",
+      "A Schatzki ring at the junction",
+      "Candida oesophagitis in a diabetic",
+      "An impacted food bolus"
+     ],
+     "a": 1,
+     "ex": "Causes are grouped by lumen (foreign body, bolus), wall (inflammation such as pharyngitis, quinsy and reflux, candida, herpes, eosinophilic, pill or caustic oesophagitis; tumours; structural pouches, Plummer-Vinson webs, Schatzki rings and strictures; motility disorders such as achalasia, spasm, presbyoesophagus, scleroderma and polymyositis), outside the wall (goitre, osteophytes, mediastinal masses, aortic aneurysm, aberrant right subclavian artery: dysphagia lusoria) and neurological (stroke, motor neurone disease, MS, Parkinson, myasthenia, bulbar and pseudobulbar palsy, vagal palsy). The Plummer-Vinson postcricoid web predisposes to postcricoid carcinoma.",
+     "no": [
+      "That is motility in the wall.",
+      null,
+      "That is structural in the wall.",
+      "That is inflammation in the wall.",
+      "That is in the lumen."
+     ],
+     "f": [
+      "ca1",
+      "dd1"
+     ],
+     "sec": "Diagnosis"
+    },
+    {
+     "q": "Which test can be done in clinic, unsedated, with biopsy and even dilatation?",
+     "o": [
+      "Rigid oesophagoscopy",
+      "Transnasal oesophagoscopy",
+      "Barium swallow",
+      "Manometry",
+      "CT chest"
+     ],
+     "a": 1,
+     "ex": "Evaluation: history and examination with flexible laryngoscopy (pooling, cord movement, sensation); videofluoroscopy (oral and pharyngeal phases, penetration and aspiration, and the effect of postures and textures); FEES; barium swallow (pouches, webs, rings, strictures, motility); rigid, flexible or unsedated transnasal oesophagoscopy with biopsy, the latter in clinic under local anaesthetic also allowing balloon dilatation and feeding tube placement; manometry for motility; and CT for tumours and extrinsic compression.",
+     "no": [
+      "That needs general anaesthesia.",
+      null,
+      "That cannot biopsy.",
+      "That measures pressure only.",
+      "That cannot biopsy."
+     ],
+     "f": [
+      "ev1"
+     ],
+     "sec": "Diagnosis"
+    }
+   ],
+   "take": "Progressive dysphagia with weight loss and referred otalgia in a smoker needs urgent endoscopy. Food sticking behind the sternum means an oesophageal cause, and transnasal oesophagoscopy can biopsy in clinic."
+  },
+  {
+   "id": "pc3",
+   "title": "Coughing with every drink",
+   "kind": "On call",
+   "level": "Medium",
+   "stem": "A 70-year-old woman had a stroke three weeks ago with a left hemiparesis and left-sided pharyngeal weakness. She coughs whenever she drinks water, and has had a chest infection. Flexible laryngoscopy shows pooled secretions and reduced pharyngeal sensation; her cords move.",
+   "steps": [
+    {
+     "info": "Her videofluoroscopy is shown.",
+     "img": {
+      "k": "bk9_33c",
+      "mod": "Videofluoroscopy",
+      "cap": "End of the swallow: contrast is visible in the glottic region (1) and along the posterior wall of the trachea (2), indicating aspiration.",
+      "src": "Dunnebier, Imaging for Otolaryngologists · Fig. 9.33 c"
+     },
+     "q": "What does this videofluoroscopy image show?",
+     "o": [
+      "A normal swallow with coating",
+      "Contrast below the cords (aspiration)",
+      "A pharyngeal pouch filling",
+      "Achalasia with stasis",
+      "A postcricoid web"
+     ],
+     "a": 1,
+     "ex": "Aspiration is passage of material below the vocal folds. Videofluoroscopy (modified barium swallow) shows the oral and pharyngeal phases, penetration and aspiration and the effect of postures and textures; FEES shows swallowing of coloured food under endoscopic view, with or without sensory testing.",
+     "no": [
+      "Contrast below the glottis is aspiration.",
+      null,
+      "There is no sac.",
+      "This is oesophageal.",
+      "No web is shown."
+     ],
+     "f": [
+      "df1",
+      "ev1"
+     ],
+     "sec": "Diagnosis"
+    },
+    {
+     "q": "With reduced sensation and aspiration of thin liquids, what helps?",
+     "o": [
+      "Thin fluids only, taken slowly",
+      "Thickened fluids, head turned to weak side",
+      "Cricopharyngeal myotomy",
+      "Vocal fold medialisation",
+      "No change; it will settle with time"
+     ],
+     "a": 1,
+     "ex": "Pharyngeal sensory loss causes silent aspiration, worse with thin liquids; thickened fluids and turning the head to the weak side help. Tongue base weakness leaves vallecular residue (chin tuck, exercises); vocal fold palsy aspirates thin liquids with a breathy voice (medialisation); poor laryngeal elevation responds to the Mendelsohn manoeuvre, exercises and stimulation; failure of the sphincter to open (a bar or a pouch) is treated by dilatation, botulinum toxin or myotomy. Speech and language therapists guide postures, textures and exercises, and a gastrostomy feeds those who cannot swallow safely.",
+     "no": [
+      "She aspirates thin liquids; giving them slowly does not stop it.",
+      null,
+      "Her problem is sensation, not sphincter opening.",
+      "Her cords move.",
+      "She has already had a chest infection from aspiration."
+     ],
+     "f": [
+      "mg1"
+     ],
+     "sec": "Management"
+    },
+    {
+     "q": "Videofluoroscopy in another elderly man shows a cricopharyngeal bar. What best shows the bar is responsible and predicts benefit from treatment?",
+     "o": [
+      "Any bar explains dysphagia",
+      "Manometry: normal contraction against high residual pressure",
+      "A bar is always treated with myotomy",
+      "The barium appearance alone decides",
+      "CT of the neck shows the bar best"
+     ],
+     "a": 1,
+     "ex": "The upper oesophageal sphincter is formed by the lower inferior constrictor, cricopharyngeus and upper oesophagus. In cricopharyngeal dysfunction it opens too little or relaxes poorly. A bar at C5 to C6 is seen in up to a third of elderly people without symptoms, so it must be matched to the complaint; high-resolution pharyngeal manometry with videofluoroscopy showing normal pharyngeal contraction against high residual pressure predicts benefit from treatment.",
+     "no": [
+      "A bar is seen in up to a third of asymptomatic elderly people.",
+      null,
+      "Many bars are asymptomatic; treatment depends on symptoms and manometry.",
+      "Manometry with videofluoroscopy predicts benefit.",
+      "Function, not anatomy, decides."
+     ],
+     "f": [
+      "cp1"
+     ],
+     "sec": "Cricopharyngeal dysfunction"
+    },
+    {
+     "q": "How is proven cricopharyngeal dysfunction treated?",
+     "o": [
+      "Botulinum gives a permanent cure",
+      "Swallow therapy; myotomy is most durable",
+      "Dilatation is the most durable",
+      "Proton pump inhibitor alone",
+      "Lower oesophageal sphincter dilatation"
+     ],
+     "a": 1,
+     "ex": "Every patient has swallowing therapy. Botulinum toxin into cricopharyngeus (doses in series about 10 to 100 units) works for weeks to months and can briefly worsen aspiration; dilatation is temporary; cricopharyngeal myotomy (endoscopic or open) gives the most durable result.",
+     "no": [
+      "Botulinum lasts weeks to months.",
+      null,
+      "Dilatation is temporary.",
+      "Acid suppression does not open the sphincter.",
+      "The problem is the upper sphincter."
+     ],
+     "f": [
+      "cp2"
+     ],
+     "sec": "Cricopharyngeal dysfunction"
+    }
+   ],
+   "take": "Coughing on thin fluids after a stroke is aspiration from sensory loss, managed with thickened fluids and posture. A cricopharyngeal bar matters only when manometry matches it to the symptoms, and myotomy is the most durable treatment."
+  }
+ ]
+}
