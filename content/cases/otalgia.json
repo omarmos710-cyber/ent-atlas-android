@@ -1,0 +1,482 @@
+{
+ "topic": "otalgia",
+ "facts": {
+  "ov1": "Otalgia is primary (otogenic) when the cause is in the external, middle or inner ear or mastoid, and referred when it arises in a structure sharing the ear's sensory supply; about half of adult earache is referred, most often from the teeth and temporomandibular joint",
+  "ov2": "If the canal, drum and hearing are normal, examine everything that shares the ear's nerves before calling pain idiopathic or psychogenic, and keep the patient under review",
+  "rf1": "Red flags: elderly or diabetic with severe pain, discharge and canal-floor granulation (necrotising otitis externa); normal ear with dysphagia, odynophagia, hoarseness, weight loss or neck lump in a smoker or drinker (cancer); facial weakness, vertigo or hearing loss (Ramsay Hunt, otitis media complication, tumour); jaw claudication or scalp tenderness (giant cell arteritis); swelling behind the ear pushing the pinna forward (mastoiditis)",
+  "nv1": "Five nerves: trigeminal (auriculotemporal: tragus, anterior canal and drum; from teeth, jaw joint, mouth, tongue, sinuses, parotid); facial (concha, posterior canal; geniculate, zoster); glossopharyngeal (tympanic: middle ear; from tonsil, tongue base, pharynx, styloid, post-tonsillectomy); vagus (Arnold's: concha, posterior canal; from larynx, hypopharynx, vallecula, oesophagus); C2 and C3 (back of pinna, mastoid; from cervical spine)",
+  "pr1": "Primary causes: pinna (perichondritis, cellulitis, trauma, frostbite, chondrodermatitis nodularis helicis, skin cancer); canal (otitis externa, furunculosis, otomycosis, wax, foreign body, necrotising otitis externa, keratosis obturans, carcinoma); middle ear (otitis media, which in adults prompts a look at the nasopharynx, bullous myringitis, barotrauma, tube dysfunction, mastoiditis, carcinoma)",
+  "pr2": "Ramsay Hunt syndrome begins with deep burning ear pain, often days before vesicles in the concha, canal or palate, with facial palsy and sometimes hearing loss and vertigo; early pain without a rash is mistaken for otitis externa or Bell's palsy",
+  "rt1": "Trigeminal referral: dental disease (caries, apical abscess, impacted third molars, cracked teeth) and temporomandibular disorders are the commonest causes (preauricular pain worse with chewing, clicking, limited opening, bruxism, tender muscles); Costen syndrome links a faulty bite with earache, blocked feeling, tinnitus and headache; also sinusitis, parotitis, ulcers, tongue and floor of mouth cancer",
+  "rg1": "Glossopharyngeal referral: tonsillitis, quinsy, after tonsillectomy, tonsil and tongue base cancer, Eagle syndrome (elongated styloid or calcified stylohyoid ligament: pain on swallowing and head turning, palpable styloid in the tonsillar fossa), glossopharyngeal neuralgia (paroxysmal stabbing throat and ear pain triggered by swallowing or talking)",
+  "rv1": "Vagal referral: cancer or inflammation of the vallecula, epiglottis, larynx, piriform fossa and oesophagus, and reflux; hypopharyngeal pain is classically felt in the ear, sometimes before any other symptom",
+  "rc1": "C2 and C3: cervical spondylosis, whiplash; other: giant cell arteritis, migraine, rarely cardiac ischaemia, nervus intermedius (geniculate) neuralgia; psychogenic pain only after a full search",
+  "as1": "History: character and timing, relation to chewing, swallowing, talking and neck movement, discharge, hearing, itching, water; voice change, dysphagia, weight loss, smoking and alcohol, dental problems, bruxism, clicking, neck pain, headaches",
+  "as2": "Examination: pinna, otoscopy, forks, teeth and bite, temporomandibular joints and masticatory muscles, mouth and tongue, gloved-finger palpation of tongue base and tonsils, nasopharynx, flexible laryngoscopy of larynx and hypopharynx, neck nodes, parotid, cervical spine, temporal arteries, cranial nerves",
+  "as3": "A smoker or drinker with one-sided pain, a normal ear and any throat symptom needs upper aerodigestive endoscopy; referred otalgia is cancer until tongue base, piriform fossa and larynx are seen; if normal and the pain persists, image the neck and consider examination under anaesthesia",
+  "as4": "Investigations follow findings: orthopantomogram and dental review, imaging of the jaw joint or styloid, CT or MRI of neck and skull base, ESR and CRP for arteritis, biopsy; for necrotising otitis externa CT and MRI with inflammatory markers and biopsy",
+  "as5": "Evidence: after dental and jaw causes come cervical spine and pharyngeal or laryngeal inflammation; the cancer search applies especially over about 45; NICE NG12 suspected-cancer referral for persistent unexplained hoarseness or neck lump at 45 and over; MRI for neuralgias looks for vascular compression or tumour",
+  "pw1": "Pathway: abnormal ear, treat it (granulation in elderly or diabetic, necrotising pathway; vesicles or facial weakness, steroid and antiviral); normal ear, examine the shared territories; dental disease to the dentist; throat lesion or node, biopsy and imaging; triggered stabbing pain, neuralgia; nothing found in a smoker, imaging and examination under anaesthesia",
+  "mg1": "Temporomandibular disorders: explanation, soft diet, warmth, simple analgesia, jaw exercises, avoiding wide opening and gum, occlusal splint from a dentist; short low-dose amitriptyline for chronic muscle pain",
+  "mg2": "Eagle syndrome: analgesia, then styloidectomy through the tonsillar fossa or neck if persistent; glossopharyngeal and nervus intermedius neuralgia: carbamazepine first, microvascular decompression or nerve section if refractory; ear pain after tonsillectomy is referred through the glossopharyngeal nerve and needs analgesia and reassurance",
+  "pt1": "Pitfalls: ear drops for a normal ear, labelling pain psychogenic before examining the throat and larynx, missing early Ramsay Hunt before vesicles"
+ },
+ "cases": [
+  {
+   "id": "ot1",
+   "title": "Earache in a smoker with a normal ear",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 63-year-old man who smokes 30 a day and drinks heavily has had a dull left earache for two months. Three courses of ear drops have not helped. His canal, drum and tuning forks are normal. He mentions that swallowing has felt uncomfortable on the left.",
+   "steps": [
+    {
+     "q": "Through which nerve is pain from the hypopharynx referred to the ear?",
+     "o": [
+      "Auriculotemporal branch of the trigeminal",
+      "Vagus (Arnold's nerve)",
+      "Greater auricular (C2 and C3)",
+      "Sensory branch of the facial nerve",
+      "Chorda tympani"
+     ],
+     "a": 1,
+     "ex": "The ear shares sensory supply with five nerves. The vagus (auricular branch, Arnold's nerve) supplies the concha and posterior canal and refers pain from the larynx, hypopharynx, vallecula and oesophagus. The glossopharyngeal (tympanic branch) supplies the middle ear and refers from tonsil, tongue base and pharynx. The trigeminal (auriculotemporal) refers from teeth, jaw, mouth, sinuses and parotid; the facial nerve from the geniculate ganglion; C2 and C3 from the neck. Pain from the hypopharynx is classically felt in the ear, sometimes before any other symptom.",
+     "no": [
+      "That refers pain from teeth and jaw.",
+      null,
+      "That refers pain from the neck.",
+      "That carries zoster pain from the geniculate.",
+      "The chorda carries taste, not ear sensation."
+     ],
+     "f": [
+      "nv1",
+      "rv1",
+      "ov1"
+     ],
+     "sec": "Nerve supply"
+    },
+    {
+     "q": "What examination is essential now?",
+     "o": [
+      "More ear drops and review",
+      "Flexible laryngoscopy and full head and neck",
+      "Dental review only",
+      "Reassure; pain is psychogenic",
+      "Jaw joint X-ray only"
+     ],
+     "a": 1,
+     "ex": "In a smoker or drinker with one-sided ear pain, a normal ear and any throat symptom, referred otalgia is cancer until the base of tongue, piriform fossa and larynx have been seen. Examine the teeth, jaw joints, mouth and tongue, palpate the tongue base and tonsils with a gloved finger, examine the nasopharynx, and perform flexible laryngoscopy of the larynx and hypopharynx, then the neck nodes, parotid, spine, temporal arteries and cranial nerves. Ask about voice change, dysphagia, weight loss, smoking and alcohol. The rule: never call pain idiopathic or psychogenic before examining everything that shares the ear's nerves.",
+     "no": [
+      "Ear drops for a normal ear are a named pitfall.",
+      null,
+      "Dental causes are commonest, but his throat symptom and smoking come first.",
+      "Psychogenic pain is diagnosed only after a full search.",
+      "The throat must be examined first."
+     ],
+     "f": [
+      "as3",
+      "as2",
+      "as1",
+      "ov2",
+      "pt1",
+      "rf1"
+     ],
+     "sec": "Assessment"
+    },
+    {
+     "q": "Laryngoscopy is normal, but the pain persists. What next?",
+     "o": [
+      "Discharge with analgesia",
+      "Image the neck; examination under anaesthesia",
+      "Carbamazepine trial for neuralgia",
+      "Grommet insertion",
+      "Repeat ear drops"
+     ],
+     "a": 1,
+     "ex": "If the examination is normal and the pain persists in a smoker or drinker, image the neck (CT or MRI of the neck and skull base) and consider examination under anaesthesia, with biopsy of any lesion. The cancer search applies especially over about 45; NICE NG12 recommends a suspected-cancer referral for persistent unexplained hoarseness or a neck lump at 45 and over.",
+     "no": [
+      "Persistent pain in a smoker needs further search.",
+      null,
+      "Neuralgia is paroxysmal and triggered, and cancer is not yet excluded.",
+      "The ear is normal.",
+      "Ear drops for a normal ear are a pitfall."
+     ],
+     "f": [
+      "as3",
+      "as4",
+      "as5",
+      "pw1"
+     ],
+     "sec": "Assessment"
+    },
+    {
+     "info": "CT of a similar patient is shown.",
+     "img": {
+      "k": "bk9_14a",
+      "mod": "CT",
+      "cap": "CT with intravenous contrast enhancement, axial. Axial slice at the level of the thyroid cartilage shows a soft-tissue mass centered in the left piriform sinus with nonhomogeneous enhancement and irregular mucosal surface.",
+      "src": "Dunnebier, Imaging for Otolaryngologists · Fig. 9.14 a"
+     },
+     "q": "What does it show?",
+     "o": [
+      "A normal hypopharynx",
+      "A left piriform fossa mass",
+      "A pharyngeal pouch",
+      "A laryngocoele",
+      "A thyroid goitre"
+     ],
+     "a": 1,
+     "ex": "The CT shows an irregular enhancing soft-tissue mass in the piriform sinus: pain from the hypopharynx is felt in the ear through the vagus. It needs biopsy under anaesthesia and staging. Cancers of the tonsil and tongue base refer through the glossopharyngeal nerve, and those of the tongue and floor of mouth through the trigeminal.",
+     "no": [
+      "There is an enhancing mass.",
+      null,
+      "A pouch is a sac behind the oesophagus, not an enhancing mucosal mass.",
+      "A laryngocoele is a smooth air- or fluid-filled sac, not an irregular enhancing mass.",
+      "The mass is in the piriform sinus."
+     ],
+     "f": [
+      "rv1",
+      "rg1",
+      "rt1"
+     ],
+     "sec": "Referred otalgia"
+    }
+   ],
+   "take": "A normal ear with earache in a smoker is referred pain until the tongue base, piriform fossa and larynx are seen. If all is normal and pain persists, image and examine under anaesthesia. Never give drops for a normal ear."
+  },
+  {
+   "id": "ot2",
+   "title": "Earache with a clicking jaw",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 29-year-old woman has had a left earache for three months, worse when eating, with a clicking jaw and morning jaw ache. Her partner says she grinds her teeth. She also feels her ear is blocked and has tinnitus. Her ear and hearing are normal.",
+   "steps": [
+    {
+     "info": "The nerve supply of the pinna is shown.",
+     "img": {
+      "k": "fig:d1-6",
+      "mod": "Diagram",
+      "cap": "Sensory nerve supply of the pinna.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 1.6"
+     },
+     "q": "Which nerve supplies the tragus and anterior canal?",
+     "o": [
+      "Great auricular (C2, C3)",
+      "Auriculotemporal (trigeminal)",
+      "Arnold's nerve (vagus)",
+      "Tympanic (glossopharyngeal)",
+      "Facial sensory branch"
+     ],
+     "a": 1,
+     "ex": "The auriculotemporal branch of the trigeminal supplies the tragus, anterior canal and drum, and refers pain from the teeth, jaw joint, mouth, tongue, sinuses and parotid. The facial nerve and Arnold's nerve (vagus) supply the concha and posterior canal, the glossopharyngeal the middle ear, and C2 and C3 the back of the pinna and mastoid skin.",
+     "no": [
+      "That supplies the back of the pinna and mastoid skin.",
+      null,
+      "That supplies the concha and posterior canal.",
+      "That supplies the middle ear.",
+      "That supplies the concha and posterior canal."
+     ],
+     "f": [
+      "nv1"
+     ],
+     "sec": "Nerve supply"
+    },
+    {
+     "q": "What is the most likely diagnosis?",
+     "o": [
+      "Acute otitis externa",
+      "Temporomandibular disorder",
+      "Eustachian tube dysfunction",
+      "Glossopharyngeal neuralgia",
+      "Giant cell arteritis"
+     ],
+     "a": 1,
+     "ex": "Dental disease and temporomandibular disorders are the commonest causes of referred earache. Temporomandibular disorders cause preauricular pain worse with chewing, clicking, limited opening, bruxism and tender masticatory muscles. Costen syndrome links a faulty bite with earache, a blocked feeling, tinnitus and headache. Examine the teeth and bite and palpate the joints and muscles while she opens and closes; an orthopantomogram and dental review follow the findings.",
+     "no": [
+      "Her canal is normal.",
+      null,
+      "Her drum is normal, and pain with chewing points to the jaw.",
+      "Neuralgia is paroxysmal stabbing pain triggered by swallowing.",
+      "She is young, and the pain is with chewing and clicking."
+     ],
+     "f": [
+      "rt1",
+      "ov1",
+      "as2",
+      "as4"
+     ],
+     "sec": "Referred otalgia"
+    },
+    {
+     "q": "Her blocked ear and tinnitus with a faulty bite form which syndrome?",
+     "o": [
+      "Eagle syndrome",
+      "Costen syndrome",
+      "Ramsay Hunt syndrome",
+      "Frey syndrome",
+      "Patulous tube syndrome"
+     ],
+     "a": 1,
+     "ex": "Costen syndrome links a faulty bite with earache, a blocked feeling, tinnitus and headache, through the temporomandibular joint and the trigeminal territory.",
+     "no": [
+      "That is an elongated styloid causing pain on swallowing.",
+      null,
+      "That is zoster with facial palsy.",
+      "That is gustatory sweating after parotid surgery.",
+      "That gives autophony, not jaw pain."
+     ],
+     "f": [
+      "rt1"
+     ],
+     "sec": "Referred otalgia"
+    },
+    {
+     "q": "How is she managed?",
+     "o": [
+      "Ear drops and review",
+      "Soft diet, warmth, exercises, splint",
+      "Arthroscopic joint surgery",
+      "Long-term opioids",
+      "Carbamazepine"
+     ],
+     "a": 1,
+     "ex": "Temporomandibular disorders respond in most patients to explanation, a soft diet, warmth, simple analgesia, jaw exercises, avoiding wide opening and gum chewing, and an occlusal splint from a dentist. A short course of low-dose amitriptyline helps chronic muscle pain. Dental disease goes to the dentist.",
+     "no": [
+      "Ear drops for a normal ear are a pitfall.",
+      null,
+      "Most respond to conservative care; surgery is not first line.",
+      "Simple analgesia is used.",
+      "That is for neuralgia."
+     ],
+     "f": [
+      "mg1",
+      "pw1"
+     ],
+     "sec": "Management"
+    }
+   ],
+   "take": "Earache worse with chewing, a clicking jaw and bruxism with a normal ear is a temporomandibular disorder, referred through the auriculotemporal nerve. Treat with explanation, soft diet, exercises and a splint."
+  },
+  {
+   "id": "ot3",
+   "title": "Pain on swallowing that reaches the ear",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 48-year-old woman has a sharp pain in her right throat and ear when she swallows and when she turns her head. Her ear is normal. A hard, tender point is felt in the right tonsillar fossa with a gloved finger.",
+   "steps": [
+    {
+     "q": "What is the likely diagnosis?",
+     "o": [
+      "Glossopharyngeal neuralgia",
+      "Eagle syndrome",
+      "Quinsy",
+      "Temporomandibular disorder",
+      "Cervical spondylosis"
+     ],
+     "a": 1,
+     "ex": "An elongated styloid process or calcified stylohyoid ligament (Eagle syndrome) causes throat and ear pain on swallowing and turning the head, with a palpable styloid in the tonsillar fossa. It refers through the glossopharyngeal nerve, as do tonsillitis, quinsy and cancers of the tonsil and tongue base. Imaging of the styloid confirms it.",
+     "no": [
+      "Neuralgia has no palpable mass, and attacks are paroxysmal.",
+      null,
+      "Quinsy is an acute peritonsillar swelling, not a hard point in the fossa.",
+      "The pain is with swallowing and head turning, not chewing.",
+      "That refers pain behind the ear through C2 and C3."
+     ],
+     "f": [
+      "rg1",
+      "as4",
+      "rc1"
+     ],
+     "sec": "Referred otalgia"
+    },
+    {
+     "q": "How is it treated?",
+     "o": [
+      "Tonsillectomy alone",
+      "Analgesia, then styloidectomy if persistent",
+      "Carbamazepine first",
+      "Occlusal splint",
+      "Microvascular decompression"
+     ],
+     "a": 1,
+     "ex": "Eagle syndrome is treated with analgesia and, if symptoms persist, styloidectomy through the tonsillar fossa or the neck.",
+     "no": [
+      "The styloid is the cause.",
+      null,
+      "That is for neuralgia.",
+      "That is for the jaw joint.",
+      "That is for refractory neuralgia."
+     ],
+     "f": [
+      "mg2"
+     ],
+     "sec": "Management"
+    },
+    {
+     "info": "A 55-year-old man has seconds-long, electric stabbing pain in his left throat and ear, set off by swallowing and talking. Examination, including the tonsillar fossa and laryngoscopy, is normal.",
+     "q": "What is it, and how is it treated?",
+     "o": [
+      "Eagle syndrome; styloidectomy",
+      "Glossopharyngeal neuralgia; carbamazepine",
+      "Dental abscess; dentist",
+      "Psychogenic; reassure",
+      "Migraine; triptan"
+     ],
+     "a": 1,
+     "ex": "Glossopharyngeal neuralgia causes paroxysmal stabbing pain in the throat and ear triggered by swallowing or talking; nervus intermedius (geniculate) neuralgia gives paroxysmal deep ear pain. MRI looks for vascular compression or a tumour. Both are treated like trigeminal neuralgia: carbamazepine first, then microvascular decompression or nerve section if refractory.",
+     "no": [
+      "His tonsillar fossa is normal.",
+      null,
+      "Triggered stabbing pain in throat and ear is neuralgic.",
+      "Psychogenic pain is diagnosed only after a full search.",
+      "The pain is triggered by swallowing."
+     ],
+     "f": [
+      "rg1",
+      "mg2",
+      "as5",
+      "rc1"
+     ],
+     "sec": "Management"
+    },
+    {
+     "info": "On the ward, an 8-year-old girl four days after tonsillectomy cries with ear pain. Her ears look normal and she is not bleeding.",
+     "q": "Why does her ear hurt, and what is done?",
+     "o": [
+      "Otitis media; antibiotics",
+      "Referred pain; analgesia, reassure",
+      "Otitis externa; drops",
+      "Jaw joint strain; splint",
+      "Secondary haemorrhage; theatre"
+     ],
+     "a": 1,
+     "ex": "Ear pain after tonsillectomy is almost always referred through the glossopharyngeal nerve, not an ear infection. It needs analgesia and reassurance.",
+     "no": [
+      "Her drum is normal.",
+      null,
+      "Her canal is normal, and drops for a normal ear are a pitfall.",
+      "The pain follows tonsillectomy.",
+      "There is no bleeding."
+     ],
+     "f": [
+      "mg2",
+      "rg1"
+     ],
+     "sec": "Management"
+    }
+   ],
+   "take": "Throat and ear pain on swallowing and turning the head with a palpable styloid is Eagle syndrome. Triggered stabbing pain is glossopharyngeal neuralgia: MRI, then carbamazepine. Earache after tonsillectomy is referred."
+  },
+  {
+   "id": "ot4",
+   "title": "Earache that is not otitis",
+   "kind": "On call",
+   "level": "Hard",
+   "stem": "A 68-year-old man has had a deep, burning pain in his right ear for two days, worse at night. His GP gave him ear drops for otitis externa. The canal looks only mildly red, and there is no rash yet.",
+   "steps": [
+    {
+     "q": "What must be kept in mind?",
+     "o": [
+      "Bell's palsy",
+      "Early Ramsay Hunt syndrome",
+      "Furunculosis",
+      "Temporomandibular disorder",
+      "Chondrodermatitis"
+     ],
+     "a": 1,
+     "ex": "Ramsay Hunt syndrome begins with deep, burning ear pain, often days before vesicles appear in the concha, canal or palate, and comes with facial palsy and sometimes hearing loss and vertigo. Early pain without a rash is easily mistaken for otitis externa or Bell's palsy, and missing it is a named pitfall.",
+     "no": [
+      "There is no weakness yet, and severe pain before a rash suggests zoster.",
+      null,
+      "Furunculosis gives a visible swelling in the outer canal, not deep burning pain with a near-normal canal.",
+      "The pain is deep and burning, not with chewing.",
+      "That is a tender helical nodule."
+     ],
+     "f": [
+      "pr2",
+      "pt1"
+     ],
+     "sec": "Primary otalgia"
+    },
+    {
+     "info": "Two days later vesicles appear in the concha and the right side of his face is weak.",
+     "q": "How is he managed?",
+     "o": [
+      "Ear drops and review in a month",
+      "Steroid and antiviral",
+      "Grommet",
+      "Carbamazepine",
+      "Mastoidectomy"
+     ],
+     "a": 1,
+     "ex": "Vesicles or facial weakness with ear pain mean Ramsay Hunt syndrome, treated with a steroid and an antiviral. Facial weakness, vertigo or hearing loss with ear pain are red flags: Ramsay Hunt, a complication of otitis media, or a tumour.",
+     "no": [
+      "He needs treatment now.",
+      null,
+      "This is not a middle ear effusion.",
+      "This is not neuralgia.",
+      "There is no mastoiditis."
+     ],
+     "f": [
+      "pw1",
+      "rf1"
+     ],
+     "sec": "Pathway"
+    },
+    {
+     "info": "A 77-year-old man with diabetes has severe earache and discharge, with granulation on the floor of the canal.",
+     "q": "How is he investigated?",
+     "o": [
+      "Swab and drops only",
+      "CT, MRI, inflammatory markers, biopsy",
+      "Orthopantomogram",
+      "Audiogram alone",
+      "Reassure and review"
+     ],
+     "a": 1,
+     "ex": "An elderly or diabetic patient with severe pain, discharge and granulation on the canal floor has necrotising otitis externa until proven otherwise; it is investigated with CT and MRI, inflammatory markers and biopsy, on the necrotising otitis externa pathway.",
+     "no": [
+      "Severe pain with granulation in a diabetic needs imaging and biopsy.",
+      null,
+      "Dental imaging does not fit this.",
+      "The disease must be imaged.",
+      "This is a red flag."
+     ],
+     "f": [
+      "rf1",
+      "as4",
+      "pw1"
+     ],
+     "sec": "Assessment"
+    },
+    {
+     "info": "On the same take, four other older patients have earache.",
+     "q": "Which pairing is correct?",
+     "o": [
+      "Granulation in a diabetic: otitis externa drops",
+      "Jaw claudication: giant cell arteritis",
+      "New AOM in an adult: no further look",
+      "Pinna pushed forward: otitis externa",
+      "Nodule on the helix: skin cancer only"
+     ],
+     "a": 1,
+     "ex": "Pain with jaw claudication or scalp tenderness in an older patient is giant cell arteritis: check ESR and CRP. An elderly or diabetic patient with severe pain, discharge and granulation on the canal floor has necrotising otitis externa, investigated with CT, MRI, inflammatory markers and biopsy. Acute otitis media is less common in adults and should prompt a look at the nasopharynx. Swelling behind the ear pushing the pinna forward is mastoiditis. Other primary causes include perichondritis, frostbite, chondrodermatitis nodularis helicis (a tender helical nodule waking the patient), furunculosis, otomycosis, keratosis obturans, bullous myringitis, barotrauma and carcinoma. Migraine and, rarely, cardiac ischaemia also cause ear pain.",
+     "no": [
+      "Severe pain with canal-floor granulation in a diabetic is necrotising otitis externa.",
+      null,
+      "Adult otitis media prompts a look at the nasopharynx.",
+      "Swelling behind the ear pushing the pinna forward is mastoiditis.",
+      "A tender helical nodule waking the patient is chondrodermatitis."
+     ],
+     "f": [
+      "rf1",
+      "pr1",
+      "as4",
+      "rc1"
+     ],
+     "sec": "Primary otalgia"
+    }
+   ],
+   "take": "Severe burning earache before any rash may be Ramsay Hunt syndrome. Know the red flags: canal granulation in a diabetic, jaw claudication, an adult with new otitis media, and a pinna pushed forward."
+  }
+ ]
+}

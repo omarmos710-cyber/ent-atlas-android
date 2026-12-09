@@ -107,7 +107,7 @@
      "sec": "Pinna haematoma"
     },
     {
-     "info": "It is aspirated and dressed. At review on day 4 it has re-collected twice and feels firmer.",
+     "info": "It is aspirated and dressed, and aspirated again when it re-collects. At review on day 4 it has re-collected a second time and feels firmer.",
      "q": "How is it managed now?",
      "o": [
       "Aspirate it a third time",
@@ -134,11 +134,35 @@
      "sec": "Pinna haematoma"
     },
     {
+     "q": "Where is the incision placed, and under what anaesthesia?",
+     "o": [
+      "Across the antihelix; local with adrenaline banned",
+      "Inner curve of the helix; ring block",
+      "On the outer helical rim; general",
+      "Postauricular skin; general",
+      "Through the lobule; ring block"
+     ],
+     "a": 1,
+     "ex": "Incise along the inner curve of the helix (the scaphoid fossa side of the helical rim) or within the haematoma along a natural fold, where the scar hides. Anaesthesia is a ring block of the pinna (local without adrenaline is traditional, though adrenaline is safe in the ear) or general anaesthesia in children.",
+     "no": [
+      "Adrenaline is safe in the ear, and a fold or the inner helix hides the scar.",
+      null,
+      "The outer rim shows the scar, and an adult usually has a ring block.",
+      "The haematoma is on the front of the pinna.",
+      "The lobule has no cartilage and is not where the blood is."
+     ],
+     "f": [
+      "h7",
+      "h6"
+     ],
+     "sec": "Pinna haematoma"
+    },
+    {
      "q": "What aftercare is right?",
      "o": [
       "Remove the bolster the next day",
       "Bolster a week, antibiotics, headgear",
-      "No review is needed",
+      "Bolster a week, no antibiotics or review",
       "Return to rugby tomorrow, no headgear",
       "Bolster left for a month"
      ],
@@ -147,9 +171,9 @@
      "no": [
       "The bolster usually stays about a week.",
       null,
-      "He needs review in 4 to 7 days.",
+      "Review at 4 to 7 days is needed, and antibiotics follow repeated drainage.",
       "Headgear is advised for return to sport.",
-      "Too long risks pressure necrosis."
+      "Bolsters stay about a week, two weeks at most."
      ],
      "f": [
       "h9",
@@ -223,10 +247,10 @@
      "q": "What is happening, and what is done?",
      "o": [
       "Normal healing; reassure",
-      "Infection; antipseudomonal cover, drain",
+      "Perichondritis; remove bolster, drain, cover",
       "Allergy to the dressing; steroid cream",
       "Recurrence; aspirate again",
-      "Gout; colchicine"
+      "Pressure from the bolster; loosen it"
      ],
      "a": 1,
      "ex": "Redness, heat and severe pain mean infection, and perichondritis needs antipseudomonal antibiotics and drainage. The pinna under the bolster is also checked for pressure necrosis from a tight bolster. Complications of a haematoma include re-accumulation, infection and perichondritis, cartilage necrosis, the cauliflower ear, and pressure necrosis.",
@@ -235,7 +259,7 @@
       null,
       "The signs are of infection under the bolster.",
       "Heat and severe pain mean infection, not simple recurrence.",
-      "This is not gout."
+      "Heat, redness and severe pain mean infection; a tight bolster is checked as well."
      ],
      "f": [
       "h3",
@@ -244,11 +268,11 @@
      "sec": "Pinna haematoma"
     },
     {
-     "info": "Months later the ear looks like this.",
+     "info": "Months later his ear is thickened and crumpled, like this adult example.",
      "img": {
       "k": "fig:d8-7",
       "mod": "Clinical photo",
-      "cap": "A cauliflower (boxer's) ear.",
+      "cap": "A cauliflower (boxer's) ear in an adult.",
       "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 8.7"
      },
      "q": "What has happened, and how is it corrected?",
@@ -265,7 +289,7 @@
       "This is deformed cartilage, not a scar.",
       null,
       "The ear was normal before the injury.",
-      "The infection has settled.",
+      "The ear is no longer red or hot; what remains is deformed cartilage.",
       "This is acquired, not congenital."
      ],
      "f": [
@@ -317,9 +341,35 @@
      "sec": "Preauricular sinus"
     },
     {
+     "info": "While she is being assessed, she has another flare, with a red, tender swelling around the pit but no abscess. She is not allergic to penicillin.",
+     "q": "How should a flare be treated in a child?",
+     "o": [
+      "Clarithromycin in every child",
+      "Co-amoxiclav by weight",
+      "Excise the sinus during the flare",
+      "Topical antibiotic only",
+      "Ciprofloxacin by weight"
+     ],
+     "a": 1,
+     "ex": "Infection of a preauricular sinus is treated with antibiotics: co-amoxiclav or flucloxacillin by weight in children (BNF for Children), for 5 to 7 days, with clarithromycin for penicillin allergy. An abscess is aspirated or incised and cultured. Excision waits until the infection has settled.",
+     "no": [
+      "Clarithromycin is for penicillin allergy.",
+      null,
+      "Operating on an acutely infected sinus is a pitfall.",
+      "Cellulitis needs oral antibiotics.",
+      "Co-amoxiclav or flucloxacillin is used."
+     ],
+     "f": [
+      "p9",
+      "p4",
+      "t1"
+     ],
+     "sec": "Preauricular sinus"
+    },
+    {
      "q": "What else should be checked?",
      "o": [
-      "Nothing; it is an isolated pit",
+      "A hearing test only",
       "Hearing, neck and renal ultrasound",
       "CT of the temporal bones only",
       "Thyroid function",
@@ -328,10 +378,10 @@
      "a": 1,
      "ex": "Ask about hearing and the family. Preauricular pits with branchial cysts or fistulae and hearing loss suggest branchio-oto-renal syndrome, so examine the neck and consider a renal ultrasound, and test her hearing.",
      "no": [
-      "The family history raises a syndrome.",
+      "The neck and the kidneys are checked too.",
       null,
       "Hearing, neck and kidneys are checked first.",
-      "Thyroid function is for Pendred, not this.",
+      "Pits, branchial anomalies and deafness point to the kidneys, not the thyroid.",
       "The heart is not the concern here."
      ],
      "f": [
@@ -390,6 +440,31 @@
      "sec": "Preauricular sinus"
     },
     {
+     "q": "What is taken where the tract touches the helix, and why?",
+     "o": [
+      "Nothing; cartilage is always spared",
+      "A sliver of helical cartilage",
+      "The whole helical root",
+      "The temporalis fascia itself",
+      "The superficial parotid lobe"
+     ],
+     "a": 1,
+     "ex": "The tract is fine, branches and runs close to or through the helical cartilage, so a sliver of helical cartilage is taken with the block where the tract touches it. Injury to the helical cartilage is one recognised complication; recurrence is the main one.",
+     "no": [
+      "The tract can run through the cartilage.",
+      null,
+      "Only a sliver is taken.",
+      "Dissection is on the fascia, not through it.",
+      "The tract ends above the parotid."
+     ],
+     "f": [
+      "p1",
+      "p5",
+      "p10"
+     ],
+     "sec": "Preauricular sinus"
+    },
+    {
      "q": "Why use this approach?",
      "o": [
       "It avoids any scar",
@@ -404,7 +479,7 @@
       "There is still a scar.",
       null,
       "Drains increased infection without clear benefit.",
-      "That is not the reason.",
+      "A child still needs general anaesthesia; the gain is lower recurrence.",
       "Recurrence is low, not zero."
      ],
      "f": [
@@ -426,20 +501,20 @@
     {
      "q": "Which feature separates this from a first branchial cleft anomaly?",
      "o": [
-      "Its opening below the ear lobe",
+      "A tract heading to the ear canal",
       "A pit at the ascending crus of the helix",
       "Pus discharging into the ear canal",
       "A tract running past the facial nerve",
-      "A tract opening at the angle of the jaw"
+      "A lump that has been infected"
      ],
      "a": 1,
      "ex": "A preauricular sinus opens in front of the ascending crus of the helix and ends superficial to the temporalis fascia, above the parotid. A first branchial cleft anomaly runs towards the external canal and the facial nerve.",
      "no": [
-      "That would point to a cleft anomaly.",
+      "That is the course of a first cleft anomaly.",
       null,
-      "A cleft anomaly runs towards the canal.",
+      "A tract reaching the canal is a first cleft anomaly.",
       "That is the cleft anomaly.",
-      "That is the cleft anomaly."
+      "Either can become infected; the course of the tract separates them."
      ],
      "f": [
       "p2",
@@ -472,8 +547,8 @@
      "sec": "Preauricular sinus"
     },
     {
-     "info": "It settles. Two more infections follow, and he is consented for excision. The surgeon warns that one rare complication comes from straying forwards and low over the zygomatic arch.",
-     "q": "Which complication is he being warned about?",
+     "info": "It settles. Two more infections follow, and he is consented for excision. The surgeon warns him about a rare nerve injury.",
+     "q": "Which nerve injury is he being warned about?",
      "o": [
       "Total deafness",
       "Frontal branch facial weakness",

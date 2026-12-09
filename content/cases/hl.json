@@ -1,0 +1,618 @@
+{
+ "topic": "hl",
+ "facts": {
+  "ov1": "Three questions place almost any hearing loss: conductive or sensorineural (or mixed, or non-organic), one ear or both (asymmetry needs imaging), and sudden, progressive or fluctuating (sudden loss is an emergency)",
+  "cl1": "Conductive: any lesion from canal to stapediovestibular joint; sensorineural: cochlea (sensory), cochlear nerve (neural) or central; mixed: both (otosclerosis with cochlear involvement, chronic otitis media with labyrinthine damage); non-organic: claimed loss without organic basis",
+  "cl2": "WHO 2021 grades by better-ear average at 500, 1000, 2000 and 4000 Hz: normal under 20, mild 20 to under 35, moderate 35 to under 50, moderately severe 50 to under 65, severe 65 to under 80, profound 80 to under 95, complete 95 dB or more",
+  "cl3": "Dhingra uses the older WHO scale over 500, 1000 and 2000 Hz, 0 to 25 dB normal and 91 dB or more profound; WHO 2021 lowered normal to under 20 dB, added 4000 Hz and a complete grade; British Society of Audiology bands count up to 20 dB as normal",
+  "co1": "Conductive causes: congenital (atresia, stapes or malleus head fixation, ossicular discontinuity, congenital cholesteatoma); acquired: canal (wax, foreign body, otitis externa, stenosis, tumours), drum (perforation, scarring), middle ear (fluid, blood, pus, mass, cholesteatoma, tympanosclerosis), ossicles (disruption or fixation), Eustachian tube failure",
+  "co2": "Conductive features: low tones affected more, good discrimination, may hear better in noise, soft voice; a conductive loss alone never exceeds about 60 dB",
+  "co3": "Gap sizes: complete canal block about 30 dB; perforation 10 to 40 dB (more if large or posterior); malleus fixation 10 to 25 dB; discontinuity behind an intact drum about 54 dB, with a perforation about 38 dB; closed oval window about 60 dB",
+  "co4": "Intact drum with conductive loss: otosclerosis (commonest; family history, early adult onset, worse in pregnancy, Carhart notch at 2 kHz, absent stapedial reflexes), ossicular discontinuity, malleus or incus fixation, tympanosclerosis, congenital cholesteatoma, small effusion, congenital ossicular anomalies; a third-window lesion gives a low-frequency gap with better-than-normal bone conduction and present reflexes, so CT before stapes surgery",
+  "co5": "Conductive management: clear the canal, drain fluid, remove a mass, tympanoplasty, stapes surgery or a hearing aid; bone-conduction devices for chronic discharge or atresia",
+  "sn1": "Sensorineural causes: congenital (genetic, syndromic, intrauterine infection, prematurity, kernicterus), infection (viral, meningitis, labyrinthitis, syphilis), trauma (head injury, surgery, noise, barotrauma), ototoxic drugs, presbycusis, inner ear (Ménière's, sudden loss, autoimmune), neural (vestibular schwannoma, multiple sclerosis, angle tumours), systemic (diabetes, thyroid, renal, blood disorders)",
+  "sn2": "Sensorineural features: high tones usually more affected, reduced discrimination especially in noise, can exceed 60 dB, recruitment or tinnitus",
+  "sn3": "Cochlear versus retrocochlear: discrimination reduced below 90% versus very poor; roll-over absent versus present; recruitment present versus absent; SISI over 70% versus 0 to 20%; tone decay under 25 dB versus over 25 dB; reflex present versus absent; reflex decay absent versus present; ABR normal I-V versus wave V delayed; contrast MRI has largely replaced these tests",
+  "sn4": "Sensorineural management: treat the cause, protect remaining hearing from noise and ototoxic drugs, rehabilitate early with aids or implants",
+  "as1": "History: onset and speed, side, fluctuation, tinnitus, vertigo, otalgia, discharge, noise and drugs, head injury, family history, general health",
+  "as2": "Forks: conductive loss gives negative Rinne, Weber to the poorer ear, normal absolute bone conduction; sensorineural gives positive Rinne, Weber to the better ear, reduced absolute bone conduction",
+  "as3": "Tests: audiogram with masking, speech audiometry, tympanometry and reflexes, OAE and ABR when needed; MRI with contrast for asymmetric or retrocochlear loss; CT for conductive loss with a normal drum, trauma or malformation; glucose, thyroid, renal, blood count, syphilis serology",
+  "as4": "Non-organic clues: inconsistent repeat audiograms (normal repeats agree within about 5 dB), no shadow curve with claimed one-sided loss, SRT more than 10 dB better than the pure-tone average, positive Stenger, reflexes present despite claimed severe deafness, ABR or ASSR near true threshold",
+  "sp1": "Sudden sensorineural loss is an emergency (steroids the same day and MRI); asymmetric loss needs MRI for vestibular schwannoma; treatable causes: syphilis, hypothyroidism, autoimmune inner ear disease, ototoxic drugs, serous labyrinthitis, perilymph fistula",
+  "sp2": "Children: newborn screening by automated OAE, then automated ABR for those who do not pass; NICU babies have both; permanent loss 1 to 2 per 1000 births, about half genetic (mostly GJB2), congenital CMV the commonest non-genetic cause, tested within three weeks; work-up: imaging, genetics, CMV, eyes, ECG for Jervell and Lange-Nielsen, renal when indicated; otitis media with effusion is the commonest acquired cause, watched for three months, then aids or tubes for persistent bilateral loss",
+  "sp3": "Presbycusis is a symmetrical high-frequency loss; untreated mid-life hearing loss is the largest single modifiable dementia risk factor (about 7% of cases, Lancet 2024); in ACHIEVE (977 adults aged 70 to 84) a hearing intervention did not slow decline overall but slowed it by about 48% in those at higher risk",
+  "sp4": "Cochlear implants (NICE TA566): 80 dB HL or worse at two or more frequencies between 500 and 4000 Hz in both ears with inadequate benefit from aids (adults 50% or less on Arthur Boothroyd words at 70 dB SPL); bone-conduction, middle ear and single-sided deafness implants extend options",
+  "sp5": "Single-sided deafness: poor localisation and difficulty in noise; bone-anchored devices, CROS aids or a cochlear implant; protect the only hearing ear",
+  "sp6": "NICE NG98: offer aids when loss affects communication, without a threshold; same-day referral for unexplained sudden loss over three days or less within the past 30 days, within two weeks if longer ago; MRI for asymmetric loss; JCIH keeps 1-3-6 and encourages 1-2-3",
+  "pw1": "Pathway: wax, effusion, perforation or cholesteatoma, treat the ear; conductive with a normal drum, audiogram, reflexes, CT if surgery considered; sudden (within 72 hours), pathway today; fluctuating with vertigo, Ménière's pathway; asymmetric, MRI; rehabilitation by aids, bone-conduction device, cochlear implant",
+  "pt1": "Pitfalls: fitting an aid to an asymmetric loss without MRI, missing a sudden loss labelled a blocked ear, forgetting treatable causes"
+ },
+ "cases": [
+  {
+   "id": "hl1",
+   "title": "Slowly fading hearing after pregnancy",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 31-year-old woman has noticed her left hearing fading over two years, worse since the birth of her son. Her mother wore a hearing aid from her forties. Oddly, she hears her friends better in a noisy café. Both drums look normal.",
+   "steps": [
+    {
+     "q": "With a 512 Hz fork, the left Rinne is negative and the Weber goes left. What is it?",
+     "o": [
+      "Left sensorineural loss",
+      "Left conductive loss",
+      "Right sensorineural loss",
+      "Normal hearing",
+      "Non-organic loss"
+     ],
+     "a": 1,
+     "ex": "In a conductive loss the Rinne is negative (bone better than air), the Weber goes to the poorer ear, and absolute bone conduction is normal. A sensorineural loss gives a positive Rinne, Weber to the better ear and reduced absolute bone conduction. Hearing better in noise, good discrimination, affected low tones and a soft voice are features of conductive loss. Three questions place any loss: conductive or sensorineural, one ear or both, and how fast.",
+     "no": [
+      "Sensorineural loss gives a positive Rinne and Weber to the better ear.",
+      null,
+      "That would also send the Weber left, but the left Rinne would be positive.",
+      "A negative Rinne means a loss.",
+      "The findings are consistent."
+     ],
+     "f": [
+      "as2",
+      "co2",
+      "ov1",
+      "as1"
+     ],
+     "sec": "Assessment"
+    },
+    {
+     "q": "Behind an intact drum, what is the most likely cause?",
+     "o": [
+      "Ossicular discontinuity",
+      "Otosclerosis",
+      "Congenital cholesteatoma",
+      "Tympanosclerosis",
+      "Wax impaction"
+     ],
+     "a": 1,
+     "ex": "With a normal drum, the list is otosclerosis (the commonest: family history, onset in early adult life, worsening in pregnancy, a Carhart notch at 2 kHz and absent stapedial reflexes), ossicular discontinuity after trauma, malleus or incus fixation, tympanosclerosis, congenital cholesteatoma, a small effusion and congenital ossicular anomalies.",
+     "no": [
+      "There has been no trauma.",
+      null,
+      "That is a white mass behind the drum in a child.",
+      "Her drums are normal, without chalky plaques.",
+      "The canal and drum are seen clearly."
+     ],
+     "f": [
+      "co4",
+      "co1"
+     ],
+     "sec": "Conductive loss"
+    },
+    {
+     "info": "Her audiogram shows a 30 dB low-frequency air-bone gap, but bone conduction is better than normal and stapedial reflexes are present.",
+     "q": "What must be done before stapes surgery?",
+     "o": [
+      "Nothing; operate",
+      "CT to exclude canal dehiscence",
+      "MRI of the internal auditory canals",
+      "A trial of steroids",
+      "Grommet first"
+     ],
+     "a": 1,
+     "ex": "A third-window lesion such as superior canal dehiscence produces an air-bone gap at low frequencies that is not truly conductive: bone conduction is better than normal and the stapedial reflexes are present. Otosclerosis gives absent reflexes and normal bone conduction, so present reflexes and better-than-normal bone conduction point to a third window instead. Present reflexes with an apparent conductive loss should stop a surgeon from operating on the stapes until CT has excluded dehiscence. CT is also used for conductive loss with a normal drum, trauma or malformation.",
+     "no": [
+      "Present reflexes with a gap must stop stapes surgery until CT.",
+      null,
+      "CT is the test for a third window.",
+      "Steroids do not treat this.",
+      "There is no effusion."
+     ],
+     "f": [
+      "co4",
+      "as3",
+      "pw1"
+     ],
+     "sec": "Conductive loss"
+    },
+    {
+     "info": "Another patient had a sudden blast of air pressure into his ear. His drum is intact, and CT of a similar patient is shown.",
+     "img": {
+      "k": "bk3_7b",
+      "mod": "CT",
+      "cap": "CT, coronal. There was traumatic dislocation of the connection between incus (1) and stapes (2) due to barotrauma caused by sudden displacement of the eardrum. No perforation occurred, although this outcome is often seen in such patients.",
+      "src": "Dunnebier, Imaging for Otolaryngologists · Fig. 3.7 b"
+     },
+     "q": "What gap fits complete ossicular discontinuity behind an intact drum?",
+     "o": [
+      "About 10 to 25 dB",
+      "About 54 dB",
+      "About 30 dB",
+      "Over 60 dB",
+      "About 38 dB"
+     ],
+     "a": 1,
+     "ex": "Discontinuity behind an intact drum gives about 54 dB; with a perforation it is about 38 dB, because an intact drum blocks sound reaching the round window. A complete canal block gives about 30 dB, a perforation 10 to 40 dB, malleus fixation 10 to 25 dB, and a closed oval window about 60 dB. A conductive loss alone never exceeds about 60 dB, so a larger loss is mixed.",
+     "no": [
+      "That fits malleus fixation.",
+      null,
+      "That fits a complete canal block.",
+      "A conductive loss alone never exceeds about 60 dB.",
+      "That is discontinuity with a perforation."
+     ],
+     "f": [
+      "co3",
+      "co2"
+     ],
+     "sec": "Conductive loss"
+    },
+    {
+     "q": "Which options can treat a conductive loss?",
+     "o": [
+      "Only an air-conduction hearing aid",
+      "Surgical repair, aid or bone conduction",
+      "Cochlear implant as first choice",
+      "Oral steroids and review",
+      "Nothing, as the loss is permanent"
+     ],
+     "a": 1,
+     "ex": "Clear the canal, drain fluid, remove a mass, repair the drum and chain (tympanoplasty), perform stapes surgery, or fit a hearing aid. Bone-conduction devices suit patients who cannot wear an air-conduction aid, such as those with chronic discharge or canal atresia.",
+     "no": [
+      "Many conductive losses can be corrected, and some cannot wear an air-conduction aid.",
+      null,
+      "Implants are for severe sensorineural loss.",
+      "Steroids do not treat a conductive loss.",
+      "Conductive losses are often correctable."
+     ],
+     "f": [
+      "co5"
+     ],
+     "sec": "Conductive loss"
+    }
+   ],
+   "take": "Forks first: negative Rinne and Weber to the poor ear mean conductive. Behind a normal drum think otosclerosis, but present reflexes with a gap mean CT for dehiscence before stapes surgery."
+  },
+  {
+   "id": "hl2",
+   "title": "One ear worse than the other",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 54-year-old man has had worsening hearing and tinnitus in his right ear for a year. His GP has referred him for a hearing aid. Both drums are normal. Both Rinne tests are positive, and the Weber goes to the left.",
+   "steps": [
+    {
+     "q": "What do the forks show?",
+     "o": [
+      "Right conductive loss",
+      "Right sensorineural loss",
+      "Left conductive loss",
+      "Left sensorineural loss",
+      "Normal hearing"
+     ],
+     "a": 1,
+     "ex": "A positive Rinne with the Weber going to the better ear means a sensorineural loss on the other side. Sensorineural loss usually affects the high tones more, reduces discrimination especially in noise, can exceed 60 dB, and may come with recruitment or tinnitus.",
+     "no": [
+      "The Rinne is positive and the Weber goes away from the right.",
+      null,
+      "The left Rinne is positive.",
+      "The Weber goes to the better ear, which is the left.",
+      "He has a loss on the right."
+     ],
+     "f": [
+      "as2",
+      "sn2"
+     ],
+     "sec": "Assessment"
+    },
+    {
+     "q": "What must happen before an aid is fitted?",
+     "o": [
+      "Fit the aid; asymmetry is common",
+      "MRI of the internal auditory canals",
+      "CT of the temporal bones",
+      "Repeat audiogram in a year",
+      "Grommet"
+     ],
+     "a": 1,
+     "ex": "Asymmetric sensorineural loss needs contrast MRI to exclude a vestibular schwannoma (NICE NG98 also recommends MRI for asymmetric loss). Fitting a hearing aid to an asymmetric loss without MRI is a named pitfall.",
+     "no": [
+      "Fitting an aid to an asymmetric loss without MRI is a named pitfall.",
+      null,
+      "CT is for conductive loss, trauma or malformation.",
+      "Asymmetry needs imaging now.",
+      "His drums are normal."
+     ],
+     "f": [
+      "sp1",
+      "as3",
+      "pt1",
+      "sp6",
+      "pw1"
+     ],
+     "sec": "Special situations"
+    },
+    {
+     "q": "Which result suggests a retrocochlear lesion?",
+     "o": [
+      "SISI over 70%",
+      "Stapedial reflex decay",
+      "Recruitment present",
+      "Tone decay under 25 dB",
+      "Normal I-V on ABR"
+     ],
+     "a": 1,
+     "ex": "Retrocochlear lesions give very poor discrimination out of proportion to the thresholds, roll-over, no recruitment, a SISI of 0 to 20%, tone decay over 25 dB, absent stapedial reflexes or reflex decay, and a delayed or absent wave V. Cochlear lesions give discrimination below 90%, recruitment, a SISI over 70% and tone decay under 25 dB. Contrast MRI has largely replaced these tests.",
+     "no": [
+      "That suggests a cochlear lesion.",
+      null,
+      "Recruitment is cochlear.",
+      "That is cochlear.",
+      "A retrocochlear lesion delays wave V."
+     ],
+     "f": [
+      "sn3"
+     ],
+     "sec": "Sensorineural loss"
+    },
+    {
+     "info": "His MRI is normal.",
+     "q": "Which blood tests look for treatable causes?",
+     "o": [
+      "None; a normal MRI is enough",
+      "Glucose, thyroid, renal, FBC, syphilis",
+      "Serum tumour markers",
+      "A deafness gene panel",
+      "Lyme serology alone"
+     ],
+     "a": 1,
+     "ex": "Blood glucose, thyroid and renal function, a full blood count and syphilis serology are sent as suspicion suggests. Treatable causes include syphilis, hypothyroidism, autoimmune inner ear disease, ototoxic drugs, serous labyrinthitis and perilymph fistula; forgetting them is a named pitfall. Treat the cause where possible, protect what remains from noise and ototoxic drugs, then rehabilitate early. The causes of sensorineural loss range across congenital, infective, traumatic, toxic, degenerative, inner ear, neural and systemic groups.",
+     "no": [
+      "Treatable causes should be looked for before fitting an aid.",
+      null,
+      "These are not used.",
+      "That is mainly for children.",
+      "This is not the standard panel."
+     ],
+     "f": [
+      "as3",
+      "sp1",
+      "sn4",
+      "sn1",
+      "pt1"
+     ],
+     "sec": "Assessment"
+    }
+   ],
+   "take": "Fork tests place the loss in seconds. Asymmetric sensorineural loss needs MRI before any aid, and treatable causes need blood tests."
+  },
+  {
+   "id": "hl3",
+   "title": "A blocked ear on waking",
+   "kind": "On call",
+   "level": "Hard",
+   "stem": "A 41-year-old woman woke two days ago with her left ear 'blocked' and muffled. Her GP said it was wax and advised olive oil. Her canal and drum are normal. Rinne is positive on both sides and the Weber goes right.",
+   "steps": [
+    {
+     "q": "What is this, and how urgent is it?",
+     "o": [
+      "Wax; olive oil for a week",
+      "Sudden sensorineural loss; same day",
+      "Eustachian tube dysfunction; decongestant",
+      "Ménière's; betahistine",
+      "Non-organic loss; reassure"
+     ],
+     "a": 1,
+     "ex": "Sudden sensorineural loss is an emergency: steroids the same day and MRI. NICE NG98 advises same-day referral for unexplained sudden loss that developed over three days or less within the past 30 days, and referral within two weeks if it was longer ago. Missing a sudden loss labelled as a blocked ear is a named pitfall.",
+     "no": [
+      "The canal is clear, and the forks show a sensorineural loss.",
+      null,
+      "The drum is normal and the forks show sensorineural loss.",
+      "There is no vertigo or fluctuation.",
+      "The fork findings are consistent."
+     ],
+     "f": [
+      "sp1",
+      "sp6",
+      "pt1",
+      "pw1"
+     ],
+     "sec": "Special situations"
+    },
+    {
+     "q": "Which timing makes a sudden loss a same-day referral under NICE?",
+     "o": [
+      "Any loss in the past year",
+      "Onset over 3 days or less, within 30 days",
+      "Only if total deafness",
+      "Only with vertigo",
+      "Only if bilateral"
+     ],
+     "a": 1,
+     "ex": "NICE NG98 advises same-day referral for unexplained sudden loss that developed over three days or less within the past 30 days, and referral within two weeks if it was longer ago.",
+     "no": [
+      "Loss longer ago is referred within two weeks.",
+      null,
+      "Any unexplained sudden loss qualifies.",
+      "Vertigo is not required.",
+      "One-sided sudden loss qualifies."
+     ],
+     "f": [
+      "sp6"
+     ],
+     "sec": "Special situations"
+    },
+    {
+     "info": "Despite treatment, three months later she has a profound loss in the left ear and normal hearing on the right. She struggles in meetings.",
+     "q": "What helps, and what advice matters most?",
+     "o": [
+      "Nothing helps a one-sided loss",
+      "CROS or implant; protect the right ear",
+      "A powerful aid in the dead left ear",
+      "Stapes surgery on the left ear",
+      "A hearing aid in the right ear"
+     ],
+     "a": 1,
+     "ex": "Single-sided deafness causes poor sound localisation and difficulty in noise. Bone-anchored devices, CROS aids or a cochlear implant help, and the only hearing ear must be protected.",
+     "no": [
+      "Several devices help.",
+      null,
+      "A dead ear gains nothing from amplification.",
+      "This is not conductive.",
+      "The right ear is normal; amplifying it does not bring in sound from the left."
+     ],
+     "f": [
+      "sp5"
+     ],
+     "sec": "Special situations"
+    }
+   ],
+   "take": "A 'blocked ear' with a normal drum and forks showing sensorineural loss is sudden hearing loss: same-day treatment and MRI. Single-sided deafness has device options; protect the hearing ear."
+  },
+  {
+   "id": "hl4",
+   "title": "A baby and a toddler",
+   "kind": "Paediatric",
+   "level": "Hard",
+   "stem": "A baby born at 29 weeks spent five weeks in neonatal intensive care. The parents ask how her hearing will be checked.",
+   "steps": [
+    {
+     "q": "How are NICU babies screened?",
+     "o": [
+      "OAE alone",
+      "Automated OAE and automated ABR",
+      "Behavioural testing at six months",
+      "No screening until she talks",
+      "Tympanometry alone"
+     ],
+     "a": 1,
+     "ex": "Universal newborn screening uses automated otoacoustic emissions, followed by automated ABR for babies who do not pass; all babies who spend time in neonatal intensive care have both. The Joint Committee on Infant Hearing keeps the 1-3-6 targets (screen by one month, diagnose by three, intervene by six) and encourages 1-2-3 where possible.",
+     "no": [
+      "OAE misses auditory neuropathy; NICU babies have both.",
+      null,
+      "Screening is in the newborn period.",
+      "Early screening is essential.",
+      "Tympanometry does not screen hearing."
+     ],
+     "f": [
+      "sp2",
+      "sp6"
+     ],
+     "sec": "Special situations"
+    },
+    {
+     "info": "She fails the automated ABR in both ears, and diagnostic testing confirms a bilateral permanent loss.",
+     "q": "Which statement about permanent childhood loss is correct?",
+     "o": [
+      "Rubella is the commonest non-genetic cause",
+      "About half is genetic; CMV leads non-genetic causes",
+      "It affects 1 in 10 births",
+      "CMV testing can wait until school",
+      "An ECG is never needed"
+     ],
+     "a": 1,
+     "ex": "Permanent childhood hearing loss affects about 1 to 2 per 1000 births. About half is genetic, most often GJB2 (connexin 26), and congenital cytomegalovirus is the commonest non-genetic cause, tested within the first three weeks of life, when antiviral treatment may help. Every child with permanent loss needs a work-up: imaging, genetics, CMV, ophthalmology, ECG for Jervell and Lange-Nielsen syndrome, and renal assessment when indicated.",
+     "no": [
+      "CMV is.",
+      null,
+      "It affects 1 to 2 per 1000.",
+      "It is tested within three weeks.",
+      "An ECG looks for Jervell and Lange-Nielsen syndrome."
+     ],
+     "f": [
+      "sp2"
+     ],
+     "sec": "Special situations"
+    },
+    {
+     "info": "In the same clinic, a 4-year-old boy has bilateral glue ear with a mild conductive loss on testing, first noticed last month.",
+     "q": "How is he managed?",
+     "o": [
+      "Grommets today",
+      "Watch three months, then aids or tubes",
+      "Cochlear implant",
+      "MRI of the internal auditory canals",
+      "Long-term antibiotics"
+     ],
+     "a": 1,
+     "ex": "Otitis media with effusion is the commonest cause of acquired hearing loss in children and is managed by watchful waiting for three months, then hearing aids or ventilation tubes if a bilateral loss persists.",
+     "no": [
+      "Watchful waiting comes first.",
+      null,
+      "This is a conductive loss.",
+      "This is not needed for effusion.",
+      "These are not used."
+     ],
+     "f": [
+      "sp2"
+     ],
+     "sec": "Special situations"
+    }
+   ],
+   "take": "NICU babies have both automated OAE and ABR. Half of permanent loss is genetic; CMV is the commonest non-genetic cause and must be tested within three weeks."
+  },
+  {
+   "id": "hl5",
+   "title": "An older man who mishears",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 75-year-old man's family say he mishears and they worry about his memory. His drums are normal. His better-ear thresholds are 30 dB at 500 Hz, 40 at 1000, 55 at 2000 and 65 at 4000 Hz, in a symmetrical high-frequency sensorineural pattern.",
+   "steps": [
+    {
+     "info": "An older classification is shown; grade him on the WHO 2021 table.",
+     "img": {
+      "k": "fig:d5-8",
+      "mod": "Diagram",
+      "cap": "Classification of hearing loss by threshold. Most people with normal hearing have thresholds between −10 and +10 dB.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 5.8"
+     },
+     "q": "What is his WHO 2021 grade?",
+     "o": [
+      "Mild",
+      "Moderate",
+      "Moderately severe",
+      "Severe",
+      "Normal"
+     ],
+     "a": 1,
+     "ex": "WHO 2021 grades use the better-ear average at 500, 1000, 2000 and 4000 Hz: normal under 20 dB, mild 20 to under 35, moderate 35 to under 50, moderately severe 50 to under 65, severe 65 to under 80, profound 80 to under 95, and complete 95 dB or more. His average is between 35 and 50 dB: moderate. Dhingra uses the older WHO scale averaged over 500, 1000 and 2000 Hz, with 0 to 25 dB normal and 91 dB or more profound; British Society of Audiology bands count up to 20 dB as normal.",
+     "no": [
+      "The average is above 35 dB.",
+      null,
+      "The average is below 50 dB.",
+      "The average is far below 65 dB.",
+      "The average is well above 20 dB."
+     ],
+     "f": [
+      "cl2",
+      "cl3"
+     ],
+     "sec": "Classification"
+    },
+    {
+     "q": "What does the evidence say about hearing and memory?",
+     "o": [
+      "No link exists",
+      "Largest modifiable risk; aids help those at risk",
+      "Aids slow decline in everyone",
+      "Aids should wait until 80 dB",
+      "Aids help only once dementia exists"
+     ],
+     "a": 1,
+     "ex": "Presbycusis is a symmetrical high-frequency sensorineural loss. Untreated mid-life hearing loss is the largest single modifiable risk factor for dementia identified by the Lancet Commission (about 7% of cases). In the ACHIEVE trial of 977 adults aged 70 to 84, a hearing intervention did not slow cognitive decline overall over three years, but slowed it by about 48% in those at higher risk. NICE NG98 recommends offering hearing aids when hearing loss affects communication, without a threshold cut-off.",
+     "no": [
+      "Hearing loss is a major modifiable dementia risk factor.",
+      null,
+      "ACHIEVE found no slowing overall.",
+      "NICE sets no threshold cut-off.",
+      "Benefit was seen in those at risk, so aids are offered early."
+     ],
+     "f": [
+      "sp3",
+      "sp6"
+     ],
+     "sec": "Special situations"
+    },
+    {
+     "info": "Five years later his loss has progressed despite well-fitted aids.",
+     "q": "When would he qualify for a cochlear implant?",
+     "o": [
+      "Any loss over 40 dB with good aided benefit",
+      "80 dB HL at two frequencies, both ears, poor aids",
+      "Only if he is under 70 and in work",
+      "Only if one ear is affected and the other normal",
+      "Never, because of his age and dementia risk"
+     ],
+     "a": 1,
+     "ex": "NICE TA566 offers cochlear implants to adults and children with thresholds of 80 dB HL or worse at two or more frequencies between 500 and 4000 Hz in both ears and inadequate benefit from hearing aids, defined in adults as 50% or less on the Arthur Boothroyd word test at 70 dB SPL. Bone-conduction, middle ear and single-sided deafness implants extend the options.",
+     "no": [
+      "The threshold is 80 dB HL or worse, with poor aided benefit.",
+      null,
+      "Age and work are not criteria.",
+      "Both ears are assessed.",
+      "Older adults can qualify."
+     ],
+     "f": [
+      "sp4"
+     ],
+     "sec": "Special situations"
+    }
+   ],
+   "take": "Grade by the better-ear average of four frequencies. Treat hearing loss in older people early: it is the largest modifiable dementia risk. Implants need 80 dB HL at two frequencies and a poor aided score."
+  },
+  {
+   "id": "hl6",
+   "title": "A claim after a bang",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 38-year-old claims total deafness in his left ear after a firework at work. The audiogram shows no response on the left at any level, even with the right ear unmasked.",
+   "steps": [
+    {
+     "q": "What is suspicious about this audiogram?",
+     "o": [
+      "Nothing; a dead ear gives no response",
+      "There is no shadow curve",
+      "The right ear is normal",
+      "A right high-frequency notch",
+      "Thresholds are too high"
+     ],
+     "a": 1,
+     "ex": "Clues to non-organic loss: inconsistent repeat audiograms (normal repeats agree within about 5 dB), no shadow curve with a claimed one-sided loss, a speech reception threshold more than 10 dB better than the pure-tone average, a positive Stenger test, and stapedial reflexes present despite claimed severe deafness. Non-organic loss is claimed loss without an organic basis, deliberate or unconscious.",
+     "no": [
+      "An unmasked dead ear gives a shadow curve.",
+      null,
+      "A normal right ear is expected.",
+      "A right notch would not explain the left result.",
+      "A dead ear can have no thresholds, but the shadow should show."
+     ],
+     "f": [
+      "as4",
+      "cl1"
+     ],
+     "sec": "Assessment"
+    },
+    {
+     "q": "Which bedside test detects a feigned one-sided loss?",
+     "o": [
+      "Weber test",
+      "Stenger test",
+      "Romberg test",
+      "Dix-Hallpike test",
+      "Rinne test"
+     ],
+     "a": 1,
+     "ex": "The Stenger test detects a feigned one-sided loss. A speech reception threshold more than 10 dB better than the pure-tone average is another clue.",
+     "no": [
+      "The Weber does not detect feigning.",
+      null,
+      "That tests balance.",
+      "That tests positional vertigo.",
+      "The Rinne does not detect feigning."
+     ],
+     "f": [
+      "as4"
+     ],
+     "sec": "Assessment"
+    },
+    {
+     "q": "Which tests give his true threshold?",
+     "o": [
+      "Repeat pure-tone audiogram only",
+      "ABR or ASSR",
+      "CT of the temporal bones",
+      "Tuning forks alone",
+      "Tympanometry"
+     ],
+     "a": 1,
+     "ex": "Objective tests, ABR or ASSR, give thresholds near the true level. The Stenger test detects a feigned one-sided loss, and stapedial reflexes present despite a claimed severe loss are another clue.",
+     "no": [
+      "It depends on his responses.",
+      null,
+      "CT shows structure, not threshold.",
+      "Forks depend on his responses.",
+      "Tympanometry does not measure threshold."
+     ],
+     "f": [
+      "as4"
+     ],
+     "sec": "Assessment"
+    }
+   ],
+   "take": "A claimed dead ear with no shadow curve is non-organic until proved otherwise. ABR or ASSR gives the true threshold."
+  }
+ ]
+}
