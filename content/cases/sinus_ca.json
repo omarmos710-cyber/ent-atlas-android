@@ -4,7 +4,7 @@
   "sm1": "Sinonasal tumours hide behind sinusitis symptoms until they break out into cheek, palate, orbit or skull base; every one-sided nasal mass is sent for histology; groups: benign epithelial (papillomas), benign other, benign bony, malignant epithelial, malignant other",
   "ep1": "Sinonasal cancer is rare (well under 1% of all cancers); the maxillary sinus is commonest, then ethmoids; frontal and sphenoid primaries are rare",
   "et1": "Risk factors: hardwood dust (ethmoid adenocarcinoma), nickel refining (squamous and anaplastic carcinoma), leather, chromium, mustard gas, formaldehyde, nickel- and chromium-rich snuff, smoking and HPV for some squamous carcinomas",
-  "pa1": "More than 80% of malignant tumours are squamous cell carcinoma; others adenocarcinoma, adenoid cystic, melanoma, olfactory neuroblastoma, lymphoma, sarcomas; WHO 2017 and 2022 added entities such as SMARCB1-deficient and HPV-related multiphenotypic carcinoma, so histology carries more weight",
+  "pa1": "Squamous cell carcinoma is commonest (more than 80% in older texts, about half to two thirds in modern series); others adenocarcinoma, adenoid cystic, melanoma, olfactory neuroblastoma, lymphoma, sarcomas; WHO 2017 and 2022 added entities such as SMARCB1-deficient and HPV-related multiphenotypic carcinoma, so histology carries more weight",
   "sp1": "Squamous papilloma: warty lesion of vestibule or anterior septum, excised",
   "ip1": "Inverted papilloma: Schneiderian papilloma with epithelium growing inwards into stroma; men 40 to 70, almost always one-sided, from the lateral wall near the middle meatus into maxillary and ethmoid sinuses; HPV in some; one-sided obstruction, discharge, bleeding; firm greyish irregular mass that can look like a simple polyp",
   "ip2": "Inverted papilloma warnings: destroys bone by pressure, recurs if incompletely removed, harbours dysplasia or carcinoma in about 5 to 10% so the whole specimen is examined; carcinoma in it behaves like de novo SCC",
@@ -42,7 +42,7 @@
    "stem": "A 58-year-old man has had a blocked right nostril for a year, with occasional blood-streaked discharge. The left side is clear. A greyish, firm, irregular polyp fills the right middle meatus. His GP wants it removed as a day case.",
    "steps": [
     {
-     "info": "A similar papilloma is shown.",
+     "info": "A similar lesion is shown.",
      "img": {
       "k": "fig:d39-3",
       "mod": "Endoscopic photo",
@@ -55,7 +55,7 @@
       "A one-sided mass is imaged and biopsied",
       "Snare it in clinic and discard it",
       "Antibiotics first, then review",
-      "Reassure; polyps are always benign"
+      "Polypectomy; histology only if it recurs"
      ],
      "a": 1,
      "ex": "Sinonasal tumours hide behind the symptoms of ordinary sinusitis. The warning is a one-sided story, and every one-sided nasal mass is sent for histology. An inverted papilloma is a firm, greyish, irregular mass that can masquerade as a simple polyp; it typically occurs in men of 40 to 70, is almost always one-sided and arises from the lateral wall near the middle meatus, extending into the maxillary and ethmoid sinuses.",
@@ -64,7 +64,7 @@
       null,
       "Every one-sided polyp must go for histology.",
       "Months of antibiotics for one-sided symptoms is a named pitfall.",
-      "One-sided masses may be papillomas or cancers."
+      "Every one-sided polyp must go for histology the first time."
      ],
      "f": [
       "sm1",
@@ -90,12 +90,12 @@
       "Ground glass; fibrous dysplasia"
      ],
      "a": 1,
-     "ex": "CT shows a one-sided mass with focal hyperostosis at the attachment site. Contrast MRI shows a convoluted cerebriform pattern and separates tumour from secretions; loss of that pattern suggests carcinoma. Endoscopic biopsy of any unilateral polyp gives the diagnosis.",
+     "ex": "CT shows a one-sided mass with focal hyperostosis at the attachment site. MRI (T2 or contrast T1) shows a convoluted cerebriform pattern and separates tumour from secretions; loss of that pattern suggests carcinoma. Endoscopic biopsy of any unilateral polyp gives the diagnosis.",
      "no": [
       "The cerebriform solid pattern is the papilloma.",
       null,
       "A dural tail is not this lesion's sign.",
-      "Angiofibromas arise at the sphenopalatine foramen.",
+      "Angiofibroma affects adolescent boys, not a middle-aged man.",
       "That is a CT sign of a bone lesion."
      ],
      "f": [
@@ -224,7 +224,7 @@
       "cap": "Axial contrast CT: antral squamous carcinoma extending anteriorly into the premaxillary soft tissues and through the posterior maxillary wall into the infratemporal fossa.",
       "src": "Koch et al., Diagnostic Imaging: Head and Neck, 3rd ed. · p. 754"
      },
-     "q": "CT shows tumour through the posterior wall into the pterygoid plates and infratemporal fossa, with the orbital apex clear. What is the T stage?",
+     "q": "CT shows tumour through the posterior wall into the pterygoid plates and infratemporal fossa; the orbital apex, dura, nasopharynx and clivus are clear. What is the T stage?",
      "o": [
       "T2",
       "T4a",
@@ -300,7 +300,7 @@
      "sec": "Carcinoma of the maxillary sinus"
     },
     {
-     "info": "The incision and result are shown.",
+     "info": "The incision is shown.",
      "img": {
       "k": "fig:d40-9",
       "mod": "Diagram",
@@ -339,7 +339,7 @@
       "Neck dissection only"
      ],
      "a": 1,
-     "ex": "Postoperative radiotherapy (about 60 to 66 Gy) is given for most; positive margins or extranodal spread need chemoradiotherapy with cisplatin, commonly 100 mg/m² every 3 weeks. A dental obturator or free flap closes the palatal defect, with an orbital prosthesis after exenteration. Unresectable tumours get chemoradiotherapy, and selected advanced orbit or skull base tumours induction chemotherapy. Nodes at presentation suggest a high-grade tumour; five-year survival is about a third to a half, worse with orbital apex, skull base or intracranial spread.",
+     "ex": "Postoperative radiotherapy (about 60 to 66 Gy) is given for most; re-resection is considered first where feasible; otherwise positive margins or extranodal spread need chemoradiotherapy with cisplatin, commonly 100 mg/m² every 3 weeks. A dental obturator or free flap closes the palatal defect, with an orbital prosthesis after exenteration. Unresectable tumours get chemoradiotherapy, and selected advanced orbit or skull base tumours induction chemotherapy. Nodes at presentation suggest a high-grade tumour; five-year survival is about a third to a half, worse with orbital apex, skull base or intracranial spread.",
      "no": [
       "The dose is about 60 to 66 Gy, and the palate is closed.",
       null,
@@ -418,7 +418,7 @@
      "sec": "Tumours of the ethmoid, frontal and sphenoid"
     },
     {
-     "q": "Tumour reaches the medial wall of the orbit and the cribriform plate, without dura. What is the T stage?",
+     "q": "Tumour erodes the medial orbital wall without breaching the periorbita, and reaches the cribriform plate without dura. What is the T stage?",
      "o": [
       "T1",
       "T3",
@@ -447,7 +447,7 @@
       "Yes, if clear margins can be achieved",
       "Only after radiotherapy",
       "Only if it is benign",
-      "Yes, without radiotherapy"
+      "Yes, but only for T1 tumours"
      ],
      "a": 1,
      "ex": "In selected patients and experienced hands, endoscopic resection gives survival comparable to open surgery with less morbidity (European position paper 2010), provided clear margins can be obtained; craniofacial resection is used when the cribriform plate or anterior skull base requires it.",
@@ -456,7 +456,7 @@
       null,
       "Surgery comes first for resectable disease.",
       "Malignant tumours are resected endoscopically too.",
-      "Radiotherapy follows for most."
+      "T3 tumours are resected endoscopically too when clear margins are possible."
      ],
      "f": [
       "mx8"
@@ -473,13 +473,13 @@
       "Most are adenocarcinomas"
      ],
      "a": 1,
-     "ex": "Frontal cancer is very rare, with forehead swelling, frontal pain, downward eye displacement and early intracranial spread. Sphenoid tumours are usually secondary or from the nasopharynx, with palsies of the second to sixth nerves and headache. Sinonasal cancer is rare, the maxillary sinus commonest, then the ethmoids. More than 80% of malignancies are squamous; the WHO classifications of 2017 and 2022 added entities such as SMARCB1-deficient and HPV-related multiphenotypic carcinoma.",
+     "ex": "Frontal cancer is very rare, with forehead swelling, frontal pain, downward eye displacement and early intracranial spread. Sphenoid tumours are usually secondary or from the nasopharynx, with palsies of the second to sixth nerves and headache. Sinonasal cancer is rare, the maxillary sinus commonest, then the ethmoids. Squamous carcinoma is commonest (more than 80% in older texts, about half to two thirds in modern series); the WHO classifications of 2017 and 2022 added entities such as SMARCB1-deficient and HPV-related multiphenotypic carcinoma.",
      "no": [
       "It is very rare, with early intracranial spread.",
       null,
       "The maxillary sinus is commonest.",
       "It is well under 1% of all cancers.",
-      "More than 80% are squamous cell carcinomas."
+      "Squamous carcinoma is the commonest type."
      ],
      "f": [
       "et3",
@@ -499,7 +499,7 @@
    "stem": "A 19-year-old student has a blocked left nose, recurrent nosebleeds and has lost her sense of smell. Endoscopy shows a red mass high in the left nasal roof.",
    "steps": [
     {
-     "info": "MRI of a similar, larger tumour is shown.",
+     "info": "MRI of a similar, much larger tumour in another patient is shown.",
      "img": {
       "k": "bk5_28b",
       "mod": "MRI T1+Gd",
@@ -558,7 +558,7 @@
       "Resection and radiotherapy; long-term neck surveillance",
       "Radiotherapy alone; no follow-up",
       "Resection only; no neck follow-up",
-      "Observation"
+      "Resection, radiotherapy, elective neck dissection for all"
      ],
      "a": 1,
      "ex": "Craniofacial or endoscopic resection with radiotherapy. Up to 20% spread to the neck, sometimes late, so long-term neck surveillance is needed.",
@@ -567,7 +567,7 @@
       null,
       "Surgery is part of treatment.",
       "Up to 20% spread to the neck, sometimes late.",
-      "It is malignant."
+      "The N0 neck is watched or irradiated, not routinely dissected."
      ],
      "f": [
       "on3"
@@ -592,7 +592,7 @@
       "cap": "Coronal bone CT: a bone-density lesion (1) in the frontal recess with stasis of secretions behind it (2).",
       "src": "Dunnebier, Imaging for Otolaryngologists · Fig. 7.13 b"
      },
-     "q": "A 35-year-old has frontal headaches; CT shows a dense bony lesion in the frontal recess with trapped secretions behind it. Which is right?",
+     "q": "A 35-year-old man has frontal headaches; CT shows a dense bony lesion in the frontal recess with trapped secretions behind it. Which is right?",
      "o": [
       "Fibrous dysplasia; observe",
       "Osteoma; remove it because it blocks drainage",
@@ -621,7 +621,7 @@
       "Gardner syndrome",
       "MEN1",
       "Neurofibromatosis",
-      "Chance only"
+      "Cowden syndrome"
      ],
      "a": 1,
      "ex": "Multiple osteomas suggest Gardner syndrome, with colonic polyposis.",
@@ -630,7 +630,7 @@
       null,
       "This involves pituitary, parathyroid and pancreas.",
       "This gives neurofibromas.",
-      "Multiple osteomas with polyposis suggest Gardner."
+      "Cowden gives hamartomatous polyps and skin lesions, not osteomas."
      ],
      "f": [
       "bb1"
@@ -676,10 +676,10 @@
    "title": "Bleeds and odd tumours",
    "kind": "Clinic",
    "level": "Medium",
-   "stem": "Five more patients come to the sinonasal tumour clinic.",
+   "stem": "Four more patients come to the sinonasal tumour clinic.",
    "steps": [
     {
-     "info": "A similar lesion is shown.",
+     "info": "A similar lesion, in a man, is shown.",
      "img": {
       "k": "fig:d39-5a",
       "mod": "Clinical photo",
@@ -738,7 +738,7 @@
       "Craniofacial resection first for all",
       "Induction chemotherapy; response decides",
       "Radiotherapy alone to the primary",
-      "Observation with repeat MRI",
+      "Surgery then radiotherapy, no chemotherapy",
       "Endoscopic debulking with no further treatment"
      ],
      "a": 1,
@@ -747,7 +747,7 @@
       "Responders to induction chemotherapy do best with chemoradiotherapy.",
       null,
       "It is treated with chemotherapy and radiotherapy.",
-      "It is aggressive.",
+      "Chemotherapy is central; the response decides the next step.",
       "Debulking is not the treatment."
      ],
      "f": [
@@ -768,8 +768,8 @@
       "Mucosal melanoma",
       "Rhabdomyosarcoma",
       "Inverted papilloma",
-      "Intestinal-type adenocarcinoma",
-      "Ameloblastoma"
+      "Encephalocele",
+      "Juvenile angiofibroma"
      ],
      "a": 1,
      "ex": "Rhabdomyosarcoma occurs in children; other malignancies include NK/T-cell lymphoma and extramedullary plasmacytoma.",
@@ -777,8 +777,8 @@
       "That affects older adults.",
       null,
       "That affects men of 40 to 70.",
-      "That affects woodworkers.",
-      "That is odontogenic, in the jaw."
+      "It is congenital and does not grow rapidly.",
+      "It affects adolescent boys at the sphenopalatine foramen."
      ],
      "f": [
       "ot1"

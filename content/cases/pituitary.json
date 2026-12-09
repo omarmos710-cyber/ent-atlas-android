@@ -70,14 +70,14 @@
      "sec": "Applied anatomy"
     },
     {
-     "info": "MRI is shown. Formal perimetry confirms bitemporal loss.",
+     "info": "The MRI that followed is shown.",
      "img": {
       "k": "bk5_29a",
       "mod": "MRI T1+Gd",
       "cap": "Sagittal T1 MRI with gadolinium: an enhancing macroadenoma fills and enlarges the sella (1), bulges into the roof of the sphenoid sinus (2) and reaches up towards the optic chiasm.",
       "src": "Dunnebier, Imaging for Otolaryngologists · Fig. 5.29 a"
      },
-     "q": "Which tests come first?",
+     "q": "Which work-up was needed before these results?",
      "o": [
       "CT head only, then refer",
       "Pituitary bloods, gadolinium MRI, formal fields",
@@ -107,7 +107,7 @@
       "A prolactinoma; start cabergoline",
       "Stalk effect of a non-functioning adenoma",
       "Primary hypothyroidism",
-      "Laboratory error; repeat in a year",
+      "Macroprolactinaemia (big prolactin)",
       "Pituitary apoplexy"
      ],
      "a": 1,
@@ -115,8 +115,8 @@
      "no": [
       "A prolactinoma this size would give a far higher prolactin; this is the stalk effect.",
       null,
-      "TSH and free T4 would not both be low in primary disease.",
-      "A low cortisol and testosterone with a macroadenoma are real.",
+      "Primary hypothyroidism would not lower cortisol, LH, FSH and testosterone.",
+      "Macroprolactin goes with a normal gland, not low cortisol, T4 and gonadotrophins with a macroadenoma.",
       "He has no sudden headache, vomiting or drowsiness."
      ],
      "f": [
@@ -331,31 +331,6 @@
      "sec": "Management"
     },
     {
-     "q": "A week after going home he is confused with a low sodium. Why?",
-     "o": [
-      "Too much desmopressin only",
-      "SIADH from release of stored ADH",
-      "Recurrent diabetes insipidus",
-      "Meningitis from a leak",
-      "Normal recovery; no action"
-     ],
-     "a": 1,
-     "ex": "Some patients develop delayed hyponatraemia about a week after surgery from release of stored ADH, sometimes after an initial phase of diabetes insipidus (part of the triphasic response). Sodium is therefore checked after discharge too; forgetting it is a named pitfall.",
-     "no": [
-      "That is possible, but delayed release of stored ADH is the classic cause.",
-      null,
-      "That raises sodium.",
-      "Meningitis causes fever and neck stiffness; check, but the sodium explains this.",
-      "Hyponatraemia with confusion needs treatment."
-     ],
-     "f": [
-      "po2",
-      "pt1",
-      "dr3"
-     ],
-     "sec": "Management"
-    },
-    {
      "q": "On the second day he becomes suddenly confused and drowsy. CT shows the frontal lobes separated by air. What is it?",
      "o": [
       "Simple pneumocephalus; reassure",
@@ -383,21 +358,46 @@
      "o": [
       "Blow the nose often to clear clots",
       "No blowing, straining or straws; douche",
-      "Use a straw for drinks",
+      "Nasal steroid spray only, no douching",
       "Avoid douching for two months",
-      "Resume weightlifting next week"
+      "Sneeze with the mouth closed"
      ],
      "a": 1,
      "ex": "While the repair heals he avoids nose blowing, straining and drinking through straws. Nasal douching and debridement reduce crusting and synechiae.",
      "no": [
       "Nose blowing raises pressure on the repair.",
       null,
-      "Sucking through a straw strains the repair.",
+      "Douching and debridement reduce crusting and synechiae.",
       "Douching reduces crusting and synechiae.",
-      "Straining threatens the repair."
+      "That forces air through the repair; he sneezes with the mouth open."
      ],
      "f": [
       "po3"
+     ],
+     "sec": "Management"
+    },
+    {
+     "q": "A week after going home, on no desmopressin, he is afebrile but confused with a low sodium. Why?",
+     "o": [
+      "Too much desmopressin",
+      "SIADH from release of stored ADH",
+      "Recurrent diabetes insipidus",
+      "Meningitis from a leak",
+      "Cortisol deficiency"
+     ],
+     "a": 1,
+     "ex": "Some patients develop delayed hyponatraemia about a week after surgery from release of stored ADH, sometimes after an initial phase of diabetes insipidus (part of the triphasic response). Sodium is therefore checked after discharge too; forgetting it is a named pitfall.",
+     "no": [
+      "He is taking no desmopressin, so the cause is his own ADH.",
+      null,
+      "That raises sodium.",
+      "He is afebrile, and the low sodium explains the confusion.",
+      "He is on hydrocortisone cover; delayed ADH release is the classic cause at one week."
+     ],
+     "f": [
+      "po2",
+      "pt1",
+      "dr3"
      ],
      "sec": "Management"
     }
@@ -409,7 +409,7 @@
    "title": "The worst headache of her life",
    "kind": "On call",
    "level": "Hard",
-   "stem": "A 61-year-old woman collapses at home with a sudden severe headache and vomiting. In the emergency department she is drowsy, her blood pressure is 86/50 and she sees double. A CT head shows no subarachnoid blood but a sellar mass.",
+   "stem": "A 61-year-old woman collapses at home with a sudden severe headache and vomiting. In the emergency department she is drowsy, her blood pressure is 86/50 and she sees double. She is afebrile, with no proptosis or chemosis. A CT head shows no subarachnoid blood but a sellar mass.",
    "steps": [
     {
      "q": "What is the diagnosis?",
@@ -460,7 +460,7 @@
      "sec": "Management"
     },
     {
-     "q": "Her right eye will not turn outwards. Which nerve, and why first?",
+     "q": "Her right eye will not turn outwards. Which nerve, and why is it vulnerable?",
      "o": [
       "Oculomotor; it lies lowest",
       "Abducens; free in the sinus by the carotid",
@@ -469,7 +469,7 @@
       "Facial; it runs nearby"
      ],
      "a": 1,
-     "ex": "Each cavernous sinus contains the internal carotid artery. Nerves III, IV, V1 and V2 run in its lateral wall, while VI runs free inside the sinus beside the carotid, which is why the abducens is often the first to fail when a tumour spreads laterally.",
+     "ex": "Each cavernous sinus contains the internal carotid artery. Nerves III, IV, V1 and V2 run in its lateral wall, while VI runs free inside the sinus beside the carotid, which is why the abducens is often the first to fail when a tumour spreads laterally. In apoplexy itself the oculomotor nerve is the one most often affected.",
      "no": [
       "III runs in the lateral wall, not free in the sinus.",
       null,
@@ -512,7 +512,7 @@
       "Hydrocortisone first, then levothyroxine",
       "Prednisolone only when unwell",
       "Thyroxine alone if cortisol is borderline",
-      "No card needed after recovery"
+      "Fludrocortisone as well as hydrocortisone"
      ],
      "a": 1,
      "ex": "Hypopituitarism is replaced with hydrocortisone (for example 15 to 20 mg a day in divided doses), then levothyroxine once cortisol is replaced, sex steroids and growth hormone, with sick-day rules and a steroid emergency card. After apoplexy the sella may become empty (secondary empty sella).",
@@ -521,7 +521,7 @@
       null,
       "She needs daily replacement and sick-day rules.",
       "Cortisol is replaced before thyroxine.",
-      "A steroid emergency card is essential."
+      "Aldosterone is controlled by renin-angiotensin and is preserved in pituitary disease."
      ],
      "f": [
       "dr4",
@@ -537,7 +537,7 @@
    "title": "Milk and no periods",
    "kind": "Clinic",
    "level": "Medium",
-   "stem": "A 27-year-old woman has had no periods for eight months, milky nipple discharge and headaches. She wants children. Prolactin is very high on a diluted sample. MRI shows a 14 mm sellar tumour touching the chiasm, and perimetry shows mild bitemporal loss.",
+   "stem": "A 27-year-old woman has had no periods for eight months, milky nipple discharge and headaches. She wants children. Prolactin is very high on a diluted sample. MRI shows a 14 mm sellar tumour touching the chiasm, and perimetry shows mild bitemporal loss. A pregnancy test is negative, she takes no medicines and her TSH is normal.",
    "steps": [
     {
      "q": "How is the tumour classified?",
@@ -594,10 +594,10 @@
      "q": "What dose and monitoring are right?",
      "o": [
       "Cabergoline 0.5 mg daily for 2 weeks",
-      "0.25 to 0.5 mg once or twice a week",
+      "0.25-0.5 mg weekly, titrated by prolactin",
       "Bromocriptine for a month only",
       "Cabergoline with no follow-up",
-      "Cabergoline 100 mg weekly"
+      "Cabergoline 0.5 mg weekly for three months only"
      ],
      "a": 1,
      "ex": "Cabergoline is started at 0.25 to 0.5 mg once or twice a week and increased monthly by prolactin, usually for at least 2 years. Echocardiography is needed at high doses; watch for impulse-control disorders and for CSF leak as the tumour shrinks.",
@@ -606,7 +606,7 @@
       null,
       "Treatment usually lasts at least 2 years.",
       "The dose is increased monthly by prolactin.",
-      "This is far above the dose range."
+      "Treatment usually lasts at least 2 years, adjusted by prolactin."
      ],
      "f": [
       "dr1"
@@ -614,11 +614,11 @@
      "sec": "Management"
     },
     {
-     "q": "Three months later she has clear fluid dripping from the nose on bending. Why?",
+     "q": "Three months later her prolactin has fallen and the tumour has shrunk; clear fluid drips from one nostril on bending. Why?",
      "o": [
       "Allergic rhinitis from the drug",
       "CSF leak as the tumour shrinks",
-      "Cabergoline overdose",
+      "Cabergoline-induced rhinorrhoea",
       "Tumour growth",
       "Sinusitis"
      ],
@@ -627,7 +627,7 @@
      "no": [
       "One-sided clear fluid on bending is CSF until proven otherwise.",
       null,
-      "This is a structural leak.",
+      "Rhinorrhoea as a macroadenoma shrinks is CSF until proven otherwise.",
       "The tumour is shrinking.",
       "The discharge is clear and positional."
      ],
@@ -748,7 +748,7 @@
       "Octreotide LAR 20 mg every 4 weeks",
       "Lanreotide 120 mg daily",
       "Pegvisomant before somatostatin analogue",
-      "No drug; just observe"
+      "Cabergoline 0.5 mg weekly alone"
      ],
      "a": 1,
      "ex": "A somatostatin analogue is used: octreotide LAR 20 mg or lanreotide 120 mg every 4 weeks, guided by IGF-1; pegvisomant or pasireotide are second line. Fractionated radiotherapy or stereotactic radiosurgery treats residual or recurrent tumour, with hypopituitarism developing over the following years.",
@@ -757,7 +757,7 @@
       null,
       "Lanreotide 120 mg is every 4 weeks.",
       "Pegvisomant is second line.",
-      "Uncured acromegaly needs treatment."
+      "A somatostatin analogue is the standard next step."
      ],
      "f": [
       "dr4",
@@ -772,7 +772,7 @@
       "MEN1",
       "Von Hippel-Lindau",
       "Neurofibromatosis type 2",
-      "Chance"
+      "Carney complex"
      ],
      "a": 1,
      "ex": "Adenomas can be part of multiple endocrine neoplasia type 1, with parathyroid and pancreatic islet tumours.",
@@ -781,7 +781,7 @@
       null,
       "This gives haemangioblastomas and renal tumours.",
       "This gives vestibular schwannomas.",
-      "The triad of pituitary, parathyroid and pancreas suggests MEN1."
+      "Carney complex gives myxomas and skin pigmentation, not parathyroid and pancreatic tumours."
      ],
      "f": [
       "ad2"
@@ -799,7 +799,7 @@
    "stem": "Five patients are discussed at the pituitary meeting.",
    "steps": [
     {
-     "q": "A 9-year-old has slowed growth, drinks constantly and has a cystic, calcified suprasellar mass. What is it?",
+     "q": "A 9-year-old boy has slowed growth, drinks constantly and has a cystic, calcified suprasellar mass. What is it?",
      "o": [
       "Pituitary adenoma",
       "Adamantinomatous craniopharyngioma",
@@ -829,7 +829,7 @@
       "Lifelong hormones and possible hyperphagia",
       "Diabetes insipidus always resolves",
       "No hormone tablets",
-      "Normal appetite guaranteed"
+      "Diabetes insipidus only in the first week"
      ],
      "a": 1,
      "ex": "Complete removal is often impossible, so radiotherapy is added. Afterwards diabetes insipidus is common and usually permanent, most patients need hydrocortisone and thyroxine, and hypothalamic damage can cause uncontrollable appetite.",
@@ -838,7 +838,7 @@
       null,
       "It is usually permanent.",
       "Most need hydrocortisone and thyroxine.",
-      "Hypothalamic damage can cause uncontrollable appetite."
+      "Diabetes insipidus after craniopharyngioma is usually permanent."
      ],
      "f": [
       "cp1"
@@ -885,7 +885,7 @@
       null,
       "This is cystic and calcified.",
       "This does not enhance.",
-      "This arises from the clivus."
+      "A chordoma destroys the clivus and has no dural tail."
      ],
      "f": [
       "mn1"
@@ -893,14 +893,14 @@
      "sec": "Sellar meningioma"
     },
     {
-     "info": "Her MRI is shown.",
+     "info": "Another patient's MRI is shown.",
      "img": {
       "k": "bk5_29c",
       "mod": "MRI T2",
       "cap": "Sagittal T2 MRI: the sella is filled with CSF (1) and the gland is flattened as a thin rim along the sellar floor, an empty sella.",
       "src": "Dunnebier, Imaging for Otolaryngologists · Fig. 5.29 c"
      },
-     "q": "An obese woman with headaches has this MRI. What does it suggest?",
+     "q": "An obese 34-year-old woman with headaches, and no previous pituitary surgery, radiotherapy or apoplexy, has this MRI. What does it suggest?",
      "o": [
       "Normal pituitary, no significance at all",
       "Primary empty sella; raised pressure",
@@ -926,7 +926,7 @@
      "q": "A sellar mass is booked for surgery, but MR angiography shows it is continuous with the carotid. What now?",
      "o": [
       "Proceed; it is an adenoma",
-      "Treat as a carotid aneurysm; no surgery",
+      "Cancel; refer to the neurovascular team",
       "Biopsy it endoscopically",
       "Radiotherapy",
       "Cabergoline trial"
@@ -937,7 +937,7 @@
       "Operating on an aneurysm is catastrophic.",
       null,
       "An aneurysm must never be biopsied.",
-      "This is not treatment for an aneurysm.",
+      "Radiotherapy does not treat an aneurysm; it needs neurovascular assessment.",
       "It is a vascular lesion."
      ],
      "f": [
@@ -987,7 +987,7 @@
       "Observation with MRI",
       "Cabergoline",
       "Radiosurgery",
-      "Formal fields every month"
+      "Discharge with no follow-up"
      ],
      "a": 1,
      "ex": "A non-functioning microadenoma without symptoms is observed with MRI; a macroadenoma is watched with MRI and formal visual fields. Surgery is for visual compromise, growth or apoplexy.",
@@ -996,7 +996,7 @@
       null,
       "Her prolactin is normal.",
       "This is for residual or recurrent tumour.",
-      "Fields matter for macroadenomas."
+      "A microadenoma is re-imaged to check it is not growing."
      ],
      "f": [
       "mg1",
