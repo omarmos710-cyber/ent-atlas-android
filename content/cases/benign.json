@@ -1,0 +1,711 @@
+{
+ "topic": "benign",
+ "facts": {
+  "sm1": "Benign laryngeal lesions: non-neoplastic (nodules, polyp, Reinke's oedema, contact and intubation granuloma, leukoplakia, amyloid, cysts, laryngocele, sulcus) are commoner than neoplasms (papilloma, chondroma, haemangioma, granular cell tumour, salivary and neural tumours)",
+  "dx1": "Hoarseness over three weeks (four in the American guideline), or sooner in smokers or with pain, dysphagia, otalgia, stridor or a neck mass, needs laryngoscopy (2-week suspected cancer referral if 45 and over, NICE NG12); videostroboscopy shows the mucosal wave, preserved over superficial lesions and reduced over cysts, scar, sulcus and carcinoma; GRBAS, acoustic analysis and Voice Handicap Index measure outcome; microlaryngoscopy and biopsy for leukoplakia or atypical lesions; CT for laryngocele",
+  "mg1": "Phonomicrosurgery under suspension microlaryngoscopy: microflap through a small upper-surface incision, lesion dissected from beneath, epithelium laid back, preserving the superficial lamina propria and vocal ligament; never strip both sides of the anterior commissure at once (web); voice therapy before and after",
+  "nd1": "Nodules: teachers, singers, vendors, talkative children (boys), adult women; chronic voice misuse with oedema and haemorrhage that hyalinise; bilateral symmetrical at the junction of anterior and middle thirds (midpoint of the membranous fold); soft and red early, grey-white and firm later; hoarseness, tiring breathy voice, loss of upper range, neck pain; hourglass closure with preserved mucosal wave",
+  "nd2": "Nodules: voice therapy is the cornerstone (systematic reviews; most children's and many adults' resolve); lesions not shrinking after good therapy are by definition not nodules; microsurgery for large fibrotic nodules persisting after therapy, with therapy afterwards; operating before proper therapy is a pitfall",
+  "pl1": "Polyp: usually unilateral, soft, often pedunculated, after a shout causing haemorrhage, with smoking and allergy, men thirty to fifty; haemorrhagic, gelatinous or fibrous; hoarseness, diplophonia, choking or stridor if large; microsurgical excision then voice therapy",
+  "re1": "Reinke's oedema: bilateral diffuse pale translucent swelling of the membranous folds from gel in Reinke's space; smoking almost always, with voice abuse, reflux, hypothyroidism; deep rough voice, women mistaken for men on the phone, airway obstruction if large; stop smoking, treat reflux and thyroid, voice therapy, decortication by lateral incision one side at a time",
+  "gr1": "Contact granuloma: on the vocal processes from hard glottal attack, low-pitched forceful speech and throat clearing; reflux major, intubation another cause; hoarseness, pain to the ear, foreign-body feeling, throat clearing",
+  "gr2": "Granuloma treatment: twice-daily PPI with alginate for 3 months even without heartburn, voice therapy, inhaled or injected steroid, botulinum toxin to the adductors for recurrence; surgery only for airway obstruction, failure or suspected tumour, recurrence common, histology to exclude carcinoma and granular cell tumour; intubation granuloma (rough or prolonged intubation, large tube) often matures, pedunculates and drops off",
+  "lk1": "Leukoplakia: white plaques on the upper fold surface with normal mobility in smokers, from keratosis through dysplasia to carcinoma in situ and invasion, so precancerous; red, irregular, stiff (reduced wave) or immobile lesions suggest invasion; biopsy or excisional microflap stripping, stop smoking, treat reflux, follow up, avoid repeated deep stripping",
+  "am1": "Amyloid: men fifty to seventy, yellow or orange submucosal mass in false fold, ventricle, fold or subglottis; apple-green birefringence with Congo red; exclude myeloma and systemic amyloid; endoscopic removal, good outlook",
+  "cy1": "Ductal retention cysts of supraglottic glands are silent when small, cause hoarseness, cough, pain and dyspnoea when large; vocal fold cysts (epidermoid, white and deep against the ligament; mucous retention, glistening) are unilateral, sometimes with a contralateral reactive nodule, show a stiff segment with reduced wave, do not resolve with therapy, and need intact microflap excision as residual wall recurs",
+  "lc1": "Saccular cyst is a mucus-filled saccule (anterior or lateral); laryngocele is air-filled, internal, external through the thyrohyoid membrane (reducible, grows with cough or Valsalva) or combined, linked to wind players, glass blowers, weight lifters; laryngoscopy, Valsalva films and CT; in adults exclude ventricular carcinoma; endoscopic marsupialisation or excision for internal, external excision for external and combined",
+  "sv1": "Sulcus vocalis: furrow along the free edge with deficient lamina propria, congenital or phonotraumatic; breathy weak voice, spindle gap, reduced wave, confirmed by palpation at microlaryngoscopy; prolonged voice therapy first, surgery (injection, fat or fascia, excision, slicing, medialisation) of limited success",
+  "rp1": "RRP: commonest benign laryngeal tumour (about 80% of benign neoplasms), HPV 6 and 11; juvenile onset from maternal genital warts, first-born of young mothers by vaginal delivery (caesarean does not reliably prevent), presenting at two to five years with hoarseness, weak cry then stridor, often mistaken for asthma or croup, multiple and recurrent at squamociliary junctions, spreading to trachea especially after tracheostomy; adult onset men thirty to fifty, less aggressive, malignant change rare",
+  "rp2": "RRP treatment: safe airway and useful voice with minimal scarring; repeated debulking by microdebrider, CO2 or KTP laser avoiding the ligament and anterior commissure; adjuvants for frequent recurrence or distal spread (intralesional cidofovir, bevacizumab systemic or intralesional, indole-3-carbinol; older interferon and retinoids); systemic bevacizumab helped all with severe disease but relapse follows stopping; 9-valent HPV vaccination prevents; avoid tracheostomy",
+  "ch1": "Chondroma: mostly posterior cricoid lamina, men forty to sixty, slow hard submucosal mass causing dyspnoea or dysphagia; calcified on CT; biopsy to exclude chondrosarcoma; excision via laryngofissure or lateral pharyngotomy preserving cricoid, laryngectomy for large or recurrent",
+  "ot1": "Haemangioma: infantile subglottic, stridor in first six months, half with skin lesions, propranolol; adult cavernous on fold or supraglottis, left if silent, else steroid, laser or excision. Granular cell tumour from Schwann cells on the posterior fold with pseudoepitheliomatous hyperplasia mimicking carcinoma, complete excision. Pleomorphic adenoma, oncocytoma, neural tumours, rhabdomyoma, lipoma, fibroma rare",
+  "tl1": "Pitfalls: operating on nodules before voice therapy; stripping both sides of the anterior commissure; observing a white patch in a smoker without biopsy; calling papillomas asthma"
+ },
+ "cases": [
+  {
+   "id": "bn1",
+   "title": "The teacher's voice",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 34-year-old primary school teacher has had a hoarse, breathy voice for four months that tires by the end of the day, with neck ache after long lessons. She does not smoke.",
+   "steps": [
+    {
+     "info": "Nodules in another patient are shown.",
+     "img": {
+      "k": "fig:d61-2",
+      "mod": "Endoscopy",
+      "cap": "Vocal nodules on laryngoscopy.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 61.2"
+     },
+     "q": "Laryngoscopy shows small symmetrical swellings on both folds. Where are they, and what are they?",
+     "o": [
+      "Junction of anterior and middle thirds; nodules",
+      "Vocal processes; contact granulomas",
+      "Anterior commissure; papillomas",
+      "Whole membranous folds; Reinke's oedema",
+      "Upper surface; leukoplakia"
+     ],
+     "a": 0,
+     "ex": "Vocal nodules (singers', screamers' or teachers' nodes) affect teachers, singers, actors, vendors and talkative children, especially boys; in adults, women more often. Chronic voice misuse (shouting, loud singing, unnaturally low pitch) causes submucosal oedema and haemorrhage that organise and hyalinise. They are bilateral, symmetrical swellings on the free edge at the junction of the anterior and middle thirds of the vocal fold, about the midpoint of the membranous fold, where vibration and collision are greatest; soft and red early, grey-white and firm later. Hoarseness, a breathy voice that tires, loss of upper range in singers and neck pain are typical. Hoarseness lasting more than three weeks needs laryngoscopy. Non-neoplastic lesions are commoner than neoplasms.",
+     "no": [
+      null,
+      "Granulomas sit posteriorly on the vocal processes.",
+      "Papillomas are irregular and warty, not symmetrical nodes.",
+      "Reinke's oedema is diffuse, in smokers.",
+      "Leukoplakia is a white plaque, in smokers."
+     ],
+     "f": [
+      "nd1",
+      "dx1",
+      "sm1"
+     ],
+     "sec": "Vocal nodules"
+    },
+    {
+     "q": "What does stroboscopy show, and what is the first treatment?",
+     "o": [
+      "Hourglass closure, preserved wave; voice therapy",
+      "Absent wave; microsurgery now",
+      "Spindle gap; injection",
+      "Normal closure; reassure",
+      "Hourglass closure; steroid tablets"
+     ],
+     "a": 0,
+     "ex": "Videostroboscopy shows the mucosal wave, which is preserved over superficial lesions (nodules, polyps) and reduced over those that stiffen the fold (cysts, scar, sulcus, carcinoma); nodules give an hourglass closure. Voice therapy is the cornerstone: systematic reviews show it reduces nodule size and improves voice in adults and children, and most children's nodules and many adults' disappear. GRBAS rating, acoustic analysis and the Voice Handicap Index measure the voice before and after. Operating on nodules before a proper course of voice therapy is a named pitfall.",
+     "no": [
+      null,
+      "Nodules preserve the wave; operating before therapy is a pitfall.",
+      "That is sulcus.",
+      "Nodules stop the folds closing completely, and her voice problem needs treatment.",
+      "Voice therapy is the cornerstone."
+     ],
+     "f": [
+      "nd2",
+      "dx1",
+      "tl1"
+     ],
+     "sec": "Vocal nodules"
+    },
+    {
+     "info": "An epidermoid cyst in another patient is shown.",
+     "img": {
+      "k": "fig:d61-7",
+      "mod": "Endoscopy",
+      "cap": "An epidermoid cyst of the left vocal fold, full of cheesy material at excision.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 61.7"
+     },
+     "q": "After six months of good, compliant therapy, the right swelling has gone but the left persists, and stroboscopy shows a stiff segment with reduced wave on the left. What is it, and what is done?",
+     "o": [
+      "A vocal fold cyst; microflap excision intact",
+      "A stubborn nodule; more therapy",
+      "A polyp; leave it",
+      "Carcinoma; laryngectomy",
+      "A cyst; deep stripping of both folds"
+     ],
+     "a": 0,
+     "ex": "Vocal fold cysts are usually unilateral, sometimes with a reactive nodule on the opposite fold, and are easily confused with nodules; stroboscopy shows a stiff segment with a reduced mucosal wave, and they do not resolve with voice therapy. An epidermoid cyst (keratin, congenital or phonotraumatic) is white and deep, often against the ligament; a mucous retention cyst is smooth and glistening. Treatment is microflap excision, ideally intact, because residual wall recurs; microsurgery is also kept for large fibrotic nodules persisting after therapy, followed by more therapy.",
+     "no": [
+      null,
+      "A lesion that does not shrink after good therapy is by definition not a nodule.",
+      "A stiff segment with reduced wave suggests a cyst.",
+      "A non-smoker whose lesion is unchanged and stiff after therapy most likely has a cyst; even suspected carcinoma needs biopsy before any laryngectomy.",
+      "Microflap excision of the cyst, sparing the cover."
+     ],
+     "f": [
+      "cy1",
+      "nd2"
+     ],
+     "sec": "Vocal fold cysts"
+    }
+   ],
+   "take": "A teacher's bilateral symmetrical swellings at the junction of the anterior and middle thirds are nodules: give voice therapy first. A unilateral lesion that is stiff on stroboscopy and does not respond is a cyst, removed intact by microflap."
+  },
+  {
+   "id": "bn2",
+   "title": "After the match",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 42-year-old man who smokes shouted throughout a football final two months ago and has been hoarse since, sometimes hearing two notes when he speaks.",
+   "steps": [
+    {
+     "info": "A similar polyp is shown.",
+     "img": {
+      "k": "fig:d61-4",
+      "mod": "Endoscopy",
+      "cap": "A pedunculated polyp on the right vocal fold.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 61.4"
+     },
+     "q": "A pedunculated smooth swelling hangs from the right fold. What is it, and what is the odd symptom called?",
+     "o": [
+      "A vocal polyp; diplophonia",
+      "Nodules; diplophonia",
+      "A cyst; diplophonia",
+      "Reinke's oedema; spasmodic dysphonia",
+      "Papilloma; stridor"
+     ],
+     "a": 0,
+     "ex": "A vocal polyp is usually a unilateral, soft, smooth, often pedunculated swelling at the junction of the anterior and middle thirds, after sudden shouting causes haemorrhage into the fold, with smoking and allergy contributing; mostly men of thirty to fifty. It may be haemorrhagic, gelatinous or fibrous. It causes hoarseness and diplophonia (two pitches from two differently vibrating folds); if large and pedunculated it may cause choking or stridor as it flops through the glottis.",
+     "no": [
+      null,
+      "Nodules are bilateral and symmetrical.",
+      "A cyst is deep and stiff, not pedunculated.",
+      "Reinke's oedema is bilateral and diffuse.",
+      "A smooth pedunculated lesion after a shout is a polyp."
+     ],
+     "f": [
+      "pl1"
+     ],
+     "sec": "Vocal polyp"
+    },
+    {
+     "info": "The set-up is shown.",
+     "img": {
+      "k": "fig:d61-3",
+      "mod": "Clinical photo",
+      "cap": "The set-up for microlaryngeal surgery.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 61.3"
+     },
+     "q": "How is it removed?",
+     "o": [
+      "Excision at its base, sparing the cover; then therapy",
+      "Deep excision including the ligament",
+      "Laser stripping of both folds and the commissure",
+      "Radiotherapy",
+      "Voice therapy alone for a pedunculated polyp"
+     ],
+     "a": 0,
+     "ex": "Phonomicrosurgery under suspension microlaryngoscopy with cold instruments or laser: a microflap is raised through a small incision on the upper surface, the lesion dissected from beneath and the epithelium laid back, preserving the superficial lamina propria and the vocal ligament. The anterior commissure is never stripped on both sides at once, to avoid a web; stripping both sides is a named pitfall. Voice therapy before and after reduces recurrence.",
+     "no": [
+      null,
+      "The superficial lamina propria and ligament are preserved.",
+      "Never strip both sides of the anterior commissure.",
+      "It is benign.",
+      "A pedunculated polyp is excised, then therapy."
+     ],
+     "f": [
+      "mg1",
+      "pl1",
+      "tl1"
+     ],
+     "sec": "Management"
+    }
+   ],
+   "take": "A unilateral pedunculated polyp after a shout causes diplophonia. Excise it at its base by phonomicrosurgery, preserving the cover, and follow with voice therapy."
+  },
+  {
+   "id": "bn3",
+   "title": "Mistaken for her husband",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 55-year-old woman who has smoked 30 a day for 35 years says callers mistake her for her husband. She is tired and gaining weight. Both folds are diffusely swollen, pale and translucent along their whole length.",
+   "steps": [
+    {
+     "info": "Reinke's oedema in another woman is shown.",
+     "img": {
+      "k": "fig:d61-5",
+      "mod": "Endoscopy",
+      "cap": "Bilateral Reinke's oedema in a 50-year-old woman who smoked.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 61.5"
+     },
+     "q": "What is it, and what contributes?",
+     "o": [
+      "Reinke's oedema; smoking and hypothyroidism",
+      "Vocal nodules from chronic voice misuse",
+      "Reinke's oedema after a viral infection",
+      "Laryngeal carcinoma; smoking",
+      "Laryngeal amyloid linked to myeloma"
+     ],
+     "a": 0,
+     "ex": "Reinke's oedema (polypoid degeneration) is bilateral, diffuse, symmetrical, pale, translucent swelling of the whole membranous folds from gelatinous fluid in Reinke's space; smoking is almost always responsible, with voice abuse, reflux and hypothyroidism. The voice becomes deep and rough, more noticeable in women, who may be mistaken for men on the telephone; large swellings obstruct breathing. Her tiredness and weight gain call for thyroid tests.",
+     "no": [
+      null,
+      "Nodules are small and localised.",
+      "Smoking is almost always responsible.",
+      "Bilateral pale translucent swelling is Reinke's oedema, though suspicious areas are biopsied.",
+      "Amyloid is a yellow submucosal mass."
+     ],
+     "f": [
+      "re1"
+     ],
+     "sec": "Reinke's oedema"
+    },
+    {
+     "q": "What is the treatment?",
+     "o": [
+      "Stop smoking; thyroid, reflux, therapy; decortication",
+      "Strip both folds completely at once",
+      "Inhaled steroid for several months",
+      "Voice therapy alone, continuing to smoke",
+      "Nothing; it resolves on its own in time"
+     ],
+     "a": 0,
+     "ex": "Stop smoking; treat reflux and thyroid disease; voice therapy; decortication by a lateral incision, suction of the gel and trimming of excess epithelium, traditionally one side at a time.",
+     "no": [
+      null,
+      "Decortication is by lateral incision, traditionally one side at a time.",
+      "Not effective.",
+      "Smoking must stop; therapy alone will not shrink large swellings.",
+      "Smoking must stop, and decortication helps large swellings."
+     ],
+     "f": [
+      "re1"
+     ],
+     "sec": "Reinke's oedema"
+    }
+   ],
+   "take": "Bilateral pale, translucent swelling of the folds in a smoker with a deep voice is Reinke's oedema. Stop smoking, check the thyroid, and decorticate one side at a time."
+  },
+  {
+   "id": "bn4",
+   "title": "Clearing his throat",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 45-year-old salesman has had hoarseness, a feeling of something in his throat and pain on talking that spreads to his ear for three months. He clears his throat constantly and speaks loudly at a low pitch. There is a smooth granuloma on the left vocal process.",
+   "steps": [
+    {
+     "q": "What causes it?",
+     "o": [
+      "Vocal process trauma and reflux",
+      "HPV 6 infection of the arytenoid",
+      "Smoking alone, without other factors",
+      "Laryngeal tuberculosis of the arytenoid",
+      "Recurrent laryngeal nerve palsy"
+     ],
+     "a": 0,
+     "ex": "Contact ulcers and granulomas sit on the vocal processes of the arytenoids, where they hammer together with hard glottal attacks, forceful low-pitched speech and habitual throat clearing; laryngopharyngeal reflux is a major factor, and intubation another. Hoarseness, pain on speaking radiating to the ear, a foreign-body feeling and constant throat clearing are typical, with red arytenoid mucosa.",
+     "no": [
+      null,
+      "That causes papillomas.",
+      "Throat clearing, low pitch and reflux cause granuloma.",
+      "Not without systemic features; histology excludes it if in doubt.",
+      "A palsy gives a breathy voice with an immobile fold, not a granuloma on the vocal process."
+     ],
+     "f": [
+      "gr1"
+     ],
+     "sec": "Contact ulcer and granuloma"
+    },
+    {
+     "q": "What is the first-line treatment?",
+     "o": [
+      "Twice-daily PPI with alginate and voice therapy",
+      "Excision at once",
+      "PPI only if he has heartburn",
+      "A course of oral antibiotics",
+      "Botulinum toxin to the adductors first line"
+     ],
+     "a": 0,
+     "ex": "First line is a PPI twice daily (for example omeprazole 20 mg twice daily, up to 40 mg; off-label, with observational evidence) with an alginate after meals and at bedtime for 3 months, even without heartburn, plus voice therapy to stop throat clearing and correct pitch. Inhaled or injected steroid helps some; botulinum toxin to the adductors (lateral cricoarytenoid and thyroarytenoid) rests the vocal process in recurrent granulomas. Surgery only for airway obstruction, failure of treatment or suspicion of tumour; recurrence after excision is common; tissue is sent to exclude carcinoma and granular cell tumour.",
+     "no": [
+      null,
+      "Surgery is only for obstruction, failure or suspected tumour; recurrence is common.",
+      "Anti-reflux treatment is given even without heartburn.",
+      "It is not infective.",
+      "Botulinum toxin is kept for recurrent granulomas after reflux treatment and voice therapy."
+     ],
+     "f": [
+      "gr2"
+     ],
+     "sec": "Contact ulcer and granuloma"
+    },
+    {
+     "q": "A woman ventilated in intensive care for two weeks has bilateral granulomas on the posterior folds. What usually happens?",
+     "o": [
+      "They mature, pedunculate and drop off",
+      "They turn malignant",
+      "They need excision at once to prevent stenosis",
+      "They cause bilateral cord palsy",
+      "They are papillomas needing cidofovir"
+     ],
+     "a": 0,
+     "ex": "Intubation granulomas follow injury to the vocal processes from rough intubation, a large tube or prolonged intubation; usually bilateral on the posterior folds, with hoarseness and dyspnoea if large. Many mature into a pedunculated mass and drop off; treatment is as for contact granuloma.",
+     "no": [
+      null,
+      "They are benign.",
+      "Many resolve on their own; surgery only for obstruction or failure, and recurrence is common.",
+      "They are mucosal.",
+      "They are intubation granulomas."
+     ],
+     "f": [
+      "gr2"
+     ],
+     "sec": "Intubation granuloma"
+    }
+   ],
+   "take": "A granuloma on the vocal process comes from throat clearing, low-pitched forceful speech and reflux. Treat with a twice-daily PPI, an alginate and voice therapy; surgery is the last resort and the granuloma tends to recur."
+  },
+  {
+   "id": "bn5",
+   "title": "The white patch",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 61-year-old man who smokes has been hoarse for six weeks. There is a white plaque on the upper surface of the right fold; both folds move normally.",
+   "steps": [
+    {
+     "q": "What is it, and what is done?",
+     "o": [
+      "Leukoplakia; excisional biopsy, stop smoking",
+      "Candida; antifungal and review",
+      "Leukoplakia; observe for six months",
+      "Leukoplakia; total laryngectomy",
+      "Keratosis; deep repeated stripping"
+     ],
+     "a": 0,
+     "ex": "Leukoplakia is white plaques or warty thickening on the upper surface of one or both folds with normal mobility in smokers; histology ranges from simple keratosis through dysplasia to carcinoma in situ and invasive carcinoma, so it is a precancerous condition. A keratotic or red lesion with a reduced mucosal wave, irregular surface or impaired mobility is suspicious for invasive carcinoma. Biopsy or excisional microflap stripping for histology, stop smoking, treat reflux, and follow up for recurrence and new lesions; avoid repeated deep stripping that scars the voice. Observing a white patch in a smoker without biopsy is a named pitfall. Under NICE NG12, people aged 45 and over with persistent unexplained hoarseness are referred on a suspected cancer pathway (seen within 2 weeks).",
+     "no": [
+      null,
+      "A persistent white patch on a smoker's fold is biopsied.",
+      "Repeated observation without biopsy is a pitfall.",
+      "Biopsy first; it ranges from keratosis to carcinoma.",
+      "Avoid repeated deep stripping that scars."
+     ],
+     "f": [
+      "lk1",
+      "tl1",
+      "dx1"
+     ],
+     "sec": "Leukoplakia and keratosis"
+    },
+    {
+     "q": "Another man of sixty has a yellow-orange smooth submucosal mass in the false fold. Biopsy shows apple-green birefringence with Congo red. What next?",
+     "o": [
+      "Exclude myeloma and systemic amyloid",
+      "Total laryngectomy",
+      "Repeated endoscopic removal, no work-up",
+      "Nothing; it is always localised",
+      "Antibiotics for chronic infection"
+     ],
+     "a": 0,
+     "ex": "Laryngeal amyloid affects men of fifty to seventy as a yellow or orange submucosal mass in the false fold, ventricle, true fold or subglottis, causing hoarseness or dyspnoea; it shows apple-green birefringence with Congo red. Exclude myeloma and systemic amyloidosis, remove localised deposits endoscopically; the outlook is good.",
+     "no": [
+      null,
+      "Localised deposits are removed endoscopically.",
+      "Myeloma and systemic amyloidosis are excluded first.",
+      "Myeloma and systemic amyloidosis must be excluded.",
+      "It is amyloid."
+     ],
+     "f": [
+      "am1"
+     ],
+     "sec": "Amyloid"
+    }
+   ],
+   "take": "A white patch on a smoker's fold is precancerous: take an excisional biopsy and stop smoking. A yellow submucosal mass that is Congo red positive is amyloid, so exclude myeloma."
+  },
+  {
+   "id": "bn6",
+   "title": "A neck lump that grows when he blows",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 58-year-old trumpet player has a soft swelling in the right neck that appears when he plays or strains and goes when he presses it. He has been hoarse for two months and smokes.",
+   "steps": [
+    {
+     "info": "CT of a fluid-filled combined laryngocele (laryngomucocele) in another patient is shown; in this patient the swelling fills with air on blowing.",
+     "img": {
+      "k": "bk9_40b",
+      "mod": "CT",
+      "cap": "Coronal contrast CT: a mass on the right (1) between the hyoid (2) and thyroid (3) cartilages, through the thyrohyoid membrane, with the epiglottis (4) and vocal folds below: an internal and external laryngocele from the ventricle, here fluid-filled (laryngomucocele).",
+      "src": "Dunnebier, Imaging for Otolaryngologists · Fig. 9.40 b"
+     },
+     "q": "What is it, and which route does it take?",
+     "o": [
+      "Combined laryngocele through the thyrohyoid membrane",
+      "Branchial cyst under sternomastoid",
+      "Pharyngeal pouch through Killian's dehiscence",
+      "Thyroglossal cyst in the midline",
+      "Saccular cyst full of mucus"
+     ],
+     "a": 0,
+     "ex": "Obstruction of the saccule's mouth fills it with mucus (a saccular cyst, anterior or lateral); distension with air forms a laryngocele, internal, external (through the thyrohyoid membrane, a reducible neck swelling that grows with coughing or Valsalva) or combined, linked to raised pressure in wind players, glass blowers and weight lifters. Diagnosis is by laryngoscopy, radiographs with Valsalva and CT. Supraglottic ductal retention cysts are silent when small and cause hoarseness, cough and dyspnoea when large.",
+     "no": [
+      null,
+      "It is reducible and grows with Valsalva.",
+      "A pouch gives dysphagia and regurgitation.",
+      "It is lateral and air-filled.",
+      "A reducible swelling with Valsalva is air-filled: a laryngocele."
+     ],
+     "f": [
+      "lc1",
+      "cy1"
+     ],
+     "sec": "Saccular cysts and laryngocele"
+    },
+    {
+     "info": "A CT in another patient with a secondary laryngocele is shown.",
+     "img": {
+      "k": "dk322_4",
+      "mod": "CT",
+      "cap": "Axial contrast CT at the level of the true folds: an infiltrative left glottic mass obstructing the ventricle and causing a secondary laryngocele.",
+      "src": "Koch et al., Diagnostic Imaging: Head and Neck, 3rd ed. · p. 295"
+     },
+     "q": "Why must he have a laryngoscopy and biopsy despite the benign-sounding story?",
+     "o": [
+      "A ventricular carcinoma may block the saccule",
+      "Laryngoceles always become malignant",
+      "To diagnose the laryngocele",
+      "To plan radiotherapy",
+      "To exclude tuberculosis"
+     ],
+     "a": 0,
+     "ex": "In an adult, a ventricular carcinoma obstructing the saccule must be looked for and biopsied. Internal laryngoceles are marsupialised or excised endoscopically; external and combined ones are excised externally. Laryngoscopy is needed for hoarseness beyond three weeks, sooner in a smoker or with a neck mass, and CT of the neck is used for a laryngocele or saccular cyst.",
+     "no": [
+      null,
+      "They are benign, but a carcinoma may cause one.",
+      "Laryngoscopy shows the internal part, but the reason for biopsy in an adult is a hidden ventricular carcinoma.",
+      "Not for a laryngocele.",
+      "The concern is a carcinoma."
+     ],
+     "f": [
+      "lc1",
+      "dx1"
+     ],
+     "sec": "Saccular cysts and laryngocele"
+    },
+    {
+     "q": "The laryngocele has internal and external parts, and laryngoscopy and biopsy show no carcinoma. How is it treated?",
+     "o": [
+      "External excision",
+      "Endoscopic marsupialisation alone",
+      "Needle aspiration and observation",
+      "Stop playing; no surgery",
+      "Total laryngectomy"
+     ],
+     "a": 0,
+     "ex": "Internal laryngoceles are treated by endoscopic marsupialisation or excision; external and combined lesions by external excision. Saccular cysts (mucus-filled) are anterior, bulging from the ventricle, or lateral into the false and aryepiglottic folds.",
+     "no": [
+      null,
+      "That suits internal lesions; external and combined ones are excised externally.",
+      "It will refill.",
+      "A symptomatic combined laryngocele is excised.",
+      "It is benign."
+     ],
+     "f": [
+      "lc1"
+     ],
+     "sec": "Saccular cysts and laryngocele"
+    }
+   ],
+   "take": "A reducible neck swelling that grows with Valsalva in a wind player is a laryngocele. In an adult, look for a ventricular carcinoma blocking the saccule before excising it."
+  },
+  {
+   "id": "bn7",
+   "title": "Hoarse since she was three",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 4-year-old girl, first child of a 19-year-old mother, has had a hoarse, weak cry for a year, treated as asthma, and now has stridor on exertion. Laryngoscopy shows warty masses on the folds and supraglottis.",
+   "steps": [
+    {
+     "info": "Supraglottic papillomas in another patient are shown.",
+     "img": {
+      "k": "fig:d61-11",
+      "mod": "Endoscopy",
+      "cap": "Supraglottic papillomatosis.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 61.11"
+     },
+     "q": "What is it, and how was it acquired?",
+     "o": [
+      "RRP from HPV 6 and 11 at birth",
+      "Nodules from crying",
+      "Subglottic haemangioma",
+      "RRP from HPV 16; caesarean would prevent it",
+      "Asthma with vocal cord dysfunction"
+     ],
+     "a": 0,
+     "ex": "Recurrent respiratory papillomatosis is the commonest benign tumour of the larynx (about 80% of benign neoplasms) and of the child's larynx, caused by HPV 6 and 11. Juvenile onset is acquired from mothers with genital warts at birth; first-born children of young mothers by vaginal delivery are at greatest risk, and caesarean section does not reliably prevent it. It presents at two to five years with hoarseness, a weak cry or aphonia and then stridor, often misdiagnosed as asthma or croup; lesions are multiple, aggressive and recurrent at squamociliary junctions, spreading to the trachea and bronchi, especially after tracheostomy. Adult-onset disease affects men of thirty to fifty, is less aggressive, and malignant change is rare. Diagnosing a child with papillomas as asthma is a named pitfall.",
+     "no": [
+      null,
+      "Warty multiple masses are papillomas.",
+      "That presents under six months and is subglottic.",
+      "HPV 6 and 11; caesarean does not reliably prevent it.",
+      "Diagnosing papillomas as asthma is a pitfall."
+     ],
+     "f": [
+      "rp1",
+      "tl1"
+     ],
+     "sec": "Recurrent respiratory papillomatosis"
+    },
+    {
+     "q": "How is it managed, and what is avoided?",
+     "o": [
+      "Repeated debulking; avoid tracheostomy",
+      "Radical excision to cure; early tracheostomy",
+      "Radiotherapy",
+      "Laser stripping of both sides of the commissure",
+      "Observation until puberty"
+     ],
+     "a": 0,
+     "ex": "The aim is a safe airway and a useful voice with as few scars as possible; surgery debulks, it does not cure. Microdebrider, CO2 laser or pulsed KTP laser under suspension laryngoscopy, avoiding the vocal ligament and anterior commissure, repeated as often as needed. Adjuvants for frequent recurrence or distal spread: intralesional cidofovir, systemic or intralesional bevacizumab, indole-3-carbinol, and older interferon and retinoids. Tracheostomy is avoided because it encourages tracheal spread.",
+     "no": [
+      null,
+      "Surgery debulks, not cures, and tracheostomy spreads disease.",
+      "Not used; risks malignant change.",
+      "Avoid injury to the anterior commissure.",
+      "She has stridor; the airway must be kept safe."
+     ],
+     "f": [
+      "rp2"
+     ],
+     "sec": "Recurrent respiratory papillomatosis"
+    },
+    {
+     "q": "She needs surgery every few weeks and now has bronchial disease. What adjuvant helps, and what is the catch?",
+     "o": [
+      "Systemic bevacizumab; relapse after stopping",
+      "Systemic bevacizumab; it is curative",
+      "Oral aciclovir; it eradicates HPV",
+      "Radiotherapy; it prevents recurrence",
+      "HPV vaccination; it cures established disease"
+     ],
+     "a": 0,
+     "ex": "In a systematic review of systemic bevacizumab for severe juvenile-onset disease, every patient improved and more than half needed no further surgery, but disease returned when treatment stopped; blood pressure and urine protein are monitored. Prophylactic 9-valent HPV vaccination is expected to reduce juvenile-onset disease, as seen in Australia; as therapy it is under study.",
+     "no": [
+      null,
+      "Disease returns when treatment stops.",
+      "Not effective.",
+      "Not used.",
+      "Therapeutic vaccination is under study; it prevents new infection."
+     ],
+     "f": [
+      "rp2"
+     ],
+     "sec": "Recurrent respiratory papillomatosis"
+    },
+    {
+     "q": "Her uncle, a 40-year-old man, has a papilloma at the anterior commissure. How does adult-onset disease differ?",
+     "o": [
+      "Less aggressive; office KTP; licensed immunotherapy",
+      "More aggressive than juvenile disease",
+      "Always malignant",
+      "Treated by early tracheostomy",
+      "Caused by HPV 16 only"
+     ],
+     "a": 0,
+     "ex": "Adult-onset papillomatosis affects men of thirty to fifty, often at the anterior fold or commissure, and is less aggressive; malignant change is rare (more with HPV 16 and 18, smoking and irradiation). Office KTP laser is used in adults. Intralesional cidofovir is an off-label adjuvant; zopapogene imadenovec (Papzimeos), an HPV 6/11-targeted immunotherapy given as four subcutaneous injections over 12 weeks, was FDA-approved in 2025 for adults as the first licensed therapy.",
+     "no": [
+      null,
+      "Adult onset is less aggressive.",
+      "Malignant change is rare, more with HPV 16 and 18, smoking and irradiation.",
+      "Tracheostomy is avoided.",
+      "It is HPV 6 and 11; 16 and 18 raise malignant risk."
+     ],
+     "f": [
+      "rp1",
+      "rp2"
+     ],
+     "sec": "Recurrent respiratory papillomatosis"
+    }
+   ],
+   "take": "Hoarseness and stridor in a young child with warty laryngeal masses is RRP from HPV 6 and 11. Debulk repeatedly without scarring, avoid tracheostomy, and use bevacizumab for severe or distal disease."
+  },
+  {
+   "id": "bn8",
+   "title": "Rarer findings",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "Several patients at a voice clinic have unusual lesions.",
+   "steps": [
+    {
+     "info": "The layers of the fold are shown.",
+     "img": {
+      "k": "fig:d61-10",
+      "mod": "Diagram",
+      "cap": "(A) The layers of a normal vocal fold. (B) A sulcus vocalis in coronal section. (C) Its appearance on laryngoscopy.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 61.10"
+     },
+     "q": "A 30-year-old has had a weak breathy voice since childhood. Stroboscopy shows a spindle-shaped gap and reduced wave along both free edges. What is it?",
+     "o": [
+      "Sulcus vocalis",
+      "Nodules",
+      "Reinke's oedema",
+      "Bilateral recurrent nerve palsy",
+      "Presbylarynx"
+     ],
+     "a": 0,
+     "ex": "Sulcus vocalis is a furrow along the free edge where the lamina propria is deficient and the epithelium dips to the ligament or muscle; congenital, or from phonotrauma, perhaps an opened epidermoid cyst. It gives a breathy, weak voice with incomplete closure, a spindle-shaped gap and a reduced mucosal wave, confirmed by palpation at microlaryngoscopy. Prolonged voice therapy first, treating reflux and allergy; surgery (steroid or filler injection, fat or fascia, excision, slicing, relaxing incisions, medialisation) has limited success.",
+     "no": [
+      null,
+      "Nodules give an hourglass gap with preserved wave.",
+      "That is diffuse swelling in smokers.",
+      "That causes stridor with fixed folds.",
+      "Presbylarynx is age-related bowing; this patient is thirty and has had the voice since childhood."
+     ],
+     "f": [
+      "sv1"
+     ],
+     "sec": "Sulcus vocalis"
+    },
+    {
+     "q": "A 50-year-old man has dyspnoea and a hard, smooth submucosal mass on the posterior cricoid lamina; CT shows a calcified cartilaginous lesion. What is needed?",
+     "o": [
+      "Biopsy for chondrosarcoma; excision",
+      "Total laryngectomy at once",
+      "Primary radiotherapy",
+      "Observation with yearly CT",
+      "Intralesional steroid injection"
+     ],
+     "a": 0,
+     "ex": "Chondroma usually arises from the posterior lamina of the cricoid, also thyroid, arytenoid or epiglottis, in men of forty to sixty: a slow, hard submucosal mass causing dyspnoea when subglottic, or dysphagia when growing into the hypopharynx. CT shows a calcified cartilaginous mass; biopsy (with the laser through hard tissue) excludes chondrosarcoma. Excision through a laryngofissure or lateral pharyngotomy preserves as much cricoid as possible; laryngectomy for large or recurrent tumours.",
+     "no": [
+      null,
+      "Preserve cricoid where possible; biopsy first.",
+      "Excision is the treatment.",
+      "It obstructs the airway.",
+      "It is a cartilage tumour."
+     ],
+     "f": [
+      "ch1"
+     ],
+     "sec": "Chondroma"
+    },
+    {
+     "q": "A biopsy of a posterior fold nodule shows Schwann-cell-derived cells under epithelium that looks like well-differentiated carcinoma. What is it?",
+     "o": [
+      "Granular cell tumour",
+      "Squamous carcinoma",
+      "Neurofibroma",
+      "Contact granuloma",
+      "Papilloma"
+     ],
+     "a": 0,
+     "ex": "Granular cell tumour arises from Schwann cells, submucosally, usually on the posterior fold; the overlying pseudoepitheliomatous hyperplasia can be mistaken for well-differentiated carcinoma. Complete excision prevents recurrence. Pleomorphic adenoma, oncocytoma, neurilemmoma, neurofibroma, rhabdomyoma, lipoma and fibroma are rare.",
+     "no": [
+      null,
+      "The pseudoepitheliomatous hyperplasia over a granular cell tumour mimics carcinoma.",
+      "The overlying hyperplasia is typical of granular cell tumour.",
+      "Granulomas are inflammatory.",
+      "Papillomas are exophytic, from HPV."
+     ],
+     "f": [
+      "ot1"
+     ],
+     "sec": "Granular cell tumour"
+    },
+    {
+     "q": "An adult has a silent bluish lesion on the false fold found incidentally. What is done?",
+     "o": [
+      "Leave it alone",
+      "Propranolol",
+      "Biopsy in clinic",
+      "Laser excision at once",
+      "Laryngectomy"
+     ],
+     "a": 0,
+     "ex": "Adult haemangiomas are cavernous, on the fold or supraglottis, left alone if silent and treated with steroids, laser or excision if symptomatic. Infantile haemangiomas are subglottic and capillary, presenting with stridor in the first six months, half with skin haemangiomas; they involute and are treated with propranolol.",
+     "no": [
+      null,
+      "That is for infantile subglottic haemangioma.",
+      "Biopsy of a vascular lesion risks bleeding.",
+      "Treatment is only for symptoms.",
+      "It is benign."
+     ],
+     "f": [
+      "ot1"
+     ],
+     "sec": "Haemangioma"
+    }
+   ],
+   "take": "A spindle-shaped gap is a sulcus; a calcified cricoid mass is a chondroma, biopsied to exclude chondrosarcoma; and pseudoepitheliomatous hyperplasia over a granular cell tumour can mimic carcinoma."
+  }
+ ]
+}

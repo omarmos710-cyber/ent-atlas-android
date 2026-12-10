@@ -1,0 +1,521 @@
+{
+ "topic": "fb",
+ "facts": {
+  "sm1": "Inhaled foreign bodies are a leading cause of accidental death in small children: suspect from the history, look for the triad, do not trust a normal film, remove by rigid bronchoscopy",
+  "ep1": "Children, more than half under four, mostly boys under three, inhaling while laughing, crying, playing or running with something in the mouth; no molars and a weak cough; foods include hot dogs, nuts, seeds, meat, cheese, whole grapes, sweets, popcorn; adults aspirate in coma, sleep, intoxication, seizures, anaesthesia (teeth, dentures), neurological disease and old age",
+  "et1": "Vegetable objects (peanuts, seeds, beans, peas, carrot) swell and their oils cause vegetal bronchitis with oedema, granulation and suppuration; non-vegetable objects (toys, beads, pins, coins, pen caps, springs) may stay silent; a food bolus obstructs the adult larynx (café coronary)",
+  "pa1": "Large objects lodge above the glottis; small ones pass most often to the right main bronchus (wider, shorter, more vertical; less so in young children); 80 to 90% are bronchial; tracheal ones are rarer but more likely to obstruct completely; a mobile object may shift sides",
+  "pa2": "Bronchial obstruction: bypass valve (wheeze only); check valve (air in, not out: obstructive emphysema, hyper-resonance, reduced breath sounds, shift away); stop valve (complete: collapse, dullness, shift towards); ball valve (air out, not in: collapse)",
+  "cf1": "Three stages: choking, gagging, cough and wheeze at the event; a silent interval of hours to weeks; then obstruction, inflammation and infection; the event may be unwitnessed or forgotten",
+  "cf2": "By site: larynx complete (aphonia, cannot cough or breathe) or partial (pain, hoarseness, croupy cough, stridor, haemoptysis); trachea (biphasic stridor, wheeze at the open mouth, audible slap and palpable thud); bronchus (cough, wheeze and reduced air entry, later collapse, emphysema, pneumonia, bronchiectasis, abscess); one-sided wheeze unresponsive to bronchodilators or recurrent same-lobe pneumonia means foreign body",
+  "dx1": "A witnessed choking episode is the most important clue; cough, reduced breath sounds and wheeze are the most reliable signs; asymmetry or prolonged expiration suggests a bronchial object",
+  "dx2": "Imaging: neck films (a tracheal coin lies edge-on, sagittal, in the PA view; an oesophageal coin lies flat); chest film for opaque objects, collapse, hyperinflation, pneumothorax; inspiratory and expiratory films or fluoroscopy show air trapping with mediastinum swinging to the normal side on expiration; only 11% are radio-opaque and up to 25% have normal films",
+  "dx3": "Low-dose CT (virtual bronchoscopy) in doubtful stable cases: ultra-low-dose sensitivity 100%, specificity 66.7%, negative predictive value 100%, avoiding diagnostic bronchoscopy when suspicion is low; a strong choking history means rigid bronchoscopy even with normal films",
+  "fa1": "Complete obstruction first aid: infants under one five back blows head down then five chest thrusts, no abdominal thrusts; children and adults five back blows then five abdominal thrusts (Heimlich); unconscious: CPR, remove a visible object, no blind finger sweeps; then laryngoscopy with Magill forceps, cricothyroidotomy (needle in small children) or tracheostomy",
+  "fa2": "Partial obstruction with effective cough: encourage coughing and take calmly to theatre; back blows and thrusts may make it complete",
+  "mg1": "Laryngeal foreign bodies: direct laryngoscopy under GA, laryngofissure if impacted, tracheostomy first if the airway is compromised",
+  "mg2": "Rigid ventilating bronchoscopy under GA by a prepared team with checked scopes one size either side, optical forceps, baskets, Fogarty balloons, suction; urgent for obstruction and swelling vegetable matter, otherwise next planned list; withdraw small objects through the scope, larger ones held to the tip and removed together, sharp point sheathed; re-look after removal; steroids for oedema; physiotherapy and antibiotics for infection",
+  "mg3": "Ventilation: spontaneous ventilation widens airways, avoids pushing the object distally and keeps ventilation if the object slips, but depth is hard to judge; jet ventilation gives steadier depth and oxygenation but may push it deeper; sevoflurane did better than IV agents; mask induction, topical lidocaine (about 3 to 4 mg/kg maximum)",
+  "mg4": "If an object cannot be retrieved and obstruction is near complete, or is dropped in the glottis, push it down one main bronchus and ventilate the other; blind finger sweeps, chest physiotherapy and bronchodilators before removal are contraindicated; fluoroscopy for peripheral metallic objects, flexible bronchoscopy in selected adults (91.3% success in one child series but no airway control), thoracotomy and bronchotomy for unreachable objects",
+  "mg5": "Prevention: no nuts, popcorn, hard sweets or whole grapes under four or five; supervise meals and play; toys without small parts; never hold pins in the mouth",
+  "cx1": "Retained object: recurrent pneumonia, bronchiectasis, lung abscess, granulation, stenosis, pneumothorax; removal complications 1 to 8% (failure to remove, laryngeal oedema, pneumothorax, pneumomediastinum, emphysema, bleeding, nut fragmentation), rising with time in situ, previous bronchoscopy and organic objects; mortality 0.2 to 1%",
+  "tl1": "Pitfalls: excluding a foreign body because the chest film is normal; treating sudden one-sided wheeze in a toddler as asthma; back blows or Heimlich on someone coughing effectively; attempting removal without checked right-sized instruments"
+ },
+ "cases": [
+  {
+   "id": "fb1",
+   "title": "Asthma that is not asthma",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 2-year-old boy has wheezed for three days. His GP gave inhalers that have not helped. On direct questioning his mother recalls that he choked and coughed violently while eating peanuts and running around, then seemed fine. He is alert, with a respiratory rate of 34, wheeze and reduced air entry on the right.",
+   "steps": [
+    {
+     "q": "What is the most likely diagnosis, and why the right side?",
+     "o": [
+      "Peanut in the right main bronchus; wider and more vertical",
+      "Asthma; the right lung is larger",
+      "Peanut in the left bronchus; it is longer",
+      "Right lower lobe pneumonia; aspiration of feed",
+      "Bronchiolitis; viral"
+     ],
+     "a": 0,
+     "ex": "Inhaled foreign bodies are a leading cause of accidental death in small children: more than half are under four, mostly boys under three, inhaling while laughing, crying, playing or running with something in the mouth, with no molars to grind nuts and a weak cough; nuts, seeds, grapes, popcorn and sweets are typical. Small objects pass most often into the right main bronchus, which is wider, shorter and more vertical than the left (less so in young children); 80 to 90% are bronchial. There are three stages: choking, gagging, cough and wheeze at the event; a silent interval of hours to weeks; then obstruction, inflammation and infection. Treating a sudden one-sided wheeze in a toddler as asthma is a named pitfall.",
+     "no": [
+      null,
+      "One-sided wheeze after choking is a foreign body until proven otherwise.",
+      "Most lodge in the right main bronchus.",
+      "The history and triad point to a foreign body.",
+      "Bronchiolitis is a bilateral viral illness of infants; this is one-sided wheeze after choking."
+     ],
+     "f": [
+      "pa1",
+      "ep1",
+      "cf1",
+      "tl1",
+      "sm1"
+     ],
+     "sec": "Pathophysiology"
+    },
+    {
+     "q": "Which findings are most reliable, and what is the single most important clue?",
+     "o": [
+      "Cough, wheeze, reduced air entry; witnessed choking",
+      "Fever and crackles; a normal chest film",
+      "Stridor alone; the age of the child",
+      "Cyanosis; a raised white count",
+      "Hoarseness; a family history of asthma"
+     ],
+     "a": 0,
+     "ex": "A witnessed choking episode has high sensitivity and is the single most important clue: ask directly, and ask other family members. Cough, reduced breath sounds and wheeze are the most reliable findings; fever, tachypnoea, hypoxaemia and crackles also occur; asymmetry or a prolonged expiratory phase suggests an obstructing bronchial object. Bronchial objects give the triad of cough, wheeze and reduced air entry, later collapse, emphysema, pneumonia, bronchiectasis and abscess; one-sided wheeze unresponsive to bronchodilators, or recurrent pneumonia in the same lobe, means foreign body.",
+     "no": [
+      null,
+      "Fever and crackles are less reliable; a normal film never excludes it.",
+      "Bronchial objects give the triad, not stridor alone.",
+      "Cough, wheeze and reduced air entry are most reliable.",
+      "The witnessed choking episode is the key clue."
+     ],
+     "f": [
+      "dx1",
+      "cf2"
+     ],
+     "sec": "Diagnosis"
+    },
+    {
+     "info": "The valve types are shown.",
+     "img": {
+      "k": "fig:d65-2",
+      "mod": "Diagram",
+      "cap": "Types of bronchial obstruction: (A) partial (bypass valve) with wheeze; (B) check-valve with obstructive emphysema; (C) complete (stop valve) with collapse; (D) ball valve.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 65.2"
+     },
+     "q": "His chest film is normal on inspiration. On expiration the right lung stays inflated and the mediastinum moves to the left. What does this show?",
+     "o": [
+      "Check-valve air trapping on the right",
+      "Stop-valve collapse of the right lung",
+      "A normal expiratory film",
+      "Left-sided foreign body",
+      "Bypass valve with emphysema"
+     ],
+     "a": 0,
+     "ex": "In a check valve air enters but cannot leave, causing obstructive emphysema of the lobe or lung with hyper-resonance, reduced breath sounds and mediastinal shift to the other side; inspiratory and expiratory films (or lateral decubitus films in young children, or fluoroscopy) show air trapping on the affected side, which does not deflate on expiration, and the mediastinum swings towards the normal side. A bypass valve gives only a wheeze; a stop valve causes collapse with dullness and shift towards the affected side; a ball valve lets air out but not in, causing collapse. Only 11% of airway foreign bodies are radio-opaque and up to 25% of children with a proven object have normal films.",
+     "no": [
+      null,
+      "Collapse would make the right side dense and pull the mediastinum right.",
+      "The right side should deflate.",
+      "The trapped, non-deflating side is the affected side.",
+      "A bypass valve gives only a wheeze."
+     ],
+     "f": [
+      "pa2",
+      "dx2"
+     ],
+     "sec": "Diagnosis"
+    },
+    {
+     "q": "What is the next step?",
+     "o": [
+      "Urgent rigid bronchoscopy",
+      "Low-dose CT before any bronchoscopy",
+      "Chest physiotherapy to loosen it",
+      "Bronchodilators and review in a week",
+      "Flexible bronchoscopy under sedation in clinic"
+     ],
+     "a": 0,
+     "ex": "A strong history of choking means rigid bronchoscopy even with normal films: a negative bronchoscopy is far better than a missed foreign body. Urgent removal is needed for airway obstruction and for vegetable matter, which absorbs water and swells while its oils provoke a vegetal bronchitis with oedema, granulation and suppuration; otherwise removal is done on the next planned list with a full team. Low-dose CT (virtual bronchoscopy) is for doubtful, stable cases: an ultra-low-dose protocol had sensitivity 100%, specificity 66.7% and negative predictive value 100%. Excluding a foreign body because the chest film is normal is a named pitfall.",
+     "no": [
+      null,
+      "CT is for doubtful, stable cases; his history is strong.",
+      "Physiotherapy before removal can cause complete obstruction.",
+      "Bronchodilators before removal are contraindicated, and a peanut swells.",
+      "Rigid ventilating bronchoscopy under GA protects the airway."
+     ],
+     "f": [
+      "dx3",
+      "mg2",
+      "et1",
+      "tl1"
+     ],
+     "sec": "Diagnosis"
+    },
+    {
+     "q": "How should the anaesthetic be conducted, and why?",
+     "o": [
+      "Gas induction, spontaneous breathing; not pushed distally",
+      "Paralysis and high-pressure ventilation",
+      "Rapid IV induction with no topical anaesthesia",
+      "Sedation without airway control",
+      "Jet ventilation is always mandatory"
+     ],
+     "a": 0,
+     "ex": "Spontaneous ventilation is traditional: inspiration widens the airways, there is no positive pressure to push the object distally, and ventilation continues if the object slips off the forceps; but depth is hard to judge (too deep gives apnoea, too light movement). Controlled jet ventilation gives steadier depth, better oxygenation and less coughing but may push the object deeper. In one study sevoflurane gave more successful removals than IV agents. Mask induction, weight-calculated topical lidocaine to the cords (maximum about 3 to 4 mg/kg), rapid sequence induction if aspiration of stomach contents is a concern.",
+     "no": [
+      null,
+      "Positive pressure may push the object distally.",
+      "Topical lidocaine to the cords is used.",
+      "A prepared team under GA is needed.",
+      "Jet ventilation is an option but may push the object deeper."
+     ],
+     "f": [
+      "mg3"
+     ],
+     "sec": "Management"
+    },
+    {
+     "q": "The peanut is grasped but slips off and lodges in the glottis, obstructing the airway. What is done?",
+     "o": [
+      "Push it back into a main bronchus; ventilate",
+      "Abandon and wake the child",
+      "Blind finger sweep of the larynx",
+      "Chest thrusts on the table",
+      "Immediate thoracotomy"
+     ],
+     "a": 0,
+     "ex": "If an object is dropped in the glottis, or cannot be retrieved with near-complete obstruction, push it back into a main bronchus and ventilate the other lung, then retrieve it. Small objects are withdrawn through the scope; larger ones are held against the tip and scope, forceps and object removed together; a sharp point is sheathed in the scope or turned to trail. Bronchoscope again to confirm a clear airway. The team needs checked bronchoscopes of the right size and one either side, optical forceps, baskets, Fogarty catheters and suction; attempting removal without them is a named pitfall. Complications run at 1 to 8%: failure to remove, laryngeal oedema, pneumothorax, pneumomediastinum, surgical emphysema, bleeding and nut fragmentation; mortality 0.2 to 1%.",
+     "no": [
+      null,
+      "The airway is obstructed; it must be relieved.",
+      "Blind sweeps are contraindicated.",
+      "The scope is used to push it down one bronchus.",
+      "Thoracotomy is for unreachable distal objects."
+     ],
+     "f": [
+      "mg4",
+      "mg2",
+      "cx1",
+      "tl1"
+     ],
+     "sec": "Complications"
+    }
+   ],
+   "take": "A one-sided wheeze after choking on peanuts is a foreign body in the right bronchus. A normal chest film does not exclude it: arrange urgent rigid bronchoscopy with spontaneous ventilation and a prepared team."
+  },
+  {
+   "id": "fb2",
+   "title": "Choking at a party",
+   "kind": "On call",
+   "level": "Medium",
+   "stem": "At a family party several people choke.",
+   "steps": [
+    {
+     "q": "A 9-month-old baby chokes on a grape, cannot cry or cough and is turning blue but is conscious. What do you do?",
+     "o": [
+      "Five back blows, then five chest thrusts",
+      "Five back blows, then five abdominal thrusts",
+      "Blind finger sweep of the throat",
+      "Chest thrusts only, no back blows",
+      "Wait for the ambulance"
+     ],
+     "a": 0,
+     "ex": "A patient who cannot speak, breathe or cough needs immediate action. Infants under one year get five back blows, prone along the forearm with the head down, then five chest thrusts, repeated; no abdominal thrusts. Children and adults get up to five back blows, then up to five abdominal thrusts (the Heimlich manoeuvre). If unconscious, start CPR, look in the mouth and remove a visible object, with no blind finger sweeps. If these fail and expertise is available: laryngoscopy with Magill forceps, or cricothyroidotomy (needle in small children) or emergency tracheostomy. These steps follow the European Resuscitation Council 2021 guidelines.",
+     "no": [
+      null,
+      "Abdominal thrusts are not used under one year.",
+      "Blind sweeps are contraindicated.",
+      "Back blows come first, then chest thrusts.",
+      "Act at once."
+     ],
+     "f": [
+      "fa1"
+     ],
+     "sec": "Management"
+    },
+    {
+     "q": "A 5-year-old has a sweet stuck but is coughing forcefully and can speak. What do you do?",
+     "o": [
+      "Encourage coughing; take her calmly to hospital",
+      "Back blows at once",
+      "Heimlich manoeuvre at once",
+      "Finger sweep to hook it out",
+      "Give water to wash it down"
+     ],
+     "a": 0,
+     "ex": "A patient who can cough and breathe should be encouraged to keep coughing and taken calmly to theatre; back blows and thrusts may convert a partial into a complete obstruction. Back blows or the Heimlich manoeuvre on a patient who is coughing effectively is a named pitfall.",
+     "no": [
+      null,
+      "Back blows may convert partial obstruction into complete.",
+      "Not while the cough is effective.",
+      "Blind sweeps are contraindicated.",
+      "Encourage coughing."
+     ],
+     "f": [
+      "fa2",
+      "tl1"
+     ],
+     "sec": "Management"
+    },
+    {
+     "info": "The manoeuvre is shown.",
+     "img": {
+      "k": "fig:d65-7",
+      "mod": "Diagram",
+      "cap": "The Heimlich manoeuvre: a sudden thrust upwards and backwards below the epigastrium squeezes air from the lungs to dislodge the object.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 65.7"
+     },
+     "q": "A 70-year-old man eating steak suddenly clutches his throat and cannot speak or breathe. What is this, and what helps?",
+     "o": [
+      "Café coronary; back blows then abdominal thrusts",
+      "Myocardial infarction; aspirin",
+      "Café coronary; chest thrusts only",
+      "Stroke; lie him flat",
+      "Anaphylaxis; adrenaline"
+     ],
+     "a": 0,
+     "ex": "Food boluses obstruct the larynx in adults (the café coronary). Adults get up to five back blows, then up to five abdominal thrusts: standing behind, fist between the umbilicus and the xiphisternum, sharp inward and upward thrusts that use residual lung air to expel the object. In adults aspiration also occurs in coma, sleep, intoxication, seizures, under anaesthesia (teeth, dentures), with neurological disease and in the elderly. Laryngeal foreign bodies are then removed by direct laryngoscopy under GA, by laryngofissure if impacted, with tracheostomy first if the airway is compromised; partial laryngeal obstruction causes pain, hoarseness, croupy cough, stridor, dyspnoea and haemoptysis.",
+     "no": [
+      null,
+      "He cannot speak or breathe after a mouthful: a bolus in the larynx.",
+      "Adults get back blows then abdominal thrusts.",
+      "It is choking on a food bolus.",
+      "There is no allergen exposure pattern."
+     ],
+     "f": [
+      "fa1",
+      "et1",
+      "mg1",
+      "cf2"
+     ],
+     "sec": "Management"
+    },
+    {
+     "q": "The parents ask how to prevent this. What is advised?",
+     "o": [
+      "No nuts, popcorn or whole grapes under four",
+      "Nuts are safe once teeth erupt",
+      "Let children eat while playing to keep them calm",
+      "Small-part toys are fine if supervised",
+      "Smooth peanut butter is safe as it is soft"
+     ],
+     "a": 0,
+     "ex": "No nuts, popcorn, hard sweets or whole grapes for children under four or five; supervise meals and play; age-appropriate toys without small parts; never hold pins or small objects in the mouth.",
+     "no": [
+      null,
+      "Children need molars and a mature swallow; avoid until four or five.",
+      "Supervise meals and do not eat while running.",
+      "Use age-appropriate toys without small parts.",
+      "Peanut butter is among the foods most often inhaled under four."
+     ],
+     "f": [
+      "mg5"
+     ],
+     "sec": "Management"
+    }
+   ],
+   "take": "Under one year, give back blows and chest thrusts; children and adults get back blows and abdominal thrusts. If the cough is effective, encourage coughing and do nothing else, and never use blind finger sweeps."
+  },
+  {
+   "id": "fb3",
+   "title": "The same lobe again",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 6-year-old girl has had three pneumonias in the right lower lobe in a year, with a persistent cough. No choking is remembered. Her chest film shows right lower lobe collapse with bronchiectatic change.",
+   "steps": [
+    {
+     "q": "What must be excluded, and how?",
+     "o": [
+      "A retained foreign body; bronchoscopy",
+      "Cystic fibrosis only; sweat test",
+      "Asthma; peak flow diary",
+      "TB; sputum culture only",
+      "Nothing; repeat antibiotics"
+     ],
+     "a": 0,
+     "ex": "A retained object causes recurrent pneumonia, bronchiectasis, lung abscess, granulation tissue and stenosis; an emphysematous bulla may rupture into a pneumothorax. Recurrent pneumonia in the same lobe, or a persistent cough after eating nuts, means foreign body; the choking event is often not witnessed or is forgotten. A stop valve causes collapse with dullness and shift towards the affected side. Late presentations are imaged with a chest X-ray and CT; low-dose CT (virtual bronchoscopy) helps in doubtful stable cases.",
+     "no": [
+      null,
+      "Recurrent same-lobe pneumonia points to a local obstruction.",
+      "Collapse in one lobe is local obstruction.",
+      "TB can cause lobar collapse, but sputum culture alone cannot exclude an obstructing object; bronchoscopy is needed.",
+      "Recurrent same-lobe pneumonia needs investigation."
+     ],
+     "f": [
+      "cx1",
+      "cf2",
+      "cf1",
+      "dx3"
+     ],
+     "sec": "Complications"
+    },
+    {
+     "info": "A spring in another patient is shown.",
+     "img": {
+      "k": "fig:d65-6",
+      "mod": "X-ray",
+      "cap": "(A) A spring from a ball pen in the right bronchus, and (B) the spring after removal.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 65.6"
+     },
+     "q": "In a different child, a metal pen spring seen on the chest film lies in a distal right segmental bronchus beyond the rigid scope's reach. What helps?",
+     "o": [
+      "Fluoroscopic guidance (C-arm)",
+      "Chest physiotherapy to bring it up",
+      "Leave it permanently",
+      "Blind forceps grabs without imaging",
+      "Thoracotomy as the first option"
+     ],
+     "a": 0,
+     "ex": "Fluoroscopy (C-arm) helps with peripheral metallic objects; flexible bronchoscopy reaches distal airways (91.3% success in one child series) but does not protect the airway or allow ventilation if control is lost; a cryoprobe has retrieved an object trapped in granulation; tracheostomy and bronchoscopy through the stoma for large objects; thoracotomy and bronchotomy for objects that cannot be reached. Steroids reduce oedema; physiotherapy and antibiotics treat secondary infection after removal.",
+     "no": [
+      null,
+      "Physiotherapy can move it into the trachea and obstruct.",
+      "A retained object causes bronchiectasis.",
+      "Fluoroscopy guides retrieval of peripheral metallic objects.",
+      "Thoracotomy is reserved for objects that cannot be reached otherwise."
+     ],
+     "f": [
+      "mg4",
+      "mg2"
+     ],
+     "sec": "Management"
+    }
+   ],
+   "take": "Recurrent pneumonia in the same lobe means a retained foreign body until bronchoscopy shows otherwise, even when no choking is remembered."
+  },
+  {
+   "id": "fb4",
+   "title": "The slap and the thud",
+   "kind": "On call",
+   "level": "Hard",
+   "stem": "A 3-year-old boy put a coin in his mouth an hour ago and coughed violently. He now has biphasic stridor, wheeze heard at his open mouth and a cough. With each cough the doctor hears a slap and feels a thud over the trachea; the object seems to move up and down.",
+   "steps": [
+    {
+     "info": "A coin on a PA film in another child is shown; compare its orientation.",
+     "img": {
+      "k": "bk9_43",
+      "mod": "X-ray",
+      "cap": "PA chest radiograph in a 2-year-old suspected of swallowing a coin: a rounded density lying flat at the level of the hypopharynx or upper oesophageal sphincter.",
+      "src": "Dunnebier, Imaging for Otolaryngologists · Fig. 9.43"
+     },
+     "q": "Where is the foreign body, and how would a coin lie on a PA film there?",
+     "o": [
+      "Trachea; edge-on (sagittal)",
+      "Oesophagus; flat (coronal)",
+      "Trachea; flat (coronal)",
+      "Right bronchus; edge-on",
+      "Larynx; flat"
+     ],
+     "a": 0,
+     "ex": "A tracheal object causes choking, cough, biphasic stridor and wheeze heard at the open mouth; a mobile object gives an audible slap and palpable thud as it strikes the undersurface of the folds. Tracheal foreign bodies are rarer but more likely to obstruct completely. On neck films a coin in the trachea lies edge-on in the PA view (sagittal), whereas one in the oesophagus lies flat (coronal). Large objects lodge above the glottis; complete laryngeal obstruction causes aphonia and inability to cough or breathe.",
+     "no": [
+      null,
+      "An oesophageal coin lies flat, and the slap points to the trachea.",
+      "A tracheal coin lies edge-on in the PA view.",
+      "The slap and thud are tracheal.",
+      "A laryngeal object gives hoarseness or aphonia."
+     ],
+     "f": [
+      "cf2",
+      "dx2",
+      "pa1"
+     ],
+     "sec": "Diagnosis"
+    },
+    {
+     "q": "He is still breathing and coughing. When and how is it removed?",
+     "o": [
+      "Urgently, by rigid bronchoscopy in theatre",
+      "Next week on a routine list",
+      "Heimlich manoeuvre in the department",
+      "Flexible bronchoscopy under sedation",
+      "Let him cough it out at home"
+     ],
+     "a": 0,
+     "ex": "Urgent removal is needed for airway obstruction; tracheobronchial foreign bodies are removed by rigid ventilating bronchoscopy under general anaesthesia, ideally with spontaneous ventilation, by a prepared team with instruments checked beforehand; practise grasping a duplicate object. A patient who can cough and breathe is encouraged to keep coughing and taken calmly to theatre.",
+     "no": [
+      null,
+      "Tracheal objects can obstruct completely; this is urgent.",
+      "He is coughing; thrusts may make obstruction complete.",
+      "Rigid ventilating bronchoscopy under GA protects the airway.",
+      "A tracheal object needs urgent removal."
+     ],
+     "f": [
+      "mg2",
+      "fa2"
+     ],
+     "sec": "Management"
+    }
+   ],
+   "take": "An audible slap and palpable thud with biphasic stridor mean a mobile tracheal foreign body, and a tracheal coin lies edge-on in the PA view. Take him urgently, and calmly, to theatre for rigid bronchoscopy."
+  },
+  {
+   "id": "fb5",
+   "title": "Doubtful stories",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "Three patients with possible inhaled foreign bodies are seen in one week.",
+   "steps": [
+    {
+     "q": "A 3-year-old had one cough while eating popcorn yesterday; nobody saw choking. She is well, with a normal examination and chest film. What is reasonable?",
+     "o": [
+      "Low-dose CT chest; bronchoscopy if positive",
+      "Discharge; the film is normal",
+      "Rigid bronchoscopy tonight",
+      "Bronchodilators and chest physiotherapy",
+      "MRI of the chest"
+     ],
+     "a": 0,
+     "ex": "Low-dose CT of the chest (virtual bronchoscopy) is used in doubtful, stable cases: an ultra-low-dose protocol (about the dose of a chest film) had sensitivity 100%, specificity 66.7% and negative predictive value 100%, so a negative scan avoids a diagnostic bronchoscopy under anaesthesia when suspicion is low. A strong history of choking goes straight to rigid bronchoscopy even with normal films.",
+     "no": [
+      null,
+      "A normal film never excludes a foreign body.",
+      "With a doubtful story and normal findings, low-dose CT can avoid a negative bronchoscopy.",
+      "Contraindicated before removal if an object is present.",
+      "Low-dose CT is used."
+     ],
+     "f": [
+      "dx3",
+      "dx2"
+     ],
+     "sec": "Diagnosis"
+    },
+    {
+     "q": "A 70-year-old woman wakes from a dental procedure under general anaesthesia missing a crown, and coughs. A chest film shows it in the right lower lobe bronchus. How is it removed?",
+     "o": [
+      "Bronchoscopy, flexible possible in selected adults",
+      "Leave it; it will be coughed up",
+      "Thoracotomy first",
+      "Chest physiotherapy to dislodge it",
+      "Await a bowel film"
+     ],
+     "a": 0,
+     "ex": "In adults aspiration occurs in coma, sleep, intoxication, seizures, under anaesthesia (teeth, dentures), with neurological disease and in the elderly. Flexible bronchoscopy is used in selected adults; rigid bronchoscopy protects the airway; fluoroscopy helps for peripheral metallic objects; thoracotomy and bronchotomy for objects that cannot be reached.",
+     "no": [
+      null,
+      "A retained object causes pneumonia and abscess.",
+      "Bronchoscopy comes first.",
+      "Contraindicated before removal.",
+      "The chest film shows it in the bronchus."
+     ],
+     "f": [
+      "ep1",
+      "mg4"
+     ],
+     "sec": "Epidemiology"
+    },
+    {
+     "q": "After removal of a nut from a 2-year-old (12 kg), stridor develops from subglottic oedema. What dexamethasone dose is reasonable?",
+     "o": [
+      "About 0.15 to 0.5 mg/kg IV, up to 6 mg",
+      "1 mg/kg IV",
+      "A tenth of the usual range",
+      "No steroid; reintubate at once",
+      "Dexamethasone for 6 weeks"
+     ],
+     "a": 0,
+     "ex": "Mucosal oedema after removal is treated with dexamethasone (children 0.15 to 0.5 mg/kg IV, maximum about 10 mg), single dose or short course; laryngeal oedema rarely needs intubation or tracheostomy. A retained or chronic object with infection is treated with an antibiotic for aspiration pneumonia (for example co-amoxiclav) for 5 to 7 days, and physiotherapy and a check bronchoscopy if the lung does not re-expand. Complications of removal run at 1 to 8% and rise with time in situ and organic objects.",
+     "no": [
+      null,
+      "Too high; the range is 0.15 to 0.5 mg/kg.",
+      "Too low to help.",
+      "Steroids reduce oedema first.",
+      "A single dose or short course."
+     ],
+     "f": [
+      "cx1",
+      "mg2"
+     ],
+     "sec": "Complications"
+    }
+   ],
+   "take": "With a doubtful story and normal findings, low-dose CT can spare a child bronchoscopy. Adults aspirate teeth under anaesthesia, and post-bronchoscopy oedema is treated with dexamethasone 0.15 to 0.5 mg/kg."
+  }
+ ]
+}
