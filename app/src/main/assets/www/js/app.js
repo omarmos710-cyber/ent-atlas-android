@@ -1652,6 +1652,7 @@ try{history.replaceState=function(st,t,u){return _rs(st||{entd:HD},t,u)};_rs({en
 function pushH(){if(!HSYNC||INPOP)return;try{HD++;_ps({entd:HD},"",location.href)}catch(e){globalThis.logErr?.(e)}}
 window.pushH=pushH;
 function popSilently(){if(!HSYNC||INPOP||HD<=0)return;SILENT++;HD--;try{history.back()}catch(e){SILENT--}}
+window.popSilently=popSilently;   /* the table reader (a later block) needs it too */
 window.addEventListener("popstate",e=>{const d=(e.state&&e.state.entd)||0;
   if(SILENT>0){SILENT--;HD=d;return}
   if(d>=HD){HD=d;return}               /* forward button: nothing to undo */
