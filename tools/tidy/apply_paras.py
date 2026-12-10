@@ -11,6 +11,8 @@ def nums(s): return collections.Counter(re.findall(r'\d+(?:\.\d+)?',s))
 def links(s): return collections.Counter(re.findall(r'\[\[[^\]]+\]\]',s))
 def words(s): return len(re.findall(r'[A-Za-z]+',s))
 bad=0
+for n in blocks:
+  if len(L[n-1])<=380: print('LINE',n,'is not a long line: stale line numbers? aborting'); sys.exit(2)
 for n,new in blocks.items():
   while new and not new[-1].strip(): new.pop()
   old=L[n-1]; nt='\n'.join(new)
