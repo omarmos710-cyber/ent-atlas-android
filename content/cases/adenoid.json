@@ -1,0 +1,324 @@
+{
+ "topic": "adenoid",
+ "facts": {
+  "sm1": "Adenoid hypertrophy blocks the nose, Eustachian tubes and airway in sleep; size relative to the nasopharynx matters; most children outgrow it and those with ear or breathing problems are helped by adenoidectomy",
+  "an1": "The adenoid lies at the junction of roof and posterior wall of the nasopharynx as vertical ridges separated by clefts, covered by ciliated columnar, stratified squamous and transitional epithelium, with no crypts and no capsule (unlike the palatine tonsil)",
+  "an2": "Arteries: ascending palatine, ascending pharyngeal, pharyngeal branch of the maxillary, ascending cervical of the inferior thyroid; lymph to upper jugular nodes directly or via retropharyngeal and parapharyngeal nodes; nerves IX and X, hence earache in adenoiditis",
+  "ep1": "Present at birth, enlarges through early childhood (about three to seven years), maximum at six to seven, regresses from puberty and largely gone by twenty; allergy or infection can keep it large beyond fifteen",
+  "et1": "Causes of enlargement: physiological in childhood, lymphoid hyperplasia, recurrent rhinitis, sinusitis and tonsillitis, allergy",
+  "cf1": "Nasal: obstruction (commonest) with mouth breathing, infants struggle to feed and fail to thrive; wet bubbly nose; sinusitis; epistaxis when inflamed; hyponasal voice (rhinolalia clausa)",
+  "cf2": "Aural: tubal obstruction with retracted drum and conductive deafness; recurrent acute otitis media; OME with fluctuating hearing; CSOM that will not settle while the adenoid is infected",
+  "cf3": "General: adenoid facies (elongated face, dull expression, open mouth, prominent crowded upper teeth, short upper lip, pinched nose, high-arched palate); snoring, OSA, daytime tiredness and poor concentration (aprosexia); a large adenoid in a large nasopharynx may cause nothing, a modest one in a small nasopharynx can block it",
+  "dx1": "Flexible nasendoscopy gives the best view of adenoid, choanae and tubes without radiation; lateral soft tissue radiograph shows adenoid and airway (adenoid-nasopharynx ratio) when a scope is not tolerated, though crying can exaggerate size; mirror in some older children; examine the whole nose; tympanometry and audiometry; oximetry or polysomnography for uncertain sleep-disordered breathing; examine the palate (bifid uvula, notch, zona pellucida) before surgery",
+  "dd1": "An adult with one-sided OME, a nasopharyngeal mass or neck node is examined and biopsied for NPC; adenoid tissue in an adult is unusual (consider HIV and lymphoma)",
+  "mg1": "Medical: intranasal steroid (mometasone 50 micrograms one spray each nostril daily for 3 to 11 years, or fluticasone for 4 to 11 years) for 6 to 12 weeks; antihistamine and allergen avoidance; montelukast at night (2 to 5 years 4 mg, 6 to 14 years 5 mg) with MHRA warning on sleep and mood; saline; xylometazoline 0.05% from 6 years for 5 to 7 days only; Cochrane supports short-term steroids (low-quality evidence)",
+  "mg2": "Adenoidectomy indications: hypertrophy with snoring, mouth breathing, OSA or hyponasal speech; recurrent rhinosinusitis; OME with adenoid hyperplasia, usually with grommets (NICE NG233 advises considering it alongside grommets unless there is a palatal abnormality, as it reduces repeat surgery); recurrent ear discharge with adenoiditis; prevents relapse after orthodontic treatment (does not correct malocclusion)",
+  "mg3": "Contraindications: cleft palate or submucous cleft (velopharyngeal insufficiency), bleeding disorders, acute upper respiratory infection",
+  "mg4": "Technique: GA with oral tube, never hyperextend; Boyle-Davis gag, examine and palpate the nasopharynx (and for submucous cleft); guarded curette to the back of the septum, swept down with head slightly flexed to protect the atlas; lateral tags with small curettes or punch forceps sparing tube openings; packing, diathermy, rarely a postnasal pack for 24 hours; adenoid first when tonsils also removed; endoscopic suction diathermy, microdebrider or coblation are more complete",
+  "ev1": "IPD meta-analysis of ten trials: adenoidectomy gives a small benefit for recurrent AOM or glue ear, mainly at two years and over, not as a first operation in younger children; adenotonsillectomy first line for OSA with large tonsils, adenoidectomy alone with small tonsils, intracapsular tonsillectomy increasingly used",
+  "cx1": "Disease complications: pulmonary hypertension and cor pulmonale with long-standing severe obstruction; ear disease",
+  "cx2": "Operation complications: primary haemorrhage (rising pulse, vomiting dark blood; postnasal pack under GA); Eustachian tube injury; muscle and cervical spine injury (10 to 20% of Down syndrome children have atlantoaxial instability); Grisel syndrome (inflammatory atlantoaxial subluxation, torticollis, collar or traction); velopharyngeal insufficiency (usually transient, persistent with missed submucous cleft); nasopharyngeal stenosis; regrowth (biopsy recurrent regrowth for lymphoma)",
+  "np1": "Acute nasopharyngitis: part of a cold or influenza or bacterial (streptococcus, pneumococcus, Haemophilus); dryness and burning behind the nose, then pain on swallowing, fever and nodes in severe cases; red swollen mucosa with exudate; analgesia, antibiotics if severe bacterial, decongestant drops for adenoiditis in children",
+  "np2": "Chronic nasopharyngitis: adults with chronic nasal, sinus and pharyngeal infection, heavy smokers and drinkers, dust and fumes; postnasal discharge, crusting, hawking; treat source, stop smoking and drinking, alkaline douches, steam",
+  "th1": "Thornwaldt disease: infection of the pharyngeal bursa (midline recess in the adenoid at the notochord's attachment); postnasal discharge with crusting, obstruction, tubal blockage and OME, dull occipital headache, sore throat, low fever; cystic midline swelling; antibiotics then marsupialisation and removal of the lining; asymptomatic cysts on MRI need nothing",
+  "pt1": "Pitfalls: removing the adenoid without feeling the palate for a submucous cleft, hyperextending the neck in Down syndrome, calling an adult nasopharyngeal mass adenoids without biopsy"
+ },
+ "cases": [
+  {
+   "id": "ad1",
+   "title": "The mouth breather",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 6-year-old girl breathes through her mouth day and night, snores, always has a runny nose, and her teacher says she seems not to hear and cannot concentrate. Her mouth hangs open and her upper teeth are crowded.",
+   "steps": [
+    {
+     "info": "A similar child (a boy) is shown.",
+     "img": {
+      "k": "fig:d48-3",
+      "mod": "Clinical photo",
+      "cap": "Adenoid facies: the open mouth of the mouth breather.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 48.3"
+     },
+     "q": "What is the likely cause, and what is the open-mouthed look called?",
+     "o": [
+      "Allergic rhinitis; allergic salute",
+      "Adenoid hypertrophy; adenoid facies",
+      "Choanal atresia; CHARGE facies",
+      "Septal deviation; leptorrhine",
+      "Nasal polyps; frog face"
+     ],
+     "a": 1,
+     "ex": "Adenoid facies is an elongated face with a dull expression, open mouth, prominent crowded upper teeth, short upper lip, pinched nose from disuse of the alae, and a high-arched palate because the tongue no longer moulds it. Nasal obstruction is the commonest symptom, with mouth breathing; secretions cannot drain back, giving a wet, bubbly nose; there may be sinusitis, epistaxis and a hyponasal voice (rhinolalia clausa). Snoring, sleep apnoea, tiredness and poor concentration (aprosexia) follow. The adenoid enlarges physiologically through early childhood, reaching its maximum at about six to seven, and regresses from puberty; allergy or infection can keep it large beyond fifteen.",
+     "no": [
+      "Allergy may contribute, but the whole picture is of adenoid hypertrophy.",
+      null,
+      "Bilateral atresia presents at birth; unilateral gives a one-sided discharge, not glue ear and snoring at six.",
+      "The ears and sleep symptoms point to the adenoid.",
+      "Polyps are rare in children unless cystic fibrosis."
+     ],
+     "f": [
+      "cf1",
+      "cf3",
+      "ep1",
+      "et1",
+      "sm1"
+     ],
+     "sec": "Clinical features"
+    },
+    {
+     "q": "Why does she not hear well?",
+     "o": [
+      "Sensorineural loss from infection",
+      "Tubal blockage with glue ear",
+      "Wax impaction",
+      "Otosclerosis",
+      "Inattention only"
+     ],
+     "a": 1,
+     "ex": "The adenoid blocks the Eustachian tubes, causing a retracted drum and conductive deafness; it is an important cause of otitis media with effusion, and its fluctuating size gives a fluctuating loss. It also causes recurrent acute otitis media and keeps chronic suppurative otitis media from settling. Tympanometry and audiometry assess the ears.",
+     "no": [
+      "Tubal blockage gives fluid and a conductive, fluctuating loss, not cochlear damage.",
+      null,
+      "Wax would not explain the nasal obstruction and snoring, and otoscopy would show it.",
+      "Otosclerosis presents in young adults with a normal drum and no nasal symptoms.",
+      "Tubal obstruction causes a real conductive loss."
+     ],
+     "f": [
+      "cf2"
+     ],
+     "sec": "Clinical features"
+    },
+    {
+     "info": "A radiograph from a similar child is shown.",
+     "img": {
+      "k": "fig:d48-4",
+      "mod": "X-ray",
+      "cap": "Enlarged adenoids (arrows) on a lateral radiograph of a seven-year-old girl, leaving very little airway.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 48.4"
+     },
+     "q": "She will not tolerate a scope. How is the adenoid assessed?",
+     "o": [
+      "CT of the nasopharynx",
+      "Lateral soft tissue radiograph",
+      "MRI under anaesthetic",
+      "Ultrasound",
+      "Mirror examination of the postnasal space"
+     ],
+     "a": 1,
+     "ex": "Flexible nasendoscopy gives the best view of the adenoid, choanae and tube openings without radiation. In a child who will not tolerate a scope, a lateral soft tissue radiograph shows the adenoid and the remaining airway (adenoid-nasopharynx ratio), though crying lifts the palate and can exaggerate the size. Size is relative: a large adenoid in a large nasopharynx may cause nothing, a modest one in a small nasopharynx can block it.",
+     "no": [
+      "Radiation dose is not justified.",
+      null,
+      "It needs a general anaesthetic and adds nothing a plain lateral film cannot show.",
+      "Ultrasound does not image the nasopharynx.",
+      "A child who will not tolerate a scope will not tolerate a mirror."
+     ],
+     "f": [
+      "dx1",
+      "cf3"
+     ],
+     "sec": "Diagnosis"
+    },
+    {
+     "q": "Her parents want to avoid surgery if possible, and overnight oximetry is normal. What is tried first for her nasal obstruction?",
+     "o": [
+      "Immediate adenoidectomy",
+      "Mometasone spray daily for 6 to 12 weeks",
+      "Xylometazoline drops for three months",
+      "Oral steroids for a month",
+      "Montelukast as the only treatment"
+     ],
+     "a": 1,
+     "ex": "Intranasal steroid is first line: mometasone 50 micrograms, one spray each nostril daily (3 to 11 years), or fluticasone (4 to 11 years), for a 6 to 12 week trial; a Cochrane review found short-term benefit with low-quality evidence. Antihistamines and allergen avoidance help allergy; montelukast at night (2 to 5 years 4 mg, 6 to 14 years 5 mg) is an adjunct, watching for sleep and mood changes; saline for all; xylometazoline 0.05% from 6 years for 5 to 7 days only. Many children improve as the adenoid regresses. Steroid sprays treat the nasal obstruction; they are not recommended for the glue ear itself, which is watched, then treated with grommets with or without adenoidectomy.",
+     "no": [
+      "With normal oximetry and parents wanting to avoid surgery, a 6 to 12 week medical trial comes first.",
+      null,
+      "Decongestants are for 5 to 7 days only.",
+      "Intranasal steroids are used.",
+      "It is an adjunct, with sleep and mood warnings."
+     ],
+     "f": [
+      "mg1"
+     ],
+     "sec": "Management"
+    }
+   ],
+   "take": "Mouth breathing, glue ear and adenoid facies in a 6-year-old point to adenoid hypertrophy. Judge the adenoid relative to the airway, use a lateral X-ray if she won't tolerate a scope, and try nasal steroid before surgery."
+  },
+  {
+   "id": "ad2",
+   "title": "Booked for adenoidectomy",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 4-year-old boy with bilateral glue ear and nasal obstruction is listed for grommets and adenoidectomy. At pre-operative review he has a bifid uvula and slightly hypernasal speech, with air escaping through his nose on 'p' and 'b' sounds.",
+   "steps": [
+    {
+     "q": "Why is adenoidectomy considered with grommets, and why should it be withheld in this boy?",
+     "o": [
+      "It cures glue ear alone; no reason not to",
+      "It reduces repeat surgery; possible submucous cleft",
+      "It prevents hearing loss; he is too young",
+      "It is routine; nasal speech is normal",
+      "It shrinks the tonsils; bleeding risk"
+     ],
+     "a": 1,
+     "ex": "NICE (NG233) advises considering adenoidectomy alongside grommets for glue ear, unless there is a palatal abnormality, because it reduces repeat surgery; an individual patient data meta-analysis found a small benefit, mainly in children two years and over. A cleft or submucous cleft is a contraindication: removing the adenoid that helps close the velopharynx causes velopharyngeal insufficiency. Look for a bifid uvula, a notch in the hard palate and a translucent midline zona pellucida, and palpate the palate. Grommets alone can proceed. Other contraindications are bleeding disorders and acute infection; removing the adenoid without feeling the palate is a named pitfall.",
+     "no": [
+      "It is considered alongside grommets, and the palate findings matter.",
+      null,
+      "Age is not the contraindication here.",
+      "A bifid uvula with nasal speech suggests a submucous cleft.",
+      "Adenoidectomy does not shrink the tonsils, and no bleeding disorder is mentioned."
+     ],
+     "f": [
+      "mg2",
+      "mg3",
+      "ev1",
+      "pt1"
+     ],
+     "sec": "Management"
+    },
+    {
+     "info": "The curette technique is shown.",
+     "img": {
+      "k": "fig:d95-1",
+      "mod": "Diagram",
+      "cap": "Adenoidectomy with the curette.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 95.1"
+     },
+     "q": "Another child, with Down syndrome, is listed. What extra care is needed?",
+     "o": [
+      "Flexion-extension X-ray instead of positioning care",
+      "No hyperextension; atlantoaxial instability",
+      "Hyperextend the neck further for access",
+      "Use a guillotine instead of a curette",
+      "Do it under sedation, without GA"
+     ],
+     "a": 1,
+     "ex": "The procedure is done under GA with an oral tube in the tonsillectomy position, but never with the neck hyperextended. The nasopharynx is examined and palpated; a guarded curette is passed to the back of the septum and swept down with the head slightly flexed to protect the atlas; lateral tags are removed with smaller curettes or punch forceps, sparing the tube openings; bleeding is controlled by packing and diathermy, rarely a postnasal pack for 24 hours; the adenoid is removed first if the tonsils are also coming out. Endoscopic suction diathermy, microdebrider or coblation remove it more completely. 10 to 20% of children with Down syndrome have atlantoaxial instability, and hyperextending the neck is a named pitfall.",
+     "no": [
+      "X-rays do not reliably exclude instability; 10 to 20% of children with Down syndrome have atlantoaxial instability.",
+      null,
+      "Hyperextension risks spinal injury.",
+      "Technique is not the issue; neck position is.",
+      "GA is used, with care for the neck."
+     ],
+     "f": [
+      "mg4",
+      "cx2",
+      "pt1"
+     ],
+     "sec": "Management"
+    },
+    {
+     "q": "A week after adenoidectomy a girl has neck pain and holds her head tilted with painful, restricted rotation. She is afebrile, swallows normally and the posterior pharyngeal wall is not bulging. What is it?",
+     "o": [
+      "Muscle strain only",
+      "Grisel syndrome",
+      "Retropharyngeal abscess",
+      "Meningitis",
+      "Sternomastoid tumour of infancy"
+     ],
+     "a": 1,
+     "ex": "Grisel syndrome is neck pain and torticollis from inflammatory subluxation of the atlantoaxial joint, needing a collar or traction; imaging of the craniocervical junction confirms it. Other complications: primary haemorrhage (rising pulse, vomiting dark blood; postnasal pack under GA), tube injury, velopharyngeal insufficiency (usually transient, persistent with a missed submucous cleft), nasopharyngeal stenosis and regrowth (biopsy recurrent regrowth to exclude lymphoma). Long-standing severe obstruction can cause pulmonary hypertension and cor pulmonale.",
+     "no": [
+      "Inflammatory atlantoaxial subluxation must be considered.",
+      null,
+      "There is no fever, dysphagia or pharyngeal bulge.",
+      "She is afebrile with no meningism.",
+      "That presents in infancy with a neck mass, not a week after surgery."
+     ],
+     "f": [
+      "cx2",
+      "cx1"
+     ],
+     "sec": "Complications"
+    }
+   ],
+   "take": "Feel the palate before an adenoidectomy, because a submucous cleft is a contraindication. Never hyperextend the neck in Down syndrome, and torticollis afterwards may be Grisel syndrome."
+  },
+  {
+   "id": "ad3",
+   "title": "Adult nasopharynx",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "Three adults with nasopharyngeal complaints attend clinic.",
+   "steps": [
+    {
+     "q": "A 45-year-old has a soft nasopharyngeal mass, enlarged neck nodes and weight loss. What is done?",
+     "o": [
+      "Lateral soft tissue radiograph and review",
+      "Biopsy; consider NPC, lymphoma and HIV",
+      "Adenoidectomy without histology",
+      "Nasal steroids for three months",
+      "Antibiotics"
+     ],
+     "a": 1,
+     "ex": "An adult with unilateral otitis media with effusion, a nasopharyngeal mass or a neck node is examined and biopsied for nasopharyngeal carcinoma. Adenoid tissue in an adult is unusual; consider HIV and lymphoma. Calling an adult mass 'adenoids' without biopsy is a named pitfall. The adenoid has no crypts and no capsule, unlike the palatine tonsil; its blood supply comes from the ascending palatine, ascending pharyngeal, pharyngeal branch of the maxillary and ascending cervical arteries; lymph drains to the upper jugular nodes, and IX and X supply it, which explains the earache of adenoiditis.",
+     "no": [
+      "Imaging cannot exclude cancer; an adult nasopharyngeal mass needs a biopsy.",
+      null,
+      "Tissue must go for histology.",
+      "Delay risks missing cancer.",
+      "The concern is malignancy."
+     ],
+     "f": [
+      "dd1",
+      "an1",
+      "an2",
+      "pt1"
+     ],
+     "sec": "Differential diagnosis"
+    },
+    {
+     "q": "A 50-year-old smoker has hawked up crusts from behind the nose for years. Endoscopy shows congested mucosa with mucopus and crusts, with no mass or cyst. What is it, and what helps?",
+     "o": [
+      "Thornwaldt disease; marsupialise",
+      "Chronic nasopharyngitis; stop smoking, douches",
+      "Acute nasopharyngitis; antibiotics",
+      "NPC; radiotherapy",
+      "Adenoid hypertrophy; adenoidectomy"
+     ],
+     "a": 1,
+     "ex": "Chronic nasopharyngitis affects adults with chronic nasal, sinus and pharyngeal infection, heavy smokers and drinkers, and those exposed to dust and fumes: postnasal discharge, crusting, constant hawking, congested mucosa with mucopus or crusts. Treat the source, stop smoking and drinking, and use alkaline douches and steam. Acute nasopharyngitis is part of a cold or a bacterial infection, with dryness and burning behind the nose then painful swallowing; it settles with analgesia, antibiotics if severe.",
+     "no": [
+      "There is no midline cyst.",
+      null,
+      "It is long-standing.",
+      "Examination shows congested mucosa, not a mass.",
+      "Adults rarely have adenoids."
+     ],
+     "f": [
+      "np2",
+      "np1"
+     ],
+     "sec": "Chronic nasopharyngitis"
+    },
+    {
+     "q": "A man with postnasal crusting, occipital headache and a fluctuant midline posterior nasopharyngeal swelling. What is it, and the treatment?",
+     "o": [
+      "Abscess; drain through the neck",
+      "Thornwaldt disease; antibiotics then marsupialisation",
+      "Clival chordoma; skull base resection",
+      "Adenoid remnant; adenoidectomy",
+      "Retention cyst; leave alone"
+     ],
+     "a": 1,
+     "ex": "Thornwaldt disease is infection of the pharyngeal bursa, the midline recess within the adenoid marking the notochord's embryonic attachment: persistent postnasal discharge and crusting, obstruction, tubal blockage and effusion, dull occipital headache, sore throat and low fever, with a fluctuant midline swelling. Treatment is antibiotics then marsupialisation and removal of the lining; asymptomatic cysts found on MRI need no treatment.",
+     "no": [
+      "A midline bursal infection is treated through the nose or mouth by marsupialisation.",
+      null,
+      "A chordoma is a firm destructive skull-base mass, not a fluctuant cyst.",
+      "This is the pharyngeal bursa.",
+      "It is infected and symptomatic, so it is treated."
+     ],
+     "f": [
+      "th1"
+     ],
+     "sec": "Thornwaldt disease"
+    }
+   ],
+   "take": "Adenoid tissue in an adult is biopsied. Hawking and crusting in a smoker is chronic nasopharyngitis, and an infected midline bursa is Thornwaldt disease."
+  }
+ ]
+}

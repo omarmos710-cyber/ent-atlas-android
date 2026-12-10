@@ -1,0 +1,462 @@
+{
+ "topic": "extnose",
+ "facts": {
+  "sm1": "The external nose: furuncle, vestibulitis, cellulitis and specific infections, deformities, rhinophyma, skin tumours, vestibular conditions",
+  "an1": "Upper third bony (nasal bones, frontal processes of the maxillae), lower two-thirds cartilaginous (upper lateral, lower lateral and septal cartilages); thin mobile skin over the dorsum, thick sebaceous skin over tip and alae; the vestibule is skin-lined with vibrissae up to the limen nasi",
+  "an2": "Danger area: veins of the upper lip and nose drain through facial, angular and ophthalmic veins to the cavernous sinus without valves",
+  "fu1": "Furuncle: acute staphylococcal infection of a hair follicle after picking or plucking; exquisitely tender red vestibular swelling with redness spreading to tip and dorsum; may point and rupture",
+  "fu2": "Never squeeze or incise early: infection can spread to the cavernous sinus; other complications are upper lip cellulitis and septal abscess; treat with warm compresses, analgesia, topical and systemic antistaphylococcal antibiotics, incise only when fluctuant",
+  "fu3": "Doses: mupirocin 2% or fusidic acid 2% two or three times a day for 5 to 7 days; flucloxacillin 500 mg to 1 g four times a day for 5 to 7 days (children by age); clarithromycin 500 mg twice a day if allergic; facial cellulitis, fever or eye signs: admit for IV flucloxacillin 1 to 2 g every 6 hours and image for cavernous sinus thrombosis",
+  "fu4": "Recurrent furuncles: check glucose and decolonise S. aureus carriage (mupirocin three times a day for 5 days with chlorhexidine body wash)",
+  "ve1": "Vestibulitis: diffuse S. aureus dermatitis of vestibular skin encouraged by discharge and wiping; acute red, swollen, tender, crusted erosions; chronic thickened skin with painful fissures; clean crusts with hydrogen peroxide, antibiotic-steroid ointment continued several days after cure, silver nitrate to a chronic fissure, treat the source",
+  "cl1": "Cellulitis of the nose (streptococcal or staphylococcal) needs systemic antibiotics, warmth and analgesia; lupus vulgaris, leprosy and syphilis also affect the external nose",
+  "de1": "Saddle nose: depressed dorsum from fractures (commonest), excessive cartilage removal at submucous resection, septal haematoma or abscess, granulomatosis with polyangiitis, cocaine, leprosy, tuberculosis, syphilis, relapsing polychondritis; augmentation with septal, auricular or rib cartilage, or bone for bony loss; autografts preferred, synthetic implants extrude",
+  "de2": "Hump nose: reduction rhinoplasty with hump removal and lateral osteotomies to close the open roof; crooked nose has a C- or S-shaped dorsum, deviated nose a straight dorsum to one side, both usually from injury and corrected by septorhinoplasty",
+  "de3": "Valve collapse: weak or scarred lateral walls collapse on inspiration, Cottle's test positive; spreader grafts, alar batten grafts or functional rhinoplasty",
+  "rp1": "Rhinophyma: slow lobulated pink overgrowth of sebaceous glands and connective tissue over tip and alae, with dilated vessels, in older men with long-standing rosacea; cosmetic but may block breathing or vision; shaved with scalpel, dermabrasion, CO2 laser or electrosurgery, re-epithelialising from remaining glands; send tissue for histology (occult carcinoma); doxycycline 40 mg modified-release (or 100 mg) daily for rosacea, isotretinoin for severe disease",
+  "tu1": "Benign tumours: papilloma, haemangioma, naevus, seborrhoeic keratosis, neurofibroma, sweat gland tumours",
+  "tu2": "Basal cell carcinoma: commonest (about 87%), 40 to 60 years, tip and ala, pearly nodule or rodent ulcer with rolled edges, locally destructive, almost never metastasises; excision with 3 to 5 mm margins, Mohs for high-risk sites and recurrences (lowest recurrence), radiotherapy or cryotherapy for early lesions; local flap reconstruction (bilobed, nasolabial, paramedian forehead)",
+  "tu3": "Squamous cell carcinoma: about 11%, infiltrating nodule or ulcer with everted edges on the side of the nose or columella, nodes in about 20%; radiotherapy for early lesions, wide excision with reconstruction, neck dissection for nodes; melanoma least common, wide excision; total rhinectomy with prosthesis or forehead flap for advanced disease",
+  "vb1": "Vestibular stenosis from trauma, burns, surgery, destructive inflammation or Young's operation (congenital atresia rare): excise scar, flaps or grafts and stenting; nasoalveolar cyst raises the ala and fills the nasolabial fold, excised sublabially; vestibular warts are excised, and vestibular carcinoma spreads to floor, columella, lip and parotid and submandibular nodes",
+  "pt1": "Pitfalls: squeezing or incising an early furuncle, treating a non-healing ulcer with creams without biopsy, synthetic implants that extrude"
+ },
+ "cases": [
+  {
+   "id": "en1",
+   "title": "A painful spot in the nostril",
+   "kind": "On call",
+   "level": "Hard",
+   "stem": "A 19-year-old who plucks his nasal hairs has had a very painful, red swelling inside his right nostril for two days, with redness spreading over the tip. He wants to squeeze it.",
+   "steps": [
+    {
+     "info": "A similar case is shown.",
+     "img": {
+      "k": "fig:d25-9",
+      "mod": "Clinical photo",
+      "cap": "Furuncle of the right nasal vestibule.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 25.9"
+     },
+     "q": "What is the diagnosis?",
+     "o": [
+      "Vestibulitis",
+      "Furuncle of the vestibule",
+      "Septal abscess",
+      "Rhinophyma",
+      "Basal cell carcinoma"
+     ],
+     "a": 1,
+     "ex": "A furuncle is an acute staphylococcal infection of a hair follicle, usually after nose picking or plucking hairs: a small, exquisitely tender red swelling in the vestibule, with redness spreading to the tip and dorsum; it may point and rupture. Vestibulitis is a diffuse dermatitis of the vestibular skin.",
+     "no": [
+      "That is a diffuse dermatitis, not a single tender swelling.",
+      null,
+      "The swelling is in the vestibule skin.",
+      "That is a slow sebaceous overgrowth.",
+      "This is acute and painful."
+     ],
+     "f": [
+      "fu1",
+      "sm1"
+     ],
+     "sec": "Furuncle of the vestibule"
+    },
+    {
+     "q": "Why must he not squeeze it?",
+     "o": [
+      "It scars the nostril",
+      "Valveless veins drain to the cavernous sinus",
+      "It spreads to the parotid",
+      "It causes a septal perforation directly",
+      "It spreads by lymphatics to the orbit"
+     ],
+     "a": 1,
+     "ex": "Veins of the upper lip and nose drain through the facial and angular veins and the ophthalmic veins to the cavernous sinus, without valves, so infection in this danger area can spread there. Squeezing or early incision risks cavernous sinus thrombosis; other complications are upper lip cellulitis and septal abscess. The upper third of the nose is bony and the lower two-thirds cartilaginous, with thick sebaceous skin over the tip and alae and a hair-bearing vestibule.",
+     "no": [
+      "The danger is spread to the cavernous sinus.",
+      null,
+      "The danger is intracranial.",
+      "The danger is venous spread.",
+      "Spread is venous, through valveless facial and ophthalmic veins."
+     ],
+     "f": [
+      "an2",
+      "fu2",
+      "pt1",
+      "an1"
+     ],
+     "sec": "Applied anatomy"
+    },
+    {
+     "info": "It is firm, not fluctuant.",
+     "q": "How is it treated?",
+     "o": [
+      "Incise and drain it today",
+      "Compresses, mupirocin, flucloxacillin",
+      "A short course of oral steroids",
+      "Oral amoxicillin alone",
+      "Observation and review in a week"
+     ],
+     "a": 1,
+     "ex": "Treat with warm compresses, analgesia and topical and systemic anti-staphylococcal antibiotics: mupirocin 2% or fusidic acid 2% to the vestibule two or three times a day, with flucloxacillin 500 mg to 1 g four times a day for 5 to 7 days for a furuncle or spreading infection (clarithromycin 500 mg twice a day if penicillin-allergic; children by age). Incise only when fluctuant.",
+     "no": [
+      "Incise only when fluctuant.",
+      null,
+      "This is an infection.",
+      "Anti-staphylococcal cover is needed.",
+      "Spreading redness needs antibiotics."
+     ],
+     "f": [
+      "fu3",
+      "fu2"
+     ],
+     "sec": "Furuncle of the vestibule"
+    },
+    {
+     "info": "He squeezed it anyway. Two days later he has a fever, a swollen upper lip and cheek, and his right eyelids are puffy with pain on eye movement.",
+     "q": "What now?",
+     "o": [
+      "Continue oral flucloxacillin",
+      "Admit, IV antibiotics, image for thrombosis",
+      "Squeeze to drain the pus",
+      "Steroid eye drops",
+      "Discharge with review in a week"
+     ],
+     "a": 1,
+     "ex": "Facial cellulitis, fever or eye signs mean admission for IV flucloxacillin (1 to 2 g every 6 hours) and imaging for cavernous sinus thrombosis; if thrombosis is suspected, broaden to a third-generation cephalosporin with metronidazole (vancomycin if MRSA is possible), with ophthalmology input. Nasal cellulitis, streptococcal or staphylococcal, needs systemic antibiotics, warmth and analgesia.",
+     "no": [
+      "He needs admission and imaging.",
+      null,
+      "Squeezing spreads infection.",
+      "This misses cavernous sinus thrombosis.",
+      "This is an emergency."
+     ],
+     "f": [
+      "fu3",
+      "cl1"
+     ],
+     "sec": "Furuncle of the vestibule"
+    },
+    {
+     "info": "After recovery he has two more furuncles in a year.",
+     "q": "What should be checked?",
+     "o": [
+      "Serum total IgE level",
+      "Glucose and a swab for staph carriage",
+      "A skin biopsy of the vestibule",
+      "Skin prick allergy tests",
+      "CT of the paranasal sinuses"
+     ],
+     "a": 1,
+     "ex": "Recurrent furuncles mean checking for diabetes and nasal staphylococcal carriage. Carriage is decolonised with mupirocin three times a day for 5 days with chlorhexidine body wash.",
+     "no": [
+      "Allergy does not cause furuncles.",
+      null,
+      "This is not needed.",
+      "Allergy is not the cause.",
+      "This is not routine."
+     ],
+     "f": [
+      "fu4"
+     ],
+     "sec": "Furuncle of the vestibule"
+    }
+   ],
+   "take": "Never squeeze a nasal furuncle: valveless veins drain to the cavernous sinus. Treat with warm compresses and anti-staphylococcal antibiotics, admit for IV treatment if the face or eye is involved, and check glucose and carriage if it recurs."
+  },
+  {
+   "id": "en2",
+   "title": "Sore, crusted nostrils",
+   "kind": "Paediatric",
+   "level": "Medium",
+   "stem": "A 6-year-old with a constantly running nose from allergic rhinitis, fully vaccinated, has red, swollen, tender skin with crusted erosions at the entrance of the left nostril, spreading slightly onto the upper lip. There is no membrane and no foul smell.",
+   "steps": [
+    {
+     "info": "A similar lesion in an adult is shown.",
+     "img": {
+      "k": "fig:d25-10",
+      "mod": "Clinical photo",
+      "cap": "Acute vestibulitis on the left side.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 25.10"
+     },
+     "q": "What is it, and how is it treated?",
+     "o": [
+      "Furuncle; incision",
+      "Vestibulitis; clean, ointment, treat rhinitis",
+      "Impetigo of the face; oral steroids",
+      "Rhinophyma; laser",
+      "Nasal diphtheria; antitoxin"
+     ],
+     "a": 1,
+     "ex": "Vestibulitis is a diffuse dermatitis of the vestibular skin, usually Staphylococcus aureus, encouraged by nasal discharge from rhinitis or sinusitis and the trauma of wiping. Acutely the skin is red, swollen and tender with crusts over erosions; chronically it is thickened with painful fissures. Clean the crusts with hydrogen peroxide, apply an antibiotic-steroid ointment and continue it for several days after apparent cure, cauterise a chronic fissure with silver nitrate, and treat the source of the discharge.",
+     "no": [
+      "It is diffuse dermatitis, not a single follicle.",
+      null,
+      "Oral steroids are wrong for any infection, and the dermatitis is confined to the vestibule.",
+      "This is infective dermatitis.",
+      "He is vaccinated and there is no membrane."
+     ],
+     "f": [
+      "ve1"
+     ],
+     "sec": "Vestibulitis"
+    }
+   ],
+   "take": "Vestibulitis is staphylococcal dermatitis from a running nose: clean the crusts, use antibiotic-steroid ointment beyond apparent cure, and treat the rhinitis."
+  },
+  {
+   "id": "en3",
+   "title": "A sore on the side of the nose",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 68-year-old retired farmer has had a sore high on the bridge of her nose for a year that bleeds, scabs and never heals. His GP has tried several creams. It has a pearly, rolled edge. There are no neck nodes.",
+   "steps": [
+    {
+     "info": "A similar lesion is shown.",
+     "img": {
+      "k": "fig:d25-6",
+      "mod": "Clinical photo",
+      "cap": "Basal cell carcinoma of the nose.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 25.6"
+     },
+     "q": "What is the likely diagnosis?",
+     "o": [
+      "Squamous cell carcinoma",
+      "Basal cell carcinoma",
+      "Keratoacanthoma",
+      "Lupus vulgaris",
+      "Rhinophyma"
+     ],
+     "a": 1,
+     "ex": "Basal cell carcinoma is the commonest malignant tumour of the nasal skin (about 87%), mostly in older adults, on the tip, ala and dorsum: a pearly nodule or an ulcer with rolled edges (rodent ulcer). It grows slowly, is locally destructive and almost never metastasises. Treating a non-healing ulcer with creams without biopsy is a named pitfall. Benign lesions include papilloma, haemangioma, naevus, seborrhoeic keratosis, neurofibroma and sweat gland tumours.",
+     "no": [
+      "That usually has everted edges.",
+      null,
+      "Keratoacanthoma grows over weeks and regresses; this has been present for a year.",
+      "A pearly rolled edge points to BCC, not lupus vulgaris.",
+      "That is a sebaceous overgrowth."
+     ],
+     "f": [
+      "tu2",
+      "pt1",
+      "tu1"
+     ],
+     "sec": "Skin tumours"
+    },
+    {
+     "info": "Biopsy confirms basal cell carcinoma.",
+     "q": "Which treatment suits this high-risk site?",
+     "o": [
+      "Topical cream treatment",
+      "Mohs surgery, flap reconstruction",
+      "Excision with 1 mm margins",
+      "Total rhinectomy",
+      "Neck dissection"
+     ],
+     "a": 1,
+     "ex": "Excise with 3 to 5 mm margins, use Mohs surgery for high-risk sites and recurrences (it gives the lowest recurrence), or radiotherapy or cryotherapy for early lesions; reconstruct with local flaps (bilobed, nasolabial, paramedian forehead).",
+     "no": [
+      "A non-healing ulcer at a high-risk nasal site needs excision.",
+      null,
+      "Margins are 3 to 5 mm.",
+      "That is for advanced cancers.",
+      "It almost never metastasises."
+     ],
+     "f": [
+      "tu2"
+     ],
+     "sec": "Skin tumours"
+    },
+    {
+     "info": "Another patient has an infiltrating ulcer with everted edges on the columella and a palpable submandibular node. Biopsy shows squamous cell carcinoma.",
+     "q": "How does it differ from basal cell carcinoma?",
+     "o": [
+      "It never spreads to nodes",
+      "Can spread to nodes; neck dissection if present",
+      "It is commoner than BCC",
+      "It has a pearly rolled edge",
+      "Cryotherapy is standard"
+     ],
+     "a": 1,
+     "ex": "Squamous cell carcinoma is the second commonest (about 11%): an infiltrating nodule or ulcer with everted edges on the side of the nose or columella, with nodal metastases in up to about 20% of high-risk and vestibular lesions. Radiotherapy suits early lesions; otherwise wide excision with reconstruction, and neck dissection for nodes. Melanoma is the least common, treated by wide excision, and advanced cancers need total rhinectomy with a prosthesis or forehead flap.",
+     "no": [
+      "Nodal spread occurs, in up to about 20% of high-risk lesions.",
+      null,
+      "It is about 11%.",
+      "SCC has everted edges.",
+      "Radiotherapy or wide excision is used."
+     ],
+     "f": [
+      "tu3"
+     ],
+     "sec": "Skin tumours"
+    }
+   ],
+   "take": "Biopsy any nasal ulcer that does not heal. A pearly, rolled-edge ulcer on the ala is BCC: Mohs or 3 to 5 mm margins. SCC has everted edges and spreads to nodes in about a fifth."
+  },
+  {
+   "id": "en4",
+   "title": "Changes in shape",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 30-year-old woman's nasal bridge has sunk over two years. She had a submucous resection of the septum at 20 and admits to regular cocaine use.",
+   "steps": [
+    {
+     "info": "Deformities of the nose are shown.",
+     "img": {
+      "k": "fig:d25-1",
+      "mod": "Diagram",
+      "cap": "Deformities of the nose.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 25.1"
+     },
+     "q": "What is this, and how is it corrected?",
+     "o": [
+      "Hump nose; reduction rhinoplasty",
+      "Saddle nose; augmentation with autograft",
+      "Saddle nose; silicone implant",
+      "Crooked nose; septorhinoplasty",
+      "Valve collapse; spreader grafts"
+     ],
+     "a": 1,
+     "ex": "A saddle nose is a depressed dorsum. Causes include depressed fractures (the commonest), excessive removal of septal cartilage at submucous resection, septal haematoma or abscess, granulomatosis with polyangiitis, cocaine, leprosy, tuberculosis, syphilis and relapsing polychondritis. It is corrected by augmentation rhinoplasty with septal, auricular or rib cartilage for a cartilaginous depression, or bone (iliac crest or calvarial) for bony and cartilaginous loss. Autografts are preferred; synthetic implants tend to extrude, a named pitfall. Cocaine must stop and GPA be excluded (ANCA) before any augmentation, because grafts fail in active disease.",
+     "no": [
+      "The dorsum is depressed, not humped.",
+      null,
+      "Synthetic implants tend to extrude.",
+      "The dorsum is sunken, not curved.",
+      "The problem is a depressed dorsum."
+     ],
+     "f": [
+      "de1",
+      "pt1"
+     ],
+     "sec": "Deformities"
+    },
+    {
+     "info": "Two other patients are compared.",
+     "img": {
+      "k": "fig:d25-2",
+      "mod": "Diagram",
+      "cap": "The nasal bridge is S-shaped in a crooked nose, and straight but displaced in a deviated nose.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 25.2"
+     },
+     "q": "What is the difference?",
+     "o": [
+      "Both have an S-shaped dorsum",
+      "Crooked is curved; deviated is straight but shifted",
+      "Deviated noses are congenital",
+      "Crooked noses need only septoplasty",
+      "Neither affects breathing"
+     ],
+     "a": 1,
+     "ex": "In a crooked nose the dorsum from root to tip is C- or S-shaped; in a deviated nose the dorsum is straight but lies to one side. Both usually follow injury, often in childhood, and septorhinoplasty restores appearance and airway.",
+     "no": [
+      "Only the crooked nose is curved.",
+      null,
+      "Both usually follow injury.",
+      "Septorhinoplasty corrects both.",
+      "Both can affect the airway."
+     ],
+     "f": [
+      "de2"
+     ],
+     "sec": "Deformities"
+    },
+    {
+     "info": "A 25-year-old man wants a dorsal hump of bone and cartilage removed.",
+     "q": "How is it treated?",
+     "o": [
+      "Hump removal alone",
+      "Hump removal with lateral osteotomies",
+      "Augmentation",
+      "Spreader grafts alone",
+      "Septoplasty alone"
+     ],
+     "a": 1,
+     "ex": "A dorsal hump of bone, cartilage or both is corrected by reduction rhinoplasty: removal of the hump and lateral osteotomies to close the open roof. Nasal valve collapse, where weak or scarred lateral walls collapse on inspiration with a positive Cottle's test, is treated with spreader grafts, alar batten grafts or functional rhinoplasty.",
+     "no": [
+      "This leaves an open roof.",
+      null,
+      "That is for a saddle.",
+      "That is for valve collapse.",
+      "The hump is external."
+     ],
+     "f": [
+      "de2",
+      "de3"
+     ],
+     "sec": "Deformities"
+    }
+   ],
+   "take": "A sunken bridge is a saddle nose (fracture, over-resection, abscess, vasculitis or cocaine): augment with autograft, not synthetic implants. Hump reduction needs lateral osteotomies to close the open roof."
+  },
+  {
+   "id": "en5",
+   "title": "A lumpy red nose",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 66-year-old man with long-standing acne rosacea has a slowly enlarging, lobulated, pink, bulbous nasal tip with dilated vessels. It now obstructs his view when reading.",
+   "steps": [
+    {
+     "info": "A similar nose is shown.",
+     "img": {
+      "k": "fig:d25-4b",
+      "mod": "Clinical photo",
+      "cap": "Rhinophyma.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 25.4"
+     },
+     "q": "What is it, and how is it treated?",
+     "o": [
+      "Basal cell carcinoma; Mohs",
+      "Rhinophyma; shave, histology",
+      "Lupus vulgaris; antituberculous drugs",
+      "Rhinophyma; excise full thickness and graft",
+      "Haemangioma; laser only"
+     ],
+     "a": 1,
+     "ex": "Rhinophyma (the potato nose) is a slow, lobulated, pink overgrowth of sebaceous glands and connective tissue over the tip and alae, with dilated vessels, in men past middle age with long-standing rosacea. It is cosmetic but may block breathing or vision. It is shaved down with a scalpel, dermabrasion, CO2 laser or electrosurgery, letting the surface re-epithelialise from the remaining glands; tissue is sent for histology for occult carcinoma. The rosacea is treated with doxycycline 40 mg modified-release (or 100 mg) daily for several months, and severe disease with low-dose isotretinoin.",
+     "no": [
+      "This is a sebaceous overgrowth from rosacea.",
+      null,
+      "There are no apple-jelly nodules.",
+      "Shaving lets the surface re-epithelialise from remaining glands.",
+      "This is rhinophyma."
+     ],
+     "f": [
+      "rp1"
+     ],
+     "sec": "Rhinophyma"
+    },
+    {
+     "info": "Another patient has a smooth, painless swelling in the floor of the left vestibule that lifts the ala and fills the nasolabial fold.",
+     "img": {
+      "k": "fig:d25-12",
+      "mod": "Clinical photo",
+      "cap": "A nasoalveolar cyst at operation (arrow).",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 25.12"
+     },
+     "q": "What is the swelling, and how is it removed?",
+     "o": [
+      "Dentigerous cyst; dental extraction",
+      "Nasoalveolar cyst; sublabial excision",
+      "Furuncle; incision",
+      "Vestibular carcinoma; radiotherapy",
+      "Vestibular stenosis; stenting"
+     ],
+     "a": 1,
+     "ex": "A nasoalveolar (nasolabial) cyst is a smooth swelling in the floor and lateral wall of the vestibule, raising the ala and filling the nasolabial fold; it is excised through a sublabial incision. Vestibular stenosis follows trauma, burns, surgery, inflammation or Young's operation and is corrected by excising scar with flaps or grafts and stenting. Vestibular warts are excised, and vestibular carcinoma can spread to the floor, columella, lip and parotid and submandibular nodes.",
+     "no": [
+      "It is in the vestibule floor, not a tooth.",
+      null,
+      "It is painless and smooth.",
+      "It is a smooth cyst.",
+      "There is a swelling, not a narrowing."
+     ],
+     "f": [
+      "vb1"
+     ],
+     "sec": "Conditions of the vestibule"
+    }
+   ],
+   "take": "Rhinophyma is sebaceous overgrowth in long-standing rosacea: shave it down, send tissue for histology, and treat the rosacea. A smooth swelling lifting the ala is a nasoalveolar cyst, excised sublabially."
+  }
+ ]
+}

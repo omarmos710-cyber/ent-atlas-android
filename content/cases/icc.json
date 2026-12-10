@@ -1,0 +1,745 @@
+{
+ "topic": "icc",
+ "facts": {
+  "s1": "Six intracranial complications: extradural abscess, subdural empyema, meningitis, brain abscess, lateral sinus thrombophlebitis, otitic hydrocephalus; perforation, ossicular erosion, tympanosclerosis and atelectasis are sequelae, not complications",
+  "ep1": "Rare where care is good, most now from cholesteatoma or untreated chronic disease; half of adult and a quarter of childhood brain abscesses are otogenic; temporal abscess about twice as common as cerebellar; meningitis commonest, abscess next",
+  "ep2": "More than one complication: Dhingra about one-third, Lee about half; look for a second in every patient",
+  "et1": "Infants with acute otitis media develop meningitis by blood-borne spread; adults with chronic disease or cholesteatoma develop abscesses and sinus thrombosis by bone erosion",
+  "et2": "Routes: bone erosion of tegmen or sinus plate; thrombophlebitis of small veins across intact bone (abscess without erosion); preformed pathways (dehiscences, petrosquamous suture or Hyrtl's fissure, malformations, fractures, surgery, windows via the labyrinth)",
+  "et3": "Risk factors: extremes of age, poverty and poor access, virulent or resistant organisms, inadequate antibiotics, immunosuppression, preformed defects, cholesteatoma",
+  "et4": "Organisms are mixed: S. aureus, streptococci, Proteus, Pseudomonas, E. coli, with anaerobes such as Bacteroides, particularly in abscesses",
+  "dx1": "Full neurological examination with fundi; contrast CT of brain and temporal bones first, then MRI with MR venography (more sensitive for cerebritis, subdural pus and sinus thrombosis); lumbar puncture only after imaging excludes mass effect and raised pressure; blood cultures, ear swab, audiogram",
+  "dx2": "CSF: meningitis raised pressure, very high polymorphs, low sugar; abscess raised pressure, moderate cells, normal sugar; sinus thrombosis raised pressure only; otitic hydrocephalus over 300 mm H2O with normal contents",
+  "m1": "Order: resuscitate and treat sepsis, blood cultures and IV antibiotics with CSF penetration and anaerobic cover at once (not waiting for imaging), examine including fundi, CT then MRI and MRV, neurosurgery early, no lumbar puncture until mass effect is excluded",
+  "m2": "The ear: myringotomy and grommet for acute otitis media; mastoidectomy for chronic disease or cholesteatoma once the intracranial problem is controlled and the patient is fit",
+  "m3": "Doses: meningitis ceftriaxone 2 g IV twice a day (add amoxicillin for Listeria at 60 and over or immunocompromised), dexamethasone 10 mg every 6 hours with or before the first dose; abscess ceftriaxone with metronidazole 500 mg every 8 hours for about 6 weeks after drainage; ceftazidime or meropenem if Pseudomonas likely; chloramphenicol in anaphylaxis; children by weight; seizure prophylaxis not routine",
+  "m4": "Outcomes: deafness, epilepsy, focal deficits, loss of vision and death",
+  "ed1": "Extradural abscess: pus between bone and dura, often silent and found at mastoidectomy, sometimes a deep one-sided headache easing when the ear discharges; remove bone to healthy dura",
+  "sd1": "Subdural empyema: severe headache, fever, meningism, seizures, aphasia and rapidly progressive hemiplegia; a neurosurgical emergency (burr holes or craniotomy) with high-dose antibiotics",
+  "me1": "Meningitis: headache, fever, photophobia, vomiting, neck stiffness, Kernig and Brudzinski signs, then drowsiness, fits, coma; CSF turbid with polymorphs, high protein, low sugar; IV antibiotics and steroids",
+  "me2": "After meningitis, test hearing early: labyrinthitis ossificans can close the cochlea within weeks, so a cochlear implant must go in first",
+  "ba1": "Abscess stages: Dhingra four (invasion, localisation or latent, enlargement, termination by rupture), Lee three; the quiet stage is the trap",
+  "ba2": "Raised pressure: morning headache, projectile vomiting, papilloedema, slow pulse, subnormal temperature, drowsiness",
+  "ba3": "Temporal abscess: nominal aphasia (dominant side), contralateral upper quadrant field defect, contralateral weakness, uncinate fits; an ipsilateral dilated pupil warns of tentorial herniation",
+  "ba4": "Cerebellar abscess: suboccipital headache, nystagmus, ipsilateral ataxia with past-pointing, intention tremor, dysdiadochokinesia, early papilloedema",
+  "ba5": "Abscess CSF: moderate cells and protein, normal sugar; but lumbar puncture is dangerous with mass effect",
+  "ba6": "Abscess: IV antibiotics with anaerobic cover for about six weeks after drainage, steroids or mannitol, neurosurgical aspiration or excision; the ear is made safe through a separate field once stable (timing debated)",
+  "ba7": "Rupture into the ventricle carries a mortality of about 80%",
+  "ls1": "Lateral sinus thrombophlebitis: inflamed sinus wall, mural thrombus, then infected clot",
+  "ls2": "Picket-fence fever: high swinging fever with rigors and well periods, like malaria but irregular",
+  "ls3": "Signs: Griesinger's sign (oedema over the emissary vein), Tobey-Ayer test, Crowe-Beck test, papilloedema (commoner with right-sided thrombus), jugular tenderness",
+  "ls4": "Diagnosis: blood culture during a rigor, a smear to exclude malaria, contrast CT (empty delta sign) or MR venography",
+  "ls5": "Treatment: IV antibiotics and mastoidectomy exposing the sinus; open it between packs and remove infected clot if aspiration gives pus or no blood; anticoagulation increasingly used without randomised trials; jugular ligation rarely, for septic emboli or spreading clot",
+  "ls6": "Complications: septic emboli to lungs, bones and joints; clot spreading down the neck; otitic hydrocephalus",
+  "oh1": "Otitic hydrocephalus: raised pressure with normal CSF and normal ventricles after sinus thrombosis; headache, vomiting, blurred vision, papilloedema, sixth nerve palsy",
+  "oh2": "Treat ear and sinus, lower pressure with acetazolamide, steroids and mannitol, repeated lumbar punctures or a shunt; serial eye examinations guard against blindness from optic atrophy",
+  "pit": "Pitfalls: lumbar puncture before imaging, reassurance in the quiet stage, swinging fever treated as malaria, stopping at one complication, forgetting a hearing test after meningitis"
+ },
+ "cases": [
+  {
+   "id": "ic1",
+   "title": "Headache, fever and a foul ear",
+   "kind": "On call",
+   "level": "Hard",
+   "stem": "A 24-year-old man with a known left cholesteatoma, who missed his surgery date, arrives with a severe headache, fever of 39.4 °C, vomiting and photophobia. His neck is stiff and Kernig's sign is positive. GCS is 14. There are no focal signs, and the fundi are normal.",
+   "steps": [
+    {
+     "q": "What comes first after resuscitation?",
+     "o": [
+      "Lumbar puncture, then antibiotics",
+      "Blood cultures and IV antibiotics now",
+      "CT first, then antibiotics",
+      "Mastoidectomy tonight",
+      "Ear swab; wait for the result"
+     ],
+     "a": 1,
+     "ex": "Patient first, ear last. Treat airway, breathing, circulation and sepsis. Take blood cultures and start intravenous antibiotics with CSF penetration and anaerobic cover at once (with dexamethasone when meningitis is suspected); do not wait for imaging. Do a full neurological examination, including fundi and cranial nerves. Request contrast CT of the brain and temporal bones, then MRI with MR venography, which is more sensitive for early cerebritis, subdural collections and sinus thrombosis. Call neurosurgery early. Full blood count, CRP, glucose and an ear swab are taken in every patient. A lumbar puncture is done only when imaging has excluded mass effect and raised pressure. Doing it before imaging is a named pitfall.",
+     "no": [
+      "Lumbar puncture before imaging is a named pitfall.",
+      null,
+      "Antibiotics must not wait for imaging in suspected bacterial meningitis.",
+      "The ear is dealt with once the intracranial problem is controlled and the patient is fit.",
+      "Antibiotics must not wait."
+     ],
+     "f": [
+      "m1",
+      "dx1",
+      "pit"
+     ],
+     "sec": "Management"
+    },
+    {
+     "info": "CT shows no mass, no collection and no sinus thrombosis. A lumbar puncture follows: turbid CSF under raised pressure, very high polymorphs, high protein and a low glucose.",
+     "q": "What does the CSF show, and what else must you do?",
+     "o": [
+      "Brain abscess; drain it",
+      "Meningitis; look for a second complication",
+      "Sinus thrombosis; anticoagulate",
+      "Otitic hydrocephalus; acetazolamide",
+      "A normal CSF"
+     ],
+     "a": 1,
+     "ex": "In meningitis the CSF is turbid, under raised pressure, with very high polymorphs, high protein and low sugar. A brain abscess gives moderate cells and a normal sugar. Sinus thrombosis gives raised pressure with normal cells and sugar. Otitic hydrocephalus gives a pressure over 300 mm of water with normal contents. Meningitis is the commonest intracranial complication. The books differ on how often there is more than one: Dhingra says about one-third, Lee about half. Look for a second complication in every patient, because stopping at one is a named pitfall.",
+     "no": [
+      "An abscess gives moderate cells and a normal sugar.",
+      null,
+      "Sinus thrombosis gives raised pressure with normal cells.",
+      "Otitic hydrocephalus has normal CSF contents.",
+      "The CSF is clearly abnormal."
+     ],
+     "f": [
+      "dx2",
+      "me1",
+      "ep2",
+      "pit"
+     ],
+     "sec": "Meningitis"
+    },
+    {
+     "q": "Which treatment is right for him?",
+     "o": [
+      "Ceftriaxone, metronidazole, dexamethasone",
+      "Amoxicillin 2 g every 4 hours alone",
+      "Ceftriaxone with amoxicillin for Listeria",
+      "Oral co-amoxiclav",
+      "Antibiotics after the culture result"
+     ],
+     "a": 0,
+     "ex": "Under 60, give ceftriaxone 2 g IV twice a day (10 to 14 days for pneumococcus, adjusted to culture), and dexamethasone 10 mg IV every 6 hours, with or just before the first antibiotic dose. The dexamethasone continues for 4 days if the organism is pneumococcal or no other cause is found. Here the source is cholesteatoma, so metronidazole is added for anaerobes. Add amoxicillin 2 g every 4 hours for Listeria at 60 and over, or in the immunocompromised. In severe penicillin or cephalosporin anaphylaxis, give chloramphenicol 25 mg/kg every 6 hours.",
+     "no": [
+      null,
+      "Amoxicillin alone is not the empirical choice.",
+      "Listeria cover is for patients aged 60 and over, or immunocompromised.",
+      "Oral treatment is not enough.",
+      "Treatment cannot wait for culture."
+     ],
+     "f": [
+      "m3",
+      "me1"
+     ],
+     "sec": "Management"
+    },
+    {
+     "q": "When and how is the ear dealt with?",
+     "o": [
+      "Mastoidectomy before antibiotics",
+      "Mastoidectomy once he is controlled and fit",
+      "Myringotomy and grommet only",
+      "Drops alone",
+      "Long-term antibiotics instead of surgery"
+     ],
+     "a": 1,
+     "ex": "For acute otitis media, the ear is treated with myringotomy and a grommet. For chronic disease or cholesteatoma, mastoidectomy removes the source once the intracranial problem is controlled and the patient is fit.",
+     "no": [
+      "The patient comes first, and the ear last.",
+      null,
+      "Myringotomy is for acute otitis media.",
+      "Drops do not remove a cholesteatoma.",
+      "The source must be removed."
+     ],
+     "f": [
+      "m2"
+     ],
+     "sec": "Management"
+    },
+    {
+     "info": "Three weeks later he is recovering, but says the left ear sounds dead. CT is done.",
+     "img": {
+      "k": "bk5_17e",
+      "mod": "CT",
+      "cap": "CT axial. Further evaluation with CT confirmed the suspected ossification of the cochlea (1) and the horizontal (2) and posterior (3) semicircular canals.",
+      "src": "Dunnebier, Imaging for Otolaryngologists · Fig. 5.17 e"
+     },
+     "q": "What is the lesson?",
+     "o": [
+      "Check hearing only after a year",
+      "Test hearing early; implant before ossification",
+      "Steroids reverse ossification",
+      "Ossification does not affect implants",
+      "This is otosclerosis"
+     ],
+     "a": 1,
+     "ex": "After meningitis, check hearing early. Labyrinthitis ossificans can close the cochlea within weeks, and a cochlear implant must go in before it does. Forgetting a hearing test after meningitis is a named pitfall. The outcomes of intracranial complications include deafness, epilepsy, focal deficits, loss of vision and death.",
+     "no": [
+      "Ossification can close the cochlea within weeks.",
+      null,
+      "There is no such treatment.",
+      "Ossification can make implantation impossible.",
+      "The history is meningitis."
+     ],
+     "f": [
+      "me2",
+      "m4",
+      "pit"
+     ],
+     "sec": "Meningitis"
+    }
+   ],
+   "take": "Image before the lumbar puncture, give ceftriaxone with dexamethasone, look for a second complication, deal with the ear once he is stable, and test his hearing early."
+  },
+  {
+   "id": "ic2",
+   "title": "Better for a week, then worse",
+   "kind": "On call",
+   "level": "Hard",
+   "stem": "A 35-year-old right-handed man with a long-standing foul-smelling right ear had fever and headache two weeks ago, treated with oral antibiotics. For five days he seemed better. Now he has a morning headache, projectile vomiting and drowsiness. His pulse is 54, temperature 36.1 °C, and there is bilateral papilloedema. He has a left upper quadrant field defect and mild left-sided weakness, and he reports odd smells that no one else notices.",
+   "steps": [
+    {
+     "q": "Which statement best explains his course?",
+     "o": [
+      "Cured otitis media and new migraine",
+      "Brain abscess after a latent stage",
+      "Uncomplicated meningitis",
+      "Labyrinthitis",
+      "Otitic hydrocephalus"
+     ],
+     "a": 1,
+     "ex": "The stages of an otogenic brain abscess differ between the books. Dhingra gives four: invasion (initial encephalitis), localisation (the latent, quiet stage), enlargement, and termination by rupture into the ventricle or subarachnoid space. Lee gives three: encephalitis, a quiet period and rupture. The quiet stage is the trap, because the patient seems better while the abscess is forming. Raised intracranial pressure gives a morning headache, projectile vomiting, papilloedema, a slow pulse, a subnormal temperature and drowsiness. Being reassured by the quiet stage is a named pitfall.",
+     "no": [
+      "The improvement was the quiet stage.",
+      null,
+      "Meningitis does not cause focal signs and a quiet stage.",
+      "Labyrinthitis causes vertigo, not these signs.",
+      "Otitic hydrocephalus has no focal signs."
+     ],
+     "f": [
+      "ba1",
+      "ba2",
+      "pit"
+     ],
+     "sec": "Brain abscess"
+    },
+    {
+     "q": "Where is the abscess?",
+     "o": [
+      "The right cerebellum",
+      "The right temporal lobe",
+      "The left temporal lobe",
+      "The brainstem",
+      "The frontal lobe"
+     ],
+     "a": 1,
+     "ex": "A temporal lobe abscess gives nominal aphasia (with a dominant-side lesion), a contralateral upper quadrant field defect, contralateral weakness, and uncinate fits with hallucinations of taste and smell. His right ear is the source, and the left field defect and left weakness are contralateral. A cerebellar abscess gives suboccipital headache, nystagmus, ipsilateral ataxia with past-pointing, intention tremor and dysdiadochokinesia.",
+     "no": [
+      "He has no ataxia or nystagmus.",
+      null,
+      "The signs are contralateral to a right-sided lesion, and his right ear is the source.",
+      "The signs are not brainstem signs.",
+      "Otogenic abscesses form in the temporal lobe or cerebellum."
+     ],
+     "f": [
+      "ba3",
+      "ba4"
+     ],
+     "sec": "Brain abscess"
+    },
+    {
+     "info": "Contrast CT of the brain is shown.",
+     "img": {
+      "k": "bk5_31",
+      "mod": "CT",
+      "cap": "CT with intravenous contrast, axial. Otomastoiditis may spread intracranially resulting in meningitis, encephalitis, and/ or brain abscess. The CT image shows a right temporal abscess (1) with typical rim enhancement (2). Around the abscess, there is a large low-density area (3), indicative of brain edema with mass effect on the posterior horn of the right lateral brain ventricle (4), which is completely compressed.",
+      "src": "Dunnebier, Imaging for Otolaryngologists · Fig. 5.31"
+     },
+     "q": "What is the management?",
+     "o": [
+      "Lumbar puncture for the organism",
+      "Drainage and six weeks of IV antibiotics",
+      "One week of antibiotics, then home",
+      "Mastoidectomy first",
+      "Anticoagulation"
+     ],
+     "a": 1,
+     "ex": "Give broad-spectrum intravenous antibiotics with anaerobic cover (ceftriaxone 2 g IV twice a day, or cefotaxime 2 g every 6 hours, with metronidazole 500 mg IV every 8 hours) for about six weeks after drainage. Use ceftazidime or meropenem instead of ceftriaxone when chronic otitis media suggests *Pseudomonas*. Use steroids or mannitol for raised pressure, and neurosurgical drainage by aspiration through a burr hole or excision. The ear is then made safe through a separate operative field. The books differ on timing: Dhingra operates on the ear once the abscess is controlled, while Lee says some treat both at one sitting when the patient is stable. In practice, drain and control the abscess first. The CSF would show moderate cells and protein with a normal sugar, but a lumbar puncture is dangerous with mass effect.",
+     "no": [
+      "A lumbar puncture is dangerous with mass effect.",
+      null,
+      "About six weeks of IV treatment after drainage is needed.",
+      "The abscess comes first.",
+      "Anticoagulation is not the treatment for an abscess."
+     ],
+     "f": [
+      "ba6",
+      "m3",
+      "ba5",
+      "et4"
+     ],
+     "sec": "Brain abscess"
+    },
+    {
+     "info": "Overnight his right pupil becomes dilated and he develops a right third nerve palsy.",
+     "q": "What does this signal?",
+     "o": [
+      "Expected improvement",
+      "Tentorial herniation",
+      "A metronidazole side effect",
+      "New meningitis",
+      "Benign ventricular rupture"
+     ],
+     "a": 1,
+     "ex": "An ipsilateral third nerve palsy with a dilated pupil warns of tentorial herniation. Rupture of an abscess into the ventricle carries a mortality of about 80%.",
+     "no": [
+      "This is deterioration.",
+      null,
+      "This is not a drug effect.",
+      "This is a sign of mass effect.",
+      "Rupture into the ventricle carries a mortality of about 80%."
+     ],
+     "f": [
+      "ba3",
+      "ba7"
+     ],
+     "sec": "Brain abscess"
+    }
+   ],
+   "take": "A patient with a chronic ear who seems better for a week may be in the quiet stage of a brain abscess. Read the side from the signs, drain it, and give six weeks of antibiotics."
+  },
+  {
+   "id": "ic3",
+   "title": "A child who walks into the wall",
+   "kind": "Paediatric",
+   "level": "Hard",
+   "stem": "A 12-year-old boy with a discharging left ear for two years has had a headache at the back of his head for a week. Today he is vomiting. On examination he has nystagmus, overshoots when reaching for a target with his left hand, has an intention tremor on the left and cannot do rapid alternating movements with that hand. There is early papilloedema.",
+   "steps": [
+    {
+     "info": "Contrast CT is shown.",
+     "img": {
+      "k": "fig:d12-6",
+      "mod": "CT",
+      "cap": "CT of a left cerebellar abscess.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 12.6"
+     },
+     "q": "What is the diagnosis?",
+     "o": [
+      "Left temporal lobe abscess",
+      "Left cerebellar abscess",
+      "Labyrinthitis",
+      "Meningitis",
+      "Otitic hydrocephalus"
+     ],
+     "a": 1,
+     "ex": "A cerebellar abscess gives suboccipital headache, nystagmus, ipsilateral ataxia with past-pointing, intention tremor and dysdiadochokinesia, and early papilloedema.",
+     "no": [
+      "Temporal abscesses give field defects and contralateral weakness.",
+      null,
+      "Labyrinthitis gives vertigo and nystagmus, without cerebellar signs or papilloedema.",
+      "Meningitis gives neck stiffness, without these focal signs.",
+      "Otitic hydrocephalus has no cerebellar signs."
+     ],
+     "f": [
+      "ba4"
+     ],
+     "sec": "Brain abscess"
+    },
+    {
+     "q": "Which statement about otogenic brain abscesses is correct?",
+     "o": [
+      "Cerebellar outnumber temporal two to one",
+      "Temporal outnumber cerebellar two to one",
+      "Meningitis is rarer than abscess",
+      "Most adult cases follow acute otitis",
+      "Otogenic abscesses are sterile"
+     ],
+     "a": 1,
+     "ex": "Half of brain abscesses in adults and a quarter in children are otogenic, and a temporal lobe abscess is about twice as common as a cerebellar one. Meningitis is the commonest complication and brain abscess the next. Antibiotics have made these complications rare where care is good, but they remain important where chronic ears go untreated, and most now arise from cholesteatoma or untreated chronic disease.",
+     "no": [
+      "Temporal abscesses are about twice as common as cerebellar ones.",
+      null,
+      "Meningitis is the commonest complication.",
+      "Adults develop abscesses mainly from chronic disease and cholesteatoma.",
+      "The organisms are mixed, often with anaerobes."
+     ],
+     "f": [
+      "ep1",
+      "et1"
+     ],
+     "sec": "Epidemiology"
+    },
+    {
+     "q": "Which empirical antibiotic regimen fits a child with an otogenic abscess?",
+     "o": [
+      "Oral amoxicillin",
+      "Ceftriaxone 100 mg/kg/day plus metronidazole",
+      "Ceftriaxone 80 mg/kg once daily alone",
+      "IV flucloxacillin",
+      "IV vancomycin alone"
+     ],
+     "a": 1,
+     "ex": "Organisms are mixed: *Staphylococcus aureus*, streptococci, *Proteus*, *Pseudomonas* and *E. coli*, with anaerobes such as *Bacteroides*, particularly in abscesses. For an abscess in a child, give ceftriaxone 100 mg/kg/day in two doses with metronidazole 30 mg/kg/day in three doses, on specialist advice. Ceftriaxone 80 mg/kg once daily (maximum 4 g) is the meningitis dose. Seizure prophylaxis is not routine.",
+     "no": [
+      "Oral treatment is not enough.",
+      null,
+      "This is the meningitis dose, and it has no anaerobic cover.",
+      "This does not cover the mixed flora.",
+      "This does not cover the anaerobes."
+     ],
+     "f": [
+      "m3",
+      "et4"
+     ],
+     "sec": "Management"
+    }
+   ],
+   "take": "Ataxia, past-pointing and nystagmus on the side of a chronic ear mean a cerebellar abscess. Cover the anaerobes and bring in neurosurgery."
+  },
+  {
+   "id": "ic4",
+   "title": "Fever like clockwork",
+   "kind": "On call",
+   "level": "Hard",
+   "stem": "A 19-year-old man from a malaria-endemic area has a discharging left ear. For four days he has had fevers to 40 °C with shaking rigors two or three times a day, feeling quite well in between. His GP started antimalarials, without examining the ear. There is tender oedema over the back of the left mastoid.",
+   "steps": [
+    {
+     "q": "What is the most likely diagnosis, and what is the oedema called?",
+     "o": [
+      "Malaria; the oedema is incidental",
+      "Sinus thrombosis; Griesinger's sign",
+      "Meningitis; Kernig's sign",
+      "Mastoid abscess; Bezold's sign",
+      "Hydrocephalus; Crowe-Beck sign"
+     ],
+     "a": 1,
+     "ex": "The clue is a high, swinging, *picket-fence* fever, with rigors and well periods in between, like malaria but irregular. The sigmoid sinus wall is inflamed, mural thrombus forms, and then the clot becomes infected. Griesinger's sign is oedema over the mastoid emissary vein. There may be tenderness along the jugular vein, and papilloedema, which is more often seen with a right-sided thrombus because the right sinus is usually dominant. Treating swinging fever as malaria without examining the ear is a named pitfall.",
+     "no": [
+      "Treating the fever as malaria without examining the ear is the pitfall.",
+      null,
+      "Kernig's sign is a sign of meningism, not oedema over the mastoid.",
+      "A Bezold abscess is a neck mass.",
+      "Crowe-Beck is a test, and hydrocephalus is a later complication."
+     ],
+     "f": [
+      "ls2",
+      "ls1",
+      "ls3",
+      "pit"
+     ],
+     "sec": "Lateral sinus thrombophlebitis"
+    },
+    {
+     "info": "MRI is done after contrast CT.",
+     "img": {
+      "k": "bk5_30a",
+      "mod": "MRI T2",
+      "cap": "MRI, T2-weighted, axial. Otomastoiditis can spread intracranially, resulting in dural sinus thrombophlebitis, which may compromise the sigmoid and transverse sinus and can extend into the jugular bulb or vein. This T2-weighted image shows abnormal high signal in the left sigmoid sinus (1) indicative of thrombosis. The normal right sinus (2) is patent and therefore shows no signal (so-called flow void). Retained secretions are present in the mastoid cells on both sides.",
+      "src": "Dunnebier, Imaging for Otolaryngologists · Fig. 5.30 a"
+     },
+     "q": "Which investigations make the diagnosis?",
+     "o": [
+      "A malaria blood film alone",
+      "Rigor blood culture and contrast CT or MRV",
+      "Lumbar puncture before imaging",
+      "An audiogram and tympanogram",
+      "A chest X-ray and sputum culture"
+     ],
+     "a": 1,
+     "ex": "Take a blood culture during a rigor, and a smear to exclude malaria. Contrast CT shows the *empty delta sign*, and MR venography confirms the thrombosis. Here the left sigmoid sinus shows abnormal signal instead of the normal flow void.",
+     "no": [
+      "Malaria must be excluded, but the ear must be examined and imaged.",
+      null,
+      "Imaging comes first.",
+      "An audiogram does not diagnose thrombosis.",
+      "These do not diagnose the sinus thrombosis."
+     ],
+     "f": [
+      "ls4",
+      "dx1"
+     ],
+     "sec": "Lateral sinus thrombophlebitis"
+    },
+    {
+     "q": "How is the Tobey-Ayer test interpreted?",
+     "o": [
+      "Either side raises pressure equally",
+      "Only the healthy side raises the pressure",
+      "Healthy side engorges retinal veins",
+      "It tests the facial nerve",
+      "It is positive in meningitis"
+     ],
+     "a": 1,
+     "ex": "In the Tobey-Ayer test, compressing the internal jugular vein on the healthy side raises the CSF pressure, but compressing the affected side does not. In the Crowe-Beck test, compressing the healthy jugular vein engorges the retinal veins.",
+     "no": [
+      "The difference between the sides is the point of the test.",
+      null,
+      "This describes the Crowe-Beck test.",
+      "It tests venous outflow.",
+      "It tests the sinus."
+     ],
+     "f": [
+      "ls3"
+     ],
+     "sec": "Lateral sinus thrombophlebitis"
+    },
+    {
+     "q": "What is the treatment?",
+     "o": [
+      "Antimalarial treatment",
+      "IV antibiotics; mastoidectomy exposing the sinus",
+      "Internal jugular ligation in every case",
+      "Anticoagulation alone, without surgery",
+      "Systemic thrombolysis"
+     ],
+     "a": 1,
+     "ex": "Give intravenous antibiotics and perform a mastoidectomy, exposing the sinus. If needle aspiration yields pus or no blood, open the sinus between packs placed above and below, and remove the infected clot, leaving healthy clot alone. Anticoagulation is increasingly used: systematic reviews of observational series find it safe in otogenic thrombosis and associated with recanalisation, but there are no randomised trials. Low-molecular-weight heparin is discussed with neurology and haematology. Ligation of the internal jugular vein, or thrombectomy, is rarely needed, and is kept for septic emboli or clot spreading down the neck.",
+     "no": [
+      "The diagnosis is not malaria.",
+      null,
+      "Ligation is rarely needed.",
+      "The ear source must be dealt with.",
+      "Thrombolysis has no role in infected sinus thrombosis; the source must be removed."
+     ],
+     "f": [
+      "ls5"
+     ],
+     "sec": "Lateral sinus thrombophlebitis"
+    },
+    {
+     "info": "The malaria smear was negative. On day 3 he develops a cough and pleuritic chest pain. A chest CT shows several small cavitating nodules.",
+     "q": "What has happened?",
+     "o": [
+      "Unrelated pneumonia",
+      "Septic pulmonary emboli",
+      "Tuberculosis",
+      "Malaria",
+      "Drug reaction"
+     ],
+     "a": 1,
+     "ex": "Complications of lateral sinus thrombophlebitis include septic emboli to the lungs, bones and joints, clot spreading down the neck, and otitic hydrocephalus. Septic emboli are one reason to ligate the jugular vein.",
+     "no": [
+      "The timing and the source point to emboli.",
+      null,
+      "Nothing suggests tuberculosis.",
+      "Malaria has been excluded.",
+      "These are emboli."
+     ],
+     "f": [
+      "ls6",
+      "ls5"
+     ],
+     "sec": "Lateral sinus thrombophlebitis"
+    }
+   ],
+   "take": "Picket-fence fever with a discharging ear means lateral sinus thrombosis, not malaria. Take blood cultures in a rigor, look for the empty delta sign, and open the sinus at mastoidectomy."
+  },
+  {
+   "id": "ic5",
+   "title": "Blurred vision two weeks later",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "Two weeks after mastoidectomy for left lateral sinus thrombosis, a 19-year-old has headache, vomiting and blurred vision. He has papilloedema and a left sixth nerve palsy. MRI shows no abscess, and the ventricles are of normal size. Lumbar puncture shows an opening pressure of 350 mm of water with normal cells, protein and sugar.",
+   "steps": [
+    {
+     "q": "What is the diagnosis?",
+     "o": [
+      "Brain abscess",
+      "Otitic hydrocephalus",
+      "Meningitis",
+      "Subdural empyema",
+      "Labyrinthitis"
+     ],
+     "a": 1,
+     "ex": "Otitic hydrocephalus is raised intracranial pressure with normal CSF and normal-sized ventricles, usually after lateral sinus thrombosis that blocks venous outflow. It causes headache, vomiting, blurred vision, papilloedema and a sixth nerve palsy. The CSF pressure is over 300 mm of water, with normal contents.",
+     "no": [
+      "MRI shows no abscess.",
+      null,
+      "The CSF contents are normal.",
+      "There is no collection.",
+      "Labyrinthitis does not cause papilloedema."
+     ],
+     "f": [
+      "oh1",
+      "dx2"
+     ],
+     "sec": "Otitic hydrocephalus"
+    },
+    {
+     "q": "What is the main danger, and the management?",
+     "o": [
+      "Deafness; hearing aid",
+      "Blindness; lower the pressure",
+      "Seizures; antiepileptic prophylaxis",
+      "None; it resolves alone",
+      "Stroke; thrombolysis"
+     ],
+     "a": 1,
+     "ex": "Treat the ear and the sinus, and lower the pressure with acetazolamide, steroids and mannitol, using repeated lumbar punctures or a shunt if needed. Serial eye examinations are essential, because blindness from optic atrophy is the danger they guard against.",
+     "no": [
+      "Vision, not hearing, is at risk.",
+      null,
+      "Seizure prophylaxis is not routine, and it is not the danger here.",
+      "Untreated, it threatens vision.",
+      "This is not a stroke."
+     ],
+     "f": [
+      "oh2",
+      "m3"
+     ],
+     "sec": "Otitic hydrocephalus"
+    }
+   ],
+   "take": "Raised pressure with normal CSF after sinus thrombosis is otitic hydrocephalus. Lower the pressure and keep checking the eyes."
+  },
+  {
+   "id": "ic6",
+   "title": "Pus in the wrong spaces",
+   "kind": "On call",
+   "level": "Hard",
+   "stem": "Two patients with chronic ears are seen by the on-call team on the same night.",
+   "steps": [
+    {
+     "info": "A 40-year-old man with a cholesteatoma has a severe headache, fever and neck stiffness. Within hours he has a seizure, his speech fails, and weakness of the right arm spreads to the right leg.",
+     "q": "What is the most likely diagnosis, and the response?",
+     "o": [
+      "Meningitis; lumbar puncture now",
+      "Subdural empyema; urgent drainage",
+      "Extradural abscess; observe",
+      "Otitic hydrocephalus; acetazolamide",
+      "Bell's palsy"
+     ],
+     "a": 1,
+     "ex": "Pus in the subdural space spreads quickly over the hemisphere. It causes severe headache, fever, meningism, seizures, aphasia and rapidly progressive hemiplegia, with raised pressure. It is a neurosurgical emergency: urgent drainage through burr holes or craniotomy, with high-dose antibiotics.",
+     "no": [
+      "Focal signs forbid a lumbar puncture before imaging, and point to a collection.",
+      null,
+      "An extradural abscess is often silent.",
+      "Otitic hydrocephalus does not cause hemiplegia.",
+      "This is a brain problem, not a facial nerve palsy."
+     ],
+     "f": [
+      "sd1"
+     ],
+     "sec": "Subdural empyema"
+    },
+    {
+     "info": "The second, a 50-year-old woman, has a deep, one-sided headache that eases whenever her ear discharges. She has no neck stiffness. At mastoidectomy, pus is found between the bone and the dura of the middle fossa.",
+     "q": "What is this, and what is done at operation?",
+     "o": [
+      "Subdural empyema; craniotomy",
+      "Extradural abscess; expose healthy dura",
+      "Brain abscess; burr hole",
+      "Meningitis; lumbar puncture",
+      "Leave the dura alone"
+     ],
+     "a": 1,
+     "ex": "An extradural abscess is pus between the bone and the dura of the middle or posterior fossa. It is often silent and found at mastoidectomy, though it sometimes causes a deep, one-sided headache that eases when pus flows from the ear. At mastoidectomy, remove bone until healthy dura is exposed, and if pus is suspected behind an intact plate, take the plate down.",
+     "no": [
+      "The pus is outside the dura.",
+      null,
+      "The pus is not in the brain.",
+      "She has no neck stiffness, and the pus is extradural.",
+      "The pus must be drained."
+     ],
+     "f": [
+      "ed1"
+     ],
+     "sec": "Extradural abscess"
+    }
+   ],
+   "take": "Seizures and spreading hemiplegia mean a subdural empyema, which is a neurosurgical emergency. An extradural abscess is often silent until the mastoidectomy finds it."
+  },
+  {
+   "id": "ic7",
+   "title": "How does it get in?",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A registrar teaching session uses three patients to explain how middle ear infection reaches the brain.",
+   "steps": [
+    {
+     "info": "A 9-month-old with acute otitis media develops meningitis. CT shows no bone erosion.",
+     "q": "What is the likely route?",
+     "o": [
+      "Erosion by cholesteatoma",
+      "Blood-borne spread",
+      "Through a mastoid cavity",
+      "Through the external canal",
+      "Lymphatic spread to the neck"
+     ],
+     "a": 1,
+     "ex": "Infants with acute otitis media tend to develop meningitis by blood-borne spread. Adults with chronic otitis media, especially cholesteatoma, develop abscesses and sinus thrombosis by bone erosion. Preformed pathways include congenital dehiscences, a patent petrosquamous suture or Hyrtl's fissure in children, inner ear malformations, fractures, previous surgery, and the round and oval windows via the labyrinth.",
+     "no": [
+      "He has acute otitis media and no erosion.",
+      null,
+      "He has had no ear surgery.",
+      "This is not a route described.",
+      "This is not a route described."
+     ],
+     "f": [
+      "et1",
+      "et2"
+     ],
+     "sec": "Etiology and pathophysiology"
+    },
+    {
+     "info": "A 45-year-old has a temporal lobe abscess next to an intact tegmen.",
+     "q": "How can infection cross intact bone?",
+     "o": [
+      "It cannot; the CT must be wrong",
+      "Thrombophlebitis of small veins",
+      "Through the stapes footplate",
+      "By diffusion of toxins",
+      "Via the internal auditory canal"
+     ],
+     "a": 1,
+     "ex": "Infected thrombus in small veins crosses intact bone, which is why an abscess can arise without visible erosion. The other routes are direct bone erosion of the tegmen or sinus plate (by cholesteatoma, osteitis and granulation) and preformed pathways.",
+     "no": [
+      "Thrombophlebitis explains it.",
+      null,
+      "This is not the described route.",
+      "This is not the described route.",
+      "This is not the described route."
+     ],
+     "f": [
+      "et2"
+     ],
+     "sec": "Etiology and pathophysiology"
+    },
+    {
+     "q": "Which of these is a complication of otitis media, rather than a sequela?",
+     "o": [
+      "Perforation",
+      "Ossicular erosion",
+      "Lateral sinus thrombophlebitis",
+      "Tympanosclerosis",
+      "Atelectasis"
+     ],
+     "a": 2,
+     "ex": "The intracranial complications are extradural abscess, subdural empyema, meningitis, brain abscess, lateral sinus thrombophlebitis and otitic hydrocephalus. Perforation, ossicular erosion, tympanosclerosis and atelectasis are *sequelae* of otitis media, not complications.",
+     "no": [
+      "Perforation is a sequela.",
+      "Ossicular erosion is a sequela.",
+      null,
+      "Tympanosclerosis is a sequela.",
+      "Atelectasis is a sequela."
+     ],
+     "f": [
+      "s1"
+     ],
+     "sec": "Summary"
+    },
+    {
+     "q": "Which patient is at greatest risk of an intracranial complication?",
+     "o": [
+      "Healthy adult, dry central perforation",
+      "Elderly, immunosuppressed, untreated cholesteatoma",
+      "A child with resolved glue ear",
+      "A swimmer with otitis externa",
+      "An adult with otosclerosis"
+     ],
+     "a": 1,
+     "ex": "Risk factors are extremes of age, poverty and poor access to care, virulent or resistant organisms, inadequate antibiotic courses, immunosuppression, preformed defects and cholesteatoma.",
+     "no": [
+      "A dry, safe ear carries little risk.",
+      null,
+      "Resolved effusion carries no such risk.",
+      "Otitis externa is in the canal.",
+      "Otosclerosis is not an infection."
+     ],
+     "f": [
+      "et3"
+     ],
+     "sec": "Etiology and pathophysiology"
+    }
+   ],
+   "take": "Infants spread infection through the blood, and adults with cholesteatoma through eroded bone. Veins carry infection through intact bone. Sequelae are not complications."
+  }
+ ]
+}

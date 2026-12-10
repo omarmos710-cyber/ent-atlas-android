@@ -1,0 +1,379 @@
+{
+ "topic": "extca",
+ "facts": {
+  "s1": "About 85% of ear cancers on the pinna, 10% in the canal, 5% in the middle ear; pinna benign (cysts, keloid, haemangioma, papilloma, horn, keratoacanthoma, neurofibroma), pinna malignant (BCC, SCC, melanoma), canal benign (osteoma, exostoses, ceruminous adenoma), canal malignant (SCC, BCC, adenoid cystic, ceruminous carcinoma, melanoma)",
+  "d1": "Biopsy any non-healing lesion; CT and MRI for deep or canal tumours; examine anterior and posterior auricular, parotid and upper cervical nodes",
+  "df1": "Mimics: chondrodermatitis nodularis helicis (pressure relief with a holed pillow, cartilage excision if persistent), perichondritis, necrotising otitis externa, chronic otitis granulation",
+  "b1": "Keloid after piercing, darker skin; excision alone recurs; steroid injection, pressure clips, rarely radiotherapy",
+  "b2": "Strawberry haemangioma grows in the first year and regresses by about five; port-wine stain does not; venolymphatic malformations may need excision",
+  "b3": "Keratoacanthoma: rapidly growing crater with keratin plug, may regress, looks malignant, usually excised; others: sebaceous and dermoid cysts, papillomas, cutaneous horns, neurofibromas",
+  "m1": "Risk: sun, fair skin, male, older age, immunosuppression; biopsy (excisional for suspected melanoma, Breslow depth), nodes, ultrasound and FNA, CT or MRI for deep, cartilage, canal or nerve spread",
+  "m2": "SCC: ulcer usually on the helix with raised everted edges, spreads to preauricular, postauricular, parotid and upper cervical nodes; BCC: pearly rolled beaded edge with crusting, behind the ear or helix, rarely nodes, invades locally, commonest (about 45%); melanoma pigmented irregular, early parotid and neck spread",
+  "m3": "SCC excision with at least 6 mm (10 mm very high risk); larger, within 1 cm of the canal or with nodes: partial or total amputation, parotidectomy, neck dissection; adjuvant radiotherapy for perineural invasion, close margins, nodes",
+  "m4": "BCC: low-risk at least 4 mm; ear is high-risk, so Mohs or 5 mm or more; radiotherapy for superficial lesions not on cartilage or if surgery unsuitable; hedgehog inhibitors if inoperable",
+  "m5": "Melanoma: excision biopsy then wide local excision 1 cm stage I, 2 cm stage II; wedge excision on the helix if small; sentinel node from stage IB (over 0.8 mm); parotid and neck surgery as staged; systemic therapy if advanced",
+  "o1": "Osteoma single, one side, pedunculated, outer canal at a suture line, true tumour; exostoses multiple, both sides, sessile, deep near the drum, cold water; none if small; osteoma by fracturing the pedicle or drilling, exostoses drilled (never a gouge, facial nerve near the posterior wall)",
+  "cg1": "Ceruminous gland tumours: firm skin-covered outer canal mass; malignant (adenoid cystic, ceruminous adenocarcinoma) outnumber benign about two to one; wide excision, radiotherapy if malignant",
+  "sc1": "Canal SCC: after chronic discharge; bloody discharge, pain, non-healing granulation; facial palsy means advanced",
+  "sc2": "Modified Pittsburgh (no UICC or AJCC system): T1 canal only; T2 limited erosion or soft tissue under 0.5 cm; T3 full-thickness erosion or middle ear or mastoid; T4 cochlea, apex, medial wall, carotid, jugular foramen, dura, soft tissue over 0.5 cm, or facial palsy; any node advanced (T1 N1 stage III, T2-T4 N1 stage IV)",
+  "sc3": "Biopsy, CT for bone and T stage, MRI for dura, parotid and infratemporal fossa, neck and chest imaging; lateral temporal bone resection (sleeve only for the most limited), parotidectomy and neck dissection as needed, postoperative radiotherapy",
+  "pit": "Pitfalls: creams for months on a non-healing helical ulcer, a gouge on exostoses, missing canal carcinoma with chronic discharge and new pain"
+ },
+ "cases": [
+  {
+   "id": "xc1",
+   "title": "An ulcer on the farmer's helix",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 74-year-old fair-skinned farmer has an ulcer on the rim of his left helix that has not healed in five months despite antibiotic and steroid creams. It has raised, everted edges. There is a firm node in front of the ear.",
+   "steps": [
+    {
+     "info": "A similar lesion is shown.",
+     "img": {
+      "k": "fig:d16-3",
+      "mod": "Clinical photo",
+      "cap": "Squamous cell carcinoma of the pinna.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 16.3"
+     },
+     "q": "What is the likely diagnosis, and what was the error?",
+     "o": [
+      "Chondrodermatitis; pressure relief",
+      "Squamous cell carcinoma; biopsy delayed",
+      "Basal cell carcinoma; it never spreads",
+      "Keratoacanthoma; wait for regression",
+      "Perichondritis; ciprofloxacin"
+     ],
+     "a": 1,
+     "ex": "About 85% of ear cancers arise on the pinna, 10% in the canal and 5% in the middle ear. Risk factors are sun exposure, fair skin, male sex, older age and immunosuppression. Squamous cell carcinoma is an ulcer, usually on the helix, with raised, everted edges, and it spreads to the preauricular, postauricular, parotid and upper cervical nodes. Basal cell carcinoma, a nodule with a pearly, rolled, beaded edge and central crusting, usually behind the ear or on the helix, is the commonest (about 45%), but rarely spreads to nodes and invades locally. Melanoma is pigmented and irregular, and spreads early to the parotid and neck nodes. Treating a non-healing helical ulcer with creams for months is a named pitfall.",
+     "no": [
+      "Chondrodermatitis is a small tender nodule, not an ulcer with a node.",
+      null,
+      "BCC rarely spreads to nodes, and this ulcer already has a node.",
+      "Keratoacanthoma is a crater with a keratin plug, and does not explain the node.",
+      "A non-healing everted ulcer with a node is malignancy, not infection."
+     ],
+     "f": [
+      "m2",
+      "m1",
+      "s1",
+      "df1",
+      "pit"
+     ],
+     "sec": "Malignant tumours of the pinna"
+    },
+    {
+     "q": "What investigations are needed?",
+     "o": [
+      "None; treat empirically",
+      "Biopsy, node FNA, imaging if deep",
+      "Swab for culture",
+      "Chest X-ray only",
+      "Excision with 2 cm margins first"
+     ],
+     "a": 1,
+     "ex": "Biopsy any non-healing lesion of the pinna or canal (punch or incisional; excisional for suspected melanoma). Examine the preauricular, postauricular, parotid and neck nodes. Ultrasound with fine-needle aspiration assesses a palpable node or a high-risk tumour. CT or MRI shows deep invasion, cartilage, canal or nerve involvement before surgery.",
+     "no": [
+      "A tissue diagnosis is essential.",
+      null,
+      "It is not an infection.",
+      "Staging needs more.",
+      "Margins are planned after diagnosis."
+     ],
+     "f": [
+      "d1",
+      "m1"
+     ],
+     "sec": "Diagnosis"
+    },
+    {
+     "info": "Biopsy confirms SCC, and FNA of the node is positive.",
+     "q": "What is the treatment?",
+     "o": [
+      "Excision with 2 mm margins",
+      "Resection, parotid and neck, radiotherapy",
+      "Cryotherapy to the ulcer",
+      "Topical 5-fluorouracil cream",
+      "Radiotherapy to the node only"
+     ],
+     "a": 1,
+     "ex": "Excise squamous carcinoma with margins of at least 6 mm (10 mm if very high risk), as the ear is a high-risk site. Larger lesions, those within 1 cm of the canal, or those with nodes need partial or total amputation of the pinna with parotidectomy and neck dissection. Adjuvant radiotherapy is for perineural invasion, close margins and nodal disease.",
+     "no": [
+      "Margins are too small.",
+      null,
+      "This is not adequate for SCC with nodes.",
+      "This is not adequate.",
+      "The primary must be resected too."
+     ],
+     "f": [
+      "m3"
+     ],
+     "sec": "Malignant tumours of the pinna"
+    }
+   ],
+   "take": "A helical ulcer that will not heal needs a biopsy, not creams. SCC of the ear spreads to the parotid nodes, so it needs wide margins and nodal surgery."
+  },
+  {
+   "id": "xc2",
+   "title": "A pearly nodule behind the ear",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 66-year-old woman has a slowly growing nodule behind the left ear with a pearly, rolled, beaded edge and central crusting. There are no palpable nodes.",
+   "steps": [
+    {
+     "q": "What is it, and how is it treated?",
+     "o": [
+      "SCC; neck dissection",
+      "BCC; Mohs or 5 mm margins",
+      "Melanoma; sentinel node",
+      "Keloid; steroid injection",
+      "BCC; cryotherapy"
+     ],
+     "a": 1,
+     "ex": "Basal cell carcinoma is a nodule with a pearly, rolled, beaded edge and central crusting, usually behind the ear or on the helix. It rarely spreads to nodes but invades locally. Low-risk BCC needs at least a 4 mm clinical margin. The ear is a high-risk site, so high-risk BCC is treated by Mohs micrographic surgery or excision with wider margins (5 mm or more). Radiotherapy treats superficial lesions not involving cartilage, or patients unsuitable for surgery. Hedgehog inhibitors are used for inoperable disease in specialist care.",
+     "no": [
+      "A pearly rolled edge is BCC, and there are no nodes.",
+      null,
+      "A pearly, rolled edge is BCC, not melanoma.",
+      "It is not a scar.",
+      "The ear is a high-risk site, needing Mohs or wide excision."
+     ],
+     "f": [
+      "m4",
+      "m2"
+     ],
+     "sec": "Malignant tumours of the pinna"
+    },
+    {
+     "info": "Another patient has an irregular pigmented lesion on the helix. Excision biopsy shows melanoma 1.2 mm thick, not ulcerated (stage IB), with no palpable nodes.",
+     "q": "What is the plan?",
+     "o": [
+      "No further surgery",
+      "1 cm excision; offer sentinel node",
+      "Radiotherapy only",
+      "2 cm excision; no node staging",
+      "Topical imiquimod cream"
+     ],
+     "a": 1,
+     "ex": "Melanoma is excised first as an excision biopsy, giving the Breslow thickness. Wide local excision follows: 1 cm for stage I (as here) and 2 cm for stage II, or a wedge excision if small on the helix. Sentinel lymph node biopsy is offered from stage IB (tumours over 0.8 mm thick), with CT or PET-CT for stage III. Parotid and neck surgery follow as staged, with systemic therapy for advanced disease.",
+     "no": [
+      "Wide excision and staging are needed.",
+      null,
+      "Surgery is the treatment.",
+      "Stage IB needs a 1 cm margin, and sentinel node biopsy is offered.",
+      "This is a melanoma."
+     ],
+     "f": [
+      "m5",
+      "m1"
+     ],
+     "sec": "Malignant tumours of the pinna"
+    }
+   ],
+   "take": "A pearly nodule behind the ear is a BCC, which needs Mohs or wide margins. Melanoma from stage IB (over 0.8 mm) is offered a sentinel node biopsy."
+  },
+  {
+   "id": "xc3",
+   "title": "Lumps on the ear that are not cancer",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A clinic sees four benign lesions of the external ear.",
+   "steps": [
+    {
+     "info": "A 22-year-old has a firm, growing mass on the lobe after piercing.",
+     "img": {
+      "k": "fig:d16-1",
+      "mod": "Clinical photo",
+      "cap": "Keloid after ear piercing.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 16.1"
+     },
+     "q": "What is it, and how is it treated?",
+     "o": [
+      "Melanoma",
+      "Keloid; excise with steroid",
+      "Haemangioma",
+      "Sebaceous cyst",
+      "Keloid; excision alone"
+     ],
+     "a": 1,
+     "ex": "Keloid is overgrowth of scar after piercing, more common in darker skin. Excision alone recurs, so combine it with steroid injection or pressure clips. Dhingra lists postoperative radiation as an option, while Lee says it is rarely used.",
+     "no": [
+      "It is not pigmented.",
+      null,
+      "It follows piercing.",
+      "It is a scar overgrowth.",
+      "Excision alone recurs; it is combined with steroid injection or pressure."
+     ],
+     "f": [
+      "b1"
+     ],
+     "sec": "Benign lesions of the pinna"
+    },
+    {
+     "info": "A 4-month-old has a raised red strawberry lesion on the pinna that has grown since birth. Another baby has a flat purple port-wine stain.",
+     "q": "What is the natural history?",
+     "o": [
+      "Both regress",
+      "Only the strawberry lesion regresses",
+      "Both need urgent excision",
+      "Only the port-wine stain regresses",
+      "Neither changes"
+     ],
+     "a": 1,
+     "ex": "A strawberry haemangioma grows in the first year and regresses by about five years. A port-wine stain does not. Venolymphatic malformations may need excision. Other benign lesions include sebaceous and dermoid cysts, papillomas, cutaneous horns and neurofibromas.",
+     "no": [
+      "A port-wine stain does not regress.",
+      null,
+      "A haemangioma usually regresses.",
+      "It does not.",
+      "A haemangioma grows then regresses."
+     ],
+     "f": [
+      "b2",
+      "b3"
+     ],
+     "sec": "Benign lesions of the pinna"
+    },
+    {
+     "info": "A 70-year-old has a crater with a central keratin plug on the pinna that appeared over six weeks.",
+     "q": "What is it, and what is done?",
+     "o": [
+      "SCC; parotidectomy",
+      "Keratoacanthoma; excise",
+      "BCC; radiotherapy",
+      "Wart; cryotherapy",
+      "Keloid; steroid injection"
+     ],
+     "a": 1,
+     "ex": "Keratoacanthoma is a rapidly growing crater with a keratin plug that may regress on its own. It looks malignant and is usually excised.",
+     "no": [
+      "A crater with a keratin plug over weeks is keratoacanthoma; it is excised, not treated by parotidectomy.",
+      null,
+      "BCC grows slowly with a pearly edge.",
+      "This is not a wart.",
+      "This is not a scar."
+     ],
+     "f": [
+      "b3"
+     ],
+     "sec": "Benign lesions of the pinna"
+    },
+    {
+     "info": "A 50-year-old has a single, smooth, pedunculated bony mass in the outer ear canal at a suture line. A similar lesion is shown.",
+     "img": {
+      "k": "fig:d16-4",
+      "mod": "Otoscopy",
+      "cap": "An osteoma arising from the anterior wall of the right ear canal (arrow).",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 16.4"
+     },
+     "q": "What is it, and how is it removed if it blocks the canal?",
+     "o": [
+      "Exostosis; gouge and hammer",
+      "Osteoma; fracture pedicle or drill",
+      "Carcinoma; resection",
+      "Ceruminous adenoma; excise",
+      "Leave it always"
+     ],
+     "a": 1,
+     "ex": "An osteoma is single, one-sided, smooth and pedunculated, in the outer bony canal near the bony-cartilaginous junction at a suture line, and is a true benign tumour. Exostoses are multiple, usually bilateral, sessile, deep near the drum from the anterior and posterior walls, and a reaction to cold water. No treatment is needed if small. When they block the canal, trap wax or cause recurrent otitis externa, an osteoma can be removed by fracturing its pedicle or drilling, and exostoses are drilled away through the canal or a postauricular approach. Use a drill, not a gouge and hammer, for exostoses, because the facial nerve lies close to the posterior canal wall. Using a gouge on exostoses is a named pitfall.",
+     "no": [
+      "It is single and pedunculated, and a gouge is dangerous.",
+      null,
+      "It is smooth bone.",
+      "That is a skin-covered gland tumour.",
+      "It is removed if it blocks the canal."
+     ],
+     "f": [
+      "o1",
+      "pit"
+     ],
+     "sec": "Osteoma and exostoses"
+    }
+   ],
+   "take": "Keloids need steroid with excision. Strawberry haemangiomas regress. Excise a keratoacanthoma. Use a drill, never a gouge, in the canal."
+  },
+  {
+   "id": "xc4",
+   "title": "A painful, bleeding canal",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 63-year-old woman with a discharging left ear for 20 years now has bloody discharge and new deep pain. Granulation in the canal bleeds on touch and will not heal.",
+   "steps": [
+    {
+     "q": "What must be suspected, and how is it confirmed?",
+     "o": [
+      "Chronic otitis media; more drops",
+      "Canal SCC; biopsy, CT and MRI",
+      "Granular myringitis",
+      "Otitis externa",
+      "Osteoma"
+     ],
+     "a": 1,
+     "ex": "Squamous cell carcinoma of the canal often follows long-standing chronic discharge. It causes bloody discharge, pain and granulation that will not heal, and facial palsy means advanced disease. Biopsy the granulation or mass. High-resolution CT of the temporal bone shows bone extent and the Pittsburgh T stage. Contrast MRI shows the dura, parotid and infratemporal fossa. Neck imaging and CT chest or PET-CT complete staging. Mimics include necrotising otitis externa and granulation from chronic otitis. Missing canal carcinoma in a patient with chronic discharge and new pain is a named pitfall.",
+     "no": [
+      "New pain and bleeding granulation need a biopsy.",
+      null,
+      "The granulation is in the canal and bleeds.",
+      "Otitis externa does not cause non-healing bleeding granulation and new deep pain after years of discharge.",
+      "An osteoma is smooth bone."
+     ],
+     "f": [
+      "sc1",
+      "sc3",
+      "df1",
+      "pit"
+     ],
+     "sec": "Squamous cell carcinoma of the canal"
+    },
+    {
+     "info": "CT shows that the tumour has eroded the full thickness of the bony canal and entered the middle ear, with soft tissue extension under 0.5 cm. The medial wall of the middle ear is intact. There are no nodes and no facial palsy.",
+     "q": "What is the modified Pittsburgh stage?",
+     "o": [
+      "T1, stage I",
+      "T3 N0, stage III",
+      "T2, stage II",
+      "T4, stage IV",
+      "Cannot be staged; UICC TNM is used"
+     ],
+     "a": 1,
+     "ex": "There is no UICC or AJCC classification for the canal, middle ear or temporal bone, so the modified Pittsburgh system is used. T1 is limited to the canal without bone erosion or soft tissue extension. T2 is limited bone erosion (not full thickness) or soft tissue extension under 0.5 cm. T3 is full-thickness erosion of the bony canal with soft tissue extension under 0.5 cm, or middle ear or mastoid involvement. T4 involves the cochlea, petrous apex, medial wall of the middle ear, carotid canal, jugular foramen or dura, soft tissue extension over 0.5 cm, or facial palsy. Any node involvement is advanced: T1 N1 is stage III, and T2 to T4 N1 is stage IV.",
+     "no": [
+      "Bone is eroded.",
+      null,
+      "The erosion is full thickness, with middle ear involvement.",
+      "There is no T4 feature.",
+      "There is no UICC system; Pittsburgh is used."
+     ],
+     "f": [
+      "sc2"
+     ],
+     "sec": "Squamous cell carcinoma of the canal"
+    },
+    {
+     "q": "How is canal carcinoma treated surgically?",
+     "o": [
+      "Mastoidectomy only",
+      "Lateral temporal bone resection",
+      "Radiotherapy only in a fit patient",
+      "Laser excision",
+      "Sleeve resection of the canal"
+     ],
+     "a": 1,
+     "ex": "Treatment is lateral temporal bone resection, with sleeve resection only for the most limited canal tumours, plus parotidectomy and neck dissection as needed, and postoperative radiotherapy. More extensive tumours need more extensive resection, as set out for temporal bone carcinoma. Ceruminous gland tumours, firm skin-covered masses in the outer canal, are malignant (adenoid cystic carcinoma, ceruminous adenocarcinoma) about twice as often as benign, and are treated by wide excision, with radiotherapy for malignant ones.",
+     "no": [
+      "Mastoidectomy does not remove the canal.",
+      null,
+      "Surgery is primary in a fit patient.",
+      "Laser is not used.",
+      "Sleeve resection is only for the most limited canal tumours, and this is T3."
+     ],
+     "f": [
+      "sc3",
+      "cg1"
+     ],
+     "sec": "Squamous cell carcinoma of the canal"
+    }
+   ],
+   "take": "New pain and bleeding in a long-discharging ear is canal carcinoma until biopsy proves otherwise. Stage it with the Pittsburgh system, and treat by temporal bone resection with radiotherapy."
+  }
+ ]
+}

@@ -225,7 +225,7 @@ vHome=vToday;
 const TABS=[["learn","Learn"],["test","Test"],["exam","Exam"],["fix","Fix"]];
 function vHub(arg){const h=HS();if(arg&&TABS.some(t=>t[0]===arg))h.tab=arg;const tab=h.tab||"test";
  const t=todayCounts(),mc=missCounts().total,ed=examDays();
- const nv=items("v").length,ne=items("e").length,nk=items("k").length;
+ const nv=items("v").length,ne=items("e").length,nk=kItems().length;
  const P=plan()[0];
  const L={
  learn:[hrow('data-go="cards"',"study","Flashcards",`${t.due} due · ${CARDS.length} cards with spaced repetition`),
@@ -255,6 +255,7 @@ function vHub(arg){const h=HS();if(arg&&TABS.some(t=>t[0]===arg))h.tab=arg;const
  <div class="h-tabs" role="tablist">${TABS.map(([k,l])=>`<button role="tab" aria-selected="${k===tab}" data-htab="${k}">${l}</button>`).join("")}</div>
  <div class="h-list" role="tabpanel">${L[tab].join("")}</div>
  ${tab==="fix"?(W.length?`<section class="h-sec"><div class="h-sech"><h2>Weakest topics</h2><small>tap for 10 questions</small></div>${W.map(w=>bar(kname(w.k),w.s,w.n,`data-hweak="${E(w.k)}"`)).join("")}</section>`:`<p class="h-empty">Answer a few questions and your weakest topics will gather here.</p>`):""}`}
+document.addEventListener("toggle",e=>{const d=e.target;if(d.classList&&d.classList.contains("k-ptop")&&d.open)document.querySelectorAll("details.k-ptop[open]").forEach(x=>{if(x!==d)x.open=false})},true);
 EXTRA.study=vHub;EXTRA.map=vMap;
 
 /* ======================= SETUP SHEETS ======================= */
@@ -267,7 +268,7 @@ function pool(mode,S){
  if(mode==="mcq"){let p=QUIZ.filter(q=>inScope(q,S.s));const m=MS().q;if(S.f==="new"){const seen=new Set(ST.hub&&ST.hub.seen||[]);p=p.filter(q=>!seen.has(q.id))}if(S.f==="miss")p=p.filter(q=>m[q.id]);return p}
  if(mode==="viva")return items("v").filter(x=>inScope(x,S.s));
  if(mode==="essay")return items("e").filter(x=>inScope(x,S.s));
- if(mode==="case")return items("k").filter(x=>inScope(x,S.s));
+ if(mode==="case")return kItems().filter(x=>inScope(x,S.s));
  return []}
 function scopeRows(mode,S){const clinOnly=mode!=="mcq";const cnt=s=>mode==="pic"?"":pool(mode,Object.assign({},S,{s,f:"mix"})).length;
  const top=clinOnly?[["clin","All clinical"]]:[["all","Everything"],["anat","Anatomy"],["clin","Clinical"]];
@@ -280,13 +281,26 @@ function scopeRows(mode,S){const clinOnly=mode!=="mcq";const cnt=s=>mode==="pic"
  if(inA&&!clinOnly){h+=`<div class="h-field"><span class="h-fl">Region</span><div class="h-chips h-tchips">${chip(s==="anat",`data-hs="${mode}|s|anat"`,"Any region")}${REGIONS.filter(r=>!r.id.startsWith("cl-")).map(r=>[r,cnt("r:"+r.id)]).filter(x=>x[1]).map(([r,n])=>chip(s==="r:"+r.id,`data-hs="${mode}|s|r:${r.id}"`,r.name,n)).join("")}</div></div>`}
  return h}
 const opts=(mode,key,label,list,S)=>`<div class="h-field"><span class="h-fl">${label}</span><div class="h-chips">${list.map(([v,l])=>chip(S[key]===v,`data-hs="${mode}|${key}|${v}"`,l)).join("")}</div></div>`;
+/* clinical cases: pick a specialty, then open a topic to see its cases by title, or start a random run */
+function caseSheet(S){const s=S.s,g=s.startsWith("g:")?s.slice(2):s.startsWith("t:")?tgroup(s.slice(2)):"";
+ const cnt=x=>pool("case",Object.assign({},S,{s:x})).length,I=window.CASEIDX||{},h=HS().k||{};
+ let out=`<div class="h-field"><span class="h-fl">Specialty</span><div class="h-chips">${chip(s==="clin","data-hs=\"case|s|clin\"","All",cnt("clin"))}${GK.map(k=>[k,cnt("g:"+k)]).filter(x=>x[1]).map(([k,c])=>chip(k===g,`data-hs="case|s|g:${k}"`,GN[k],c)).join("")}</div></div>`;
+ out+=`<div class="h-field"><span class="h-fl">Random run</span><div class="h-chips">${[[1,"1 case"],[3,"3 cases"],[5,"5 cases"]].map(([v,l])=>chip(S.n===v,`data-hs="case|n|${v}"`,l)).join("")}</div><small class="k-hint">${g?"Mixed from "+E(GN[g]):"Mixed from every specialty"}. Use the button at the bottom.</small></div>`;
+ const tps=g?topics(g).filter(id=>cnt("t:"+id)):[];
+ out+=`<div class="h-field"><span class="h-fl">Choose a case</span>${g?(tps.length?"":`<p class="h-empty">No cases here yet.</p>`):`<p class="k-hint">Pick a specialty above, then open a topic to see its cases by title.</p>`}<div class="k-pick">${tps.map(tp=>{const B=I[tp];
+  if(!B){return `<button class="k-ptop k-plain" data-hgo="case|t:${tp}"><b>${E(tname(tp))}</b><small>${cnt("t:"+tp)} short case${cnt("t:"+tp)>1?"s":""}</small></button>`}
+  const dn=B[4].filter(c=>h["cb-"+tp+"-"+c[0]]).length;
+  return `<details class="k-ptop"><summary><b>${E(tname(tp))}</b><small>${B[0]} cases${dn?` · ${dn} done`:""}</small></summary><div class="k-plist">${B[4].map((c,i)=>{const r=h["cb-"+tp+"-"+c[0]];
+   return `<button class="k-pc" data-kpick="${tp}|${i}"><span class="k-pn">${i+1}</span><span class="k-pt"><b>${E(c[1])}</b><small>${E(c[2])} · ${E(c[3])} · ${c[4]} decision${c[4]>1?"s":""}</small></span>${r?`<em class="h-tag">${r.s}/${r.n}</em>`:""}</button>`}).join("")}
+   <button class="linkbtn k-pall" data-go="hub:kt-${tp}">Topic page: progress and coverage map</button></div></details>`}).join("")}</div></div>`;
+ return out}
 function vSetup(mode){const [t,lede]=MODES[mode];const S=set(mode,DEF[mode]);let body="",n=0,label="";
  if(mode==="pic"){body=`<div class="h-field"><span class="h-fl">Figures</span><div class="h-chips">${[["all","Everything"],["clin","Clinical articles"],["anat","Anatomy atlas"]].concat(GK.map(g=>["g:"+g,GN[g]])).map(([k,l])=>chip(S.s===k,`data-hs="pic|s|${k}"`,l)).join("")}</div></div>`+opts(mode,"n","Questions",[[5,"5"],[10,"10"],[20,"20"]],S);label=`Start · ${S.n} pictures`;n=1}
  else{body=scopeRows(mode,S);const P=pool(mode,S);n=P.length;
   if(mode==="mcq"){body+=opts(mode,"n","Questions",[[5,"5"],[10,"10"],[20,"20"],[40,"40"]],S)+opts(mode,"f","Include",[["mix","All"],["new","Not seen yet"],["miss","Got wrong before"]],S)+opts(mode,"m","Mode",[["prac","Practice: answers as you go"],["timed","Timed: answers at the end"]],S);label=n?`Start · ${Math.min(S.n,n)} of ${n} questions`:"No questions match"}
   if(mode==="viva"){body+=opts(mode,"n","Questions",[[5,"5"],[10,"10"],[15,"15"]],S)+opts(mode,"t","Time per question",[[60,"1 min"],[90,"1½ min"],[120,"2 min"],[0,"No timer"]],S);label=n?`Start · ${Math.min(S.n,n)} of ${n} questions`:"No viva questions here yet"}
   if(mode==="essay"){body+=opts(mode,"t","Time",[[10,"10 min"],[15,"15 min"],[20,"20 min"],[0,"No timer"]],S);label=n?`Start · 1 of ${n} essays`:"No essays here yet"}
-  if(mode==="case"){body+=opts(mode,"n","Cases",[[1,"1"],[3,"3"],[5,"5"]],S);label=n?`Start · ${Math.min(S.n,n)} of ${n} cases`:"No cases here yet"}}
+  if(mode==="case"){body=caseSheet(S);label=n?`Random · ${Math.min(S.n,n)} of ${n} cases`:"No cases here yet"}}
  V().innerHTML=`<div class="hero"><span class="eyebrow"><button class="linkbtn h-up" data-go="study">Practise</button></span><h1>${t}</h1><p class="lede">${lede}</p></div>
  <section class="h-sheet">${body}</section><div class="qfoot2"><button class="btn primary wide" data-hstart="${mode}" ${n?"":"disabled"}>${E(label)}</button></div>`}
 function startMode(mode){const S=set(mode,DEF[mode]);
@@ -352,8 +366,10 @@ function markEssay(){const s=ES;stopLab();s.shown=true;s.tk={};s.it.p.forEach((p
 
 /* ======================= CASES ======================= */
 let CS=null;
-function startCase(P,S){if(!P.length)return toast("No cases here yet");CS={c:shuffle(P.slice()).slice(0,S.n||1),ci:0,qi:0,ans:{},title:scopeName(S.s)};go("hub:caserun")}
-function vCase(){const s=CS;if(!s)return go("hub:case");const c=s.c[s.ci];
+function startCase(P,S){if(!P.length)return toast("No cases here yet");const pick=shuffle(P.slice()).slice(0,S.n||1);
+ const go2=()=>{CS={c:pick.map(x=>x.bank?kFull(x):x).filter(Boolean),ci:0,qi:0,ans:{},title:scopeName(S.s),hide:!!HS().khide};go("hub:caserun")};
+ if(pick.some(x=>x.bank)){toast("Opening cases…");kLoad([...new Set(pick.filter(x=>x.bank).map(x=>x.tp))]).then(go2).catch(()=>toast("The cases could not load. Check your connection and try again."))}else go2()}
+function vCase(){const s=CS;if(!s)return go("hub:case");const c=s.c[s.ci];if(c&&c.bank)return vKase();
  if(!c){const all=s.c.flatMap(c=>c.q.map(q=>[q,s.ans[q.id]===q.c])),sc=all.filter(x=>x[1]).length;
   V().innerHTML=`${labResult("Cases · "+s.title,sc,all.length,`${s.c.length} case${s.c.length>1?"s":""}, ${all.length} questions.`)}${byTopic(all).length>1?`<section class="h-sec"><div class="h-sech"><h2>By topic</h2></div>${byTopic(all).map(([k,a])=>bar(kname(k),a[0],a[1],`data-go="cl:t-${k.slice(2)}"`)).join("")}</section>`:""}<div class="qfoot2"><button class="btn primary wide" data-go="hub:case">More cases</button></div>`;return}
  const tot=s.c.reduce((a,x)=>a+x.q.length,0),pos=s.c.slice(0,s.ci).reduce((a,x)=>a+x.q.length,0)+s.qi;
@@ -400,14 +416,14 @@ function vRes(){const h=HS().tq;const rows=Object.entries(h).map(([k,a])=>({k,s:
  ${tot[1]?"":`<div class="qfoot2"><button class="btn primary wide" data-go="hub:mcq">Open the question bank</button></div>`}`}
 
 /* ======================= ARTICLE PANEL ======================= */
-window.hubPrac=function(id){const B=QB[id]||{},nq=QUIZ.filter(q=>q.tp===id).length,nc=CARDS.filter(c=>c.tp===id).length,nv=(B.v||[]).length,ne=(B.e||[]).length,nk=(B.k||[]).length;
+window.hubPrac=function(id){const B=QB[id]||{},nq=QUIZ.filter(q=>q.tp===id).length,nc=CARDS.filter(c=>c.tp===id).length,nv=(B.v||[]).length,ne=(B.e||[]).length,nk=KB(id)?KB(id)[0]:(B.k||[]).length;
  const b=(a,i,t,s)=>`<button class="h-pb" ${a}><span class="h-ico">${ic(i,18)}</span><b>${E(t)}</b><small>${E(s)}</small></button>`;
- const L=[nq&&b(`data-htopic="${id}"`,"quiz","Test me on this",`${nq} question${nq>1?"s":""}`),nk&&b(`data-hgo="case|t:${id}"`,"kase","Clinical case",`${nk} case${nk>1?"s":""}`),nv&&b(`data-hgo="viva|t:${id}"`,"viva","Viva questions",`${nv} with marking points`),ne&&b(`data-hgo="essay|t:${id}"`,"essay","Short essay",`${ne} question${ne>1?"s":""}`),nc&&b(`data-hdeck="${id}"`,"study","Flashcards",`${nc} card${nc>1?"s":""}`)].filter(Boolean);
+ const L=[nq&&b(`data-htopic="${id}"`,"quiz","Test me on this",`${nq} question${nq>1?"s":""}`),nk&&(KB(id)?b(`data-go="hub:kt-${id}"`,"kase","Clinical cases",`${nk} cases · ${KB(id)[1]} decisions`):b(`data-hgo="case|t:${id}"`,"kase","Clinical case",`${nk} case${nk>1?"s":""}`)),nv&&b(`data-hgo="viva|t:${id}"`,"viva","Viva questions",`${nv} with marking points`),ne&&b(`data-hgo="essay|t:${id}"`,"essay","Short essay",`${ne} question${ne>1?"s":""}`),nc&&b(`data-hdeck="${id}"`,"study","Flashcards",`${nc} card${nc>1?"s":""}`)].filter(Boolean);
  return L.length?`<div class="h-prac">${L.join("")}</div>`:""};
 
 /* ======================= ROUTES & EVENTS ======================= */
 Object.assign(EXTRA,{hub:function(arg){const a=arg||"";
- if(MODES[a])return vSetup(a);if(a==="run")return vRun();if(a==="vivarun")return vViva();if(a==="essayrun")return vEssay();if(a==="caserun")return vCase();if(a==="picrun")return vPic();if(a==="res")return vRes();return vHub()}});
+ if(MODES[a])return vSetup(a);if(a==="run")return vRun();if(a==="vivarun")return vViva();if(a==="essayrun")return vEssay();if(a==="caserun")return vCase();if(a.startsWith("kt-"))return vKTopic(a.slice(3));if(a.startsWith("kc-"))return vKCov(a.slice(3));if(a==="picrun")return vPic();if(a==="res")return vRes();return vHub()}});
 TABOF.hub="study";
 document.addEventListener("click",e=>{const T=x=>e.target.closest(x);let b;
  if(b=T("[data-hplan]")){e.preventDefault();doPlan(b.dataset.hplan);return}
@@ -445,6 +461,78 @@ function HUBREC(q,ok){const h=HS(),k=qkey(q),a=h.tq[k]=h.tq[k]||[0,0,0];a[1]++;i
 const _fm=finishMock;finishMock=function(){const s=LAB.s,was=s&&s.saved;_fm.apply(this,arguments);if(s&&!was&&s.saved){s.q.forEach((q,i)=>HUBREC(q,s.ans[i]===q.c));save()}};
 /* the article "Quiz this topic" button runs in the new engine */
 document.addEventListener("click",e=>{const b=e.target.closest("[data-cltq]");if(b){e.preventDefault();e.stopImmediatePropagation();const id=b.dataset.cltq;startRun(QUIZ.filter(q=>q.tp===id),tname(id))}},true);
+
+/* ======================= WRITTEN CASE BANK (content/cases, tools/build_cases.py) =======================
+   Each topic's cases follow one patient through several decisions, with real scans from the imaging library.
+   window.CASEIDX (always loaded) lists them; the full text of a topic loads on first use from hub/cases/<id>.js. */
+const KB=tp=>(window.CASEIDX||{})[tp];
+const KLOAD={};
+function kLoad(tps){return Promise.all(tps.map(tp=>KLOAD[tp]=KLOAD[tp]||new Promise((ok,no)=>{if((window.CASEBANK||{})[tp])return ok();const sc=document.createElement("script");sc.src="hub/cases/"+tp+".js";sc.onload=ok;sc.onerror=()=>{delete KLOAD[tp];no()};document.head.appendChild(sc)})))}
+/* the pool: a reference per written case, and the older short cases only for topics the bank does not cover yet */
+function kItems(){const I=window.CASEIDX||{},out=[];
+ Object.keys(I).forEach(tp=>I[tp][4].forEach((c,i)=>out.push({bank:1,tp,i,id:"cb-"+tp+"-"+c[0],t:c[1],r:"cl-"+tgroup(tp)})));
+ return out.concat(items("k").filter(x=>!I[x.tp]))}
+/* a written case in the runner's shape: q[] are its decisions (ids end in -k<n>-<m>, so they stay out of the mistakes list) */
+function kFull(x){const B=(window.CASEBANK||{})[x.tp];if(!B)return null;const c=B.cases[x.i],r="cl-"+tgroup(x.tp);
+ return {bank:1,id:"cb-"+x.tp+"-"+c.id,tp:x.tp,t:c.title,kind:c.kind,level:c.level,s:c.stem,take:c.take,
+  q:c.steps.map((st,j)=>({id:"cb-"+x.tp+"-"+c.id+"-k"+x.i+"-"+j,tp:x.tp,r,q:st.q,o:st.o,c:st.a,x:st.ex,no:st.no,info:st.info,img:st.img,sec:st.sec}))}}
+const kp=t=>String(t||"").split("\n\n").map(p=>`<p>${kmd(p)}</p>`).join("");
+const kmd=t=>md(t).replace(/\*(.+?)\*/g,"<i>$1</i>");
+const kimg=k=>String(k).startsWith("fig:")?"clinic/fig/"+k.slice(4)+".webp":typeof imSrc==="function"?imSrc(k):"im/"+k+".webp";
+function kInfo(st,now){return `<div class="k-info${now?" now":""}"><span class="k-ie">${now?"What happens next":"Earlier"}</span>${kp(st.info)}${st.img?`<button type="button" class="k-fig" data-kzoom="${E(st.img.k)}" aria-label="Enlarge the ${E(st.img.mod)} image"><img src="${kimg(st.img.k)}" alt="${E(st.img.mod)} image for this case" decoding="async"><span class="k-mod">${E(st.img.mod)}</span><span class="k-zm">Tap to enlarge</span></button>`:""}</div>`}
+function vKase(){const s=CS,c=s.c[s.ci];
+ const tot=s.c.reduce((a,x)=>a+x.q.length,0),pos=s.c.slice(0,s.ci).reduce((a,x)=>a+x.q.length,0)+s.qi;
+ const q=c.q[s.qi],a=s.ans[q.id],done=a!=null,last=s.qi+1===c.q.length;
+ if(!q.order)c.q.forEach(x=>x.order=shuffle(x.o.map((_,i)=>i)));
+ const showOpts=done||!s.hide||s.shown===q.id;
+ const prior=c.q.slice(0,s.qi).map((x,j)=>`${x.info?kInfo(x,false):""}<div class="h-caseq done"><span class="h-qn">${j+1}</span><div><p>${E(x.q)}</p><p class="${s.ans[x.id]===x.c?"ok":"bad"}">${E(x.o[x.c])}</p></div></div>`).join("");
+ const why=k=>done&&(k===q.c||k===a)?`<span class="k-why">${k===q.c?"The best answer.":kmd(q.no[k])}</span>`:"";
+ const others=done?q.order.filter(k=>k!==q.c&&k!==a):[];
+ V().innerHTML=`${qhead(pos,tot)}<div class="qstage">
+ <article class="h-case k-stem"><span class="eyebrow">Case ${s.ci+1}${s.c.length>1?` of ${s.c.length}`:""} · ${E(tname(c.tp))}</span><h2 class="k-t">${E(c.t)}</h2><div class="k-tags"><span>${E(c.kind)}</span><span class="${c.level==="Hard"?"hard":""}">${E(c.level)}</span><span>${c.q.length} decisions</span></div>
+ ${s.qi&&!s.open?`<button type="button" class="k-more" data-kstem>Show the presentation</button>`:kp(c.s)}</article>
+ ${prior}${q.info?kInfo(q,true):""}
+ <div class="h-caseq"><span class="h-qn">${s.qi+1}</span><p class="qtext">${E(q.q)}</p></div>
+ ${done?"":`<button type="button" class="k-sw" data-khide aria-pressed="${!!s.hide}"><i></i>Think first: hide the options</button>`}
+ ${showOpts?`<div class="qopts">${q.order.map((k,j)=>`<button class="qopt k-opt ${done?(k===q.c?"ok":k===a?"bad":"mute"):""}" data-hcase="${k}" ${done?"disabled":""}><span class="ql">${"ABCDEF"[j]}</span><span class="qo">${kmd(q.o[k])}${why(k)}</span></button>`).join("")}</div>`
+  :`<div class="k-hidden"><p>Decide what you would do, then show the options.</p><button type="button" class="btn primary" data-kshow>Show the options</button></div>`}
+ ${done?`<div class="qexp"><span class="verdict ${a===q.c?"good":"poor"}">${a===q.c?"Correct":"Not quite"}</span>${kp(q.x)}
+  ${others.length?`<details class="k-oth"><summary>Why the other options are wrong</summary>${others.map(k=>`<p><b>${kmd(q.o[k])}.</b> ${kmd(q.no[k])}</p>`).join("")}</details>`:""}
+  ${q.img?`<div class="k-rep"><span class="k-ie">${String(q.img.k).startsWith("fig:")?"About the picture":"Radiology report"}</span><p>${E(q.img.cap)}</p><small>${E(q.img.src)}</small></div>`:""}
+  <button type="button" class="k-art" data-go="cl:t-${E(c.tp)}">Read in the article · ${E(q.sec)}</button>
+  ${last&&c.take?`<div class="k-take"><span class="k-ie">Take-home</span>${kp(c.take)}</div>`:""}</div>`:""}</div>
+ ${done?`<div class="qfoot2"><button class="btn primary wide" data-hcnext>${!last?"Next decision":s.ci+1<s.c.length?"Next case":s.back?"Back to the cases":"See results"}</button></div>`:""}`}
+/* a topic's cases: list, scores and the coverage map */
+function vKTopic(tp){const I=KB(tp);if(!I)return go("hub:case");const h=HS().k;
+ const done=I[4].filter(c=>h["cb-"+tp+"-"+c[0]]).length;
+ V().innerHTML=`<div class="hero"><span class="eyebrow"><button class="linkbtn h-up" data-go="hub:case">Clinical cases</button></span><h1>${E(tname(tp))}</h1><p class="lede">${I[0]} patients and ${I[1]} decisions, from the first visit to the complications${I[2]?`, with ${I[2]} real scans`:""}. Written from the article, and every teaching point in it is tested.</p></div>
+ <section class="h-sec h-rings k-top">${ring(1,"Covers the article",`${I[3]} of ${I[3]} teaching points`,`data-go="hub:kc-${tp}"`)}${ring(I[0]?done/I[0]:0,"Your progress",`${done} of ${I[0]} cases done`,`data-kall="${tp}"`)}</section>
+ <section class="h-sec"><div class="h-sech"><h2>Cases</h2></div>${I[4].map((c,i)=>{const r=h["cb-"+tp+"-"+c[0]];return hrow(`data-kone="${tp}|${i}"`,"kase",`${i+1}. ${c[1]}`,`${E(c[2])} · ${E(c[3])} · ${c[4]} decisions`,r?`${r.s}/${r.n}`:"")}).join("")}</section>
+ <div class="qfoot2"><button class="btn primary wide" data-kall="${tp}">${done?"Do them all again, in order":"Start with case 1"}</button><button class="btn wide" data-go="cl:t-${E(tp)}">Open the article</button></div>`}
+function vKCov(tp){const I=KB(tp);if(!I)return go("hub:case");
+ const B=(window.CASEBANK||{})[tp];if(!B){V().innerHTML=`<p class="lede">Opening…</p>`;kLoad([tp]).then(()=>vKCov(tp)).catch(()=>toast("The cases could not load."));return}
+ const ids=Object.keys(B.facts);
+ V().innerHTML=`<div class="hero"><span class="eyebrow"><button class="linkbtn h-up" data-go="hub:kt-${E(tp)}">${E(tname(tp))} · cases</button></span><h1>Coverage map</h1><p class="lede">The article split into ${ids.length} teaching points. Each shows the case and decision that test it: 5.3 means case 5, decision 3.</p></div>
+ <section class="h-sec k-cov">${ids.map(f=>`<div class="k-fact"><span>${kmd(B.facts[f])}</span><em>${(B.cov[f]||[]).join(" · ")}</em></div>`).join("")}</section>`}
+function kStart(tp,list,back){kLoad([tp]).then(()=>{CS={c:list.map(i=>kFull({tp,i})).filter(Boolean),ci:0,qi:0,ans:{},title:tname(tp),back:back||"hub:kt-"+tp,hide:!!HS().khide};go("hub:caserun")}).catch(()=>toast("The cases could not load. Check your connection and try again."))}
+/* runs before the hub's own click handler (window capture comes first), so a finished case can return to its topic list */
+addEventListener("click",e=>{const T=x=>e.target.closest(x);let b;
+ if(b=T("[data-kone]")){e.preventDefault();const [tp,i]=b.dataset.kone.split("|");kStart(tp,[+i]);return}
+ if(b=T("[data-kpick]")){e.preventDefault();const [tp,i]=b.dataset.kpick.split("|");kStart(tp,[+i],"hub:case");return}
+ if(b=T("[data-kall]")){e.preventDefault();const tp=b.dataset.kall;kStart(tp,KB(tp)[4].map((_,i)=>i));return}
+ if(!CS)return;
+ if(T("[data-kstem]")){CS.open=1;vKase();return}
+ if(T("[data-khide]")){CS.hide=!CS.hide;HS().khide=CS.hide;save();vKase();return}
+ if(T("[data-kshow]")){const c=CS.c[CS.ci];CS.shown=c.q[CS.qi].id;vKase();return}
+ if(b=T("[data-kzoom]")){e.preventDefault();kZoom(b.dataset.kzoom);return}
+ if(T("[data-hcnext]")){const c=CS.c[CS.ci];if(c&&c.bank&&CS.qi+1>=c.q.length&&CS.ci+1>=CS.c.length&&CS.back){e.stopImmediatePropagation();HS().k[c.id]={s:c.q.filter(q=>CS.ans[q.id]===q.c).length,n:c.q.length,t:Date.now()};studied();save();const back=CS.back;CS=null;go(back);return}
+  if(c&&c.bank){CS.open=0;setTimeout(()=>{const n=document.querySelector(".k-info.now")||document.querySelector(".h-caseq:not(.done)");if(n)n.scrollIntoView({block:"start",behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})},40)}}
+},true);
+/* full-screen view of a case's scan: pinch to zoom, Close or Back to leave */
+function kZoom(k){let z=document.getElementById("kzoom");if(!z){z=document.createElement("div");z.id="kzoom";z.className="k-zoom";z.innerHTML=`<button type="button" class="k-zx">Close</button><img alt="">`;document.body.appendChild(z);
+  z.addEventListener("click",e=>{if(e.target.closest(".k-zx")||e.target===z){z.classList.remove("on");document.body.classList.remove("k-noscroll")}})}
+ z.querySelector("img").src=kimg(k);z.querySelector("img").alt="Case image, enlarged";z.classList.add("on");document.body.classList.add("k-noscroll");z.querySelector(".k-zx").focus()}
+addEventListener("hashchange",()=>{const z=document.getElementById("kzoom");if(z&&z.classList.contains("on")){z.classList.remove("on");document.body.classList.remove("k-noscroll")}});
 if(typeof cur!=="undefined"&&cur==="home")vToday();
 
 })();

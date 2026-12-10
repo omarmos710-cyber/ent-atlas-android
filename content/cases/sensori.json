@@ -1,0 +1,426 @@
+{
+ "topic": "sensori",
+ "facts": {
+  "s1": "Four causes of acquired sensorineural loss: ototoxicity, noise, presbycusis, immune-mediated inner ear disease; much is preventable and some reversible",
+  "df1": "Exclude vestibular schwannoma, Ménière's disease, syphilis, multiple sclerosis, familial progressive loss",
+  "o1": "Drugs: streptomycin and gentamicin vestibular, neomycin, kanamycin, amikacin cochlear (often permanent); loop diuretics stria (usually reversible); salicylates (reversible); quinine and chloroquine (usually reversible); cisplatin and carboplatin outer hair cells (often permanent); also deferoxamine and aminoglycoside or polymyxin drops through a perforation; tobramycin both",
+  "o2": "Aminoglycosides damage from the basal turn (high frequencies first), during or after treatment; risk with renal impairment, age over 65, high levels, long courses, previous exposure, loop diuretics, and mitochondrial 12S rRNA mutation (m.1555A>G, about 1 in 500, deafness after a single dose)",
+  "o3": "Cisplatin: bilateral permanent high-frequency loss, worse under five, in the elderly, with noise or radiotherapy",
+  "o4": "Prevention: avoid where alternatives exist, levels and renal function, baseline and serial audiograms with high frequencies; new tinnitus, loss or imbalance means alert the team, check levels and test hearing; established loss treated with aids, implants or vestibular rehabilitation",
+  "o5": "Sodium thiosulfate 6 hours after each cisplatin dose in children with localised tumours roughly halves loss (SIOPEL 6: 63% to 33% without lower survival); dose 12.8 g/m2 over 10 kg over 15 minutes; only if cisplatin runs 6 hours or less",
+  "o6": "Rapid MT-RNR1 point-of-care test in neonatal units (about 26 minutes, NICE 2023) so carriers get another antibiotic; gentamicin's vestibular toxicity used therapeutically in Ménière's disease",
+  "n1": "Noise: recreational noise rising in the young; outer hair cells of the basal turn around 4 kHz; 3, 4 and 6 kHz first; temporary shift recovers (most within a day, allow up to two weeks), repeated exposure gives permanent shift",
+  "n2": "High-pitched tinnitus and difficulty in noise; symmetrical 4 kHz notch deepening into speech frequencies; audiogram after at least 16 hours away from noise; MRI for asymmetry over about 15 dB or unilateral tinnitus",
+  "n3": "CLB medicolegal guidelines: loss beyond age, noise immission at least 100 dB, notch at 3 to 6 kHz at least 10 dB deeper than at 1 or 2 and 6 or 8 kHz",
+  "n4": "Acute acoustic trauma: a single impulse around 140 dB gives immediate loss without temporary shift, may rupture the drum and ossicles; treated like sudden loss with early steroids",
+  "n5": "Hidden hearing loss: cochlear synaptopathy (Kujawa and Liberman) with normal thresholds, debated in humans",
+  "n6": "Limits: Dhingra 90 dB(A) for 8 hours, 5 dB rule, conservation from 85; UK 80 dB(A) lower action value, 85 upper (compulsory protection and surveillance), 87 absolute limit, 3 dB exchange rate",
+  "n7": "Management: remove from exposure, reduce at source, earplugs 15 to 30 dB, earmuffs 30 to 40 dB, better at high frequencies; pre-employment and annual audiograms; hearing aids",
+  "p1": "Presbycusis: gradual bilateral symmetrical high-frequency loss, hears but cannot understand especially in noise, intolerant of loud sound from recruitment",
+  "p2": "Schuknecht: sensory (hair cells, steep high-tone, good discrimination), neural (neurones, poor discrimination out of proportion), strial (flat, good), cochlear conductive (gently sloping, moderate)",
+  "p3": "Hearing aids, assistive devices, speech reading, tactics, implants for severe loss; untreated loss linked with isolation and cognitive decline",
+  "i1": "Immune-mediated: middle age (40 to 50), about 15% with another autoimmune disease; rapidly progressive bilateral often asymmetric loss over weeks to months, vestibular symptoms in about half",
+  "i2": "Diagnosis: bilateral loss of 30 dB or more progressing within three months; ESR, CRP, ANA, RF, ANCA, complement, syphilis, thyroid, glucose; anti-Hsp70 not specific; MRI; slit lamp for Cogan; steroid response the best practical test",
+  "i3": "Secondary: Cogan syndrome (interstitial keratitis with audiovestibular loss), granulomatosis with polyangiitis, lupus, antiphospholipid syndrome",
+  "i4": "Prednisolone 1 mg/kg up to 60 mg for four weeks; responders (15 dB at one frequency or 10 dB at consecutive, or better discrimination) continue to plateau and taper over months; non-responders taper over about 2 weeks; glucose, blood pressure, bone and gastric protection; methotrexate no better than placebo (Harris 2003); intratympanic steroid; implant if lost",
+  "pit": "Pitfalls: not asking about drugs and noise, missing mitochondrial susceptibility in the family history, calling rapidly progressive bilateral loss presbycusis"
+ },
+ "cases": [
+  {
+   "id": "se1",
+   "title": "Gentamicin in the neonatal unit",
+   "kind": "On call",
+   "level": "Hard",
+   "stem": "A preterm baby needs antibiotics for suspected sepsis. The mother says her brother and her mother both went deaf after being given an injection antibiotic in hospital.",
+   "steps": [
+    {
+     "q": "Why does this family history matter?",
+     "o": [
+      "Connexin 26 congenital deafness",
+      "A mitochondrial aminoglycoside susceptibility",
+      "It suggests an antibiotic allergy",
+      "The baby needs higher gentamicin doses",
+      "It suggests congenital CMV"
+     ],
+     "a": 1,
+     "ex": "Aminoglycosides damage hair cells from the basal turn upwards, so high frequencies go first, and loss may appear during or after treatment. Risk is higher with renal impairment, age over 65, high blood levels, long courses, previous exposure, loop diuretics, and genetic susceptibility. Mitochondrial 12S rRNA mutations make even a single dose dangerous, so ask about family members who went deaf after these drugs. The m.1555A>G variant is carried by about 1 in 500 people. A point-of-care test in neonatal intensive care identified carriers within about 26 minutes without delaying antibiotics, and NICE recommended it in 2023, so that carriers receive another antibiotic. Missing a mitochondrial susceptibility in the family history is a named pitfall.",
+     "no": [
+      "Deafness that followed an antibiotic points to a drug susceptibility, not a congenital gene.",
+      null,
+      "This is not allergy.",
+      "Higher doses would be dangerous.",
+      "The history points to a drug."
+     ],
+     "f": [
+      "o2",
+      "o6",
+      "pit"
+     ],
+     "sec": "Ototoxicity"
+    },
+    {
+     "info": "An adult on a long gentamicin course for endocarditis develops oscillopsia and unsteadiness but hears well.",
+     "q": "Which statement about ototoxic drugs is correct?",
+     "o": [
+      "Gentamicin is mainly cochleotoxic",
+      "Gentamicin is mainly vestibulotoxic",
+      "All ototoxicity is reversible",
+      "Salicylate loss is permanent",
+      "Loop diuretics damage the vestibular nerve"
+     ],
+     "a": 1,
+     "ex": "Streptomycin and gentamicin mainly damage the vestibular system, often permanently. Neomycin, kanamycin and amikacin damage the cochlea, often permanently. Loop diuretics affect the stria vascularis, usually reversibly. Salicylates affect the cochlea, reversibly. Quinine and chloroquine affect the cochlear vessels, usually reversibly, though high doses may not be. Cisplatin and carboplatin damage outer hair cells, often permanently. Others include deferoxamine, aminoglycoside and polymyxin drops through a perforation, and some topical antiseptics. Dhingra calls tobramycin mainly vestibulotoxic and Lee mainly cochleotoxic, so treat it as able to damage both. New tinnitus, hearing loss or imbalance on an aminoglycoside means alerting the team, checking levels and renal function, and testing hearing. Bilateral vestibular loss is treated with vestibular rehabilitation. Gentamicin's vestibular toxicity is used therapeutically in Ménière's disease.",
+     "no": [
+      "Gentamicin is mainly vestibulotoxic.",
+      null,
+      "Aminoglycoside damage is often permanent.",
+      "Salicylate loss recovers.",
+      "They affect the stria."
+     ],
+     "f": [
+      "o1",
+      "o4",
+      "o6"
+     ],
+     "sec": "Ototoxicity"
+    }
+   ],
+   "take": "Ask about relatives deafened by antibiotics before giving gentamicin. Gentamicin mainly attacks balance, and its damage is often permanent."
+  },
+  {
+   "id": "se2",
+   "title": "Cisplatin for a three-year-old",
+   "kind": "Paediatric",
+   "level": "Hard",
+   "stem": "A 3-year-old with standard-risk hepatoblastoma is starting cisplatin. Each cisplatin infusion lasts 6 hours or less. Her parents ask about hearing.",
+   "steps": [
+    {
+     "q": "What protects her hearing?",
+     "o": [
+      "Nothing can be done",
+      "Sodium thiosulfate 6 hours after cisplatin",
+      "Gentamicin to stabilise the ear",
+      "Steroids before each dose",
+      "Stop the cisplatin"
+     ],
+     "a": 1,
+     "ex": "Cisplatin causes bilateral, permanent high-frequency loss, worse in young children under five, the elderly, and with noise or radiotherapy. Get baseline and serial audiometry, including high frequencies, and tell the oncology team of any change. Sodium thiosulfate, given six hours after each cisplatin dose, roughly halves hearing loss in children with localised tumours and is now licensed. In SIOPEL 6 it cut hearing loss from 63% to 33% without reducing survival (Brock et al., 2018), and ACCL0431 found a similar reduction. The dose is given IV over 15 minutes: 12.8 g/m² over 10 kg, 9.6 g/m² at 5 to 10 kg, and 6.4 g/m² under 5 kg, only when cisplatin runs for 6 hours or less, with an antiemetic 30 minutes before. Avoid ototoxic drugs where alternatives exist. No drug reverses established loss, which is treated with hearing aids or a cochlear implant.",
+     "no": [
+      "Protection exists.",
+      null,
+      "Gentamicin is itself ototoxic.",
+      "Steroids are not the protective agent.",
+      "The cancer must be treated."
+     ],
+     "f": [
+      "o3",
+      "o5",
+      "o4"
+     ],
+     "sec": "Ototoxicity"
+    }
+   ],
+   "take": "Cisplatin deafens young children permanently. Monitor with high-frequency audiometry and give sodium thiosulfate 6 hours after each dose."
+  },
+  {
+   "id": "se3",
+   "title": "A factory worker's notch",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 48-year-old who has worked in a metal press shop for 25 years has high-pitched tinnitus and trouble following conversation in the pub. He wants to claim compensation.",
+   "steps": [
+    {
+     "info": "An audiogram from a similar patient is shown.",
+     "img": {
+      "k": "fig:d5-7",
+      "mod": "Audiogram",
+      "cap": "Early noise-induced hearing loss, with a dip at 4000 Hz.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 5.7"
+     },
+     "q": "What does the audiogram show?",
+     "o": [
+      "A low-frequency rising loss",
+      "A 4 kHz dip, recovering at 8 kHz",
+      "A flat loss",
+      "A Carhart notch at 2 kHz",
+      "A conductive loss"
+     ],
+     "a": 1,
+     "ex": "Recreational noise, from personal music players, concerts and shooting, is an increasingly important cause in young people. Noise first stiffens and then kills the outer hair cells of the basal turn, around the region that responds to 4 kHz, and 3, 4 and 6 kHz are affected first. A temporary threshold shift dulls hearing after loud exposure and recovers. Dhingra allows up to two weeks and Lee 24 hours, so most recover within a day, but allow up to two weeks before calling a loss permanent. Repeated exposure turns the temporary shift into a permanent one. It causes high-pitched tinnitus and difficulty hearing in noise. The audiogram shows a symmetrical notch at 4 kHz, which deepens and widens into the speech frequencies with continued exposure.",
+     "no": [
+      "Noise affects high frequencies.",
+      null,
+      "There is a notch.",
+      "A Carhart notch is at 2 kHz in the bone conduction, in otosclerosis.",
+      "A conductive loss does not give an isolated 4 kHz dip with recovery at 8 kHz."
+     ],
+     "f": [
+      "n1",
+      "n2"
+     ],
+     "sec": "Noise-induced hearing loss"
+    },
+    {
+     "q": "How is the test done, and what supports a medicolegal diagnosis?",
+     "o": [
+      "Test straight off the shop floor",
+      "After 16 hours of quiet; CLB criteria",
+      "Any loss qualifies",
+      "Speech audiometry only",
+      "Tympanometry only"
+     ],
+     "a": 1,
+     "ex": "The pure-tone audiogram is done after at least 16 hours away from noise, and shows a bilateral notch at 3 to 6 kHz, typically 4 kHz, with recovery at 8 kHz. The Coles, Lutman and Buffin (CLB) guidelines require high-frequency loss beyond that expected for age, a cumulative noise immission level of at least 100 dB (roughly 85 dB(A) daily for many years), and a notch or bulge at 3 to 6 kHz at least 10 dB deeper than the thresholds at 1 or 2 kHz and at 6 or 8 kHz. Asymmetry over about 15 dB, or unilateral tinnitus, needs MRI to exclude vestibular schwannoma. Not asking about drugs and noise is a named pitfall. Other causes to exclude include Ménière's disease, syphilis, multiple sclerosis and familial progressive loss.",
+     "no": [
+      "A temporary shift would distort the result.",
+      null,
+      "Specific criteria apply.",
+      "Pure-tone thresholds are needed.",
+      "Tympanometry does not show this."
+     ],
+     "f": [
+      "n2",
+      "n3",
+      "df1",
+      "pit"
+     ],
+     "sec": "Noise-induced hearing loss"
+    },
+    {
+     "q": "What are the UK workplace limits?",
+     "o": [
+      "No limits exist",
+      "Action values 80 and 85 dB(A); limit 87",
+      "100 dB(A) for 8 hours",
+      "Only impulse noise is regulated",
+      "Protection only from 115 dB(A)"
+     ],
+     "a": 1,
+     "ex": "The UK Control of Noise at Work Regulations 2005 set a lower action value of 80 dB(A), when protection must be offered and information given, and an upper action value of 85 dB(A), when protection is compulsory and hearing surveillance required. The absolute limit is 87 dB(A) at the ear, allowing for protection. European and UK practice uses a 3 dB exchange rate. Dhingra gives an occupational limit of 90 dB(A) for 8 hours, no continuous exposure over 115 dB(A), no impulse over 140 dB(A), and the 5 dB rule (each 5 dB rise halves the safe duration), with hearing conservation from 85 dB(A). Limits differ by country.",
+     "no": [
+      "Regulations exist.",
+      null,
+      "This is too high.",
+      "Continuous noise matters.",
+      "This is too high."
+     ],
+     "f": [
+      "n6"
+     ],
+     "sec": "Noise-induced hearing loss"
+    },
+    {
+     "q": "What is the management?",
+     "o": [
+      "A course of oral steroids",
+      "Remove exposure, protection, aids",
+      "Nothing helps established loss",
+      "Stapes or cochlear surgery",
+      "Antioxidant supplements alone"
+     ],
+     "a": 1,
+     "ex": "Remove from exposure, reduce noise at source, and use hearing protection. Earplugs give about 15 to 30 dB, earmuffs 30 to 40 dB, and both together more, and protectors work better at high than low frequencies. Arrange pre-employment and annual audiograms, and hearing aids for established loss. Kujawa and Liberman showed in mice that noise causing only a temporary shift destroys the synapses between inner hair cells and the cochlear nerve (*cochlear synaptopathy*), which may explain difficulty hearing in noise with a normal audiogram (*hidden hearing loss*). In humans the effect is variable and debated.",
+     "no": [
+      "Steroids are for acute trauma.",
+      null,
+      "Prevention and aids help.",
+      "Surgery has no role.",
+      "This is not the management."
+     ],
+     "f": [
+      "n7",
+      "n5"
+     ],
+     "sec": "Noise-induced hearing loss"
+    },
+    {
+     "info": "His adult son was next to a firework that exploded. He has immediate hearing loss and ringing in one ear, and the drum is torn.",
+     "q": "How does this differ, and how is it treated?",
+     "o": [
+      "A temporary shift; reassure",
+      "Acute acoustic trauma; early steroids",
+      "Presbycusis",
+      "It always recovers fully",
+      "Antibiotics only"
+     ],
+     "a": 1,
+     "ex": "A single blast or impulse (around 140 dB or more) causes immediate loss without a preceding temporary shift, often with tinnitus. It can rupture the drum, disrupt the ossicles and damage the cochlea at once. Treat the inner ear loss like sudden sensorineural loss, with early steroids.",
+     "no": [
+      "It is immediate structural damage.",
+      null,
+      "Presbycusis is age-related and gradual.",
+      "It may not recover.",
+      "Steroids treat the inner ear."
+     ],
+     "f": [
+      "n4"
+     ],
+     "sec": "Noise-induced hearing loss"
+    }
+   ],
+   "take": "A 4 kHz notch means noise. Test after 16 hours of quiet, protect the ears, and treat a blast injury like sudden hearing loss."
+  },
+  {
+   "id": "se4",
+   "title": "Her grandfather hears but does not understand",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 76-year-old says people mumble. He hears that they are talking but cannot follow them, especially in restaurants, and loud voices hurt. His loss is gradual and symmetrical. He has never worked in noise.",
+   "steps": [
+    {
+     "q": "What is the diagnosis, and why does loud speech hurt?",
+     "o": [
+      "Bilateral otosclerosis",
+      "Presbycusis with recruitment",
+      "Bilateral impacted wax",
+      "Bilateral Ménière's disease",
+      "Noise-induced hearing loss"
+     ],
+     "a": 1,
+     "ex": "Presbycusis gives a gradual, bilateral, symmetrical high-frequency loss. The patient hears speech but cannot understand it, especially in noise, and is intolerant of loud sound because of recruitment.",
+     "no": [
+      "This is sensorineural.",
+      null,
+      "Wax would not give recruitment.",
+      "There are no attacks.",
+      "He has never worked in noise."
+     ],
+     "f": [
+      "p1",
+      "s1"
+     ],
+     "sec": "Presbycusis"
+    },
+    {
+     "info": "His discrimination score is far worse than his pure-tone thresholds would predict.",
+     "q": "Which Schuknecht type fits?",
+     "o": [
+      "Sensory",
+      "Neural",
+      "Strial",
+      "Cochlear conductive",
+      "Mixed"
+     ],
+     "a": 1,
+     "ex": "Sensory presbycusis (hair cells of the basal turn) gives a steep high-tone loss with good discrimination. Neural (cochlear neurones) gives a variable audiogram with discrimination poor out of proportion. Strial (metabolic, stria vascularis) gives a flat loss with good discrimination. Cochlear conductive (stiff basilar membrane) gives a gently sloping loss with moderate discrimination.",
+     "no": [
+      "Sensory keeps discrimination good.",
+      null,
+      "Strial keeps discrimination good.",
+      "Discrimination is moderate in this type.",
+      "Mixed presbycusis combines types and does not specifically explain disproportionately poor discrimination."
+     ],
+     "f": [
+      "p2"
+     ],
+     "sec": "Presbycusis"
+    },
+    {
+     "q": "How is it treated?",
+     "o": [
+      "It is just ageing; nothing",
+      "Aids and tactics; implants if severe",
+      "Oral steroids",
+      "Stapes surgery",
+      "Vasodilators and vitamin supplements"
+     ],
+     "a": 1,
+     "ex": "Treat with hearing aids, assistive listening devices, speech reading and communication tactics, and cochlear implants for severe loss. Untreated hearing loss is linked with isolation and cognitive decline.",
+     "no": [
+      "Untreated loss is linked with isolation and cognitive decline.",
+      null,
+      "Steroids do not treat presbycusis.",
+      "Surgery has no role.",
+      "No drug treats presbycusis; aids and communication tactics do."
+     ],
+     "f": [
+      "p3"
+     ],
+     "sec": "Presbycusis"
+    }
+   ],
+   "take": "Presbycusis means hearing speech without understanding it. Neural presbycusis has the worst discrimination. Treat it, because untreated loss isolates."
+  },
+  {
+   "id": "se5",
+   "title": "Losing hearing over weeks",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 44-year-old woman has lost hearing in both ears over two months, worse on the left, with unsteadiness. She has no noise exposure. Serial audiograms show a 30 dB drop in both ears within that time. Her eyes have been red and painful.",
+   "steps": [
+    {
+     "q": "What is the most likely diagnosis?",
+     "o": [
+      "Presbycusis; fit aids",
+      "Immune-mediated inner ear disease",
+      "Noise-induced hearing loss",
+      "Bilateral impacted wax",
+      "Bilateral Ménière's disease"
+     ],
+     "a": 1,
+     "ex": "Immune-mediated inner ear disease usually occurs in middle age (40 to 50), and about 15% have another autoimmune disorder. It causes rapidly progressive, bilateral, often asymmetric sensorineural loss over weeks to months, with vestibular symptoms in about half. Calling rapidly progressive bilateral loss presbycusis is a named pitfall.",
+     "no": [
+      "Progression over weeks is not presbycusis.",
+      null,
+      "There is no noise exposure.",
+      "Wax does not cause steadily progressive loss with red eyes.",
+      "There are no episodic attacks of vertigo with fluctuating loss; the loss has fallen steadily, with red, painful eyes."
+     ],
+     "f": [
+      "i1",
+      "pit"
+     ],
+     "sec": "Immune-mediated inner ear disease"
+    },
+    {
+     "q": "What should the work-up include, given her eyes?",
+     "o": [
+      "Audiogram and steroid trial only",
+      "MRI, autoimmune bloods, slit lamp",
+      "CT of the temporal bones only",
+      "Biopsy of the inner ear",
+      "Anti-Hsp70 alone to confirm"
+     ],
+     "a": 1,
+     "ex": "Diagnosis needs bilateral loss of 30 dB or more with progression on serial audiograms within three months. Every patient needs MRI of the internal auditory canals. Blood tests include ESR, CRP, ANA, rheumatoid factor, ANCA, complement, syphilis serology, thyroid function and glucose. Anti-Hsp70 antibodies correlate with activity but are not specific. Eye symptoms need slit-lamp examination for interstitial keratitis (Cogan syndrome). A response to steroids is the best practical test. Secondary disease occurs with Cogan syndrome (interstitial keratitis with audiovestibular loss), granulomatosis with polyangiitis, lupus and antiphospholipid syndrome, and the systemic disease is treated with rheumatology.",
+     "no": [
+      "Red, painful eyes need slit-lamp examination for Cogan syndrome, and MRI and bloods exclude mimics.",
+      null,
+      "MRI and blood tests are needed.",
+      "There is nothing to biopsy.",
+      "Anti-Hsp70 is not specific."
+     ],
+     "f": [
+      "i2",
+      "i3"
+     ],
+     "sec": "Immune-mediated inner ear disease"
+    },
+    {
+     "q": "How is she treated?",
+     "o": [
+      "Methotrexate as first line",
+      "Prednisolone 1 mg/kg for four weeks",
+      "No treatment; observe",
+      "Bilateral grommet insertion",
+      "Oral valaciclovir"
+     ],
+     "a": 1,
+     "ex": "Give prednisolone 1 mg/kg/day, up to 60 mg, for four weeks, then repeat the audiogram. Responders (an improvement of 15 dB at one frequency or 10 dB at consecutive frequencies, or better discrimination) continue to a plateau and taper to the lowest maintenance dose over months. Non-responders taper over about 2 weeks. Check glucose and blood pressure, and give bone and gastric protection where needed. For steroid intolerance or dependence, options include specialist immunosuppression or intratympanic steroid. In a randomised trial methotrexate was no better than placebo at maintaining the hearing gained with steroids (Harris et al., 2003). If Cogan syndrome is confirmed, she is managed jointly with rheumatology and ophthalmology. A cochlear implant is used if hearing is lost.",
+     "no": [
+      "Steroids come first, and methotrexate did not maintain hearing.",
+      null,
+      "It can respond to steroids.",
+      "This is not the treatment.",
+      "This is not the treatment."
+     ],
+     "f": [
+      "i4"
+     ],
+     "sec": "Immune-mediated inner ear disease"
+    }
+   ],
+   "take": "Bilateral loss progressing over weeks is immune inner ear disease until proven otherwise. Give a four-week steroid trial, and look at the eyes for Cogan syndrome."
+  }
+ ]
+}

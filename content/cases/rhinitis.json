@@ -1,0 +1,466 @@
+{
+ "topic": "rhinitis",
+ "facts": {
+  "sm1": "Rhinitis: two or more of obstruction, rhinorrhoea, sneezing and itch; allergic (seasonal or perennial; intermittent or persistent), non-allergic non-infective (vasomotor, drug, medicamentosa, hormonal, NARES, gustatory, emotional, occupational), infective",
+  "ep1": "Allergic rhinitis affects about one in five in Western countries; rhinitis patients are about four times likelier to develop asthma, 20 to 30% have asthma, most allergic asthmatics have rhinitis; treating the nose helps asthma (united airway); non-allergic rhinitis starts in early adulthood",
+  "pa1": "Turbinate venous sinusoids are emptied by sympathetic and filled by parasympathetic activity, which also drives secretion; alternating congestion is the nasal cycle; mucosa in rhinitis is hyperreactive to temperature, dust, smoke, perfume and cold air",
+  "ts1": "Turbinate surgery for persistent obstruction from inferior turbinate hypertrophy after a proper steroid trial, or fixed hypertrophy after medicamentosa: submucosal reduction, outfracture, partial turbinectomy, laser, cryosurgery; reducing the conchal bone lasts longest; preserve mucosa to avoid empty nose",
+  "al1": "Risk of allergy about 20% with one allergic parent and 47% with two; seasonal allergens are tree, grass and weed pollens, perennial are house dust mite, moulds, cockroaches and dander",
+  "al2": "Mechanism: sensitisation produces specific IgE fixed by its Fc end to mast cells; allergen bridging two IgE molecules degranulates them, releasing histamine and new leukotrienes and prostaglandins; early phase in 5 to 30 minutes (sneezing, rhinorrhoea, blockage), late phase 2 to 8 hours later with eosinophils, basophils and T cells; priming lowers the threshold",
+  "al3": "Starts around three years, after eczema and before asthma (allergic march), rare before two; seasonal: paroxysmal sneezing (10 to 20 at a time), watery discharge, blockage, itchy nose, eyes and palate; perennial milder but persistent with postnasal drip, reduced smell, ear symptoms; signs: pale bluish boggy mucosa, transverse crease from the allergic salute, allergic shiners, cobblestone conjunctiva, effusion, mouth-breathing face",
+  "al4": "Tests: skin prick with histamine and diluent controls, positive if the wheal is 3 mm or more above the negative control at 10 to 15 minutes; only about half with positive tests have disease, so interpret with the history; serum specific IgE when skin testing is impossible (antihistamines, eczema, dermographism); nasal provocation is the gold standard for relevance; smear eosinophils; endoscopy excludes polyps",
+  "al5": "ARIA: intermittent is under 4 days a week or under 4 weeks, persistent is more than 4 days a week and more than 4 weeks; moderate to severe if sleep, activities, school or work are affected or symptoms troublesome",
+  "al6": "Avoidance works best for one allergen; impermeable bedding covers are best studied for mite but help little alone; intranasal steroids are the most effective single drug, full effect in about two weeks, a 2 to 3 month trial before judging failure, aimed away from the septum; combined fluticasone-azelastine if one agent fails; antihistamines for sneeze, itch and rhinorrhoea; short decongestants only; cromoglycate before exposure; ipratropium for rhinorrhoea; montelukast with asthma; short oral steroids only, no depot injections; omalizumab for asthma, not routine rhinitis",
+  "al7": "ARIA steps: mild intermittent, oral antihistamine or cromoglycate; moderate or persistent, intranasal steroid; severe, add non-sedating antihistamine; uncontrolled, short oral steroid and consider immunotherapy",
+  "al8": "Immunotherapy: increasing doses by injection or sublingually to maintenance, raising blocking IgG and lowering IgE, for about three years; the only disease-modifying treatment, for uncontrolled disease or a single dominant allergen; sublingual has negligible anaphylaxis risk, injections need resuscitation facilities; Cochrane (49 trials) sublingual reduced symptoms and medication",
+  "al9": "Doses: cetirizine 10 mg daily (2 to 5 years 2.5 mg twice daily, 6 to 11 years 5 mg twice daily); mometasone 50 micrograms 2 sprays each nostril daily (1 spray at 3 to 11 years); fluticasone-azelastine 1 spray twice daily from 12 years; ipratropium 21 micrograms 2 sprays two or three times daily; montelukast 10 mg at night (MHRA neuropsychiatric warning); prednisolone 0.5 mg/kg for 5 to 10 days; pregnancy: saline, budesonide, fluticasone or mometasone, loratadine or cetirizine, no oral decongestants",
+  "al10": "Complications: recurrent sinusitis, polyps (about 2%), otitis media with effusion, dental and facial growth problems, asthma; guidelines (BSACI 2017, ARIA 2020): intranasal steroid first for persistent symptoms, add antihistamine or combined spray, immunotherapy for uncontrolled confirmed allergy",
+  "vm1": "Vasomotor rhinitis: negative allergy tests, parasympathetic overactivity and hyperreactive mucosa, emotional influence; paroxysmal sneezing on rising, profuse watery rhinorrhoea (one-sided dripping on leaning forward must be told from CSF), alternating blockage worse at night, postnasal drip; complications hypertrophic rhinitis, polyps, sinusitis",
+  "vm2": "Vasomotor management: avoid triggers, saline, antihistamine and decongestant, intranasal steroid, ipratropium for rhinorrhoea, azelastine for mixed symptoms, short systemic steroid if severe, address psychological factors; turbinate reduction or septal correction; Vidian neurectomy, now replaced by posterior nasal nerve procedures, for intractable rhinorrhoea",
+  "on1": "Drug-induced: reserpine, methyldopa, beta-blockers, anticholinesterases, oral contraceptives, aspirin or NSAIDs; rhinitis medicamentosa is rebound congestion from topical decongestants used beyond about five to seven days, treated by stopping, a steroid course and turbinate reduction if fixed",
+  "on2": "Hormonal: pregnancy (oestrogen oedema; saline and topical steroid, avoid oral decongestants, loratadine or cetirizine if needed), hypothyroidism (thyroxine), honeymoon rhinitis",
+  "on3": "NARES: eosinophils on smear with negative allergy tests, responds to topical steroid, may precede aspirin sensitivity and polyps; gustatory rhinitis: watery rhinorrhoea with spicy food, ipratropium before meals; emotional rhinitis; non-airflow rhinitis after laryngectomy; local allergic rhinitis: negative skin and blood tests with nasal IgE shown by provocation, treated as allergic",
+  "pt1": "Pitfalls: calling one-sided symptoms allergy without examining, decongestant drops without a time limit, turbinate surgery before a proper steroid trial, missing CSF rhinorrhoea in clear one-sided dripping"
+ },
+ "cases": [
+  {
+   "id": "rh1",
+   "title": "A sneezing boy with asthma",
+   "kind": "Paediatric",
+   "level": "Hard",
+   "stem": "A 9-year-old boy with asthma sneezes in bursts of 15 at a time, with a running, itchy nose and itchy, watery eyes, every day from May to July for the last three summers. His sleep and schoolwork suffer. He has a transverse crease across his nose and dark circles under his eyes. His father has hay fever.",
+   "steps": [
+    {
+     "q": "How is his rhinitis classified?",
+     "o": [
+      "Intermittent, mild",
+      "Persistent, moderate to severe",
+      "Persistent, mild",
+      "Intermittent, moderate to severe",
+      "Non-allergic rhinitis"
+     ],
+     "a": 1,
+     "ex": "ARIA classes symptoms on fewer than 4 days a week, or for less than 4 weeks, as intermittent, and more than 4 days a week for more than 4 weeks as persistent. Any of disturbed sleep, impaired daily activities or sport, impaired school or work, or troublesome symptoms makes it moderate to severe. Seasonal disease comes from tree, grass or weed pollens and gives paroxysmal sneezing (10 to 20 at a time), watery discharge, blockage and itch of the nose, eyes, palate or throat. His transverse crease comes from the allergic salute, and the dark circles are allergic shiners. The chance of allergy is about 20% with one allergic parent and 47% with two.",
+     "no": [
+      "Daily symptoms for months are persistent, and sleep and school are affected.",
+      null,
+      "Disturbed sleep and school make it moderate to severe.",
+      "Symptoms over 4 days a week for over 4 weeks are persistent.",
+      "The seasonal pattern, itch and family history are allergic."
+     ],
+     "f": [
+      "al5",
+      "al3",
+      "al1",
+      "sm1"
+     ],
+     "sec": "Allergic rhinitis"
+    },
+    {
+     "info": "The early-phase mechanism is shown.",
+     "img": {
+      "k": "fig:d30-1",
+      "mod": "Diagram",
+      "cap": "(A) The IgE antibody: the Fc end fixes to the mast cell, the Fab end binds allergen. (B) Release of mediators when allergen bridges two IgE molecules.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 30.1"
+     },
+     "q": "Why do his symptoms continue for hours after exposure?",
+     "o": [
+      "Histamine lasts for hours",
+      "A late phase of cellular infiltration",
+      "New IgE is made each time",
+      "Parasympathetic overactivity",
+      "The nasal cycle"
+     ],
+     "a": 1,
+     "ex": "In sensitised people, specific IgE binds by its Fc end to mast cells and basophils. Allergen bridging two IgE molecules degranulates the mast cell, releasing histamine and newly made leukotrienes and prostaglandins. The early phase, within 5 to 30 minutes, gives sneezing, rhinorrhoea and blockage from histamine. The late phase, 2 to 8 hours later without further exposure, brings eosinophils, basophils and T cells, causing congestion and thick secretions. Priming means the mucosa later reacts to smaller doses and non-specific stimuli.",
+     "no": [
+      "Histamine drives the early phase.",
+      null,
+      "Sensitisation has already happened.",
+      "That is vasomotor rhinitis.",
+      "That is normal alternating congestion."
+     ],
+     "f": [
+      "al2",
+      "pa1"
+     ],
+     "sec": "Allergic rhinitis"
+    },
+    {
+     "q": "How is a skin prick result read?",
+     "o": [
+      "Any redness is positive",
+      "Wheal 3 mm or more above negative control",
+      "A positive test proves allergic disease",
+      "Read the next day",
+      "No controls are needed"
+     ],
+     "a": 1,
+     "ex": "A skin prick test is read at 10 to 15 minutes with histamine and diluent as controls; a wheal 3 mm or more larger than the negative control means sensitisation. Only about half of people with positive tests have allergic disease, so tests are interpreted with the history and requested mainly when immunotherapy or targeted avoidance is planned. Serum specific IgE is used when skin testing is impossible (antihistamines, eczema, dermographism). Nasal provocation is the gold standard for clinical relevance, and endoscopy excludes polyps and structural causes.",
+     "no": [
+      "The wheal is measured against controls.",
+      null,
+      "Only about half with positive tests have allergic disease.",
+      "It is read at 10 to 15 minutes.",
+      "Histamine and diluent controls are essential."
+     ],
+     "f": [
+      "al4"
+     ],
+     "sec": "Allergic rhinitis"
+    },
+    {
+     "q": "What is his first-line treatment?",
+     "o": [
+      "Oral antihistamine alone",
+      "Mometasone, 1 spray each nostril daily",
+      "Depot steroid injection",
+      "Decongestant drops all season",
+      "Immunotherapy first"
+     ],
+     "a": 1,
+     "ex": "Intranasal corticosteroids are the most effective single treatment for persistent or moderate to severe disease: for children of 3 to 11 years, mometasone 50 micrograms, 1 spray each nostril once daily (2 sprays in adults). They take about two weeks to reach full effect, and a 2 to 3 month trial is needed before judging failure. Teach technique, aiming away from the septum; most failures are technique failures. ARIA steps: mild intermittent, an oral antihistamine or cromoglycate; moderate or persistent, an intranasal steroid; severe, add a non-sedating antihistamine (cetirizine 5 mg twice daily at 6 to 11 years).",
+     "no": [
+      "He has persistent, moderate to severe disease.",
+      null,
+      "Depot steroids are not recommended.",
+      "Decongestants are short-term only.",
+      "Immunotherapy is for disease uncontrolled by drugs."
+     ],
+     "f": [
+      "al6",
+      "al7",
+      "al9"
+     ],
+     "sec": "Allergic rhinitis"
+    },
+    {
+     "q": "What links his nose and his asthma?",
+     "o": [
+      "Nothing; they are separate",
+      "One airway: treating the nose helps asthma",
+      "Rhinitis protects against asthma",
+      "Montelukast is contraindicated",
+      "Omalizumab is first line for rhinitis"
+     ],
+     "a": 1,
+     "ex": "Rhinitis patients are about four times more likely to develop asthma; 20 to 30% of rhinitis patients have asthma, and most with allergic asthma have rhinitis. Treating the nose often improves asthma control (the united airway). Montelukast helps especially with asthma (watch for neuropsychiatric effects), while anti-IgE (omalizumab) is for severe allergic asthma, not routine rhinitis. Allergic rhinitis affects about one in five people in Western countries, and complications include recurrent sinusitis, polyps, otitis media with effusion and dental and facial growth problems.",
+     "no": [
+      "Rhinitis and asthma are one airway.",
+      null,
+      "Rhinitis patients are about four times more likely to develop asthma.",
+      "It is useful with asthma, with a neuropsychiatric warning.",
+      "It is for severe allergic asthma."
+     ],
+     "f": [
+      "ep1",
+      "al6",
+      "al9",
+      "al10"
+     ],
+     "sec": "Epidemiology"
+    },
+    {
+     "info": "Despite good technique with a steroid spray, an antihistamine and a combined spray, he remains uncontrolled. Testing confirms grass pollen as the single dominant allergen. His asthma is well controlled.",
+     "q": "What should be offered?",
+     "o": [
+      "Lifelong oral steroids",
+      "Allergen immunotherapy for about three years",
+      "Inferior turbinate surgery",
+      "Avoid all outdoor activity",
+      "Six months of immunotherapy"
+     ],
+     "a": 1,
+     "ex": "Immunotherapy gives gradually increasing doses of the allergen, subcutaneously or sublingually, to a maintenance dose, raising specific IgG (blocking antibody) and reducing IgE. It is continued for about three years and is the only treatment that alters the course of the disease, for patients uncontrolled by drugs or sensitised to a single dominant allergen. The sublingual route has an almost negligible risk of anaphylaxis; injections must be given where anaphylaxis can be treated. His asthma must be controlled before starting, since uncontrolled or severe asthma is a contraindication, especially to injections. A Cochrane review of 49 trials found sublingual immunotherapy reduced symptoms and medication use. The BSACI and ARIA guidelines follow the same steps.",
+     "no": [
+      "Oral steroids are short courses only.",
+      null,
+      "Turbinate surgery treats only fixed turbinate blockage, not the allergy.",
+      "Avoidance of pollen alone is impractical.",
+      "It is continued for about three years."
+     ],
+     "f": [
+      "al8",
+      "al10"
+     ],
+     "sec": "Allergic rhinitis"
+    }
+   ],
+   "take": "Classify allergic rhinitis by ARIA. Read skin pricks against controls and the history. A correctly used steroid spray is first line for persistent disease; treat the asthma alongside, and offer three years of immunotherapy when drugs fail with one dominant allergen."
+  },
+  {
+   "id": "rh2",
+   "title": "A nose that drips every morning",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 42-year-old woman sneezes repeatedly on getting out of bed and has a profuse, watery nasal discharge through the day, with blockage that switches sides at night. Her skin prick tests and specific IgE are negative.",
+   "steps": [
+    {
+     "q": "What is the likely diagnosis?",
+     "o": [
+      "Allergic rhinitis",
+      "Vasomotor rhinitis",
+      "Atrophic rhinitis",
+      "Rhinitis medicamentosa",
+      "Chronic sinusitis"
+     ],
+     "a": 1,
+     "ex": "Vasomotor rhinitis is a non-allergic rhinitis that mimics allergy, with negative allergy tests, from autonomic imbalance with parasympathetic overactivity and a hyperreactive mucosa; emotions influence it through the hypothalamus. It gives paroxysmal sneezing on getting out of bed, profuse watery rhinorrhoea, blockage alternating from side to side and worse at night, and postnasal drip. Normally, sympathetic activity empties the turbinate sinusoids and parasympathetic activity fills them and drives secretion. Complications are hypertrophic rhinitis, polyps and sinusitis.",
+     "no": [
+      "Her allergy tests are negative.",
+      null,
+      "Atrophic rhinitis gives foul crusts, not sneezing and watery discharge.",
+      "There is no decongestant overuse.",
+      "Her discharge is watery, and sneezing on rising is not a sinus feature."
+     ],
+     "f": [
+      "vm1",
+      "pa1",
+      "ep1"
+     ],
+     "sec": "Vasomotor rhinitis"
+    },
+    {
+     "q": "Which drug best targets her profuse watery rhinorrhoea?",
+     "o": [
+      "Topical decongestant long term",
+      "Ipratropium bromide spray",
+      "Oral antihistamine alone",
+      "Montelukast",
+      "Sodium cromoglycate"
+     ],
+     "a": 1,
+     "ex": "Ipratropium bromide 21 micrograms, 2 sprays each nostril two or three times daily, treats watery rhinorrhoea. Every patient uses saline and avoids triggers; blockage responds to an intranasal steroid (a 2 to 3 month trial), and azelastine helps mixed symptoms in non-allergic rhinitis too. A short systemic steroid course is used in severe cases, and psychological factors are addressed.",
+     "no": [
+      "This causes rhinitis medicamentosa.",
+      null,
+      "Rhinorrhoea responds best to ipratropium.",
+      "This is for asthma.",
+      "This stabilises mast cells in allergy."
+     ],
+     "f": [
+      "vm2"
+     ],
+     "sec": "Vasomotor rhinitis"
+    },
+    {
+     "info": "She later notices that clear fluid drips only from the right nostril when she bends forward.",
+     "q": "What must be excluded?",
+     "o": [
+      "Allergy again",
+      "CSF rhinorrhoea",
+      "Atrophic rhinitis",
+      "Gustatory rhinitis",
+      "Rhinitis medicamentosa"
+     ],
+     "a": 1,
+     "ex": "Watery rhinorrhoea that drips on leaning forward must be distinguished from CSF rhinorrhoea, and one-sided symptoms are never rhinitis until the nose has been examined. Missing CSF rhinorrhoea in clear one-sided dripping, and calling one-sided symptoms allergy, are named pitfalls.",
+     "no": [
+      "Tests are negative.",
+      null,
+      "This does not drip clear fluid.",
+      "That follows spicy food.",
+      "There is no decongestant use, and one-sided clear dripping needs CSF excluded."
+     ],
+     "f": [
+      "vm1",
+      "pt1"
+     ],
+     "sec": "Vasomotor rhinitis"
+    },
+    {
+     "info": "Her CSF tests are negative. Her rhinorrhoea remains intractable despite full medical treatment, with a straight septum.",
+     "q": "Which procedure targets her intractable rhinorrhoea?",
+     "o": [
+      "Total turbinectomy",
+      "Posterior nasal nerve procedures",
+      "Young's operation",
+      "Septoplasty alone",
+      "Ethmoidectomy"
+     ],
+     "a": 1,
+     "ex": "Vidian neurectomy, cutting the parasympathetic secretomotor fibres, was used for intractable rhinorrhoea and is now largely replaced by endoscopic posterior nasal nerve procedures. Turbinates are reduced when obstruction persists, and a deviated septum or polyps are corrected.",
+     "no": [
+      "This risks an empty nose.",
+      null,
+      "That is for atrophic rhinitis and HHT.",
+      "Her septum is straight.",
+      "Sinus surgery does not reduce parasympathetic secretion."
+     ],
+     "f": [
+      "vm2"
+     ],
+     "sec": "Vasomotor rhinitis"
+    }
+   ],
+   "take": "Vasomotor rhinitis mimics allergy with negative tests: sneezing on rising, watery discharge, alternating blockage. Ipratropium treats the rhinorrhoea. Clear one-sided dripping needs CSF excluded."
+  },
+  {
+   "id": "rh3",
+   "title": "Blocked noses with a cause",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 30-year-old man has used xylometazoline drops several times a day for three months. Without them he cannot breathe through his nose, and each dose works for a shorter time.",
+   "steps": [
+    {
+     "q": "What is it, and how is it treated?",
+     "o": [
+      "Allergic rhinitis; continue the drops",
+      "Rhinitis medicamentosa; stop, steroid",
+      "Vasomotor rhinitis; ipratropium",
+      "Septal deviation; septoplasty",
+      "Hypertrophic rhinitis; turbinate surgery"
+     ],
+     "a": 1,
+     "ex": "Rhinitis medicamentosa is rebound congestion from overuse of topical decongestant drops beyond about five to seven days. Treat by stopping the drops, with a topical or short systemic steroid course, and turbinate reduction only if hypertrophy persists. Prescribing decongestant drops without a time limit is a named pitfall.",
+     "no": [
+      "The drops are the cause.",
+      null,
+      "Rebound from overuse is medicamentosa.",
+      "This is rebound congestion.",
+      "Stopping drops and a steroid come first."
+     ],
+     "f": [
+      "on1",
+      "pt1"
+     ],
+     "sec": "Other non-allergic rhinitis"
+    },
+    {
+     "info": "A 28-year-old woman, 24 weeks pregnant, has a constantly blocked nose.",
+     "q": "What is safe for her?",
+     "o": [
+      "Oral pseudoephedrine",
+      "Saline and an intranasal steroid",
+      "A depot steroid injection",
+      "Xylometazoline for the whole pregnancy",
+      "Nothing is safe"
+     ],
+     "a": 1,
+     "ex": "Rhinitis of pregnancy comes from oestrogen-driven oedema of the mucosa. Treat with saline and an intranasal steroid with a long safety record (budesonide, fluticasone, mometasone); avoid oral decongestants, and if an antihistamine is needed use loratadine or cetirizine. Other hormonal rhinitis includes hypothyroidism (relieved by thyroxine) and honeymoon rhinitis.",
+     "no": [
+      "Oral decongestants are avoided in pregnancy.",
+      null,
+      "Depot steroids are not recommended.",
+      "Long-term decongestants cause rebound.",
+      "Saline and intranasal steroids are safe."
+     ],
+     "f": [
+      "on2",
+      "al9"
+     ],
+     "sec": "Other non-allergic rhinitis"
+    },
+    {
+     "info": "Two more patients: one has a watery nose only when eating curry; the other has perennial symptoms, negative allergy tests, many eosinophils on nasal smear, and a negative nasal allergen provocation test.",
+     "q": "Which diagnosis fits each?",
+     "o": [
+      "Both allergic",
+      "Gustatory; NARES",
+      "Vasomotor; atrophic",
+      "Gustatory; local allergic",
+      "Emotional; vasomotor"
+     ],
+     "a": 1,
+     "ex": "Gustatory rhinitis is watery rhinorrhoea with spicy food, a cholinergic reflex treated with ipratropium before meals. NARES (non-allergic rhinitis with eosinophilia syndrome) has eosinophils on smear but negative allergy tests, responds to topical steroids, and may precede aspirin sensitivity and polyps. Local allergic rhinitis gives allergy-like symptoms with negative skin and blood tests but nasal IgE shown by provocation, and is managed as allergic. Emotional rhinitis follows anxiety or grief, and non-airflow rhinitis follows laryngectomy or tracheostomy.",
+     "no": [
+      "Neither has positive allergy tests.",
+      null,
+      "The eosinophils point to NARES.",
+      "Local allergic rhinitis needs nasal provocation evidence.",
+      "Spicy food and eosinophils point elsewhere."
+     ],
+     "f": [
+      "on3"
+     ],
+     "sec": "Other non-allergic rhinitis"
+    },
+    {
+     "info": "A 60-year-old man has had a blocked nose since starting a new tablet for his blood pressure and tremor.",
+     "q": "Which drug may be responsible?",
+     "o": [
+      "Amlodipine",
+      "Propranolol",
+      "Bendroflumethiazide",
+      "Omeprazole",
+      "Primidone"
+     ],
+     "a": 1,
+     "ex": "Drug-induced rhinitis follows antihypertensives that block sympathetic activity (reserpine, methyldopa, beta-blockers), anticholinesterases, oral contraceptives, and aspirin or NSAIDs in sensitive patients.",
+     "no": [
+      "It does not treat tremor; beta-blockers are the classic cause.",
+      null,
+      "Not a recognised cause, and it does not treat tremor.",
+      "It is not a cause.",
+      "It treats tremor but not blood pressure."
+     ],
+     "f": [
+      "on1"
+     ],
+     "sec": "Other non-allergic rhinitis"
+    }
+   ],
+   "take": "Rebound congestion from decongestant drops is rhinitis medicamentosa: stop them and use a steroid. In pregnancy use saline and a nasal steroid, not oral decongestants. Know the named non-allergic forms: gustatory, NARES, drug-induced and local allergic."
+  },
+  {
+   "id": "rh4",
+   "title": "He wants his turbinates cut",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 35-year-old man with perennial allergic rhinitis wants turbinate surgery for blockage. He used a steroid spray for one week last year, pointing it at the middle of his nose. His inferior turbinates are swollen.",
+   "steps": [
+    {
+     "q": "What should happen first?",
+     "o": [
+      "List him for turbinectomy",
+      "A 2 to 3 month steroid trial, correct technique",
+      "Total turbinate resection",
+      "Decongestant drops long term",
+      "Oral antihistamine alone"
+     ],
+     "a": 1,
+     "ex": "Turbinate surgery is indicated for persistent obstruction from inferior turbinate hypertrophy despite a proper trial of topical steroids. A trial means 2 to 3 months of regular use, aiming away from the septum. Sending a patient for turbinate surgery before a proper trial is a named pitfall.",
+     "no": [
+      "Surgery needs a proper steroid trial first.",
+      null,
+      "This risks an empty nose.",
+      "They cause rhinitis medicamentosa.",
+      "Blockage responds poorly to antihistamines; a proper steroid trial comes first."
+     ],
+     "f": [
+      "ts1",
+      "al6",
+      "pt1"
+     ],
+     "sec": "Management"
+    },
+    {
+     "info": "After three months of correct use, his blockage persists from fixed inferior turbinate hypertrophy.",
+     "q": "Which approach gives the longest-lasting result safely?",
+     "o": [
+      "Total turbinectomy",
+      "Submucosal reduction of the conchal bone",
+      "Repeated mucosal cautery",
+      "Laser of the whole mucosa",
+      "Outfracture alone"
+     ],
+     "a": 1,
+     "ex": "Methods include submucosal reduction (microdebrider or radiofrequency), outfracture, partial turbinectomy, laser or cryosurgery. Reducing the conchal bone gives the longest-lasting effect. Preserve the mucosa: excessive removal leaves an empty nose, with crusting and paradoxical blockage.",
+     "no": [
+      "Excessive removal leaves an empty nose.",
+      null,
+      "Preserve the mucosa.",
+      "Preserve the mucosa.",
+      "Reducing the conchal bone lasts longest."
+     ],
+     "f": [
+      "ts1"
+     ],
+     "sec": "Management"
+    }
+   ],
+   "take": "Turbinate surgery comes only after a proper 2 to 3 month steroid trial with correct technique; reduce the conchal bone and preserve the mucosa."
+  }
+ ]
+}

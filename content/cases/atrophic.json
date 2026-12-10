@@ -1,0 +1,428 @@
+{
+ "topic": "atrophic",
+ "facts": {
+  "sm1": "Infective and chronic rhinitis: acute viral (cold, influenza, exanthemas, COVID-19), bacterial and irritative (non-specific, diphtheritic, chemical), chronic simple and hypertrophic (swollen or thickened turbinates), atrophic and crusting (ozaena, sicca, caseosa)",
+  "vr1": "Common cold: droplet spread of rhinovirus, adenovirus, enteroviruses and coronaviruses; incubation one to four days, lasting two to three weeks; burning, stuffiness, sneezing, watery rhinorrhoea, low fever; mucopurulent if bacteria invade",
+  "vr2": "Cold management: rest, fluids, non-aspirin analgesics (aspirin increases shedding), antihistamines, short-term decongestants, antibiotics only for complications; complications sinusitis, pharyngitis, tonsillitis, otitis media, bronchitis, pneumonia; Cochrane: antibiotics no benefit, decongestants small benefit, vitamin C after onset little or none",
+  "vr3": "Influenza is more severe with more bacterial complications; measles, rubella and chickenpox cause rhinitis two to three days before the rash; COVID-19 may cause sudden smell and taste loss and was followed by rhino-orbito-cerebral mucormycosis in diabetics and steroid-treated patients",
+  "br1": "Non-specific bacterial rhinitis in children (pneumococcus, streptococcus, staphylococcus), sometimes with a membrane, or secondary after a cold; diphtheritic rhinitis: greyish tenacious membrane over inferior turbinate and floor that bleeds on removal, with nostril and lip excoriation; isolate, penicillin or erythromycin and antitoxin; irritative rhinitis from dust, smoke, ammonia, formalin, acid or instrumentation settles once the irritant is removed",
+  "cs1": "Chronic simple rhinitis: from repeated colds with sinus, tonsil or adenoid infection, smoke, dust, obstruction, vasomotor rhinitis, hypothyroidism; hyperaemic oedematous mucosa with distended sinusoids; blockage worse lying and on the dependent side, mucoid discharge, postnasal drip; turbinates pit on pressure and shrink with vasoconstrictor; treat the cause, irrigation, short decongestants",
+  "hr1": "Hypertrophic rhinitis: from recurrent infection, sinusitis, irritants, long-term drops, vasomotor or allergic rhinitis; thickening of mucosa, glands, periosteum and bone, mostly inferior turbinate; mucosa does not pit and shrinks little; mulberry ends",
+  "hr2": "Turbinate reduction: cautery, submucosal diathermy, cryosurgery, laser, coblation, radiofrequency, submucous resection, partial turbinectomy; avoid excess, which leaves crusting and an empty nose; compensatory hypertrophy on the wide side of a deviated septum does not reverse after septoplasty, so the turbinate is reduced at the same operation",
+  "ar1": "Atrophic rhinitis (ozaena): atrophy of mucosa and turbinate bones with roomy cavities full of foul crusts; theories HERNIA: hereditary, endocrine (puberty, women, settles after menopause), racial, nutritional (vitamins A and D, iron), infective (Klebsiella ozaenae and others are secondary invaders causing the smell), autoimmune",
+  "ar2": "Pathology: ciliated columnar epithelium turns squamous; glands, sinusoids and nerves atrophy; obliterative endarteritis; turbinate bone resorbed; sinuses small and thick-walled from arrested development",
+  "ar3": "Features: young woman from puberty; foul smell the patient cannot detect (merciful anosmia); paradoxical obstruction from damaged sensory nerves; bleeding on crust removal; green or grey-black crusts, roomy cavities, ridge-like turbinates, visible posterior nasopharynx; septal perforation, saddle nose, atrophic pharyngitis and laryngitis, ear effusion; improves in middle age",
+  "ar4": "Investigations: endoscopy after crust removal; swab culture for Klebsiella and secondary invaders; syphilis serology, ANCA, ACE and biopsy of granulation, plus history of surgery, radiotherapy or cocaine, to exclude secondary causes; blood count and ferritin; CT if needed",
+  "ar5": "Medical: warm saline or alkaline douche two or three times a day then less often, gentle crust removal; 25% glucose in glycerine to inhibit proteolytic organisms; topical antibiotic or 7 to 10 day systemic course by culture (Klebsiella often sensitive to ciprofloxacin), not long-term; mucolytics; diet with vitamins A and D, iron and protein",
+  "ar6": "Surgical: Young's operation closes both nostrils, reopened after six months or more (modified Young's closes partially); narrowing with implants of fat, cartilage, bone or dermis, or Lautenschlaeger medialisation; all evidence from case series",
+  "ar7": "Secondary atrophic rhinitis: syphilis, lupus, leprosy, rhinoscleroma, chronic purulent sinusitis, radiotherapy, excessive turbinate surgery (empty nose syndrome); a deviated septum can cause one-sided atrophy on the wide side",
+  "si1": "Rhinitis sicca: anterior septal crusting in hot, dry, dusty work (bakers, ironsmiths, goldsmiths); squamous metaplasia, crusts, ulceration, bleeding, perforation; change environment, ointment, douches, stop picking",
+  "ca1": "Rhinitis caseosa: rare, one-sided, men; offensive pus and cheesy material, probably from chronic sinusitis, may erode sinus walls mimicking malignancy; remove debris and drain the sinus; good outlook",
+  "pt1": "Pitfalls: removing too much turbinate (empty nose), forgetting that a crusted destroyed nose may be granulomatous disease or lymphoma"
+ },
+ "cases": [
+  {
+   "id": "ar1",
+   "title": "A smell she cannot smell",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 19-year-old woman is brought by her mother because classmates avoid her: her breath and nose smell foul. She herself smells nothing and says her nose always feels blocked. After crusts are removed, her nasal cavities are very wide, her turbinates are thin ridges, and the back of the nasopharynx is easily seen. Her nose still feels blocked after the crusts are cleared.",
+   "steps": [
+    {
+     "q": "What is the diagnosis, and why does she feel blocked?",
+     "o": [
+      "Chronic sinusitis; polyps block it",
+      "Atrophic rhinitis; sensory nerves fail",
+      "Atrophic rhinitis; crusts alone block it",
+      "Hypertrophic rhinitis; large turbinates",
+      "Foreign body; one-sided"
+     ],
+     "a": 1,
+     "ex": "Atrophic rhinitis (ozaena) is a chronic inflammation with atrophy of the mucosa and turbinate bones; the cavities become roomy and fill with greenish or grey-black foul crusts. It usually affects a young woman from puberty. The patient cannot smell the stench (merciful anosmia), and feels blocked despite a wide nose because damaged sensory nerves cannot sense the airflow (paradoxical obstruction). Bleeding occurs when crusts are removed; there may be a septal perforation, saddle nose, vestibular dermatitis, atrophic pharyngitis and laryngitis, and ear effusion from tubal blockage.",
+     "no": [
+      "Her cavities are wide and the turbinates atrophic.",
+      null,
+      "The obstruction is paradoxical, from damaged sensory nerves.",
+      "Her turbinates are reduced to ridges.",
+      "The changes are bilateral and atrophic."
+     ],
+     "f": [
+      "ar3",
+      "ar1",
+      "sm1"
+     ],
+     "sec": "Atrophic rhinitis"
+    },
+    {
+     "q": "Which statement about the pathology is correct?",
+     "o": [
+      "The epithelium stays ciliated columnar",
+      "Columnar epithelium becomes squamous",
+      "The sinuses become large",
+      "The turbinate bone thickens",
+      "The arteries dilate"
+     ],
+     "a": 1,
+     "ex": "Ciliated columnar epithelium becomes squamous; seromucinous glands, venous sinusoids and nerves atrophy; arteries show obliterative endarteritis; the turbinate bones are resorbed, widening the nose. The sinuses stay small and thick-walled because their development was arrested.",
+     "no": [
+      "It becomes squamous.",
+      null,
+      "They stay small and thick-walled.",
+      "It is resorbed.",
+      "They show obliterative endarteritis."
+     ],
+     "f": [
+      "ar2"
+     ],
+     "sec": "Atrophic rhinitis"
+    },
+    {
+     "info": "Her swab grows Klebsiella ozaenae.",
+     "q": "What does the culture mean?",
+     "o": [
+      "It is the proven cause",
+      "A secondary invader causing the smell",
+      "Contamination; ignore it",
+      "It needs lifelong antibiotics",
+      "It proves syphilis"
+     ],
+     "a": 1,
+     "ex": "The cause is unknown; the HERNIA theories are hereditary, endocrine (begins at puberty, commoner in women, settles after the menopause), racial, nutritional (vitamins A and D, iron), infective and autoimmune. Klebsiella ozaenae (Perez bacillus) is the commonest organism cultured, with diphtheroids, Proteus, E. coli and cocci, but these are secondary invaders responsible for the smell, not the cause.",
+     "no": [
+      "It is a secondary invader.",
+      null,
+      "It contributes to the smell and can guide antibiotics.",
+      "Antibiotics are short courses.",
+      "Klebsiella ozaenae is not syphilis."
+     ],
+     "f": [
+      "ar1"
+     ],
+     "sec": "Atrophic rhinitis"
+    },
+    {
+     "q": "Which tests exclude a secondary cause?",
+     "o": [
+      "CT of the sinuses alone",
+      "Syphilis serology, ANCA, ACE, biopsy",
+      "Allergy skin tests",
+      "Thyroid function alone",
+      "Sweat test"
+     ],
+     "a": 1,
+     "ex": "Endoscopy after crust removal makes the diagnosis; a swab guides antibiotics. Syphilis serology, ANCA, ACE and biopsy of any granulation, with a history of surgery, radiotherapy or cocaine, look for secondary atrophic rhinitis (syphilis, lupus, leprosy, rhinoscleroma, chronic purulent sinusitis, radiotherapy, excessive turbinate surgery). Check a blood count and ferritin for iron deficiency, and CT where needed. Forgetting that a crusted nose may be granulomatous disease or lymphoma is a named pitfall.",
+     "no": [
+      "CT shows bone loss but cannot identify syphilis, GPA, sarcoid or lymphoma.",
+      null,
+      "Allergy does not cause atrophy.",
+      "This does not exclude granulomatous disease.",
+      "That is for cystic fibrosis."
+     ],
+     "f": [
+      "ar4",
+      "ar7",
+      "pt1"
+     ],
+     "sec": "Atrophic rhinitis"
+    },
+    {
+     "q": "What is her first-line treatment?",
+     "o": [
+      "Young's operation now",
+      "Douching, glucose-glycerine, short antibiotics",
+      "Lifelong systemic antibiotics",
+      "Turbinate reduction",
+      "Steroid spray alone"
+     ],
+     "a": 1,
+     "ex": "Nasal hygiene is lifelong: warm saline or an alkaline douche two or three times a day at first, then every few days, with gentle crust removal. After crusts are removed, 25% glucose in glycerine inhibits the proteolytic organisms that cause the smell. Active infection is treated with a topical antibiotic or a 7 to 10 day systemic course chosen by culture (Klebsiella is often sensitive to ciprofloxacin), not long-term. Mucolytics and a diet rich in vitamins A and D, iron and protein help. Evidence is from case series.",
+     "no": [
+      "Surgery is for failed medical care.",
+      null,
+      "Antibiotics are 7 to 10 day courses, not long-term.",
+      "Her turbinates are already atrophic.",
+      "Steroids do not clear crusts or the smell; nasal hygiene is first line."
+     ],
+     "f": [
+      "ar5"
+     ],
+     "sec": "Atrophic rhinitis"
+    },
+    {
+     "info": "Two years later she is no better despite careful nasal hygiene.",
+     "q": "Which operation, and what is its principle?",
+     "o": [
+      "Turbinectomy to widen the airway",
+      "Young's closure to rest the mucosa",
+      "Septoplasty",
+      "Sinus surgery",
+      "Laser to the crusts"
+     ],
+     "a": 1,
+     "ex": "Young's operation closes both nostrils with flaps just inside the vestibule; they are reopened after six months or more, and the mucosa may recover. A modified Young's operation closes them partially. Alternatively, the cavities are narrowed with submucosal implants of fat, cartilage, bone or acellular dermis, or by medial displacement of the lateral wall (Lautenschlaeger operation). The disease tends to improve in middle age.",
+     "no": [
+      "Her nose is already too wide.",
+      null,
+      "The septum is not the problem.",
+      "Her sinuses are small; the problem is the wide, crusted cavity.",
+      "Laser damages atrophic mucosa and does not narrow the cavity."
+     ],
+     "f": [
+      "ar6",
+      "ar3"
+     ],
+     "sec": "Atrophic rhinitis"
+    }
+   ],
+   "take": "Atrophic rhinitis: a wide, crusted, foul nose in a young woman who cannot smell it and feels blocked. Klebsiella is a secondary invader; exclude secondary causes; treat with douching, glucose-glycerine and short antibiotics, and Young's operation if that fails."
+  },
+  {
+   "id": "ar2",
+   "title": "Blocked turbinates",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "Two men with constant nasal obstruction are seen. In both the inferior turbinates are large. In the first they are dull red, pit when pressed with a probe, and shrink well with a vasoconstrictor. In the second they are pale and firm, do not pit, shrink little, and have a mulberry posterior end.",
+   "steps": [
+    {
+     "q": "What does each have?",
+     "o": [
+      "Both have hypertrophic rhinitis",
+      "Chronic simple, then hypertrophic",
+      "Hypertrophic, then chronic simple",
+      "Both allergic rhinitis",
+      "Both atrophic rhinitis"
+     ],
+     "a": 1,
+     "ex": "In chronic simple rhinitis the mucosa is hyperaemic and oedematous with distended sinusoids; the turbinates are dull red and swollen but pit on pressure and shrink with a vasoconstrictor. Blockage is worse lying down and on the dependent side, with mucoid discharge and postnasal drip. In hypertrophic rhinitis the mucosa, submucosa, glands, periosteum and bone thicken, most on the inferior turbinate; it does not pit and shrinks little because of fibrosis, and may give a mulberry appearance.",
+     "no": [
+      "The first pits and shrinks.",
+      null,
+      "The pitting turbinate is the simple form.",
+      "The probe and vasoconstrictor tests separate them.",
+      "The turbinates are large."
+     ],
+     "f": [
+      "cs1",
+      "hr1"
+     ],
+     "sec": "Hypertrophic rhinitis"
+    },
+    {
+     "q": "How is the second man treated?",
+     "o": [
+      "Long-term decongestant drops",
+      "Remove the cause, then reduce the turbinate",
+      "Total turbinectomy",
+      "Antibiotics alone",
+      "Oral antihistamine alone"
+     ],
+     "a": 1,
+     "ex": "Remove the cause, then reduce the turbinates by linear cautery, submucosal diathermy, cryosurgery, laser, coblation or radiofrequency, submucous resection of the turbinate bone, or partial turbinectomy. Avoid excessive removal, which leaves crusting and an empty nose (secondary atrophic rhinitis). The first man is treated medically: treat the cause, saline or alkaline irrigation, short-term decongestants and antibiotics for infection.",
+     "no": [
+      "Long-term drops are a cause.",
+      null,
+      "Excess removal leaves an empty nose.",
+      "This is fibrosis, not infection.",
+      "Fibrosed turbinates shrink little with medicines."
+     ],
+     "f": [
+      "hr2",
+      "cs1",
+      "ar7",
+      "pt1"
+     ],
+     "sec": "Hypertrophic rhinitis"
+    },
+    {
+     "info": "A third patient, having a septoplasty for a severe deviation to the right, has a large left inferior turbinate.",
+     "q": "What should happen to that turbinate?",
+     "o": [
+      "Leave it; it will shrink after septoplasty",
+      "Reduce it at the same operation",
+      "Remove it completely",
+      "Reduce the other side only",
+      "Delay septoplasty"
+     ],
+     "a": 1,
+     "ex": "With a severely deviated septum, the turbinates on the wider side enlarge to narrow the airway and protect it from drying. The change is not reversible after septoplasty, so the turbinate is often reduced at the same operation. A severely deviated septum can also cause one-sided atrophic rhinitis on the wide side.",
+     "no": [
+      "Compensatory hypertrophy does not reverse.",
+      null,
+      "Excess removal causes an empty nose.",
+      "The enlarged turbinate is on the wide side.",
+      "Both are treated together."
+     ],
+     "f": [
+      "hr2",
+      "ar7"
+     ],
+     "sec": "Hypertrophic rhinitis"
+    }
+   ],
+   "take": "Simple rhinitis pits and shrinks with vasoconstrictor and is treated medically; hypertrophic rhinitis does neither and needs conservative turbinate reduction. Never remove too much."
+  },
+  {
+   "id": "ar3",
+   "title": "A membrane in a child's nose",
+   "kind": "Paediatric",
+   "level": "Hard",
+   "stem": "A 4-year-old unimmunised boy has a one-sided bloodstained nasal discharge with sore, crusted skin of the nostril and upper lip. A greyish, tenacious membrane covers the inferior turbinate and floor, and bleeds when lifted.",
+   "steps": [
+    {
+     "q": "What is it, and how is it treated?",
+     "o": [
+      "Common cold; fluids",
+      "Diphtheria; isolate, penicillin, antitoxin",
+      "Foreign body; hook removal",
+      "Bacterial rhinitis; amoxicillin alone",
+      "Allergic rhinitis; spray"
+     ],
+     "a": 1,
+     "ex": "Diphtheritic rhinitis is rare with immunisation: a greyish, tenacious membrane over the inferior turbinate and floor that bleeds when removed, with excoriation of the nostrils and upper lip. Isolate, give penicillin or erythromycin and diphtheria antitoxin. Non-specific bacterial rhinitis in children (pneumococcus, streptococcus, staphylococcus) can also give a membrane, or follow a cold.",
+     "no": [
+      "A tenacious bleeding membrane is not a cold.",
+      null,
+      "A membrane, not an object, is seen.",
+      "Being unimmunised, with excoriated nostril and lip, points to diphtheria, treated on suspicion with antitoxin.",
+      "This is infective."
+     ],
+     "f": [
+      "br1"
+     ],
+     "sec": "Bacterial and irritative rhinitis"
+    },
+    {
+     "info": "A 30-year-old man seen in the same clinic, fully immunised and with no sick contacts, has had a burning nose, sneezing and watery discharge for two days and asks what to take.",
+     "q": "What advice is right?",
+     "o": [
+      "Antibiotics to prevent sinusitis",
+      "Rest, fluids, paracetamol, short decongestant",
+      "Aspirin for the fever",
+      "High-dose vitamin C now",
+      "Antiviral tablets"
+     ],
+     "a": 1,
+     "ex": "The common cold spreads by droplets (rhinovirus, adenovirus, enteroviruses and coronaviruses), incubates for one to four days and lasts two to three weeks. Treat with rest, fluids, non-aspirin analgesics (aspirin increases viral shedding), antihistamines and short-term decongestants; antibiotics only for bacterial complications such as sinusitis, otitis media, bronchitis and pneumonia. Cochrane reviews find no benefit from antibiotics, small benefits from decongestants in adults, and little or no benefit from vitamin C taken after onset.",
+     "no": [
+      "Antibiotics do not help a cold.",
+      null,
+      "Aspirin increases viral shedding.",
+      "Little or no benefit after symptoms start.",
+      "These are not used for a cold."
+     ],
+     "f": [
+      "vr1",
+      "vr2"
+     ],
+     "sec": "Viral rhinitis"
+    },
+    {
+     "q": "Which statement about viral rhinitis is correct?",
+     "o": [
+      "Measles rhinitis follows the rash",
+      "COVID-19 can cause sudden smell loss",
+      "Influenza is milder than a cold",
+      "Colds last only a day",
+      "Mucopurulent discharge means a virus"
+     ],
+     "a": 1,
+     "ex": "Influenza A, B and C cause a more severe illness with more bacterial complications. Measles, rubella and chickenpox cause rhinitis two to three days before the rash. COVID-19 begins like a cold and may cause sudden loss of smell and taste, and was followed by a surge of rhino-orbito-cerebral mucormycosis in diabetics and steroid-treated patients.",
+     "no": [
+      "It precedes the rash by two to three days.",
+      null,
+      "It is more severe.",
+      "They last two to three weeks.",
+      "It means bacteria have invaded."
+     ],
+     "f": [
+      "vr3",
+      "vr1"
+     ],
+     "sec": "Viral rhinitis"
+    }
+   ],
+   "take": "A grey membrane that bleeds when lifted, in an unimmunised child, is nasal diphtheria: isolate, penicillin and antitoxin. A cold needs rest and non-aspirin analgesia, not antibiotics."
+  },
+  {
+   "id": "ar4",
+   "title": "Crusts at work",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 45-year-old baker has crusts on the front of his septum that bleed when he picks them. His mucosa further back is normal.",
+   "steps": [
+    {
+     "q": "What is it, and what helps?",
+     "o": [
+      "Atrophic rhinitis; Young's operation",
+      "Rhinitis sicca; change environment, ointment",
+      "Diphtheria; antitoxin",
+      "Septal carcinoma; excision",
+      "Rhinolith; removal"
+     ],
+     "a": 1,
+     "ex": "Rhinitis sicca is a crusting disease of people who work in hot, dry, dusty places (bakers, ironsmiths, goldsmiths), confined to the anterior septum. Squamous metaplasia leads to crusts whose removal causes ulceration, bleeding and perforation. Change the working environment, apply a bland or antibiotic-steroid ointment, use douches and stop picking.",
+     "no": [
+      "The disease is confined to the anterior septum.",
+      null,
+      "There is no membrane.",
+      "This is crusting from dry work.",
+      "There is no stone."
+     ],
+     "f": [
+      "si1"
+     ],
+     "sec": "Rhinitis sicca"
+    },
+    {
+     "info": "Another man has one side of his nose filled with offensive, cheesy material, and CT shows erosion of the maxillary sinus wall.",
+     "q": "What is it, and how is it treated?",
+     "o": [
+      "Carcinoma; maxillectomy",
+      "Rhinitis caseosa; clear and drain",
+      "Atrophic rhinitis; douching",
+      "Irritative rhinitis; avoid fumes",
+      "Rhinolith; GA removal"
+     ],
+     "a": 1,
+     "ex": "Rhinitis caseosa is rare, usually one-sided and in men: the nose fills with offensive pus and cheesy material, probably from chronic sinusitis, and the sinus walls may be eroded, mimicking malignancy. Remove the debris and granulation (sending it for histology to exclude cancer) and drain the sinus; the outlook is good.",
+     "no": [
+      "Erosion mimics malignancy, so cancer is excluded by biopsy of the granulations, not treated by maxillectomy.",
+      null,
+      "It is one-sided with cheesy debris.",
+      "This is chronic debris.",
+      "There is no stone."
+     ],
+     "f": [
+      "ca1"
+     ],
+     "sec": "Rhinitis caseosa"
+    },
+    {
+     "info": "A cleaner who mixed ammonia products has had immediate sneezing, watery discharge and congestion.",
+     "q": "What is the outlook?",
+     "o": [
+      "It is permanent",
+      "It settles once the fumes stop",
+      "It progresses to atrophic rhinitis",
+      "It needs surgery",
+      "It needs a long-term steroid spray"
+     ],
+     "a": 1,
+     "ex": "Irritative rhinitis from dust, smoke, ammonia, formalin or acid fumes, or trauma during intranasal procedures, causes immediate sneezing, rhinorrhoea and congestion that settle once the irritant is removed.",
+     "no": [
+      "It settles once the irritant is removed.",
+      null,
+      "It is reversible.",
+      "It settles without surgery.",
+      "It settles once the irritant is removed."
+     ],
+     "f": [
+      "br1"
+     ],
+     "sec": "Bacterial and irritative rhinitis"
+    }
+   ],
+   "take": "Anterior septal crusting in dry, hot work is rhinitis sicca; one-sided cheesy debris eroding a sinus is rhinitis caseosa, not cancer; irritant rhinitis settles once the irritant goes."
+  }
+ ]
+}

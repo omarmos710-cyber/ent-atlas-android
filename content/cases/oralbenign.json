@@ -1,0 +1,489 @@
+{
+ "topic": "oralbenign",
+ "facts": {
+  "sm1": "Three groups: benign solid (papilloma, fibroma, haemangioma, lymphangioma, torus, pyogenic granuloma, granular cell tumour, minor salivary adenoma) and cystic (mucocele, ranula, dermoid); premalignant (leukoplakia, erythroplakia, submucous fibrosis); malignant; biopsy any growing, ulcerated, indurated or fixed lump, or any red, speckled or nodular patch",
+  "dd1": "White patches: thrush wipes off leaving a red base (infants, antibiotics, steroids, diabetes); leukoedema disappears on stretching (bilateral buccal, normal variant); lichen planus with Wickham striae; hairy leukoplakia on lateral tongue in HIV; hyperplastic candidiasis at commissures, partly responsive to antifungals; leukoplakia at the tobacco site, a diagnosis of exclusion",
+  "dd2": "Floor swellings: ranula bluish, translucent, fluctuant, beside the frenulum, may plunge; sublingual dermoid white, opaque, doughy, midline, from youth; submandibular calculus hard along Wharton's duct with pain and swelling at meals",
+  "st1": "Papilloma: third to fifth decades, palate, uvula, tongue, lips, under 1 cm, white, pedunculated, finger-like, HPV 6 and 11, excision; fibroma (fibroepithelial polyp): smooth about 1 cm lump on the cheek bite line or tongue from chronic irritation, conservative excision",
+  "st2": "Haemangioma: mostly children on lip, tongue, cheek; soft red or blue compressible, bleeds when bitten; capillary, cavernous, mixed; observe those present at birth (many regress); propranolol and steroids for proliferating; embolisation, laser or excision for large or persistent; sclerotherapy poor in diffuse; phlebectasia in older adults",
+  "st3": "Lymphangioma: anterior two-thirds of tongue, localised or diffuse macroglossia, does not regress; small excised, large debulked; torus palatinus (midline hard palate, commoner) and torus mandibularis (lingual mandible near premolars, bilateral), harmless, removed only if they interfere with speech, chewing or dentures",
+  "st4": "Pyogenic granuloma: reactive granulation after trauma, anterior gums, soft red to purple, bleeds; excision; pregnancy granuloma (epulis gravidarum) in the first trimester regresses after delivery, excised only if persisting because it recurs if removed during pregnancy",
+  "st5": "Granular cell tumour: firm submucosal nodule on the dorsum of the tongue, Schwann cell origin (once myoblastoma), pseudoepitheliomatous hyperplasia mimics carcinoma, excision; congenital epulis on gums of newborn girls; pleomorphic adenoma commonest benign minor salivary tumour, painless palatal lump; many minor salivary tumours are malignant so every palatal lump is biopsied and adenomas widely excised; neurofibroma, schwannoma (tongue), lipoma, solitary fibrous tumour, verruciform xanthoma excised",
+  "mc1": "Mucocele: retention or extravasation cyst of a minor salivary gland, almost always lower lip after a bite, soft bluish translucent, bursts and refills; excise with the underlying gland",
+  "rn1": "Ranula: cystic translucent bluish swelling in the floor beside the frenulum from obstruction of the sublingual gland ducts; plunging ranula passes through or behind mylohyoid to the neck as a soft submandibular or submental swelling",
+  "rn2": "Older texts: excise small, marsupialise large; recurrence common after marsupialisation alone; excision with the sublingual gland through the mouth, protecting the submandibular duct and lingual nerve, is preferred and cures most plunging ranulas",
+  "dm1": "Sublingual dermoid lies above mylohyoid, near midline, shines white; submental dermoid lies below mylohyoid under the chin; excised through the mouth or neck according to its relation to the muscle",
+  "lk1": "Premalignant lesion (leukoplakia, erythroplakia) vs condition (submucous fibrosis, lichen planus, iron deficiency), now oral potentially malignant disorders; list includes leukoplakia, erythroplakia, submucous fibrosis, chronic hyperplastic candidiasis, erosive and atrophic lichen planus, reverse-smoking palate, actinic cheilitis, sideropenic anaemia, pigmented lesions, discoid lupus",
+  "lk2": "Leukoplakia (WHO): a white patch that cannot be characterised as any other disease, a clinical term without histological meaning; exclude lichen planus, candidiasis, leukoedema, white sponge naevus; causes smoking, tobacco and areca chewing, alcohol, chronic trauma, candida, submucous fibrosis, Plummer-Vinson; buccal mucosa and commissures in India (quid site); mostly men in their forties",
+  "lk3": "Types: homogeneous (lowest risk), speckled (nodular, white nodules on red), erosive (erythroleukoplakia), proliferative verrucous leukoplakia (multifocal, warty, progressive, older women without usual risks, very high risk)",
+  "lk4": "Management: stop tobacco, areca, alcohol, remove sharp teeth; treat candida (miconazole) and review in 2 to 3 weeks; incisional biopsy from the reddest, most nodular or indurated area; mapping biopsies for large lesions; adjuncts (toluidine blue, autofluorescence, brush cytology) help choose site but never replace biopsy; photographs; mild or none: review, excise if persists; moderate or worse: excise or laser or cryo; retinoids, beta-carotene, vitamins A and E cause regression in a quarter to a half but relapse when stopped",
+  "lk5": "About a quarter show dysplasia; malignant change under 1% to 17.5%, about 5% older series and 9.5% in a meta-analysis; speckled, erosive and verrucous forms, floor of mouth and ventral tongue, and long follow-up carry highest risk; meta-analysis: lichen planus 1.4%, submucous fibrosis 5%, erythroplakia 33%, PVL 50%; excision has not been shown to prevent cancer so surveillance continues; WHO 2020 workshop advises biopsy of unexplained lesions with lifelong review",
+  "ep1": "Erythroplakia: velvety red, often depressed, sharp-edged patch on floor of mouth, ventral tongue, soft palate, gingivobuccal sulcus; thin poorly keratinised epithelium; most already severe dysplasia, CIS or cancer; risk many times leukoplakia; excision biopsy and close follow-up; biopsy the red",
+  "pg1": "Pigmented lesions: melanotic macules and naevi common; about a quarter of mucosal melanomas look benign at first, so new, enlarging or irregular palatal or gum pigmentation is biopsied",
+  "pt1": "Pitfalls: using leukoplakia as a histological diagnosis, marsupialising a ranula and leaving the sublingual gland, biopsying the white part of speckled leukoplakia, excising a pregnancy granuloma during pregnancy"
+ },
+ "cases": [
+  {
+   "id": "ob1",
+   "title": "A white patch where the quid sits",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 46-year-old man who has chewed betel quid with tobacco for twenty years has a white patch on the left buccal mucosa that does not wipe off. Part of it is red and nodular.",
+   "steps": [
+    {
+     "info": "A similar lesion is shown.",
+     "img": {
+      "k": "fig:d44-9",
+      "mod": "Clinical photo",
+      "cap": "Leukoplakia at the site where a quid of tobacco and lime was held.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 44.9"
+     },
+     "q": "Why is 'leukoplakia' not a histological diagnosis, and what must be excluded?",
+     "o": [
+      "It means carcinoma; nothing to exclude",
+      "Clinical term; exclude lichen planus, candida, leukoedema",
+      "It means dysplasia; exclude thrush only",
+      "Clinical term; exclude carcinoma only",
+      "It means keratosis; exclude melanoma only"
+     ],
+     "a": 1,
+     "ex": "The WHO defines leukoplakia as a white patch that cannot be characterised clinically or pathologically as any other disease; it says nothing about histology, and using it as a histological diagnosis is a named pitfall. Lichen planus (Wickham striae), candidiasis (thrush wipes off leaving a red base; hyperplastic candidiasis at the commissures partly responds to antifungals), leukoedema (vanishes on stretching), hairy leukoplakia (lateral tongue in HIV) and white sponge naevus must be excluded. Causes are smoking, tobacco and areca chewing, alcohol, chronic trauma, candida, submucous fibrosis and Plummer-Vinson syndrome; in India the buccal mucosa and commissures where the quid is held are commonest, mostly in men in their forties.",
+     "no": [
+      "It is a clinical term for an unexplained white patch.",
+      null,
+      "Dysplasia is a histological finding, not the meaning of the term.",
+      "Benign white conditions (lichen planus, candida, leukoedema) must also be excluded.",
+      "Several white conditions must be excluded."
+     ],
+     "f": [
+      "lk2",
+      "dd1",
+      "pt1"
+     ],
+     "sec": "Leukoplakia"
+    },
+    {
+     "q": "Which type is this, and where is the biopsy taken?",
+     "o": [
+      "Homogeneous; any white area",
+      "Speckled; the reddest, most nodular area",
+      "Speckled; the white part",
+      "Homogeneous; no biopsy needed",
+      "Verrucous; brush cytology instead"
+     ],
+     "a": 1,
+     "ex": "Types are homogeneous (uniform plaque, lowest risk), speckled or nodular (white nodules on red), erosive (erythroleukoplakia) and proliferative verrucous (multifocal, warty, relentless, often older women without the usual risks, very high risk). After removing irritants and treating candida (for example miconazole gel) with review in 2 to 3 weeks, an incisional biopsy is taken from the reddest, most nodular or indurated area; large lesions need mapping biopsies; a speckled or nodular lesion in a high-risk patient is biopsied promptly without waiting for a trial of antifungals; toluidine blue, autofluorescence and brush cytology help choose the site but never replace biopsy; photographs track change.",
+     "no": [
+      "Red nodular areas make it speckled, and the red is biopsied.",
+      null,
+      "Biopsying the white part is a named pitfall.",
+      "Biopsy grades dysplasia.",
+      "Adjuncts never replace biopsy."
+     ],
+     "f": [
+      "lk3",
+      "lk4",
+      "pt1"
+     ],
+     "sec": "Leukoplakia"
+    },
+    {
+     "q": "Biopsy shows moderate dysplasia. What is done?",
+     "o": [
+      "Observe only",
+      "Stop quid; excise or laser; lifelong review",
+      "Retinoids alone, then discharge",
+      "Radiotherapy",
+      "Discharge after excision"
+     ],
+     "a": 1,
+     "ex": "Stopping tobacco, areca and alcohol and removing sharp teeth lets many lesions regress. Mild or no dysplasia is reviewed and excised if it persists or changes; moderate dysplasia or worse is excised or ablated with laser or cryotherapy. Retinoids, beta-carotene and vitamins A and E cause regression in a quarter to a half, but lesions return when stopped; stopping tobacco remains the most effective prevention. Excision has not been shown in trials to prevent cancer, so surveillance continues, and a 2020 WHO workshop advised lifelong review.",
+     "no": [
+      "Moderate dysplasia or worse is excised or ablated.",
+      null,
+      "Lesions return when retinoids stop.",
+      "Not for dysplasia.",
+      "Excision does not prevent all cancers; surveillance continues."
+     ],
+     "f": [
+      "lk4",
+      "lk5"
+     ],
+     "sec": "Leukoplakia"
+    },
+    {
+     "q": "What is the overall malignant transformation rate of leukoplakia, and what raises it?",
+     "o": [
+      "Zero if the patch is homogeneous",
+      "About 9.5%; higher in red, verrucous types",
+      "Always about 50% for any leukoplakia",
+      "Lower than lichen planus",
+      "Unrelated to the grade of dysplasia"
+     ],
+     "a": 1,
+     "ex": "About a quarter show dysplasia, and the higher the grade the greater the risk. Quoted rates range from under 1% to 17.5%, about 5% in older series and about 9.5% in a recent meta-analysis, which also gave about 1.4% for lichen planus, 5% for submucous fibrosis, 33% for erythroplakia and 50% for proliferative verrucous leukoplakia. Speckled, erosive and verrucous forms, the floor of mouth and ventral tongue, and long follow-up carry the highest risk.",
+     "no": [
+      "Even homogeneous lesions carry some risk.",
+      null,
+      "50% is for proliferative verrucous leukoplakia.",
+      "Lichen planus is about 1.4%.",
+      "Higher grades carry greater risk."
+     ],
+     "f": [
+      "lk5"
+     ],
+     "sec": "Leukoplakia"
+    },
+    {
+     "q": "Which is a premalignant condition rather than a lesion?",
+     "o": [
+      "Leukoplakia",
+      "Submucous fibrosis",
+      "Erythroplakia",
+      "Speckled leukoplakia",
+      "Proliferative verrucous leukoplakia"
+     ],
+     "a": 1,
+     "ex": "A premalignant lesion is altered tissue in which cancer is more likely (leukoplakia, erythroplakia); a premalignant condition is a general state with increased risk (submucous fibrosis, lichen planus, iron deficiency). The WHO now groups both as oral potentially malignant disorders, including chronic hyperplastic candidiasis, erosive and atrophic lichen planus, reverse-smoking palate, actinic cheilitis, sideropenic anaemia, pigmented lesions and discoid lupus.",
+     "no": [
+      "That is a lesion.",
+      null,
+      "That is a lesion.",
+      "That is a lesion, not a general condition.",
+      "That is a lesion, not a general condition."
+     ],
+     "f": [
+      "lk1"
+     ],
+     "sec": "Leukoplakia"
+    }
+   ],
+   "take": "Leukoplakia is a clinical label, not a diagnosis. Biopsy the red, nodular area, stop the quid, and excise dysplasia, then keep him under review for life."
+  },
+  {
+   "id": "ob2",
+   "title": "Red worse than white",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 60-year-old smoker has a velvety red, slightly depressed patch with a sharp edge on the floor of the mouth. A second patient has a new irregular dark patch on the palate.",
+   "steps": [
+    {
+     "q": "What is the red lesion, and why does it matter?",
+     "o": [
+      "Thrush; antifungal treatment",
+      "Erythroplakia; often dysplasia or cancer",
+      "Haemangioma; observe it",
+      "Pyogenic granuloma; excise",
+      "Geographic tongue variant"
+     ],
+     "a": 1,
+     "ex": "Erythroplakia is a velvety red patch or plaque that cannot be characterised as any other disease, often slightly depressed with a sharp edge, on the floor of mouth, ventral tongue, soft palate and gingivobuccal sulcus; the redness is the vascular submucosa through thin epithelium. Most already show severe dysplasia, carcinoma in situ or invasive cancer when first seen, with a risk many times that of leukoplakia: excision biopsy and close follow-up. Red is worse than white: biopsy the red. The rule is to biopsy any growing, ulcerated, indurated or fixed lump, or any red, speckled or nodular patch.",
+     "no": [
+      "Thrush is white and wipes off.",
+      null,
+      "Haemangiomas are compressible, not velvety patches.",
+      "That is a lump on the gum.",
+      "That is on the dorsum and migrates."
+     ],
+     "f": [
+      "ep1",
+      "sm1"
+     ],
+     "sec": "Erythroplakia"
+    },
+    {
+     "q": "What should be done with the palatal pigmented patch?",
+     "o": [
+      "Reassure; naevi are common",
+      "Biopsy to exclude mucosal melanoma",
+      "Laser it off without histology",
+      "Photograph and review in two years",
+      "Antifungals"
+     ],
+     "a": 1,
+     "ex": "Benign melanotic macules and naevi are common, but about a quarter of mucosal melanomas look benign at first, so a new, enlarging or irregular pigmented lesion on the palate or gum is biopsied.",
+     "no": [
+      "A new, enlarging or irregular pigmented patch is biopsied.",
+      null,
+      "Histology is essential.",
+      "Too long a delay.",
+      "It is pigmented, not infective."
+     ],
+     "f": [
+      "pg1"
+     ],
+     "sec": "Pigmented lesions"
+    }
+   ],
+   "take": "A velvety red patch is erythroplakia, which is far worse than a white one and needs excision biopsy. A new irregular pigmented patch on the palate is biopsied to exclude melanoma."
+  },
+  {
+   "id": "ob3",
+   "title": "Swellings under the tongue and on the lip",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "Three young patients have oral swellings.",
+   "steps": [
+    {
+     "info": "A similar lesion is shown.",
+     "img": {
+      "k": "fig:d44-6",
+      "mod": "Clinical photo",
+      "cap": "A ranula: a translucent swelling under the tongue.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 44.6"
+     },
+     "q": "A 20-year-old man has a soft bluish translucent swelling to one side of the frenulum pushing the tongue up. What is it, and from which gland?",
+     "o": [
+      "Dermoid; midline remnant",
+      "Ranula; sublingual gland",
+      "Ranula; submandibular gland",
+      "Calculus; Wharton's duct",
+      "Mucocele; minor glands of the lip"
+     ],
+     "a": 1,
+     "ex": "A ranula is a cystic, translucent, bluish swelling in the floor of mouth to one side of the frenulum, pushing the tongue up, from obstruction of the ducts of the sublingual gland. A sublingual dermoid is white, opaque and doughy, in or near the midline, present from youth; a submandibular calculus is hard along Wharton's duct with pain and swelling at meals.",
+     "no": [
+      "A dermoid is white, opaque and doughy.",
+      null,
+      "It comes from the sublingual ducts.",
+      "A stone is hard and painful at meals.",
+      "A lip mucocele arises from labial glands; a cyst beside the frenulum is a ranula of the sublingual gland."
+     ],
+     "f": [
+      "rn1",
+      "dd2"
+     ],
+     "sec": "Ranula"
+    },
+    {
+     "info": "His MRI is shown.",
+     "img": {
+      "k": "bk9_26b",
+      "mod": "MRI T2",
+      "cap": "Axial T2 MRI: a plunging ranula (1) passes from the sublingual space through the mylohyoid by a narrow connection (2, the tail sign) to a larger part in the submandibular space (3).",
+      "src": "Dunnebier, Imaging for Otolaryngologists · Fig. 9.26 b"
+     },
+     "q": "Months later he has a soft swelling under the jaw. MRI is shown. What is it, and how is it treated?",
+     "o": [
+      "Plunging ranula; marsupialise",
+      "Plunging ranula; excise sublingual gland",
+      "Branchial cyst; neck excision",
+      "Submandibular abscess; incise and drain",
+      "Lymphangioma; observe and image"
+     ],
+     "a": 1,
+     "ex": "A plunging ranula passes through or behind the mylohyoid into the neck as a soft submandibular or submental swelling. Older texts describe excision for small ranulas and marsupialisation for large ones, but recurrence after marsupialisation alone is common; excision with the sublingual gland through the mouth, protecting the submandibular duct and lingual nerve, is preferred and cures most plunging ranulas. Marsupialising and leaving the sublingual gland is a named pitfall.",
+     "no": [
+      "Marsupialisation alone often recurs.",
+      null,
+      "The tail through mylohyoid points to a plunging ranula.",
+      "It is a cyst, not an abscess.",
+      "The tail sign shows a ranula."
+     ],
+     "f": [
+      "rn1",
+      "rn2",
+      "pt1"
+     ],
+     "sec": "Ranula"
+    },
+    {
+     "info": "A similar lesion is shown.",
+     "img": {
+      "k": "fig:d44-5",
+      "mod": "Clinical photo",
+      "cap": "(A) A mucocele of the lower lip. (B) A mucocele on the ventral surface of the tongue tip.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 44.5"
+     },
+     "q": "A teenager has a soft bluish swelling of the lower lip after biting it; it bursts and refills. What is done?",
+     "o": [
+      "Aspirate it repeatedly in clinic",
+      "Excise with the minor gland",
+      "Incise and drain the cyst",
+      "Laser the surface only",
+      "Antibiotics and warm rinses"
+     ],
+     "a": 1,
+     "ex": "A mucocele is a retention or extravasation cyst of a minor salivary gland, almost always on the lower lip after a bite: soft, bluish, translucent, bursting and refilling. It is excised with the underlying gland.",
+     "no": [
+      "It refills; excision with the gland is needed.",
+      null,
+      "Drainage leaves the gland, so it refills; excision with the gland is the treatment.",
+      "The gland must be removed.",
+      "It is not infective."
+     ],
+     "f": [
+      "mc1"
+     ],
+     "sec": "Mucocele"
+    },
+    {
+     "q": "A child has a white, doughy midline swelling under the tongue above the mylohyoid. How is it removed?",
+     "o": [
+      "Through the neck",
+      "Through the mouth",
+      "Marsupialisation",
+      "Aspiration",
+      "Observation for life"
+     ],
+     "a": 1,
+     "ex": "A sublingual dermoid lies above the mylohyoid, in or beside the midline, and shines white through the mucosa; a submental dermoid lies below the mylohyoid and bulges under the chin. Each is excised through the mouth or the neck according to its relation to the muscle.",
+     "no": [
+      "A sublingual dermoid above the mylohyoid is removed through the mouth.",
+      null,
+      "Dermoids are excised.",
+      "Its contents are thick keratin and the lining remains; it is excised.",
+      "It is excised."
+     ],
+     "f": [
+      "dm1"
+     ],
+     "sec": "Dermoid"
+    }
+   ],
+   "take": "A translucent swelling beside the frenulum is a ranula, treated by excising the sublingual gland. A lower-lip mucocele is excised with its minor gland, and a dermoid is removed through the mouth or neck depending on the mylohyoid."
+  },
+  {
+   "id": "ob4",
+   "title": "Lumps on gums, cheek and palate",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "Several patients with oral lumps attend the clinic.",
+   "steps": [
+    {
+     "info": "A similar lesion is shown.",
+     "img": {
+      "k": "fig:d44-4",
+      "mod": "Clinical photo",
+      "cap": "A pyogenic granuloma.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 44.4"
+     },
+     "q": "A woman in her first trimester has a soft red lump on the gum that bleeds on brushing. What is it, and when is it removed?",
+     "o": [
+      "Haemangioma; remove now",
+      "Pregnancy granuloma; only if it persists after delivery",
+      "Pyogenic granuloma; excise in pregnancy",
+      "Carcinoma; biopsy and excise now",
+      "Torus; leave"
+     ],
+     "a": 1,
+     "ex": "A pyogenic granuloma is reactive granulation after trauma or irritation, usually on the anterior gums: a soft red to purple lump that bleeds on touch, excised with little recurrence after complete removal. A pregnancy granuloma (epulis gravidarum) is identical, arises in the first trimester and regresses after delivery; it is excised only if it persists, because it recurs if removed during pregnancy. Excising it during pregnancy is a named pitfall.",
+     "no": [
+      "It is a pregnancy granuloma.",
+      null,
+      "It recurs if removed during pregnancy.",
+      "The setting points to pregnancy granuloma.",
+      "A torus is bony."
+     ],
+     "f": [
+      "st4",
+      "pt1"
+     ],
+     "sec": "Solid benign tumours"
+    },
+    {
+     "info": "A similar lump is shown.",
+     "img": {
+      "k": "fig:d44-1",
+      "mod": "Clinical photo",
+      "cap": "A fibroepithelial polyp in the left cheek (arrow).",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 44.1"
+     },
+     "q": "A woman has a smooth 1 cm lump on the cheek bite line. What is it?",
+     "o": [
+      "Papilloma",
+      "Fibroepithelial polyp",
+      "Lipoma",
+      "Granular cell tumour",
+      "Mucocele"
+     ],
+     "a": 1,
+     "ex": "A fibroma (fibroepithelial polyp) is a smooth, mucosa-covered lump about 1 cm across along the bite line of the cheek or on the tongue from chronic irritation, excised conservatively. A papilloma (third to fifth decades; palate, uvula, tongue, lips) is a small white pedunculated growth with finger-like projections from HPV 6 and 11, excised with rare recurrence.",
+     "no": [
+      "A papilloma is white with finger-like projections.",
+      null,
+      "A lipoma is soft and yellow.",
+      "That is usually on the dorsum of the tongue.",
+      "That is bluish and translucent on the lip."
+     ],
+     "f": [
+      "st1"
+     ],
+     "sec": "Solid benign tumours"
+    },
+    {
+     "q": "A painless, rubbery submucosal lump lies to one side of the hard palate. What is done?",
+     "o": [
+      "Observe; palatal lumps are benign",
+      "Biopsy; widely excise if adenoma",
+      "Remove as a torus",
+      "Marsupialise",
+      "Antibiotics"
+     ],
+     "a": 1,
+     "ex": "Pleomorphic adenoma is the commonest benign minor salivary tumour, usually a painless palatal lump; because a large proportion of minor salivary tumours are malignant, every palatal lump is biopsied and adenomas are widely excised to prevent recurrence. A torus palatinus is a midline bony outgrowth (commoner than torus mandibularis, which lies on the lingual mandible near the premolars, usually bilaterally); tori are harmless and removed only if they interfere with speech, chewing or dentures.",
+     "no": [
+      "A large proportion of minor salivary tumours are malignant.",
+      null,
+      "A torus is a midline bony outgrowth.",
+      "It is a solid tumour.",
+      "Not infective."
+     ],
+     "f": [
+      "st5",
+      "st3"
+     ],
+     "sec": "Solid benign tumours"
+    },
+    {
+     "q": "A firm nodule on the dorsum of the tongue shows pseudoepitheliomatous hyperplasia. Why the caution?",
+     "o": [
+      "It is always a carcinoma",
+      "Granular cell tumour mimics carcinoma",
+      "Squamous papilloma; HPV-driven",
+      "Invasive SCC; neck dissection",
+      "Schwannoma; nerve sheath tumour"
+     ],
+     "a": 1,
+     "ex": "A granular cell tumour is a firm submucosal nodule, usually on the dorsum of the tongue, once called a myoblastoma but derived from Schwann cells; pseudoepitheliomatous hyperplasia can be mistaken for carcinoma. It is excised. Congenital epulis is a related tumour on the gums of newborn girls. Neurofibroma and schwannoma (the tongue is a favoured site), lipoma, solitary fibrous tumour and verruciform xanthoma are excised.",
+     "no": [
+      "It is benign but can mimic carcinoma.",
+      null,
+      "A papilloma is exophytic with finger-like projections, not a firm submucosal nodule.",
+      "The hyperplasia is pseudoepitheliomatous over a benign tumour; treating it as SCC is the error.",
+      "A schwannoma lacks the overlying hyperplasia that mimics carcinoma."
+     ],
+     "f": [
+      "st5"
+     ],
+     "sec": "Solid benign tumours"
+    },
+    {
+     "q": "An infant has a soft, red, compressible tongue lump that appeared weeks after birth and is growing; another child has a diffusely enlarged tongue with clear surface vesicles (lymphangioma). Which is right?",
+     "o": [
+      "Both regress",
+      "Haemangioma may regress; lymphangioma does not",
+      "Sclerotherapy suits diffuse haemangioma",
+      "Lymphangioma is always fully excised",
+      "Propranolol treats lymphangioma"
+     ],
+     "a": 1,
+     "ex": "Haemangiomas occur mostly in children on the lip, tongue and cheek: soft, red or blue, compressible, bleeding when bitten (capillary, cavernous or mixed). Lesions present at birth are observed since many regress; propranolol and steroids help proliferating ones; large, persistent or growing lesions are treated by embolisation, laser or excision, and sclerotherapy works poorly in diffuse lesions; phlebectasia in older adults looks similar. Lymphangioma affects the anterior two-thirds of the tongue as a localised swelling or diffuse macroglossia, does not regress, and is excised if small or debulked if large.",
+     "no": [
+      "Lymphangioma does not regress.",
+      null,
+      "It works poorly in diffuse lesions.",
+      "Large ones are debulked.",
+      "It is for proliferating haemangiomas."
+     ],
+     "f": [
+      "st2",
+      "st3"
+     ],
+     "sec": "Solid benign tumours"
+    }
+   ],
+   "take": "A pregnancy granuloma is left until after delivery, a bite-line lump is a fibroepithelial polyp, and every palatal lump is biopsied. Granular cell tumour can mimic carcinoma, and a lymphangioma does not regress."
+  }
+ ]
+}

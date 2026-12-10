@@ -1,0 +1,337 @@
+{
+ "topic": "pharanat",
+ "facts": {
+  "pg1": "Pharynx: fibromuscular tube 12 to 14 cm from skull base to lower border of cricoid at C6; about 3.5 cm wide at the top narrowing to 1.5 cm at the pharyngo-oesophageal junction, the narrowest part of the gut after the appendix, where foreign bodies lodge; nasopharynx (C1), oropharynx (C2, upper C3), laryngopharynx (C3 to C6)",
+  "pg2": "Wall layers: mucosa (ciliated columnar in nasopharynx, squamous below), pharyngobasilar fascia (thick at skull base, filling the gap above the superior constrictor), muscular coat (outer constrictors, inner longitudinal), buccopharyngeal fascia",
+  "mu1": "Constrictors insert into the midline raphe, lower overlapping upper, all pharyngeal plexus (X): superior (hamulus, pterygomandibular raphe, mandible), middle (hyoid, stylohyoid ligament), inferior (thyroid and cricoid; thyropharyngeus and cricopharyngeus, the upper oesophageal sphincter, tonically closed); longitudinal: stylopharyngeus (only IX muscle), salpingopharyngeus, palatopharyngeus (posterior pillar, Passavant's ridge with superior constrictor fibres); all elevate pharynx and larynx",
+  "mu2": "Gaps: above superior constrictor (sinus of Morgagni) Eustachian tube, levator and tensor palati, ascending palatine artery; between superior and middle stylopharyngeus and IX; between middle and inferior internal laryngeal nerve and superior laryngeal vessels; below inferior the recurrent laryngeal nerve and inferior laryngeal vessels",
+  "mu3": "Killian's dehiscence between thyropharyngeus and cricopharyngeus: pouch forms there and an oesophagoscope can perforate it (gateway of tears); Laimer's triangle below cricopharyngeus and lateral Killian-Jamieson area",
+  "wr1": "Waldeyer's ring: adenoids, palatine, lingual and tubal tonsils, lateral pharyngeal bands, posterior wall nodules; B cells make secretory IgA, T cells cell-mediated immunity, plasma cells IgM and IgG; most active in childhood; no lasting deficit after removal",
+  "np1": "Nasopharynx: skull base to hard palate; roof and posterior wall basisphenoid and basiocciput to atlas; floor soft palate and nasopharyngeal isthmus; anterior choanae; lateral wall tubal opening about 1.25 cm behind the inferior turbinate, torus tubarius, fossa of Rosenmüller (commonest NPC site), salpingopharyngeal fold",
+  "np2": "Special features: adenoids grow until about six then atrophy; nasopharyngeal bursa (notochord contact; Thornwaldt disease); Rathke's pouch (anterior pituitary; craniopharyngioma); Passavant's ridge; lymph to retropharyngeal node of Rouvière and parapharyngeal, then upper deep cervical and spinal accessory, often bilateral; functions air, middle ear ventilation, velopharyngeal closure, resonance, mucus drainage",
+  "op1": "Oropharynx: hard palate plane to hyoid plane; anterior wall base of tongue, lingual tonsil and valleculae (between median and lateral glossoepiglottic folds, retention cysts); lateral wall tonsil between pillars; posterior wall C2 and C3; superior the soft palate undersurface; epiglottic tip and pharyngoepiglottic folds separate it from hypopharynx",
+  "op2": "Soft palate muscles: levator veli palatini (raises), palatoglossus, palatopharyngeus and musculus uvulae (vagus); tensor veli palatini (tightens, opens Eustachian tube) by V3; in a unilateral vagal palsy the uvula and palate are pulled to the healthy side on saying aah",
+  "op3": "Tonsil drains to the jugulodigastric node; oropharynx to the upper jugular chain, soft palate, walls and tongue base also via retropharyngeal and parapharyngeal nodes, tongue base bilaterally; functions passage, pharyngeal phase, speech, taste, immunity",
+  "hp1": "Hypopharynx: hyoid to lower cricoid (C3 to C6); piriform sinus (lateral food channel where fish bones lodge; lateral thyrohyoid membrane and thyroid cartilage, medial aryepiglottic fold, arytenoid, cricoid; internal laryngeal nerve under its mucosa, can be anaesthetised there and refers cancer pain to the ear); postcricoid region (carcinoma in women with Plummer-Vinson); posterior wall",
+  "hp2": "Piriform lymphatics pierce the thyrohyoid membrane to upper jugular nodes, so cancers often present with nodes; posterior wall to retropharyngeal and parapharyngeal; postcricoid to parapharyngeal, paratracheal and supraclavicular",
+  "nv1": "Motor: pharyngeal plexus (X) supplies all pharyngeal and palatal muscles except stylopharyngeus (IX) and tensor veli palatini (V3); sensory: nasopharynx V2, oropharynx IX (afferent limb of gag), hypopharynx internal laryngeal (X); referred otalgia via Jacobson's (IX) and Arnold's (X) nerves from tonsillitis, quinsy, tonsillectomy and cancers of tonsil, tongue base and piriform sinus",
+  "nv2": "Arteries: ascending pharyngeal, tonsillar and ascending palatine (facial), maxillary and lingual branches, inferior thyroid; veins pharyngeal plexus to pterygoid plexus and IJV; retropharyngeal space in front of prevertebral fascia to about T2 (or tracheal bifurcation) with nodes regressing after childhood; parapharyngeal inverted pyramid with post-styloid carotid, IJV, last four cranial nerves and sympathetic chain",
+  "sw1": "Oral phase voluntary: bolus pushed back; touching the anterior pillars triggers the pharyngeal phase via IX and X",
+  "sw2": "Pharyngeal phase involuntary, under a second, breathing stops: palate meets Passavant's ridge; vocal and false folds and arytenoids close the glottis and epiglottis tilts; larynx and hyoid rise and move forward; tongue base drives back and constrictors contract downwards; cricopharyngeus relaxes and is pulled open by laryngeal forward movement (most important)",
+  "sw3": "Oesophageal phase: primary peristalsis carries the bolus in about three to eight seconds and the lower sphincter relaxes; sensation V, IX, X; muscles V, VII, IX, X, XII; incoordination of pharyngeal contraction and cricopharyngeal relaxation underlies the pouch",
+  "ev1": "HPV-positive oropharyngeal cancer arises in reticulated crypt epithelium of tonsils and tongue base, giving small primaries and early cystic nodes; most oropharyngeal cancer in many Western countries, better prognosis, separate HPV staging since the eighth edition and kept in version 9; parapharyngeal compartment predicts tumour type",
+  "pt1": "Pitfalls: forgetting stylopharyngeus (IX) and tensor veli palatini (V3) as exceptions to vagal supply, placing valleculae in the hypopharynx, looking only at the ear in otalgia with a normal drum"
+ },
+ "cases": [
+  {
+   "id": "pa1",
+   "title": "The fish bone",
+   "kind": "On call",
+   "level": "Medium",
+   "stem": "A 45-year-old woman ate fried fish two hours ago and feels a sharp pain on the right side of her throat when she swallows. Her right ear also hurts. Flexible endoscopy shows pooling of saliva on the right.",
+   "steps": [
+    {
+     "info": "An endoscopic view of the hypopharynx is shown.",
+     "img": {
+      "k": "fig:d47-8",
+      "mod": "Endoscopic photo",
+      "cap": "Endoscopic view of the hypopharynx.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 47.8"
+     },
+     "q": "Saliva is pooling on the right beside the larynx. Where is the bone, and which nerve carries the ear pain?",
+     "o": [
+      "Vallecula; chorda tympani",
+      "Piriform sinus; internal laryngeal (vagal) referral",
+      "Postcricoid region; trigeminal referral",
+      "Nasopharynx; V2",
+      "Posterior pharyngeal wall; facial nerve"
+     ],
+     "a": 1,
+     "ex": "The piriform sinus on each side of the larynx, from the pharyngoepiglottic fold to the oesophagus, bounded laterally by the thyrohyoid membrane and thyroid cartilage and medially by the aryepiglottic fold, arytenoid and cricoid, is the lateral food channel where fish bones lodge. The internal laryngeal nerve runs under its mucosa, so it can be anaesthetised there, and through it a piriform cancer refers pain to the ear (the vagus supplies the ear via Arnold's nerve). The hypopharynx runs from the hyoid to the lower cricoid (C3 to C6), with the postcricoid region (carcinoma in women with Plummer-Vinson syndrome) and the posterior wall.",
+     "no": [
+      "Pooling beside the larynx points to the piriform sinus, and the chorda tympani carries taste, not referred pain.",
+      null,
+      "The lateral food channel is the piriform sinus.",
+      "Fish bones lodge lower.",
+      "The facial nerve does not refer pharyngeal pain."
+     ],
+     "f": [
+      "hp1",
+      "nv1"
+     ],
+     "sec": "Hypopharynx"
+    },
+    {
+     "q": "If it passes the piriform sinus, where is it next likely to stick, and why?",
+     "o": [
+      "Mid-oesophagus; widest part",
+      "Pharyngo-oesophageal junction; narrowest point",
+      "Nasopharynx; reflux upwards",
+      "Stomach; acid",
+      "Vallecula; above the epiglottis"
+     ],
+     "a": 1,
+     "ex": "The pharynx is a 12 to 14 cm fibromuscular tube from the skull base to the lower border of the cricoid at C6, about 3.5 cm wide above and narrowing to 1.5 cm at the pharyngo-oesophageal junction, the narrowest part of the gut after the appendix, which is why foreign bodies lodge there. Its parts lie in front of C1 (nasopharynx), C2 and upper C3 (oropharynx) and C3 to C6 (laryngopharynx).",
+     "no": [
+      "The pharyngo-oesophageal junction is narrowest.",
+      null,
+      "Swallowed objects go down.",
+      "The narrowest part is higher.",
+      "It has passed this level."
+     ],
+     "f": [
+      "pg1"
+     ],
+     "sec": "The pharynx in general"
+    },
+    {
+     "q": "During rigid oesophagoscopy, where is perforation most feared?",
+     "o": [
+      "Sinus of Morgagni",
+      "Killian's dehiscence",
+      "Fossa of Rosenmüller",
+      "Aortic arch constriction",
+      "Laimer's triangle"
+     ],
+     "a": 1,
+     "ex": "Killian's dehiscence is a weak triangle in the posterior wall between thyropharyngeus above and cricopharyngeus below, both parts of the inferior constrictor; mucosa herniates through it to form a pharyngeal pouch, and an oesophagoscope can perforate it (the gateway of tears). Laimer's triangle lies below cricopharyngeus and the Killian-Jamieson area laterally. Cricopharyngeus is the upper oesophageal sphincter, tonically closed at rest and relaxing on swallowing.",
+     "no": [
+      "That is above the superior constrictor.",
+      null,
+      "That is in the nasopharynx.",
+      "Perforation can occur there, but the classic weak point is the posterior wall above cricopharyngeus.",
+      "That lies below cricopharyngeus; Killian's dehiscence is the classic gateway of tears."
+     ],
+     "f": [
+      "mu3",
+      "mu1"
+     ],
+     "sec": "Muscles and gaps"
+    }
+   ],
+   "take": "Fish bones lodge in the piriform sinus and refer pain to the ear through the vagus. The pharyngo-oesophageal junction is the narrowest point, and Killian's dehiscence is where an oesophagoscope perforates."
+  },
+  {
+   "id": "pa2",
+   "title": "The deviated uvula",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 62-year-old man has a hoarse voice and nasal regurgitation of fluids. When he says 'aah', his palate and uvula move to the right. His gag is reduced on the left.",
+   "steps": [
+    {
+     "q": "Which nerve is weak, and on which side?",
+     "o": [
+      "Right vagus",
+      "Left vagus",
+      "Left trigeminal",
+      "Left facial",
+      "Left hypoglossal"
+     ],
+     "a": 1,
+     "ex": "With a unilateral vagal (pharyngeal plexus) palsy the uvula and palate are pulled towards the healthy side on saying 'aah'. Levator veli palatini (raises), palatoglossus, palatopharyngeus and musculus uvulae are supplied by the vagus; tensor veli palatini, which tightens the palate and opens the Eustachian tube, is the only palatal muscle supplied by V3.",
+     "no": [
+      "The uvula is pulled towards the healthy side.",
+      null,
+      "V3 supplies only tensor veli palatini, which does not deviate the uvula.",
+      "VII does not supply the palate.",
+      "XII supplies the tongue."
+     ],
+     "f": [
+      "op2"
+     ],
+     "sec": "Oropharynx"
+    },
+    {
+     "q": "Which pharyngeal muscle is spared by a vagal palsy?",
+     "o": [
+      "Superior constrictor",
+      "Stylopharyngeus",
+      "Cricopharyngeus",
+      "Palatopharyngeus",
+      "Salpingopharyngeus"
+     ],
+     "a": 1,
+     "ex": "The pharyngeal plexus (vagus) supplies all pharyngeal and palatal muscles except stylopharyngeus (glossopharyngeal) and tensor veli palatini (V3); forgetting the exceptions is a named pitfall. Sensation is V2 in the nasopharynx, IX in the oropharynx (the afferent limb of the gag), and the internal laryngeal branch of X in the hypopharynx. The constrictors insert into the midline raphe; the longitudinal muscles (stylopharyngeus, salpingopharyngeus, palatopharyngeus) elevate the pharynx and larynx.",
+     "no": [
+      "All constrictors are vagal.",
+      null,
+      "It is vagal.",
+      "It is vagal.",
+      "It is vagal."
+     ],
+     "f": [
+      "nv1",
+      "mu1",
+      "pt1"
+     ],
+     "sec": "Nerves, vessels and spaces"
+    },
+    {
+     "q": "Through which gap does the glossopharyngeal nerve enter the pharynx?",
+     "o": [
+      "Above the superior constrictor",
+      "Between superior and middle constrictors",
+      "Between middle and inferior constrictors",
+      "Below the inferior constrictor",
+      "Through Killian's dehiscence"
+     ],
+     "a": 1,
+     "ex": "Above the superior constrictor (the sinus of Morgagni) pass the Eustachian tube, levator and tensor veli palatini and the ascending palatine artery; between superior and middle constrictors, stylopharyngeus and IX; between middle and inferior, the internal laryngeal nerve and superior laryngeal vessels; below the inferior, the recurrent laryngeal nerve and inferior laryngeal vessels. The wall has mucosa, the pharyngobasilar fascia (filling the gap above the superior constrictor), the muscular coat and the buccopharyngeal fascia.",
+     "no": [
+      "That gap carries the Eustachian tube and palatal muscles.",
+      null,
+      "That carries the internal laryngeal nerve.",
+      "That carries the recurrent laryngeal nerve.",
+      "That is a weak area, not a nerve route."
+     ],
+     "f": [
+      "mu2",
+      "pg2"
+     ],
+     "sec": "Muscles and gaps"
+    },
+    {
+     "q": "Why does he regurgitate fluid into his nose?",
+     "o": [
+      "Cricopharyngeal spasm",
+      "Palate fails to meet Passavant's ridge",
+      "Glottic closure fails",
+      "Oesophageal peristalsis fails",
+      "Tongue weakness"
+     ],
+     "a": 1,
+     "ex": "In the involuntary pharyngeal phase (under a second, breathing stops) the soft palate rises to meet Passavant's ridge, closing the nasopharynx; the vocal and false folds and arytenoids close the glottis and the epiglottis tilts; the larynx and hyoid rise and move forward; the tongue base drives back and the constrictors contract downwards; cricopharyngeus relaxes and is pulled open mainly by the forward laryngeal movement. The oral phase is voluntary, triggered via IX and X when the bolus touches the anterior pillars; oesophageal peristalsis takes about three to eight seconds. Swallowing uses sensation from V, IX and X and muscles from V, VII, IX, X and XII; incoordination of pharyngeal contraction and cricopharyngeal relaxation underlies the pouch.",
+     "no": [
+      "Nasal regurgitation reflects failed velopharyngeal closure.",
+      null,
+      "That causes aspiration.",
+      "That causes retrosternal sticking.",
+      "That affects the oral phase."
+     ],
+     "f": [
+      "sw2",
+      "sw1",
+      "sw3"
+     ],
+     "sec": "Swallowing"
+    }
+   ],
+   "take": "In a vagal palsy the uvula is pulled to the healthy side, and stylopharyngeus (IX) and tensor veli palatini (V3) are spared. The palate fails to meet Passavant's ridge, so fluid comes back through the nose."
+  },
+  {
+   "id": "pa3",
+   "title": "Mapping the pharynx",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "An endoscopy and head and neck teaching session uses four patients.",
+   "steps": [
+    {
+     "info": "The endoscopic view is shown.",
+     "img": {
+      "k": "fig:d47-5",
+      "mod": "Endoscopic photo",
+      "cap": "Endoscopic view of the lateral wall of the nasopharynx.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 47.5"
+     },
+     "q": "Behind the torus tubarius on endoscopy lies a recess. What is it, and why does it matter?",
+     "o": [
+      "Sinus of Morgagni; tube passes",
+      "Fossa of Rosenmüller; commonest NPC site",
+      "Vallecula; retention cysts",
+      "Piriform sinus; fish bones",
+      "Rathke's pouch; craniopharyngioma"
+     ],
+     "a": 1,
+     "ex": "The nasopharynx runs from the skull base to the hard palate: roof and posterior wall on the basisphenoid and basiocciput, floor the soft palate and isthmus, anterior wall the choanae, and on the lateral wall the tubal opening about 1.25 cm behind the inferior turbinate, capped by the torus tubarius, with the fossa of Rosenmüller behind it (the commonest site of nasopharyngeal carcinoma) and the salpingopharyngeal fold. The adenoids grow until about six then atrophy; the nasopharyngeal bursa marks notochord contact (Thornwaldt disease); Rathke's pouch is the remnant of the anterior pituitary invagination (craniopharyngioma). Lymph drains to the node of Rouvière and parapharyngeal nodes, then the upper deep cervical and spinal accessory chains, often bilaterally. Functions include ventilation of the middle ear, velopharyngeal closure and resonance.",
+     "no": [
+      "That gap is above the constrictor, not a visible recess behind the torus.",
+      null,
+      "Valleculae are in the oropharynx.",
+      "That is in the hypopharynx.",
+      "That lies above the adenoid."
+     ],
+     "f": [
+      "np1",
+      "np2"
+     ],
+     "sec": "Nasopharynx"
+    },
+    {
+     "q": "A cyst lies between the median and lateral glossoepiglottic folds. Which region is it in?",
+     "o": [
+      "Hypopharynx (piriform region)",
+      "Oropharynx (vallecula)",
+      "Larynx (supraglottis)",
+      "Oral cavity (tongue base)",
+      "Nasopharynx above the palate"
+     ],
+     "a": 1,
+     "ex": "The oropharynx runs from the hard palate plane to the hyoid plane. Its anterior wall is the base of tongue with the lingual tonsil and the valleculae (between median and lateral glossoepiglottic folds, a site for retention cysts); the lateral wall the tonsil between the pillars; the posterior wall lies in front of C2 and C3; the superior wall is the undersurface of the soft palate. The epiglottic tip and pharyngoepiglottic folds separate it from the hypopharynx. Placing the valleculae in the hypopharynx is a named pitfall.",
+     "no": [
+      "Valleculae belong to the oropharynx.",
+      null,
+      "It is in front of the epiglottis.",
+      "It is behind the circumvallate papillae.",
+      "Far above."
+     ],
+     "f": [
+      "op1",
+      "pt1"
+     ],
+     "sec": "Oropharynx"
+    },
+    {
+     "q": "A small HPV-positive tonsil cancer presents with a large cystic neck node. Why?",
+     "o": [
+      "It arises in the larynx and spreads up",
+      "Arises deep in the tonsil crypts",
+      "A coincidental branchial cleft cyst",
+      "It drains only to the parotid",
+      "Keratinising tumour with cystic necrosis"
+     ],
+     "a": 1,
+     "ex": "HPV-positive oropharyngeal cancer arises in the reticulated crypt epithelium of the tonsils and tongue base, explaining small primaries and early cystic nodal metastases; it now accounts for most oropharyngeal cancer in many Western countries, carries a better prognosis and has separate HPV staging since the eighth edition, kept in version 9. The tonsil drains to the jugulodigastric node; the oropharynx to the upper jugular chain, with the palate, walls and tongue base also via retropharyngeal and parapharyngeal nodes and the tongue base bilaterally. Waldeyer's ring (adenoids, palatine, lingual and tubal tonsils, lateral bands, posterior wall nodules) is most active in childhood; B cells make secretory IgA and plasma cells IgM and IgG, and removal leaves no lasting deficit.",
+     "no": [
+      "It arises in the tonsil crypts.",
+      null,
+      "In an adult, a cystic node with a tonsil cancer is a metastasis until proven otherwise.",
+      "It drains to the jugulodigastric node.",
+      "HPV-positive tumours are typically non-keratinising; the cystic nodes reflect crypt origin."
+     ],
+     "f": [
+      "ev1",
+      "op3",
+      "wr1"
+     ],
+     "sec": "Oropharynx"
+    },
+    {
+     "q": "A piriform sinus cancer often first presents with a neck node. Why?",
+     "o": [
+      "It drains first to paratracheal nodes",
+      "Rich lymphatics to upper jugular nodes",
+      "It drains to the submental nodes",
+      "It drains only to the mediastinum",
+      "It drains to the retropharyngeal node only"
+     ],
+     "a": 1,
+     "ex": "The piriform sinus is richly supplied; its lymphatics pierce the thyrohyoid membrane to the upper jugular nodes, so its cancers often present with neck nodes. The posterior wall drains to retropharyngeal and parapharyngeal nodes, the postcricoid region to parapharyngeal, paratracheal and supraclavicular nodes. Blood comes from the ascending pharyngeal, facial, maxillary, lingual and inferior thyroid arteries. The retropharyngeal space runs in front of the prevertebral fascia to about T2 (or the tracheal bifurcation), with nodes regressing after childhood; the parapharyngeal space is an inverted pyramid whose post-styloid part holds the carotid, internal jugular vein, last four cranial nerves and sympathetic chain. Looking only at the ear in otalgia with a normal drum is a named pitfall.",
+     "no": [
+      "That is the postcricoid route; the piriform sinus drains through the thyrohyoid membrane to upper jugular nodes.",
+      null,
+      "Not the first echelon.",
+      "That is not its route.",
+      "The posterior wall drains there."
+     ],
+     "f": [
+      "hp2",
+      "nv2",
+      "pt1"
+     ],
+     "sec": "Hypopharynx"
+    }
+   ],
+   "take": "The fossa of Rosenmüller lies behind the torus and is the commonest NPC site. The valleculae are oropharynx, HPV tonsil cancers start in the crypts, and piriform cancers reach the neck nodes early."
+  }
+ ]
+}

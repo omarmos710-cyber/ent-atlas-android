@@ -1,0 +1,376 @@
+{
+ "topic": "earsurg",
+ "facts": {
+  "ov1": "Priorities: safe ear, dry ear, then hearing; hearing needs an intact drum, mobile chain, two mobile windows with acoustic separation, aerated middle ear with working tube, working cochlea",
+  "ov2": "Approaches: transcanal (Rosen) for stapes, small perforations and tympanotomy; endaural (Lempert) through the incisura terminalis; postaural (Wilde) for mastoid and anterior perforations; under two the mastoid tip is absent and the facial nerve superficial, so a shorter, more horizontal incision",
+  "g1": "Myringotomy indications: bulging painful AOM or complications, incomplete resolution, recurrent AOM, effusion, barotrauma, atelectasis, intratympanic access; posteroinferior for pus, anteroinferior or inferior for tubes, anterosuperior tubes stay longest",
+  "g2": "Complications: ossicle or high bulb injury, persistent perforation, blockage or extrusion, otorrhoea, granuloma, tympanosclerosis; look for a high bulb or aberrant carotid first; US guideline: grommets for bilateral effusion three months or more with hearing loss, not for under three months or recurrent AOM without effusion; NICE after three months of observation",
+  "m1": "Myringoplasty repairs the perforation alone (type I tympanoplasty also inspects the middle ear); temporalis fascia commonest, also perichondrium, cartilage (resists retraction), vein; cartilage 92% versus fascia 82% take with similar hearing",
+  "m2": "Underlay medial to remnant and malleus (narrow middle ear, anterior reperforation); overlay lateral to the fibrous layer (anterior blunting, pearls, lateralisation); paper patch or fat plug for small holes",
+  "m3": "Contraindications: active discharge, uncontrolled nasal allergy, otitis externa, squamous epithelium in the middle ear, only hearing ear, children under about three",
+  "t1": "Tympanoplasty eradicates disease and reconstructs hearing; Wullstein I graft on malleus, II on incus, III on stapes head, IV mobile footplate with round window shielded, V fixed footplate (Va lateral canal window, Vb footplate removed)",
+  "o1": "Commonest defect: long process of incus and incudostapedial joint (trauma also mostly incus); gap over about 30 dB a good indication; Austin-Kartush 0, A (malleus and stapes), B (malleus, no superstructure), C (no malleus, stapes), D both absent, E fixed head, F fixed stapes; MERI predicts results",
+  "o2": "Stapes present: incus interposition, PORP, bone cement, myringostapediopexy; footplate only: TORP or columella with shoe; titanium or hydroxyapatite covered with cartilage; PORP better (gap under 20 dB in 60 to 90% versus 30 to 80%); active implant if repeated failure; delay about six months after canal wall up",
+  "ma1": "MacEwen's triangle marks the antrum about 12 to 15 mm deep; Körner's septum may be mistaken for the antrum floor; landmarks: lateral canal, sinus plate, tegmen, digastric ridge, facial nerve",
+  "ma2": "Cortical (Schwartze): cells and antrum, canal wall and middle ear left; for mastoiditis and access for sac surgery, facial decompression, implants, translabyrinthine surgery",
+  "ma3": "Modified radical: canal wall lowered, attic, antrum and mastoid exteriorised, keeping drum remnant, working ossicles and tube, for attic and antral cholesteatoma; radical: everything exteriorised, tube plugged, for uncleared disease, failed surgery, some tumours, loss 50 dB or more",
+  "ma4": "Canal wall down cavities need a meatoplasty; obliteration with muscle or bone pâté reduces discharge but never buries disease; complications: facial injury, lateral canal fistula, dural injury and CSF leak, sigmoid bleeding, incus dislocation; about a quarter of radical cavities discharge",
+  "pr1": "Before: audiogram and forks, CT for cholesteatoma, revision and complications, other ear and tube function; after: keep water out, review at three and six weeks, graft epithelialised by six to eight weeks, cavities cleaned every four to six months in year one then yearly; endoscopic surgery reduces residual disease in some series",
+  "pit": "Pitfalls: repairing a discharging ear, mistaking Körner's septum for the antrum floor, burying cholesteatoma under obliteration"
+ },
+ "cases": [
+  {
+   "id": "es1",
+   "title": "A dry perforation to close",
+   "kind": "Theatre",
+   "level": "Hard",
+   "stem": "A 32-year-old has a dry central perforation of the right drum, which was discharging until a month ago. The gap is 20 dB. He also has uncontrolled hay fever and asks for surgery next week.",
+   "steps": [
+    {
+     "q": "What is the right plan?",
+     "o": [
+      "Operate next week as planned",
+      "Control the nasal allergy first",
+      "Repair now with a cartilage graft",
+      "Repair now, since the gap is small",
+      "Fit a hearing aid; never repair"
+     ],
+     "a": 1,
+     "ex": "Ear surgery's priorities never change: a safe ear first, a dry ear second, hearing third. For hearing, the middle ear needs an intact drum, a mobile chain, two mobile windows with acoustic separation, an aerated middle ear with a working tube, and a working cochlea. Contraindications to myringoplasty are active discharge, uncontrolled nasal allergy, otitis externa, squamous epithelium growing into the middle ear, an only hearing ear, and young children under about three. Get an audiogram and tuning forks before any ear operation, and check the other ear and Eustachian tube function. Repairing a drum while the ear is still discharging is a named pitfall.",
+     "no": [
+      "His allergy is uncontrolled, which contraindicates repair.",
+      null,
+      "Graft choice does not remove the contraindication of an uncontrolled nose.",
+      "A small gap does not override an uncontrolled nose.",
+      "Repair is appropriate once the nose is controlled."
+     ],
+     "f": [
+      "m3",
+      "ov1",
+      "pr1",
+      "pit"
+     ],
+     "sec": "Repairing the drum and chain"
+    },
+    {
+     "info": "His allergy is controlled. At surgery, the surgeon places temporalis fascia medial to the drum remnant and handle of malleus.",
+     "img": {
+      "k": "fig:d5-3",
+      "mod": "Diagram",
+      "cap": "Myringoplasty: (A) the underlay technique, with the graft medial to the annulus and supported by gelfoam; (B) the overlay technique.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 5.3"
+     },
+     "q": "Which technique is this, and what is its main risk?",
+     "o": [
+      "Overlay; risk of lateralisation",
+      "Underlay; risk of anterior reperforation",
+      "Underlay; risk of epithelial pearls",
+      "Overlay; risk of a narrow middle ear",
+      "Fat plug; risk of failure"
+     ],
+     "a": 1,
+     "ex": "Myringoplasty repairs a perforation alone, without inspecting or reconstructing the middle ear, which distinguishes it from a type I tympanoplasty. Temporalis fascia is the commonest graft; tragal perichondrium, cartilage (which resists retraction) and vein are alternatives. A meta-analysis found graft take of 92% with cartilage and 82% with fascia, with similar hearing, so cartilage is preferred for high-risk drums, retraction pockets and revision. In the underlay technique the graft goes medial to the drum remnant and handle of malleus, risking a narrow middle ear space and anterior reperforation. In the overlay technique the graft goes lateral to the fibrous layer after removing the epithelium, risking anterior blunting, epithelial pearls and lateralisation. Small holes are closed with a paper patch after cauterising the rim, or a fat plug.",
+     "no": [
+      "The graft is medial to the remnant, so this is underlay.",
+      null,
+      "Pearls are an overlay risk.",
+      "A narrow middle ear is an underlay risk, and this is underlay.",
+      "This is a fascia graft for a central perforation."
+     ],
+     "f": [
+      "m1",
+      "m2"
+     ],
+     "sec": "Repairing the drum and chain"
+    },
+    {
+     "q": "What is the aftercare?",
+     "o": [
+      "Swimming from the next day",
+      "Keep water out; review at three and six weeks",
+      "No follow-up is needed",
+      "Syringe the ear at one week",
+      "Review once at six months"
+     ],
+     "a": 1,
+     "ex": "Keep water out of the ear while a tube or graft is healing, and review repaired ears at about three and six weeks. The graft is fully epithelialised in six to eight weeks.",
+     "no": [
+      "Water must be kept out while the graft heals.",
+      null,
+      "Review is needed.",
+      "Syringing would damage the graft.",
+      "Earlier reviews at three and six weeks are advised."
+     ],
+     "f": [
+      "pr1"
+     ],
+     "sec": "Before and after"
+    }
+   ],
+   "take": "Operate only on a dry ear with a controlled nose. Underlay risks anterior reperforation, overlay risks blunting. Keep water out until the graft has healed (epithelialised by six to eight weeks)."
+  },
+  {
+   "id": "es2",
+   "title": "An eroded incus",
+   "kind": "Theatre",
+   "level": "Hard",
+   "stem": "A 40-year-old with chronic otitis media has a 35 dB air-bone gap. At tympanoplasty, the long process of the incus is eroded, and the malleus and a mobile stapes are intact.",
+   "steps": [
+    {
+     "q": "How is this classified, and what fits?",
+     "o": [
+      "Austin-Kartush D; TORP",
+      "Austin-Kartush A; PORP or interposition",
+      "Austin-Kartush F; stapedotomy",
+      "Austin-Kartush C; TORP",
+      "Austin-Kartush B; TORP"
+     ],
+     "a": 1,
+     "ex": "The commonest defect is erosion of the long process of the incus and the incudostapedial joint, from chronic otitis media or retraction, and trauma also most often damages the incus. An air-bone gap over about 30 dB is a good indication, though smaller gaps are accepted when surgery is needed for disease. The Austin-Kartush classification describes what remains: 0 all present; A malleus and stapes present; B malleus present, stapes superstructure absent; C malleus absent, stapes present; D both absent; E fixed ossicular head; F fixed stapes. The Middle Ear Risk Index adds scores for otorrhoea, perforation, cholesteatoma, ossicles, granulation or effusion, previous surgery and smoking to predict results. With a stapes present, options are incus interposition or a reshaped autograft, a PORP on the stapes head, bone cement (hydroxyapatite or glass ionomer) for a small incus defect, or myringostapediopexy.",
+     "no": [
+      "The malleus and stapes are present.",
+      null,
+      "The stapes is mobile.",
+      "The malleus is present.",
+      "The stapes superstructure is present."
+     ],
+     "f": [
+      "o1",
+      "o2"
+     ],
+     "sec": "Repairing the drum and chain"
+    },
+    {
+     "q": "If only the stapes remained and the graft were laid directly on its head, which Wullstein type would this be?",
+     "o": [
+      "Type I: graft on the incus",
+      "Type III: graft on the stapes head",
+      "Type IV: graft on the stapes head",
+      "Type II: graft on the stapes head",
+      "Type V: graft on the stapes head"
+     ],
+     "a": 1,
+     "ex": "Tympanoplasty eradicates middle ear disease and reconstructs hearing, with or without mastoidectomy. Wullstein's types: I, graft on the handle of malleus with the chain intact; II, graft on the incus with the malleus missing; III, graft on the stapes head (myringostapediopexy); IV, only a mobile footplate, with the graft shielding the round window and creating a small air pocket; V, a fixed footplate, with a window in the lateral canal (Va) or the footplate removed (Vb).",
+     "no": [
+      "Type I rests on the malleus handle with an intact chain.",
+      null,
+      "Type IV has only a mobile footplate, with the graft shielding the round window.",
+      "Type II rests on the incus.",
+      "Type V is for a fixed footplate."
+     ],
+     "f": [
+      "t1"
+     ],
+     "sec": "Repairing the drum and chain"
+    },
+    {
+     "info": "Another patient has only a footplate left.",
+     "img": {
+      "k": "fig:d5-5",
+      "mod": "Diagram",
+      "cap": "Hydroxyapatite and titanium partial and total prostheses.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 5.5"
+     },
+     "q": "What is used, and how do the results compare?",
+     "o": [
+      "A PORP, with equal results",
+      "A TORP, with poorer results than a PORP",
+      "Bone cement across the gap",
+      "No reconstruction is possible",
+      "Myringostapediopexy"
+     ],
+     "a": 1,
+     "ex": "With only the footplate, use a total ossicular replacement prosthesis (TORP) or autologous columella, sometimes with a footplate shoe for stability. Modern prostheses are titanium or hydroxyapatite, covered by a cartilage plate to prevent extrusion. A PORP gives better hearing than a TORP: an air-bone gap under 20 dB is reached in about 60 to 90% with a stapes and 30 to 80% without. An active middle ear implant such as the Vibrant Soundbridge is an alternative when reconstruction repeatedly fails. Reconstruction is often delayed about six months after canal wall up surgery for cholesteatoma, to coincide with the second look, and done primarily after trauma or for fixation.",
+     "no": [
+      "There is no stapes head for a PORP.",
+      null,
+      "Cement bridges small incus defects with a stapes present.",
+      "A TORP or columella can be used.",
+      "There is no stapes head."
+     ],
+     "f": [
+      "o2"
+     ],
+     "sec": "Repairing the drum and chain"
+    },
+    {
+     "info": "A trainee asks why his operation is called a tympanoplasty and not a myringoplasty.",
+     "q": "What is the difference?",
+     "o": [
+      "A myringoplasty also reconstructs the chain",
+      "A myringoplasty repairs the drum only",
+      "They are the same operation",
+      "A tympanoplasty never inspects the middle ear",
+      "A myringoplasty always needs a mastoidectomy"
+     ],
+     "a": 1,
+     "no": [
+      "It repairs the perforation alone.",
+      null,
+      "A type I tympanoplasty also inspects the middle ear.",
+      "Tympanoplasty eradicates disease and reconstructs hearing.",
+      "It is a repair of the drum alone."
+     ],
+     "ex": "Myringoplasty is repair of a perforation alone, without inspecting or reconstructing the middle ear. A type I tympanoplasty also examines the middle ear. Tympanoplasty eradicates middle ear disease and reconstructs the hearing mechanism, with or without mastoidectomy. Cartilage is preferred for high-risk drums, retraction pockets and revision (92% take, against 82% for fascia). Small holes can be closed with a paper patch or a fat plug.",
+     "f": [
+      "m1",
+      "t1",
+      "m2"
+     ],
+     "sec": "Repairing the drum and chain"
+    }
+   ],
+   "take": "An eroded incus with a stapes present takes a PORP or interposition. A TORP sits on the footplate and gives poorer results."
+  },
+  {
+   "id": "es3",
+   "title": "Into the mastoid",
+   "kind": "Theatre",
+   "level": "Hard",
+   "stem": "A registrar is performing mastoid operations on three patients: an 18-month-old with coalescent mastoiditis, an adult with attic and antral cholesteatoma and a working ossicular chain, and an adult with uncontrollable disease after two failed operations.",
+   "steps": [
+    {
+     "q": "Which incision suits the infant, and why?",
+     "o": [
+      "A standard long curved postaural incision",
+      "A shorter, more horizontal postaural incision",
+      "An endaural incision",
+      "A transcanal approach",
+      "Incise over the mastoid tip"
+     ],
+     "a": 1,
+     "ex": "The transcanal (Rosen) approach is for stapes surgery, small perforations and exploratory tympanotomy. The endaural (Lempert) approach extends canal incisions through the incisura terminalis, where there is no cartilage. The postaural (Wilde) approach is for mastoid surgery and anterior perforations. In children under two, the mastoid tip is absent and the facial nerve is superficial, so the incision is shorter and more horizontal. MacEwen's (suprameatal) triangle marks the antrum, about 12 to 15 mm deep in adults. Körner's septum, a persistent petrosquamous plate, can be mistaken for the floor of the antrum. Other landmarks are the lateral canal, sinus plate, tegmen, digastric ridge and facial nerve. Mistaking Körner's septum for the floor of the antrum is a named pitfall.",
+     "no": [
+      "Under two the mastoid tip is absent and the facial nerve superficial.",
+      null,
+      "In an infant the bony canal is undeveloped and endaural access is poor; a postaural incision is used.",
+      "The mastoid cannot be reached through the canal.",
+      "The facial nerve is superficial there in infants."
+     ],
+     "f": [
+      "ov2",
+      "ma1",
+      "pit"
+     ],
+     "sec": "Mastoid operations"
+    },
+    {
+     "q": "Which operation suits the adult with attic and antral cholesteatoma and a working chain?",
+     "o": [
+      "Radical mastoidectomy",
+      "Modified radical mastoidectomy",
+      "Cortical mastoidectomy",
+      "Myringoplasty alone",
+      "Obliteration over the disease"
+     ],
+     "a": 1,
+     "ex": "A cortical (Schwartze) mastoidectomy removes the air cells and opens the antrum, leaving the posterior canal wall and middle ear, for coalescent or masked mastoiditis and as access for sac surgery, facial decompression, cochlear implants and translabyrinthine surgery. A modified radical mastoidectomy lowers the posterior canal wall and exteriorises the attic, antrum and mastoid into one cavity, keeping the drum remnant, working ossicles and Eustachian tube, for cholesteatoma of the attic and antrum. A radical mastoidectomy exteriorises everything: the drum, malleus, incus and lining are removed and the tube plugged, for disease that cannot be cleared otherwise, failed surgery and some tumours, with a hearing loss of 50 dB or more. Get CT for cholesteatoma, revisions and suspected complications.",
+     "no": [
+      "A radical removes the drum, malleus, incus and lining and plugs the tube; his working chain should be kept.",
+      null,
+      "A cortical operation leaves the attic and middle ear disease behind.",
+      "The cholesteatoma must be removed.",
+      "Disease must never be buried."
+     ],
+     "f": [
+      "ma2",
+      "ma3",
+      "pr1"
+     ],
+     "sec": "Mastoid operations"
+    },
+    {
+     "q": "Which statement about cavities and complications is correct?",
+     "o": [
+      "Obliteration may cover residual disease",
+      "Every canal wall down cavity needs a meatoplasty",
+      "Cavities need no follow-up",
+      "A meatoplasty is optional",
+      "Radical cavities stay dry"
+     ],
+     "a": 1,
+     "ex": "Every canal wall down cavity needs a wide meatus for ventilation and cleaning. Obliteration with pedicled muscle, bone pâté or other material reduces discharge and care, but disease must never be buried under it. Complications of mastoid surgery are facial nerve injury, lateral canal fistula with vertigo and hearing loss, dural injury and CSF leak, sigmoid sinus bleeding and incus dislocation. About a quarter of radical cavities continue to discharge. Clean mastoid cavities every four to six months in the first year, then yearly. Endoscopic ear surgery improves views of hidden areas such as the sinus tympani and reduces residual cholesteatoma in some series. Burying cholesteatoma under an obliteration is a named pitfall.",
+     "no": [
+      "Disease must never be buried.",
+      null,
+      "Cavities are cleaned every four to six months in the first year.",
+      "It is essential for ventilation and cleaning.",
+      "About a quarter keep discharging."
+     ],
+     "f": [
+      "ma4",
+      "pr1",
+      "pit"
+     ],
+     "sec": "Mastoid operations"
+    }
+   ],
+   "take": "Use a shorter, more horizontal incision under two. Know what each mastoidectomy removes and keeps, and never bury cholesteatoma under an obliteration."
+  },
+  {
+   "id": "es4",
+   "title": "Grommets for a child",
+   "kind": "Paediatric",
+   "level": "Medium",
+   "stem": "A 4-year-old has had bilateral glue ear for four months with a documented 30 dB loss. His parents ask about grommets.",
+   "steps": [
+    {
+     "q": "Is he a candidate, and where is the tube placed?",
+     "o": [
+      "No; wait another year",
+      "Yes; anteroinferior tube",
+      "Yes; posterosuperior tube",
+      "No; only for recurrent AOM",
+      "Yes; posteroinferior tube"
+     ],
+     "a": 1,
+     "ex": "Myringotomy is indicated for acute otitis media with a bulging, painful drum or complications, incomplete resolution, recurrent acute otitis media, otitis media with effusion, barotrauma, atelectasis, and access for intratympanic treatment. The American guideline recommends grommets for children with bilateral glue ear for three months or more with documented hearing loss, and advises against them for a single episode under three months or for recurrent acute otitis media without effusion at assessment. NICE offers grommets or hearing aids after three months of active observation. Look for a vascular anomaly (a high jugular bulb or aberrant carotid) before cutting the drum. Cut posteroinferiorly for draining acute pus, and anteroinferiorly or inferiorly for effusion and tubes; an anterosuperior tube stays in longest.",
+     "no": [
+      "Four months with documented loss is enough.",
+      null,
+      "This risks the ossicles; posteroinferior is for draining pus.",
+      "Grommets are advised against for recurrent AOM without effusion.",
+      "Posteroinferior is for draining acute pus."
+     ],
+     "f": [
+      "g1",
+      "g2"
+     ],
+     "sec": "Myringotomy and grommets"
+    },
+    {
+     "info": "His tubes are shown.",
+     "img": {
+      "k": "fig:d10-4",
+      "mod": "Otoscopy",
+      "cap": "Grommets in the tympanic membrane.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 10.4"
+     },
+     "q": "Which complications should his parents know about?",
+     "o": [
+      "Facial nerve injury",
+      "Tympanosclerosis and persistent perforation",
+      "Ossicular dislocation in most",
+      "Permanent sensorineural loss",
+      "Cholesteatoma in most"
+     ],
+     "a": 1,
+     "ex": "The complications of myringotomy and grommets are injury to the ossicles or a high jugular bulb, persistent perforation, tube blockage or extrusion, otorrhoea, granuloma and tympanosclerosis. Keep water out while a tube is healing.",
+     "no": [
+      "Grommets are placed anteroinferiorly in the drum, away from the facial nerve.",
+      null,
+      "Ossicle injury is a rare risk, not common.",
+      "Grommets do not enter the inner ear; sensorineural loss is not an expected risk.",
+      "Cholesteatoma is not a common consequence."
+     ],
+     "f": [
+      "g2",
+      "pr1"
+     ],
+     "sec": "Myringotomy and grommets"
+    }
+   ],
+   "take": "Grommets are for bilateral glue ear of three months or more with hearing loss. Check for a high jugular bulb before cutting, and site the tube anteroinferiorly."
+  }
+ ]
+}
