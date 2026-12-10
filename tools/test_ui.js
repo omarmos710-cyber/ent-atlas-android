@@ -55,7 +55,9 @@ const server = http.createServer((req, res) => {
 
   const open = async (name, fn, arg) => {
     where = name;
-    try { await page.evaluate(fn, arg); await page.waitForTimeout(500); await page.evaluate(() => window.scrollTo(0, 1e6)); await page.waitForTimeout(250) }
+    try { await page.evaluate(fn, arg); await page.waitForTimeout(500); await page.evaluate(() => window.scrollTo(0, 1e6)); await page.waitForTimeout(250);
+      const failed = await page.evaluate(() => /could not load/.test((document.getElementById("view") || {}).textContent || ""));
+      if (failed) add("the screen says it could not load") }
     catch (e) { add("could not open: " + String(e).slice(0, 200)) }
   };
 
@@ -67,6 +69,10 @@ const server = http.createServer((req, res) => {
   for (const v of [...views, "imaging", "theatre", "more", "study"]) await open(v, v => go(v), v);
   for (const r of regions) await open("region:" + r, r => go("region:" + r), r);
   for (const t of ["cl:t-tonsil", "cl:t-lxanat", "cl:t-im_tb"]) await open(t, t => go(t), t);
+  // every clinical topic opens as an article without an error (a topic whose data breaks the page shows "could not load")
+  const topics = await page.evaluate(() => (window.CLINIC_DATA ? CLINIC_DATA.t.map(t => t.id) : []));
+  if (!topics.length) add("clinical topic list did not load");
+  for (const t of topics) await open("cl:t-" + t, t => go(t), "cl:t-" + t);
   // the clinical case bank: a topic's case list, its coverage map, and a case played through every decision
   const caseTopic = await page.evaluate(() => Object.keys(window.CASEIDX || {})[0] || "");
   if (!caseTopic) throw new Error("case bank index (hub/cases/index.js) did not load");
@@ -102,7 +108,7 @@ const server = http.createServer((req, res) => {
 
   await browser.close(); server.close();
   const shown = [...new Set(problems)];
-  const screens = views.length + 4 + regions.length + 3 + caseScreens + 1 + 3;
+  const screens = views.length + 4 + regions.length + 3 + topics.length + caseScreens + 1 + 3;
   if (shown.length) { console.log(`ui: ${shown.length} problem(s) over ${screens} screens\n  ` + shown.join("\n  ")); process.exit(1) }
   console.log(`ui: ${screens} screens opened, no errors, no failed requests, no blocked resources`);
 })().catch(e => { console.error(e); process.exit(1) });
