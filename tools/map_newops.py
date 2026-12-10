@@ -12,7 +12,17 @@ OPN = {3: "Recurrent respiratory papillomatosis", 20: "Percutaneous tracheostomy
  153: "Lateral canthotomy", 161: "Excision of head and neck skin cancer", 173: "Skin grafting", 180: "Facial reanimation",
  186: "Orbital and midface fractures", 189: "Choanal atresia and pyriform aperture stenosis", 190: "Midline nasal masses",
  194: "Subglottic stenosis", 197: "EXIT procedure", 201: "Branchial cleft cysts and sinuses", 205: "Paediatric cochlear implantation",
- 207: "Microtia", 208: "Ear canal atresia and stenosis", 209: "Otoplasty"}
+ 207: "Microtia", 208: "Ear canal atresia and stenosis", 209: "Otoplasty",
+ 6: "Medialisation laryngoplasty", 9: "Bilateral vocal fold immobility", 11: "Transoral laser microsurgery for laryngeal cancer",
+ 13: "Vertical partial laryngectomy", 17: "Total laryngopharyngectomy", 25: "Voice restoration after laryngectomy",
+ 33: "Transoral excision of oropharyngeal cancer", 35: "Transoral robotic surgery of the tongue base and pharynx",
+ 41: "Endoscopic nasopharyngectomy", 47: "Penetrating injury of the hypopharynx and cervical oesophagus",
+ 49: "Reconstruction of hypopharyngeal defects", 57: "Hyoid suspension", 59: "Maxillomandibular advancement",
+ 61: "The unknown primary", 63: "Superselective neck dissection", 72: "Parapharyngeal neural tumours",
+ 81: "Retrosternal goitre", 82: "Invasive thyroid cancer", 85: "Parathyroidectomy for secondary hyperparathyroidism",
+ 115: "Frontal sinus cranialisation", 148: "Stereotactic radiosurgery", 163: "Nasal reconstruction",
+ 178: "Nerve grafting", 179: "Eyelid reanimation", 181: "Marginal mandibulectomy", 185: "Mandibular fractures",
+ 187: "Orbital fractures", 193: "Laryngomalacia", 199: "Tracheal stenosis"}
 ADD = {  # syllabus topic title -> codes to add
  "Trauma to the ear, upper aerodigestive tract and neck": "c:earminor o:75 o:186",
  "Rhinosinusitis; orbital and intracranial complications": "o:152 o:109 o:111",
@@ -51,7 +61,23 @@ ADD = {  # syllabus topic title -> codes to add
  "Orbital disorders": "o:151 o:150 o:152 o:153",
  "Congenital abnormalities of the face": "o:209 o:207",
  "Skin cancer": "o:161 o:173 o:27",
- "Reconstruction": "o:173 o:180",
+ "Reconstruction": "o:173 o:180 o:163 o:181 o:178 o:179 o:49",
+ "Laryngology and voice disorders": "o:3 o:6 o:9",
+ "Head and neck malignancy of the upper aerodigestive tract, excluding the oral cavity": "o:11 o:13 o:17 o:25 o:33 o:35 o:41 o:49 o:61",
+ "Investigation and management of the neck lump": "o:61 o:63 o:72",
+ "Thyroid and parathyroid disease": "o:81 o:82 o:85",
+ "Obstructive sleep apnoea": "o:52 o:57 o:59",
+ "Sleep-related breathing disorders": "o:52 o:57 o:59",
+ "Craniocervical trauma in adults": "o:75 o:186 o:153 o:47 o:185 o:187",
+ "Trauma to the ear, upper aerodigestive tract and neck": "c:earminor o:75 o:186 o:47",
+ "Oral pathology": "c:mouthminor o:27 o:89 o:181",
+ "Airway pathology in childhood": "c:fona o:194 o:3 o:197 o:193",
+ "Airway obstruction in adults": "c:fona o:194 o:20 o:199 o:9",
+ "Facial palsy": "o:180 o:139 o:178 o:179",
+ "Lateral skull base tumours": "o:139 o:148",
+ "Rhinosinusitis; orbital and intracranial complications": "o:152 o:109 o:111 o:115",
+ "Nasal trauma and deformity": "o:96 o:186 o:187",
+ "Skin cancer": "o:161 o:173 o:27 o:163",
 }
 IDX = {"Tracheostomies": ["o:20"], "Paediatric endoscopies, including flexible": ["o:194", "o:3"], "Functional endoscopic sinus surgery": ["o:113"]}
 s = open(P, encoding='utf-8').read()

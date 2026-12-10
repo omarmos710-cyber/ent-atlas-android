@@ -6,10 +6,17 @@ Congenital and early-childhood hearing loss is about half genetic, a quarter env
 
 # Epidemiology | Proportions.
 About half of congenital sensorineural loss is genetic, about a quarter environmental and about a quarter unexplained. Of the genetic cases, about 70% are non-syndromic (mostly autosomal recessive) and 30% syndromic. Half of children with sensorineural loss have no risk factor at all, which is why screening must be universal.
+- **Numbers:** at least 1 in 500 newborns; 2 to 4 per 1000 on universal screening (profound loss about 4 per 10,000), rising to about 31 per 1000 by 18 years as late-onset genetic and acquired losses appear. Commoner than Down syndrome (about threefold), spina bifida and phenylketonuria: the commonest birth defect.
+- In developed countries, 70 to 80% of congenital loss is genetic; in children with a genetic cause, about 70 to 80% is non-syndromic and, of that, about 80% recessive, 15% dominant, 2 to 5% X-linked and about 1% mitochondrial.
+!differ How much congenital deafness is genetic
+Older texts: about half genetic, a quarter environmental, a quarter unknown.
+Cummings: 70 to 80% genetic in developed countries, as vaccination and neonatal care reduce acquired causes and panels find more genetic ones.
+Current practice: the share depends on the population; where infection, kernicterus and consanguinity are common (as in Egypt), environmental and recessive causes both run higher. Test everyone.
+!!
 
 # Etiology | Genes, infection and the newborn period.
 ## Genetic: non-syndromic
-*GJB2* mutations affecting connexin 26 (DFNB1) account for up to half of recessive non-syndromic deafness. Mitochondrial mutations (12S rRNA, 1555A>G) cause deafness after even a single dose of an aminoglycoside ([[t:sensori]]).
+*GJB2* mutations affecting connexin 26 (DFNB1) account for up to half of recessive non-syndromic deafness. Mitochondrial mutations (12S rRNA, 1555A>G) cause deafness after even a single dose of an aminoglycoside ([[t:sensori]]). The genes, inheritance patterns and tests are set out in [[@Genetics]].
 ## Genetic: syndromic
 The syndromes are listed in [[@Subtypes and variants/Syndromes]].
 ## Inner ear malformations
@@ -22,6 +29,11 @@ Postnatal | Meningitis | viral infections, otitis media with effusion, ototoxic 
 !!
 ### Cytomegalovirus
 The commonest non-genetic cause. The loss can be absent at birth and appear later, so a normal newborn screen does not exclude it.
+- **Numbers:** congenital infection in 0.5 to 1.7% of newborns; up to 20% have lasting disability, hearing loss above all. Loss in about a third (up to 75% in older series) of symptomatic and about 10% of asymptomatic infants; it progresses in about a fifth of those with loss at birth. Most infected babies look well, so diagnosis depends on testing.
+- **Diagnosis:** saliva or urine PCR **within 3 weeks** of birth (postnatal infection does not cause deafness). Saliva can be falsely positive from breast milk: sample at least 90 minutes after a feed and confirm a positive with urine. After 3 weeks, test the archived **dried blood spot** (sensitivity 34% in older work, about 73 to 77% now; positive in 5 to 27% of older children with unexplained loss).
+- **Screening strategies:** **hearing-targeted** testing of every baby who refers (Utah law, 2013; compliance over 90%; cost per case of CMV hearing loss found far lower) or **universal** screening (Ontario, Minnesota), which also finds babies who pass the hearing screen but will lose hearing later (targeted testing missed 43% of CMV-related loss at birth in one study).
+- **Evidence for treatment:** 6 weeks of intravenous ganciclovir in babies with CNS disease: no hearing worsened at 6 months against 41% untreated; at 1 year, 21% against 68%. Six months of oral valganciclovir started within the first month beat 6 weeks. Neutropenia is the main toxicity (grade 3 to 4 in 63% on ganciclovir). For **isolated hearing loss** there is no trial evidence (the ValEAR trial closed for lack of recruits).
+- **First test in the work-up:** test for congenital CMV first in any baby with unexplained sensorineural loss, then genetics (exome sequencing found a cause in 41% of bilateral, 23% of asymmetric and 18% of unilateral loss), then MRI if still unexplained; imaging first in auditory neuropathy.
 ### Meningitis
 Labyrinthitis ossificans can close the cochlea within weeks; test hearing and image quickly ([[t:fistula]]).
 ## Risk factors
@@ -42,16 +54,33 @@ No startle to loud sound, sleeping through noise, no babbling or no words by one
 !!
 ## Newborn screening
 ### Otoacoustic emissions
-How these tests work is covered in [[t:audio]]. They test the outer hair cells; quick and cheap. Absent with fluid or debris, or a cochlear loss. Normal in auditory neuropathy, which they therefore miss.
+How these tests work is covered in [[t:audio]]. They test the outer hair cells; quick and cheap. Transient emissions use clicks at about 80 dB SPL (a pass suggests hearing of 20 to 40 dB HL or better at 0.5 to 4 kHz); distortion product emissions use two tones at 55 to 65 dB SPL, largest at 2f1−f2. Absent with vernix, debris or fluid, or a cochlear loss. Normal in auditory neuropathy, which they therefore miss.
 ### Automated ABR
-Tests the pathway to the brainstem; used for NICU babies, who are at risk of auditory neuropathy.
+Tests the pathway to the brainstem with clicks at 30 to 45 dB HL through surface electrodes; slower and dearer, but with fewer referrals (one series: emissions 5.8%, two-stage 1.6%, ABR alone 0.8%). False-positive rates have fallen from 6 to 10% to 1 to 2%. It is required for NICU babies staying over 5 days, who are at risk of auditory neuropathy.
+### Organising screening
+- **Why universal:** screening only babies with risk factors finds at most half (in Colorado, 47% of deaf babies had no risk factor). Before screening, the average age at diagnosis was about 9 months and at aiding 13 months; with it, 3.5 and under 6 months.
+- **Timing:** screen at least 12 hours (ideally 24 to 48 hours) after birth to let the canal clear; rescreen once before diagnostic testing. **NICU over 5 days: automated ABR** is required.
+- **A pass is not the end:** 22 to 30% of children later found deaf passed the newborn screen (mild loss missed, late-onset loss, technique). A baby who refers on emissions but passes ABR in a two-stage programme had hearing loss in about a quarter in one series. Children with risk indicators need a diagnostic assessment by 24 to 30 months whatever the screen showed; and any parental concern about hearing or speech is itself an indication.
+!table Risk indicators for late-onset or progressive loss (JCIH)
+Group | Indicators
+Concern | Caregiver concern about hearing, speech, language or development
+Family | Permanent childhood hearing loss in the family
+NICU | ECMO, ventilation, ototoxic drugs or loop diuretics, exchange transfusion for jaundice
+Infection | In utero toxoplasmosis, rubella, CMV, herpes, syphilis; culture-positive meningitis and other postnatal infections
+Structure | Craniofacial anomalies including pinna, canal, tags, pits and temporal bone; syndromes with hearing loss
+Other | Neurodegenerative disorders; head injury (especially temporal bone fracture needing admission); chemotherapy
+!!
+- **Low-resource settings:** early discharge (sometimes 6 hours), home births, cost and travel cause most loss to follow-up; emissions are cheaper per test but their higher referral rate (10 to 33% in developing countries) raises downstream cost.
+### Fluid in a baby who referred
+Middle ear effusion is found in 55 to 65% of babies who refer, and it does **not** explain the result away: permanent loss was found in about 11% of those with fluid (against 20% without). Few effusions clear in the following months, and these babies are often lost to follow-up. One approach is grommets by about 3 months if fluid persists, sometimes with ABR under the same anaesthetic (though an ABR straight after grommet insertion can overestimate thresholds). Always document that hearing must be rechecked when the fluid clears.
 ## Diagnostic audiology
 ### ABR
-Ear-specific thresholds, under natural sleep or sedation.
+Ear-specific thresholds. **Frequency-specific tone-burst ABR** with air and bone conduction is the key test, plus tympanometry and emissions; a click ABR if there is no tone-burst response (to look for the cochlear microphonic of auditory neuropathy). Under about 6 months it can usually be done in **natural sleep** (keep the baby awake on the journey, feed on arrival); later, sedation or anaesthesia.
+- **ASSR** (continuous modulated tones, statistical detection, several frequencies at once) complements but does not replace ABR.
 ### Behavioural tests by age
 Exact ages vary between services; the tests themselves are described in [[t:audio]].
 - Under six months: behavioural observation.
-- Six to thirty months: visual reinforcement audiometry, which has largely replaced distraction testing (about six to eighteen months).
+- Six to thirty months (developmental age): visual reinforcement audiometry, with insert phones for ear-specific results, which has largely replaced distraction testing (about six to eighteen months).
 - From about thirty months to five years: play audiometry.
 - Older: conventional and speech audiometry.
 ## Finding the cause
@@ -72,6 +101,63 @@ Imaging | MRI of the internal auditory canals and brain; CT of the temporal bone
 Selected | ECG (long QT); urinalysis (Alport); thyroid function (Pendred); ophthalmology (Usher) | Syndromes
 !!
 Based on the NHS Newborn Hearing Screening Programme and BAPA/BAAP aetiology guidance, and the JCIH 2019 position statement.
+
+# Genetics | Genes, patterns and tests.
+## Inheritance in practice
+!table Inheritance patterns
+Pattern | Pedigree clues | Risk to a child
+Autosomal dominant | Every generation; father-to-son transmission; both sexes | 50% (reduced by incomplete penetrance; variable expressivity, as in Waardenburg)
+Autosomal recessive | Hearing parents, affected siblings; consanguinity | 25% affected, 50% carriers
+X-linked recessive | Affected males linked through hearing females; no father-to-son | Half the sons of a carrier mother; carrier females may have mild loss (skewed X-inactivation)
+Mitochondrial | Through the mother only, never the father; variable (heteroplasmy) | All children of an affected mother may carry it
+De novo | Sporadic case of a dominant condition | Low for siblings; 50% for the patient's own children (1 to 13% of genetic loss)
+!!
+Loci are named DFNA (dominant), DFNB (recessive) and DFNX (X-linked), numbered in order of discovery. The recurrence risk for a hearing couple with one deaf child is about 17.5%.
+## Non-syndromic genes worth knowing
+!table Non-syndromic genes and their audiograms
+Gene (locus) | Hearing | Points
+*GJB2*, connexin 26 (DFNB1) | Congenital, usually severe to profound, symmetric, stable | Up to 50% of recessive severe-profound deafness; potassium recycling gap junctions; normal temporal bones (no imaging needed for this reason); 35delG in Europeans (carrier rate 2.5%), 167delT in Ashkenazi Jews, 235delC in Japanese; excellent implant results
+*STRC*, stereocilin (DFNB16) | Congenital, flat, mild to moderate, stable | Commonest cause of mild to moderate recessive loss, second commonest genetic cause overall; large deletions, so panels must test copy number; deletion of neighbouring *CATSPER2* adds male infertility
+*SLC26A4*, pendrin (DFNB4) | Fluctuating, progressive | Enlarged vestibular aqueduct; Pendred syndrome if goitre
+*OTOF*, otoferlin (DFNB9) | Profound, auditory neuropathy pattern | Synaptic; implants work well; target of the first human gene therapy trials
+*KCNQ4* (DFNA2) | Progressive, high-frequency | Outer hair cell potassium channel; profound high tones by the fifth decade, low tones stop at moderate-severe
+*TECTA* (DFNA8/12) | Congenital, mid-frequency ("cookie-bite"), stable | Tectorial membrane; recessive *TECTA* (DFNB21) is severe to profound
+*COL11A2* (DFNA13) | Mid-frequency | Tectorial membrane collagen
+*WFS1* (DFNA6/14/38) | Low-frequency, slowly progressive | Recessive *WFS1*: Wolfram syndrome (diabetes, optic atrophy, deafness)
+*COCH* (DFNA9) | Adult-onset, progressive, with vestibular loss | Can mimic Ménière's disease
+*POU3F4* (DFNX2) | Mixed loss in boys | Incomplete partition type III: stapes surgery or implant causes a **gusher**; array may enter the internal auditory canal (image in theatre); check development
+*PRPS1* (DFNX1) | Progressive, males | Purine synthesis; spectrum to Arts syndrome
+Mitochondrial 12S rRNA 1555A>G | Profound after normal-dose aminoglycosides | 17 to 33% of aminoglycoside deafness; carrier rate over 0.2% in East and South Asians
+!!
+!pearl The audiogram suggests the gene
+Low-frequency loss: *WFS1*. Mid-frequency: *TECTA*. Flat mild-moderate: *STRC*. Progressive high-frequency, dominant: *KCNQ4*. Mixed loss in a boy with a wide internal auditory canal: *POU3F4*. Normal emissions, absent ABR: *OTOF*.
+!!
+## Genetic testing
+- **The test of choice:** after history, examination and audiometry, a **multigene panel** (all known non-syndromic genes plus Usher, Pendred and other mimics) or exome sequencing comes next, before the older battery of thyroid, urine, ECG and imaging, which is then targeted. Single-gene *GJB2* testing has been superseded.
+- **Yield:** about 40% overall, nearly 60% in a newborn with bilateral profound congenital loss; higher with early onset, symmetric loss and family history; lower with late, asymmetric or sporadic loss (where acquired causes dominate).
+- **Exome and genome sequencing** cost more and raise incidental findings, but are replacing panels.
+- **Counselling** before and after testing by a trained genetic counsellor; prenatal diagnosis (chorionic villus sampling at 10 to 12 weeks, amniocentesis at 15 to 18) or preimplantation diagnosis is possible once the family variant is known.
+- **What a diagnosis changes:** expected progression and aid strategy; referrals (eyes for Usher and Stickler, kidneys for Alport and BOR, cardiology for JLNS); theatre planning (gusher in *POU3F4*); implant prognosis (genes of the sensory cochlea, such as *GJB2* and *TECTA*, do better than neural ones such as *OPA1*); and trial eligibility. Gene therapy (viral vectors through the round window, with a canal or stapes vent) works in animals.
+### Which test finds what
+!table Which test finds what
+Test | Finds | Limits
+Karyotype | Aneuploidy (trisomy 21, 18, 13; Turner 45,X; Klinefelter 47,XXY), large rearrangements | Resolution only about 5 to 10 Mb
+FISH | A suspected deletion (22q11.2) | Misses deletions outside the probe
+Chromosomal microarray (array CGH or SNP array) | Deletions and duplications genome-wide | Not single-base changes
+MLPA | Copy number of chosen exons (*STRC*, 22q11.2) | Only what is targeted
+Sanger sequencing | One gene or variant (*GJB2*) | Costly beyond one or two genes
+Gene panel (massively parallel) | Hundreds of known genes at once, including some copy-number change | Only the genes on the panel
+Exome sequencing | All exons (about 1.5% of the genome, holding about 85% of disease variants) | Incidental and secondary findings; weaker for structural change
+Genome sequencing | Everything, including non-coding and structural variants | Cost, storage, harder interpretation outside coding regions
+!!
+- **Variant classes:** pathogenic, likely pathogenic, of **uncertain significance (VUS)**, likely benign, benign (ACMG). A VUS is not a diagnosis; it may be reclassified as knowledge grows, and testing the parents ("trio" analysis) helps.
+- **Incidental findings** are unrelated variants found by chance (some *EYA4* variants cause cardiomyopathy as well as deafness); **secondary findings** are actionable genes deliberately reported (*BRCA1*), usually only if the family opts in. Discuss these, and privacy and insurance implications, before testing.
+- **Mosaicism** and somatic variants need tissue, not blood: lymphatic malformations (*PIK3CA*, treatable with alpelisib in overgrowth syndromes) and Sturge-Weber (*GNAQ* in 90%).
+!differ The first-line work-up
+Older texts: CT and MRI, ECG, urinalysis, thyroid function, eye examination, CMV and genetics for every child.
+Cummings: genetic panel next in apparent non-syndromic loss, with other tests guided by the history, examination and result (ACMG and International Pediatric Otolaryngology Group guidance); an ECG is still sensible before an anaesthetic.
+In practice (BAPA/BAAP): CMV in the first 3 weeks, genetics, and imaging for most; ECG for severe-profound loss; other tests only when indicated.
+!!
 
 # Subtypes and variants | Syndromes and malformations.
 ## Syndromes
@@ -97,19 +183,72 @@ Down | Effusion, narrow canals | Conductive
 - Waardenburg type 1 has dystopia canthorum; type 2 does not.
 - Treacher Collins: lower lid coloboma; Goldenhar: upper lid.
 !!
+### The syndromes in detail
+- **Waardenburg** (1 in 10,000 to 20,000): type 1 *PAX3* with dystopia canthorum; type 2 no dystopia (*MITF* about 15%, *SNAI2*); type 3 (Klein-Waardenburg) type 1 plus upper limb anomalies; type 4 (Shah-Waardenburg) with Hirschsprung disease (*EDN3*, *EDNRB*, *SOX10*), the only recessive type. Congenital loss in 36 to 67% of type 1 and 57 to 85% of type 2; usually profound and stable; implants straightforward.
+- **Branchio-oto-renal** (1 in 40,000; 2% of profoundly deaf children; dominant, nearly full penetrance): loss in about 90%, mixed 50%, conductive 30%, sensorineural 20%; preauricular pits 82%; renal anomalies 25%; ossicular malformations, facial nerve dehiscence, hypoplastic cochlea, wide aqueducts. *EYA1* in about 25%, also *SIX1*, *SIX5*. Implant results are good.
+- **Stickler** (1 in 10,000): *COL2A1* (type 1, membranous vitreous, highest detachment risk), *COL11A1* (type 2, beaded vitreous), *COL11A2* (type 3, no eye disease), recessive *COL9A1-3*. Retinal detachment in about 50%, usually in adolescence; Robin sequence with cleft in 28 to 65%. Loss conductive (cleft) or sensorineural, worsening with age. Ophthalmology review is mandatory.
+- **HDR (Barakat)**, *GATA3*: hearing loss 97% (early, high-frequency, progressive), hypoparathyroidism 93% (tetany, fits), renal anomalies 72%. Check calcium and renal tract.
+- **NLRP3 autoinflammatory disease** (DFNA34): progressive high-frequency loss with enhancing cochlea on MRI, often with rash, joint and eye inflammation; **anakinra** halts and partly reverses it, so refer to rheumatology.
+- **Pendred** (7.5 to 10 per 100,000; perhaps 10% of hereditary deafness): goitre in the second decade, usually euthyroid; imaging always abnormal (enlarged aqueduct or Mondini); perchlorate discharge over 10% is insensitive, so test the gene.
+- **Usher** (up to 1 in 6000; half of combined deafness and blindness): type 1 profound congenital loss, absent vestibular function, retinitis pigmentosa in childhood (*MYO7A* in 75%); type 2 moderate-severe loss, normal balance, retinal disease from the third or fourth decade (*USH2A*, the commonest overall); type 3 progressive loss, variable balance and retina. It presents as non-syndromic loss, so panels include Usher genes.
+- **Jervell and Lange-Nielsen** (0.21% of congenitally deaf children; *KCNQ1*, *KCNE1*): beta-blockers and a defibrillator in selected cases; implants help but need a cardiac anaesthetic plan.
+- **Biotinidase deficiency:** fits, hypotonia, ataxia, rash, alopecia; deafness in at least 75% of symptomatic children. Biotin stops progression but does not reverse established loss. Think of it in a child with ataxia and progressive deafness.
+- **Refsum disease:** progressive loss, retinitis pigmentosa, neuropathy, ataxia, raised CSF protein; raised phytanic acid; treat with diet and plasmapheresis.
+- **Alport** (1 in 5000; X-linked 80%, *COL4A5*): haematuria; all affected males reach end-stage renal failure, before 30 if anterior lenticonus is present; symmetric high-frequency loss from late childhood. Early ACE inhibitors.
+- **Mohr-Tranebjaerg** (*TIMM8A*): progressive loss, then dystonia and visual loss.
+- **Mitochondrial syndromes** (hearing loss in 70%): MELAS (strial atrophy), MERRF, Kearns-Sayre (deletions; ophthalmoplegia, retinopathy, heart block; loss in 50%), and maternally inherited diabetes and deafness (3243A>G; 0.5 to 2.8% of diabetics).
 More on the syndromal child is in [[t:syndr]].
 ## Inner ear malformations
-- **Michel:** complete absence of the inner ear; no aid or implant can help.
-- **Mondini:** a cochlea of only one and a half turns, often with an enlarged aqueduct.
-- **Scheibe:** cochleosaccular dysplasia, the commonest.
-- **Alexander:** the basal turn alone, losing high tones.
-- **Bing-Siebenmann:** the membranous labyrinth fails to develop.
-- **Enlarged vestibular aqueduct:** fluctuating, progressive loss after minor head injury.
+- About **20%** of children with congenital sensorineural loss have a malformation visible on imaging (17 to 31% in series); the rest, over 90% of congenital deafness overall, have **membranous** malformations invisible on scans, mostly **Scheibe** (cochleosaccular) dysplasia.
+- The membranous labyrinth is shaped by the end of week 8; hair cells and nerves are mature by weeks 26 to 28, so a fetus hears in the last 2.5 to 3 months. Most bony malformations are **arrests of development** between weeks 4 and 8: the earlier the arrest, the worse the ear and the hearing.
+- Of radiological malformations, the cochlea is involved in 76%, the canals in 39% and the aqueduct in 32% (often combined). Most are bilateral; with a unilateral malformation, the "normal" ear has hearing loss in about half.
+- Hearing is often progressive in steps; **sudden drops** follow minor head injury. Vestibular symptoms occur in about 20%, and motor milestones are late, especially with absent canals. Some ears keep hearing above 8 kHz, beyond the audiogram.
+- First-trimester **aminoglycosides** can deafen the fetus (streptomycin for tuberculosis affected 35 of 72 exposed infants).
+!table Bony malformations from the earliest arrest
+Malformation | Arrest | Appearance | Hearing and implant
+Complete labyrinthine aplasia (Michel) | Week 3 | No otic capsule at all | Deaf; no implant (brainstem implant only); do not confuse with ossification, where a dense capsule is present
+Cochlear aplasia | Week 5 | Vestibule and canals only, no capsule anterior to the internal auditory canal | Deaf; brainstem implant
+Common cavity | Week 4 | One ovoid cyst (about 7 by 10 mm) **anterior** to the internal auditory canal | Usually poor; highest CSF leak risk; full-band electrodes
+Cochlear hypoplasia | Week 6 (about 15% of cochlear anomalies) | A bud of 1 to 3 mm off the vestibule | Variable, sometimes surprisingly good; short array
+Incomplete partition (over 50%) | Week 7 | Cochlea 5 to 6 mm high (normal 8 to 10 mm), septum partly or wholly missing | Average 75 dB; implants work
+Lateral canal dysplasia | Week 6 | Short, broad cyst joined to the vestibule; in 40% of malformed cochleae | Hearing often normal if the cochlea is normal; calorics reduced
+Canal aplasia | Before week 6 | No canals; a quarter as common as dysplasia | Mostly CHARGE
+!!
+!fig cu196-10 | Incomplete partition, after Sennaroglu. First, the normal cochlea with its septa. Second, type I, cystic without a modiolus. Third, type II, a normal basal turn with a cystic apex. Fourth, type III, septa present but no modiolus.
+- **Incomplete partition subtypes** (Sennaroglu): **IP-I** cystic, no modiolus or septa (gusher, risk of electrode entering the internal auditory canal); **IP-II** normal basal turn with a cystic apex, the true Mondini, usually with a large vestibule and aqueduct; **IP-III** septa present but no modiolus, with a bulbous internal auditory canal (X-linked *POU3F4*, the stapes gusher ear).
+- A common cavity lies anterior to the internal auditory canal; a dysplastic lateral canal lies posterior, which is how to tell them apart on axial CT.
+- **Canal dehiscence in children:** radiological superior or posterior canal dehiscence is common under 2 years (up to a third) and disappears by 3 to 7 years as bone matures; CT overcalls it. Usually asymptomatic.
+- **Internal auditory canal:** under **3 mm** suggests the nerve is absent or hypoplastic (a relative contraindication to implantation; facial twitching without hearing has followed); over 10 mm (wide) matters because of gushers and spontaneous CSF leaks, and contraindicates stapes surgery when the fundus looks deficient.
+- **Cochlear aqueduct enlargement** is almost certainly a myth: no histological aqueduct exceeds 0.2 mm at its narrowest, and "wide aqueducts" on scans are the normal funnel at the posterior fossa. Gushers come through the fundus of the internal auditory canal.
+- **Cochlear nerve aplasia** is a common cause of **single-sided deafness** in children, sometimes with a normal canal; MRI (T2, parasagittal through the canal) is the test. Image before implanting with a narrow canal, severe malformations, CHARGE or Möbius syndrome.
+- **Atresia** comes with inner ear anomalies in 12 to 22% (canals about 10%, cochlea about 5%); do not reconstruct an atretic ear with a malformed cochlea.
+- **Vascular anomalies:** a high jugular bulb is common and seldom causes symptoms (it may make the flap bleed or block a translabyrinthine route); an aberrant carotid in the middle ear must not be biopsied; an absent foramen spinosum suggests a **persistent stapedial artery** (0.02 to 0.5%), which may block the footplate or round window.
+- **The old eponyms, still examined:** *Michel* (complete labyrinthine aplasia: no aid or implant can help); *Mondini* (a cochlea of only one and a half turns, often with an enlarged aqueduct: incomplete partition type II); *Scheibe* (cochleosaccular dysplasia, a membranous anomaly and the commonest overall); *Alexander* (the basal turn alone, losing high tones); *Bing-Siebenmann* (the membranous labyrinth fails to develop).
+### Enlarged vestibular aqueduct
+Fluctuating, progressive loss, often after minor head injury.
 !differ Enlarged vestibular aqueduct
 Dhingra: Wider than 2 mm.
-Lee: 1.5 mm or more.
-In practice: Treat an aqueduct of 1.5 mm or more as suspicious. Advise avoiding contact sports and head injury; surgical closure of the aqueduct causes hearing loss.
+Lee: 1.5 mm or more (the original 1978 definition, at the midpoint).
+Cummings: the Cincinnati criteria, **1.0 mm or more at the midpoint or 2.0 mm or more at the operculum**, now preferred; the normal aqueduct is 0.4 to 1 mm at the midpoint.
+Current practice: Use the Cincinnati criteria. Advise avoiding head injury and barotrauma; surgical closure of the aqueduct or sac causes hearing loss.
 !!
+- The commonest visible malformation, found in about 7% (CT) to 12% (MRI) of children with **unilateral** loss. Isolated in about 40% in the first series; otherwise with a large vestibule, IP-II or hypoplasia.
+- **Hearing:** sensorineural or mixed, often asymmetric, with prelingual or perilingual onset, fluctuating or stepwise, after minor head injury or barotrauma; at least 40% eventually become profound. In one series 51% were stable, 28% fluctuated and 21% progressed. A **low-frequency air-bone gap with a normal middle ear** (third window) is typical: do not insert grommets for it.
+- **Vestibular symptoms** in 2 to 71%: unsteadiness, episodic vertigo, late walking (over 18 months), paroxysmal head tilt with vomiting.
+- **Genetics:** *SLC26A4* (pendrin, a chloride-bicarbonate exchanger in the endolymphatic sac) is the commonest known cause. In white North Americans, a quarter have two detectable mutant alleles (M2), a quarter one (M1) and half none (M0); in East Asia 67 to 90% are M2. The non-coding **CEVA** haplotype (carrier rate 5.6% in white people) is the missing second allele in most M1 patients. M2 means bilateral, more severe loss and the thyroid defect (Pendred); M0 makes a sibling's risk nearly nil, whereas M1 and M2 carry the 25% recessive risk. Testing the gene is safer than imaging siblings.
+- **Thyroid:** goitre appears in the second decade and is incompletely penetrant; ultrasound surveillance for M2 (and perhaps M1); levothyroxine for hypothyroidism; adequate iodine. The perchlorate test is no longer needed.
+- **Other associations:** branchio-oto-renal, Waardenburg, CHARGE, distal renal tubular acidosis with deafness (*ATP6V1B1*, *ATP6V0A4*), trisomies.
+- **Imaging:** MRI is preferred (no radiation; shows the enlarged sac, sometimes 2 cm across, and may detect it in infancy before the bony aqueduct is clearly enlarged); CT is equivalent for the aqueduct itself.
+- **Management:** helmets for cycling and skiing; avoid diving and hyperbaric oxygen; but no degree of restriction prevents progression, and a meta-analysis found trauma-related drops have little effect on overall decline. Steroids for sudden drops lack good evidence (spontaneous recovery is common). Endolymphatic sac obliteration or shunting **damages hearing** in about half. Aids, then implants, with results equal to normal cochleae; gushers in 10 to 35%, usually mild.
+### CSF leaks and meningitis
+- A **transotic CSF leak** needs two openings: from the subarachnoid space into the inner ear (usually a defect at the fundus of the internal auditory canal, present in about 10% of dysplastic ears) and from the inner ear to the middle ear (usually the stapes footplate, through a central defect bulging with arachnoid, or beside it). Common cavities carry the highest risk; Mondini ears have little. **Hyrtl's fissure** (tympanomeningeal) is a rare direct route.
+- Presents as **recurrent meningitis** (pneumococcus and meningococcus), often with otitis media as the trigger, or as clear fluid behind the drum or through a grommet. **Every child with recurrent meningitis needs CT of the temporal bones**; every child after one episode needs an audiogram, then CT if the hearing is abnormal.
+- **Repair:** with hearing, tympanotomy and grafting of the leak, then (if it fails) a posterior fossa plug of the internal auditory canal; without hearing, remove the footplate and pack the vestibule with muscle, or obliterate translabyrinthine; eustachian tube closure alone is a poor choice in children. Afterwards: head up 30 degrees, acetazolamide, fluid restriction and sometimes a lumbar drain.
+- **Prevention:** pneumococcal vaccination, parental education about meningitis, and avoiding contact sport and diving.
+### Perilymph fistula in children
+Controversial. Fistulae were found in 11% of explored ears in one series and 77% in another; hearing after repair was better in 3, unchanged in 21 and worse in 12 of 36. Neither β2-transferrin nor fluorescein reliably identifies perilymph. Explore only a child with a **malformed inner ear and sudden loss after a clear event** (head injury, pressure change, straining, sneezing); patch both windows. Traumatic pneumolabyrinth without leak, progression or vertigo can be observed.
+### Implants in malformed ears
+Spiral ganglion counts are lower (average about 11,500 against 25,000 to 35,000 normally), so results are useful but somewhat below average. Expect: an anomalous **facial nerve** (16%; monitor it), **CSF gusher** on opening (about 40% of malformed cochleae), the electrode entering the internal auditory canal (facial twitching at very low current: image before switch-on), facial stimulation (program out the contacts) and a higher meningitis risk.
 !anat s73_8 | The membranous labyrinth within the bony labyrinth, the structure that fails to form in these malformations.
 
 # Management | Hearing first, then language.
@@ -172,6 +311,7 @@ Children with risk factors need continued hearing checks even after passing the 
 - *Oxford Handbook of ENT and Head and Neck Surgery*, 3rd edition (2020), chapter 17.
 - Dhingra, *Diseases of Ear, Nose and Throat*, chapters 1 and 19.
 - K. J. Lee, *Essential Otolaryngology*, chapters 14 and 17.
+- *Cummings Otolaryngology: Head and Neck Surgery*, 8th edition, chapters 148, 184, 194, 196 and 197.
 ## Studies cited
 - Kimberlin et al., *NEJM* 2015: valganciclovir for congenital CMV.
 - Joint Committee on Infant Hearing, *J Early Hear Detect Interv* 2019: position statement.

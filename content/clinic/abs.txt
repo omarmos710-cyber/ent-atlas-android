@@ -5,15 +5,24 @@
 Acute rhinosinusitis is inflammation of the nose and paranasal sinuses lasting under 12 weeks with complete resolution; chronic disease is covered in [[t:crs]]. The term *rhinosinusitis* is preferred, because the nasal mucosa is always involved too. Most is viral and settles without antibiotics; only 0.5 to 2% of viral episodes become bacterial. Diagnosis is clinical, with CT kept for complications. The danger lies in the complications ([[@Complications]]), above all a swollen eye in a child with a cold.
 
 # Epidemiology | How often it turns bacterial.
-Only 0.5 to 2% of viral episodes become bacterial, and discoloured mucus alone does not mean bacteria. The maxillary and ethmoid sinuses are present at birth and the frontal appears around the sixth year, so ethmoiditis is the sinusitis of infants, and frontal sinusitis an adult disease.
+Only 0.5 to 2% of viral episodes become bacterial, and discoloured mucus alone does not mean bacteria. Children catch six to eight upper respiratory infections a year and adults two or three; about 7.5% of children's colds are complicated by bacterial sinusitis, and up to 9% of the US population has an episode of acute rhinosinusitis each year. The maxillary and ethmoid sinuses are present at birth and the frontal appears around the sixth year, so ethmoiditis is the sinusitis of infants, and frontal sinusitis an adult disease.
 
 # Etiology | Viruses, then bacteria.
 ## Viruses
-Rhinoviruses, influenza and parainfluenza viruses, spread by droplets, with an incubation of one to four days.
+Rhinoviruses, coronaviruses, influenza, respiratory syncytial virus and parainfluenza viruses, spread by droplets, with an incubation of one to four days. The virus inflames the mucosa, makes mucus thicker, slows ciliary beating and lowers oxygen tension in the blocked sinus, creating the conditions for bacterial overgrowth.
 ## Bacteria
-*Streptococcus pneumoniae*, *Haemophilus influenzae*, *Moraxella catarrhalis* and *Staphylococcus aureus*, with rising resistance to penicillin and macrolides. Anaerobes accompany dental infection. *Streptococcus anginosus* (milleri group) is the commonest organism in complicated sinusitis in older children and adolescents, with a tendency to form intracranial abscesses.
+Bacteria are grown in only about half of clinically bacterial cases.
+!table Organisms of acute bacterial rhinosinusitis
+Organism | Share of positive cultures | Note
+*Streptococcus pneumoniae* | 20 to 45% | Worse symptoms and CT changes than *H. influenzae*; falling since pneumococcal conjugate vaccination, with a shift to non-vaccine serotypes
+*Haemophilus influenzae* | 20 to 43% | Beta-lactamase-producing strains increasing: the reason for adding clavulanate
+*Moraxella catarrhalis* | 14 to 28% | Beta-lactamase producer
+*Staphylococcus aureus* | 8 to 11% | Once called a contaminant; community MRSA rising
+Others | Small numbers | *Streptococcus pyogenes*, Gram-negative bacilli, oral anaerobes (dental source)
+!!
+Resistance to penicillin and macrolides is rising. *Streptococcus anginosus* (milleri group) is the commonest organism in complicated sinusitis in older children and adolescents, with a tendency to form intracranial abscesses.
 ## Predisposing factors
-Viral infections, swimming and diving, dental infection, trauma, a deviated septum or concha bullosa, polyps, allergy, adenoids, immune deficiency and cystic fibrosis.
+Viral infections, swimming and diving, dental infection or dental procedures, trauma, nasal packing or a nasogastric tube, irritant chemicals and smoking (which impairs cilia), a deviated septum or concha bullosa, polyps, tumours and foreign bodies, adenoids, immune deficiency, cystic fibrosis and immotile cilia. Whether allergic rhinitis predisposes is still disputed.
 
 # Pathophysiology | Anatomy, and from virus to bacteria.
 ## Drainage
@@ -35,10 +44,24 @@ The virus damages cilia and epithelium; oedema blocks the ostia; secretions stag
 Nasal blockage, anterior or posterior discharge, facial pain or pressure, and reduced smell, with cough, fever, fatigue, dental pain, halitosis, headache or ear fullness.
 
 # Diagnosis | Clinical first, imaging for complications.
+## Clinical definition
+Two or more of the four cardinal symptoms, one of which must be **blockage** or **discharge** (anterior or posterior), the others being facial pain or pressure and reduced smell (cough counts in children); with endoscopic signs (polyps, mucopus or oedema mainly in the middle meatus) or CT changes in the ostiomeatal complex or sinuses where these are sought. The American consensus (ICAR:RS 2021) limits *acute* to 4 weeks or less; EPOS uses under 12 weeks.
+!table When to call it bacterial
+Guideline | Criteria
+American (AAO-HNS) | Symptoms persisting beyond 10 days without improvement, or worsening after 5 to 7 days of initial improvement
+EPOS 2020 | At least three of: fever over 38 °C, double sickening, one-sided disease (discharge), severe local pain, raised ESR or CRP
+!!
 ## Examination
-Nasal endoscopy shows pus in the middle meatus; a swab from the middle meatus can be cultured.
+Nasal endoscopy shows oedema and pus in the middle meatus.
+!fig cu39-1 | Endoscopic view of the right middle meatus in acute bacterial rhinosinusitis: swollen mucosa with pus tracking from the meatus. This is the finding that confirms the diagnosis and is the target for a guided swab.
+## Culture
+Maxillary sinus puncture was the traditional gold standard but is invasive and painful; an **endoscopically guided middle meatal swab** is as sensitive and specific and has replaced it. In practice culture is kept for treatment failure, immunocompromise and complications.
 ## Imaging
-Not needed for uncomplicated acute disease. CT of the sinuses (with contrast and of the orbits and brain) is requested when a complication is suspected or treatment fails. Plain radiographs (Waters' view) and transillumination are historical.
+Not needed for uncomplicated acute disease: plain films, CT and MRI add little to the clinical picture.
+!pearl Think of the teeth
+One-sided maxillary sinusitis, or opacity confined to the anterior sinuses (maxillary, anterior ethmoid and frontal), suggests an **odontogenic** source. Look for a periapical abscess on coronal and sagittal CT; the sinusitis will not settle until the tooth is treated.
+!!
+!fig cu39-2 | Odontogenic maxillary sinusitis. First, coronal CT with an opaque right maxillary sinus (asterisk) above a periapical abscess (arrow). Second, the parasagittal view of the same patient showing the abscess at the root apex in the sinus floor. CT of the sinuses (with contrast and of the orbits and brain) is requested when a complication is suspected or treatment fails. Plain radiographs (Waters' view) and transillumination are historical.
 !imaging | Maxillary, frontal and odontogenic sinusitis, and the orbital and intracranial complications on CT and MRI.
 ## Investigations: what and when
 !table Acute rhinosinusitis: investigations
@@ -55,16 +78,23 @@ Every orbital case | Visual acuity, colour vision, pupils, eye movements, repeat
 ## Classification by time
 !table Classification of rhinosinusitis
 Type | Duration
-Acute | Under 12 weeks, with complete resolution (older American texts: under 4 weeks)
+Acute | Under 12 weeks, with complete resolution (American texts and ICAR:RS 2021: 4 weeks or less)
 Chronic | 12 weeks or more
-Recurrent acute | 4 or more episodes a year, with symptom-free intervals
+Recurrent acute | 4 or more episodes a year, each lasting more than 7 to 10 days, with complete resolution between them
 Acute on chronic | Sudden worsening of chronic disease, returning to baseline
 !!
 EPOS 2020 dropped the term "subacute". Within acute rhinosinusitis it separates three phases:
 - **Common cold** (acute viral rhinosinusitis): symptoms for less than 10 days.
 - **Acute post-viral rhinosinusitis:** symptoms that worsen after five days or persist beyond ten.
 - **Acute bacterial rhinosinusitis:** at least three of discoloured discharge (often one-sided), severe local pain (often one-sided), fever above 38 °C, raised ESR or CRP, and "double sickening" (worsening after initial improvement). Severe symptoms from the start (high fever and purulent discharge) also suggest it.
-Only 0.5 to 2% of viral episodes become bacterial, and discoloured mucus alone does not mean bacteria.
+## Recurrent acute rhinosinusitis
+Four or more episodes a year, each lasting more than 7 to 10 days, with no symptoms or signs of chronic disease in between (EPOS 2020 and ICAR:RS). EPOS also asks for at least one episode to be documented by endoscopy or CT. It is less common than claimed: migraine and other primary headaches, allergic and non-allergic rhinitis and immune deficiency all mimic it, so try to examine the patient during an attack. It costs patients over 4 days off work a year.
+- **Medical:** nasal steroids, saline, treatment of allergy; the evidence is weak (grade 3 to 4).
+- **Surgery:** endoscopic sinus surgery or balloon dilation improves quality of life in those who fail medical treatment. Minimum criteria before surgery: four or more documented episodes a year, at least one confirmed on CT or endoscopy, a trial of nasal steroid (or loss of productivity), and shared decision-making.
+## Acute exacerbation of chronic rhinosinusitis
+A sudden worsening in a patient with known chronic disease, who, unlike recurrent acute disease, never clears completely between attacks. A virus usually starts it; bacterial load then rises while bacterial diversity falls, and anaerobes are common. Asthma and a high SNOT-22 predispose; polyps do not. The only placebo-controlled trial of co-amoxiclav showed no benefit, and topical steroids may help more ([[t:crs]]).
+## Acute invasive fungal rhinosinusitis
+It is grouped with the acute forms: a fulminant angioinvasive infection of the immunocompromised and of poorly controlled diabetics, rising after COVID-19, with 40 to 80% mortality; see [[t:afs]].
 ## Acute maxillary sinusitis
 ### Etiology
 Spread from a cold; swimming in contaminated water; dental infection from the premolar and molar roots, which lie close to the sinus floor, or a root pushed into the sinus, or an oroantral fistula after extraction; trauma.
@@ -92,13 +122,22 @@ Symptomatic: saline, analgesics (non-aspirin), short-term decongestants and flui
 - **Antibiotics:** watchful waiting is reasonable in mild disease with a safety net. Antibiotics are greatly overused (given to over 90% of patients in UK primary care in some series), and early antibiotics do not prevent complications; keep them for severe or clearly bacterial disease. Doxycycline or a respiratory quinolone in penicillin allergy.
 - **Saline irrigation.**
 - **Intranasal steroids:** reduce oedema and shorten the illness.
-- **Decongestants:** topical for a few days only; oral ones where safe.
-- **Antihistamines:** only with coexisting allergy, as they thicken mucus.
+- **Decongestants:** topical for a few days only; oral decongestants are not recommended (poor evidence, side effects).
+- **Antihistamines:** only with coexisting allergy; in non-allergic patients they do not help and the sedating ones dry and thicken mucus.
 - **Steam inhalation:** symptomatic relief.
+### Choosing and changing the antibiotic (American guidance)
+- **Empirical first line:** amoxicillin-clavulanate rather than amoxicillin alone, because of beta-lactamase-producing *H. influenzae* (IDSA).
+- **High-dose amoxicillin-clavulanate** for: areas with high rates of penicillin-non-susceptible pneumococci, severe infection, recent hospital admission or antibiotics in the past month, and immunocompromise.
+- **Not for empirical use:** macrolides (about 30% pneumococcal resistance), co-trimoxazole (30 to 40% resistance), and second- or third-generation oral cephalosporins alone.
+- **Penicillin allergy (adults):** doxycycline (not in children) or a respiratory quinolone (levofloxacin, moxifloxacin) in the US; clarithromycin in the UK. Children with non-type I penicillin allergy: a third-generation cephalosporin (cefixime or cefpodoxime) with or without clindamycin.
+- **No routine cover** for *S. aureus* or MRSA at the start; add it after failure or on culture.
+- **Duration:** 10 days or fewer, shorter in milder cases.
+- **Failure:** change the drug if worse at 72 hours or not better after 3 to 5 days. If there is no response to high-dose co-amoxiclav or a quinolone, question the diagnosis (allergy, chronic rhinosinusitis, facial pain) and refer to ENT.
 !differ First-line antibiotic
 Textbooks and the American guideline: Amoxicillin, with or without clavulanate, for five to ten days.
+Cummings: Amoxicillin-clavulanate as the first choice (IDSA, EPOS and ICAR:RS), high dose in at-risk groups; watchful waiting for uncomplicated disease.
 NICE (NG79, 2017): Phenoxymethylpenicillin for five days; a back-up prescription for symptoms beyond ten days, and an immediate antibiotic only for the systemically very unwell or those at high risk.
-In practice: Follow local guidance; in the UK, phenoxymethylpenicillin for five days when an antibiotic is needed.
+Current practice: Follow local guidance and resistance patterns; in the UK, phenoxymethylpenicillin for five days when an antibiotic is needed, co-amoxiclav for the very unwell or after failure.
 !!
 ### Drugs and doses
 !table Acute rhinosinusitis: drugs and doses
@@ -130,6 +169,13 @@ Drain an orbital abscess and the ethmoids, endoscopically or through an external
 # Complications | Local, orbital and intracranial.
 These are sequelae of rhinosinusitis, not separate diagnoses.
 !fig d38-1 | Complications of sinusitis.
+## How often, how and in whom
+- **Orbital** complications are the commonest (about 60 to 80%, up to 85% in some series), then **intracranial** (15 to 20%) and **bony** (about 5%). Conversely, sinusitis is the main cause of all orbital infection.
+- **Routes:** direct spread through a thin or dehiscent bony barrier, or through the **valveless ophthalmic veins** and thrombophlebitis of veins crossing the bone.
+- **Age follows sinus development:** orbital complications peak under about 7 years (the ethmoids are the best-developed sinuses at birth); intracranial complications peak in **adolescent boys**, as the frontal sinus enlarges and its diploic veins are rich. The sphenoid is rarely the source.
+- Sinusitis causes about 10% of all intracranial suppuration, and the **frontal sinus** is the commonest origin.
+- **Organisms:** polymicrobial in about three quarters. *S. anginosus* leads (about 18%), then *S. aureus* (about 12%), beta-haemolytic streptococci, coagulase-negative staphylococci and *H. influenzae*; anaerobes (*Peptostreptococcus*, *Prevotella*); MRSA possible.
+- Patients often have no history of allergy, nasal steroid use or recurrent infection.
 ## Local complications
 ### Mucocele and pyocele
 An expanding, mucus-filled sinus, from long-standing ostial obstruction, that slowly thins and erodes its bony walls; infected, it is a *pyocele* (mucopyocele). Frequency: frontal, ethmoid, maxillary, sphenoid.
@@ -155,6 +201,8 @@ IV | Orbital abscess | Pus within the orbit; severe proptosis, ophthalmoplegia, 
 V | Cavernous sinus thrombosis | Spread to the cavernous sinus; signs in both eyes
 !!
 !fig d38-7 | Orbital complications: (A) normal, (B) subperiosteal abscess, (C) orbital abscess.
+The *orbital septum*, a continuation of the periosteum from the orbital rim into the lids (to the levator aponeurosis above and the tarsal plate below), divides preseptal from postseptal infection: everything behind it threatens sight.
+!fig cu39-5 cu39-6 | First, bilateral preseptal cellulitis (Chandler I), worse on the right: lid swelling and discolouration with the eyes still open and moving. Second, an abscess pointing through the left upper lid; any collection with a closed, swollen eye needs vision and movements checked and a contrast CT.
 ### Displacement by the source
 An ethmoid subperiosteal abscess pushes the eye forward, down and out; a frontal one, down and out; a maxillary one, up and forward.
 ### Orbital apex and superior orbital fissure syndromes
@@ -173,9 +221,34 @@ Posterior ethmoid or sphenoid infection: deep orbital pain and paralysis of the 
 5. Headache, drowsiness or meningism: image the brain and involve neurosurgery.
 !!
 Admission, intravenous antibiotics and nasal decongestion; contrast CT. Drain a subperiosteal or orbital abscess (endoscopically or externally) when vision is threatened, there is no improvement in 24 to 48 hours, or the abscess is large.
+!path Orbital complication of acute sinusitis
+Swelling limited to the lids, vision and movements normal (Chandler I) | oral antibiotics and close review ; not better in 24 to 48 hours: contrast CT and ophthalmology
+Any postseptal sign (Chandler II to V) | admit ; IV antibiotics ; contrast CT ; ophthalmology now
+Small medial subperiosteal abscess, normal vision, no comorbidity | IV antibiotics for 48 hours (favoured in children) ; drain if not improving
+Reduced acuity, relative afferent pupil defect, or no improvement at 48 hours | surgery: drain the abscess and the sinuses, send cultures
+Subperiosteal abscess | endoscopic drainage alone usually suffices
+Orbital abscess | combined endoscopic and external drainage, possibly with orbital decompression
+Cavernous sinus thrombosis | drain all involved sinuses on both sides, including the sphenoid ; anticoagulation is controversial (bleeding risk)
+!!
+- **Systemic steroids are not recommended** for orbital complications.
+- CT is a guide to surgery, secondary to the examination: CT and operative findings disagree in up to 15% of orbital cases, and CT is worse at showing intracranial spread.
+- Blood count in all; blood cultures for severe orbital and all intracranial cases. Ceftriaxone is the usual empirical choice, with metronidazole when intracranial; adjust to cultures. Add decongestants, saline and nasal steroids.
 !anat nd105_16 | Orbital veins draining to the cavernous sinus and pterygoid plexus: the valveless route for spread.
 ## Intracranial complications
-Meningitis, extradural, subdural and brain (frontal lobe) abscess, and cavernous sinus thrombosis, from the frontal, ethmoid and sphenoid sinuses.
+Meningitis, extradural, subdural and brain (frontal lobe) abscess, and cavernous and superior sagittal sinus thrombosis, from the frontal, ethmoid and sphenoid sinuses. There is no staging system. Fever and headache after a cold are the usual start; altered consciousness, seizures, meningism, focal deficits and signs of raised pressure (vomiting, papilloedema) are the warning signs.
+!table Intracranial complications: how they present
+Complication | Features
+Meningitis | Among the commonest; fever, headache, neck stiffness, photophobia, confusion
+Extradural abscess | Less common than the others and mild: headache and low fever, often no deficit; crescent-shaped collection on CT; may progress to the others
+Subdural empyema | Most often caused by sinusitis; fever, headache, meningism, lethargy and focal signs with **rapid deterioration**; a neurosurgical emergency; frontal empyema may change mood or personality
+Brain abscess | Fever, headache, vomiting, seizures, focal deficits; at the grey-white junction; 40% have normal consciousness, yet about 20% die; ring-enhancing capsule on MRI
+Pott's puffy tumour | Frontal bone osteomyelitis with a fluctuant subperiosteal forehead collection; often with another intracranial complication
+!!
+### Management
+- **Contrast MRI** (better than CT for brain and early marrow change) and neurosurgery.
+- Lumbar puncture only after imaging when there are focal signs (risk of coning).
+- Once the brain is involved antibiotics alone are not enough: drain the sinuses and the intracranial collection, at the same sitting where possible.
+- Unlike orbital disease, **systemic steroids may help** here (cerebral oedema; hearing in meningitis).
 ### Cavernous sinus thrombosis
 Spread through the valveless ophthalmic veins from the ethmoids, sphenoid, orbit, the danger area of the face, or the pharynx. Abrupt onset with rigors; both eyes become involved; chemosis and proptosis; sequential palsies of the third, fourth and sixth nerves up to total ophthalmoplegia; a fixed, dilated pupil; reduced V1 sensation; papilloedema. Diagnosed with contrast CT or MRI.
 !table Orbital cellulitis or cavernous sinus thrombosis?
@@ -201,6 +274,9 @@ Infected discharge running down the pharynx causes pharyngitis, laryngitis and b
 - **Chandler's classification** and the direction of eye displacement.
 - **Mucocele and Pott's puffy tumour.**
 - **Orbital cellulitis versus cavernous sinus thrombosis.**
+- **Indications to drain** an orbital abscess (falling acuity, afferent pupil defect, no improvement at 48 hours) and why steroids are avoided in orbital but may help in intracranial disease.
+- **Recurrent acute versus acute exacerbation of chronic** rhinosinusitis, and the minimum criteria for surgery in recurrent disease.
+- **Odontogenic sinusitis:** one-sided or anterior-sinus disease, look at the teeth.
 !!
 ## Common pitfalls
 !pit

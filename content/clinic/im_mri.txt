@@ -8,7 +8,9 @@ On a **T2-weighted** image, **fluid is bright**. CSF, oedema, cysts, retained se
 !draw mri-signal | Schematic brightness of common tissues on T1, T2, post-gadolinium T1 with fat suppression, and diffusion. Abscess and cholesteatoma are the two classic "bright on diffusion" lesions in ENT.
 ## Fat suppression
 Fat is bright on T1 and fairly bright on T2, so it can hide oedema and enhancing tumour lying in fat (in the orbit, neck, skull base marrow). **Fat suppression** removes its signal. **STIR** (short tau inversion recovery) is a robust fat-suppressed T2 for oedema and inflammation; **fat-saturated T2** and **fat-saturated post-contrast T1** are standard in head and neck protocols, because enhancing tumour and perineural spread show as bright against dark fat.
+- **Methods:** STIR nulls fat reliably over large areas and is good for the orbit but cannot be used after gadolinium (enhancing tissue is nulled too); frequency-selective fat saturation (SPIR, chemical fat-sat) is used with post-contrast T1 but can fail near air and metal; Dixon water-fat separation is robust in the neck.
 ## Gadolinium
+Gadolinium agents are graded by their risk of nephrogenic systemic fibrosis in renal failure (linear ionic agents highest, macrocyclic lowest); most cases followed the high-risk group in patients with severe kidney disease.
 Intravenous gadolinium shortens T1, so tissues with a blood supply or a broken blood–brain barrier become bright on T1. **Post-gadolinium T1 with fat suppression** is the workhorse for tumours, inflammation, meningeal and **perineural spread**, and for schwannomas in the IAC ([[t:vs]]). Always compare with the pre-contrast T1: something bright *before* contrast is not enhancing.
 !fig di1252-1 | A small vestibular schwannoma in the internal auditory canal. Left: post-gadolinium T1 with fat suppression, the tumour enhances, with a cap of CSF lateral to it at the fundus. Right: CISS, the tumour is a dark filling defect in bright CSF; the screening sequence for asymmetric hearing loss.
 
@@ -52,6 +54,7 @@ Lipoma or dermoid fat | Bright | Bright, suppresses with fat-sat | None | No res
 
 # Practicalities | Safety and limitations.
 ## When MRI is not the answer
+A head and neck MRI takes 30 to 45 minutes of lying still, which sick, breathless or claustrophobic patients and children may not manage; swallowing and breathing degrade images of the larynx and hypopharynx.
 MRI is slow, so motion degrades it, and children often need sedation. It shows **cortical bone poorly**, so fine bony detail (ossicles, the otic capsule, sinus walls, fractures) belongs to CT; the two are complementary in the skull base and in cancer. Check for pacemakers, some cochlear implants and other implants, metal foreign bodies in the orbit, and claustrophobia. Cochlear implant magnets ([[t:rehab]]) cause large artefacts and may need removal or a special protocol. Gadolinium is avoided in pregnancy and in severe renal impairment.
 !flag Do not miss
 - Calling a bright-on-T1 lesion "enhancing" without looking at the pre-contrast T1.
@@ -78,3 +81,7 @@ MRI is slow, so motion degrades it, and children often need sedation. It shows *
 - Ordering MRI to look at ossicles or a fracture.
 - Forgetting cochlear implants and other implants on the safety form.
 !!
+
+# Sources | Where this topic comes from.
+## Books
+- *Cummings Otolaryngology: Head and Neck Surgery*, 8th edition, chapter 8.

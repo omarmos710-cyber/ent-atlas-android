@@ -34,11 +34,23 @@ Complete or total | 95 dB or more
 !differ Grading systems
 Dhingra: Uses the older WHO scale averaged over 500, 1000 and 2000 Hz, with 0 to 25 dB counted as normal and 91 dB or more as profound.
 WHO 2021: The World Report on Hearing lowered the threshold for normal hearing to under 20 dB, added 4000 Hz to the average and added a complete hearing loss grade, because even mild losses affect communication. Many British services use the British Society of Audiology bands, in which normal hearing is up to 20 dB.
-In practice: grade with the 2021 WHO table above, and know the older scale because older texts and exam questions still use it.
+Current practice: grade with the 2021 WHO table above, and know the older scale because older texts and exam questions still use it.
 !!
 !fig d5-8 | Classification of hearing loss by threshold. Most people with normal hearing have thresholds between −10 and +10 dB.
 
 # Conductive loss | Sound that cannot get in.
+## How the outer and middle ear amplify sound
+Air has a low impedance and cochlear fluid a high one; without the middle ear almost all sound energy would bounce off the oval window. The middle ear matches the two.
+!table The sound-conducting gains
+Component | Mechanism | Gain
+Pinna | Collects sound over an arc of about 135 degrees | About 6 dB
+Ear canal (with concha) | Quarter-wave resonance of a 2.5 to 3.5 cm tube: about 3500 Hz for the canal, about 2700 Hz with the concha | Outer ear total 15 to 22 dB at the drum, up to about 15 dB in practice depending on direction
+Drum (catenary lever) | Drum fixed at the rim and curved, so its centre moves the malleus with more force | About twofold
+Ossicular lever | Malleus and incus rotate as one around the axis from the anterior malleal to the incudal ligament; tightly coupled to the drum | Combined with the catenary lever 2.3 to 1
+Hydraulic (areal) ratio | Drum (about 85 mm²) to footplate (about 3.2 mm²): about 20.8 to 1, the largest component | 
+Middle ear total | Best near its resonance of 0.9 to 1 kHz, falling above 1 kHz | About 26.6 dB measured in cadaver bones; 34 to 35 dB quoted overall
+!!
+The footplate moves like a piston below about 1 kHz and rocks above it. The pars flaccida has little acoustic role.
 ## Causes
 !anat s52_19 | The drum, ossicular chain and intratympanic muscles: every conductive loss interrupts this chain somewhere.
 ### Congenital
@@ -58,11 +70,66 @@ Low tones are affected more; speech discrimination is good; the patient may hear
 - Ossicular discontinuity behind an intact drum: about 54 dB; with a perforation, about 38 dB, because an intact drum blocks sound reaching the round window.
 - Closed oval window: about 60 dB.
 !!
+!table Lesion and expected conductive loss
+Lesion | What is lost | Expected loss
+Perforation, chain intact | Areal ratio and catenary lever | In proportion to the size of the hole; flat across speech frequencies
+Perforation with ossicular break (the commonest pattern needing surgery, about 60%; usually incudostapedial erosion) | Plus the hydraulic lever | About 38 dB
+Loss of drum and ossicles | Plus phase cancellation: sound reaches both windows together | About 50 dB, flat
+Ossicular break behind an intact drum | Plus reflection of sound from the intact drum (about 17 dB extra) | 55 to 60 dB, the maximal conductive loss
+Ossicular break or fixation with a closed oval window (congenital, obliterative otosclerosis) | All of the above | About 60 dB, flat
+!!
+!differ Does the site of a perforation matter?
+Dhingra: posterior perforations cause more loss than anterior ones of the same size, because the round window is exposed.
+Cummings: in the classic analysis of diseased ears, loss was proportional to the size of the perforation and was not altered by its position.
+Current practice: size is the main determinant; a large loss with a small hole means the ossicles are involved.
+!!
+!note Bone conduction can mislead
+An incudostapedial break alters the impedance at the oval window and can make bone conduction look up to 10 dB worse in the speech frequencies, so the conductive component is underestimated; bone conduction often improves after the chain is repaired. A canal narrowed to under 3 mm loses high frequencies first; only a narrower canal blocks the low ones.
+!!
 !fig d5-1 | Audiogram of a right ear with a conductive loss and an air-bone gap, with the standard audiogram symbols.
 ## Conductive loss behind an intact drum
-When the drum looks normal, the list is **[[t:otosc|otosclerosis]]** (the commonest, with a family history, onset in early adult life, worsening in pregnancy, a Carhart notch at 2 kHz and absent stapedial reflexes), **ossicular discontinuity** after trauma, **malleus or incus fixation**, **tympanosclerosis**, **congenital cholesteatoma** (a white mass behind an intact drum in a child), a small **effusion**, and **congenital ossicular anomalies**. A **third-window lesion** such as [[t:scd|superior canal dehiscence]] produces an air–bone gap at low frequencies that is not truly conductive: bone conduction is better than normal, and the stapedial reflexes are present. Present reflexes with an apparent conductive loss should therefore stop a surgeon from operating on the stapes until a CT has excluded dehiscence.
+When the drum looks normal, the list is **[[t:otosc|otosclerosis]]** (the commonest, with a family history, onset in early adult life, worsening in pregnancy, a Carhart notch at 2 kHz and absent stapedial reflexes), **ossicular discontinuity** after trauma, **malleus or incus fixation**, **tympanosclerosis**, **congenital cholesteatoma** (a white mass behind an intact drum in a child), a small **effusion**, and **congenital ossicular anomalies**. A **third-window lesion** such as [[t:scd|superior canal dehiscence]] produces an air–bone gap at low frequencies that is not truly conductive: bone conduction is better than normal, and the stapedial reflexes are present. Present reflexes with an apparent conductive loss should therefore stop a surgeon from operating on the stapes until a CT has excluded dehiscence. An enlarged vestibular aqueduct acts in the same way.
+!table Superior canal dehiscence presenting as a conductive loss
+Finding | Detail
+Air–bone gap | 10 to 60 dB, mainly below 2000 Hz
+Bone conduction | Better than normal (negative thresholds) below 2000 Hz; a Carhart-like notch may appear
+Stapedial reflex | Present
+Umbo motion (laser Doppler) | Slightly hypermobile
+VEMP | Present with abnormally low thresholds
+Exploratory tympanotomy | Normal
+!!
+Repair is by plugging, capping or resurfacing the canal through a middle fossa craniotomy, or increasingly through the mastoid. In one series of 43 plugged ears the four-frequency air–bone gap fell from 16.5 to 8.1 dB, with mild sensorineural loss persisting in a quarter. Beware CT reformats, which can show false dehiscences.
 ## Management
 Clear the canal, drain fluid, remove a mass, repair the drum and chain (tympanoplasty; [[t:earsurg]]), stapes surgery, or a hearing aid; bone-conduction devices suit patients who cannot wear an air-conduction aid, such as those with chronic discharge or canal atresia.
+### The canal
+Wax: soften stubborn wax (often in the elderly or after radiotherapy) for 1 to 2 weeks with drops such as docusate 1% or mineral oil; never irrigate when a perforation is suspected, and use water at body temperature to avoid caloric vertigo. A soft-tissue stenosis that persists after treating its cause is first injected with steroid, then excised: skin and scar are removed down to the fibrous layer of the drum (the annulus is left alone), bony narrowing is drilled, and the bare bone is skin-grafted and packed; restenosis is commoner with connective tissue disease and uncontrolled infection. Exostoses (linked to cold-water exposure, arising at the tympanosquamous and tympanomastoid suture lines) need removal only when debris collects or a conductive loss appears; drill them leaving a thin shell of bone under the canal skin flap, then curette the shell. Recurrence is rare.
+### The drum
+Myringoplasty (repair without lifting the annulus, for example a fat or butterfly cartilage plug or a paper patch) and type 1 tympanoplasty gave the same closure and hearing in a systematic review of almost 10 000 ears, whatever the perforation size. Overlay (lateral) grafts suit anterior perforations reaching the anterior sulcus but risk lateralisation and blunting; underlay (medial) grafts suit holes behind the malleus, and fail most often anteriorly, where the blood supply is weakest.
+### The chain
+!note Who benefits from ossicular reconstruction
+- A gap over 20 to 25 dB suggests discontinuity or fixation.
+- A gap under 30 dB: operate with caution, as a small loss may push the patient into an aid.
+- Bone conduction worse than 30 dB: results disappoint if the aim is to avoid an aid.
+- Severe mixed loss: reconstruction may still help an aid work better.
+- Bringing the ear to within 15 dB of the other restores binaural hearing; with a speech reception threshold of 30 dB or less, or within 15 dB of the other ear, the case for surgery is weaker.
+- Elective reconstruction in an open mastoid cavity is often unsatisfying.
+!!
+- **Palpate all three ossicles** at every exploration. Malleus head fixation: remove the incus, open the attic, free or remove the malleus head, then interpose. Stapes fixation with an infected ear: stage the stapedotomy.
+- **Missing lenticular process** (the commonest defect in chronic otitis media) with an intact stapes arch: a sculpted incus (with a 0.25 to 0.5 mm cup drilled for the stapes head) or a partial prosthesis (PORP) from stapes head to malleus. No stapes arch: a total prosthesis (TORP) on the footplate.
+- **Cartilage cap** 0.5 to 0.7 mm thick between the prosthesis and the drum (perichondrium towards the drum) reduces extrusion.
+- **Length and angle** matter more than the make: too short loses high frequencies and dislodges; too long stiffens the system and can fracture or sublux the footplate. Place it perpendicular to the footplate, under slight tension.
+- **Prognosis:** mucosal fibrosis, revision surgery, an absent malleus and a canal wall down cavity all worsen results; the *Ossiculoplasty Outcome Parameter Staging* (OOPS) index scores these.
+- **Materials:** titanium is easy to see and handle; a 5-year series gave a gap under 20 dB in 82% with a PORP and 63% with a TORP, with 5% extrusion. A randomised trial and a meta-analysis of 1388 patients found no difference between titanium and other materials. Hearing gains decline over the years whatever is used.
+- **Tympanosclerosis** recurs often after surgery, so be conservative.
+- **Endoscopic** ossiculoplasty gives a slightly better early gap than the microscope, the same at 6 months.
+!fig cu144-10 cu144-11 | First, a partial ossicular replacement prosthesis from the stapes head to the malleus handle with a cartilage cap under the drum. Second, a total prosthesis from the footplate to the drum, again capped with cartilage to prevent extrusion.
+### Implantable devices
+- **Bone-conduction implants** bypass the middle ear and suit mixed losses with bone conduction thresholds up to about 45 to 65 dB. *Passive* systems drive an osseointegrated screw from an external processor, through a skin-penetrating abutment (skin reactions) or a magnet (signal lost through the skin); *active* systems place the vibrator under the skin and give more high-frequency gain, at the price of bigger surgery and cost.
+- With a mixed loss and a gap over 35 dB, speech is better with a bone-conduction implant than with a behind-the-ear aid; in atresia it closes the gap almost completely without risk to the facial nerve; in chronically discharging ears 84% had fewer discharges.
+- **Complications:** soft-tissue infection or overgrowth 9.4 to 18.1%, loss of osseointegration 1.3 to 6.5%, revision 2.4 to 12.1%; failure is commoner in young children, and the FDA minimum age is 5 years. Short incisions with longer abutments in thick bone along the temporal line reduce problems; a buried "sleeper" fixture is an option in children.
+- **Active middle ear implants** drive an ossicle or the round window directly; first designed for sensorineural loss, they now treat conductive and mixed losses, for example coupled to a prosthesis in otosclerosis or to the round window in atresia.
+## Conductive loss in children
+Otitis media is the commonest cause, then congenital anomalies, trauma and otosclerosis. Age-appropriate audiometry is needed as soon as a loss is suspected.
 !ops
 
 # Sensorineural loss | Damage at or beyond the cochlea.
@@ -107,10 +174,20 @@ Rinne | Negative (BC better than AC) | Positive (AC better than BC)
 Weber | To the poorer ear | To the better ear
 Absolute bone conduction | Normal | Reduced
 !!
+!table Estimating the gap with three forks
+Rinne negative at | Estimated conductive loss
+256 Hz only | Mild, 20 to 30 dB
+256 and 512 Hz | Moderate, 30 to 45 dB
+256, 512 and 1024 Hz | Severe, 45 to 60 dB
+!!
+The 256 Hz fork is the most sensitive but gives many false positives; the 512 Hz fork is the most useful single fork. For the Weber, a fork on the nasal bones or the teeth gives a stronger stimulus than the forehead. Test with forks before any ear operation, to confirm the audiogram and as a baseline.
 ## Audiometry
 Pure-tone audiogram with masking, speech audiometry, tympanometry and stapedial reflexes; otoacoustic emissions and ABR when needed ([[t:audio]]).
+- **Tympanogram:** A normal; As ossicular fixation; Ad discontinuity; B effusion, wax or perforation; C negative pressure.
+- **Stapedial reflex:** a conductive loss abolishes it by weakening the afferent limb. Absent reflexes with a conductive loss mean an ossicular lesion; present reflexes mean partial fixation or a third window.
+!fig cu144-1 | A left conductive loss: an air–bone gap with normal masked bone conduction and normal speech discrimination.
 ## Further tests by suspicion
-MRI with contrast for asymmetric or retrocochlear loss; CT for conductive loss with a normal drum, trauma or malformation; blood glucose, thyroid and renal function, full blood count and syphilis serology.
+MRI with contrast for asymmetric or retrocochlear loss; CT for conductive loss with a normal drum, trauma or malformation; blood glucose, thyroid and renal function, full blood count and syphilis serology. Imaging is rarely needed for an isolated conductive loss. CT helps with trauma (subluxed ossicles), with a persisting gap after reconstruction (prosthesis position), and with present reflexes and good bone conduction below 2 kHz (third window). MRI separates cholesteatoma eroding the tegmen from an encephalocele resting on the ossicles, which look alike on CT. Ask about worsening in pregnancy or on the contraceptive pill, recent flying or diving, meningitis, syphilis and ototoxic drugs (chemotherapy, antibiotics).
 !imaging | Ossicular fixation and luxation, and vestibular schwannoma.
 ## Non-organic hearing loss
 !pearl Clues to non-organic loss
@@ -166,7 +243,10 @@ Rehabilitation | hearing aids ; bone-conduction device for discharging ears or a
 - **Cochlear implant criteria.**
 - **Cochlear versus retrocochlear** tests.
 - **Non-organic hearing loss** and how to detect it.
-- **Sizes of conductive loss** for common lesions.
+- **Sizes of conductive loss** for common lesions; maximal conductive loss 55 to 60 dB behind an intact drum.
+- **Middle ear transformer:** areal ratio about 20.8 to 1, lever ratio about 2.3 to 1, total gain about 30 to 35 dB.
+- **Rinne with three forks** to estimate the gap.
+- **Bone-conduction implants:** indications, limits and complications.
 !!
 ## Common pitfalls
 !pit

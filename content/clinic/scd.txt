@@ -5,7 +5,8 @@
 Superior canal dehiscence is a defect in the bone over the superior semicircular canal, where it rises towards the floor of the middle cranial fossa, leaving the membranous canal covered only by dura. It acts as a third window: sound and pressure cause vertigo (Tullio phenomenon, Hennebert's sign), and the patient hears their own body loudly. The audiogram shows a conductive gap with *present* stapedial reflexes; VEMP thresholds are low; CT in the plane of the canal confirms it. Surgery is only for disabling symptoms. Minor described it in 1998.
 
 # Etiology | Thin bone, then a defect.
-Probably a developmental thinness of the bone, with the final layer lost later in life through minor trauma, straining or the pulsation of the brain. It is often bilateral on CT, though usually symptomatic on one side.
+Probably a developmental thinness of the bone, with the final layer lost later in life through minor trauma, straining or the pulsation of the brain. It is often bilateral on CT, though usually symptomatic on one side. Two findings support a developmental cause: in unilateral dehiscence the bone over the **intact** opposite canal is thinner than normal, and a study of 1000 temporal bones found a pattern pointing to failure of normal bone development. Symptoms usually begin in adulthood.
+!fig cu164-6 | The superior semicircular canal rising towards the tegmen, with the bone over its arc missing, so that the membranous canal lies against the dura of the middle fossa.
 !anat s22_14 | The anterior surface of the petrous bone with the arcuate eminence, over the superior canal.
 
 # Pathophysiology | The third window.
@@ -20,11 +21,18 @@ Normally the inner ear has two mobile windows, the oval and the round. The dehis
 - **Hennebert's sign:** vertigo with pressure in the canal, on Valsalva, coughing or straining.
 - Chronic imbalance.
 The eye movements induced lie in the plane of the superior canal.
+!table Which way the eyes move (Ewald's first law)
+Stimulus | Effect on the superior canal | Slow phase of the eyes
+Loud sound, positive canal pressure, Valsalva against pinched nostrils | Ampullofugal flow, excitation | Upwards, with the upper pole of the eye rotating **away** from the affected ear
+Negative canal pressure, Valsalva against a closed glottis, jugular compression | Ampullopetal flow, inhibition | Downwards, with the upper pole rotating **towards** the affected ear
+!!
+Looking 45 degrees towards the affected side makes the movement look vertical; looking 45 degrees away makes it look purely torsional. Tullio's phenomenon is not present in every patient.
 ## Auditory
 - **Autophony:** the patient's own voice sounds loud.
 - **Hyperacusis for bone-conducted sounds:** hearing their footsteps, chewing, heartbeat, or even their eye movements.
 - Pulsatile and gaze-evoked tinnitus.
 - Aural fullness.
+The tuning fork placed on the ankle may be heard, and the Weber lateralises to the affected ear. Some patients have only auditory symptoms, some only vestibular, some both; autophony alone can be the main complaint.
 
 # Diagnosis | The clues.
 ## Audiogram
@@ -34,7 +42,15 @@ The cervical VEMP threshold is abnormally low and the ocular VEMP amplitude abno
 ## Electrocochleography
 May show a raised SP to AP ratio.
 ## CT
-High-resolution CT reformatted in the plane of the superior canal (Pöschl view) confirms the dehiscence. Thin bone can look dehiscent on CT, so imaging is read with the symptoms and VEMPs.
+High-resolution CT reformatted in the plane of the superior canal (Pöschl view) confirms the dehiscence. Thin bone can look dehiscent on CT, so imaging is read with the symptoms and VEMPs. Standard 1 mm axial and coronal scans over-call dehiscence through partial volume averaging; 0.5 mm helical scans reformatted in the plane of the canal and radially across it are far more specific. Even then, bone thinner than the scanner's resolution looks absent, so CT alone never makes the diagnosis.
+!fig cu164-8 | High-resolution CT of a right superior canal dehiscence. First, a reconstruction in the plane of the canal. Second, the centre of the canal is marked for radial cuts every 3 degrees. Third, on the radial cuts the bone does not cover the canal (arrow).
+!table Bárány Society diagnostic criteria (2021): all four needed
+Criterion | Details
+1. At least one third-window symptom | Bone-conduction hyperacusis; pulsatile tinnitus; sound-induced vertigo or oscillopsia; pressure-induced vertigo or oscillopsia
+2. At least one third-window test | Nystagmus from sound or pressure in the plane of the superior canal; negative bone-conduction thresholds at low frequencies; enhanced VEMPs (low cervical threshold or high ocular amplitude)
+3. Imaging | High-resolution CT with multiplanar reconstruction showing the dehiscence
+4. Exclusion | Not better explained by another vestibular disorder
+!!
 ## Investigations: what and when
 !table Superior canal dehiscence: investigations
 Role | Test | When and what it shows
@@ -60,13 +76,25 @@ A conductive loss with a normal drum and present stapedial reflexes is not otosc
 
 # Management | Only if it is disabling.
 ## Conservative
-Reassurance and explanation; avoiding triggers such as loud noise and straining. Many patients need nothing more.
+Reassurance and explanation; avoiding triggers such as loud noise and straining. Many patients need nothing more. Some dehiscences are found by chance on CT in people with no symptoms. A **grommet** helps some patients whose symptoms are mainly pressure-induced.
 ## Surgery
+!table Approaches to the dehiscent canal
+Approach | Notes
+Middle fossa plugging | The standard; reliable for vestibular symptoms
+Transmastoid plugging | More failures than middle fossa in one comparison, and better for vestibular than auditory symptoms; reasonable for those unfit for craniotomy, with many favourable reports
+Round window plugging | Does not treat the third window itself; some patients worsen, objective tests rarely improve, hearing often falls and many need revision: not appropriate for most
+!!
 For disabling vertigo or autophony: *plugging* the canal or *resurfacing* the defect, through the middle cranial fossa or a transmastoid approach. Plugging is more reliable for vestibular symptoms but sacrifices the canal; a systematic review favoured transmastoid plugging for disabled patients, because of lower complication and revision rates and a shorter stay. Surgery helps the vestibular symptoms more than the hearing loss. Round window reinforcement is an alternative in some centres.
 !ops
 !update Current evidence
 **Original description.** Minor described superior canal dehiscence in 1998, with sound- and pressure-induced vertigo and a dehiscence on CT (*Arch Otolaryngol Head Neck Surg* 1998). **Diagnosis.** Low-threshold, high-amplitude cervical VEMPs and raised ocular VEMPs at 4 kHz are the most specific physiological tests. **Surgery.** The systematic review favouring transmastoid plugging is Ziylan et al. (*Otol Neurotol* 2017).
 !!
+
+# Variants | Near dehiscence and other canals.
+- **Near dehiscence:** bone covers the canal but is thin enough to transmit pressure. Plugging can help when CT and objective tests (low cervical VEMP threshold, high ocular VEMP amplitude, negative bone conduction) all fit; without objective findings the benefit is debated.
+- **Posterior canal dehiscence** at the jugular bulb.
+- **Lateral canal dehiscence,** usually from cholesteatoma or mastoid surgery ([[t:fistula]]).
+- Many patients once diagnosed with perilymph fistula turn out to have a dehiscence.
 
 # Complications | Of repair.
 Sensorineural hearing loss and vestibular loss after repair, and the usual risks of a middle fossa craniotomy.
