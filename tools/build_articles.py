@@ -48,7 +48,7 @@ OPOUT = os.path.join(WWW, 'theatre', 'art')
 MFIG = os.path.join(WWW, 'fig2', 'm')
 OPN = [0]  # Myers chapter number of the operation being compiled (for !mf figures)
 WORDS = ['one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen']
-BOOK = {'d': 'Dhingra', 'l': 'K.J. Lee'}
+BOOK = {'d': 'Dhingra', 'l': 'K.J. Lee', 'cu': 'Cummings, 8th ed.'}
 AMB = {'on': False, 'rt': {}}  # '@layout amboss' articles: collapsible chapter list, cross-references by title
 _FIGKEYS = None
 
@@ -140,7 +140,7 @@ def fig_cite(name):
         # file names carry the PDF page; printed page = PDF page minus the front-matter offset
         off = {'ia': 17, 'di': 27}[m.group(1)]
         return '%s, p. %d' % ({'ia': 'Chapman and Koontz, Imaging Anatomy: Head and Neck', 'di': 'Koch, Hamilton, Hudgins and Harnsberger, Diagnostic Imaging: Head and Neck, 3rd ed.'}[m.group(1)], int(m.group(2)) - off)
-    m = re.match(r'([dl])(\d+)-(\d+)', name)
+    m = re.match(r'(cu|[dl])(\d+)-(\d+)', name)
     return '%s, fig. %s.%s' % (BOOK[m.group(1)], m.group(2), m.group(3)) if m else ''
 
 
@@ -348,7 +348,7 @@ def compile_one(tid, text):
                 cite = '%s, p%s %s' % (fig_cite(names[0]).split(', p. ')[0], 'p.' if len(pages) > 1 else '.', ' and '.join(pages))
             else:
                 cites = sorted({fig_cite(n).split(', fig. ')[1] for n in names})
-                book = BOOK[names[0][0]]
+                book = BOOK['cu' if names[0].startswith('cu') else names[0][0]]
                 cite = '%s, fig%s %s' % (book, 's' if len(cites) > 1 else '.', ' and '.join(cites))
             meta['figs'] += names
             imgs = ''.join('<button type="button" class="arimg" data-arfig="%s" aria-label="Enlarge figure %d"><img src="clinic/fig/%s.webp" alt="" loading="lazy" decoding="async"></button>' % (n, fign, n) for n in names)

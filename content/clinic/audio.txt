@@ -23,6 +23,33 @@ The area ratio of the drum to the footplate (about 17 to 1) and the lever action
 ## Where frequencies are heard
 The base of the cochlea hears high frequencies, the apex low frequencies. The canal resonates at about 3000 Hz.
 !anat s78_13 s85_23 | The organ of Corti, and the central auditory pathway that the ABR waves trace.
+!differ Middle ear gain
+Dhingra and older texts: area ratio about 17 to 1 and lever about 1.3 to 1, a gain of about 25 dB.
+Cummings: drum 69 mm² against footplate 3.4 mm², about 20 to 1 (26 dB), lever 1.31 to 1 (2.3 dB), so 28 dB in theory; the measured pressure gain is only about **20 dB**, because the drum does not move as a rigid piston, especially at high frequencies.
+Current practice: quote the theoretical 25 to 28 dB and the real-world 20 dB; without the ossicles (sound reaching the windows directly) the loss is about 60 dB, the most a disrupted chain can cause.
+!!
+## The ear from canal to cortex
+### External and middle ear
+- **Resonances:** concha about 5300 Hz, canal about 3000 Hz; together they boost the 2 to 5 kHz region that carries consonants.
+- **Localisation:** low frequencies by **interaural time difference**, high frequencies by **interaural level difference** (helped by the head shadow); the pinna adds elevation and front-back cues.
+- **Two windows:** inward stapes motion pushes the round window out. A pathological **third window** (superior canal dehiscence, enlarged vestibular aqueduct) shunts air-conducted sound away from the cochlea and lowers its input impedance, so air conduction worsens and bone conduction becomes supranormal: an air-bone gap with a normal middle ear and normal reflexes ([[t:scd]]).
+### The cochlea
+- **Size:** 2.25 to 2.75 turns; duct length 28 to 40 mm (average about 33 to 34 mm), which matters for implant array choice.
+- **Basilar membrane:** narrow and stiff at the base, wide and floppy at the apex, while the spiral lamina does the opposite; so each place resonates at one frequency (the travelling wave peaks high at the base, low at the apex).
+- **Fluids:** endolymph is high in potassium and low in sodium, made by the **stria vascularis**, and sits at about **+80 to +100 mV** (the endocochlear potential); perilymph is like extracellular fluid and communicates with CSF through the cochlear aqueduct, the probable route of meningitis into the cochlea and so of post-meningitic ossification.
+- **Transduction:** deflection towards the tallest stereocilia stretches the **tip links** and opens cation channels; potassium flows in down the steep gradient, the cell depolarises, calcium enters and glutamate is released. Potassium is recycled back to the stria through supporting cells linked by **connexin** gap junctions, which is why GJB2 mutations cause deafness.
+- **Inner hair cells** (one row, flask-shaped) are the true sensory cells; **outer hair cells** (three rows, cylindrical) change length with voltage through **prestin** (shortening on depolarisation), adding energy to basilar membrane motion: the **cochlear amplifier**, which gives sensitivity and sharp tuning and produces otoacoustic emissions. Lose them and you lose about 40 to 60 dB and frequency selectivity.
+- **The nerve:** about 30,000 spiral ganglion cells. **Type I** (about 90 to 95%, myelinated) each synapse with one inner hair cell, and each inner hair cell receives many; **type II** (5 to 10%, unmyelinated) each branch to many outer hair cells. Type I fibres differ in spontaneous rate: high-rate fibres have low thresholds and narrow range (quiet sounds), low-rate fibres high thresholds and wide range (loud sounds, speech in noise); loss of the low-rate synapses after noise is the proposed basis of hidden hearing loss.
+### The central pathway
+- **Cochlear nucleus:** the only entry point; ventral (bushy cells, timing; tonotopic) and dorsal divisions in the floor of the lateral recess of the fourth ventricle, the target of the brainstem implant. Somatosensory input to the dorsal nucleus may explain tinnitus that changes with jaw or neck movement.
+- **Superior olivary complex:** the first binaural station; the medial superior olive compares arrival times, the lateral superior olive compares levels.
+- **Lateral lemniscus to inferior colliculus:** almost every ascending and descending pathway relays in the inferior colliculus; then the **medial geniculate body** and the **primary auditory cortex** on Heschl's gyrus, deep in the sylvian fissure, with the association cortex (Wernicke's area) lateral to it. Tonotopy is kept at every level.
+- **ABR correlates:** waves I and II from the nerve, III from the cochlear nucleus, IV and V from the superior olive and lateral lemniscus to the inferior colliculus (see the ABR section).
+- **Binaural benefits:** head shadow (the dominant effect for speech in noise), squelch (brainstem processing improving signal to noise) and summation (about 3 dB louder with two ears), the basis for bilateral aids and implants.
+### Efferents
+- **Olivocochlear bundle** (about 1600 fibres) from the superior olivary complex travels with the inferior vestibular nerve and crosses to the cochlea through Oort's anastomosis. **Medial** fibres (mostly crossed, myelinated) end on outer hair cells and damp the amplifier, improving detection of transient sounds in noise and perhaps protecting against noise damage; **lateral** fibres (mostly uncrossed, unmyelinated) end on type I afferents beneath inner hair cells.
+- **Middle ear muscle reflex:** the stapedius contracts to loud sound (and before one's own voice), attenuating low frequencies, which may reduce masking of speech by low-frequency noise.
+- In the internal auditory canal the cochlear nerve is **anterior and inferior**, below the facial nerve; nerves rotate about 90 degrees between fundus and porus, so the cochlear nerve lies below the vestibular trunk at the porus. Efferents run with the inferior vestibular nerve, so vestibular neurectomy cuts them.
 
 # Bedside tests | Voice and tuning forks.
 ## Voice tests
@@ -50,7 +77,7 @@ A negative Rinne at 256 Hz only suggests a gap of about 20 to 30 dB; at 256 and 
 !differ Gap that turns each fork negative
 Dhingra: 15 dB at 256, 30 dB at 512 and 45 dB at 1024 Hz.
 Lee: 15, 25 and 35 dB.
-In practice: The figures differ, but the order does not: the more forks that turn negative, the bigger the gap, and a negative Rinne at 1024 Hz means a large one.
+Current practice: The figures differ, but the order does not: the more forks that turn negative, the bigger the gap, and a negative Rinne at 1024 Hz means a large one.
 !!
 !pearl False-negative Rinne
 In a severe one-sided sensorineural loss, the fork on the mastoid is heard by the other cochlea, so bone seems louder. Mask the good ear with a Barany noise box, and use the Weber.
@@ -59,6 +86,7 @@ In a severe one-sided sensorineural loss, the fork on the mastoid is heard by th
 # Pure-tone audiometry | Thresholds, frequency by frequency.
 ## How it is done
 In a sound-treated room, the softest tone the patient hears at each frequency from 250 to 8000 Hz is recorded, first by air conduction through headphones, then by bone conduction with a vibrator on the mastoid.
+The threshold is the lowest level heard on at least half of ascending trials. In the **Hughson-Westlake** method the tone starts clearly audible, drops in 10 to 15 dB steps until it is missed, then rises in 5 dB steps and falls in 10 dB steps until the same level is heard three times. Air conduction tests the whole system; bone conduction (vibrator on the mastoid, which gives a wider range than the forehead) tests the cochlea, though not necessarily the ear on that side.
 !fig d4-2 | A two-room audiometry set-up: the audiologist watches the patient through a glass partition.
 ## The symbols
 Frequency runs across the top from low (250 Hz) to high (8000 Hz), and loudness runs down the side, so a worse hearing threshold sits *lower* on the chart. By convention the right ear is red and the left ear blue. Air conduction is a circle (right) or a cross (left), joined by a line; bone conduction is an angle bracket pointing away from the ear tested, < for right and > for left, and a square bracket, [ or ], when the other ear was masked. An arrow below a symbol means no response at the machine's maximum output, which is about 120 dB for air but only about 60 to 70 dB for bone.
@@ -79,6 +107,15 @@ Sound presented to one ear can cross the skull and be heard by the other, so the
 
 The usual method is the **plateau (Hood) technique**: noise in the non-test ear is raised in 10 dB steps while the threshold in the test ear is re-measured; while the threshold keeps rising with the noise, the other ear was answering, and once it stays the same across several steps (the plateau), the true threshold has been found. Without masking, a dead ear produces a **shadow curve**, a threshold that mirrors the good ear about 40 to 60 dB lower for air and almost level with it for bone. The **masking dilemma** arises in large bilateral conductive losses, as in bilateral atresia, when the noise needed to mask one ear crosses over and masks the test ear too; insert earphones and ABR by bone conduction help.
 !draw aud-dead | A right dead ear. Unmasked, the right ear seems to have a 65 to 80 dB loss with near-normal bone conduction: a shadow of the left ear. With the left ear masked, there is no response by bone conduction at the limits of the machine.
+!table When to mask
+Test | Mask the non-test ear when
+Bone conduction | The ears are asymmetric at all (interaural attenuation is essentially 0 dB)
+Air conduction, headphones | Test ear air threshold exceeds the other ear's air or bone threshold by 35 to 50 dB
+Air conduction, insert earphones | The difference exceeds 60 to 65 dB (less sound crosses, so more masking is possible)
+Speech reception threshold | It differs from the other ear's SRT or pure-tone average by 45 dB or more
+Speech discrimination | Presentation level is 45 dB or more above the other ear's SRT or pure-tone average
+!!
+Narrow-band noise centred on the test frequency masks pure tones; speech-shaped noise masks speech. Two technical errors matter most: **over-masking** in bilateral conductive loss (the masking dilemma) falsely raises the test-ear threshold, and **under-masking** in a one-sided severe sensorineural loss leaves a shadow bone curve and a **false air–bone gap** that can lead to needless middle ear surgery.
 ## Repeatability
 Normal repeat audiograms agree within about 5 dB, so a change of 10 dB or more at two frequencies is significant. Grades of loss use the average of 500, 1000, 2000 and 4000 Hz in the better ear (the WHO grades are under Current evidence below).
 
@@ -104,13 +141,15 @@ Dead ear | Labyrinthitis, meningitis, fracture, surgery | Shadow curve without m
 !draw aud-meniere aud-asym | Left: early Ménière's disease in the left ear, a low-frequency (rising) sensorineural loss that fluctuates between tests. Right: an asymmetric right sensorineural loss; with no explanation, this needs an MRI.
 !draw aud-cookie | A mid-frequency "cookie-bite" loss, typical of some genetic hearing losses.
 ## When the audiogram does not fit
-**Non-organic (functional) hearing loss** is suggested when thresholds vary between tests, the patient converses easily despite a "severe" loss, the speech reception threshold is much better than the pure-tone average, a unilateral "dead ear" shows no shadow curve, or acoustic reflexes are present at levels near or below the claimed threshold. Objective tests (otoacoustic emissions, ABR or cortical evoked response audiometry) establish the true thresholds; the Stenger test detects a feigned unilateral loss.
+**Non-organic (functional) hearing loss** is commoner in adults (often for compensation) than in children (attention, avoidance), and many have a true loss underneath. Clues: a normal voice and articulation despite a "severe" bilateral loss, and a pure-tone average (500, 1000, 2000 Hz) that disagrees with the speech reception threshold by more than 5 dB. **Every unilateral or asymmetric loss should have a Stenger test:** a tone 10 dB above threshold in the good ear and 10 dB below the admitted threshold in the bad ear are given together; a genuine patient answers (hearing the good-ear tone), whereas an exaggerating patient hears only the louder bad-ear tone and stays silent, a positive Stenger. Raising the bad-ear tone in 5 dB steps until responses stop brackets the true threshold (minimum contralateral interference level). A speech version uses spondees when the admitted gap is at least 20 dB. Exclude a steep high-frequency loss first, which can give a near-normal SRT honestly. It is also suggested when thresholds vary between tests, the patient converses easily despite a "severe" loss, the speech reception threshold is much better than the pure-tone average, a unilateral "dead ear" shows no shadow curve, or acoustic reflexes are present at levels near or below the claimed threshold. Objective tests (otoacoustic emissions, ABR or cortical evoked response audiometry) establish the true thresholds; the Stenger test detects a feigned unilateral loss.
 
 # Speech audiometry | Understanding, not just hearing.
 ## Speech reception threshold
 The level at which half of two-syllable spondee words are repeated correctly; it lies within 10 dB of the pure-tone average.
+The **speech detection threshold** (speech heard but not repeated, half the time) usually matches the pure-tone average and lies about 8 to 9 dB below the SRT. Speech tests can be given by air or bone.
 ## Speech discrimination
 Single-syllable words presented 30 to 40 dB above the SRT. Good in conductive loss, reduced in cochlear loss, very poor in retrocochlear loss.
+Recorded lists (W-22, NU-6) are more reliable than live voice. A retrocochlear lesion can reduce discrimination with normal thresholds, and cortical lesions can abolish speech understanding. **Aided** testing measures hearing aid benefit and implant candidacy: adults are assessed with the Minimum Speech Test Battery (CNC words, AzBio sentences, BKB-SIN in noise); children with closed-set and open-set tests and parental scales such as the Meaningful Auditory Integration Scale.
 ## Roll-over
 Discrimination falling as loudness increases, a sign of a retrocochlear lesion.
 ## Reading the speech audiogram
@@ -132,6 +171,8 @@ C | Peak below −100 mm H2O | Retraction, tube dysfunction
 !!
 !fig d4-6 | Types of tympanogram.
 !draw tymp-types | Reading a tympanogram: the peak height (compliance), the peak position (middle ear pressure) and the ear canal volume (ECV). The shaded box is the normal range, roughly −100 to +50 daPa and 0.3 to 1.5 ml.
+## Ear canal volume and wideband tests
+Ear canal volume is normally 0.5 to 1.0 ml in children and 0.6 to 2.0 ml in adults; above 2.0 ml in a child or 2.5 ml in an adult means a perforation or a patent grommet. A **type D** (notched, double-peaked) tympanogram comes from a scarred or hypermobile drum. **Wideband absorbance** sends clicks of 0.2 to 8 or 10 kHz and measures how much energy the middle ear absorbs (0 none, 1 all); normal ears absorb best between 1 and 4 kHz. It is more sensitive for conductive loss than the single 226 Hz probe tone, separates middle ear conditions better, and gives the resonant frequency.
 ## Reading a tympanogram
 Read three numbers, not just the shape. The **peak pressure** shows the middle ear pressure; normal is about −100 to +50 daPa (1 daPa is about 1 mm H₂O). The **peak compliance** shows how mobile the drum and chain are; normal in adults is about 0.3 to 1.5 ml. The **ear canal volume** is the air between the probe and the drum; normal is about 0.6 to 1.5 ml in adults and 0.3 to 0.9 ml in children.
 !table A flat tympanogram: what the volume tells you
@@ -143,11 +184,17 @@ Low | Wax or debris against the drum, or the probe against the canal wall
 An ear canal volume over about 2 ml in adults (1 ml in children) is a strong sign of a perforation or patent grommet. Infants under six months need a 1000 Hz probe tone, because the soft canal wall makes the standard 226 Hz test unreliable. A patulous Eustachian tube produces a trace that moves with breathing; a glomus tumour can produce pulsations in time with the heartbeat.
 ## Stapedial (acoustic) reflex
 A loud sound, 70 to 100 dB above threshold, contracts the stapedius in both ears.
+The crossed arc runs from the cochlear nerve to the ventral cochlear nucleus, the medial superior olive, the opposite facial motor nucleus and the opposite stapedius. A cochlear loss beyond about 60 dB makes the reflex less likely to be present at all.
 !fig d4-7 | The acoustic reflex pathway.
 ### What reflexes tell you
 Reflexes are measured in four conditions: ipsilateral and contralateral for each ear. Record the **stimulus ear** and the **probe ear** carefully: a contralateral right reflex means sound in the right ear, response measured in the left.
 - A reflex at only 40 to 60 dB above threshold: recruitment, a cochlear lesion.
 - Reflex decay to half within 10 seconds: an eighth nerve lesion.
+!differ Reflex decay
+Older texts: decay to half amplitude within 10 seconds.
+Cummings: stimulate 10 dB above the reflex threshold for 10 seconds, at 500 and 1000 Hz only (decay is normal at higher frequencies); abnormal if the response falls to half or less **within 5 seconds**.
+Current practice: follow the laboratory's criterion; positive decay points to the eighth nerve, and MRI settles it.
+!!
 - Absent with normal hearing: a facial nerve lesion above the nerve to stapedius.
 - Present on the same side but absent on the other: a brainstem lesion.
 - Absent: stapes fixation or any middle ear disease.
@@ -170,28 +217,47 @@ Older behavioural tests, now largely replaced by MRI:
 
 # Objective tests | When the patient cannot respond.
 ## Otoacoustic emissions
-Sounds produced by the outer hair cells and recorded in the canal. Transient emissions disappear with losses over about 30 dB, distortion-product emissions over about 50 dB. Absent with middle ear fluid or debris; present in auditory neuropathy. Used for newborn screening.
+Sounds produced by the outer hair cells and recorded in the canal. Transient emissions disappear with losses over about 30 dB, distortion-product emissions over about 50 dB. Some put the usual limit at 35 to 40 dB for evoked emissions. **Transient** emissions follow a click or tone burst, span 0.4 to 6 kHz, appear 5 to 20 ms later and weaken with frequency. **Distortion-product** emissions are produced by two tones (f1 lower, f2 higher, 55 to 85 dB SPL, 10 to 15 dB apart) at the frequency 2f1 − f2, about 60 dB below the tones; they are stable for years in one ear, so they track noise damage and ototoxicity. **Spontaneous** emissions occur without a stimulus. Robust emissions before vestibular schwannoma surgery support a hearing-preservation approach, and poor emissions predict poorer preservation. Absent with middle ear fluid or debris; present in auditory neuropathy. Used for newborn screening.
 
 Results are reported as **pass** (clear response) or **refer**. A refer is not a diagnosis of deafness: it may mean vernix or fluid in the canal, a noisy baby or environment, or a true loss, which is why screening repeats the test and then uses automated ABR. Because emissions reflect outer hair cell function, they can show early damage from noise or ototoxic drugs before the audiogram changes, and they monitor patients on cisplatin.
 ## Auditory brainstem response
 Five to seven waves recorded from the scalp within 10 ms of a click: I and II from the eighth nerve, III the cochlear nucleus, IV the superior olive, V the lateral lemniscus and inferior colliculus (*E. COLI*). Used for thresholds in infants (pass at about 30 to 40 dB nHL) and to look for retrocochlear lesions, though it misses small tumours. Unaffected by sleep and sedation.
 !fig d4-10 | Brainstem auditory evoked potentials.
+## Recording an ABR
+A pure-tone audiogram comes first, so the stimulus is loud enough. Average 1000 to 3000 sweeps of clicks (or brief tone pips) and replicate each trace. The active electrode is high on the forehead or vertex, references on each earlobe, ground mid-forehead; the same-side channel shows wave I best, the opposite channel separates waves IV and V. Filters about 100 Hz to 1500 to 3000 Hz; a higher high-pass setting shrinks wave V. Sedation and anaesthesia barely affect it.
+- **Generators:** waves I and II are the distal and proximal cochlear nerve (the change from Schwann cell to glial covering near the porus explains two waves); III the cochlear nucleus; IV the superior olivary complex; **V mainly the lateral lemniscus** rather than the inferior colliculus.
+!table Reading the ABR for a retrocochlear lesion (a hierarchy)
+Step | Question | Meaning
+1 | Is there any replicated response at an adequate level? | No response to 85 dB nHL clicks in a severe loss is not proof of a tumour
+2 | Are waves I, III and V all present? | Wave I is lost beyond about 40 to 45 dB high-frequency loss and III a little later, which is not diagnostic; **an absent wave V with a replicated wave I or III is retrocochlear**
+3 | Are the intervals and latencies normal? | Abnormal if I–III 2.3 ms or more, III–V 2.1 ms or more, I–V 4.4 ms or more, or interaural wave V difference 0.4 ms or more (one centre's click criteria); I–III is the most sensitive and least affected by cochlear loss
+!!
+A notched or high-frequency cochlear loss lengthens click wave V and I–V latencies without a tumour. **1000 Hz tone pips at 85 to 95 dB nHL** avoid this: wave V averaged 6.7 ms in cochlear loss but 7.6 ms with acoustic neuroma in audiometrically matched patients. Beware the opposite error: a bilateral loss that progresses **asymmetrically**, even with good discrimination, still needs investigation.
 ## Reading an ABR
 Look at three things. **Wave latencies:** wave V normally appears at about 5.5 to 6 ms with a loud click. **Interpeak intervals:** I–III about 2 ms, III–V about 2 ms, and I–V about 4 ms; the I–V interval measures conduction along the nerve and brainstem and is *independent of the middle ear*. **Threshold:** the softest level at which wave V can still be identified, used to estimate hearing in infants. In a conductive loss all the waves are delayed but the I–V interval is normal; in a cochlear loss wave I may be small or absent and the latency of V falls steeply as loudness rises (recruitment); in a retrocochlear lesion the I–V interval is prolonged or the waves after I are lost, and wave V on the affected side is delayed compared with the other ear.
 !draw abr-traces | ABR traces. Conductive loss delays every wave; a retrocochlear lesion prolongs the I–V interval. Values are typical, not normative.
 !differ Abnormal interaural wave V difference
 Dhingra: Over 0.2 ms.
 Lee: 0.4 to 0.5 ms.
-In practice: Treat a clearly prolonged difference as suspicious and get an MRI, which has replaced ABR for finding tumours ([[t:vs]]).
+Current practice: Treat a clearly prolonged difference as suspicious and get an MRI, which has replaced ABR for finding tumours ([[t:vs]]).
 !!
 ## Auditory steady-state response
 Frequency-specific thresholds into the profound range, beyond the reach of ABR (about 80 dB).
 ## Electrocochleography
 Records the summating potential, action potential and cochlear microphonic. An enlarged SP to AP ratio suggests [[t:meniere|Ménière's disease]].
+- **Electrodes:** on the round window (largest signals, needs surgery), a transtympanic needle, or non-invasive canal and drum-surface electrodes (a hydrogel-tipped electrode laid on the drum under the microscope, held by the insert foam tip), which are gaining popularity despite smaller responses.
+- **Normal values vary widely:** SP/AP from 0.04 to 0.59 in normal ears in one study; 95th centiles of 0.40 to 0.49 with drum electrodes; with 0.35 or less normal and 0.5 or more abnormal, 57% of clinically diagnosed hydrops was detected. It is most useful to confirm the side, and to exclude hydrops in the better ear before a destructive operation.
+- **Superior canal dehiscence** also raises the SP/AP ratio (mean 0.62 in affected against 0.29 in unaffected ears in one series), because the third window biases the basilar membrane. The ratio normalises during successful plugging (in 23 of 29 cases at once), so it can monitor the repair; normalisation correlates with symptom relief. Unlike VEMPs, it needs no muscle effort from the patient.
 !fig d4-9 | Electrocochleography: normal ear and an ear with Ménière's disease.
 !draw ecochg | Reading electrocochleography: the summating potential (SP) is the shoulder before the sharp action potential (AP). A raised SP/AP ratio suggests endolymphatic hydrops (texts put the cut-off between about 0.3 and 0.4 to 0.5); a normal result does not exclude it.
 ## Auditory neuropathy
 Present otoacoustic emissions and cochlear microphonic with an absent or abnormal ABR: the hair cells work but the nerve does not carry the signal synchronously.
+- **Testing:** record the ABR with rarefaction and condensation clicks separately; the cochlear microphonic **reverses with stimulus polarity** and comes first, while no wave V follows even at the limit of the machine. Normal ears have a microphonic too, so its presence alone means nothing; it is the absent wave V that matters.
+- **Causes and course:** a range of pathologies (it can be modelled by silencing inner hair cells alone); severe jaundice and neonatal respiratory distress give a similar picture, and some infants recover within the first year.
+- **Hearing:** speech understanding is often worse than the thresholds predict.
+- **Management:** opinion is divided on a trial of hearing aids. Many children are implant candidates; a **wave V on transtympanic electrically evoked ABR** predicts a good implant response, and children without other developmental problems often do as well as other implanted children.
+## Sonomotor responses
+Loud sound also relaxes tonically contracted muscles: the **postauricular muscle reflex** (latency about 12 ms; used to estimate thresholds, recordable down to 30 dB in most), the **acoustic jaw reflex** in the masseter (its first wave vestibular, its second cochlear) and the **inion potential** at the occiput, probably an early VEMP. The cervical VEMP (p13–n23, saccule and inferior nerve, needing 85 to 95 dB) and the ocular VEMP (n10–p15, utricle and superior nerve, recorded under the opposite eye) are described in [[t:vest]]; after removal of a superior vestibular nerve schwannoma the cervical VEMP survives and the ocular VEMP on that side is lost.
 
 # Putting the tests together | Patterns in common conditions.
 !table The test battery in common conditions
