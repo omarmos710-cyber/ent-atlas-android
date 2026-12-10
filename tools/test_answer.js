@@ -9,7 +9,7 @@ if(!S.setAnswers(lj("sm_ans.js","{","}"))){console.log("answer map does not matc
 const T=[
  ["hashimoto treatment","thyroxine"],
  ["signs of aom","Otalgia, fever"],
- ["treatment of graves disease","Antithyroid drugs are first line"],
+ ["treatment of graves disease","antithyroid drugs first"],
  ["complications of tonsillectomy","haemorrhage"],
  ["causes of facial palsy","Bell's palsy, Ramsay Hunt"],
  ["management of epistaxis","First aid"],
@@ -34,7 +34,7 @@ const T=[
  ["treatment of mucormycosis","amphotericin"],
  ["complications of mastoidectomy","Facial nerve injury"],
  ["treatment of positional vertigo","Epley"],
- ["management of tb lymphadenitis","antituberculous"],
+ ["management of tb lymphadenitis","isoniazid, rifampicin, pyrazinamide"],
  ["indications for laryngectomy","Most T4 tumours"],
  ["contraindications to tonsillectomy","Haemoglobin below"],
  ["treatment of pleomorphic adenoma","superficial parotidectomy"],
