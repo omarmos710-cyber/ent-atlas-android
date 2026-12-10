@@ -1,0 +1,572 @@
+{
+ "topic": "croup",
+ "facts": {
+  "sm1": "Six acute inflammatory conditions of the larynx: acute laryngitis (whole larynx), epiglottitis (supraglottis), croup (subglottis), bacterial tracheitis (trachea), laryngeal diphtheria and laryngeal oedema",
+  "la1": "Acute laryngitis: usually viral after a cold with secondary bacterial invasion, also measles, chickenpox, whooping cough, candida with inhaled steroids; non-infective from vocal abuse, allergy, irritants, burns, reflux, intubation; abrupt hoarseness, pain after talking, dry night cough; early red supraglottis with white true folds, later red swollen folds with sticky mucus, submucosal haemorrhage after vocal abuse; breathlessness is not a feature",
+  "la2": "Laryngitis treatment: voice rest (not whispering), no smoking or alcohol, hydration, steam; antibiotics only for secondary bacterial infection; PPI if reflux; steroids not routine (Cochrane: antibiotics give no meaningful benefit), kept for burns and professional voice users who must perform; most settle in one to two weeks; hoarseness beyond three weeks needs laryngoscopy (urgent if over 45, NICE NG12); acute membranous laryngitis must be told from diphtheria by swab and culture",
+  "ep1": "Epiglottitis: classically children two to seven years from H. influenzae type b, now rare in children since Hib vaccination and seen mostly in adults (streptococci, staphylococci); supraglottic swelling acts as a ball valve",
+  "ep2": "Epiglottitis features: abrupt onset over hours, high fever, toxicity; children with stridor, tripod posture, drooling, muffled voice, usually no cough; adults with severe sore throat and odynophagia out of proportion to a normal oropharynx, hot-potato voice, hyoid tenderness",
+  "ep3": "In a child do not upset: no tongue depressor, examination, cannula, lying down or unaccompanied radiology; keep with parent, oxygen without struggle, theatre with experienced anaesthetist and ENT surgeon ready for tracheostomy, gaseous induction",
+  "ep4": "Epiglottitis diagnosis: lateral neck film only if stable and accompanied (thumb sign, ballooned hypopharynx); flexible endoscopy usually safe in adults (cherry-red epiglottis); blood cultures and epiglottic swabs after the airway is secure; CT for suspected epiglottic abscess",
+  "ep5": "Epiglottitis management: intubation (tracheostomy if it fails) in theatre for children and adults with stridor or rapid progression, selected adults without stridor watched in high dependency; IV ceftriaxone 2 g daily in adults or 50 to 80 mg/kg in children, oral step-down, 7 to 10 days; steroids, humidified oxygen, fluids; rifampicin for 4 days for all household contacts and the index case before discharge (20 mg/kg, maximum 600 mg; 10 mg/kg under 3 months) and completion of Hib vaccination; intubation for 24 to 72 hours",
+  "ep6": "Adult epiglottitis: about 1 in 9 need an airway intervention; epiglottic abscess, stridor or diabetes predict it (meta-analysis of 30 studies); complications airway obstruction, septicaemia, abscess",
+  "cr1": "Croup: commonest acute stridor in children six months to three years, boys, autumn and winter; parainfluenza (type 1 most often, also 2 and 3), also RSV, influenza, adenovirus, metapneumovirus, SARS-CoV-2; subglottic swelling inside the rigid cricoid; cold then hoarseness, barking cough and stridor worse at night, low fever, not toxic; recession and tachypnoea mean more obstruction; restlessness, rising pulse, pallor, cyanosis, exhaustion are late signs; steeple sign on AP film; clinical diagnosis without tests",
+  "cr2": "Croup treatment: dexamethasone 0.15 mg/kg orally single dose for every child (up to 0.6 mg/kg in severe), or prednisolone, or nebulised budesonide 2 mg if vomiting; moderate to severe: humidified oxygen, steroid and nebulised adrenaline 1:1000 0.4 ml/kg (maximum 5 ml), acting in minutes and lasting about 2 hours, so observe at least 2 to 3 hours and admit; severe failing croup: intubation with a smaller tube; antibiotics, steam and cough medicines do not help",
+  "cr3": "Evidence: steroids improve croup within two hours, halve return visits and readmissions and shorten stay (Cochrane, 43 trials); nebulised adrenaline helps at 30 minutes but not at two to six hours",
+  "cr4": "Spasmodic croup: sudden nocturnal attacks without fever in a well child, settling by morning, allergic or reflux-related; recurrent croup, croup under six months or croup that will not settle needs microlaryngoscopy and bronchoscopy when well for subglottic stenosis, cyst, haemangioma or cleft; subglottic haemangioma mimics croup in the first six months, improving briefly with each steroid course, with beard-distribution skin haemangioma; prematurity and intubation suggest stenosis or cyst; trisomy 21 has a small subglottis",
+  "bt1": "Bacterial tracheitis: rare serious infection (S. aureus, streptococci, pneumococcus) after viral croup; high fever, toxicity, stridor, thick secretions, no response to croup treatment; bronchoscopy shows membranes and slough; repeated bronchoscopic removal, intubation, IV ceftriaxone with flucloxacillin (vancomycin if MRSA) for 10 to 14 days; pneumonia often follows",
+  "dp1": "Laryngeal diphtheria: unimmunised children under ten, usually spreading from faucial diphtheria; insidious, low fever but marked toxaemia, hoarseness, croupy cough, stridor, adherent grey-white membrane that bleeds when lifted, bull neck; exotoxin causes myocarditis and palatal, pharyngeal, ocular and diaphragmatic paralysis",
+  "dp2": "Diphtheria management: treat on suspicion after smears and cultures; antitoxin 20,000 to 100,000 units IV by severity without routine sensitivity testing; a macrolide (or penicillin) for 14 days; airway by intubation after membrane removal or tracheostomy; strict bed rest two to four weeks with cardiac monitoring; isolation and immunisation of contacts",
+  "oe1": "Laryngeal oedema collects in loose supraglottic and subglottic mucosa; causes: infection (epiglottitis, croup, TB, syphilis, quinsy, retropharyngeal abscess, Ludwig's), trauma (oral surgery, laryngeal injury, foreign body, endoscopy, intubation, burns, caustics, gases), cancer, allergy (angioedema, anaphylaxis, ACE inhibitor, hereditary), radiotherapy, systemic (nephritis, heart failure, myxoedema)",
+  "oe2": "Laryngeal oedema management: airway first (intubation or tracheostomy for stridor and distress); then the cause: anaphylaxis IM adrenaline 0.5 ml of 1:1000 repeated after five minutes, antihistamine for skin symptoms, steroids no longer routine; steroids for infective, traumatic and post-radiation oedema; C1 esterase inhibitor or icatibant for hereditary angioedema; stop the ACE inhibitor",
+  "tl1": "Pitfalls: tongue depressor in a drooling stridulous child; sending epiglottitis to radiology alone; discharging soon after nebulised adrenaline; missing adult epiglottitis with a normal oropharynx"
+ },
+ "cases": [
+  {
+   "id": "cr1",
+   "title": "A bark in the night",
+   "kind": "On call",
+   "level": "Medium",
+   "stem": "A 2-year-old boy has had a runny nose for two days. Tonight he developed a harsh barking cough, a hoarse cry and noisy breathing when upset. His temperature is 37.9 °C, he is playing on his mother's lap, and there is stridor only when he cries, with no recession.",
+   "steps": [
+    {
+     "q": "What is the diagnosis, and where is the obstruction?",
+     "o": [
+      "Croup; the subglottis",
+      "Epiglottitis; the supraglottis",
+      "Bacterial tracheitis; the trachea",
+      "Foreign body; the bronchus",
+      "Acute laryngitis; the vocal folds"
+     ],
+     "a": 0,
+     "ex": "Croup (acute laryngotracheobronchitis) is the commonest cause of acute stridor in children, between six months and three years, more in boys and in autumn and winter, usually from parainfluenza viruses (type 1 most often, also types 2 and 3), also RSV, influenza, adenovirus, human metapneumovirus and SARS-CoV-2. The loose areolar tissue of the subglottis swells inside the rigid cricoid ring. A day or two of a cold is followed by hoarseness, a harsh barking cough and inspiratory or biphasic stridor, worse at night; fever is low or moderate and the child is not toxic. The diagnosis is clinical, with no tests needed in typical croup.",
+     "no": [
+      null,
+      "He is not toxic or drooling, and he has a barking cough.",
+      "He is well, with a low fever.",
+      "The coryzal prodrome and bark point to croup.",
+      "Stridor and a bark in a toddler are croup."
+     ],
+     "f": [
+      "cr1",
+      "sm1"
+     ],
+     "sec": "Croup"
+    },
+    {
+     "q": "How is he treated?",
+     "o": [
+      "Oral dexamethasone 0.15 mg/kg once; home",
+      "Nebulised adrenaline and admission",
+      "Oral amoxicillin for five days",
+      "Steam inhalation and cough syrup",
+      "No treatment; it is viral"
+     ],
+     "a": 0,
+     "ex": "Every child gets a single dose of oral dexamethasone 0.15 mg/kg (up to 0.6 mg/kg in severe croup; the lower dose appears as effective), or prednisolone, or nebulised budesonide 2 mg if vomiting; mild croup is observed and most go home. A Cochrane review of 43 trials found glucocorticoids improved croup within two hours, with the effect lasting at least 24 hours, halved return visits and readmissions and shortened hospital stay. Antibiotics (unless secondary infection), steam and cough medicines are not helpful.",
+     "no": [
+      null,
+      "He has stridor only when crying, with no recession: mild croup.",
+      "Croup is viral; antibiotics do not help.",
+      "Steam and cough medicines do not help.",
+      "Every child with croup benefits from a steroid."
+     ],
+     "f": [
+      "cr2",
+      "cr3"
+     ],
+     "sec": "Croup"
+    },
+    {
+     "q": "Six hours later he has stridor at rest with intercostal and subcostal recession. What is given, and what then?",
+     "o": [
+      "Nebulised adrenaline; observe 2 to 3 hours; admit",
+      "Nebulised adrenaline, then discharge when settled",
+      "Immediate tracheostomy",
+      "IV ceftriaxone",
+      "Lateral neck X-ray first"
+     ],
+     "a": 0,
+     "ex": "Moderate to severe croup (stridor at rest, recession) gets humidified oxygen, a steroid and nebulised adrenaline 1:1000, 400 micrograms/kg (0.4 ml/kg), maximum 5 mg (5 ml). It works within minutes but wears off in about two hours, so observe for at least 2 to 3 hours for rebound, and admit; nebulised adrenaline improved croup scores at 30 minutes but not at two to six hours. Late, ominous signs are restlessness, a rising pulse, pallor, cyanosis and finally exhaustion or drowsiness. Severe or failing croup needs intubation in theatre with a tube smaller than usual for age; tracheostomy is rarely needed now.",
+     "no": [
+      null,
+      "It wears off in about two hours; discharging soon after is a pitfall.",
+      "Medical treatment comes first; intubation if failing.",
+      "This is viral croup.",
+      "Croup is clinical; radiology delays treatment."
+     ],
+     "f": [
+      "cr2",
+      "cr1",
+      "cr3",
+      "tl1"
+     ],
+     "sec": "Croup"
+    },
+    {
+     "q": "Despite adrenaline he becomes drowsy, pale and quieter, with less audible stridor. What does this mean, and what is done?",
+     "o": [
+      "Exhaustion; intubate in theatre, smaller tube",
+      "Improvement; discharge home",
+      "Sleepiness; repeat dexamethasone and observe",
+      "Tracheostomy on the ward",
+      "Lateral neck X-ray"
+     ],
+     "a": 0,
+     "ex": "Late, ominous signs of croup are restlessness, a rising pulse, pallor and cyanosis, and finally exhaustion or drowsiness; quieter stridor may mean less air moving, not improvement. Severe or failing croup needs intubation in theatre with a tube smaller than usual for age; tracheostomy is rarely needed now. A vomiting child can be given nebulised budesonide 2 mg instead of oral steroid.",
+     "no": [
+      null,
+      "Drowsiness, pallor and quieter stridor are late, ominous signs.",
+      "He is tiring and needs an airway.",
+      "Intubation in theatre is the first choice; tracheostomy is rarely needed.",
+      "Radiology delays securing the airway."
+     ],
+     "f": [
+      "cr1",
+      "cr2"
+     ],
+     "sec": "Croup"
+    },
+    {
+     "q": "Two days later he has a high fever, looks toxic and has thick secretions, and the stridor no longer responds to treatment. What is it, and what is done?",
+     "o": [
+      "Bacterial tracheitis; bronchoscopy, IV antibiotics",
+      "Worsening croup; more adrenaline",
+      "Epiglottitis; lateral neck X-ray",
+      "Pneumonia only; oral antibiotics",
+      "Diphtheria; antitoxin"
+     ],
+     "a": 0,
+     "ex": "Bacterial tracheitis is a rare, serious infection (Staphylococcus aureus, streptococci, pneumococcus) often following viral croup: high fever, toxicity, stridor and a cough with thick secretions, failing to respond to croup treatment. Bronchoscopy shows purulent tracheitis with oedema, sloughed mucosa and membranes, which are removed, often repeatedly; he is intubated and given IV ceftriaxone 50 to 80 mg/kg daily plus flucloxacillin 50 mg/kg every 6 hours (vancomycin if MRSA risk) for 10 to 14 days in total. Pneumonia frequently follows.",
+     "no": [
+      null,
+      "Toxicity and failure to respond mean bacterial tracheitis.",
+      "The course after croup with thick secretions is tracheitis.",
+      "Toxicity, stridor and thick secretions after croup point to the trachea; oral antibiotics alone are not enough.",
+      "There is no grey membrane, bull neck or insidious toxaemia; tracheitis follows croup."
+     ],
+     "f": [
+      "bt1"
+     ],
+     "sec": "Bacterial tracheitis"
+    },
+    {
+     "q": "His 4-month-old cousin has had three croup-like episodes, each improving briefly with steroids, and has a red birthmark on the chin and lower lip. What is suspected, and how is it confirmed?",
+     "o": [
+      "Subglottic haemangioma; endoscopy when well",
+      "Spasmodic croup; no tests",
+      "Recurrent viral croup; reassure",
+      "Laryngomalacia; observe",
+      "Epiglottitis; theatre now"
+     ],
+     "a": 0,
+     "ex": "Recurrent croup, attacks under six months, or croup that will not settle needs microlaryngoscopy and bronchoscopy when well, to look for subglottic stenosis, a subglottic cyst or haemangioma, or a laryngeal cleft. Subglottic haemangioma is the classic mimic: biphasic stridor and a barking cough without dysphonia in the first six months, improving briefly with each course of steroids; look for a beard-distribution skin haemangioma. Prematurity and previous intubation suggest acquired stenosis or a subglottic cyst; trisomy 21 brings a smaller subglottis. Spasmodic croup gives sudden nocturnal attacks without fever in a well child, settling by morning, often allergic or reflux-related.",
+     "no": [
+      null,
+      "Spasmodic croup is nocturnal and settles by morning in a well child, and this infant is under six months.",
+      "Croup under six months or recurring needs endoscopy.",
+      "Laryngomalacia gives inspiratory stridor from birth, not croup episodes.",
+      "The course is recurrent, not toxic."
+     ],
+     "f": [
+      "cr4"
+     ],
+     "sec": "Croup"
+    }
+   ],
+   "take": "A coryzal toddler with a bark and stridor has croup: give every child oral dexamethasone, and nebulised adrenaline with 2 to 3 hours of observation if there is stridor at rest. Croup that turns toxic is bacterial tracheitis, and recurrent croup in infancy needs endoscopy."
+  },
+  {
+   "id": "cr2",
+   "title": "Silent and drooling",
+   "kind": "On call",
+   "level": "Hard",
+   "stem": "A 4-year-old girl who has not been vaccinated became ill four hours ago. She has a temperature of 39.8 °C, sits bolt upright leaning forward with her chin out, drools, and speaks in a muffled voice. She has soft inspiratory stridor and no cough.",
+   "steps": [
+    {
+     "q": "What is the most likely diagnosis?",
+     "o": [
+      "Acute epiglottitis",
+      "Croup",
+      "Peritonsillar abscess",
+      "Bacterial tracheitis",
+      "Foreign body"
+     ],
+     "a": 0,
+     "ex": "Epiglottitis is classically a disease of children of two to seven years from H. influenzae type b; since Hib vaccination it is rare in children and now mostly seen in adults. Acute inflammation of the supraglottis swells its loose mucosa until the epiglottis acts like a ball valve. Onset is abrupt, progression rapid over hours, with high fever and toxicity. Children present with stridor and difficulty breathing, sitting upright, leaning forward with the chin out (tripod position), drooling because swallowing hurts, with a muffled voice and usually no cough. Croup has a cold prodrome, gradual onset, low fever, a barking cough and a hoarse voice, and affects the subglottis.",
+     "no": [
+      null,
+      "There is no barking cough or coryzal prodrome, and she is toxic and drooling.",
+      "Stridor and the tripod posture point to the supraglottis.",
+      "That follows croup, with a cough and thick secretions.",
+      "The sudden fever and toxicity point to infection."
+     ],
+     "f": [
+      "ep1",
+      "ep2"
+     ],
+     "sec": "Acute epiglottitis"
+    },
+    {
+     "q": "What should happen next?",
+     "o": [
+      "Keep her calm with mother; airway in theatre",
+      "Examine the throat with a tongue depressor",
+      "Lateral neck X-ray in the department",
+      "Insert a cannula for antibiotics first",
+      "Lie her flat and give oxygen by mask"
+     ],
+     "a": 0,
+     "ex": "Do not upset the child: no tongue depressor, no throat examination, no cannula, no lying down, no unaccompanied trip to radiology. Keep her with the parent, give oxygen without a struggle, and take her to theatre where an experienced anaesthetist and an ENT surgeon ready for tracheostomy secure the airway under gaseous induction; in children no investigations are done before the airway is secured. A lateral neck film (thumb sign) is only for a stable, accompanied patient. Using a tongue depressor on a drooling, stridulous child and sending a child with epiglottitis to radiology alone are named pitfalls.",
+     "no": [
+      null,
+      "That can precipitate complete obstruction.",
+      "In a child, no investigation comes before the airway is secured in theatre.",
+      "No cannula until the airway is safe.",
+      "She must stay upright, without a struggle."
+     ],
+     "f": [
+      "ep3",
+      "ep4",
+      "tl1"
+     ],
+     "sec": "Acute epiglottitis"
+    },
+    {
+     "q": "She is intubated. What antibiotic is given, and what about her 2-year-old unvaccinated brother?",
+     "o": [
+      "IV ceftriaxone; rifampicin and vaccinate",
+      "Oral amoxicillin; nothing for the brother",
+      "IV ceftriaxone; nothing for the brother",
+      "IV benzylpenicillin; antitoxin for the brother",
+      "No antibiotics; it is viral"
+     ],
+     "a": 0,
+     "ex": "Intravenous antibiotics are given at once: ceftriaxone 50 to 80 mg/kg once daily (maximum 4 g) or cefotaxime in children, with oral step-down for 7 to 10 days in total; steroids to reduce oedema, humidified oxygen and IV fluids. Blood cultures (more often positive than surface swabs) and epiglottic swabs are taken after the airway is secure. All household contacts, and the index case before discharge, get rifampicin once daily for 4 days (20 mg/kg, maximum 600 mg, over 3 months; 10 mg/kg under 3 months), and the index case and household children under 10 complete Hib vaccination if unimmunised (UKHSA 2024). Intubation is usually needed for 24 to 72 hours, until the epiglottis has shrunk.",
+     "no": [
+      null,
+      "She needs IV third-generation cephalosporin, and Hib contacts need prophylaxis.",
+      "Household contacts of Hib cases get rifampicin and vaccination.",
+      "Antitoxin is for diphtheria.",
+      "Epiglottitis is bacterial."
+     ],
+     "f": [
+      "ep5",
+      "ep4"
+     ],
+     "sec": "Acute epiglottitis"
+    },
+    {
+     "q": "Which radiograph sign would have fitted her, and which fits croup?",
+     "o": [
+      "Thumb sign; steeple sign",
+      "Steeple sign; thumb sign",
+      "Sail sign; thumb sign",
+      "Thumb sign on AP; steeple sign on lateral",
+      "Steeple sign; sail sign"
+     ],
+     "a": 0,
+     "ex": "Epiglottitis shows a swollen epiglottis on a lateral film, the thumb sign, with a ballooned hypopharynx; croup shows subglottic narrowing on an AP film, the steeple sign. Croup: parainfluenza, six months to three years, subglottis, cold prodrome, gradual, low fever, not toxic, barking cough, hoarse voice, no drooling, steroids and nebulised adrenaline. Epiglottitis: Hib, two to seven years, supraglottis, no prodrome, sudden, high fever, toxic, no cough, muffled voice, drooling, upright posture, airway in theatre and IV antibiotics.",
+     "no": [
+      null,
+      "The thumb sign is epiglottitis on a lateral film; the steeple sign is croup on an AP film.",
+      "The sail sign is a thymic shadow.",
+      "The thumb sign is seen on a lateral film, the steeple sign on an AP film.",
+      "The steeple sign is croup."
+     ],
+     "f": [
+      "ep4",
+      "cr1"
+     ],
+     "sec": "Differential diagnosis"
+    }
+   ],
+   "take": "A toxic, drooling child sitting upright has epiglottitis until proven otherwise. Do not examine or upset her; secure the airway in theatre, give IV ceftriaxone, and give rifampicin to Hib household contacts."
+  },
+  {
+   "id": "cr3",
+   "title": "A sore throat that looks normal",
+   "kind": "On call",
+   "level": "Hard",
+   "stem": "A 52-year-old man with diabetes has had a severe sore throat for 12 hours. He cannot swallow his saliva and speaks in a muffled voice. His oropharynx looks normal. He is tender over the hyoid. There is no stridor.",
+   "steps": [
+    {
+     "info": "A lateral neck film in another patient is shown.",
+     "img": {
+      "k": "es35",
+      "mod": "X-ray",
+      "cap": "Lateral neck X-ray taken in the emergency department: narrowing of the supraglottic larynx (arrow) from acute supraglottitis.",
+      "src": "ESR Modern Radiology, Head and Neck Imaging"
+     },
+     "q": "What is the likely diagnosis, and how is it confirmed?",
+     "o": [
+      "Supraglottitis; flexible nasendoscopy",
+      "Viral pharyngitis; reassurance",
+      "Supraglottitis; tongue depressor examination",
+      "Quinsy; needle aspiration",
+      "Globus; PPI trial"
+     ],
+     "a": 0,
+     "ex": "Adults present with severe sore throat and painful swallowing out of proportion to a normal-looking oropharynx, a muffled hot-potato voice and tenderness over the hyoid; in adults the organisms are streptococci, staphylococci and others. Flexible endoscopy is usually safe in adults and shows a cherry-red, swollen epiglottis and arytenoids, and the airway size. Missing epiglottitis in an adult with severe throat pain and a normal oropharynx is a named pitfall.",
+     "no": [
+      null,
+      "Pain out of proportion to a normal oropharynx is supraglottitis until seen otherwise.",
+      "The oropharynx is normal; the larynx must be seen with a flexible scope.",
+      "The oropharynx is normal.",
+      "He cannot swallow saliva and has a muffled voice."
+     ],
+     "f": [
+      "ep2",
+      "ep4",
+      "tl1"
+     ],
+     "sec": "Acute epiglottitis"
+    },
+    {
+     "q": "Nasendoscopy shows a swollen epiglottis with an adequate airway. CT shows a collection in the epiglottis. How is he managed?",
+     "o": [
+      "HDU, IV antibiotic, steroid, abscess drainage",
+      "Discharge with oral antibiotics",
+      "Ward bed, oral co-amoxiclav",
+      "Immediate tracheostomy under local for all",
+      "Steroids alone"
+     ],
+     "a": 0,
+     "ex": "Children, and adults with stridor or rapid progression, are intubated (or tracheostomised if intubation fails) in theatre; selected adults presenting later without stridor can be watched closely in high-dependency care. Ceftriaxone 2 g IV daily (some units add metronidazole), oral step-down when improving for 7 to 10 days; dexamethasone (8 to 10 mg IV, then 4 to 8 mg every 8 hours) for oedema, though evidence is limited; humidified oxygen and IV fluids. A meta-analysis of 30 studies found about 1 in 9 adults need an airway intervention since Hib vaccination, with an epiglottic abscess, stridor or diabetes predicting it, so he is high risk; the abscess is drained, usually with the airway secured. Complications are airway obstruction, septicaemia and abscess.",
+     "no": [
+      null,
+      "Adult epiglottitis is admitted; an abscess raises the risk.",
+      "He needs IV antibiotics and close airway monitoring.",
+      "Selected adults without stridor are watched closely.",
+      "He needs IV antibiotics."
+     ],
+     "f": [
+      "ep5",
+      "ep6",
+      "ep4"
+     ],
+     "sec": "Acute epiglottitis"
+    }
+   ],
+   "take": "In an adult, severe throat pain with a normal oropharynx and a muffled voice is supraglottitis. Look with a flexible scope; an abscess, stridor or diabetes predict the need for an airway intervention."
+  },
+  {
+   "id": "cr4",
+   "title": "The teacher who lost her voice",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 35-year-old teacher lost her voice two days after a cold, having shouted at a school match. Her throat hurts after talking and she has a dry cough at night. She is not breathless. She has a performance as a singer in four days.",
+   "steps": [
+    {
+     "q": "What would laryngoscopy show early, and what is the main treatment?",
+     "o": [
+      "Red supraglottis, white true folds; voice rest",
+      "White plaques; antifungal",
+      "Red supraglottis; routine antibiotics",
+      "Normal larynx; reassurance",
+      "Red folds; whispering to rest the voice"
+     ],
+     "a": 0,
+     "ex": "Acute laryngitis is usually viral after a cold (parainfluenza, influenza, rhinovirus), followed by bacterial invasion; it also follows measles, chickenpox and whooping cough, candida in inhaled steroid users, and non-infective causes: vocal abuse, allergy, irritants, burns, reflux and intubation. There is abrupt hoarseness, pain after talking and a dry cough worse at night. Early the epiglottis, aryepiglottic folds, arytenoids and false folds are red and swollen while the true folds stay white; later the folds are red and swollen with sticky mucus; after vocal abuse there may be submucosal haemorrhage. Voice rest (not whispering) is the most important measure, with no smoking or alcohol, hydration, steam, and paracetamol; forcing the voice risks haemorrhage and nodules.",
+     "no": [
+      null,
+      "She has no risk factor for candida.",
+      "Antibiotics are only for secondary bacterial infection.",
+      "Laryngitis shows inflammation.",
+      "Whispering strains the voice; rest is silent rest."
+     ],
+     "f": [
+      "la1",
+      "la2"
+     ],
+     "sec": "Acute laryngitis"
+    },
+    {
+     "q": "She asks for something to help her sing in four days. What is reasonable?",
+     "o": [
+      "A short steroid course after laryngoscopy",
+      "Routine antibiotics",
+      "A steroid course without examining the larynx",
+      "Nothing; steroids are never used",
+      "Sing as planned to keep the folds moving"
+     ],
+     "a": 0,
+     "ex": "Routine antibiotics (Cochrane: no meaningful benefit) and steroids are not recommended in uncomplicated viral laryngitis; antibiotics are kept for secondary bacterial infection with fever or purulent sputum, a PPI for suspected reflux, and steroids for burns and for professional voice users with an urgent performance, given on specialist advice after laryngoscopy. Most settle in one to two weeks.",
+     "no": [
+      null,
+      "No benefit in viral laryngitis.",
+      "Laryngoscopy comes first.",
+      "Steroids are kept for burns and professional voice users who must perform.",
+      "Forcing the voice risks haemorrhage."
+     ],
+     "f": [
+      "la2"
+     ],
+     "sec": "Acute laryngitis"
+    },
+    {
+     "q": "Her father, a 62-year-old smoker, has been hoarse for five weeks and is now short of breath. What is advised?",
+     "o": [
+      "Urgent laryngoscopy; this is not simple laryngitis",
+      "Voice rest for another two weeks",
+      "Antibiotics and review",
+      "Steam inhalation",
+      "PPI for eight weeks first"
+     ],
+     "a": 0,
+     "ex": "Breathlessness is not a feature of simple laryngitis and suggests another diagnosis. Hoarseness persisting beyond three weeks, or in a smoker, needs laryngoscopy, with urgent referral if over 45 with persistent hoarseness (NICE NG12). A pyogenic membrane on the larynx (acute membranous laryngitis) must be distinguished from diphtheria by swab and culture.",
+     "no": [
+      null,
+      "Hoarseness beyond three weeks needs laryngoscopy.",
+      "Breathlessness is not laryngitis.",
+      "He needs urgent assessment.",
+      "Laryngoscopy comes first."
+     ],
+     "f": [
+      "la2",
+      "la1"
+     ],
+     "sec": "Acute laryngitis"
+    }
+   ],
+   "take": "Laryngitis after a cold or shouting needs silent voice rest, not antibiotics; steroids are kept for performers, after laryngoscopy. Hoarseness beyond three weeks, or with breathlessness, is not simple laryngitis."
+  },
+  {
+   "id": "cr5",
+   "title": "The grey membrane",
+   "kind": "On call",
+   "level": "Hard",
+   "stem": "A 6-year-old unimmunised boy recently arrived from abroad has had a mild fever for three days, a croupy cough, hoarseness and increasing stridor. His pulse is rapid and thready. A grey-white membrane covers his tonsils and palate and bleeds when touched. His neck is diffusely swollen.",
+   "steps": [
+    {
+     "q": "What is the diagnosis, and when is treatment started?",
+     "o": [
+      "Laryngeal diphtheria; on clinical suspicion",
+      "Laryngeal diphtheria; when culture confirms",
+      "Croup; after a steroid trial",
+      "Glandular fever; after a monospot",
+      "Acute membranous laryngitis; antibiotics only"
+     ],
+     "a": 0,
+     "ex": "Laryngeal diphtheria affects unimmunised children under ten, usually spreading from faucial diphtheria. Onset is insidious, with low fever but marked toxaemia (tachycardia, thready pulse); hoarseness, croupy cough, inspiratory stridor and progressive obstruction; an adherent grey-white membrane on the tonsils, palate and pharynx that bleeds when lifted and extends into the larynx and trachea; and a bull neck. Smears and cultures are taken, but treatment starts on clinical suspicion.",
+     "no": [
+      null,
+      "Treatment starts on clinical suspicion.",
+      "A membrane, toxaemia and bull neck mean diphtheria.",
+      "Glandular fever exudate does not bleed when lifted, and it does not give a croupy cough with toxaemia and stridor.",
+      "Diphtheria must be presumed in an unimmunised child."
+     ],
+     "f": [
+      "dp1",
+      "dp2"
+     ],
+     "sec": "Laryngeal diphtheria"
+    },
+    {
+     "q": "What is the treatment?",
+     "o": [
+      "Antitoxin, macrolide, airway care, bed rest",
+      "Macrolide alone",
+      "Steroids and nebulised adrenaline",
+      "Antitoxin only after a negative skin test",
+      "The same low antitoxin dose for every case"
+     ],
+     "a": 0,
+     "ex": "Antitoxin as a single IV dose of 20,000 to 100,000 units by severity and duration (laryngeal disease, a bull neck or more than three days of illness at the top end), without routine sensitivity testing and with anaphylaxis treatment ready; a macrolide (azithromycin or erythromycin), or penicillin, for 14 days (WHO 2024); airway by intubation after laryngoscopy and removal of membrane, or tracheostomy; strict bed rest for two to four weeks with cardiac monitoring; isolation and immunisation of contacts.",
+     "no": [
+      null,
+      "Antitoxin is essential.",
+      "That is croup treatment.",
+      "Current WHO guidance advises against routine sensitivity testing; give it at once, with anaphylaxis treatment ready.",
+      "The dose depends on severity and duration; laryngeal disease with a bull neck needs the top of the range."
+     ],
+     "f": [
+      "dp2"
+     ],
+     "sec": "Laryngeal diphtheria"
+    },
+    {
+     "q": "Why the strict bed rest, and what else may the toxin cause?",
+     "o": [
+      "Myocarditis; palatal and other paralyses",
+      "Nephritis; deafness",
+      "Rheumatic fever; chorea",
+      "Encephalitis; seizures",
+      "Myocarditis; hemiplegia"
+     ],
+     "a": 0,
+     "ex": "The exotoxin acts on the heart and nerves: myocarditis is the reason for strict bed rest and cardiac monitoring, and paralysis may be palatal, pharyngeal, ocular and diaphragmatic. Airway obstruction comes from the membrane.",
+     "no": [
+      null,
+      "The exotoxin acts on heart and nerves.",
+      "That follows streptococcal infection.",
+      "The toxin affects heart and peripheral nerves.",
+      "The toxin causes cranial and peripheral palsies (palatal, ocular, diaphragmatic), not stroke."
+     ],
+     "f": [
+      "dp1"
+     ],
+     "sec": "Laryngeal diphtheria"
+    }
+   ],
+   "take": "A toxaemic, unimmunised child with a grey membrane that bleeds and a bull neck has diphtheria. Give antitoxin on suspicion, with penicillin, airway care and strict bed rest because of myocarditis."
+  },
+  {
+   "id": "cr6",
+   "title": "A swollen tongue on ramipril",
+   "kind": "On call",
+   "level": "Medium",
+   "stem": "A 60-year-old woman on ramipril for two years wakes with a swollen tongue and lips and a hoarse voice. She has no rash, itch or wheeze; she is afebrile and well, and the floor of her mouth is soft. Flexible nasendoscopy shows supraglottic oedema with an adequate airway.",
+   "steps": [
+    {
+     "q": "What is the likely cause, and what is the key step after securing the airway?",
+     "o": [
+      "ACE inhibitor angioedema; stop ramipril",
+      "Anaphylaxis; repeated IM adrenaline only",
+      "Hereditary angioedema; lifelong icatibant",
+      "Epiglottitis; IV ceftriaxone",
+      "Ludwig's angina; drainage"
+     ],
+     "a": 0,
+     "ex": "Laryngeal oedema collects where the mucosa is loose, in the supraglottis and subglottis. Causes: infection (epiglottitis, croup, tuberculosis, syphilis, quinsy, retropharyngeal abscess, Ludwig's angina); trauma (oral surgery, laryngeal injury, foreign bodies, endoscopy, intubation, burns, caustics, irritant gases); ulcerating cancers; allergy (angioneurotic oedema, anaphylaxis, ACE inhibitor and hereditary angioedema); radiotherapy; and systemic disease (nephritis, heart failure, myxoedema). Airway first; then treat the cause: stop the ACE inhibitor.",
+     "no": [
+      null,
+      "There is no urticaria or wheeze, and the ACE inhibitor must be stopped.",
+      "Onset at sixty on ramipril points to the ACE inhibitor.",
+      "She has no fever or toxicity.",
+      "There is no infection or floor of mouth swelling."
+     ],
+     "f": [
+      "oe1",
+      "oe2"
+     ],
+     "sec": "Laryngeal oedema"
+    },
+    {
+     "q": "Another patient develops stridor, hives and wheeze minutes after a wasp sting. What is given first?",
+     "o": [
+      "IM adrenaline 0.5 ml of 1:1000",
+      "IV hydrocortisone alone",
+      "Oral antihistamine and observe",
+      "C1 esterase inhibitor",
+      "Nebulised salbutamol alone"
+     ],
+     "a": 0,
+     "ex": "Inspiratory stridor and respiratory distress call for an airway: intubation or tracheostomy. Anaphylaxis is treated with intramuscular adrenaline (0.5 ml of 1:1000 in adults, repeated after five minutes if needed), with an oral non-sedating antihistamine for skin symptoms after stabilisation; steroids are no longer routine (Resuscitation Council UK 2021); infective, traumatic and post-radiation oedema with steroids; hereditary angioedema with C1 esterase inhibitor or icatibant; ACE inhibitor angioedema by stopping the drug.",
+     "no": [
+      null,
+      "Adrenaline comes first; steroids are no longer routine.",
+      "Adrenaline is first in anaphylaxis.",
+      "That is for hereditary angioedema.",
+      "Adrenaline comes first."
+     ],
+     "f": [
+      "oe2"
+     ],
+     "sec": "Laryngeal oedema"
+    }
+   ],
+   "take": "Laryngeal oedema means the airway comes first, then the cause. Stop an ACE inhibitor; give IM adrenaline 0.5 ml of 1:1000 for anaphylaxis, and C1 esterase inhibitor or icatibant for hereditary angioedema."
+  }
+ ]
+}

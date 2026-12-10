@@ -1,0 +1,381 @@
+{
+ "topic": "rrp",
+ "facts": {
+  "sm1": "RRP is the commonest benign laryngeal neoplasm in children and second commonest cause of childhood hoarseness, from HPV 6 and 11; juvenile (aggressive, usually before five) and adult (milder) onset; surgery keeps airway and voice but does not cure",
+  "ep1": "From birth to the ninth decade; three-quarters of children diagnosed before five, about a year's delay; roughly 0.2 to 4 per 100,000 children a year; registry children had a mean 19.7 operations (4.4 a year); diagnosis before three is 3.6 times likelier to need more than four operations a year; neonatal onset riskier; new juvenile cases falling sharply with vaccination (Australia)",
+  "et1": "HPV is a small non-enveloped DNA virus; HPV 6 and 11 cause most papillomas and over 90% of genital warts, HPV 11 more aggressive; HPV 16 and 18 high risk, 31 and 33 intermediate",
+  "et2": "Transmission mainly vertical through the birth canal (over half of mothers have condylomas; first-born, vaginal, young mothers), also in utero (cases after caesarean); risk for a vaginal birth to a mother with condylomas only about 1 in 231 to 400, so caesarean is not recommended; prolonged intubation in bronchopulmonary dysplasia may add risk",
+  "pa1": "HPV infects basal cells and stays latent in normal-looking mucosa for years, so surgery cannot cure and recurrence can come at any time; E6 and E7 inactivate tumour suppressors; no HPV-specific antiviral; EGFR activation thickens the basal layer; impaired cell-mediated immunity and PD-L1 expression aid escape; papillomas favour squamociliary junctions, and trauma or reflux creates new ones; fronds with fibrovascular cores",
+  "cf1": "Hoarseness first (fold usually first site), then stridor, inspiratory then biphasic, not positional; also cough, pneumonia, failure to thrive, dysphagia, acute events with a cold; low coarse fluttering voice suggests subglottis, aphonia or breathiness the glottis; velvety when small, cauliflower clusters when large; course unpredictable, waxing and waning; often misdiagnosed as asthma, croup, allergy or nodules",
+  "dx1": "Any child with slowly progressive hoarseness must have the larynx seen; urgent signs (distress, tachypnoea, cyanosis, failure to thrive, air hunger) mean examination only where intubation and tracheostomy are ready; flexible endoscopy (scopes from 1.8 mm, topical oxymetazoline and carefully limited lidocaine) is the best pre-theatre test; rigid endoscopy under anaesthesia confirms, removes, maps and gives biopsy for histology and HPV typing; Derkay staging; CT chest for pulmonary disease",
+  "tx1": "Surgical principles: no cure; remove papillomas preserving normal structures, accept residual disease rather than scar; stage the anterior commissure so two raw surfaces never face each other (web); avoid injuring healthy mucosa",
+  "tx2": "Tools: microdebrider commonest in children (better voice, less injury, shorter, cheaper than CO2 laser in a small trial); CO2 laser precise but scars with repeated use; KTP, pulsed dye and argon angiolytic, KTP in the office for adults; cold steel may suit adults; laser safety: reflection, viral plume (smoke evacuation), airway fire",
+  "tx3": "Anaesthesia: spontaneous ventilation (clear field, needs expertise); intermittent apnoea (limited time, repeated tube passage may spread virus); laser-safe tube (occupies posterior glottis); jet ventilation (no combustible tube, but barotrauma and pneumothorax with obstructing lesions, may blow virus distally)",
+  "tx4": "Tracheostomy is avoided unless unavoidable: children needing it are younger with more widespread disease, and 92.5% with a tracheostomy developed lower airway disease in one series; decannulate as soon as endoscopic control allows",
+  "tx5": "Adjuvants for up to 20%: more than four operations a year, rapid regrowth with airway compromise, or distal spread; systemic bevacizumab most promising (5 to 15 mg/kg every 2 to 4 weeks; 95% longer intervals in a review of 64 patients, relapse after stopping); intralesional bevacizumab less effective; intralesional cidofovir weak controlled evidence; interferon (HPV 6 responds better than 11); indole-3-carbinol; reflux treatment in every patient; adjuvant HPV vaccination cut surgery from about 0.35 to 0.06 procedures a month; zopapogene imadenovec licensed for adults (FDA 2025)",
+  "pv1": "Prevention: L1 virus-like particle vaccines prevent but do not clear infection; quadrivalent (6, 11, 16, 18) now replaced by 9-valent; bivalent (16, 18) will not prevent papillomatosis; CDC: boys and girls at 11 to 12, catch-up to 26, up to 45; one, two or three doses all reduce infection; universal vaccination could nearly eradicate juvenile disease",
+  "cx1": "Extralaryngeal spread in about 30% of children and 16% of adults (oral cavity, trachea, bronchi); pulmonary nodules enlarge, cavitate and cause bronchiectasis and respiratory failure, prognosis grave; malignant change about 2.3% (more with HPV 16 and 18, smoking, irradiation); treatment complications stenosis, webs, voice damage, fire",
+  "pr1": "Prognosis variable: remission (latent virus may reactivate) or decades of surgery; younger onset, HPV 11, neonatal presentation, tracheostomy and distal spread predict a worse course; family support, team care and registries",
+  "tl1": "Pitfalls: treating a hoarse child for asthma or croup without seeing the larynx; raw areas on both folds at the anterior commissure; avoidable tracheostomy; no biopsy or HPV typing at the first operation; laser without fire precautions"
+ },
+ "cases": [
+  {
+   "id": "rr1",
+   "title": "The hoarse toddler",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 2-year-old boy, first child of an 18-year-old mother who had genital warts in pregnancy, was born vaginally. His cry has been hoarse for months; he now has noisy breathing that does not change with position. He has been treated for asthma and twice for croup.",
+   "steps": [
+    {
+     "q": "What must be done, and what is the likely cause?",
+     "o": [
+      "Look at the larynx; papillomatosis from HPV 6 and 11",
+      "More asthma treatment; viral wheeze",
+      "Reassure; nodules from crying",
+      "Look at the larynx; laryngomalacia",
+      "Look at the larynx; HPV 16 carcinoma"
+     ],
+     "a": 0,
+     "ex": "Recurrent respiratory papillomatosis is the commonest benign laryngeal neoplasm in children and the second commonest cause of hoarseness in childhood, caused by HPV 6 and 11 (HPV 11 more aggressive), the types that cause more than 90% of genital warts. Juvenile onset is usually before five and aggressive; three-quarters are diagnosed before their fifth birthday, after about a year's delay. Hoarseness comes first because the fold is usually the first site, then stridor, inspiratory and later biphasic, which does not change with position (unlike laryngomalacia or a vascular ring). Children are often misdiagnosed with asthma or croup: any child with slowly progressive hoarseness should have the larynx examined.",
+     "no": [
+      null,
+      "Treating a hoarse child for asthma without seeing the larynx is a pitfall.",
+      "Do not presume nodules without seeing the larynx; stridor is not from nodules.",
+      "Laryngomalacia is positional and does not cause progressive hoarseness.",
+      "Papillomas are from low-risk HPV 6 and 11."
+     ],
+     "f": [
+      "sm1",
+      "cf1",
+      "et1",
+      "ep1",
+      "tl1"
+     ],
+     "sec": "Clinical features"
+    },
+    {
+     "q": "His mother is pregnant again and asks whether a caesarean section would protect the baby. What do you say?",
+     "o": [
+      "No; low risk, and it does not reliably protect",
+      "Yes; caesarean prevents transmission",
+      "Yes; the risk is about one in two",
+      "Yes; elective caesarean if condylomas at term",
+      "No; vaccinate the newborn at birth instead"
+     ],
+     "a": 0,
+     "ex": "Vertical transmission through an infected birth canal is the main route: more than half of mothers of affected children have overt condylomas, and affected children are more often first-born, vaginally delivered and born to young mothers. In utero transmission also occurs (papillomatosis has followed caesarean delivery). The risk for a child born vaginally to a mother with active condylomas is only about 1 in 231 to 400, so other factors decide who develops disease, and caesarean section is not recommended: it adds maternal morbidity and cost and does not reliably protect.",
+     "no": [
+      null,
+      "Papillomatosis has followed caesarean delivery, and in utero spread occurs.",
+      "The risk is about 1 in 231 to 400.",
+      "Even with active condylomas the risk after vaginal birth is only about 1 in 231 to 400, and in utero transmission occurs, so caesarean is not recommended.",
+      "Prophylactic vaccines are given from 11 to 12 years and prevent infection; they are not a neonatal measure."
+     ],
+     "f": [
+      "et2"
+     ],
+     "sec": "Etiology"
+    },
+    {
+     "info": "Papillomas in another patient are shown.",
+     "img": {
+      "k": "fig:cu209-2",
+      "mod": "Endoscopy",
+      "cap": "Papillomas above and below the vocal folds; the darker fibrovascular core of each frond can be seen.",
+      "src": "Cummings Otolaryngology: Head and Neck Surgery, 8th ed. · figure 209.2"
+     },
+     "q": "Flexible endoscopy shows warty masses on both folds. What happens at the first operation?",
+     "o": [
+      "Rigid endoscopy: remove, map, biopsy and HPV type",
+      "Laser vaporisation without biopsy",
+      "Tracheostomy to secure the airway",
+      "Rigid removal; biopsy only if it recurs",
+      "Laryngofissure and excision"
+     ],
+     "a": 0,
+     "ex": "Flexible endoscopy (scopes as small as 1.8 mm; topical oxymetazoline and carefully limited lidocaine) is the best way to make the diagnosis before theatre. Rigid endoscopy with microlaryngoscopy under anaesthesia confirms the diagnosis, removes the papillomas, maps all sites from supraglottis to bronchi, and provides a biopsy for histology and HPV typing; the Derkay system stages each subsite and functional measures. Signs that make a hoarse child urgent (distress, tachypnoea, cyanosis, failure to thrive, air hunger) mean examination only where intubation and tracheostomy are immediately available. No biopsy or HPV typing at the first operation is a named pitfall.",
+     "no": [
+      null,
+      "Biopsy and HPV typing at the first operation are essential.",
+      "Tracheostomy is avoided.",
+      "Biopsy and HPV typing belong at the first operation; omitting them is a named pitfall.",
+      "Endoscopic removal is standard."
+     ],
+     "f": [
+      "dx1",
+      "tl1"
+     ],
+     "sec": "Diagnostics"
+    },
+    {
+     "info": "A web after many operations in another patient is shown.",
+     "img": {
+      "k": "fig:cu209-10",
+      "mod": "Endoscopy",
+      "cap": "Exophytic papillomas with webbing of the anterior glottis after many operations.",
+      "src": "Cummings Otolaryngology: Head and Neck Surgery, 8th ed. · figure 209.10"
+     },
+     "q": "Why can surgery not cure him, and how should the anterior commissure be handled?",
+     "o": [
+      "Latent virus in normal mucosa; stage the commissure",
+      "Virus only in the warts; strip both sides",
+      "Deep roots; excise wide margins",
+      "Bacterial superinfection; antibiotics",
+      "Incomplete removal only; one radical operation"
+     ],
+     "a": 0,
+     "ex": "HPV infects basal stem cells and stays latent in mucosa that looks normal, for years in remission, and reactivation can cause recurrence at any time, so surgery cannot cure. E6 and E7 inactivate tumour suppressors; there is no HPV-specific antiviral; infected cells express PD-L1 and escape T cells. Papillomas favour squamociliary junctions, and trauma to healthy mucosa (or uncontrolled reflux) creates new junctions where they implant. Principles: remove papillomas while preserving normal structures, accept residual disease rather than scar, and remove anterior commissure disease in stages so two raw surfaces never face each other; raw areas on both folds at the commissure is a named pitfall.",
+     "no": [
+      null,
+      "Latent virus persists in normal-looking mucosa, and raw surfaces facing each other form a web.",
+      "Wide excision scars without curing; latent virus remains.",
+      "It is viral latency.",
+      "Accept residual disease rather than scar normal tissue."
+     ],
+     "f": [
+      "pa1",
+      "tx1",
+      "tl1"
+     ],
+     "sec": "Pathophysiology"
+    }
+   ],
+   "take": "Progressive hoarseness in a toddler needs a look at the larynx, not more asthma treatment. Papillomatosis comes from HPV 6 and 11 acquired at birth. A caesarean does not reliably prevent it, and latent virus means surgery controls the disease but does not cure it."
+  },
+  {
+   "id": "rr2",
+   "title": "Back to theatre again",
+   "kind": "On call",
+   "level": "Hard",
+   "stem": "The same boy, now 3, needs debulking every six weeks; at the latest operation there are papillomas in the subglottis and the upper trachea, and he desaturated during induction.",
+   "steps": [
+    {
+     "q": "Which tool is preferred for debulking in children, and why?",
+     "o": [
+      "Microdebrider; better voice, less injury",
+      "CO2 laser every time; no scarring",
+      "Cold steel stripping of both folds",
+      "Radiotherapy",
+      "Photodynamic therapy as first line"
+     ],
+     "a": 0,
+     "ex": "The microdebrider has been the commonest tool in children since the early 2000s: in a small randomised study it gave better voice, less mucosal injury, shorter theatre time and lower cost than CO2 laser, and fewer webs. The CO2 laser vaporises precisely and haemostatically but repeated use causes delayed tissue damage, scarring and voice deterioration. KTP, pulsed dye and argon lasers are angiolytic and pass through a ventilating bronchoscope for tracheal disease; KTP is used in the office for adults; cold steel may be best for adults. Laser safety: reflection from instruments, a plume containing active viral DNA (smoke evacuation), and airway fire.",
+     "no": [
+      null,
+      "Repeated CO2 laser causes delayed scarring and voice deterioration.",
+      "Stripping both sides of the commissure forms a web.",
+      "Irradiation increases malignant transformation of papillomas; it has no role.",
+      "It is an adjuvant with small effect."
+     ],
+     "f": [
+      "tx2"
+     ],
+     "sec": "Treatment"
+    },
+    {
+     "q": "Given his desaturation and obstructing subglottic disease, which technique should be avoided because it risks pneumothorax and blowing virus distally?",
+     "o": [
+      "Jet ventilation",
+      "Spontaneous ventilation",
+      "Intermittent apnoea",
+      "A laser-safe wrapped tube",
+      "Inhalational induction alone"
+     ],
+     "a": 0,
+     "ex": "Spontaneous ventilation (propofol with sevoflurane) gives an unobstructed field but needs great expertise. Intermittent apnoea allows any anaesthetic but limits operating time and repeated tube passage may spread virus. A laser-safe tube changes nothing in technique but occupies the posterior glottis and subglottis. Jet ventilation avoids a combustible tube and shows the folds, but risks barotrauma and pneumothorax with obstructing or ball-valve lesions, mucosal drying, gastric distension and blowing blood, papilloma and virus distally.",
+     "no": [
+      null,
+      "It needs expertise but does not push gas through obstructing lesions.",
+      "Its drawbacks are limited operating time and repeated tube passage.",
+      "It occupies the posterior glottis and subglottis.",
+      "That is part of spontaneous ventilation."
+     ],
+     "f": [
+      "tx3"
+     ],
+     "sec": "Treatment"
+    },
+    {
+     "info": "Tracheal spread in other patients is shown.",
+     "img": {
+      "k": "fig:cu209-5",
+      "mod": "Endoscopy",
+      "cap": "Tracheal spread: nodular papillomas in the distal trachea (A, arrow) and massive obstructing papillomas in another patient (B).",
+      "src": "Cummings Otolaryngology: Head and Neck Surgery, 8th ed. · figure 209.5"
+     },
+     "q": "The registrar suggests a tracheostomy because of the frequent operations. What is the concern?",
+     "o": [
+      "It encourages spread to the lower airway",
+      "It cures laryngeal disease",
+      "It is safe because he already has tracheal disease",
+      "It is harmless and should be early",
+      "Once placed it should stay until remission"
+     ],
+     "a": 0,
+     "ex": "Avoid tracheostomy unless absolutely necessary. Children needing one present younger with more widespread disease; it may activate or spread disease lower down: in 448 children, 92.5% of those with a tracheostomy developed lower airway disease (cause and effect are debated); prolonged tracheostomy and subglottic disease at the time of tracheostomy, as here, increase distal spread. Decannulate as soon as endoscopic treatment controls the disease. An avoidable tracheostomy is a named pitfall.",
+     "no": [
+      null,
+      "Surgery does not cure.",
+      "Subglottic disease at the time of tracheostomy and prolonged tracheostomy increase distal spread.",
+      "Avoid it unless absolutely necessary.",
+      "Decannulate as soon as endoscopic treatment can control the disease."
+     ],
+     "f": [
+      "tx4",
+      "tl1"
+     ],
+     "sec": "Treatment"
+    },
+    {
+     "q": "He needs more than four operations a year with tracheal spread. What adjuvant is most promising, and what is its drawback?",
+     "o": [
+      "Systemic bevacizumab; relapse after stopping",
+      "Intralesional cidofovir; proven in a placebo trial",
+      "Interferon; works best in HPV 11",
+      "Celecoxib; strong trial evidence",
+      "Systemic bevacizumab; it cures"
+     ],
+     "a": 0,
+     "ex": "Up to 20% need adjuvant treatment, usually for more than four operations a year, rapid regrowth with airway compromise, or distal multisite spread. Systemic bevacizumab (an anti-VEGF antibody, typically 5 to 15 mg/kg every 2 to 4 weeks, then longer intervals) has given dramatic responses: a systematic review of 64 patients found longer surgical intervals in 95%, but disease often returns after stopping; intralesional bevacizumab is less effective. Intralesional cidofovir has weak controlled evidence; interferon works better in HPV 6 than 11; indole-3-carbinol needs a trial; reflux is treated in every patient; adjuvant HPV vaccination cut surgery from about 0.35 to 0.06 procedures a month in a meta-analysis. Children diagnosed before three are 3.6 times more likely to need more than four operations a year.",
+     "no": [
+      null,
+      "The only placebo-controlled trial showed no difference.",
+      "HPV 6 responds far better than HPV 11.",
+      "Not effective in controlled trials.",
+      "Disease often returns after stopping."
+     ],
+     "f": [
+      "tx5",
+      "ep1"
+     ],
+     "sec": "Treatment"
+    }
+   ],
+   "take": "In children the microdebrider spares the voice. Jet ventilation can blow virus distally, and a tracheostomy invites lower airway spread. More than four operations a year or distal disease calls for an adjuvant, of which systemic bevacizumab is the most promising."
+  },
+  {
+   "id": "rr3",
+   "title": "The adult with papillomas",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 38-year-old man has a hoarse voice and papillomas at the anterior third of the left fold and commissure. He smokes.",
+   "steps": [
+    {
+     "q": "Before office laser treatment in this smoker, what must be done?",
+     "o": [
+      "Biopsy to exclude dysplasia or carcinoma",
+      "Nothing; papillomas are benign",
+      "HPV vaccination before any treatment",
+      "Tracheostomy to protect the airway",
+      "Radiotherapy to the anterior commissure"
+     ],
+     "a": 0,
+     "ex": "In adults the differential includes keratosis, dysplasia and carcinoma, so tissue is needed, especially in a smoker; biopsy and HPV typing at the first operation is a standard (omitting them is a named pitfall). Laser treatment needs fire precautions: laser heat in oxygen-rich gas can ignite the tube, and the plume carries active viral DNA.",
+     "no": [
+      null,
+      "In adults, especially smokers, keratosis, dysplasia and carcinoma are the differential.",
+      "Biopsy comes first.",
+      "Not indicated; it encourages distal spread.",
+      "Irradiation increases malignant change."
+     ],
+     "f": [
+      "tl1",
+      "tx2"
+     ],
+     "sec": "Differential diagnoses"
+    },
+    {
+     "q": "Which is true of adult-onset disease and its options?",
+     "o": [
+      "Milder; office KTP; a licensed immunotherapy exists",
+      "More aggressive; tracheostomy early",
+      "Caused by HPV 16; caesarean prevents it",
+      "The bivalent vaccine is the licensed treatment",
+      "Cold steel is contraindicated in adults"
+     ],
+     "a": 0,
+     "ex": "Adult-onset disease typically affects men of thirty to fifty at the anterior fold or commissure and is less aggressive, though the aggressive form can occur in adults. Office transnasal KTP laser through channelled endoscopes avoids repeated general anaesthesia; cold steel phonomicrosurgery may be best for adults. Zopapogene imadenovec (Papzimeos), an HPV 6/11 immunotherapy using a gorilla adenovirus vector given as four subcutaneous doses over 12 weeks, was approved by the FDA in 2025 as the first licensed treatment for adults. Checkpoint inhibitors and DNA vaccines are under study.",
+     "no": [
+      null,
+      "It is usually milder, and tracheostomy is avoided.",
+      "HPV 6 and 11; caesarean is irrelevant.",
+      "The bivalent vaccine does not cover HPV 6 and 11; the licensed adult treatment is zopapogene imadenovec.",
+      "Cold steel phonomicrosurgery may be best for adults."
+     ],
+     "f": [
+      "tx2",
+      "tx5",
+      "sm1"
+     ],
+     "sec": "Treatment"
+    },
+    {
+     "info": "Bronchoscopy shows papillomas in his trachea and main bronchi. Pulmonary papillomatosis in another patient is shown.",
+     "img": {
+      "k": "fig:cu209-6",
+      "mod": "CT",
+      "cap": "Pulmonary papillomatosis: cavitating lesions on CT.",
+      "src": "Cummings Otolaryngology: Head and Neck Surgery, 8th ed. · figure 209.6"
+     },
+     "q": "A CT done for cough shows enlarging peripheral lung nodules with cavitation and air-fluid levels. What is the most likely explanation?",
+     "o": [
+      "Pulmonary papillomatosis; grave, watch for cancer",
+      "TB; four-drug therapy",
+      "Benign; ignore and discharge",
+      "Metastatic laryngeal carcinoma",
+      "Recurrent aspiration pneumonia"
+     ],
+     "a": 0,
+     "ex": "Extralaryngeal spread occurs in about 30% of children and 16% of adults (oral cavity, trachea, bronchi). Pulmonary disease begins as silent non-calcified peripheral nodules that enlarge, cavitate and necrose (air-fluid levels on CT), causing bronchiectasis, pneumonia and slow respiratory failure; the prognosis is grave. Malignant transformation to squamous carcinoma occurs in about 2.3%, more with HPV 16 and 18, smoking and irradiation. Treatment complications include stenosis, anterior webs, voice deterioration and airway fire. Younger onset, HPV 11, neonatal presentation, tracheostomy and distal spread predict a worse course.",
+     "no": [
+      null,
+      "With tracheobronchial papillomas, enlarging non-calcified nodules that cavitate with air-fluid levels are the pattern of pulmonary spread.",
+      "It causes progressive respiratory failure.",
+      "Pulmonary papillomatosis is the likelier cause, though malignancy must be watched for.",
+      "The pattern is enlarging cavitating nodules."
+     ],
+     "f": [
+      "cx1",
+      "pr1"
+     ],
+     "sec": "Complications"
+    }
+   ],
+   "take": "Adult-onset papillomatosis is usually milder and can be treated with office KTP laser; an HPV 6/11 immunotherapy is now licensed for adults. Cavitating lung nodules mean pulmonary spread, which carries a grave prognosis."
+  },
+  {
+   "id": "rr4",
+   "title": "Preventing it",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "Parents of a child with papillomatosis ask about vaccination.",
+   "steps": [
+    {
+     "q": "Which vaccine would prevent papillomatosis, and when should children receive it?",
+     "o": [
+      "9-valent vaccine, routinely at 11 to 12 (CDC)",
+      "Bivalent vaccine, at 11 to 12 years",
+      "9-valent vaccine, only after sexual debut",
+      "No vaccine covers HPV 6 and 11",
+      "Revaccinate those given quadrivalent"
+     ],
+     "a": 0,
+     "ex": "Prophylactic vaccines are L1 virus-like particles with no genetic material: they prevent infection but do not clear established infection. The quadrivalent vaccine (6, 11, 16, 18) was 100% effective against cervical and genital disease in trials and has been replaced by the 9-valent vaccine; the bivalent (16 and 18) does not protect against HPV 6 and 11. The CDC recommends all boys and girls at 11 to 12 years, catch-up through age 26, and adults 27 to 45 by shared decision-making; one, two or three doses all reduced infection. Universal vaccination should remove the parental reservoir and could nearly eradicate juvenile disease, as Hib vaccine did epiglottitis; new juvenile cases have already fallen sharply in Australia and the United States.",
+     "no": [
+      null,
+      "It covers only HPV 16 and 18, not 6 and 11.",
+      "It works best before sexual activity.",
+      "The quadrivalent and 9-valent do.",
+      "Those already given the quadrivalent vaccine are not revaccinated."
+     ],
+     "f": [
+      "pv1",
+      "ep1"
+     ],
+     "sec": "Prevention"
+    }
+   ],
+   "take": "The 9-valent HPV vaccine at 11 to 12 years prevents the HPV 6 and 11 infection behind papillomatosis; the bivalent vaccine does not cover these types."
+  }
+ ]
+}
