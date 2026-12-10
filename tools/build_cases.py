@@ -80,8 +80,8 @@ def validate(topic, d, IMG):
             if im:
                 if str(im.get('k', '')).startswith('fig:'):
                     if not os.path.exists(os.path.join(WWW, 'clinic', 'fig', im['k'][4:] + '.webp')): errs.append('%s: article figure %s missing' % (w, im['k']))
-                elif im.get('k') not in IMG: errs.append('%s: picture %s is not in the imaging library' % (w, im.get('k')))
-                elif not os.path.exists(os.path.join(WWW, 'im', im['k'] + '.webp')): errs.append('%s: picture file im/%s.webp missing' % (w, im['k']))
+                elif im.get('k') not in IMG and not os.path.exists(os.path.join(WWW, 'fig2', str(im.get('k')) + '.webp')): errs.append('%s: picture %s is not in the imaging library' % (w, im.get('k')))
+                elif im['k'] in IMG and not os.path.exists(os.path.join(WWW, 'im', im['k'] + '.webp')): errs.append('%s: picture file im/%s.webp missing' % (w, im['k']))
                 for k in ('mod', 'cap', 'src'):
                     if not im.get(k): errs.append('%s: picture needs %s' % (w, k))
                 if not s.get('info'): errs.append('%s: a picture belongs in an "info" block' % w)

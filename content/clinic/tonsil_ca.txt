@@ -95,7 +95,7 @@ Before treatment | Dental assessment, nutrition and swallowing, audiogram before
 Treatment is planned by a multidisciplinary team (surgeons, radiation and medical oncologists, radiologists, pathologists, reconstructive surgeons, dentists, speech and swallowing therapists, dietitians), balancing cure against speech, swallowing and appearance.
 - **Oral cavity:** surgery first. Early (stage I and II): excision with a margin, with elective neck treatment according to depth. Advanced (III and IV): resection, reconstruction and neck dissection, followed by radiotherapy, or chemoradiation when margins are positive or there is extranodal extension.
 - **Oropharynx:** early: radiotherapy (IMRT) or transoral surgery (robotic or laser) with neck dissection, both treating the neck. Surgery alone suits T1 and T2 tumours with no or a single node when margins are clear and there are no adverse features; patients must accept that adjuvant treatment may be needed, and those with gross extranodal extension on imaging are better treated by chemoradiotherapy to avoid triple therapy. Dental extractions needed before radiotherapy are best done at the staging anaesthetic. Advanced: concurrent chemoradiation with cisplatin (organ preservation), or surgery with adjuvant (chemo)radiation; surgery through a mandibulotomy is mostly reserved for salvage. Radiosensitive lymphoepithelioma and lymphoma are treated by radiotherapy or chemotherapy.
-- **Systemic agents:** cisplatin is the standard radiosensitiser; cetuximab (an EGFR antibody) is an alternative for those unfit for cisplatin, though inferior in HPV-positive disease; immunotherapy (pembrolizumab, alone or with chemotherapy) as first-line treatment for recurrent and metastatic disease (KEYNOTE-048), and, since 2025, pembrolizumab before and after surgery for resectable locally advanced disease (KEYNOTE-689).
+- **Systemic agents:** cisplatin is the standard radiosensitiser; cetuximab (an EGFR antibody) is an alternative for those unfit for cisplatin, though inferior in HPV-positive disease; immunotherapy (pembrolizumab, alone or with chemotherapy) as first-line treatment for recurrent and metastatic disease (KEYNOTE-048), and, since 2025, pembrolizumab before and after surgery (with adjuvant radiotherapy) for resectable locally advanced disease with PD-L1 CPS 1 or more (KEYNOTE-689).
 ## The neck
 - **N0:** elective selective neck dissection (levels I to III for oral cavity, II to IV for oropharynx) or elective radiotherapy when the risk of occult metastasis exceeds about 20%; sentinel node biopsy in early oral cancer.
 - **N+:** comprehensive (modified radical) neck dissection, followed by radiotherapy for multiple nodes or extranodal extension.
@@ -117,8 +117,8 @@ Stage | Treatment and dose | Notes
 Early (T1–T2, N0–N1) | Single modality: transoral surgery (TORS or laser) with neck dissection, or radiotherapy (about 70 Gy in 35 fractions) | Choose to avoid triple therapy
 Advanced (stage III–IV) | Chemoradiotherapy: 70 Gy in 35 fractions with cisplatin 100 mg/m² on days 1, 22 and 43 (or 40 mg/m² weekly) | Primary surgery in selected patients
 Cisplatin unsuitable | Radiotherapy alone or with an alternative agent per oncology | Cetuximab gave worse survival than cisplatin in HPV-positive disease (De-ESCALaTE, RTOG 1016)
-Residual nodes after treatment | PET-CT at 12 weeks; neck dissection only if PET-positive | PET-NECK trial
-Recurrent or metastatic | Pembrolizumab with or without platinum and 5-fluorouracil (PD-L1 CPS 1 or more) | NICE TA661
+Residual nodes after treatment | PET-CT at 12 weeks; neck dissection only for an incomplete or equivocal nodal response | PET-NECK trial (N2–N3 disease)
+Recurrent or metastatic | Pembrolizumab alone (PD-L1 CPS 1 or more; NICE TA661), or with platinum and 5-fluorouracil (KEYNOTE-048) | First line
 !!
 Based on the UK national head and neck cancer guidelines, the De-ESCALaTE HPV trial (Mehanna et al., *Lancet* 2019), RTOG 1016, the PET-NECK trial (Mehanna et al., *N Engl J Med* 2016) and KEYNOTE-048.
 
@@ -165,7 +165,7 @@ Tumour reaches the mandible through the alveolar crest in the dentate jaw and th
 ## HPV and the changing disease
 !table HPV-positive and HPV-negative oropharyngeal cancer
 Feature | HPV-positive | HPV-negative
-Typical patient | Younger, healthier, male (about 9:1), non-smoker | Older, smoker and drinker
+Typical patient | Younger, healthier, male (about 3 to 4:1), non-smoker | Older, smoker and drinker
 Cause | HPV 16; oral sexual exposure | Tobacco and alcohol
 Marker | p16 overexpression on immunohistochemistry | p16 negative
 Primary | Often small, in the tonsil or tongue base crypts | Often larger, infiltrative
@@ -180,7 +180,7 @@ A cystic lump in the upper neck of an adult is a metastasis from an HPV-related 
 Silent for a long time; early symptoms (soreness, a lump feeling, mild dysphagia) are attributed to the lingual tonsil. Many present with nodes, often bilateral: about 70% have neck metastases at presentation, so the tongue base is a classic site of the occult primary. Late: referred otalgia, dysphagia, bleeding, a hot-potato voice and tongue fixation. Deeply infiltrative into the tongue, vallecula, pre-epiglottic space, epiglottis and tonsil. It is larger on palpation than it looks in the mirror: always palpate, preferably under anaesthesia.
 !fig d53-1 d53-2 | First, an exophytic growth at the base of the tongue. Second, carcinoma of the right base of tongue: (A) endoscopic view, (B) secondaries in the jugulodigastric nodes.
 ## Tonsil and tonsillar fossa
-Squamous carcinoma presents as an ulcer with a necrotic base, or as a smooth, enlarged tonsil when it lies within the crypts; lymphoma as a smooth, one-sided enlargement, sometimes ulcerated. Persistent sore throat, dysphagia, otalgia and a neck lump, later bleeding, fetor and trismus. It spreads to the palate, pillars, tongue base, pharyngeal wall, pterygoids and mandible, and the parapharyngeal space; about half have nodes at presentation, the jugulodigastric node first.
+Squamous carcinoma presents as an ulcer with a necrotic base, or as a smooth, enlarged tonsil when it lies within the crypts; lymphoma as a smooth, one-sided enlargement, sometimes ulcerated. Persistent sore throat, dysphagia, otalgia and a neck lump, later bleeding, fetor and trismus. It spreads to the palate, pillars, tongue base, pharyngeal wall, pterygoids and mandible, and the parapharyngeal space; about two-thirds have nodes at presentation, the jugulodigastric node first.
 !fig d53-3 d53-4 | First, squamous cell carcinoma involving the tonsil, pillars and soft palate. Second, lymphoma of the right tonsil presenting as one-sided tonsillar enlargement.
 !table The one-sided enlarged tonsil
 Cause | Clue
@@ -197,7 +197,7 @@ Usually well-differentiated, superficially spreading squamous carcinoma on the o
 Silent, spreading submucosally up to the nasopharynx and down to the hypopharynx, and back to the prevertebral fascia; nodes in about 60%, often bilateral and retropharyngeal. Radiotherapy or excision through a lateral pharyngotomy, often with mandibulotomy, and neck dissection.
 
 # Non-squamous cancers {dz} | The others.
-- **Minor salivary gland carcinoma:** 80 to 90% of minor salivary tumours are malignant in some series; the palate is the commonest site; adenoid cystic (about 40%, with perineural spread), adenocarcinoma and mucoepidermoid. Wide excision with neck dissection for nodes, and radiotherapy.
+- **Minor salivary gland carcinoma:** half or more of minor salivary tumours are malignant (up to 80 to 90% in some series), though pleomorphic adenoma is the commonest single tumour of the palate; the palate is the commonest site; adenoid cystic (about 40%, with perineural spread), adenocarcinoma and mucoepidermoid. Wide excision with neck dissection for nodes, and radiotherapy.
 - **Mucosal melanoma:** palate and gum, sixth decade, men twice as often; pigmented, later ulcerated, sometimes amelanotic; wide excision including bone; five-year survival around 15%.
 - **Lymphoma:** mostly non-Hodgkin, in the tonsil and tongue base, as a smooth bulky submucosal mass, with neck nodes in many; chemotherapy and radiotherapy.
 - **Kaposi sarcoma:** reddish-purple palatal plaques, mainly in AIDS; responds to antiretroviral treatment, radiotherapy or chemotherapy.
