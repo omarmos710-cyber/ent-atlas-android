@@ -1,0 +1,959 @@
+{
+ "topic": "oraldis",
+ "facts": {
+  "sm1": "Most painful mouths have a harmless cause; the skill is sorting the many benign ulcers and white patches from the few that matter",
+  "dx1": "History: duration, recurrence, pain, tobacco, areca nut, alcohol, dentures, drugs, skin, eye and genital lesions, general illness; examine every subsite, palpate for induration, feel the neck; ulcer causes are viral, bacterial, fungal, immune, traumatic, neoplastic, skin disease, blood disease and others (drugs, B12 and folate deficiency, mucositis, diabetes, uraemia)",
+  "dx2": "An ulcer persisting beyond three weeks after any cause has been removed, an indurated or rolled edge, fixation, numbness or a hard neck node means biopsy for carcinoma; NICE NG12 advises suspected-cancer referral for unexplained ulceration over three weeks or a persistent neck lump, and dental assessment within two weeks for a mouth lump or a red or red-and-white patch",
+  "dx3": "Investigations: biopsy of any non-healing ulcer; for recurrent ulcers full blood count, ferritin, B12, folate, coeliac serology; for blisters perilesional biopsy with direct immunofluorescence and desmoglein and BP antibodies; biopsy a white patch that does not wipe off; HLA-B51 and pathergy, HIV, syphilis serology and glucose for systemic features",
+  "vu1": "Herpangina: Coxsackie A in children, vesicles on pillars, tonsils, soft palate and uvula rupturing into small yellow-based ulcers with red areola, healing within a week; hand, foot and mouth disease: ulcers on palate, tongue and cheeks with vesicles on hands and feet",
+  "vu2": "Primary herpetic gingivostomatitis in children: fever, malaise, vesicles anywhere in the mouth, swollen bleeding gums, healing in one to two weeks; recurrent herpes reactivates from the trigeminal ganglion (stress, fever, sunlight, immunosuppression) as herpes labialis, sometimes on hard palate and attached gingiva",
+  "vu3": "Herpes treatment: fluids, analgesia and soft diet for all (benzydamine spray from 6 years, mouthwash from 13), watching for dehydration; aciclovir if seen within 72 hours or severe (under 2 years 100 mg, 2 years and over 200 mg, five times a day for 5 days); immunocompromised 400 mg five times a day or IV; cold sores aciclovir 5% cream five times a day from the first tingle",
+  "bi1": "Vincent infection (acute necrotising ulcerative gingivitis): fusiform bacillus and spirochaete, starts at interdental papillae, grey necrotic slough along gum margins, foul smell; Vincent angina on the tonsil; smear confirms; debridement, chlorhexidine or peroxide mouthwash, hygiene and metronidazole (or amoxicillin); noma in malnourished children",
+  "bi2": "Tuberculosis (painful undermined ulcer, often tongue), syphilis and actinomycosis (sulphur granules) cause chronic ulcers; biopsy distinguishes them from cancer",
+  "ca1": "Candida takes hold in infants, diabetics, the immunosuppressed, denture wearers, after antibiotics, inhaled steroids or radiotherapy, and in a dry mouth",
+  "ca2": "Forms: pseudomembranous thrush wipes off to a raw red base; erythematous (atrophic) red patches under dentures; chronic hyperplastic (candidal leukoplakia) white patch at the commissures that will not wipe off and can harbour dysplasia, so biopsy; angular cheilitis; median rhomboid glossitis",
+  "ca3": "Candida treatment: miconazole oral gel 2.5 ml four times a day or nystatin 1 ml four times a day (miconazole until 7 days after healing, nystatin 7 days and 48 hours after healing; miconazole interacts with warfarin and statins); fluconazole 50 to 100 mg daily for 7 to 14 days if extensive or immunocompromised; denture hygiene and chlorhexidine soak; miconazole cream for angular cheilitis with iron and B vitamin checks; remove the cause",
+  "ca4": "Oral hairy leukoplakia: corrugated white streaks on the lateral tongue borders that do not rub off, from EBV in HIV or immunosuppression; harmless but a marker of immune failure, regressing with antiretrovirals",
+  "ap1": "Aphthous ulcers: commonest non-traumatic ulcers, recurrent, shallow, painful, on movable mucosa, sparing hard palate and attached gingiva; minor 2 to 10 mm healing in about two weeks without scar; major over 1 cm, deep, posterior, six weeks or more, scarring; herpetiform crops of tiny ulcers; unlike viral ulcers they recur, spare fixed mucosa, no fever or nodes",
+  "ap2": "Aphthous associations: vitamin B12, folate or iron deficiency, stress, hormones, food sensitivity, coeliac and Crohn's disease, NSAIDs and nicorandil; severe or atypical ulcers need tests for Behçet, coeliac, inflammatory bowel disease and haematinics",
+  "ap3": "Aphthous treatment: avoid triggers (sodium lauryl sulfate toothpaste); benzydamine and lidocaine for pain; hydrocortisone 2.5 mg muco-adhesive buccal tablets four times a day from the first sign (12 years and over); beclometasone spray or betamethasone rinse; chlorhexidine 0.2% mouthwash; doxycycline mouthwash and specialist systemic treatment for severe or major aphthae; correct deficiencies",
+  "be1": "Behçet: recurrent punched-out aphthous-like oral ulcers with genital ulcers and uveitis, sometimes skin, joint and nervous system disease; HLA-B51 and pathergy; topical steroids, colchicine, apremilast for resistant oral ulcers",
+  "em1": "Erythema multiforme: hypersensitivity to herpes simplex or drugs (sulphonamides, anticonvulsants); bullae rupturing under pseudomembrane, haemorrhagic lip crusts, target skin lesions; severe form merges into Stevens-Johnson; supportive care, steroids for severe disease",
+  "lp1": "Lichen planus: T-cell mediated; reticular lace-like Wickham striae on both buccal mucosae needs no treatment; erosive form gives painful ulcers with keratotic edge, treated with topical steroids (tacrolimus if resistant); erosive and atrophic forms carry a small cancer risk and are reviewed",
+  "pp1": "Pemphigus vulgaris: anti-desmoglein 3, split above the basal layer, intercellular chicken-wire immunofluorescence, fragile blisters and erosions often before skin lesions, age fifty to seventy; prednisolone with rituximab first line; mucous membrane pemphigoid: split beneath the epithelium, linear basement membrane immunofluorescence, blisters on gums, cheek and palate, conjunctival scarring, steroids and dapsone with ophthalmology review",
+  "bd1": "Leukaemia swells and ulcerates the gums; agranulocytosis and cyclic neutropenia ulcerate as defences fail; blood film, counts and marrow; radiotherapy and chemotherapy (methotrexate, fluorouracil, bleomycin) cause mucositis from about the second week, treated supportively",
+  "tu1": "Traumatic ulcers: jagged tooth or ill-fitting denture on the lateral tongue or cheek, pencil or toothbrush on the palate, acids, alkalis, hot fluids, aspirin held against a tooth; can mimic carcinoma; remove the cause and review in two to three weeks; an ulcer that does not heal is biopsied",
+  "tg1": "Tongue variants: geographic tongue (red smooth areas with white margins changing daily, harmless); fissured tongue, with facial palsy and lip swelling Melkersson-Rosenthal; hairy tongue (smoking, antibiotics; scrape and treat cause); median rhomboid glossitis (chronic candida); Fordyce spots (normal); leukoedema (vanishes on stretching, unlike leukoplakia)",
+  "tg2": "Tongue-tie: if the tongue protrudes beyond the lower incisors speech is rarely affected; symptomatic ties released by frenotomy or transverse release with vertical closure",
+  "tg3": "Systemic clues: smooth red tongue with iron, B12 or folate deficiency (Plummer-Vinson); angular cheilitis (riboflavin, iron, candida); gingival hyperplasia and bleeding (scurvy, leukaemia, phenytoin); strawberry tongue (scarlet fever, Kawasaki); Koplik spots (measles); macroglossia (lymphangioma, haemangioma, hypothyroidism, acromegaly, amyloidosis, Down syndrome, storage disease)",
+  "tg4": "Pigmentation: racial, amalgam tattoo, Peutz-Jeghers, Addison, Kaposi, lead line; a new or changing pigmented lesion, especially on the palate, is biopsied for melanoma; nicotine stomatitis: red points in white palatal papules in pipe and reverse smokers from inflamed minor gland ducts, due to heat, regresses on stopping",
+  "sf1": "Submucous fibrosis: chronic fibrosis beneath mouth and pharyngeal epithelium, first described by Schwartz and named by Joshi in India, common in South and South-East Asia; areca nut is the essential cause, with tobacco, alcohol, poor nutrition and immune reaction to arecoline adding; T cells and macrophages release cytokines, collagen rises while collagenase falls, the lamina propria becomes avascular and epithelium atrophies",
+  "sf2": "Submucous fibrosis features: usually twenty to forty; intolerance of chillies, burning, palatal vesicles, then difficulty opening the mouth and protruding the tongue; blanched stiff soft palate, pillars and buccal mucosa with fibrous bands; progressive trismus",
+  "sf3": "Submucous fibrosis is premalignant (about 5% in meta-analysis, figures vary); trismus hides leukoplakia and early cancer, so look carefully and biopsy; areca nut is an IARC group 1 carcinogen",
+  "sf4": "Submucous fibrosis management: stop areca, pan, tobacco and spicy food, correct anaemia and vitamins; intralesional dexamethasone with hyaluronidase twice a week for eight to ten weeks; jaw-opening exercises; surgery for advanced trismus with band release and cover (graft, buccal fat pad, nasolabial, tongue, palatal island or radial forearm flap), coronoidectomy and temporalis myotomy; recurrence common",
+  "oc1": "Dentigerous cyst: developmental, around the crown of an unerupted third molar or upper canine, second or third decade, painless jaw swelling, unilocular with the crown; maxillary tooth may reach the orbital floor; small removed with the tooth, large marsupialised first to avoid fracture; lining examined for ameloblastoma or carcinoma",
+  "oc2": "Radicular (dental) cyst: inflammatory, at the apex or side of a dead tooth; enucleated at extraction; lining left behind forms a residual cyst",
+  "tl1": "Pitfalls: repeated mouthwashes for a persistent single ulcer instead of biopsy; treating a white patch that will not rub off as thrush; missing early cancer in submucous fibrosis with trismus"
+ },
+ "cases": [
+  {
+   "id": "od1",
+   "title": "Ulcers that keep coming back",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 24-year-old woman has had crops of painful mouth ulcers every few weeks for two years. Each lasts about ten days and heals without a scar. They are on the inside of her lips and cheeks and the side of her tongue, never on the hard palate or gums. She has no fever.",
+   "steps": [
+    {
+     "info": "Aphthous ulcers in another patient are shown.",
+     "img": {
+      "k": "fig:d43-1",
+      "mod": "Clinical photo",
+      "cap": "Multiple aphthous ulcers on the uvula and faucial pillars (arrowheads).",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 43.1"
+     },
+     "q": "What are these ulcers, and which feature helps most?",
+     "o": [
+      "Minor aphthous ulcers; they spare fixed mucosa",
+      "Recurrent herpes; they spare fixed mucosa",
+      "Herpangina; they recur in adults",
+      "Major aphthous ulcers; they heal unscarred",
+      "Traumatic ulcers; they are multiple"
+     ],
+     "a": 0,
+     "ex": "Aphthous ulcers are the commonest non-traumatic ulcers: recurrent, shallow and painful, on the movable mucosa (lips, cheeks, tongue, floor, soft palate), sparing the hard palate and attached gingiva. Minor ulcers, the common form, are 2 to 10 mm, multiple, with a necrotic centre and red halo, and heal in about two weeks without a scar; major ulcers are over 1 cm, deep, often at the back of the mouth, last six weeks or more and scar; herpetiform ulcers come in crops of tiny ulcers. Unlike viral ulcers, they recur, spare fixed mucosa and come without fever or nodes. Most painful mouths have a harmless cause.",
+     "no": [
+      null,
+      "Recurrent intraoral herpes favours the hard palate and attached gingiva.",
+      "Herpangina is a self-limiting Coxsackie infection of children.",
+      "Major ulcers are over 1 cm, last weeks and scar.",
+      "Trauma gives a single ulcer at the cause."
+     ],
+     "f": [
+      "ap1",
+      "sm1",
+      "dx1"
+     ],
+     "sec": "Aphthous ulcers"
+    },
+    {
+     "q": "What should be checked, given how often they recur?",
+     "o": [
+      "Full blood count, haematinics, coeliac serology",
+      "HIV test and syphilis serology only",
+      "Biopsy of the next ulcer",
+      "Swab for herpes simplex",
+      "No tests; they are always idiopathic"
+     ],
+     "a": 0,
+     "ex": "The cause is unknown, but associations include deficiency of vitamin B12, folate or iron, stress, hormones, food sensitivity, coeliac and Crohn's disease, and drugs such as NSAIDs and nicorandil. Recurrent ulcers need a full blood count, ferritin, B12, folate and coeliac serology; severe or atypical ulcers need tests for Behçet disease, coeliac disease and inflammatory bowel disease. A non-healing ulcer is biopsied; blisters need perilesional biopsy with immunofluorescence; systemic features call for HLA-B51 and pathergy, HIV, syphilis serology and glucose.",
+     "no": [
+      null,
+      "Haematinics and coeliac serology come first.",
+      "Recurrent healing ulcers need blood tests, not biopsy.",
+      "The pattern is aphthous.",
+      "Deficiency and coeliac disease are treatable associations."
+     ],
+     "f": [
+      "ap2",
+      "dx3"
+     ],
+     "sec": "Aphthous ulcers"
+    },
+    {
+     "q": "Her blood tests are normal. What is the first-line treatment to speed healing?",
+     "o": [
+      "Hydrocortisone buccal tablets at the first sign",
+      "Oral aciclovir for five days",
+      "Oral prednisolone for each crop",
+      "Miconazole oral gel four times a day",
+      "Colchicine twice a day"
+     ],
+     "a": 0,
+     "ex": "Avoid triggers such as sodium lauryl sulfate toothpaste and sharp foods, and correct any deficiency. Benzydamine mouthwash or spray and lidocaine gel before meals relieve pain. For healing, hydrocortisone 2.5 mg muco-adhesive buccal tablets are dissolved at the ulcer four times a day, started at the first sign (12 years and over); beclometasone sprayed on the ulcer or a betamethasone soluble tablet rinse are alternatives. Chlorhexidine 0.2% mouthwash helps multiple ulcers (it stains teeth). Severe or major aphthae get doxycycline mouthwash and oral medicine referral for colchicine or short oral prednisolone.",
+     "no": [
+      null,
+      "They are not viral.",
+      "Systemic steroids are for specialist use in severe disease.",
+      "They are not fungal.",
+      "That is for Behçet or severe disease under a specialist."
+     ],
+     "f": [
+      "ap3"
+     ],
+     "sec": "Aphthous ulcers"
+    },
+    {
+     "q": "Years later she develops genital ulcers and a painful red eye. What is the diagnosis, and how are her mouth ulcers treated?",
+     "o": [
+      "Behçet syndrome; topical steroid, then colchicine",
+      "Erythema multiforme; aciclovir",
+      "Reiter syndrome; antibiotics",
+      "Pemphigus; rituximab",
+      "Herpes simplex; valaciclovir"
+     ],
+     "a": 0,
+     "ex": "Behçet syndrome gives recurrent, punched-out, aphthous-like oral ulcers with genital ulcers and uveitis, sometimes with skin, joint and nervous system disease; HLA-B51 and the pathergy test support it. Oral ulcers are treated with topical steroids, then colchicine (0.5 mg twice a day), and apremilast 30 mg twice a day for resistant ulcers, under rheumatology. Uveitis needs urgent ophthalmology and rheumatology care.",
+     "no": [
+      null,
+      "There are no target lesions or haemorrhagic crusts.",
+      "The triad of oral ulcers, genital ulcers and uveitis is Behçet.",
+      "There are no blisters.",
+      "Recurrent oral and genital ulcers with uveitis point to Behçet."
+     ],
+     "f": [
+      "be1",
+      "dx3"
+     ],
+     "sec": "Behçet syndrome"
+    }
+   ],
+   "take": "Recurrent ulcers on the movable mucosa that heal without a scar are aphthae. Check haematinics and coeliac serology and use topical steroid early. Oral ulcers with genital ulcers and uveitis mean Behçet."
+  },
+  {
+   "id": "od2",
+   "title": "A toddler who will not drink",
+   "kind": "On call",
+   "level": "Medium",
+   "stem": "A 3-year-old boy has had fever and misery for two days and now refuses to eat or drink. His gums are swollen and bleed, and there are clusters of small vesicles and ulcers on his tongue, cheeks and lips. His hands and feet are clear.",
+   "steps": [
+    {
+     "q": "What is the diagnosis?",
+     "o": [
+      "Primary herpetic gingivostomatitis",
+      "Herpangina",
+      "Hand, foot and mouth disease",
+      "Vincent infection",
+      "Aphthous ulcers"
+     ],
+     "a": 0,
+     "ex": "Primary herpes simplex in children causes fever, malaise and clusters of vesicles anywhere in the mouth, with swollen, bleeding gums, healing in one to two weeks. Herpangina (Coxsackie A) gives small vesicles on the pillars, tonsils, soft palate and uvula that rupture into small yellow-based ulcers with a red areola and heal within a week. Hand, foot and mouth disease gives ulcers on the palate, tongue and cheeks and vesicles on the hands and feet.",
+     "no": [
+      null,
+      "Herpangina affects the pillars, tonsils and soft palate, without gingivitis.",
+      "His hands and feet are clear.",
+      "Vincent infection gives grey slough at the papillae, not vesicles, and is rare in toddlers.",
+      "Aphthae come without fever or gingivitis."
+     ],
+     "f": [
+      "vu2",
+      "vu1"
+     ],
+     "sec": "Viral ulcers"
+    },
+    {
+     "q": "He was seen within 48 hours of onset. How is he treated?",
+     "o": [
+      "Fluids, analgesia; aciclovir 200 mg five times daily",
+      "Fluids, analgesia; aciclovir 100 mg five times daily",
+      "Penicillin and metronidazole",
+      "Aciclovir cream to the gums only",
+      "Oral steroids to reduce swelling"
+     ],
+     "a": 0,
+     "ex": "Every patient gets fluids, paracetamol or ibuprofen and a soft diet, with a watch for dehydration in children; benzydamine spray is for 6 years and over and the mouthwash for 13 years and over. Aciclovir is given if seen within 72 hours or severe: under 2 years 100 mg, 2 years and over and adults 200 mg, five times a day for 5 days (longer if new lesions appear). The immunocompromised get aciclovir 400 mg five times a day, or IV in severe disease.",
+     "no": [
+      null,
+      "100 mg is the dose under 2 years.",
+      "This is viral.",
+      "Cream is for cold sores; primary disease needs oral aciclovir if seen early.",
+      "Steroids are not used."
+     ],
+     "f": [
+      "vu3"
+     ],
+     "sec": "Viral ulcers"
+    },
+    {
+     "q": "His cousin, aged four, has fever and a few small vesicles and ulcers only on the soft palate, uvula and pillars; her gums are normal. What is it?",
+     "o": [
+      "Herpangina from Coxsackie A",
+      "Primary herpetic gingivostomatitis",
+      "Hand, foot and mouth disease",
+      "Aphthous ulcers",
+      "Vincent angina"
+     ],
+     "a": 0,
+     "ex": "Herpangina is a Coxsackie A infection of children: small vesicles on the pillars, tonsils, soft palate and uvula rupture into 2 to 4 mm ulcers with a yellow base and red areola, and heal within a week. Hand, foot and mouth disease is a childhood viral infection with ulcers on the palate, tongue and cheeks and vesicles on the hands and feet.",
+     "no": [
+      null,
+      "Herpes gives gingivitis and vesicles throughout the mouth.",
+      "Without hand and foot vesicles, the posterior pattern is herpangina.",
+      "Aphthae come without fever.",
+      "Vincent angina is a necrotic tonsillar ulcer with fetor."
+     ],
+     "f": [
+      "vu1"
+     ],
+     "sec": "Viral ulcers"
+    },
+    {
+     "q": "His mother gets cold sores at the edge of her lip after sunbathing. Why do they recur, and what helps?",
+     "o": [
+      "Reactivation from the trigeminal ganglion; early cream",
+      "Reinfection from her son; oral penicillin",
+      "Reactivation from the geniculate ganglion; steroid",
+      "Sun allergy; sunscreen only",
+      "Candida; miconazole cream"
+     ],
+     "a": 0,
+     "ex": "Recurrent herpes in adults reactivates from the trigeminal ganglion after stress, fever, sunlight or immunosuppression, usually as herpes labialis at the vermilion border, sometimes on the hard palate and attached gingiva. Treatment is symptomatic; aciclovir 5% cream five times a day for 5 days from the first tingle shortens attacks.",
+     "no": [
+      null,
+      "Recurrences come from latent virus, and penicillin has no role.",
+      "The virus lies in the trigeminal ganglion.",
+      "Sunlight triggers reactivation of latent virus.",
+      "They are herpetic."
+     ],
+     "f": [
+      "vu2",
+      "vu3"
+     ],
+     "sec": "Viral ulcers"
+    }
+   ],
+   "take": "Fever with swollen, bleeding gums and vesicles all over the mouth is primary herpes. Give fluids, and aciclovir at the age-based dose if seen within 72 hours. Cold sores come back from the trigeminal ganglion."
+  },
+  {
+   "id": "od3",
+   "title": "White patches",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 68-year-old man with COPD uses a steroid inhaler and takes warfarin. He has a sore mouth with creamy white plaques on the palate and cheeks that wipe off to leave a raw red base.",
+   "steps": [
+    {
+     "q": "Why did this happen, and how is it treated?",
+     "o": [
+      "Inhaled steroid thrush; nystatin suspension",
+      "Inhaled steroid thrush; miconazole gel",
+      "Lichen planus; topical steroid",
+      "Leukoplakia; biopsy",
+      "Inhaled steroid thrush; no treatment"
+     ],
+     "a": 0,
+     "ex": "Candida albicans takes hold in infants, diabetics, the immunosuppressed, denture wearers, after antibiotics, inhaled steroids or radiotherapy, and in a dry mouth. Pseudomembranous thrush gives white plaques that wipe off to a raw red base. Mild thrush is treated with miconazole oral gel 2.5 ml four times a day after food, or nystatin 1 ml four times a day (miconazole until 7 days after healing; nystatin 7 days, continuing 48 hours after healing); miconazole interacts with warfarin and statins. Fluconazole 50 to 100 mg daily for 7 to 14 days is for extensive disease or immunocompromise. Remove the cause: here, rinsing after the inhaler and a spacer.",
+     "no": [
+      null,
+      "Miconazole interacts with warfarin.",
+      "The plaques wipe off: that is thrush.",
+      "Leukoplakia does not wipe off.",
+      "Symptomatic thrush is treated."
+     ],
+     "f": [
+      "ca1",
+      "ca3"
+     ],
+     "sec": "Candidiasis"
+    },
+    {
+     "q": "His wife has red, sore patches under her upper denture and cracks at the corners of her mouth. What is advised?",
+     "o": [
+      "Denture hygiene, out at night, antifungal",
+      "Biopsy of the palate",
+      "Oral fluconazole for a month",
+      "Topical steroid to the palate",
+      "A new denture only"
+     ],
+     "a": 0,
+     "ex": "Erythematous (atrophic) candidiasis gives red patches, often under dentures. Denture stomatitis: clean the dentures and remove them at night, soak in chlorhexidine, and apply miconazole gel to the fitting surface. Angular cheilitis at the corners of the mouth is treated with miconazole 2% cream (or with hydrocortisone) twice a day for up to 10 days, with checks of iron and B vitamins; riboflavin or iron deficiency and candida all cause it.",
+     "no": [
+      null,
+      "Erythematous candidiasis under a denture is treated, not biopsied.",
+      "Topical treatment and denture hygiene come first.",
+      "Steroids worsen candida.",
+      "The infection must be treated too."
+     ],
+     "f": [
+      "ca2",
+      "ca3",
+      "tg3"
+     ],
+     "sec": "Candidiasis"
+    },
+    {
+     "q": "A smoker has a white patch at the commissure that will not rub off. What is it, and what is done?",
+     "o": [
+      "Chronic hyperplastic candidiasis; biopsy",
+      "Thrush; nystatin and review",
+      "Leukoedema; reassure",
+      "Fordyce spots; reassure",
+      "Angular cheilitis; cream"
+     ],
+     "a": 0,
+     "ex": "Chronic hyperplastic candidiasis (candidal leukoplakia) is a white patch that will not wipe off, usually at the commissures; it can harbour dysplasia, so it is biopsied, and treated by stopping smoking and with an antifungal. Treating a white patch that will not rub off as thrush is a named pitfall. Leukoedema is a milky film on the buccal mucosa that disappears when the cheek is stretched, unlike leukoplakia.",
+     "no": [
+      null,
+      "Thrush wipes off; this does not.",
+      "Leukoedema is a milky film that vanishes on stretching.",
+      "Those are yellow sebaceous glands.",
+      "That is a red, cracked commissure."
+     ],
+     "f": [
+      "ca2",
+      "tl1",
+      "tg1"
+     ],
+     "sec": "Candidiasis"
+    },
+    {
+     "q": "A young man has corrugated white streaks on both lateral borders of the tongue that do not rub off. What do they signal?",
+     "o": [
+      "Hairy leukoplakia: EBV with immune failure",
+      "Lichen planus with malignant change",
+      "Candidal leukoplakia needing excision",
+      "Geographic tongue, which is harmless",
+      "Hairy tongue from smoking"
+     ],
+     "a": 0,
+     "ex": "Oral hairy leukoplakia is corrugated white streaks on the lateral borders of the tongue that do not rub off, caused by Epstein-Barr virus in HIV or immunosuppression. It is harmless in itself but a marker of immune failure, and it regresses with antiretroviral treatment; an HIV test is needed.",
+     "no": [
+      null,
+      "Wickham striae are lace-like on the buccal mucosa.",
+      "The corrugated lateral border pattern is hairy leukoplakia.",
+      "Geographic tongue is red areas with white margins that move.",
+      "That is elongated papillae on the dorsum."
+     ],
+     "f": [
+      "ca4",
+      "dx3"
+     ],
+     "sec": "Candidiasis"
+    }
+   ],
+   "take": "Thrush wipes off, but leukoplakia does not. Choose nystatin over miconazole with warfarin, biopsy the white patch at the commissure, and test for HIV when there is hairy leukoplakia."
+  },
+  {
+   "id": "od4",
+   "title": "An ulcer beside a broken tooth",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 55-year-old man who chews tobacco and pan has a painful ulcer on the left lateral border of his tongue, opposite a jagged broken molar. It has been there for a month. It is not indurated and there are no neck nodes.",
+   "steps": [
+    {
+     "info": "A similar ulcer in another patient is shown.",
+     "img": {
+      "k": "fig:d43-3",
+      "mod": "Clinical photo",
+      "cap": "An ulcer on the lateral border of the tongue that simulated carcinoma (A), which healed completely after extraction of the jagged tooth (B).",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 43.3"
+     },
+     "q": "What is the right first step?",
+     "o": [
+      "Smooth or extract the tooth; review in 2 to 3 weeks",
+      "Mouthwashes until it settles",
+      "Reassure; traumatic ulcers always heal",
+      "Antifungal gel and review in 3 months",
+      "Topical steroid and no review"
+     ],
+     "a": 0,
+     "ex": "A jagged tooth or ill-fitting denture ulcerates the lateral tongue or cheek; a pencil or toothbrush injures the palate; acids, alkalis, hot fluids and an aspirin held against a painful tooth burn the mucosa. A traumatic ulcer can mimic carcinoma. Smooth the tooth or adjust the denture and look again in two to three weeks: a traumatic ulcer heals, and one that does not is biopsied; in a high-risk patient review early and refer at once if in doubt. Take a history of habits, dentures and drugs, examine every subsite, palpate for induration and feel the neck.",
+     "no": [
+      null,
+      "Repeated mouthwashes for a persistent ulcer is the pitfall.",
+      "It must be reviewed and biopsied if it persists.",
+      "A delay of months risks missing a carcinoma; review is at 2 to 3 weeks.",
+      "Review is essential."
+     ],
+     "f": [
+      "tu1",
+      "dx1"
+     ],
+     "sec": "Traumatic ulcers"
+    },
+    {
+     "q": "Three weeks after extraction the ulcer is unchanged and its edge feels firm. What now?",
+     "o": [
+      "Urgent referral and biopsy",
+      "Another three weeks of mouthwash",
+      "Antibiotics for a secondary infection",
+      "Cautery with silver nitrate",
+      "Topical steroid and review"
+     ],
+     "a": 0,
+     "ex": "An ulcer persisting beyond three weeks after any cause has been removed, an indurated or rolled edge, a fixed lesion, numbness or a hard neck node means biopsy for carcinoma. NICE NG12 recommends a suspected-cancer referral for unexplained oral ulceration lasting more than three weeks or a persistent unexplained neck lump, and dental assessment within two weeks for a lump in the mouth or a red or red-and-white patch. Biopsy may show carcinoma, lymphoma, tuberculosis or syphilis; tuberculosis gives a painful undermined ulcer, often on the tongue, and actinomycosis sulphur granules.",
+     "no": [
+      null,
+      "Persistence after removing the cause means biopsy.",
+      "An indurated persistent ulcer is carcinoma until proven otherwise.",
+      "Chemical cautery itself causes ulcers and delays diagnosis.",
+      "It needs tissue diagnosis."
+     ],
+     "f": [
+      "dx2",
+      "dx3",
+      "bi2",
+      "tl1"
+     ],
+     "sec": "Diagnosis"
+    }
+   ],
+   "take": "A traumatic ulcer heals once the cause is removed. If it has not healed three weeks later, or it is indurated, refer urgently for biopsy."
+  },
+  {
+   "id": "od5",
+   "title": "Bleeding gums",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 19-year-old student, smoking heavily during exams, has painful, bleeding gums and a foul smell. The interdental papillae are punched out and covered with grey slough.",
+   "steps": [
+    {
+     "q": "What is it, and how is it treated?",
+     "o": [
+      "Vincent infection; metronidazole and hygiene",
+      "Primary herpes; aciclovir",
+      "Leukaemia; refer to haematology now",
+      "Pemphigoid; topical steroid",
+      "Scurvy; vitamin C"
+     ],
+     "a": 0,
+     "ex": "Vincent infection (acute necrotising ulcerative gingivitis) is caused by a fusiform bacillus and a spirochaete: it begins at the interdental papillae, spreads along the gum margins under a grey necrotic slough and smells foul; on the tonsil it is Vincent angina. A smear confirms it. Debridement, chlorhexidine or hydrogen peroxide mouthwash and dental hygiene, with metronidazole 400 mg three times a day for 3 days (or amoxicillin). In malnourished children it can spread into the face as noma.",
+     "no": [
+      null,
+      "There are no vesicles; the gums are necrotic at the papillae.",
+      "The punched-out papillae with slough and fetor are Vincent infection.",
+      "There are no blisters.",
+      "Gingival necrosis with slough is infective."
+     ],
+     "f": [
+      "bi1"
+     ],
+     "sec": "Bacterial infections"
+    },
+    {
+     "q": "A month later another young man, on no medicines, has swollen, bleeding gums, bruises and fatigue, with no slough. What is needed?",
+     "o": [
+      "Blood film and counts for leukaemia",
+      "Scaling and polishing only",
+      "Metronidazole and review",
+      "Gingivectomy",
+      "Phenytoin level"
+     ],
+     "a": 0,
+     "ex": "Leukaemia swells and ulcerates the gums; agranulocytosis and cyclic neutropenia cause ulceration as defences fail; a blood film, counts and marrow examination are needed. Gingival hyperplasia and bleeding also occur with scurvy and phenytoin.",
+     "no": [
+      null,
+      "Gum hyperplasia with bruising needs a blood count.",
+      "There is no necrotising infection.",
+      "Investigate first.",
+      "He takes no drugs."
+     ],
+     "f": [
+      "bd1",
+      "tg3"
+     ],
+     "sec": "Blood disorders and mucositis"
+    },
+    {
+     "info": "Palatal ulceration in a similar patient is shown.",
+     "img": {
+      "k": "fig:d43-4",
+      "mod": "Clinical photo",
+      "cap": "Palatal ulceration in a patient whose white cell count fell to 2,500 per cubic millimetre on cisplatin and fluorouracil chemotherapy.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 43.4"
+     },
+     "q": "A woman on cisplatin and fluorouracil develops palatal ulcers in her second week of treatment. What is the likely cause?",
+     "o": [
+      "Mucositis and a low white cell count",
+      "Recurrent herpes from stress",
+      "A new onset of aphthous ulcers",
+      "Lichen planus",
+      "Squamous carcinoma of the palate"
+     ],
+     "a": 0,
+     "ex": "Radiotherapy and chemotherapy (methotrexate, fluorouracil, bleomycin) redden, then ulcerate the mucosa from about the second week; treatment is supportive. Neutropenia from chemotherapy also ulcerates the mouth, and counts are checked.",
+     "no": [
+      null,
+      "The timing with chemotherapy points to mucositis and neutropenia.",
+      "Aphthae do not start in the second week of chemotherapy with a falling white count; that timing is mucositis.",
+      "Not related to chemotherapy.",
+      "The acute onset with chemotherapy points elsewhere."
+     ],
+     "f": [
+      "bd1"
+     ],
+     "sec": "Blood disorders and mucositis"
+    }
+   ],
+   "take": "Punched-out papillae with grey slough and fetor mean Vincent infection: give metronidazole and attend to dental hygiene. Swollen, bleeding gums with bruising need a blood film. Mucositis begins in about the second week of chemotherapy."
+  },
+  {
+   "id": "od6",
+   "title": "Blisters in the mouth",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 58-year-old woman has had painful erosions on her cheeks, palate and gums for two months. Blisters form and break within hours. Gentle rubbing of normal-looking mucosa makes it peel. Her skin is clear.",
+   "steps": [
+    {
+     "q": "What is the likely diagnosis, and what confirms it?",
+     "o": [
+      "Pemphigus vulgaris; perilesional biopsy with DIF",
+      "Pemphigoid; biopsy of the ulcer centre",
+      "Erosive lichen planus; swab",
+      "Aphthous ulcers; blood tests",
+      "Erythema multiforme; herpes swab"
+     ],
+     "a": 0,
+     "ex": "Pemphigus vulgaris: autoantibodies to desmoglein 3 split the epithelium above the basal layer (intercellular chicken-wire immunofluorescence); fragile blisters break into painful erosions, often before skin lesions appear, in patients of fifty to seventy. Blisters and desquamative gingivitis need a perilesional biopsy with direct immunofluorescence, and serum desmoglein and BP antibodies.",
+     "no": [
+      null,
+      "Biopsy is perilesional, and intraepithelial fragile blisters fit pemphigus.",
+      "There are no Wickham striae, and a swab does not confirm it.",
+      "Aphthae do not blister.",
+      "There are no target lesions or lip crusts."
+     ],
+     "f": [
+      "pp1",
+      "dx3"
+     ],
+     "sec": "Pemphigus and pemphigoid"
+    },
+    {
+     "q": "It is confirmed. How is it treated?",
+     "o": [
+      "Prednisolone with rituximab",
+      "Topical steroid gel only",
+      "Oral aciclovir course",
+      "Dapsone monotherapy",
+      "Colchicine twice daily"
+     ],
+     "a": 0,
+     "ex": "Pemphigus vulgaris is treated with prednisolone 0.5 to 1 mg/kg daily with rituximab first line, under dermatology, tapering over months. Mucous membrane pemphigoid is treated with topical steroids, and dapsone or systemic immunosuppression for severe or eye disease.",
+     "no": [
+      null,
+      "Pemphigus needs systemic treatment.",
+      "It is autoimmune.",
+      "Dapsone is used in pemphigoid.",
+      "That is for Behçet."
+     ],
+     "f": [
+      "pp1"
+     ],
+     "sec": "Pemphigus and pemphigoid"
+    },
+    {
+     "q": "Another woman has blisters on her gums and palate, and her eyes are red with scarring of the conjunctiva. What is it, and who must see her?",
+     "o": [
+      "Mucous membrane pemphigoid; ophthalmology",
+      "Pemphigus vulgaris; dermatology only",
+      "Behçet; rheumatology",
+      "Stevens-Johnson; burns unit",
+      "Lichen planus; dermatology"
+     ],
+     "a": 0,
+     "ex": "In mucous membrane pemphigoid the split is beneath the epithelium (linear basement membrane immunofluorescence): blisters on the gums, cheek and palate, and scarring of the conjunctiva. Steroids and dapsone, with ophthalmology review.",
+     "no": [
+      null,
+      "Conjunctival scarring with gum and palate blisters points to pemphigoid; pemphigus rarely scars the eye.",
+      "Behçet gives ulcers and uveitis, not blisters and scarring.",
+      "There is no acute widespread skin loss.",
+      "Lichen planus does not scar the conjunctiva."
+     ],
+     "f": [
+      "pp1"
+     ],
+     "sec": "Pemphigus and pemphigoid"
+    },
+    {
+     "q": "A young man has haemorrhagic crusts on his lips and target lesions on his palms a week after a cold sore. What is it?",
+     "o": [
+      "Erythema multiforme",
+      "Pemphigus vulgaris",
+      "Recurrent herpes labialis",
+      "Hand, foot and mouth disease",
+      "Secondary syphilis"
+     ],
+     "a": 0,
+     "ex": "Erythema multiforme is a hypersensitivity reaction, often to herpes simplex or drugs (sulphonamides, anticonvulsants): bullae rupture into ulcers under a pseudomembrane, the lips form haemorrhagic crusts, and target lesions appear on the skin; the severe form merges into Stevens-Johnson syndrome. Supportive care; steroids for severe disease.",
+     "no": [
+      null,
+      "Target lesions after herpes point to erythema multiforme.",
+      "Target lesions are a hypersensitivity reaction.",
+      "That gives vesicles, not target lesions or lip crusts.",
+      "The herpes trigger and target lesions fit erythema multiforme."
+     ],
+     "f": [
+      "em1"
+     ],
+     "sec": "Erythema multiforme"
+    },
+    {
+     "q": "An older woman has lace-like white lines on both cheeks, painless, and a painful erosion with a white edge on one side. What is advised?",
+     "o": [
+      "Topical steroid for the erosion; regular review",
+      "No treatment and discharge",
+      "Aciclovir 400 mg five times a day",
+      "Antifungal for candidal leukoplakia",
+      "Systemic rituximab"
+     ],
+     "a": 0,
+     "ex": "Lichen planus is T-cell mediated. The reticular form shows lace-like white Wickham striae on both buccal mucosae and needs no treatment; the erosive form produces painful ulcers with a keratotic edge and responds to topical steroids (betamethasone rinse, or clobetasol in an adhesive base; topical tacrolimus for resistant disease). Erosive and atrophic forms carry a small risk of carcinoma, so they are followed up.",
+     "no": [
+      null,
+      "Erosive lichen planus is painful and carries a small cancer risk.",
+      "Striae with a keratotic-edged erosion are lichen planus, not herpes.",
+      "Bilateral lace-like striae are lichen planus.",
+      "That is for pemphigus."
+     ],
+     "f": [
+      "lp1"
+     ],
+     "sec": "Lichen planus"
+    }
+   ],
+   "take": "Peeling of normal-looking mucosa means intraepithelial pemphigus, treated with prednisolone and rituximab. A subepithelial split with conjunctival scarring is pemphigoid. Target lesions after herpes are erythema multiforme, and erosive lichen planus needs follow-up."
+  },
+  {
+   "id": "od7",
+   "title": "A mouth that will not open",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 32-year-old man who has chewed gutka (areca nut with tobacco) since his teens has a burning mouth, cannot eat chillies and can now open his mouth only two fingers' breadth. His cheeks and soft palate are pale and stiff with palpable bands.",
+   "steps": [
+    {
+     "info": "Submucous fibrosis in other patients is shown.",
+     "img": {
+      "k": "fig:d43-8",
+      "mod": "Clinical photo",
+      "cap": "Submucous fibrosis: (A) blanching of the soft palate and faucial pillars; (B) marked trismus.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 43.8"
+     },
+     "q": "What is the disease, and how does it develop?",
+     "o": [
+      "Submucous fibrosis; collagen made, not broken down",
+      "Scleroderma; autoimmune microvascular disease",
+      "Lichen planus; a T-cell reaction to keratin",
+      "Tetanus; toxin acting on motor neurons",
+      "Submucous fibrosis; caused by chillies"
+     ],
+     "a": 0,
+     "ex": "Oral submucous fibrosis is a chronic, insidious fibrosis beneath the epithelium of the mouth and pharynx, first described by Schwartz and named by Joshi in India, and common across South and South-East Asia. Areca nut is the essential cause, chewed alone, with tobacco, or as pan; tobacco, alcohol, poor nutrition and an immune reaction to arecoline add to it. Activated T-lymphocytes and macrophages release fibrogenic cytokines that drive fibroblasts to make more collagen while collagenase falls; the lamina propria becomes fibroelastic and avascular, the epithelium atrophies, and the fibrosis can reach muscle. It usually starts between twenty and forty with intolerance of chillies, burning, palatal vesicles, then difficulty opening the mouth and protruding the tongue; the soft palate, pillars and buccal mucosa blanch, with fibrous bands and progressive trismus.",
+     "no": [
+      null,
+      "The areca habit and local bands point to submucous fibrosis.",
+      "Lichen planus gives striae, not trismus.",
+      "The onset is chronic, with bands.",
+      "Areca nut is the essential cause; chilli intolerance is a symptom."
+     ],
+     "f": [
+      "sf1",
+      "sf2"
+     ],
+     "sec": "Submucous fibrosis"
+    },
+    {
+     "q": "Why must his mouth be examined especially carefully?",
+     "o": [
+      "It is premalignant, and trismus hides cancer",
+      "The fibrosis spreads to the larynx",
+      "It is caused by HPV",
+      "It always turns into lichen planus",
+      "Candida is invariably present"
+     ],
+     "a": 0,
+     "ex": "Submucous fibrosis is premalignant: most series report about 3 to 7.6% malignant change, a meta-analysis about 5%, some higher; the figures differ because the series differ, so treat it as premalignant and follow it up. Trismus makes examination difficult, so look carefully for leukoplakia and early cancer and biopsy anything suspicious; missing an early cancer in a mouth with submucous fibrosis and trismus is a named pitfall. Areca nut, with or without tobacco, is an IARC group 1 carcinogen.",
+     "no": [
+      null,
+      "The concern is malignant change.",
+      "Areca nut is the cause.",
+      "The concern is leukoplakia and cancer.",
+      "The concern is malignant change."
+     ],
+     "f": [
+      "sf3",
+      "tl1"
+     ],
+     "sec": "Submucous fibrosis"
+    },
+    {
+     "q": "How is his trismus treated?",
+     "o": [
+      "Stop areca; intralesional steroid; exercises",
+      "Antifungal mouthwash",
+      "Coronoidectomy at once for everyone",
+      "Radiotherapy to soften the bands",
+      "Oral penicillin"
+     ],
+     "a": 0,
+     "ex": "Stop areca nut, pan, tobacco and spicy food; correct anaemia and vitamin deficiency. Intralesional dexamethasone with hyaluronidase, given twice a week for eight to ten weeks, softens the bands and relieves trismus; jaw-opening exercises help. Surgery for advanced trismus releases the bands with cover by skin graft, buccal fat pad, nasolabial or tongue flaps, a palatal island flap or radial forearm free flaps, with coronoidectomy and temporalis myotomy where needed; recurrence is common.",
+     "no": [
+      null,
+      "Not a fungal disease.",
+      "Surgery is for advanced trismus after conservative measures.",
+      "Radiotherapy causes fibrosis.",
+      "Not an infection."
+     ],
+     "f": [
+      "sf4"
+     ],
+     "sec": "Submucous fibrosis"
+    }
+   ],
+   "take": "Areca nut causes submucous fibrosis, a premalignant condition in which trismus hides cancer. Treat it by stopping areca, giving intralesional steroid with hyaluronidase and jaw exercises, and keep surgery for advanced trismus."
+  },
+  {
+   "id": "od8",
+   "title": "Odd-looking tongues",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "In a busy oral medicine clinic, several patients are worried about their tongues.",
+   "steps": [
+    {
+     "info": "Geographic tongue is shown.",
+     "img": {
+      "k": "fig:d43-5",
+      "mod": "Clinical photo",
+      "cap": "Geographic tongue.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 43.5"
+     },
+     "q": "A child has red, smooth patches with white rims that change shape every few days. What is advised?",
+     "o": [
+      "Reassurance; it is geographic tongue",
+      "Biopsy to exclude dysplasia",
+      "Antifungal treatment",
+      "Iron and B12 replacement",
+      "Topical steroid"
+     ],
+     "a": 0,
+     "ex": "Geographic tongue (migratory glossitis) shows red, smooth areas without papillae, outlined by a white keratotic margin, that change shape from day to day; it is harmless. Fissured tongue is congenital or seen with deficiency states; with facial palsy and lip swelling it forms Melkersson-Rosenthal syndrome. Hairy tongue is elongated filiform papillae stained brown or black by bacteria, with smoking and antibiotics: scrape the tongue and treat the cause. Median rhomboid glossitis, a red, smooth rhomboid area in front of the foramen caecum, is attributed to chronic candida. Fordyce spots are yellow ectopic sebaceous glands and normal.",
+     "no": [
+      null,
+      "Geographic tongue is harmless.",
+      "It is not candida.",
+      "The migrating pattern is geographic tongue, not deficiency.",
+      "Not needed."
+     ],
+     "f": [
+      "tg1"
+     ],
+     "sec": "The tongue"
+    },
+    {
+     "q": "A man who has had several courses of antibiotics has a smooth red diamond-shaped patch in the midline of the tongue in front of the foramen caecum, and black furring behind it. What are they?",
+     "o": [
+      "Median rhomboid glossitis and hairy tongue",
+      "Geographic tongue and Fordyce spots",
+      "Squamous carcinoma and melanoma",
+      "Leukoedema and lichen planus",
+      "Melkersson-Rosenthal syndrome"
+     ],
+     "a": 0,
+     "ex": "Median rhomboid glossitis is a red, smooth rhomboid area in front of the foramen caecum, now attributed to chronic candida. Hairy tongue is elongated filiform papillae stained brown or black by bacteria, with smoking and antibiotics: scrape the tongue and treat the cause. A fissured tongue is congenital or seen with deficiency states; with facial palsy and lip swelling it forms Melkersson-Rosenthal syndrome.",
+     "no": [
+      null,
+      "Geographic patches move; Fordyce spots are yellow.",
+      "Both are benign variants linked to candida and antibiotics.",
+      "Leukoedema is a milky cheek film; lichen planus is lace-like.",
+      "That is fissured tongue with facial palsy and lip swelling."
+     ],
+     "f": [
+      "tg1",
+      "ca2"
+     ],
+     "sec": "The tongue"
+    },
+    {
+     "q": "A woman has a smooth, red, sore tongue, angular cracks, pale nails and difficulty swallowing solids. What is likely?",
+     "o": [
+      "Iron deficiency (Plummer-Vinson)",
+      "Scarlet fever",
+      "Kawasaki disease",
+      "Hypothyroid macroglossia",
+      "Measles"
+     ],
+     "a": 0,
+     "ex": "A smooth, red tongue suggests iron, B12 or folate deficiency; ash-grey mucosa and atrophy occur in iron deficiency (Plummer-Vinson syndrome). Angular cheilitis follows riboflavin or iron deficiency or candida; gingival hyperplasia and bleeding suggest scurvy, leukaemia or phenytoin; a strawberry tongue scarlet fever and Kawasaki disease; Koplik spots measles. Macroglossia occurs with lymphangioma, haemangioma, hypothyroidism, acromegaly, amyloidosis, Down syndrome and storage diseases.",
+     "no": [
+      null,
+      "That gives a strawberry tongue with fever and rash.",
+      "That affects children with fever.",
+      "Her tongue is smooth and red, not enlarged.",
+      "Koplik spots are on the buccal mucosa."
+     ],
+     "f": [
+      "tg3"
+     ],
+     "sec": "The tongue"
+    },
+    {
+     "q": "A man has a new, enlarging brown-black patch on the hard palate. What is done?",
+     "o": [
+      "Biopsy to exclude melanoma",
+      "Reassure; it is racial pigmentation",
+      "Reassure; it is an amalgam tattoo",
+      "Test for Addison disease only",
+      "Laser it off without histology"
+     ],
+     "a": 0,
+     "ex": "Racial melanosis, amalgam tattoo, Peutz-Jeghers syndrome, Addison disease, Kaposi sarcoma and heavy metals (the blue line of lead) all pigment the mouth; a new or changing pigmented lesion, especially on the palate, is biopsied to exclude melanoma.",
+     "no": [
+      null,
+      "A new or changing palatal lesion is biopsied.",
+      "Amalgam tattoos are stable and near fillings; a new, enlarging lesion is biopsied.",
+      "Biopsy comes first.",
+      "Histology is essential."
+     ],
+     "f": [
+      "tg4"
+     ],
+     "sec": "The tongue"
+    },
+    {
+     "q": "A pipe smoker has white papules with red centres on his palate. What causes them?",
+     "o": [
+      "Heat inflaming minor salivary gland ducts",
+      "Nicotine acting on the mucosa",
+      "Candida infection",
+      "Early squamous carcinoma",
+      "Herpes simplex"
+     ],
+     "a": 0,
+     "ex": "Nicotine stomatitis gives red pin-points in the centre of white papules on the palate of pipe and reverse smokers, from inflamed minor salivary gland ducts; it regresses when smoking stops. The heat, not the nicotine, is to blame.",
+     "no": [
+      null,
+      "The heat, not the nicotine, is to blame.",
+      "They are nicotine stomatitis.",
+      "They regress when smoking stops.",
+      "They are not vesicles."
+     ],
+     "f": [
+      "tg4"
+     ],
+     "sec": "The tongue"
+    },
+    {
+     "info": "A tongue-tie is shown.",
+     "img": {
+      "k": "fig:d43-6",
+      "mod": "Clinical photo",
+      "cap": "Tongue-tie.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 43.6"
+     },
+     "q": "A 4-year-old has a short frenulum, but the tongue reaches past the lower incisors. Will speech suffer?",
+     "o": [
+      "Rarely; release only if it causes problems",
+      "Always; release it at once",
+      "Yes; it causes a lisp in most",
+      "Only if the tongue is fissured",
+      "Yes; it causes hypernasal speech"
+     ],
+     "a": 0,
+     "ex": "Tongue-tie (ankyloglossia) is a short frenulum. If the tongue can be protruded beyond the lower incisors it rarely affects speech; symptomatic ties are released by frenotomy or transverse release with vertical closure.",
+     "no": [
+      null,
+      "If the tongue protrudes beyond the incisors, speech is rarely affected.",
+      "Speech is rarely affected.",
+      "Not related.",
+      "That is velopharyngeal."
+     ],
+     "f": [
+      "tg2"
+     ],
+     "sec": "The tongue"
+    }
+   ],
+   "take": "Most tongue variants are harmless. A smooth red tongue suggests a deficiency, a new pigmented patch on the palate is biopsied for melanoma, and a tongue-tie rarely affects speech."
+  },
+  {
+   "id": "od9",
+   "title": "A swollen jaw",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 14-year-old boy has a painless swelling of the left cheek that has grown slowly over a year. The left upper canine has not erupted. A radiograph shows a unilocular cyst containing the crown of the canine.",
+   "steps": [
+    {
+     "info": "His swelling and radiograph are shown.",
+     "img": {
+      "k": "fig:d43-9",
+      "mod": "Clinical photo",
+      "cap": "Dentigerous cyst in a 14-year-old boy: (A) swelling of the left cheek; (B) radiograph; (C) the specimen with its tooth.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 43.9"
+     },
+     "q": "What is it, and how is it treated?",
+     "o": [
+      "Dentigerous cyst; marsupialise if large",
+      "Radicular cyst; root canal treatment",
+      "Ameloblastoma; hemimaxillectomy",
+      "Mucocele; excision",
+      "Residual cyst; observation"
+     ],
+     "a": 0,
+     "ex": "A dentigerous cyst is a developmental cyst around the crown of an unerupted or impacted tooth, usually the third molar or the upper canine, presenting in the second or third decade as a painless swelling of the jaw. Radiographs show a unilocular cyst containing the crown; in the maxilla the tooth may be pushed up to the orbital floor. Small cysts are removed with the tooth; large ones are first marsupialised to avoid a fracture. Ameloblastoma or carcinoma can arise in the wall, so the lining is always examined.",
+     "no": [
+      null,
+      "A radicular cyst sits on a dead tooth's root, not around an unerupted crown.",
+      "The unilocular cyst around a crown is dentigerous.",
+      "Mucoceles are soft tissue cysts.",
+      "That follows incomplete removal of a radicular cyst."
+     ],
+     "f": [
+      "oc1"
+     ],
+     "sec": "Odontogenic cysts"
+    },
+    {
+     "q": "Years later, a cyst forms where a dead molar was extracted. What is it?",
+     "o": [
+      "A residual cyst from retained lining",
+      "A dentigerous cyst of the molar",
+      "A recurrent ameloblastoma",
+      "A solitary bone cyst of the jaw",
+      "A lateral periodontal abscess cavity"
+     ],
+     "a": 0,
+     "ex": "A dental (radicular) cyst is an inflammatory cyst at the apex (periapical) or side (lateral radicular) of a dead tooth. It is enucleated when the tooth is extracted; lining left behind forms a residual cyst.",
+     "no": [
+      null,
+      "That surrounds an unerupted crown.",
+      "The history is of an extracted dead tooth.",
+      "That is an empty cavity in a young mandible, not linked to an extracted dead tooth.",
+      "An abscess is not a cyst."
+     ],
+     "f": [
+      "oc2"
+     ],
+     "sec": "Odontogenic cysts"
+    }
+   ],
+   "take": "A unilocular cyst around an unerupted crown is a dentigerous cyst: marsupialise it if large, and always examine the lining. A radicular cyst sits on a dead tooth, and lining left behind forms a residual cyst."
+  }
+ ]
+}
