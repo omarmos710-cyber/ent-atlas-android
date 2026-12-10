@@ -13,17 +13,23 @@ srcs, new = {}, []
 for f in sys.argv[1:]:
     for ln in open(f, encoding='utf-8'):
         ln = ln.strip().lstrip('-* ').strip('`')
-        m = re.match(r'SRC\s+([a-z0-9_]+)\s*:\s*(?:Cummings\s*)?(?:ch\.?|chapters?)?\s*([\d ,and]+)', ln)
+        m = re.match(r'SRC\s+([a-z0-9_]+)\s*:\s*(.*)', ln)
         if m:
-            nums = re.findall(r'\d+', m.group(2))
-            srcs.setdefault(m.group(1), set()).update(int(x) for x in nums); continue
+            body = m.group(2); nums = set()
+            body = re.sub(r'(\d+)\s+to\s+(\d+)', lambda r: ', '.join(str(x) for x in range(int(r.group(1)), int(r.group(2)) + 1)) if int(r.group(2)) - int(r.group(1)) < 10 else r.group(0), body)
+            for g in re.findall(r'\bch(?:apters?|\.)?\s*((?:\d+(?:\s*(?:,|and|\+)\s*)?)+)', body):
+                nums.update(int(x) for x in re.findall(r'\d+', g))
+            if not nums:
+                nums.update(int(x) for x in re.findall(r'\d+', body.split('(')[0]))
+            nums = {x for x in nums if 1 <= x <= 215}
+            srcs.setdefault(m.group(1), set()).update(nums); continue
         if ln.startswith('NEWTOPIC '):
             try: new.append(json.loads(ln[9:]))
             except Exception as e: print('bad NEWTOPIC in', f, e)
 added = []
 for t in new:
     if t['id'] in byid: continue
-    if not os.path.exists(os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(W)))))), 'content', 'clinic', t['id'] + '.txt')):
+    if not os.path.exists(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'content', 'clinic', t['id'] + '.txt')):
         print('skip', t['id'], '(no article file)'); continue
     rec = dict(id=t['id'], t=t['t'], g=t['g'], src='C' + ','.join(str(x) for x in sorted(srcs.get(t['id'], []))), one=t.get('one', ''),
                call=[], cls=[], why=[], feat=[], dx=[], ddx=t.get('ddx', []), tx=[], ops=t.get('ops', []), cx=[], pearl=[],
