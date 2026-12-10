@@ -478,7 +478,7 @@ function kFull(x){const B=(window.CASEBANK||{})[x.tp];if(!B)return null;const c=
   q:c.steps.map((st,j)=>({id:"cb-"+x.tp+"-"+c.id+"-k"+x.i+"-"+j,tp:x.tp,r,q:st.q,o:st.o,c:st.a,x:st.ex,no:st.no,info:st.info,img:st.img,sec:st.sec}))}}
 const kp=t=>String(t||"").split("\n\n").map(p=>`<p>${kmd(p)}</p>`).join("");
 const kmd=t=>md(t).replace(/\*(.+?)\*/g,"<i>$1</i>");
-const kimg=k=>String(k).startsWith("fig:")?"clinic/fig/"+k.slice(4)+".webp":typeof imSrc==="function"?imSrc(k):"im/"+k+".webp";
+const kimg=k=>String(k).startsWith("fig:")?"clinic/fig/"+k.slice(4)+".webp":typeof FIG!=="undefined"&&FIG[k]&&typeof figSrc==="function"?figSrc(k):typeof imSrc==="function"?imSrc(k):"im/"+k+".webp";
 function kInfo(st,now){return `<div class="k-info${now?" now":""}"><span class="k-ie">${now?"What happens next":"Earlier"}</span>${kp(st.info)}${st.img?`<button type="button" class="k-fig" data-kzoom="${E(st.img.k)}" aria-label="Enlarge the ${E(st.img.mod)} image"><img src="${kimg(st.img.k)}" alt="${E(st.img.mod)} image for this case" decoding="async"><span class="k-mod">${E(st.img.mod)}</span><span class="k-zm">Tap to enlarge</span></button>`:""}</div>`}
 function vKase(){const s=CS,c=s.c[s.ci];
  const tot=s.c.reduce((a,x)=>a+x.q.length,0),pos=s.c.slice(0,s.ci).reduce((a,x)=>a+x.q.length,0)+s.qi;
@@ -498,7 +498,7 @@ function vKase(){const s=CS,c=s.c[s.ci];
   :`<div class="k-hidden"><p>Decide what you would do, then show the options.</p><button type="button" class="btn primary" data-kshow>Show the options</button></div>`}
  ${done?`<div class="qexp"><span class="verdict ${a===q.c?"good":"poor"}">${a===q.c?"Correct":"Not quite"}</span>${kp(q.x)}
   ${others.length?`<details class="k-oth"><summary>Why the other options are wrong</summary>${others.map(k=>`<p><b>${kmd(q.o[k])}.</b> ${kmd(q.no[k])}</p>`).join("")}</details>`:""}
-  ${q.img?`<div class="k-rep"><span class="k-ie">${String(q.img.k).startsWith("fig:")?"About the picture":"Radiology report"}</span><p>${E(q.img.cap)}</p><small>${E(q.img.src)}</small></div>`:""}
+  ${q.img?`<div class="k-rep"><span class="k-ie">${String(q.img.k).startsWith("fig:")||typeof FIG!=="undefined"&&FIG[q.img.k]?"About the picture":"Radiology report"}</span><p>${E(q.img.cap)}</p><small>${E(q.img.src)}</small></div>`:""}
   <button type="button" class="k-art" data-go="cl:t-${E(c.tp)}">Read in the article · ${E(q.sec)}</button>
   ${last&&c.take?`<div class="k-take"><span class="k-ie">Take-home</span>${kp(c.take)}</div>`:""}</div>`:""}</div>
  ${done?`<div class="qfoot2"><button class="btn primary wide" data-hcnext>${!last?"Next decision":s.ci+1<s.c.length?"Next case":s.back?"Back to the cases":"See results"}</button></div>`:""}`}
