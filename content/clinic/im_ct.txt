@@ -2,10 +2,18 @@
 
 # What a CT image is | A map of density.
 ## Hounsfield units
-CT measures how much each small volume of tissue (a *voxel*) absorbs X-rays, and expresses it on the **Hounsfield scale**, where water is 0 and air is −1000. Fat is negative (about −100), soft tissues sit a little above water (muscle 40 to 50), fresh blood is denser (60 to 80), iodinated contrast in vessels reaches 100 to 300, and bone ranges from a few hundred to over 1000. Placing a region of interest on a lesion and reading its number is often the quickest way to tell fat from fluid, or fluid from blood.
+- **What CT measures:** how much each small volume of tissue (a *voxel*) absorbs X-rays, expressed on the **Hounsfield scale**.
+- **Values:**
+  - Air −1000; fat negative (about −100); water 0.
+  - Soft tissues a little above water (muscle 40 to 50); fresh blood denser (60 to 80).
+  - Iodinated contrast in vessels 100 to 300; bone from a few hundred to over 1000.
+- **In practice:** placing a region of interest on a lesion and reading its number is often the quickest way to tell fat from fluid, or fluid from blood.
 !draw hu-scale | The Hounsfield scale and three common windows. The window decides which densities are shown as grey: everything below it is black and everything above it white.
 ## Windows
-A screen can show only about 256 shades of grey, and the eye distinguishes far fewer, so the radiologist chooses a **window**: a *level* (the centre value) and a *width* (the range displayed). A **bone window** (level about 500 to 700, width 2000 to 4000) shows ossicles, the otic capsule, the skull base foramina and thin sinus walls, but makes all soft tissue look the same grey. A **soft-tissue window** (level about 40 to 60, width 350 to 400) separates muscle, fat, nodes, tumour and abscess, but turns bone uniformly white. A wide **lung window** is used for the airway and the chest.
+- **Why windows:** a screen shows only about 256 shades of grey, and the eye distinguishes far fewer, so the radiologist chooses a *level* (the centre value) and a *width* (the range displayed).
+- **Bone window** (level about 500 to 700, width 2000 to 4000): shows ossicles, the otic capsule, the skull base foramina and thin sinus walls, but makes all soft tissue look the same grey.
+- **Soft-tissue window** (level about 40 to 60, width 350 to 400): separates muscle, fat, nodes, tumour and abscess, but turns bone uniformly white.
+- **Lung window:** a wide window for the airway and the chest.
 
 Every CT must be read in both bone and soft-tissue windows, because each hides what the other shows: an orbital abscess is invisible on bone windows, and a dehiscent lamina papyracea is invisible on soft-tissue windows.
 !im bk1_1a bk1_1b bk1_1c | The same patient in three settings. (a) Bone window: intact lamina papyracea (1) with ethmoid and sphenoid opacification. (b) Soft-tissue window: an orbital mass (1) compressing the medial rectus (2). (c) After contrast: the capsule of a subperiosteal abscess enhances (1) around fluid (2).
@@ -15,9 +23,15 @@ Before interpreting any image, look at the window settings in the corner. A "nor
 
 # How the images are made | Reconstruction, slices and planes.
 ## Bone and soft-tissue reconstructions
-The raw data from the scanner can be reconstructed with different mathematical filters (*kernels*). A **bone (sharp, high-resolution) algorithm** gives crisp edges and fine detail at the cost of noise, and is used for the temporal bone, sinuses and facial skeleton. A **soft-tissue (smooth) algorithm** reduces noise and shows subtle density differences, and is used for the neck. A good temporal bone or sinus study is therefore reconstructed twice, in a bone algorithm for the bones and a soft-tissue algorithm for the soft tissues, and each is then viewed in its own window.
+- **Kernels:** the raw data can be reconstructed with different mathematical filters.
+  - **Bone (sharp, high-resolution) algorithm:** crisp edges and fine detail, at the cost of noise; for the temporal bone, sinuses and facial skeleton.
+  - **Soft-tissue (smooth) algorithm:** reduces noise and shows subtle density differences; for the neck.
+- **So a good temporal bone or sinus study is reconstructed twice,** in a bone algorithm for the bones and a soft-tissue algorithm for the soft tissues, each then viewed in its own window.
 ## Slice thickness and multiplanar reformats
-Modern multidetector scanners acquire a volume of very thin data (0.5 to 0.6 mm) in one pass, from which images can be rebuilt in any plane. **Temporal bone** studies use slices of about 0.5 to 0.6 mm, with axial and coronal reformats, and often oblique planes along the cochlea or the semicircular canals (Pöschl and Stenvers views). **Sinus** studies use about 1 mm in axial, coronal and sagittal planes; the coronal plane mirrors the surgeon's endoscopic view, and the sagittal plane shows the frontal recess. **Neck** studies use 2 to 3 mm soft-tissue slices with thinner bone images of the skull base, mandible and larynx where needed.
+- **Modern multidetector scanners** acquire a volume of very thin data (0.5 to 0.6 mm) in one pass, from which images can be rebuilt in any plane.
+- **Temporal bone:** slices of about 0.5 to 0.6 mm, with axial and coronal reformats, and often oblique planes along the cochlea or the semicircular canals (Pöschl and Stenvers views).
+- **Sinus:** about 1 mm in axial, coronal and sagittal planes; the coronal plane mirrors the surgeon's endoscopic view, and the sagittal plane shows the frontal recess.
+- **Neck:** 2 to 3 mm soft-tissue slices, with thinner bone images of the skull base, mandible and larynx where needed.
 
 Because the volume can be reformatted, the patient needs to be scanned only once; direct coronal scanning with the neck extended is no longer needed and is avoided in trauma.
 !fig ia101-1 ia101-2 | Coronal bone-algorithm CT of the middle ear in thin section: the tympanic segment of the facial nerve, the oval window and stapes, the scutum and Prussak's space are all visible. Detail like this needs submillimetre slices.
@@ -26,7 +40,10 @@ On the workstation, anatomy is learnt by scrolling through the stack and followi
 
 # Contrast | When and why.
 ## Iodinated contrast
-Intravenous iodinated contrast opacifies vessels and enhances tissues with a blood supply. **Contrast-enhanced CT** is the standard for neck masses, cancer staging, nodes, abscesses and suspected vascular lesions. Many neck protocols use a **split bolus** or a delay of 60 to 90 seconds after injection, so that both arteries and mucosa enhance and tumours stand out from muscle. **CT angiography** times the scan to the arterial phase to show vessels, for trauma, paragangliomas, pulsatile tinnitus and bleeding.
+- **What it does:** intravenous iodinated contrast opacifies vessels and enhances tissues with a blood supply.
+- **Contrast-enhanced CT:** the standard for neck masses, cancer staging, nodes, abscesses and suspected vascular lesions.
+  - Many neck protocols use a **split bolus**, or a delay of 60 to 90 seconds after injection, so that both arteries and mucosa enhance and tumours stand out from muscle.
+- **CT angiography:** times the scan to the arterial phase to show vessels; for trauma, paragangliomas, pulsatile tinnitus and bleeding.
 
 Contrast is *not* needed for routine sinus or temporal bone imaging, where the question is about bone and air. Before contrast, ask about previous reactions, renal function and metformin, and remember that iodine interferes with radioactive iodine treatment of [[t:thyroid|thyroid cancer]] for weeks.
 !table What to request
@@ -41,9 +58,15 @@ Facial fracture ([[t:facefx]]) | Non-contrast thin CT with 3D reconstructions
 
 # Cone-beam CT and dose | Lower dose, fewer uses.
 ## Cone-beam CT
-Cone-beam CT uses a cone of X-rays and a flat detector rotating once around the head, usually with the patient seated. It gives excellent bony detail of the sinuses, temporal bone and teeth at a lower dose than conventional CT, and suffers less from metal artefact around cochlear implants. Its soft-tissue contrast is poor, Hounsfield values are unreliable, and motion degrades it, so it cannot replace conventional CT for soft tissue, infection or tumour.
+- **How it works:** a cone of X-rays and a flat detector rotate once around the head, usually with the patient seated.
+- **Strengths:** excellent bony detail of the sinuses, temporal bone and teeth at a lower dose than conventional CT; less metal artefact around cochlear implants.
+- **Limits:** poor soft-tissue contrast, unreliable Hounsfield values, degraded by motion; so it cannot replace conventional CT for soft tissue, infection or tumour.
 ## Radiation
-For scale, natural background radiation is about 3 mSv a year; the risk of ionising radiation is DNA damage, with deterministic effects above thresholds (cataract, skin) and stochastic cancer risk without one, which matters most for children and repeated scans. CT is still first line for most neck problems because it is fast, widely available and excellent for bone, and contrast greatly increases what it shows.
+- **For scale:** natural background radiation is about 3 mSv a year.
+- **The risk of ionising radiation is DNA damage:**
+  - *Deterministic effects* above thresholds (cataract, skin).
+  - *Stochastic cancer risk* without one; matters most for children and repeated scans.
+- **CT is still first line** for most neck problems: fast, widely available, excellent for bone; contrast greatly increases what it shows.
 A sinus or temporal bone CT gives a modest effective dose, but the lens of the eye lies in the field of sinus and orbital scans, and children are more sensitive to radiation. Use low-dose protocols for sinus CT, avoid repeat scans that will not change management, and prefer ultrasound or MRI in children when they can answer the question.
 
 # Artefacts | When the picture lies.
