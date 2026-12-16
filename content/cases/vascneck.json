@@ -1,0 +1,775 @@
+{
+ "topic": "vascneck",
+ "facts": {
+  "sm1": "Three groups: paragangliomas (carotid body first), nerve sheath tumours, vascular anomalies (haemangioma tumour grows after birth and involutes; malformation present at birth, grows with child)",
+  "dd1": "Carotid space: carotid body tumour splays the carotids with flow voids; vagal paraganglioma pushes carotids anteromedially without splaying, flow voids, vagal deficit in about a third; vagal schwannoma pushes carotids anteriorly, no flow voids; sympathetic schwannoma pushes anteriorly without separating vein, Horner occasionally; prestyloid pleomorphic adenoma pushes posteriorly",
+  "dd2": "ISSVA: infantile haemangioma true tumour, absent at birth, proliferates then involutes, GLUT-1 positive, observation or propranolol; vascular malformation error of development, present at birth, grows with child, never involutes, spurts at puberty, pregnancy, infection, trauma, GLUT-1 negative",
+  "pg1": "Paragangliomas from neural-crest paraganglia; chief cells (chromogranin, synaptophysin) in zellballen with S100 sustentacular cells; carotid body commonest (about half to 60%), jugular, tympanic, vagal 5 to 10%; parasympathetic head and neck rarely secrete; 0.6% of head and neck tumours; women more; pleomorphism not malignancy",
+  "pg2": "Carotid body 3 to 5 mm at posteromedial bifurcation, Mayer's ligament carrying feeders from external carotid, Hering's nerve from IX, senses hypoxia, hypercapnia, acidosis; high-altitude hypoxia causes hyperplasia and tenfold risk",
+  "pg3": "Genetics: over 20 genes, germline about 40%, about 12% of apparently sporadic carry germline mutation so test everyone; SDHD commonest familial, paternal transmission, multiple; SDHB fewer head and neck but highest metastasis; SDH carriers risk renal cancer, thyroid, GIST; VHL, RET, NF1 mainly phaeochromocytoma; Carney triad; hereditary younger, multiple, bilateral about a third",
+  "pg4": "Metastatic potential in all (WHO); metastasis proved by biopsy; commoner with SDHB, SSTR2, over 5 cm; carotid roughly 6%, vagal 10%, jugulotympanic 5%, laryngeal and orbital 25%; 5-year survival 78% regional, 12% distant",
+  "pg5": "Biochemistry: 1% to 3% functional; plasma free or urinary fractionated metanephrines in everyone before anaesthesia; head and neck tumours make noradrenaline (and often dopamine) not adrenaline (adrenaline points to adrenal phaeochromocytoma); secreting tumour alpha- then beta-blockade, never biopsied; multiple about 10% sporadic, 30% to 50% familial; carriers screened yearly from age 10, lifelong follow-up",
+  "pg6": "Embolisation within 48 hours shortens surgery and reduces blood loss without changing nerve palsy or stroke; tympanic not embolised; jugular fed by ascending pharyngeal; blood pressure falls about 20 mmHg after embolising secretory tumour; DOTATATE PET",
+  "cb1": "Carotid body tumour: painless slow mass at bifurcation at anterior sternomastoid level of hyoid, grows about 1 mm a year (median doubling about 7 years, many do not grow, a third observed get new deficit); Fontaine sign moves side to side not vertically; pulsation, bruit disappearing with carotid compression, oropharyngeal bulge; X, XII, sympathetic palsies uncommon; pain or rapid growth suggests malignancy; carotid sinus syncope",
+  "cb2": "Imaging: enhancing mass splaying internal and external carotids; MRI salt-and-pepper (detects from 0.8 cm, flow voids above 2 cm, fast wash-in and out); angiography lyre sign; CT lightbulb sign; duplex; DOTATATE PET 94% to 100% or F-DOPA for multiple tumours; balloon occlusion if carotid sacrifice may be needed; never FNA or biopsy",
+  "cb3": "Shamblin I small separable, II adherent partly surrounding, III encasing (may need carotid resection, highest stroke and nerve risk); PUMCH adds vertical extent; surgery only cure for young fit, growing, secreting, symptomatic (under about 5 cm); observation with MRI for older or small silent (2 to 3 cm); radiotherapy halts growth in about 90% (96.8% control in one series) for unresectable or unfit, avoided in young",
+  "cb4": "Technique: transcervical with level II to III dissection, control common, internal, external carotids, identify vagus, hypoglossal, superior laryngeal, sympathetic; periadventitial white line from below; external carotid may be ligated; bifurcation last; repair internal carotid by suture, patch or graft; no routine shunt (6% neuro, 2% mortality); vascular surgeon available; selective embolisation for large Shamblin II and III 24 to 48 hours before",
+  "cb5": "Carotid injury in about a quarter of 1,181: simple repair 3% neurological, reconstruction 10%, ligation 66% with 46% mortality; modern stroke 2% or fewer; nerve injury a fifth to a quarter (vagus 11%, hypoglossal 10%, superior laryngeal 5%), rising about 1.5 times per cm towards the skull base; recurrence about 3%",
+  "cb6": "Bilateral tumours: keep at least one vagus; stage, often smaller first; if one vagus paralysed operate on working side only for growth or irradiate; never both at one sitting; baroreflex failure after bilateral denervation (labile pressure, tachycardia 24 to 72 hours, nitroprusside or labetalol then clonidine); first bite syndrome; metastatic disease lutetium-177 DOTATATE",
+  "cb7": "Balloon test occlusion: angiography (posterior communicating 1 mm or more), heparin, awake examination with EEG, deficit fails, stump pressure below 60% predicts intolerance, venous delay under 3 seconds predicts tolerance; passed test still 12% deficits",
+  "vp1": "Vagal paraganglioma from nodose ganglion high in parapharyngeal space, displaces carotids anteromedially without splaying, separates jugular from carotid, may reach jugular foramen; a third have vagal weakness; malignancy commoner; surgery almost always sacrifices the vagus: observe or irradiate small tumours with normal nerve, operate for growth (over 20% volume a year) or already paralysed; superior ganglion dumbbell needs combined approach",
+  "jt1": "Jugular and tympanic: pulsatile tinnitus, conductive loss, red retrotympanic mass (rising sun), Brown's sign blanching; jugular foramen syndrome; Fisch or Glasscock-Jackson",
+  "sc1": "Schwannoma: encapsulated, eccentric on nerve (fascicles separable), Antoni A with Verocay bodies and Antoni B; second commonest parapharyngeal tumour; vagus or sympathetic chain; slow painless mass moving side to side; nerve still works; no flow voids, target sign, less enhancement; vagal separates carotid from jugular, sympathetic pushes both forward without separating",
+  "sc2": "Schwannoma management: avoid biopsy; observe silent tumours and small in older patients; operate for symptoms, growth, cosmesis after speech and swallow assessment; intracapsular enucleation preserving fascicles, deficits common (hoarseness after vagal, Horner and first bite after sympathetic)",
+  "nf1": "Neurofibroma unencapsulated, intertwined, nerve sacrificed; multiple and plexiform in NF1; rapid growth or pain suggests malignant peripheral nerve sheath tumour",
+  "ih1": "Infantile haemangioma 4 to 5% of infants, girls, premature; appears in first weeks, proliferates mostly in first 3 to 5 months, involutes mostly by about 4 years leaving fibrofatty tissue; superficial strawberry, deep bluish, mixed; focal or segmental (worse); GLUT1-positive; Doppler and MRI, avoid CT; footprint set by about 4 months",
+  "ih2": "Congenital haemangiomas fully grown at birth: RICH, PICH, NICH, no drug response; kaposiform haemangioendothelioma and tufted angioma cause Kasabach-Merritt thrombocytopenia (not infantile haemangioma), sirolimus or vincristine with steroids",
+  "ih3": "PHACE(S): posterior fossa, haemangioma, arterial, cardiac and coarctation, eye, sternal; work-up of segmental or facial lesion over 5 cm with brain and neck vessel imaging, eye exam, echo; propranolol in hospital if abnormal vessels; beard distribution subglottic haemangioma in about two-thirds (biphasic stridor at two to three months); five or more skin lesions search liver; complications amblyopia, ulceration, heart failure",
+  "ih4": "Treat for airway, vision, ulceration, deforming lip, nose, ear, heart failure; propranolol 1 mg/kg/day week 1, 2 week 2, then 3 mg/kg/day with feeds about 6 months (cleared 60% against 4%), outpatient except airway, very young, PHACE; hypoglycaemia (stop if not feeding), bradycardia, bronchospasm; timolol 0.5% for small; steroids second line; laser for ulceration and telangiectasia; surgery for residue",
+  "ih5": "Airway haemangioma: admit stridor with segmental lesion for laryngoscopy; critical airway small uncuffed tube, avoid tracheostomy; propranolol replaced surgery; failures focal one-sided injected, lasered or excised",
+  "cm1": "Capillary malformation (port-wine stain) flat at birth, darkens and thickens with cobblestones; V1 or eyelid needs brain MRI and eye exam for Sturge-Weber (GNAQ, leptomeningeal angiomatosis, seizures, glaucoma); serial pulsed-dye laser, no cure",
+  "vm1": "Venous malformation soft bluish compressible swelling with dependency or Valsalva, phleboliths, painful thrombosis, high D-dimer and low fibrinogen (localised intravascular coagulation, check clotting before surgery); TEK; sclerotherapy (tetradecyl, bleomycin; avoid systemic tetracyclines under 12), Nd:YAG, excision, compression, sirolimus; never involutes",
+  "lm1": "Lymphatic malformation three-quarters head and neck, PIK3CA; up to 60% antenatal; macrocystic 2 cm or more vs microcystic; staging 1 to 5; unilocular posterior macrocysts may resolve; bilateral suprahyoid microcystic macroglossia, bleeding, airway; sclerotherapy for macrocysts, surgery with nerve mapping, stage bilateral; sirolimus partial response 82% at 6 months, alpelisib",
+  "av1": "AVM high-flow nidus, warm, pulsatile, thrill, bruit; quiescent in childhood, expands at puberty, pregnancy, trauma; Schobinger quiescence, expansion, destruction, decompensation; angiography early venous filling; superselective embolisation then excision within days; never ligate feeders proximally (collaterals, blocks embolisation); recurrence common; arteriovenous fistula single connection",
+  "bl1": "Carotid blowout about 3 to 4% of treated cancers (radionecrosis, wound breakdown, recurrence, over 70 Gy, re-irradiation); untreated often fatal; deconstruction preferred (external branches freely, internal needs passed occlusion test); covered stents need dual antiplatelets",
+  "tl1": "Pitfalls: needling a pulsatile bifurcation mass; operating on a functioning paraganglioma without alpha blockade; resecting both carotid body tumours at once; calling a venous malformation a haemangioma"
+ },
+ "cases": [
+  {
+   "id": "vn1",
+   "title": "The lump that moves sideways",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 42-year-old woman has a painless 3 cm lump at the anterior border of the right sternomastoid at the level of the hyoid, slowly growing for years. It moves from side to side but not up and down and has a faint bruit.",
+   "steps": [
+    {
+     "info": "A similar patient is shown.",
+     "img": {
+      "k": "fig:d77-6",
+      "mod": "Clinical photo",
+      "cap": "Carotid body tumour: clinical swelling, MRI, CT angiography showing splaying of the carotids (lyre sign) with tumour blush, the specimen, and histology showing zellballen.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 77.6"
+     },
+     "q": "What is likely, and what must not be done?",
+     "o": [
+      "Carotid body tumour; never needle or biopsy it",
+      "Branchial cyst; aspirate",
+      "Reactive node; FNA",
+      "Carotid body tumour; core biopsy",
+      "Thyroid nodule"
+     ],
+     "a": 0,
+     "ex": "A carotid body tumour is a painless, slowly enlarging mass at the carotid bifurcation, at the anterior border of the sternomastoid at hyoid level; it grows about 1 mm a year (median doubling about 4 to 7 years). It moves from side to side but not vertically (Fontaine's sign), may transmit or have its own pulsation and a bruit that disappears with carotid compression, and may bulge into the oropharynx. Cranial nerve palsies are uncommon before surgery; pain or rapid growth suggests malignancy. FNA is avoided and open or core biopsy condemned: they bleed, rarely diagnose, and imaging is characteristic.",
+     "no": [
+      null,
+      "Fontaine sign and bruit at the bifurcation suggest carotid body tumour.",
+      "Needling a pulsatile bifurcation mass is a pitfall.",
+      "Biopsy bleeds and rarely diagnoses.",
+      "It does not move with swallowing."
+     ],
+     "f": [
+      "cb1",
+      "cb2",
+      "tl1",
+      "sm1"
+     ],
+     "sec": "Carotid body tumour"
+    },
+    {
+     "info": "CT of a similar tumour is shown.",
+     "img": {
+      "k": "dk167_2",
+      "mod": "CT",
+      "cap": "Axial contrast CT in another patient: an avidly enhancing carotid space paraganglioma.",
+      "src": "Imaging library"
+     },
+     "q": "How is it confirmed?",
+     "o": [
+      "CT or MRI: splayed carotids",
+      "Ultrasound-guided FNA",
+      "Ultrasound-guided aspiration of the mass",
+      "Thyroid isotope scan",
+      "Excision biopsy of the lump"
+     ],
+     "a": 0,
+     "ex": "Contrast CT or MRI: an intensely enhancing mass splaying the internal and external carotids apart; MRI salt-and-pepper (haemorrhage the salt, flow voids the pepper; flow voids above 2 cm); angiography the lyre sign; CT angiography the lightbulb sign (enhancing almost as densely as the artery, unlike a schwannoma). Ga-68 DOTATATE PET (94% to 100%) or F-DOPA PET looks for multiple tumours and metastases. Carotid body tumours splay the carotids; vagal paragangliomas push them anteromedially without splaying; schwannomas push them anteriorly without flow voids; prestyloid pleomorphic adenomas push them posteriorly.",
+     "no": [
+      null,
+      "Never needle it.",
+      "Never needle it.",
+      "It does not move with swallowing; not thyroid.",
+      "Never biopsy."
+     ],
+     "f": [
+      "cb2",
+      "dd1"
+     ],
+     "sec": "Carotid body tumour"
+    },
+    {
+     "q": "What two tests does every patient need before treatment?",
+     "o": [
+      "Metanephrines and germline SDH testing",
+      "Calcitonin and CEA",
+      "Only imaging",
+      "Thyroglobulin",
+      "Genetics only if there is a family history"
+     ],
+     "a": 0,
+     "ex": "Every patient is screened with plasma free or 24-hour urinary fractionated metanephrines (with 3-methoxytyramine), both to find a functioning tumour (1% to 3%) and a phaeochromocytoma before anaesthesia; head and neck tumours make noradrenaline and often dopamine, not adrenaline, so excess adrenaline points to the adrenal; a secreting tumour needs alpha- then beta-blockade and is never biopsied. Germline genetic testing is offered to everyone: up to 40% are hereditary and about 12% of apparently sporadic tumours carry a germline mutation; SDHD (paternal transmission, multiple tumours) is the commonest familial cause; SDHB has the highest metastatic risk.",
+     "no": [
+      null,
+      "Medullary thyroid markers.",
+      "Biochemistry and genetics for all.",
+      "Not relevant.",
+      "About 12% of sporadic cases carry a germline mutation."
+     ],
+     "f": [
+      "pg5",
+      "pg3"
+     ],
+     "sec": "Paragangliomas"
+    }
+   ],
+   "take": "A painless bifurcation mass that moves sideways but not up and down is a carotid body tumour, so never needle it. Imaging confirms it, and every patient needs metanephrines and germline genetic testing."
+  },
+  {
+   "id": "vn2",
+   "title": "To operate or not",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "The 42-year-old's tumour is 3 cm, non-secreting, growing on serial MRI, adherent to and partly surrounding the carotids; she is fit and her nerves work.",
+   "steps": [
+    {
+     "q": "What is its Shamblin group, and what is advised?",
+     "o": [
+      "Shamblin II; surgery in a fit young patient",
+      "Shamblin I; observe",
+      "Shamblin III; carotid ligation",
+      "Radiotherapy first in the young",
+      "Surgery is never indicated"
+     ],
+     "a": 0,
+     "ex": "Shamblin I: small, easily separated; II: adherent to or partly surrounding the vessels (subadventitial dissection; more nerve injury); III: encasing the carotids (may need resection and grafting; highest stroke and nerve risk). Surgery is the only cure, preferred for young fit patients and growing, secreting or symptomatic tumours (under about 5 cm); early excision avoids Shamblin III disease. Small (2 to 3 cm) silent non-secreting tumours may be watched (MRI at 6 months, then every one to two years); older or frail patients observed; radiotherapy halts growth in about 90% of unresectable tumours or unfit patients but is avoided in the young. The median doubling time is about 7 years and many do not grow, yet about a third of observed patients develop a new deficit.",
+     "no": [
+      null,
+      "It partly surrounds the vessels: group II.",
+      "It does not encase the carotids.",
+      "Avoided in the young (atheroma, second cancer).",
+      "Surgery is the only cure."
+     ],
+     "f": [
+      "cb3",
+      "cb1"
+     ],
+     "sec": "Carotid body tumour"
+    },
+    {
+     "q": "What are the key technical points and risks?",
+     "o": [
+      "Periadventitial plane; bifurcation last; nerve risk ~20%",
+      "Routine shunt",
+      "Ligate the internal carotid if injured",
+      "Start at the bifurcation",
+      "No vascular surgeon needed"
+     ],
+     "a": 0,
+     "ex": "Transcervical approach with level II to III dissection; control of common, internal and external carotids; identify vagus, hypoglossal, superior laryngeal and sympathetic chain; dissect in the periadventitial white line from below upwards under magnification; the external carotid may be ligated; leave the bifurcation until last; repair the internal carotid by suture, patch or vein graft; do not shunt routinely. In 1,181 cases the internal carotid was injured in about a quarter: repair 3% neurological complications, reconstruction 10%, ligation 66% with 46% mortality; modern stroke 2% or fewer. Nerve injury about a fifth to a quarter (vagus 11%, hypoglossal 10%, superior laryngeal 5%), rising about 1.5 times per cm nearer the skull base; recurrence about 3%. Embolisation is selective, for large Shamblin II and III tumours, 24 to 48 hours before (no clear benefit in a 261-patient comparison; stroke risk).",
+     "no": [
+      null,
+      "6% neurological complications and 2% mortality.",
+      "Ligation: 66% neuro, 46% mortality.",
+      "Leave it, the likeliest tear, until last.",
+      "Have one available."
+     ],
+     "f": [
+      "cb4",
+      "cb5",
+      "pg6"
+     ],
+     "sec": "Carotid body tumour"
+    }
+   ],
+   "take": "A fit patient with a Shamblin II carotid body tumour is best served by surgery. Dissect in the periadventitial plane, leave the bifurcation until last, and never ligate the internal carotid."
+  },
+  {
+   "id": "vn3",
+   "title": "Two tumours and a family",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 30-year-old man has bilateral carotid body tumours; his father had 'neck tumours' too. He has paroxysmal headaches and sweating.",
+   "steps": [
+    {
+     "q": "What is the likely genetics, and what must precede surgery?",
+     "o": [
+      "SDHD; metanephrines first",
+      "Sporadic; operate now",
+      "VHL; no screening",
+      "SDHB; never operate",
+      "RET; calcitonin"
+     ],
+     "a": 0,
+     "ex": "SDHD (PGL1) is the commonest familial cause, passing through the father, with penetrance about 86% by 50 and often multiple tumours; hereditary tumours appear younger, are multiple and bilateral (about a third) and come with phaeochromocytomas. Multiple tumours: about 10% sporadic, 30% to 50% familial; bilateral carotid tumours the commonest combination. Headaches, palpitations, flushing, sweating and paroxysmal hypertension suggest secretion or a phaeochromocytoma: measure metanephrines; a secreting tumour needs alpha- then beta-blockade before surgery. Carriers are screened yearly from age 10 with periodic imaging, lifelong.",
+     "no": [
+      null,
+      "Bilateral, young, paternal history: SDHD.",
+      "SDH genes are typical; screen catecholamines.",
+      "SDHB carries metastatic risk but surgery is possible.",
+      "RET causes mainly phaeochromocytoma and medullary cancer."
+     ],
+     "f": [
+      "pg3",
+      "pg5"
+     ],
+     "sec": "Paragangliomas"
+    },
+    {
+     "q": "How are bilateral tumours managed, and what is feared after removing both?",
+     "o": [
+      "Stage them; keep one vagus; baroreflex failure",
+      "Remove both at one sitting",
+      "Embolise both and resect both in 48 hours",
+      "Radiotherapy to both in a 30-year-old",
+      "Bilateral vagal sacrifice is acceptable"
+     ],
+     "a": 0,
+     "ex": "Keep at least one vagus and its laryngeal branches: stage the operations, usually removing the smaller tumour first (sparing nerves on the easier side), some removing the larger first and watching the smaller. If one vagus is already paralysed, operate on the working side only for proven growth, or irradiate. Resecting both at one sitting is a pitfall. Baroreflex failure after bilateral carotid sinus denervation: labile blood pressure and persistent tachycardia from 24 to 72 hours, treated with nitroprusside or labetalol then clonidine. First bite syndrome follows loss of sympathetic supply to the parotid.",
+     "no": [
+      null,
+      "A pitfall: risks bilateral nerve palsy and baroreflex failure.",
+      "Resecting both at one sitting risks bilateral nerve palsy and baroreflex failure.",
+      "Avoided in the young.",
+      "Keep at least one vagus."
+     ],
+     "f": [
+      "cb6",
+      "tl1"
+     ],
+     "sec": "Carotid body tumour"
+    },
+    {
+     "q": "His metanephrines are raised. What must happen before surgery?",
+     "o": [
+      "Alpha-blockade first, then beta-blockade",
+      "Beta-blockade first",
+      "Proceed without preparation",
+      "Biopsy to confirm secretion",
+      "Embolise and operate the same day without drugs"
+     ],
+     "a": 0,
+     "ex": "A secreting tumour needs alpha- then beta-blockade before surgery and should never be biopsied. Operating on a functioning paraganglioma or an undiagnosed phaeochromocytoma without alpha-blockade is a pitfall.",
+     "no": [
+      null,
+      "Unopposed alpha stimulation risks crisis; alpha first.",
+      "Operating on a secreting tumour without blockade is a pitfall.",
+      "Never biopsy a secreting tumour.",
+      "Blockade comes first."
+     ],
+     "f": [
+      "pg5",
+      "tl1"
+     ],
+     "sec": "Paragangliomas"
+    }
+   ],
+   "take": "Young, bilateral, paternally inherited paragangliomas suggest SDHD. Screen for catecholamines first, stage the operations, and keep at least one vagus."
+  },
+  {
+   "id": "vn4",
+   "title": "High in the parapharyngeal space",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 50-year-old woman has a mass behind the angle of the mandible pushing the left tonsil medially; her left vocal fold is paralysed. MRI shows flow voids; both carotids are pushed anteromedially without splaying, and the jugular vein is separated from the carotid.",
+   "steps": [
+    {
+     "info": "The course of the vagus in the neck is shown.",
+     "img": {
+      "k": "d157_50",
+      "mod": "Diagram",
+      "cap": "The vagus nerve in the neck: superior and inferior (nodose) ganglia and branches.",
+      "src": "Anatomy atlas"
+     },
+     "q": "What is it, and what does surgery cost?",
+     "o": [
+      "Vagal paraganglioma; usually the vagus",
+      "Carotid body tumour",
+      "Vagal schwannoma",
+      "Pleomorphic adenoma",
+      "Vagal paraganglioma; nerve always saved"
+     ],
+     "a": 0,
+     "ex": "Vagal paraganglioma usually arises from the nodose ganglion high in the parapharyngeal space, displaces both carotids anteromedially without splaying them, separates the jugular vein from the carotid, and may reach the jugular foramen. About a third already have vagal weakness; malignancy is commoner than with carotid tumours (roughly 10%). Surgery almost always sacrifices the vagus, so small tumours with normal nerve function are observed or irradiated; surgery for growing tumours (over 20% volume a year) or those that have already paralysed the nerve; rehabilitate the larynx. Superior (jugular) ganglion tumours may be dumbbell-shaped through the jugular foramen, needing a combined transmastoid and transcervical approach.",
+     "no": [
+      null,
+      "Carotids are not splayed.",
+      "Flow voids suggest paraganglioma.",
+      "Prestyloid tumours push the carotid posteriorly.",
+      "Surgery almost always sacrifices the vagus."
+     ],
+     "f": [
+      "vp1",
+      "dd1",
+      "pg4"
+     ],
+     "sec": "Vagal paraganglioma"
+    },
+    {
+     "q": "Her vocal fold is already paralysed and the tumour has grown 25% in volume in a year. What is advised?",
+     "o": [
+      "Excision via the neck",
+      "Observation regardless",
+      "Transoral excision",
+      "Needle biopsy first",
+      "Bilateral neck dissection"
+     ],
+     "a": 0,
+     "ex": "Surgery is kept for growing tumours (over 20% in volume a year) and those that have already paralysed the vagus; nodose ganglion tumours come out through the neck, and the larynx is rehabilitated afterwards. Small tumours with normal nerve function are observed or irradiated.",
+     "no": [
+      null,
+      "Growth with an already paralysed nerve favours surgery.",
+      "Nodose ganglion tumours come out through the neck.",
+      "Never needle a paraganglioma.",
+      "Not indicated."
+     ],
+     "f": [
+      "vp1"
+     ],
+     "sec": "Vagal paraganglioma"
+    }
+   ],
+   "take": "A parapharyngeal mass with flow voids that pushes the carotids forward without splaying them is a vagal paraganglioma. Surgery almost always costs the vagus, so operate when the nerve is already paralysed or the tumour grows."
+  },
+  {
+   "id": "vn5",
+   "title": "No flow voids",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 35-year-old man with no features of NF1 has a solitary 4 cm painless lateral neck mass that moves sideways; MRI shows a T2-bright mass with a target sign, no flow voids, pushing both carotids forward without separating the jugular vein. Nerves work normally.",
+   "steps": [
+    {
+     "q": "What is it, and from which nerve?",
+     "o": [
+      "Sympathetic chain schwannoma",
+      "Vagal paraganglioma",
+      "Vagal schwannoma",
+      "Neurofibroma",
+      "Carotid body tumour"
+     ],
+     "a": 0,
+     "ex": "Schwannomas are benign encapsulated Schwann cell tumours growing eccentrically on their nerve, so fascicles can often be separated; Antoni A areas with Verocay bodies and Antoni B areas. Most head and neck schwannomas are parapharyngeal, the second commonest tumour there after salivary tumours; usually vagus or sympathetic chain. A slow painless mass moving sideways; the nerve usually still works. Imaging: less enhancement than a paraganglioma, no flow voids, a target sign on T2; a vagal schwannoma pushes the carotids forward and separates carotid from jugular; a sympathetic schwannoma pushes both forward without separating them. Neurofibromas are unencapsulated and intertwined (nerve sacrificed); plexiform ones mark NF1; rapid growth or pain suggests MPNST.",
+     "no": [
+      null,
+      "No flow voids.",
+      "A vagal schwannoma separates carotid from jugular.",
+      "A solitary displacing mass without NF1 features is far likelier a schwannoma; and this names no nerve.",
+      "Carotids are not splayed; no flow voids."
+     ],
+     "f": [
+      "sc1",
+      "nf1",
+      "dd1"
+     ],
+     "sec": "Schwannoma"
+    },
+    {
+     "q": "He wants it removed. What must he be warned of?",
+     "o": [
+      "Horner and first bite syndrome",
+      "No deficits ever occur",
+      "Vagal sacrifice is planned",
+      "Needle biopsy first",
+      "Permanent hoarseness from vagal palsy"
+     ],
+     "a": 0,
+     "ex": "Most authors avoid needle and open biopsy. Silent tumours without deficit, and small tumours in older patients, can be observed; operate for symptoms, growth or cosmesis after speech and swallowing assessment. Surgery is intracapsular enucleation preserving fascicles, but deficits remain common: hoarseness after vagal tumours; Horner syndrome and first bite syndrome after sympathetic tumours.",
+     "no": [
+      null,
+      "Deficits remain common.",
+      "Intracapsular enucleation preserves fascicles.",
+      "Most avoid biopsy.",
+      "That follows vagal tumours; this one is sympathetic."
+     ],
+     "f": [
+      "sc2"
+     ],
+     "sec": "Schwannoma"
+    }
+   ],
+   "take": "A parapharyngeal mass without flow voids that pushes the carotids forward without separating the jugular vein is a sympathetic schwannoma. Even careful enucleation often leaves Horner syndrome or first bite syndrome."
+  },
+  {
+   "id": "vn6",
+   "title": "The strawberry on the lip",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 6-week-old girl born at 33 weeks has a rapidly growing bright red raised lesion on the upper lip that was only a faint mark at birth.",
+   "steps": [
+    {
+     "q": "What is it, and how does it behave?",
+     "o": [
+      "Infantile haemangioma; grows then involutes",
+      "Vascular malformation; grows with the child",
+      "Port-wine stain",
+      "Congenital haemangioma",
+      "Pyogenic granuloma"
+     ],
+     "a": 0,
+     "ex": "Infantile haemangioma is the commonest tumour of infancy (about 4 to 5%), more in girls and premature or low-birth-weight babies; absent or a faint mark at birth, appears in the first weeks, proliferates mostly in the first 3 to 5 months, involutes slowly, mostly by about 4 years, leaving fibrofatty tissue and telangiectasia. GLUT1-positive, unlike every other vascular tumour. Superficial strawberry, deep bluish or mixed; focal or segmental (worse). Vascular malformations are present at birth, grow with the child and never involute. Congenital haemangiomas are fully grown at birth (RICH, PICH, NICH) and do not respond to drugs.",
+     "no": [
+      null,
+      "Absent at birth, rapid growth: a haemangioma.",
+      "Flat and present at birth.",
+      "Fully grown at birth.",
+      "A small friable bleeding papule, rare before 6 months, not a mark at birth."
+     ],
+     "f": [
+      "ih1",
+      "dd2",
+      "ih2"
+     ],
+     "sec": "Infantile haemangioma"
+    },
+    {
+     "q": "Should it be treated, and how?",
+     "o": [
+      "Yes; propranolol",
+      "Never treat; wait",
+      "Yes; interferon",
+      "Laser debulking now",
+      "Yes; excise it now"
+     ],
+     "a": 0,
+     "ex": "Most are left to involute. Treat when the airway is threatened, vision is at risk (amblyopia), there is ulceration or bleeding, lip, nose or ear lesions will deform, or there is heart failure. Propranolol is first line: 1 mg/kg/day in week 1, 2 mg/kg/day in week 2, then 3 mg/kg/day in two doses with feeds for about 6 months (cleared 60% against 4% with placebo); outpatient with education except airway lesions, infants under 8 weeks corrected age (as with this preterm baby: start with inpatient monitoring), poor feeding and PHACE with abnormal vessels; watch for hypoglycaemia (stop if not feeding), bradycardia and bronchospasm. Topical timolol 0.5% for small superficial lesions; steroids second line; pulsed dye laser for ulceration and telangiectasia; surgery for residue.",
+     "no": [
+      null,
+      "Lip lesions that will deform are treated.",
+      "Causes spastic diplegia; abandoned.",
+      "Laser clears redness, not bulk; cautious before 6 months.",
+      "Propranolol first."
+     ],
+     "f": [
+      "ih4"
+     ],
+     "sec": "Infantile haemangioma"
+    }
+   ],
+   "take": "A red lesion that appears after birth and grows fast is an infantile haemangioma. Treat a deforming lip lesion with propranolol."
+  },
+  {
+   "id": "vn7",
+   "title": "The segmental face",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 2-month-old has a large segmental haemangioma over the left forehead, eyelid and beard area, with new biphasic stridor.",
+   "steps": [
+    {
+     "q": "What must be investigated?",
+     "o": [
+      "PHACE work-up and airway endoscopy",
+      "Nothing; propranolol at home",
+      "Skin biopsy",
+      "CT of the face",
+      "Platelet count for Kasabach-Merritt"
+     ],
+     "a": 0,
+     "ex": "A segmental or facial haemangioma over 5 cm suggests PHACE(S): posterior fossa malformations, haemangioma, arterial anomalies, cardiac defects and coarctation, eye anomalies, sternal clefts; work-up with brain and neck vessel imaging (MRI and MRA), eye examination and echocardiography; abnormal cerebral vessels mean propranolol is started in hospital. A beard distribution means a subglottic haemangioma in about two-thirds, with biphasic stridor at about two to three months; airway haemangiomas occur in at least half with PHACE or lower-face segmental lesions. Admit for flexible laryngoscopy and operative endoscopy; a critical airway is intubated with a small uncuffed tube, avoiding tracheostomy; propranolol has replaced most surgery. A lid lesion can cause amblyopia. Kasabach-Merritt belongs to kaposiform haemangioendothelioma and tufted angioma.",
+     "no": [
+      null,
+      "PHACE and airway lesions need assessment and inpatient start.",
+      "Not needed.",
+      "Avoid CT.",
+      "That belongs to kaposiform tumours."
+     ],
+     "f": [
+      "ih3",
+      "ih5",
+      "ih2"
+     ],
+     "sec": "Infantile haemangioma"
+    }
+   ],
+   "take": "A large segmental facial haemangioma with stridor needs a PHACE work-up and airway endoscopy. Start propranolol in hospital."
+  },
+  {
+   "id": "vn8",
+   "title": "A blue lump that swells",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 14-year-old has a soft, bluish, compressible cheek mass, present since birth, that swells when he bends forward and has become painful since puberty. X-ray shows small round calcifications.",
+   "steps": [
+    {
+     "q": "What is it, and why must it not be called a haemangioma?",
+     "o": [
+      "Venous malformation; never involutes",
+      "Infantile haemangioma; wait",
+      "Arteriovenous malformation",
+      "Lymphatic malformation",
+      "Capillary port-wine stain"
+     ],
+     "a": 0,
+     "ex": "A venous malformation is a soft, bluish, compressible mass that swells when dependent or with Valsalva; phleboliths on imaging; thrombosis makes it painful; it enlarges at puberty or after trauma; TEK defects; present at birth and never involutes. Calling a venous malformation a haemangioma and waiting for involution is a pitfall. Large lesions cause localised intravascular coagulation (high D-dimer, low fibrinogen): check clotting before surgery. Treatment: sclerotherapy (sodium tetradecyl sulphate, bleomycin; avoid systemic tetracyclines under 12), Nd:YAG laser for mucosa, excision after sclerosis, compression, sirolimus for painful lesions.",
+     "no": [
+      null,
+      "Calling it a haemangioma and waiting is a pitfall.",
+      "AVM is warm, pulsatile, with a thrill.",
+      "Phleboliths and dependent swelling suggest venous.",
+      "Flat skin patch."
+     ],
+     "f": [
+      "vm1",
+      "tl1",
+      "dd2"
+     ],
+     "sec": "Venous and lymphatic malformations"
+    },
+    {
+     "q": "A different child has a port-wine stain over the forehead and eyelid. What must be checked?",
+     "o": [
+      "Brain MRI and eye exam",
+      "Nothing; it fades with age",
+      "Oral propranolol",
+      "Surgical excision",
+      "Platelet count and film"
+     ],
+     "a": 0,
+     "ex": "A capillary malformation (port-wine stain) is a flat pink to purple patch present at birth, often in a trigeminal distribution, darkening and thickening into cobblestones with overgrowth. Upper face, eyelid or V1 involvement needs brain MRI and an eye examination for Sturge-Weber syndrome (GNAQ): leptomeningeal angiomatosis, seizures and glaucoma. Serial pulsed-dye laser treats the surface, but nothing cures it.",
+     "no": [
+      null,
+      "It darkens and thickens.",
+      "For haemangiomas.",
+      "Laser treats the surface; nothing cures it.",
+      "Not relevant."
+     ],
+     "f": [
+      "cm1"
+     ],
+     "sec": "Capillary malformation"
+    },
+    {
+     "q": "Before excising a large venous malformation with many phleboliths, which blood tests matter?",
+     "o": [
+      "D-dimer and fibrinogen (localised coagulopathy)",
+      "Platelet count only, for Kasabach-Merritt",
+      "No blood tests are needed",
+      "Thyroid function tests",
+      "Serum GLUT-1 level"
+     ],
+     "a": 0,
+     "ex": "Large venous malformations with phleboliths cause localised intravascular coagulation (high D-dimer, low fibrinogen): check clotting before surgery; aspirin, anti-inflammatories and in severe cases low-dose heparin with a haematologist.",
+     "no": [
+      null,
+      "That belongs to kaposiform tumours.",
+      "Large lesions cause localised intravascular coagulation.",
+      "Not relevant.",
+      "A tissue marker, not a blood test."
+     ],
+     "f": [
+      "vm1"
+     ],
+     "sec": "Venous and lymphatic malformations"
+    }
+   ],
+   "take": "A compressible blue mass with phleboliths, present since birth, is a venous malformation, which never involutes. A V1 port-wine stain needs screening for Sturge-Weber syndrome."
+  },
+  {
+   "id": "vn9",
+   "title": "The warm pulsating cheek",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 16-year-old has a warm, pulsatile cheek swelling with a thrill and bruit that has enlarged rapidly since puberty and now bleeds.",
+   "steps": [
+    {
+     "q": "What is it, and what is the cardinal rule of treatment?",
+     "o": [
+      "AVM; never ligate feeders proximally",
+      "Venous malformation; sclerotherapy",
+      "AVM; ligate the external carotid",
+      "Haemangioma; propranolol",
+      "AVM; observe"
+     ],
+     "a": 0,
+     "ex": "An arteriovenous malformation is a high-flow lesion with a nidus: warm, pulsatile, with thrill and bruit; quiescent in childhood, expanding at puberty, pregnancy or trauma, causing ulceration, bleeding, bone destruction and heart failure; Schobinger stages quiescence, expansion, destruction and decompensation. Arteriography shows early venous filling; diagnose with MR or CT angiography. Treatment: superselective embolisation followed within days by complete excision of the nidus with reconstruction; feeders must never be ligated proximally (no cure, recruits collaterals, blocks future embolisation); recurrence common. An arteriovenous fistula is a single, usually traumatic connection.",
+     "no": [
+      null,
+      "Warm, pulsatile with thrill: high-flow AVM.",
+      "Ligation recruits collaterals and blocks embolisation.",
+      "Not a haemangioma.",
+      "Expanding bleeding lesion needs treatment."
+     ],
+     "f": [
+      "av1",
+      "tl1"
+     ],
+     "sec": "Arteriovenous malformation"
+    }
+   ],
+   "take": "A warm, pulsatile mass with a thrill that grows at puberty is an AVM. Embolise and then excise the nidus, and never ligate the feeding vessels proximally."
+  },
+  {
+   "id": "vn10",
+   "title": "Bleeding after radiotherapy",
+   "kind": "On call",
+   "level": "Hard",
+   "stem": "A 62-year-old man treated with 70 Gy chemoradiotherapy for oropharyngeal cancer, now with a breaking-down neck wound, has a sentinel bleed from the neck.",
+   "steps": [
+    {
+     "q": "What is feared, and how is it managed?",
+     "o": [
+      "Carotid blowout; endovascular deconstruction",
+      "Minor wound bleed; dressing",
+      "Stent without antiplatelets",
+      "Ligate the internal carotid at the bedside",
+      "Observe"
+     ],
+     "a": 0,
+     "ex": "Carotid blowout occurs in about 3 to 4% of treated head and neck cancer patients, more after re-irradiation: risks radionecrosis, wound breakdown, recurrence and doses over 70 Gy. Untreated it is often fatal (traditionally about 40% mortality and 60% major neurological morbidity). Deconstruction (sacrificing the vessel) is preferred: external carotid branches freely; the internal carotid needs a passed occlusion test. Reconstruction with covered stents needs dual antiplatelets, risking re-bleeding.",
+     "no": [
+      null,
+      "Sentinel bleeding heralds blowout.",
+      "Covered stents need dual antiplatelets.",
+      "Needs a passed occlusion test where possible.",
+      "Untreated, it is often fatal."
+     ],
+     "f": [
+      "bl1"
+     ],
+     "sec": "Carotid blowout syndrome"
+    },
+    {
+     "q": "He passes a balloon test occlusion before internal carotid sacrifice. What is true?",
+     "o": [
+      "Tolerance; but about 12% still have deficits",
+      "A passed test guarantees safety",
+      "Stump pressure below 60% predicts tolerance",
+      "No heparin is used",
+      "It is done asleep without examination"
+     ],
+     "a": 0,
+     "ex": "Before sacrificing the internal carotid: full angiography (a posterior communicating artery of 1 mm or more protects the hemisphere), heparin, a balloon beyond the bifurcation, awake neurological examination with EEG and evoked potentials. A deficit means failure; stump pressure below 60% of systemic predicts intolerance; under anaesthesia a venous-phase delay under 3 seconds predicts tolerance. A passed test still leaves about 12% with deficits after permanent occlusion, reduced by volume expansion and staged mobilisation.",
+     "no": [
+      null,
+      "About 12% still have deficits.",
+      "It predicts intolerance.",
+      "Heparin is given.",
+      "Awake clinical testing is standard; asleep, a venous-phase delay criterion is used."
+     ],
+     "f": [
+      "cb7"
+     ],
+     "sec": "Carotid body tumour"
+    }
+   ],
+   "take": "A sentinel neck bleed after high-dose radiotherapy with wound breakdown heralds carotid blowout. Deconstruction is preferred, and even a passed occlusion test leaves some risk."
+  },
+  {
+   "id": "vn11",
+   "title": "The pulsatile ear",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 55-year-old woman has pulsatile tinnitus and a red mass behind the lower drum that blanches with pneumatic otoscopy.",
+   "steps": [
+    {
+     "info": "Imaging of a jugular tumour in another patient is shown.",
+     "img": {
+      "k": "dk919_1",
+      "mod": "MRI T1",
+      "cap": "Axial T1 MRI: a large jugular foramen mass with salt-and-pepper areas.",
+      "src": "Imaging library"
+     },
+     "q": "What is it?",
+     "o": [
+      "Tympanic or jugular paraganglioma",
+      "Attic cholesteatoma",
+      "High dehiscent jugular bulb",
+      "Aberrant internal carotid artery",
+      "Facial nerve schwannoma"
+     ],
+     "a": 0,
+     "ex": "Jugular and tympanic paragangliomas present with pulsatile tinnitus, conductive hearing loss and a red retrotympanic mass (the rising sun sign) that blanches on pneumatic pressure (Brown's sign); jugulare tumours may cause lower cranial nerve palsies (jugular foramen syndrome). Classified by Fisch or Glasscock-Jackson. Tympanic tumours are not embolised (small, close facial nerve supply); jugular tumours draw on the ascending pharyngeal and other branches. Preoperative embolisation within 48 hours shortens surgery and reduces blood loss without changing nerve palsy or stroke.",
+     "no": [
+      null,
+      "White, not red pulsatile.",
+      "Blue, not red, in the posteroinferior quadrant.",
+      "It does not blanch on pneumatic pressure; CT shows the vessel crossing the middle ear.",
+      "No pulsatile red mass."
+     ],
+     "f": [
+      "jt1",
+      "pg6"
+     ],
+     "sec": "Jugular and tympanic paragangliomas"
+    }
+   ],
+   "take": "Pulsatile tinnitus with a red retrotympanic mass that blanches is a tympanic or jugular paraganglioma."
+  },
+  {
+   "id": "vn12",
+   "title": "Paraganglioma biology",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A trainee revises paraganglioma pathology and behaviour.",
+   "steps": [
+    {
+     "q": "Which statement is correct?",
+     "o": [
+      "Malignancy is defined only by metastasis",
+      "Pleomorphism means malignancy",
+      "Most head and neck tumours secrete adrenaline",
+      "Carotid bodies are supplied by Hering's nerve from X",
+      "SDHD carries the highest metastatic risk"
+     ],
+     "a": 0,
+     "ex": "Paragangliomas arise from neural-crest paraganglia: chief cells (chromogranin, synaptophysin) in zellballen surrounded by S100 sustentacular cells; pleomorphism does not mean malignancy. WHO treats all as having metastatic potential; metastasis (proved by biopsy) defines malignancy, commoner with SDHB, SSTR2 and size over 5 cm: carotid roughly 6%, vagal 10%, jugulotympanic 5%, laryngeal and orbital 25%; 5-year survival 78% regional, 12% distant. The carotid body (3 to 5 mm at the posteromedial bifurcation, Mayer's ligament, Hering's nerve from IX) senses hypoxia, hypercapnia and acidosis; high-altitude hypoxia causes hyperplasia (tenfold risk). Head and neck tumours are 65% to 70% of paragangliomas but about 0.6% of head and neck tumours; women more. Metastatic disease: lutetium-177 DOTATATE for SSTR2-positive tumours.",
+     "no": [
+      null,
+      "Pleomorphism and hyperchromasia do not.",
+      "They make noradrenaline; 1% to 3% secrete.",
+      "From IX.",
+      "SDHB does."
+     ],
+     "f": [
+      "pg1",
+      "pg2",
+      "pg4",
+      "cb6"
+     ],
+     "sec": "Paragangliomas"
+    }
+   ],
+   "take": "Paraganglioma malignancy is defined only by metastasis, not by histology. SDHB carries the highest metastatic risk."
+  },
+  {
+   "id": "vn13",
+   "title": "Lymphatic malformation in depth",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 2-year-old has bilateral suprahyoid microcystic lymphatic malformation involving the tongue with macroglossia and bleeding vesicles.",
+   "steps": [
+    {
+     "q": "What is the outlook, and which treatment fits?",
+     "o": [
+      "Poor stage; sirolimus, staged surgery",
+      "It will resolve spontaneously",
+      "Sclerotherapy alone",
+      "Excise both sides at once",
+      "CT for planning"
+     ],
+     "a": 0,
+     "ex": "About three-quarters of lymphatic malformations are in the head and neck, often from PIK3CA mutations; up to 60% seen antenatally. Ultrasound or MRI (avoid CT) separates macrocystic (2 cm or more), microcystic and mixed. Staging from 1 (one side, below the hyoid) to 5 (both sides, above and below); higher stages do worse; unilocular posterior macrocysts may resolve. Bilateral suprahyoid mucosal microcystic lesions cause macroglossia, bleeding, speech and airway problems and mandibular overgrowth. Sclerotherapy suits macrocysts; surgery for microcystic disease with nerve mapping, staging bilateral excisions one side at a time as late as possible; sirolimus gave at least a partial response in 82% at 6 months; alpelisib shrank lesions in a small series.",
+     "no": [
+      null,
+      "Unilocular posterior macrocysts may; this will not.",
+      "Best for macrocysts.",
+      "Stage bilateral excisions.",
+      "Avoid CT; MRI."
+     ],
+     "f": [
+      "lm1"
+     ],
+     "sec": "Venous and lymphatic malformations"
+    }
+   ],
+   "take": "Bilateral suprahyoid microcystic lymphatic malformation has a poor outlook. It needs sirolimus and staged surgery, because sclerotherapy works mainly for macrocysts."
+  }
+ ]
+}
