@@ -1,0 +1,804 @@
+{
+ "topic": "voice",
+ "facts": {
+  "ho1": "Hoarseness is roughness from irregular period or intensity of successive waves; normal voice needs approximation, the right size, mass and stiffness and regular vibration; failed approximation (paralysis, fixation, mass, sulcus, bowing), altered mass, altered stiffness, irregular vibration; causes inflammatory, benign, neoplastic, traumatic, neurological, joint fixation, congenital, systemic and hormonal, functional, ageing",
+  "ho2": "Evaluation: history with red flags (pain, otalgia, dysphagia, stridor, haemoptysis, weight loss, neck mass); listening (breathy, rough, strained, weak, diplophonic, tremulous); laryngoscopy for hoarseness over four weeks (American) or three weeks in smokers (UK), at once with red flags, NICE suspected-cancer referral at 45 or over; no antibiotics, steroids or antireflux drugs before the larynx is seen; stroboscopy; neck and neurological examination; palpation for excess tension; singing voice reveals small lesions at soft high notes",
+  "st1": "Rigid endoscopes give brighter sharper images and the best stroboscopy but only sustained ee with tongue traction; flexible scopes allow connected speech and singing and show movement disorders, MTD, paresis and inducible obstruction; check structure, arytenoid movement, mucus, vessels (parallel to the edge; varices risk haemorrhage), edges and supraglottic activity; posterior laryngitis signs are poorly reproducible; rapid repetitions normally four to six a second",
+  "st2": "Stroboscopy: folds vibrate at 75 to 1000 cycles a second, the eye fuses images (Talbot's law), flashes slightly off the fundamental frequency build an apparent slow-motion cycle; irregular vibration cannot be tracked; changes the diagnosis in about 30 to 47%; best for stiffness, scar and small lesions",
+  "st3": "Stroboscopic parameters: regularity, closure (complete in men, small posterior gap normal in women, spindle gap for atrophy, scar, sulcus, paresis; hourglass for nodules), open phase about two-thirds, vertical level, amplitude about a third of width (reduced in stiff lesions, increased in paresis), mucosal wave about half the upper surface (absent in scar, sulcus, invasive cancer), symmetry",
+  "st4": "High-speed videoendoscopy (2000 to 20,000 frames a second) sees every cycle even with irregular vibration and separates adductor dystonia from MTD, mainly research; narrow-band imaging shows vessels under leukoplakia, longitudinal benign, perpendicular for papilloma, dysplasia or cancer (100% sensitivity, 95% specificity in one series)",
+  "me1": "Voice measures: Voice Handicap Index (30 items, 0 to 120; VHI-10 screening); GRBAS (grade, roughness, breathiness, asthenia, strain, 0 to 3) and CAPE-V; speaking frequency about 100 to 125 Hz in men, 190 to 225 Hz in women; jitter and shimmer unreliable in aperiodic voices, cepstral peak prominence works in running speech; phonation threshold pressure rises with dehydration; maximum phonation time range wide; no single measure describes a voice",
+  "mt1": "Muscle tension dysphonia: excessive laryngeal and neck tension, strained voice, fatigue, neck ache; primary or secondary compensating for a lesion, paresis or atrophy; sustained supraglottic squeeze (Koufman I posterior gap with raised larynx, II side-to-side squeeze to ventricular phonation, III front-to-back squeeze, IV sphincteric); tension on palpation in voice without tenderness at rest suggests compensation for a paresis; common in singers after a cold; voice therapy with manual laryngeal therapy",
+  "vd1": "Ventricular dysphonia: false folds phonate with a rough low voice; secondary to true fold paralysis, fixation, excision or tumour (hard to treat) or functional (often psychogenic, voice starts normally then roughens), treated with therapy and counselling",
+  "fa1": "Functional aphonia: sudden voice loss in stressed young women of fifteen to thirty, whispering; folds stay apart on phonation but close normally on coughing with a loud clear cough; reassure, restore voice through cough, humming and throat clearing, address stress",
+  "pb1": "Puberphonia: persistent high childhood voice in a physically normal adolescent boy; Gutzmann's test (pressing the thyroid prominence back and down) gives a low voice, which he learns to reproduce; good prognosis, type III thyroplasty last resort",
+  "ph1": "Phonasthenia: weakness of phonatory muscles after misuse or laryngitis; elliptical gap (thyroarytenoid), triangular posterior gap (interarytenoid), keyhole glottis (both); rest, hygiene, therapy",
+  "sd1": "Spasmodic dysphonia (laryngeal dystonia): focal dystonia from the basal ganglia, task-specific, normal for breathing, laughing, crying and whispering; adductor 80 to 90% (strained strangled breaks on vowel-initial words, worse counting 80 to 90), abductor about 10 to 20% (breathy breaks after voiceless consonants, worse counting 60 to 70); voice tremor often coexists; exclude Parkinson, essential tremor, MS, MND, tardive dyskinesia; variants singer's and adductor respiratory dystonia",
+  "sd2": "Botulinum toxin A is the treatment of choice: about 1 unit each side into the thyroarytenoid-lateral cricoarytenoid complex under EMG, speech about 90% of normal for three to four months, temporary breathiness (about 45%) and choking on fluids (about 22%); abductor injection into the PCA is harder and staged one side at a time; voice therapy helps with toxin but not alone; recurrent nerve section abandoned (only a third still improved at three years); selective adductor denervation-reinnervation, type II thyroplasty, myectomy",
+  "mo1": "Vocal tremor (often with essential tremor) is partly reduced by botulinum toxin to the thyroarytenoids or strap muscles; Parkinson's gives a quiet breathy monotonous voice, helped by intensive loudness therapy (Lee Silverman); inducible laryngeal obstruction is inappropriate inspiratory adduction triggered by exercise, irritants or cough, mistaken for asthma, seen only during symptoms or provocation, treated with breathing and laryngeal control techniques and biofeedback; chronic cough over eight weeks (5 to 10% of adults), refractory despite treating asthma, reflux and upper-airway causes, responds to therapy, low-dose gabapentin or pregabalin, or low-dose morphine",
+  "rs1": "Hyponasality (rhinolalia clausa): lack of nasal resonance on m, n, ng from blockage (cold, rhinitis, polyps, adenoids, nasopharyngeal mass, choanal atresia); hypernasality (rhinolalia aperta): too much nasal resonance with nasal escape from velopharyngeal insufficiency, cleft and submucous cleft, short palate, palatal paralysis, after adenoidectomy, oronasal fistula; assessed by rating, nasometry, nasendoscopy and videofluoroscopy, treated by therapy, palatal lift or surgery",
+  "rs2": "Stuttering: hesitations, repetitions, prolongations, blocks and mannerisms; normal dysfluency (whole words, no tension) at two to four years; stuttering is neurodevelopmental, not caused by parents; SLT referral if persisting over about six months or with part-word repetitions, blocks, tension or family history; Lidcombe in preschool; speech therapy and support; dysarthria is a motor speech disorder (flaccid, spastic, ataxic, hypokinetic, hyperkinetic), aphasia a language disorder, both neurological",
+  "vc1": "Vocal hygiene: hydrate, humidify, avoid smoking, excess alcohol and caffeine, treat reflux, avoid shouting, whispering when hoarse and throat clearing, rest after heavy use, warm up, amplify; voice therapy (indirect hygiene and direct production change, one to eight sessions, needs practice) is first-line for nodules, MTD and functional disorders: resonant voice and semi-occluded vocal tract (straw) exercises, manual circumlaryngeal therapy, vocal function exercises, breathing, posture, phonation resistance training in presbyphonia, loudness therapy in Parkinson's, gender-affirming therapy",
+  "pv1": "Professional voice users (singers, actors, teachers, call-centre staff) notice change early; team of laryngologist, therapist and singing teacher; stroboscopy at several pitches and loudness levels with a healthy baseline, rigid and flexible scopes; history of range affected, passaggio, warm-up, style, load, air travel, asthma, hormones, hypothyroidism, recent surgery, premenstrual loss of range in about 75%",
+  "pv2": "Professional voice care: hydrate (about 2 litres or more), modified voice use; classical singers use the singer's formant (about 2300 to 3200 Hz), commercial singers need amplification; maximise behaviour and medical treatment before surgery; laryngitis: fluids, humidity, minimal voice, never whisper; varix operated only for recurrent haemorrhage or enlargement; reflux PPI; beta-blockers only occasionally; cancel the performance for haemorrhage, enlarging varix, mucosal break, systemic illness or severe laryngitis",
+  "pv3": "Medicines: systemic steroids for oedema or laryngitis (within 24 hours of a show dexamethasone 4 mg with methylprednisolone 60 mg IM), never for the first time before a performance; avoid inhaled steroids, drying antihistamines, aspirin (haemorrhage) and anaesthetic or menthol sprays; standby antibiotics for touring; surgery only when performance fails despite therapy or for recurrent haemorrhage, recovery 3 to 9 months, smallest tube; tonsil, palate, adenoid and nasal surgery can change resonance",
+  "tl1": "Pitfalls: diagnosing functional aphonia without seeing the larynx; calling spasmodic dysphonia psychogenic; adenoidectomy in a child with a submucous cleft causing hypernasality; rating the mucosal wave when vibration is irregular"
+ },
+ "cases": [
+  {
+   "id": "vo1",
+   "title": "Hoarse for five weeks",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 56-year-old woman who smokes has had a rough voice for five weeks. Her GP is about to start a PPI and a course of antibiotics. She has no pain, dysphagia or neck lump.",
+   "steps": [
+    {
+     "q": "What should happen first?",
+     "o": [
+      "Laryngoscopy before any medicine",
+      "PPI and antibiotics, review in two months",
+      "Voice therapy without examination",
+      "CT neck",
+      "Reassure; hoarseness under three months is benign"
+     ],
+     "a": 0,
+     "ex": "Laryngoscopy is recommended for any hoarseness lasting more than four weeks in the American guideline, and at once with red flags (smoking, a neck mass, airway symptoms, recent neck or chest surgery); in UK practice three weeks in smokers, and NICE advises a suspected-cancer referral for persistent unexplained hoarseness at 45 or over. Do not give antibiotics, steroids or antireflux drugs before the larynx has been seen. The history covers onset, voice use, smoking, alcohol, reflux, inhalers, surgery and red flags (pain, otalgia, dysphagia, stridor, haemoptysis, weight loss, neck mass); then listen (breathy, rough, strained, weak, diplophonic, tremulous), scope, strobe, and examine the neck and neurology.",
+     "no": [
+      null,
+      "No antibiotics, steroids or antireflux drugs before the larynx is seen.",
+      "The larynx must be seen first.",
+      "Laryngoscopy comes first.",
+      "She smokes, is over 45 and has had it five weeks."
+     ],
+     "f": [
+      "ho2"
+     ],
+     "sec": "Hoarseness"
+    },
+    {
+     "q": "Which mechanism matches each sound: breathy, rough, strained?",
+     "o": [
+      "Incomplete closure; irregular vibration; hyperfunction",
+      "Irregular vibration; incomplete closure; paralysis",
+      "Hyperfunction; incomplete closure; irregular vibration",
+      "Incomplete closure; spasm; irregular vibration",
+      "Incomplete closure; hyperfunction; irregular vibration"
+     ],
+     "a": 0,
+     "ex": "Hoarseness is roughness from irregularity of the period or intensity of successive sound waves. Normal voice needs folds that approximate properly, have the right size, mass and stiffness, and vibrate regularly. Failed approximation (paralysis, fixation, a mass, sulcus, bowing), altered mass (oedema, nodules, polyps, tumours), altered stiffness (paralysis less, scar and spasm more) and irregular vibration (congestion, haemorrhage, edge lesions) each disturb it. Causes are inflammatory, benign, neoplastic, traumatic, neurological, joint fixation, congenital, systemic and hormonal (hypothyroidism, acromegaly, virilising hormones), functional and ageing (presbyphonia). Breathy means incomplete closure, rough irregular vibration, strained hyperfunction or spasm.",
+     "no": [
+      null,
+      "Breathy is incomplete closure, rough is irregular vibration.",
+      "Strained is hyperfunction or spasm.",
+      "Rough is irregular vibration; strained is hyperfunction or spasm.",
+      "Rough is irregular vibration, strained hyperfunction."
+     ],
+     "f": [
+      "ho1",
+      "ho2"
+     ],
+     "sec": "Hoarseness"
+    },
+    {
+     "info": "The closure patterns are shown.",
+     "img": {
+      "k": "fig:cu53-3",
+      "mod": "Diagram",
+      "cap": "Glottic closure patterns: complete closure, a posterior gap, an anterior gap, a spindle-shaped gap and an hourglass gap.",
+      "src": "Cummings Otolaryngology: Head and Neck Surgery, 8th ed. · figure 53.3"
+     },
+     "q": "Stroboscopy shows an hourglass gap. What does it suggest, and which closure is normal in women?",
+     "o": [
+      "Bilateral lesions such as nodules; small posterior gap",
+      "Paresis; a gap along the whole length",
+      "Sulcus; an anterior gap",
+      "Normal; hourglass is normal in women",
+      "Immobility; spindle gap"
+     ],
+     "a": 0,
+     "ex": "Stroboscopic parameters: regularity (a quivering image means paresis, cyst, cancer or dystonia and prevents rating the rest); glottic closure (complete commonest in men, a small posterior gap commonest in women; anterior or spindle gap with atrophy, scar, sulcus or paresis; hourglass with nodules or a lesion with a contralateral reaction; gap along the whole length with immobility or scar); open phase about two-thirds (short in hyperfunction); vertical level; amplitude about a third of width (reduced in stiff lesions, increased in paresis and atrophy); mucosal wave about half the upper surface (reduced in scar, sulcus, cyst, invasive cancer; increased in Reinke's oedema); symmetry.",
+     "no": [
+      null,
+      "Paresis gives a spindle gap; a full-length gap is immobility or scar, and women normally have a small posterior gap.",
+      "Sulcus gives a spindle gap.",
+      "A small posterior gap is normal in women.",
+      "Immobility gives a gap along the whole length."
+     ],
+     "f": [
+      "st3"
+     ],
+     "sec": "Hoarseness"
+    }
+   ],
+   "take": "Hoarseness lasting over 3 to 4 weeks, sooner in a smoker, means laryngoscopy before any antibiotics, steroids or PPI. Breathy means incomplete closure, rough means irregular vibration, strained means hyperfunction, and an hourglass gap suggests nodules."
+  },
+  {
+   "id": "vo2",
+   "title": "What the strobe can and cannot see",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A voice clinic sees several patients whose assessment depends on the imaging tools.",
+   "steps": [
+    {
+     "q": "Why does stroboscopy show vibration that continuous light cannot?",
+     "o": [
+      "Off-frequency flashes build apparent slow motion",
+      "It films at 20,000 frames a second",
+      "It magnifies the folds",
+      "It uses narrow-band light",
+      "It records sound"
+     ],
+     "a": 0,
+     "ex": "Continuous light shows structure and gross movement but not vibration, because the folds vibrate at 75 to 1000 cycles a second, and by Talbot's law the eye keeps each image for about 0.2 seconds and fuses images into motion. Videostroboscopy fires very brief xenon flashes, triggered by a microphone or electroglottograph, slightly off the fundamental frequency, so images from successive cycles build an apparent slow-motion cycle; in locked mode the folds appear still. If vibration is irregular the strobe cannot track it and the image blurs. It changes the diagnosis made on flexible endoscopy in about 30 to 47% of patients and best shows stiffness, scar and small lesions.",
+     "no": [
+      null,
+      "That is high-speed video.",
+      "Magnification does not show vibration.",
+      "That shows vessels.",
+      "Sound triggers it but does not show vibration."
+     ],
+     "f": [
+      "st2"
+     ],
+     "sec": "Hoarseness"
+    },
+    {
+     "q": "A man's voice is so rough that the strobe image blurs. What helps, and what must not be done?",
+     "o": [
+      "High-speed video; do not rate the mucosal wave",
+      "Rate the wave anyway; it is reliable",
+      "Narrow-band imaging alone",
+      "Stroboscopy at a faster flash rate",
+      "Jitter and shimmer only"
+     ],
+     "a": 0,
+     "ex": "High-speed videoendoscopy records 2000 to 20,000 frames a second, so every cycle is seen even when vibration is irregular or very short; in one study stroboscopy could not be rated in 63% of patients but high-speed video could in all, changing diagnosis or management in about 7%; it can also separate adductor dystonia from muscle tension dysphonia, but it remains mainly a research tool. Jitter and shimmer are unreliable in disordered, aperiodic voices; cepstral peak prominence works in running speech and tracks severity. Rating the mucosal wave when the strobe cannot track it is a named pitfall.",
+     "no": [
+      null,
+      "Rating the mucosal wave when vibration is irregular is a pitfall.",
+      "It shows vessels, not vibration.",
+      "The strobe cannot track irregular vibration.",
+      "They are unreliable in aperiodic voices."
+     ],
+     "f": [
+      "st4",
+      "me1",
+      "tl1"
+     ],
+     "sec": "Hoarseness"
+    },
+    {
+     "info": "NBI in another patient is shown.",
+     "img": {
+      "k": "fig:cu53-9",
+      "mod": "Endoscopy",
+      "cap": "Carcinoma in situ of a fold: a subtle irregularity under white light, and abnormal dark looped vessels under narrow-band imaging.",
+      "src": "Cummings Otolaryngology: Head and Neck Surgery, 8th ed. · figure 53.9"
+     },
+     "q": "A smoker has leukoplakia. Which narrow-band imaging pattern suggests dysplasia or cancer?",
+     "o": [
+      "Perpendicular looped vessels",
+      "Longitudinal vessels parallel to the edge",
+      "No vessels at all",
+      "Thickened but still longitudinal vessels",
+      "Dilated vessels parallel to the free edge"
+     ],
+     "a": 0,
+     "ex": "Narrow-band imaging filters light to blue and green wavelengths absorbed by haemoglobin, so vessels stand out: it shows the pattern under leukoplakia, directs biopsy to the most suspicious area and finds second primaries. In the European Laryngological Society classification longitudinal vessels are benign and perpendicular vessels mean papilloma, dysplasia or cancer; one series gave 100% sensitivity and 95% specificity. Under continuous light the examiner checks structure, arytenoid movement, mucus, vessels (normally parallel to the edge; varices risk haemorrhage), edges and supraglottic activity; posterior laryngitis signs are poorly reproducible; rapid repetitions are normally four to six a second.",
+     "no": [
+      null,
+      "That pattern is benign.",
+      "White light shows the plaque; NBI shows vessels.",
+      "Longitudinal changes, even when prominent, are benign in the ELS classification.",
+      "Parallel vessels are the normal pattern; varices risk haemorrhage, not cancer."
+     ],
+     "f": [
+      "st4",
+      "st1"
+     ],
+     "sec": "Hoarseness"
+    },
+    {
+     "q": "Which instrument suits a patient with suspected inducible laryngeal obstruction, and why?",
+     "o": [
+      "Flexible scope; natural speech and breathing",
+      "Rigid 70-degree scope with the tongue pulled",
+      "Stroboscopy only",
+      "CT of the larynx",
+      "Narrow-band imaging"
+     ],
+     "a": 0,
+     "ex": "Rigid endoscopes give brighter, sharper, better-magnified images and the best stroboscopy, but only sustained 'ee' with the neck extended and tongue pulled, which can exaggerate a gap and hide arytenoid movement. Flexible scopes allow natural speech, singing and swallowing, show arytenoid movement accurately and are best for movement disorders: dystonia, muscle tension dysphonia, paresis and inducible laryngeal obstruction.",
+     "no": [
+      null,
+      "Tongue traction alters laryngeal behaviour.",
+      "Movement disorders need the flexible scope.",
+      "It does not show dynamic closure.",
+      "Not for movement."
+     ],
+     "f": [
+      "st1"
+     ],
+     "sec": "Hoarseness"
+    }
+   ],
+   "take": "Stroboscopy builds an apparent slow-motion cycle, but it cannot track irregular vibration; use high-speed video for that. On NBI, perpendicular vessels suggest dysplasia. A flexible scope is best for movement disorders."
+  },
+  {
+   "id": "vo3",
+   "title": "The squeezing teacher",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 38-year-old teacher has a strained voice, fatigue by mid-week and neck ache, worse since a cold. On phonation the false folds squeeze together side to side. Palpation shows a tender, high-riding larynx with a narrowed thyrohyoid space.",
+   "steps": [
+    {
+     "info": "The side-to-side squeeze in another patient is shown.",
+     "img": {
+      "k": "fig:cu53-2",
+      "mod": "Endoscopy",
+      "cap": "Side-to-side (lateromedial) constriction during voice: the false folds close in over the true folds.",
+      "src": "Cummings Otolaryngology: Head and Neck Surgery, 8th ed. · figure 53.2"
+     },
+     "q": "What is it, and which Koufman type?",
+     "o": [
+      "Muscle tension dysphonia; type II",
+      "Spasmodic dysphonia; adductor",
+      "Muscle tension dysphonia; type III",
+      "Functional aphonia",
+      "Bilateral paresis"
+     ],
+     "a": 0,
+     "ex": "Muscle tension dysphonia is excessive tension of the laryngeal and neck muscles during phonation: a strained voice, fatigue and neck ache, with supraglottic squeezing, a posterior gap or anteroposterior compression; a brief squeeze at onset is normal, a sustained one is the sign. Koufman: type I a wide posterior gap with a raised larynx and neck tension; II side-to-side supraglottic squeeze, the false folds adducted (at worst phonating); III front-to-back squeeze hiding at least half the inlet; IV sphincteric closure. It is common in singers who push through swollen folds after a cold. Palpation shows tenderness, a narrowed thyrohyoid space, knots and a high-riding larynx, though agreement between examiners is poor.",
+     "no": [
+      null,
+      "No voice breaks or task-specificity are described; tenderness, fatigue and onset after a cold point to MTD.",
+      "Type III is a front-to-back squeeze.",
+      "She has a voice.",
+      "Tenderness and squeeze point to MTD."
+     ],
+     "f": [
+      "mt1",
+      "ho2"
+     ],
+     "sec": "Functional voice disorders"
+    },
+    {
+     "q": "Her brother has neck tension on palpation during voice but no tenderness at rest. What should be sought?",
+     "o": [
+      "A paresis or lesion he is compensating for",
+      "Nothing; it is primary MTD",
+      "Reassure; tension during voice is always primary MTD",
+      "Spasmodic dysphonia",
+      "Botulinum toxin to the strap muscles"
+     ],
+     "a": 0,
+     "ex": "Muscle tension dysphonia may be primary or secondary, compensating for a lesion, paresis or atrophy. Tension on palpation during voice without tenderness at rest suggests the patient is compensating for a paresis or a large lesion, so look for one; to see past the squeeze ask for 'oo', a slightly higher pitch or inspiratory phonation.",
+     "no": [
+      null,
+      "Tension without rest tenderness suggests compensation.",
+      "Tension without rest tenderness suggests compensation; look further.",
+      "Look for an underlying paresis or lesion first.",
+      "That is for vertical vocal tremor."
+     ],
+     "f": [
+      "mt1"
+     ],
+     "sec": "Functional voice disorders"
+    },
+    {
+     "info": "The manoeuvres are shown.",
+     "img": {
+      "k": "fig:cu54-4",
+      "mod": "Diagram",
+      "cap": "Manual laryngeal manoeuvres in muscle tension dysphonia: pushing the hyoid back, and drawing the thyroid cartilage down to lower a high-riding larynx.",
+      "src": "Cummings Otolaryngology: Head and Neck Surgery, 8th ed. · figure 54.4"
+     },
+     "q": "How is she treated?",
+     "o": [
+      "Voice therapy with manual laryngeal therapy",
+      "Botulinum toxin to the false folds",
+      "Microsurgery",
+      "Steroid inhaler",
+      "Recurrent nerve section"
+     ],
+     "a": 0,
+     "ex": "Voice therapy with laryngeal manual therapy: indirect hygiene and direct techniques such as resonant voice and semi-occluded vocal tract (straw) exercises, manual circumlaryngeal therapy (hyoid push-back, lowering the thyroid cartilage), vocal function exercises, breathing and posture work; courses are short (one to eight sessions) and work only with daily practice. Vocal hygiene: hydrate, humidify, avoid smoking and throat clearing, rest after heavy use, warm up and use amplification in classrooms.",
+     "no": [
+      null,
+      "That is not the treatment for MTD.",
+      "Nothing to remove.",
+      "That irritates and risks candida.",
+      "Abandoned even for dystonia."
+     ],
+     "f": [
+      "vc1",
+      "mt1"
+     ],
+     "sec": "Voice care"
+    },
+    {
+     "q": "A man who had a fold excised for cancer, and is clear of disease on review, now phonates with his false folds, giving a rough low voice. What is this, and how does it differ from the functional form?",
+     "o": [
+      "Secondary ventricular dysphonia; hard to treat",
+      "Functional ventricular dysphonia; counselling cures it",
+      "Puberphonia",
+      "Phonasthenia",
+      "Recurrence; laryngectomy"
+     ],
+     "a": 0,
+     "ex": "In ventricular dysphonia the false folds take over phonation, giving a rough, low, unpleasant voice. Secondary forms compensate for true fold paralysis, fixation, excision or tumour and are difficult to treat; the functional form occurs in a normal larynx, often psychogenic, the voice starting normally then roughening, and is treated with voice therapy and counselling.",
+     "no": [
+      null,
+      "Compensation after excision is secondary and hard to treat.",
+      "That is a high voice in a boy.",
+      "That is weakness with gaps.",
+      "He is clear on review; false-fold phonation after excision is compensation, not recurrence."
+     ],
+     "f": [
+      "vd1"
+     ],
+     "sec": "Functional voice disorders"
+    }
+   ],
+   "take": "Sustained supraglottic squeeze with a tender, high-riding larynx is muscle tension dysphonia, treated with voice therapy. Tension without tenderness suggests compensation for a hidden paresis, and false-fold phonation after excision is hard to treat."
+  },
+  {
+   "id": "vo4",
+   "title": "Whispering since the argument",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 22-year-old woman has whispered for a week since a family crisis. She has no other laryngeal symptoms.",
+   "steps": [
+    {
+     "q": "What must be done, and what sign confirms the diagnosis?",
+     "o": [
+      "See the larynx; folds close normally on coughing",
+      "Diagnose functional aphonia without laryngoscopy",
+      "See the larynx; folds close on phonation",
+      "CT neck; a mass",
+      "EMG; denervation"
+     ],
+     "a": 0,
+     "ex": "Functional (psychogenic) aphonia: sudden loss of voice, usually in emotionally stressed young women of fifteen to thirty, communicating in a whisper. The folds stay apart on attempted phonation but close normally on coughing, and the cough is loud and clear. Treatment: reassure her that the larynx is normal, restore voice through coughing, humming and throat clearing exercises, and address the stress. Diagnosing functional aphonia without seeing the larynx is a named pitfall.",
+     "no": [
+      null,
+      "Diagnosing it without seeing the larynx is a pitfall.",
+      "In functional aphonia they stay apart on phonation.",
+      "The first test is to look at the larynx; CT is not indicated for a sudden whisper alone.",
+      "EMG is not first-line; see the larynx and test the cough first."
+     ],
+     "f": [
+      "fa1",
+      "tl1"
+     ],
+     "sec": "Functional voice disorders"
+    },
+    {
+     "q": "A 17-year-old boy, physically mature, still has a high childhood voice. What test helps?",
+     "o": [
+      "Gutzmann's pressure test",
+      "Counting from 80 to 90",
+      "Cough test",
+      "Testosterone levels before anything else",
+      "Type III thyroplasty now"
+     ],
+     "a": 0,
+     "ex": "Puberphonia (mutational falsetto) is persistence of the high childhood voice in a physically normal adolescent boy whose larynx has matured, often from emotional immaturity or social insecurity. In Gutzmann's pressure test, pressing the thyroid prominence backwards and downwards relaxes the overstretched folds and gives a low voice; he learns to reproduce it with pressure, then without, through syllables, words and sentences. The prognosis is good; type III thyroplasty is a last resort.",
+     "no": [
+      null,
+      "That is for dystonia.",
+      "That is for functional aphonia.",
+      "He is physically mature; Gutzmann's test shows the lower voice.",
+      "A last resort."
+     ],
+     "f": [
+      "pb1"
+     ],
+     "sec": "Functional voice disorders"
+    },
+    {
+     "info": "The patterns are shown.",
+     "img": {
+      "k": "fig:d63-1",
+      "mod": "Diagram",
+      "cap": "The glottis in phonasthenia: thyroarytenoid weakness, interarytenoid weakness, and both together giving a keyhole glottis.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 63.1"
+     },
+     "q": "A teacher's voice tires quickly after laryngitis; the glottis shows a keyhole gap. What does this mean?",
+     "o": [
+      "Phonasthenia; both muscles weak",
+      "Spasmodic dysphonia, adductor",
+      "Bilateral fold paralysis",
+      "Bilateral vocal nodules",
+      "Normal female closure"
+     ],
+     "a": 0,
+     "ex": "Phonasthenia is weakness and fatigue of the phonatory muscles after misuse or laryngitis: an elliptical gap means thyroarytenoid weakness, a triangular posterior gap interarytenoid weakness, and a keyhole glottis both. Voice rest, vocal hygiene and therapy.",
+     "no": [
+      null,
+      "That causes spasms and breaks.",
+      "Paralysis does not follow laryngitis with voice fatigue, and gives a fixed gap, not a keyhole.",
+      "Nodules give an hourglass gap.",
+      "A small posterior gap is normal, a keyhole is not."
+     ],
+     "f": [
+      "ph1"
+     ],
+     "sec": "Functional voice disorders"
+    }
+   ],
+   "take": "In functional aphonia the folds close on coughing, but see the larynx before making the diagnosis. Gutzmann's test brings out the lower voice in puberphonia, and a keyhole glottis means phonasthenia."
+  },
+  {
+   "id": "vo5",
+   "title": "Strangled breaks",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 45-year-old woman has a strained, strangled voice with breaks for a year, worse on words starting with vowels. She laughs, cries and whispers normally. Her GP thinks it is stress.",
+   "steps": [
+    {
+     "q": "What is it, and which bedside test helps?",
+     "o": [
+      "Adductor dystonia; counting 80 to 90",
+      "Abductor dystonia; counting 80 to 90",
+      "Psychogenic dysphonia; reassure",
+      "Muscle tension dysphonia; palpation",
+      "Vocal tremor; sustained vowel"
+     ],
+     "a": 0,
+     "ex": "Spasmodic dysphonia (laryngeal dystonia) is a focal dystonia, thought to arise in the basal ganglia, with involuntary laryngeal spasms during speech; the larynx is normal for breathing, laughing, crying and whispering (it is task-specific). Adductor (80 to 90%): thyroarytenoid and lateral cricoarytenoid spasms, a strained, strangled voice with breaks especially on vowel-initial words; abductor (about 10 to 20%): posterior cricoarytenoid spasms, breathy breaks after voiceless consonants. Counting 80 to 90 (voiced) worsens adductor dystonia; 60 to 70 (voiceless) abductor. Voice tremor often coexists; exclude Parkinson disease, essential tremor, MS, MND and tardive dyskinesia. Newer variants include singer's dystonia and adductor respiratory dystonia. Calling it psychogenic is a named pitfall.",
+     "no": [
+      null,
+      "Abductor is worse counting 60 to 70.",
+      "Calling it psychogenic is a pitfall.",
+      "Task-specificity and vowel breaks point to dystonia.",
+      "Tremor is rhythmic, not task-specific breaks."
+     ],
+     "f": [
+      "sd1",
+      "tl1"
+     ],
+     "sec": "Spasmodic dysphonia"
+    },
+    {
+     "q": "How is she treated, and what side effects should she expect?",
+     "o": [
+      "Botulinum toxin; brief breathiness and choking",
+      "Recurrent nerve section; permanent cure",
+      "Psychotherapy alone",
+      "Voice therapy alone",
+      "Type I thyroplasty"
+     ],
+     "a": 0,
+     "ex": "Botulinum toxin A is the treatment of choice: small doses (about 1 unit each side to start) into the thyroarytenoid-lateral cricoarytenoid complex through the cricothyroid membrane under EMG guidance or via a flexible scope; speech returns to about 90% of normal for about three to four months; temporary breathiness (about 45%, under two weeks) and choking on fluids for a few days (about 22%). Abductor injection into the posterior cricoarytenoid is harder, less effective and staged one side at a time to avoid obstruction. Voice therapy helps alongside toxin; surgery includes selective adductor denervation-reinnervation, type II thyroplasty and myectomy.",
+     "no": [
+      null,
+      "Abandoned: only a third still improved at three years.",
+      "Ineffective.",
+      "Helps alongside toxin but not alone.",
+      "That medialises; dystonia needs weakening of adductors."
+     ],
+     "f": [
+      "sd2"
+     ],
+     "sec": "Spasmodic dysphonia"
+    },
+    {
+     "q": "Her colleague has breathy breaks after p, t and k, worse counting from 60 to 70 and on the telephone. Which type, and how is toxin given?",
+     "o": [
+      "Abductor; PCA injection, one side at a time",
+      "Adductor; thyroarytenoid injection both sides",
+      "Abductor; both PCAs at once for speed",
+      "Vocal tremor; strap muscle injection",
+      "Abductor; recurrent nerve section"
+     ],
+     "a": 0,
+     "ex": "Abductor laryngeal dystonia (about 10 to 20%) comes from posterior cricoarytenoid spasms: a breathy voice with breathy breaks after voiceless consonants (p, t, k), worse with stress and on the telephone and when counting 60 to 70. Injection into the posterior cricoarytenoid is harder and less effective than adductor injection and is staged one side at a time to avoid airway obstruction. Recurrent nerve section was abandoned because only about a third were still improved at three years. High-speed video can separate adductor dystonia from muscle tension dysphonia.",
+     "no": [
+      null,
+      "Breathy breaks after voiceless consonants are abductor.",
+      "Bilateral PCA weakness at once risks airway obstruction.",
+      "Tremor is rhythmic on sustained phonation.",
+      "Nerve section has been abandoned."
+     ],
+     "f": [
+      "sd1",
+      "sd2",
+      "st4"
+     ],
+     "sec": "Spasmodic dysphonia"
+    }
+   ],
+   "take": "A task-specific strangled voice with breaks on vowels is adductor laryngeal dystonia, not stress. Treat with botulinum toxin, and expect brief breathiness and choking."
+  },
+  {
+   "id": "vo6",
+   "title": "Tremor, Parkinson's and breathlessness",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "Several patients in a neurolaryngology clinic have movement-related voice or airway problems.",
+   "steps": [
+    {
+     "q": "A 70-year-old man with Parkinson's disease has a quiet, breathy, monotonous voice. What helps most?",
+     "o": [
+      "Intensive loudness therapy (Lee Silverman)",
+      "Botulinum toxin to the folds",
+      "Medialisation thyroplasty first",
+      "Recurrent nerve section",
+      "Voice rest"
+     ],
+     "a": 0,
+     "ex": "Parkinson's disease gives a quiet, breathy, monotonous voice with bursts of rapid speech, usually after the limb signs; intensive loudness-focused voice therapy such as the Lee Silverman programme helps. Vocal tremor, isolated or with essential tremor, is reduced partly by botulinum toxin into the thyroarytenoids for horizontal glottic tremor or the strap muscles for vertical tremor.",
+     "no": [
+      null,
+      "That would weaken them further.",
+      "Loudness therapy is first.",
+      "Not for Parkinson's.",
+      "He needs more effort, not less."
+     ],
+     "f": [
+      "mo1"
+     ],
+     "sec": "Other movement disorders"
+    },
+    {
+     "q": "A 19-year-old athlete has throat tightness and noisy inspiration during races, unresponsive to inhalers; laryngoscopy at rest is normal. What is likely, and how is it shown?",
+     "o": [
+      "Inducible laryngeal obstruction; scope during exercise",
+      "Asthma; more inhalers",
+      "Spasmodic dysphonia; counting test",
+      "Laryngomalacia; observe and reassure",
+      "Normal larynx; reassure and discharge"
+     ],
+     "a": 0,
+     "ex": "Inducible laryngeal obstruction (formerly paradoxical vocal fold movement or vocal cord dysfunction) is inappropriate adduction on inspiration, triggered by exercise, irritants or cough, often mistaken for asthma; laryngoscopy is usually normal unless done during symptoms or provocation (continuous laryngoscopy during exercise). Treatment: review the endoscopy with the patient, identify triggers, teach breathing and laryngeal control techniques, endoscopic biofeedback and specific inspiratory techniques for exercise-induced obstruction. Chronic cough (over eight weeks, 5 to 10% of adults) often coexists; when refractory despite treating asthma, reflux and upper-airway causes it responds to behavioural therapy, low-dose gabapentin or pregabalin, or low-dose slow-release morphine.",
+     "no": [
+      null,
+      "Unresponsive to inhalers, with a laryngeal feel: think ILO.",
+      "Dystonia affects speech, not exercise breathing.",
+      "Supraglottic collapse on exercise is itself a form of exercise-induced obstruction, shown by exercise laryngoscopy, not reassurance.",
+      "Laryngoscopy at rest is usually normal in ILO."
+     ],
+     "f": [
+      "mo1"
+     ],
+     "sec": "Other movement disorders"
+    },
+    {
+     "q": "A 68-year-old woman with a head tremor has a shaky voice; endoscopy on sustained ee shows rhythmic side-to-side glottic movement. What helps?",
+     "o": [
+      "Toxin to the thyroarytenoids; a partial benefit",
+      "Toxin to the strap muscles",
+      "Loudness therapy (Lee Silverman)",
+      "Medialisation thyroplasty",
+      "Nothing helps vocal tremor"
+     ],
+     "a": 0,
+     "ex": "Vocal tremor may be isolated or part of essential tremor of the head and hands, seen as rhythmic laryngeal and pharyngeal movement on sustained phonation. Botulinum toxin reduces it only partly: into the thyroarytenoids for horizontal glottic tremor, into the strap muscles for vertical tremor. Laryngeal dystonia variants include singer's dystonia and adductor respiratory dystonia.",
+     "no": [
+      null,
+      "Strap muscles are for vertical (up-and-down) tremor.",
+      "That is for Parkinson's disease.",
+      "Tremor is not a closure gap.",
+      "Botulinum toxin reduces it partly."
+     ],
+     "f": [
+      "mo1",
+      "sd1"
+     ],
+     "sec": "Other movement disorders"
+    }
+   ],
+   "take": "Parkinson's voice responds to intensive loudness therapy. Exercise-induced laryngeal obstruction is mistaken for asthma, and the larynx has to be scoped during exercise to show it."
+  },
+  {
+   "id": "vo7",
+   "title": "Through the nose",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "Children with resonance and fluency problems are seen in a speech clinic.",
+   "steps": [
+    {
+     "q": "A child says 'by dose' for 'my nose'. What is it, and what causes it?",
+     "o": [
+      "Hyponasality; adenoids, polyps, blockage",
+      "Hypernasality; cleft palate",
+      "Hyponasality; velopharyngeal insufficiency",
+      "Stuttering",
+      "Dysarthria"
+     ],
+     "a": 0,
+     "ex": "Hyponasality (rhinolalia clausa) is lack of nasal resonance on m, n and ng ('my nose' sounds like 'by dose') from blockage of the nose or nasopharynx: common cold, allergic rhinitis, polyps and tumours, adenoids, nasopharyngeal mass, choanal atresia. Hypernasality (rhinolalia aperta) is too much nasal resonance on oral sounds with nasal escape, from velopharyngeal insufficiency, cleft and submucous cleft, a short palate, large nasopharynx, palatal paralysis, after adenoidectomy, or an oronasal fistula.",
+     "no": [
+      null,
+      "Hypernasality adds nasal resonance to oral sounds.",
+      "That causes hypernasality.",
+      "That is a fluency disorder.",
+      "That is a motor speech disorder."
+     ],
+     "f": [
+      "rs1"
+     ],
+     "sec": "Resonance and fluency"
+    },
+    {
+     "q": "Another child with a bifid uvula and a notched hard palate is listed for adenoidectomy for snoring. What is the risk?",
+     "o": [
+      "Hypernasality from a submucous cleft",
+      "Hyponasality worsening",
+      "Nasal regurgitation only in infancy; no risk now",
+      "No risk; adenoidectomy is safe here",
+      "Persistent hyponasality from adenoid regrowth"
+     ],
+     "a": 0,
+     "ex": "Removing adenoids in a child with a submucous cleft can unmask velopharyngeal insufficiency and cause hypernasality, a named pitfall. Hypernasality is assessed by perceptual rating, nasometry, nasendoscopy and videofluoroscopy, and treated by speech therapy, a palatal lift or surgery (pharyngeal flap, sphincter pharyngoplasty, palate repair, posterior wall augmentation).",
+     "no": [
+      null,
+      "Removing adenoids can cause hypernasality here.",
+      "VPI can be unmasked at any age after adenoidectomy.",
+      "Adenoidectomy in a submucous cleft can cause VPI.",
+      "The danger is velopharyngeal insufficiency, not obstruction."
+     ],
+     "f": [
+      "rs1",
+      "tl1"
+     ],
+     "sec": "Resonance and fluency"
+    },
+    {
+     "q": "A 3-year-old has repeated whole words and phrases, without tension or struggle, for six weeks; his parents keep correcting him. What is advised?",
+     "o": [
+      "Normal dysfluency; advise parents, SLT if it persists",
+      "Urgent neurology referral and an MRI brain",
+      "Keep correcting him firmly when he repeats",
+      "Aphasia; start language therapy now",
+      "Dysarthria; refer for an MRI of the brain"
+     ],
+     "a": 0,
+     "ex": "Stuttering is a fluency disorder of hesitations, repetitions, prolongations and blocks with mannerisms such as grimacing and blinking. Normal dysfluency (whole-word and phrase repetitions without tension) is common between two and four years. Stuttering is neurodevelopmental, often familial and not caused by parents; refer to a speech and language therapist if it persists beyond about six months, includes part-word repetitions, prolongations or blocks, shows tension or avoidance, or there is a family history or parental concern. Early treatment (for example the Lidcombe Program) works best in the preschool years; parents should listen calmly and not correct. Dysarthria is a motor disorder of speech production (flaccid, spastic, ataxic, hypokinetic, hyperkinetic); aphasia a disorder of language; both are neurological.",
+     "no": [
+      null,
+      "Whole-word dysfluency without tension is common at two to four years.",
+      "Correction adds pressure; advise calm, unhurried listening.",
+      "Aphasia is a language disorder from neurological disease.",
+      "Not a motor speech disorder."
+     ],
+     "f": [
+      "rs2"
+     ],
+     "sec": "Resonance and fluency"
+    }
+   ],
+   "take": "Hyponasality comes from blockage; hypernasality comes from velopharyngeal insufficiency. Check for a submucous cleft before adenoidectomy, and treat a toddler's dysfluency by educating the parents."
+  },
+  {
+   "id": "vo8",
+   "title": "The night before the show",
+   "kind": "On call",
+   "level": "Hard",
+   "stem": "A 28-year-old soprano has a sudden voice change after a loud rehearsal; she sings tomorrow. Stroboscopy shows a submucosal haemorrhage of the left fold. She asks for an anaesthetic spray and aspirin for the pain.",
+   "steps": [
+    {
+     "q": "What is advised?",
+     "o": [
+      "Cancel; absolute voice rest; no aspirin or spray",
+      "Perform with an anaesthetic spray",
+      "Perform after aspirin",
+      "Perform after steroids for the first time",
+      "Sing half the programme"
+     ],
+     "a": 0,
+     "ex": "Submucosal haemorrhage, an enlarging varix, a mucosal break, significant systemic illness or severe laryngitis mean cancelling the performance: absolute voice rest, full laryngeal care and follow-up for scar, granulation or polyp. Avoid aspirin (haemorrhage) and topical anaesthetic or menthol sprays (they mask pain and allow an injured fold to be overused); a singer who cannot perform without one should not perform. Avoid inhaled steroids (irritation, candida) and drying antihistamines. Systemic steroids help oedema and laryngitis (within 24 hours of a show, dexamethasone 4 mg with methylprednisolone 60 mg intramuscularly) but are never used for the first time just before a performance.",
+     "no": [
+      null,
+      "Anaesthetic sprays mask pain and allow overuse.",
+      "Aspirin raises the risk of haemorrhage.",
+      "Never use steroids for the first time just before a show.",
+      "Haemorrhage means cancellation."
+     ],
+     "f": [
+      "pv2",
+      "pv3"
+     ],
+     "sec": "The professional voice"
+    },
+    {
+     "q": "Weeks later she has mild laryngitis the day before a show; steroids have suited her before. What may be given, and how should she use her voice?",
+     "o": [
+      "IM dexamethasone with methylprednisolone; speak normally, no whispering",
+      "A steroid inhaler; whisper until the show",
+      "A drying antihistamine; total silence",
+      "Antibiotics for every laryngitis; sing through it",
+      "Menthol lozenges and an anaesthetic spray"
+     ],
+     "a": 0,
+     "ex": "Acute laryngitis in a singer: fluids, humidity, little or no voice use (speak normally, never whisper), an antitussive for cough, antibiotics only if bacterial infection is suspected. Within 24 hours of a show a single intramuscular dose of dexamethasone 4 mg with methylprednisolone 60 mg can be given (otherwise an oral course of 3 to 5 days with a quick taper), but only to a singer who has had steroids before. A singer who performs on inflamed folds risks haemorrhage. Reflux (morning hoarseness, long warm-up, throat clearing) is treated with lifestyle measures and a proton pump inhibitor 30 to 60 minutes before meals; beta-blockers only occasionally in a crisis of performance anxiety.",
+     "no": [
+      null,
+      "Inhaled steroids irritate and risk candida; whispering strains the folds.",
+      "Antihistamines dry the folds; speak normally but little.",
+      "Antibiotics only if bacterial infection is suspected.",
+      "They mask pain and dry the mucosa."
+     ],
+     "f": [
+      "pv2",
+      "pv3"
+     ],
+     "sec": "The professional voice"
+    },
+    {
+     "q": "What should her history and examination include as a professional voice user?",
+     "o": [
+      "Range, cycle, load; strobe at many pitches",
+      "Speaking voice only, at one pitch",
+      "Rigid strobe at comfortable pitch only",
+      "A flexible scope only, at one pitch",
+      "Speaking-voice history only"
+     ],
+     "a": 0,
+     "ex": "Professional voice users notice change in effort or quality first; describe which part of the range is affected, the passaggio, warm-up, style, load and air travel; asthma, hormones, hypothyroidism and recent surgery; about 75% of female singers notice premenstrual loss of range (laryngopathia premenstrualis), and varices bleed more around menstruation. Stroboscopy at several pitches and loudness levels, ideally with a healthy baseline, using both rigid and flexible scopes; palpate the neck, check the jaw, nose and hearing. A lesion that disturbs the free edge is always audible in soft, high singing.",
+     "no": [
+      null,
+      "Small lesions show at soft high notes.",
+      "Strobe at several pitches and loudness levels, especially in the troubled range.",
+      "Use both rigid and flexible.",
+      "Ask which part of the singing range is affected, the cycle (about 75% notice premenstrual loss of range) and the load."
+     ],
+     "f": [
+      "pv1",
+      "ho2"
+     ],
+     "sec": "The professional voice"
+    },
+    {
+     "q": "Later she has a varix that has bled twice. How is it managed, and what must she be told first?",
+     "o": [
+      "Surgery; recovery 3 to 9 months, voice may change",
+      "Observe forever",
+      "Surgery for any varix seen once",
+      "Hygiene and therapy only; sing between bleeds",
+      "Laser now, then full singing within a week"
+     ],
+     "a": 0,
+     "ex": "A varix is a dilated vessel of the fold's microcirculation, mainly in female singers; manage with hygiene, hydration and therapy, and operate for recurrent haemorrhage, enlargement or dysphonia despite conservative care. Operate only when she cannot perform despite therapy or for recurrent haemorrhage; first a frank discussion that recovery takes 3 to 9 months and the voice may not be quite the same; the smallest tube. Maximise behaviour and medical care first: hydrate (about 2 litres a day or more), modified voice use; classical singers use the singer's formant (about 2300 to 3200 Hz), commercial singers need amplification. Tonsil, palate, adenoid and nasal surgery can change resonance.",
+     "no": [
+      null,
+      "Recurrent haemorrhage is an indication.",
+      "Only for recurrent haemorrhage, enlargement or persistent dysphonia.",
+      "Recurrent haemorrhage is an indication for surgery.",
+      "Recovery takes months, with a staged return to singing."
+     ],
+     "f": [
+      "pv2",
+      "pv3"
+     ],
+     "sec": "The professional voice"
+    },
+    {
+     "q": "How should her outcome be measured before and after treatment?",
+     "o": [
+      "VHI, GRBAS and acoustic and aerodynamic measures",
+      "Jitter alone",
+      "Maximum phonation time alone",
+      "Nothing; the singer's opinion suffices",
+      "Stroboscopy alone, against the baseline"
+     ],
+     "a": 0,
+     "ex": "No single measure describes a voice: use a set. The Voice Handicap Index (30 items, 0 to 120; VHI-10 for screening; Singing Voice Handicap Index), GRBAS (grade, roughness, breathiness, asthenia, strain, 0 to 3) or CAPE-V by a trained listener, acoustic measures (speaking frequency about 100 to 125 Hz in men and 190 to 225 Hz in women; cepstral peak prominence; jitter and shimmer unreliable in aperiodic voices) and aerodynamic ones (phonation threshold pressure rises with dehydration and fatigue). Maximum phonation time has a very wide normal range.",
+     "no": [
+      null,
+      "Jitter is unreliable in disordered voices; no single measure is enough.",
+      "Its normal range is very wide.",
+      "Use a set of measures.",
+      "Imaging is not an outcome measure of the voice; use patient, perceptual, acoustic and aerodynamic measures."
+     ],
+     "f": [
+      "me1"
+     ],
+     "sec": "Hoarseness"
+    }
+   ],
+   "take": "A singer with a fold haemorrhage cancels the show, rests the voice completely, and takes no aspirin or anaesthetic spray. A varix that bleeds again needs surgery, with 3 to 9 months of recovery. Measure the voice with VHI, GRBAS and acoustic measures."
+  }
+ ]
+}
