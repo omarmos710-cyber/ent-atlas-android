@@ -1,0 +1,633 @@
+{
+ "topic": "para",
+ "facts": {
+  "sm1": "Most primary hyperparathyroidism is a single adenoma found by routine calcium and cured by a focused operation; exceptions multigland disease, ectopic gland, FHH",
+  "an1": "Superior glands from fourth pouch, short journey, constant at cricothyroid joint on back of upper lobe about 1 cm above RLN and inferior thyroid artery crossing, dorsal to nerve; inferior from third pouch with thymus, variable from jaw to mediastinum, often thyrothymic ligament or thymus, within 1 to 2 cm of lower pole, ventral to nerve",
+  "an2": "Normal gland about 5 x 3 x 1 mm, 40 mg, caramel to mahogany, darker than fat, glides; four glands, about 5% supernumerary; mirror images; blood mostly from inferior thyroid artery (divide branches on capsule); ectopic retro-oesophageal, retrotracheal, mediastinal thymus, intrathyroidal, carotid sheath, undescended",
+  "an3": "PTH raises calcium by osteoclast bone resorption, renal calcium reabsorption with phosphate excretion, renal 1-alpha-hydroxylation, gut absorption via vitamin D; calcitonin minor; half-life minutes allows intraoperative PTH; correct calcium by 0.8 mg/dL (0.2 mmol/L) per 1 g/dL albumin fall, or measure ionised",
+  "pe1": "Primary hyperparathyroidism about 1 in 500 women and 1 in 2000 men, after menopause; single adenoma about 85%, hyperplasia 10 to 15%, double adenomas 2 to 5% elderly, carcinoma under 1%; neck irradiation and lithium",
+  "pe2": "Syndromes: MEN 1 hyperparathyroidism in almost all by 50; MEN 2A about 30%; hyperparathyroidism-jaw tumour (CDC73) carcinoma 15% to 20%, ossifying jaw fibromas, renal cysts; familial isolated; neonatal severe (homozygous FHH) urgent total parathyroidectomy; suspect in young, early or recurrent stones, family history, other tumours; genetic testing changes operation",
+  "pe3": "FHH: autosomal dominant calcium-sensing receptor mutation, lifelong mild hypercalcaemia, normal or slightly raised PTH, calcium/creatinine clearance ratio under 0.01 (primary usually over 0.02; 0.01 to 0.02 indeterminate, CASR testing), benign, surgery does not help; normocalcaemic primary (raised PTH, normal calcium, exclude vitamin D deficiency and renal leak) and normohormonal variants",
+  "pe4": "Features: bones (pain, osteoporosis, fractures, osteitis fibrosa cystica, brown tumours), stones, nephrocalcinosis, polyuria, gut (constipation, peptic ulcer, pancreatitis), fatigue, depression, confusion, hypertension, short QT; silent stones up to 22%; bone loss cortical so DEXA includes distal radius",
+  "pe5": "Biochemistry: high calcium with raised or inappropriately normal PTH, low phosphate, high or high-normal urinary calcium; measure and replace vitamin D; differential with PTH suppressed: malignancy (PTHrP, metastases, myeloma), sarcoidosis, TB, vitamin D or A excess, milk-alkali, thyrotoxicosis, thiazides; PTH raised: primary, tertiary, FHH, lithium",
+  "lo1": "Localisation plans a focused operation, essential before reoperation, does not make diagnosis; order only once surgery decided; negative imaging not a reason not to operate; ultrasound hypoechoic oval behind thyroid with polar vessel, poor retrotracheal and mediastinal; sestamibi retained by mitochondria-rich adenoma, 85 to 90% of single adenomas, poor for double or hyperplasia; SPECT-CT",
+  "lo2": "Combined ultrasound and SPECT-CT about 96% sensitive and 97% specific, sestamibi alone about 84%, ultrasound about 80%; sestamibi about 6 mSv, 4D CT 10 to 28 mSv (arterial enhancement, early washout) for discordant or reoperation; fluorocholine PET-CT about 96%; MRI and venous sampling; FNA with PTH washout not routine on adenomas; concordant scans permit focused approach, discordant or negative mean bilateral exploration by an experienced surgeon",
+  "in1": "Surgery only cure, for every symptomatic patient; asymptomatic when calcium over 1 mg/dL (0.25 mmol/L) above upper limit, under 50, T-score -2.5 or less or vertebral fracture, eGFR under 60, stones, nephrocalcinosis or high urinary calcium, or cannot be followed (Fifth Workshop 2022); many offer surgery to fit asymptomatic patients",
+  "op1": "Focused parathyroidectomy controls the pedicle away from the RLN; intraoperative PTH at 10 minutes, Miami fall over 50% from highest value about 97% accurate, fall into normal range better for multigland, same assay; cures about 95 to 98%; remove adenoma intact (rupture seeds parathyromatosis); autofluorescence; nerve monitoring; local anaesthesia for single adenomas; missing glands nearly all in neck, no blind sternotomy",
+  "op2": "Bilateral exploration for non-localised, multigland, MEN and familial disease, and failed PTH fall; missing superior in tracheo-oesophageal groove and retro-oesophageal space along inferior thyroid artery; missing inferior in thymus and thyrothymic ligament (cervical thymectomy) and carotid sheath; then intrathyroidal ultrasound or lobectomy; hyperplasia subtotal leaving about 50 mg clipped or total with autotransplantation, thymectomy in MEN 1",
+  "dr1": "Hypercalcaemia: IV 0.9% saline (4 to 6 litres in 24 hours as tolerated), then zoledronic acid 4 mg over at least 15 minutes or pamidronate 30 to 90 mg (effect 2 to 4 days), calcitonin, denosumab, dialysis; cinacalcet 30 mg twice daily (max 90 mg four times) if surgery unsuitable (NG132); correct vitamin D cautiously, avoid dehydration and thiazides; crisis then urgent surgery",
+  "cx1": "After surgery temporary hypocalcaemia common; hungry bone syndrome (low calcium, phosphate, magnesium after long-standing adenoma with bone disease) needs large calcium and calcitriol; permanent hypoparathyroidism 1 to 5% of adenoma operations; RLN palsy 0.4 to 4%; haematoma",
+  "cx2": "Persistent: never normalise; recurrent: rise after 6 months of cure; causes missed or second adenoma, hyperplasia, supernumerary or ectopic gland, parathyromatosis, carcinoma, wrong diagnosis (FHH); reoperation lower cure, cord palsy about 7% to 8%: confirm diagnosis, localise precisely (4D CT), examine larynx, monitoring, lateral approach, experienced teams",
+  "se1": "Secondary: hyperplasia of all glands from low calcium in CKD (phosphate retention, lack of active vitamin D), vitamin D deficiency, malabsorption; PTH high, calcium low or normal; phosphate binders, active vitamin D, cinacalcet; refractory bone pain, pruritus, calciphylaxis: subtotal three-and-a-half gland (30 to 50 mg) if transplant expected or total with forearm autotransplant, plus cervical thymectomy; tertiary autonomous after transplant with hypercalcaemia",
+  "ca1": "Parathyroid carcinoma: very high calcium (often over 14 mg/dL) and PTH, palpable mass, RLN palsy, bone and renal disease together; hard grey-white adherent gland invading thyroid or muscle; en bloc with thyroid lobe without capsule rupture; recurrence common, death from uncontrollable hypercalcaemia; TNM 9 T1 limited, T2 thyroid, T3 muscle, RLN, trachea, oesophagus, thymus, T4 major vessels or spine, no stage groups",
+  "hp1": "Hypoparathyroidism after thyroidectomy or central dissection; autoimmune, DiGeorge, magnesium deficiency; at 24 to 72 hours tingling, cramps, carpopedal spasm, tetany, laryngospasm, seizures, long QT; Chvostek in 5 to 10% of normal so record before; Trousseau cuff above systolic three minutes",
+  "hp2": "Management: postoperative PTH predicts hypocalcaemia and safe discharge; mild oral calcium (1 to 1.5 g elemental) with calcitriol or alfacalcidol (0.25 to 1 microgram); severe or calcium under about 1.9 mmol/L 10% calcium gluconate 10 to 20 ml IV over 10 minutes with ECG then infusion, correct magnesium; vitamin D first (gut absorbs only 10% to 15% when deficient); permanent beyond six months, low-normal target, recombinant PTH; prevention by capsular dissection, autotransplant, autofluorescence",
+  "tl1": "Pitfalls: operating on FHH; negative scans as reason not to operate; stopping after one adenoma in MEN 1; rupturing capsule seeds parathyromatosis"
+ },
+ "cases": [
+  {
+   "id": "pt1",
+   "title": "A high calcium on a routine test",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 61-year-old woman has an adjusted calcium of 2.78 mmol/L on routine bloods. She feels tired and low. PTH in the same sample is at the upper end of normal.",
+   "steps": [
+    {
+     "q": "What does the PTH mean?",
+     "o": [
+      "Inappropriately normal: primary",
+      "Normal PTH excludes parathyroid disease",
+      "Malignancy is most likely",
+      "Sarcoidosis with vitamin D excess",
+      "Thyrotoxicosis raising calcium"
+     ],
+     "a": 0,
+     "ex": "Primary hyperparathyroidism affects about 1 in 500 women and 1 in 2000 men, mostly after the menopause, and is usually found by routine blood tests. The biochemistry is a high calcium with a raised or inappropriately normal PTH, a low phosphate and a high or high-normal urinary calcium. With PTH suppressed: malignancy (PTH-related peptide, bone metastases, myeloma), granulomas (sarcoidosis, TB), vitamin D or A excess, milk-alkali syndrome, thyrotoxicosis, immobilisation, thiazides. With PTH raised or normal: primary or tertiary hyperparathyroidism, FHH, lithium. Total calcium varies with albumin: add about 0.8 mg/dL (0.2 mmol/L) per 1 g/dL fall, or measure ionised calcium.",
+     "no": [
+      null,
+      "A normal PTH with high calcium is inappropriate.",
+      "Malignancy suppresses PTH.",
+      "PTH would be suppressed.",
+      "PTH would be suppressed."
+     ],
+     "f": [
+      "pe5",
+      "pe1",
+      "an3",
+      "sm1"
+     ],
+     "sec": "Primary hyperparathyroidism"
+    },
+    {
+     "q": "What must be checked before she is offered surgery?",
+     "o": [
+      "Urine calcium ratio; vitamin D",
+      "Sestamibi scan to make the diagnosis",
+      "Nothing more is needed",
+      "Bone marrow biopsy for myeloma",
+      "Serum calcitonin and CEA"
+     ],
+     "a": 0,
+     "ex": "Familial hypocalciuric hypercalcaemia (autosomal dominant calcium-sensing receptor mutation) gives lifelong mild hypercalcaemia with normal or slightly raised PTH and a low urinary calcium (calcium/creatinine clearance ratio under 0.01; primary hyperparathyroidism usually above 0.02, 0.01 to 0.02 indeterminate); it is benign and surgery does not help, so always check urine calcium before operating. Measure 25-OH vitamin D and replace it if low, because deficiency confuses the picture and worsens bone disease; normocalcaemic primary hyperparathyroidism is diagnosed only after excluding vitamin D deficiency and renal calcium leak. End-organ assessment: DEXA including the forearm (bone loss is mainly cortical) and renal ultrasound (silent stones in up to 22%). Operating on FHH is a pitfall.",
+     "no": [
+      null,
+      "Localisation does not make the diagnosis.",
+      "FHH must be excluded.",
+      "Not indicated.",
+      "Medullary thyroid markers; nothing suggests MEN 2."
+     ],
+     "f": [
+      "pe3",
+      "pe4",
+      "tl1"
+     ],
+     "sec": "Primary hyperparathyroidism"
+    },
+    {
+     "q": "The ratio is 0.025; DEXA shows a forearm T-score of −2.8. Is surgery indicated?",
+     "o": [
+      "Yes: osteoporosis is an indication",
+      "No: calcium is only mildly raised",
+      "No: she is over 50",
+      "Only if stones appear",
+      "Cinacalcet is the first choice"
+     ],
+     "a": 0,
+     "ex": "Parathyroidectomy is the only cure, recommended for every symptomatic patient. In asymptomatic patients (Fifth International Workshop 2022): calcium more than 1 mg/dL (0.25 mmol/L) above the upper limit, age under 50, osteoporosis (T-score −2.5 or less) or vertebral fracture, eGFR under 60, stones, nephrocalcinosis or high urinary calcium, or inability to be followed. Many surgeons also offer surgery to fit asymptomatic patients (bone and cognitive benefit). UK (NICE NG132): offer surgery with symptoms, end-organ disease or adjusted calcium 2.85 mmol/L or above; consider it even if none apply. Cinacalcet 30 mg twice daily, titrated, if surgery is unsuitable (NICE NG132).",
+     "no": [
+      null,
+      "Osteoporosis is enough.",
+      "Age under 50 is one criterion; osteoporosis is another.",
+      "Osteoporosis alone qualifies.",
+      "Only if surgery is unsuitable."
+     ],
+     "f": [
+      "in1",
+      "dr1"
+     ],
+     "sec": "Primary hyperparathyroidism"
+    }
+   ],
+   "take": "A high calcium with an inappropriately normal PTH is primary hyperparathyroidism until shown otherwise. Exclude FHH with urine calcium, and remember that osteoporosis alone is an indication for surgery."
+  },
+  {
+   "id": "pt2",
+   "title": "Finding the gland",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "Surgery is planned. Ultrasound shows a 12 mm hypoechoic oval nodule behind the lower pole of the left lobe with a polar feeding vessel, and sestamibi SPECT-CT shows retained tracer at the same site.",
+   "steps": [
+    {
+     "q": "What does concordance allow, and how is cure confirmed in theatre?",
+     "o": [
+      "Focused parathyroidectomy; PTH falls over 50% at 10 minutes",
+      "Bilateral exploration is mandatory",
+      "A focused operation without any check of cure",
+      "Focused excision; cure judged at 6 months",
+      "Ultrasound-guided FNA of the gland first"
+     ],
+     "a": 0,
+     "ex": "Localisation plans a focused operation (it does not make the diagnosis). Ultrasound: a hypoechoic oval nodule behind the thyroid, often with a polar feeding vessel; poor for retrotracheal and mediastinal glands. Sestamibi: the mitochondria-rich adenoma retains tracer after thyroid washout (85 to 90% of single adenomas; poor for doubles and hyperplasia). Combined ultrasound and SPECT-CT: about 96% sensitivity and 97% specificity. Concordant scans permit a focused (minimally invasive) parathyroidectomy controlling the pedicle away from the nerve; PTH (half-life minutes) is measured before and 10 minutes after excision: a fall of more than 50% from the highest value (Miami) is about 97% accurate, and falling into the normal range improves accuracy in multigland disease. Focused surgery with intraoperative PTH cures about 95 to 98%.",
+     "no": [
+      null,
+      "Concordant scans permit a focused approach.",
+      "Intraoperative PTH confirms cure.",
+      "Intraoperative PTH (half-life minutes) confirms cure in theatre.",
+      "FNA is not routine on suspected adenomas."
+     ],
+     "f": [
+      "lo1",
+      "lo2",
+      "op1",
+      "an3"
+     ],
+     "sec": "Primary hyperparathyroidism"
+    },
+    {
+     "info": "The landmarks are shown.",
+     "img": {
+      "k": "d158_52",
+      "mod": "Diagram",
+      "cap": "The inferior thyroid arteries and recurrent laryngeal nerves, landmarks for the parathyroids.",
+      "src": "Anatomy atlas"
+     },
+     "q": "Where should an inferior gland lie, and why does it vary more than the superior?",
+     "o": [
+      "Ventral to the RLN near the lower pole; third pouch descends further",
+      "Dorsal to the RLN at the cricothyroid joint",
+      "From the fourth pouch",
+      "Always inside the thyroid",
+      "Supplied by the superior thyroid artery"
+     ],
+     "a": 0,
+     "ex": "Superior glands arise from the fourth pouch and travel only a short way, so their position is constant: at the level of the cricothyroid joint on the back of the upper lobe, about 1 cm above the crossing of the RLN and inferior thyroid artery, dorsal to the nerve. Inferior glands arise from the third pouch with the thymus and descend much further: from the jaw angle to the mediastinum, usually within 1 to 2 cm of the lower pole, ventral to the nerve, often in the thyrothymic ligament or thymus. Normal glands are about 5 × 3 × 1 mm, about 40 mg, caramel to mahogany, darker than the surrounding fat, gliding when pushed; about 5% have supernumerary glands; usually mirror images. Both draw most blood from the inferior thyroid artery.",
+     "no": [
+      null,
+      "That is the superior gland.",
+      "Inferior glands come from the third pouch.",
+      "Usually near the lower pole or thyrothymic ligament.",
+      "Both draw mostly from the inferior thyroid artery."
+     ],
+     "f": [
+      "an1",
+      "an2"
+     ],
+     "sec": "Applied anatomy"
+    },
+    {
+     "q": "After excision, PTH has fallen only 30% at 10 minutes. What next?",
+     "o": [
+      "Convert to bilateral exploration",
+      "Close: the adenoma is out",
+      "Sternotomy now",
+      "Repeat sestamibi next week",
+      "Remove all remaining glands"
+     ],
+     "a": 0,
+     "ex": "Bilateral neck exploration identifies all four glands and is used when PTH fails to fall after a focused excision, as well as for non-localised, multigland, MEN and familial disease. Double adenomas occur in 2 to 5%, mostly in the elderly.",
+     "no": [
+      null,
+      "A fall under 50% suggests another abnormal gland.",
+      "Almost all missing glands are in the neck.",
+      "Explore now while in theatre.",
+      "Identify all four first."
+     ],
+     "f": [
+      "op2",
+      "pe1"
+     ],
+     "sec": "Primary hyperparathyroidism"
+    }
+   ],
+   "take": "Concordant ultrasound and sestamibi scans allow a focused operation, and a PTH fall of more than 50% at 10 minutes confirms cure. Inferior glands lie ventral to the recurrent nerve and vary more."
+  },
+  {
+   "id": "pt3",
+   "title": "Negative scans",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 55-year-old man has biochemically proven primary hyperparathyroidism with kidney stones; ultrasound and sestamibi are both negative.",
+   "steps": [
+    {
+     "q": "What do the negative scans mean for surgery?",
+     "o": [
+      "Operate: bilateral exploration",
+      "No surgery: nothing to remove",
+      "Blind sternotomy",
+      "Focused exploration of one side",
+      "Repeat sestamibi yearly"
+     ],
+     "a": 0,
+     "ex": "Localisation does not make the diagnosis; negative imaging guides the strategy but is not a reason not to operate (a pitfall). Discordant or negative scans suggest multigland disease or an ectopic gland and call for bilateral exploration by an experienced surgeon, or further imaging: 4D CT (arterial enhancement, early washout; 10 to 28 mSv against about 6 for sestamibi) or 18F-fluorocholine PET-CT (about 96% sensitive). Bilateral exploration is also used in multigland disease, MEN and familial disease, and when PTH fails to fall after a focused excision.",
+     "no": [
+      null,
+      "Negative scans are not a reason not to operate.",
+      "Almost all missing glands are in the neck.",
+      "Negative scans need bilateral exploration.",
+      "Proceed with surgery or further imaging."
+     ],
+     "f": [
+      "lo1",
+      "lo2",
+      "op2",
+      "tl1"
+     ],
+     "sec": "Primary hyperparathyroidism"
+    },
+    {
+     "q": "At exploration three normal glands are found; the left inferior is missing. Where is it sought?",
+     "o": [
+      "Thymus and thyrothymic ligament",
+      "Retro-oesophageal space first",
+      "Sternotomy at once",
+      "Abandon the operation now",
+      "Ipsilateral thyroid lobectomy first"
+     ],
+     "a": 0,
+     "ex": "When a gland is missing, the search follows embryology. A missing superior gland: tracheo-oesophageal groove and retro-oesophageal space along the inferior thyroid artery. A missing inferior gland: thymus and thyrothymic ligament (cervical thymectomy) and carotid sheath; then intrathyroidal ultrasound or lobectomy on that side. Ectopic sites include retro-oesophageal, retrotracheal, mediastinal thymus, intrathyroidal, carotid sheath and undescended high in the neck. A blind sternotomy is not performed at the first operation; almost all missing glands are in the neck.",
+     "no": [
+      null,
+      "That is where a missing superior gland hides.",
+      "No blind sternotomy at the first operation.",
+      "Search by embryology.",
+      "Lobectomy comes after the thymus, ligament and carotid sheath are searched."
+     ],
+     "f": [
+      "op2",
+      "an2",
+      "op1"
+     ],
+     "sec": "Primary hyperparathyroidism"
+    }
+   ],
+   "take": "Negative scans in proven hyperparathyroidism mean bilateral exploration, not no surgery. A missing inferior gland is sought in the thymus and thyrothymic ligament."
+  },
+  {
+   "id": "pt4",
+   "title": "A young man with stones",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 24-year-old man has recurrent kidney stones and hypercalcaemia; his father had 'parathyroid surgery twice' and a pancreatic tumour.",
+   "steps": [
+    {
+     "q": "What is suspected, and how does it change surgery?",
+     "o": [
+      "MEN 1; four-gland disease, subtotal and thymectomy",
+      "Single adenoma; focused excision",
+      "FHH; no surgery",
+      "MEN 2A; check RET only",
+      "Parathyroid carcinoma"
+     ],
+     "a": 0,
+     "ex": "Suspect a syndrome in young patients, early or recurrent stones, a family history, other endocrine tumours or jaw tumours, and arrange genetic testing (MEN1, CDC73, CASR, RET), because it changes the operation and family screening. MEN 1 (menin): hyperparathyroidism by the third or fourth decade, almost all by 50, with pituitary and pancreatic islet tumours; all glands are abnormal, so stopping after one adenoma is a pitfall. Hyperplasia is treated by subtotal parathyroidectomy leaving a vascularised remnant of about 50 mg marked with a clip, or total with autotransplantation; thymectomy is added in MEN 1. Causes overall: single adenoma about 85%, four-gland hyperplasia 10 to 15%, double adenomas 2 to 5% (elderly), carcinoma under 1%.",
+     "no": [
+      null,
+      "MEN 1 affects all glands; stopping after one fails.",
+      "Stones and family endocrine tumours suggest MEN 1.",
+      "Pancreatic tumour points to MEN 1.",
+      "Young age and family history suggest a syndrome."
+     ],
+     "f": [
+      "pe2",
+      "op2",
+      "pe1",
+      "tl1"
+     ],
+     "sec": "Primary hyperparathyroidism"
+    },
+    {
+     "q": "Which other syndrome features ossifying jaw fibromas and a high carcinoma risk?",
+     "o": [
+      "Hyperparathyroidism-jaw tumour",
+      "MEN 2A",
+      "MEN 2B with neuromas",
+      "Familial hypocalciuric type",
+      "Neonatal severe hyperparathyroidism"
+     ],
+     "a": 0,
+     "ex": "Hyperparathyroidism-jaw tumour syndrome (CDC73): asynchronous tumours, carcinoma in 15% to 20%, ossifying jaw fibromas and renal cysts. MEN 2A (RET): parathyroid tumours in about 30%. Familial isolated hyperparathyroidism. Neonatal severe hyperparathyroidism (homozygous FHH) needs urgent total parathyroidectomy. Neck irradiation and lithium are risk factors for sporadic disease.",
+     "no": [
+      null,
+      "Parathyroid tumours in about 30%, with medullary and phaeochromocytoma.",
+      "No hyperparathyroidism.",
+      "Benign, no jaw tumours.",
+      "Homozygous FHH in neonates."
+     ],
+     "f": [
+      "pe2",
+      "pe1"
+     ],
+     "sec": "Primary hyperparathyroidism"
+    }
+   ],
+   "take": "A young patient with stones and family endocrine tumours suggests MEN 1, where all four glands are abnormal. Jaw fibromas with a high carcinoma risk suggest the CDC73 syndrome."
+  },
+  {
+   "id": "pt5",
+   "title": "Confused and dry",
+   "kind": "On call",
+   "level": "Hard",
+   "stem": "A 72-year-old woman with known hyperparathyroidism is confused, vomiting and dehydrated; calcium is 3.9 mmol/L, ECG shows a short QT.",
+   "steps": [
+    {
+     "q": "What is the immediate treatment?",
+     "o": [
+      "IV saline, then zoledronic acid; urgent surgery",
+      "Furosemide alone first",
+      "Zoledronic acid before fluids",
+      "Cinacalcet alone",
+      "Emergency surgery before any medical treatment"
+     ],
+     "a": 0,
+     "ex": "Hypercalcaemic crisis (dehydration, confusion, arrhythmia at very high calcium) is treated with IV 0.9% saline (4 to 6 litres in 24 hours as tolerated, less in heart failure or the elderly), then zoledronic acid 4 mg IV over at least 15 minutes (or pamidronate 30 to 90 mg; reduce in renal impairment; effect in 2 to 4 days), calcitonin, denosumab or dialysis if refractory, followed by urgent surgery. Features of hypercalcaemia: bones, stones, abdominal groans (constipation, peptic ulcer, pancreatitis), psychic moans (fatigue, depression, confusion), hypertension, short QT. Avoid dehydration and thiazides.",
+     "no": [
+      null,
+      "Rehydration comes first.",
+      "Rehydrate first.",
+      "Too slow for crisis.",
+      "Stabilise first, then urgent surgery."
+     ],
+     "f": [
+      "dr1",
+      "pe4"
+     ],
+     "sec": "Primary hyperparathyroidism"
+    }
+   ],
+   "take": "Treat a hypercalcaemic crisis with IV saline first, then a bisphosphonate, and follow it with urgent parathyroidectomy."
+  },
+  {
+   "id": "pt6",
+   "title": "Hungry bones",
+   "kind": "On call",
+   "level": "Hard",
+   "stem": "Two days after removal of a 3 cm adenoma in a man with long-standing disease and osteitis fibrosa cystica, calcium falls steeply despite oral supplements; phosphate and magnesium are low.",
+   "steps": [
+    {
+     "q": "What is happening, and how is it treated?",
+     "o": [
+      "Hungry bones; large calcium doses",
+      "Permanent hypoparathyroidism",
+      "Parathyromatosis",
+      "Expected; no treatment",
+      "Temporary hypoparathyroidism; oral calcium only"
+     ],
+     "a": 0,
+     "ex": "Temporary hypocalcaemia is common. Hungry bone syndrome is severe, prolonged hypocalcaemia with low phosphate and magnesium after removing a long-standing adenoma in a patient with bone disease, as the starved skeleton takes up calcium; it needs large doses of calcium (often IV) and calcitriol, with magnesium replacement. Permanent hypoparathyroidism follows about 1 to 5% of adenoma operations (more for hyperplasia or secondary disease); RLN palsy 0.4 to 4%; haematoma.",
+     "no": [
+      null,
+      "Low phosphate and magnesium with bone disease suggest hungry bone.",
+      "That causes recurrence, not hypocalcaemia.",
+      "It needs large doses of calcium and calcitriol.",
+      "Phosphate would be high, not low, and oral calcium is already failing."
+     ],
+     "f": [
+      "cx1"
+     ],
+     "sec": "Primary hyperparathyroidism"
+    }
+   ],
+   "take": "Steep hypocalcaemia with low phosphate and magnesium after removing a long-standing adenoma is hungry bone syndrome. It needs large doses of calcium and calcitriol."
+  },
+  {
+   "id": "pt7",
+   "title": "Still high after surgery",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 50-year-old woman had a focused parathyroidectomy 3 months ago; calcium and PTH never normalised.",
+   "steps": [
+    {
+     "q": "What is this called, and what causes it?",
+     "o": [
+      "Persistent; often a missed gland",
+      "Recurrent disease after cure",
+      "Expected; wait for a year",
+      "Always carcinoma",
+      "A laboratory error only"
+     ],
+     "a": 0,
+     "ex": "Persistent disease: calcium and PTH never normalise; recurrent: they rise again more than 6 months after a cure. Causes: a missed or second adenoma, unrecognised hyperplasia, a supernumerary or ectopic gland, parathyromatosis from capsule rupture, carcinoma, and a wrong diagnosis such as FHH.",
+     "no": [
+      null,
+      "Recurrence means rising after 6 months of cure.",
+      "Investigate.",
+      "Many causes, mostly missed glands.",
+      "Confirm, then investigate."
+     ],
+     "f": [
+      "cx2"
+     ],
+     "sec": "Primary hyperparathyroidism"
+    },
+    {
+     "q": "Reoperation is considered. What is required?",
+     "o": [
+      "Confirm diagnosis; 4D CT; laryngoscopy; expert team",
+      "Reoperate at once without imaging",
+      "Midline approach is mandatory",
+      "Larynx need not be checked",
+      "Any surgeon can do it"
+     ],
+     "a": 0,
+     "ex": "Reoperation has lower cure rates, more unilateral cord palsy (about 7% to 8%) and occasional bilateral palsy, so avoid it where possible and concentrate it in experienced teams. Confirm the diagnosis and symptoms (exclude FHH), localise precisely (4D CT, surgeon ultrasound, MRI or selective venous sampling in difficult cases), examine the larynx, use nerve monitoring, and consider a lateral approach between sternomastoid and the straps. Localisation is essential before reoperation.",
+     "no": [
+      null,
+      "Localisation is essential before reoperation.",
+      "A lateral approach is often used.",
+      "Examine it; cord palsy about 7% to 8%.",
+      "Concentrate in experienced teams."
+     ],
+     "f": [
+      "cx2",
+      "lo2",
+      "lo1"
+     ],
+     "sec": "Primary hyperparathyroidism"
+    }
+   ],
+   "take": "Calcium and PTH that never normalise after surgery mean persistent disease, most often a missed gland. Before reoperating, confirm the diagnosis, localise precisely and examine the larynx."
+  },
+  {
+   "id": "pt8",
+   "title": "Kidney failure and itching",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 45-year-old man on dialysis for 8 years has bone pain, intractable pruritus and a very high PTH despite phosphate binders, alfacalcidol and cinacalcet; he is not on a transplant list.",
+   "steps": [
+    {
+     "q": "What is the condition, and what operation fits?",
+     "o": [
+      "Secondary; total with autotransplant, thymectomy",
+      "Primary single adenoma; focused excision",
+      "Tertiary; observe",
+      "Secondary; subtotal without thymectomy",
+      "Secondary; increase cinacalcet indefinitely"
+     ],
+     "a": 0,
+     "ex": "Secondary hyperparathyroidism is a hyperplastic response of all glands to low calcium, mostly in CKD (phosphate retention, lack of active vitamin D), also vitamin D deficiency and malabsorption; PTH high, calcium low or normal. Medical: phosphate binders, active vitamin D, calcimimetics (cinacalcet). Refractory disease with bone pain, pruritus or calciphylaxis: subtotal (three-and-a-half gland) parathyroidectomy leaving 30 to 50 mg when transplantation is expected, or total with autotransplantation of 30 to 50 mg into forearm muscle when it is not; add cervical thymectomy in both, since a supernumerary gland in the thymus is the usual cause of failure. Tertiary: autonomous hypersecretion persisting after the cause is corrected, typically after renal transplantation, with hypercalcaemia.",
+     "no": [
+      null,
+      "CKD causes hyperplasia of all glands.",
+      "Tertiary follows transplant with hypercalcaemia.",
+      "Thymectomy is added; supernumerary glands cause failure.",
+      "Refractory disease with symptoms needs surgery."
+     ],
+     "f": [
+      "se1"
+     ],
+     "sec": "Secondary and tertiary hyperparathyroidism"
+    },
+    {
+     "q": "A year after a kidney transplant, another man has hypercalcaemia with a high PTH. What is it?",
+     "o": [
+      "Tertiary hyperparathyroidism",
+      "Secondary hyperparathyroidism",
+      "Primary single adenoma",
+      "FHH",
+      "Malignancy"
+     ],
+     "a": 0,
+     "ex": "Tertiary hyperparathyroidism is autonomous hypersecretion that persists after the cause has been corrected, typically after renal transplantation, and produces hypercalcaemia.",
+     "no": [
+      null,
+      "Secondary has low or normal calcium.",
+      "Autonomous glands after transplant are tertiary.",
+      "Not after transplant with this history.",
+      "PTH would be suppressed."
+     ],
+     "f": [
+      "se1"
+     ],
+     "sec": "Secondary and tertiary hyperparathyroidism"
+    }
+   ],
+   "take": "Refractory secondary hyperparathyroidism in kidney failure needs subtotal or total parathyroidectomy. Add a cervical thymectomy, because a supernumerary gland in the thymus is the usual cause of failure."
+  },
+  {
+   "id": "pt9",
+   "title": "A hard gland",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 52-year-old man has calcium 3.8 mmol/L (over 14 mg/dL), a very high PTH, a palpable neck mass and a left vocal fold palsy, with bone disease and stones together.",
+   "steps": [
+    {
+     "q": "What is suspected, and how must it be removed?",
+     "o": [
+      "Carcinoma; en bloc resection",
+      "Adenoma; focused enucleation",
+      "Carcinoma; FNA first",
+      "Carcinoma; radiotherapy alone",
+      "Carcinoma; excise gland, spare thyroid"
+     ],
+     "a": 0,
+     "ex": "Parathyroid carcinoma (under 1%) is suspected with very high calcium (often over 14 mg/dL) and PTH, a palpable mass, an RLN palsy, and bone and renal disease together. At surgery it is hard, grey-white and adherent, invading thyroid or muscle; resect en bloc with the thyroid lobe and adjacent tissue without rupturing the capsule (rupture seeds parathyromatosis). Recurrence is common; death usually comes from uncontrollable hypercalcaemia. UICC TNM 9 (2025): T1 limited to the gland, T2 invading thyroid, T3 skeletal muscle, RLN, trachea, oesophagus, thymus or a node, T4 major vessels or spine; no stage groups.",
+     "no": [
+      null,
+      "Rupture seeds tumour; carcinoma needs en bloc resection.",
+      "FNA is not routine and risks breaching the capsule; plan en bloc resection.",
+      "Surgery en bloc is the treatment.",
+      "En bloc with the thyroid lobe and adjacent tissue."
+     ],
+     "f": [
+      "ca1",
+      "tl1"
+     ],
+     "sec": "Parathyroid carcinoma"
+    }
+   ],
+   "take": "Very high calcium with a neck mass and a nerve palsy suggests parathyroid carcinoma. It must be resected en bloc with the thyroid lobe, keeping the capsule intact."
+  },
+  {
+   "id": "pt10",
+   "title": "Tingling after thyroidectomy",
+   "kind": "On call",
+   "level": "Medium",
+   "stem": "The day after total thyroidectomy with central neck dissection, a woman has perioral tingling and cramps; tapping in front of her ear makes her face twitch; adjusted calcium is 1.8 mmol/L.",
+   "steps": [
+    {
+     "q": "What is the significance of the facial twitch, and how is she treated?",
+     "o": [
+      "Hypocalcaemia; IV calcium with ECG",
+      "Chvostek is diagnostic in all",
+      "Oral calcium alone",
+      "Vitamin D alone",
+      "Trousseau; observe"
+     ],
+     "a": 0,
+     "ex": "Hypoparathyroidism usually follows removal or devascularisation of the glands at thyroidectomy or central dissection; rarer causes are autoimmune disease, DiGeorge syndrome, magnesium deficiency and infiltration. Symptoms usually appear 24 to 72 hours after surgery: perioral and fingertip tingling and cramps, then carpopedal spasm, tetany, laryngospasm, seizures, confusion, long QT. Chvostek's sign (facial twitch on tapping the nerve in front of the ear) is present in 5 to 10% of normal people, so record it before surgery; Trousseau's sign is carpal spasm with a cuff above systolic for three minutes. Severe symptoms or calcium under about 1.9 mmol/L: 10% calcium gluconate 10 to 20 ml IV in 50 to 100 ml 5% glucose over 10 minutes with ECG monitoring, then an infusion (100 ml in 1 litre at 50 to 100 ml an hour), correcting magnesium.",
+     "no": [
+      null,
+      "5 to 10% of normal people have it; record it before.",
+      "Calcium under about 1.9 with symptoms needs IV.",
+      "Too slow.",
+      "Chvostek is facial; treat."
+     ],
+     "f": [
+      "hp1",
+      "hp2"
+     ],
+     "sec": "Hypoparathyroidism and hypocalcaemia"
+    },
+    {
+     "q": "How is she continued, and how could this have been predicted?",
+     "o": [
+      "Oral calcium and alfacalcidol; early PTH predicts",
+      "Lifelong treatment from day one",
+      "Aim for high-normal calcium",
+      "Vitamin D status is irrelevant",
+      "Prevention is impossible"
+     ],
+     "a": 0,
+     "ex": "A PTH level a few hours after surgery predicts who will become hypocalcaemic and who can go home. Mild symptoms: oral calcium (about 1 to 1.5 g elemental a day) with calcitriol or alfacalcidol (0.25 to 1 microgram daily), monitoring calcium. Without vitamin D the gut absorbs only 10% to 15% of dietary calcium (30% to 40% when replete), so correct it before surgery. Permanent hypoparathyroidism lasts beyond six months: lifelong calcium and active vitamin D, aiming for low-normal calcium to avoid hypercalciuria; recombinant PTH (palopegteriparatide) in selected cases. Prevention: capsular dissection, preserving glands with their blood supply, autotransplanting a devascularised gland, and near-infrared autofluorescence.",
+     "no": [
+      null,
+      "Most is temporary; permanent only beyond six months.",
+      "Low-normal avoids hypercalciuria.",
+      "Deficiency limits absorption to 10% to 15%.",
+      "Capsular dissection, autotransplant, autofluorescence."
+     ],
+     "f": [
+      "hp2"
+     ],
+     "sec": "Hypoparathyroidism and hypocalcaemia"
+    }
+   ],
+   "take": "Tingling with a low calcium after thyroidectomy is hypoparathyroidism, and severe cases need IV calcium gluconate with an ECG. An early postoperative PTH predicts who will become hypocalcaemic."
+  },
+  {
+   "id": "pt11",
+   "title": "The family with mild hypercalcaemia",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 35-year-old man has an adjusted calcium of 2.75 mmol/L, PTH at the upper limit of normal, and no symptoms. His mother and sister have 'mildly high calcium' that has never changed. His calcium/creatinine clearance ratio is 0.006.",
+   "steps": [
+    {
+     "q": "What is the diagnosis, and should he have surgery?",
+     "o": [
+      "FHH; surgery does not help",
+      "Primary hyperparathyroidism; focused excision",
+      "MEN 1; subtotal parathyroidectomy",
+      "FHH; total parathyroidectomy",
+      "Malignancy"
+     ],
+     "a": 0,
+     "ex": "Familial hypocalciuric hypercalcaemia is an autosomal dominant calcium-sensing receptor mutation: lifelong mild non-progressive hypercalcaemia with normal or slightly raised PTH and a low urinary calcium (ratio under 0.01); benign; surgery does not help. Homozygous FHH causes neonatal severe hyperparathyroidism needing urgent total parathyroidectomy. Operating on FHH is a pitfall.",
+     "no": [
+      null,
+      "A ratio under 0.01 with family history suggests FHH.",
+      "Lifelong non-progressive familial mild hypercalcaemia with low urine calcium is FHH.",
+      "Surgery does not help, except neonatal severe forms.",
+      "PTH is not suppressed."
+     ],
+     "f": [
+      "pe3",
+      "pe2",
+      "tl1"
+     ],
+     "sec": "Primary hyperparathyroidism"
+    }
+   ],
+   "take": "Mild lifelong familial hypercalcaemia with a calcium/creatinine clearance ratio under 0.01 is FHH. Surgery does not help."
+  }
+ ]
+}
