@@ -20,7 +20,20 @@
   "ci7": "Activation at about two to four weeks, mapping and therapy, improving over three to six months; pneumococcal vaccination (a conjugate vaccine such as PCV15, PCV20 or PCV21, then PPSV23 at least eight weeks later where advised) because of meningitis risk",
   "ci8": "Complications: flap breakdown and extrusion, device failure about 4% (revision), facial injury under 1% and facial stimulation (switch off electrodes), taste change, vertigo, tinnitus, gusher, meningitis; malformations raise facial anomaly, gusher and meningitis risk; auditory neuropathy can do well; treat otitis media promptly",
   "ab1": "Auditory brainstem implant on the cochlear nucleus through the lateral recess of the fourth ventricle for NF2, cochlear or nerve aplasia, or complete ossification; modest results",
-  "pit": "Pitfalls: aiding an asymmetric loss without excluding a retrocochlear cause, delaying implantation after meningitis, forgetting pneumococcal vaccination"
+  "pit": "Pitfalls: aiding an asymmetric loss without excluding a retrocochlear cause, delaying implantation after meningitis, forgetting pneumococcal vaccination",
+  "cu_ha1": "Candidacy depends on communication difficulty and motivation, not audiogram; family-pushed rarely succeed; dead regions frequency lowering; poor discrimination limits benefit; OTC aids since 2022 for self-perceived mild to moderate adult loss only, 25 to 42% unsuitable; telecoil, FM, Bluetooth; WDRC for narrow dynamic range; directional microphones best for noise; BTE least feedback",
+  "cu_ha2": "Fitting NAL-NL2 or DSL v5 children; impressions after checking canal and drum, block deep, never into middle ear or cavity; 2 cc coupler; real-ear probe and speech mapping; outcome questionnaires; fit both ears in symmetric loss, one aid to better ear; CROS, BiCROS, transcranial CROS; children BTE, soft moulds, remote microphones, RECD; older adults directional and remote microphones",
+  "cu_bc1": "BCD results by cochlear reserve: bone average under 45 dB 89% improved, 46 to 60 dB 61%, over 60 dB 22%; standard to 45, power 55, super-power 65 dB; gap closed within 10 dB in 80%; contraindicated bone worse than 65 dB with poor discrimination or unable to care for skin; SSD better than CROS, no localisation; passive transcutaneous 10 to 15 dB less; Bonebridge 9 mm well, from 12 years",
+  "cu_bc2": "Children: softband by 6 months; percutaneous from about 18 months bilateral, about 5 years unilateral; two stages 6 to 9 months apart, 4 mm fixtures, sleeper; no CT; complications frequent, fracture 8%; abutment driven in remove urgently, activate sleeper within 6 weeks; SSD benefit inconsistent; coordinate with microtia",
+  "cu_me": "Aids limited by feedback; middle ear implants electromagnetic (Soundbridge floating mass on incus, MAXUM) or piezoelectric (Carina, Esteem); totally implantable need battery replacement about every 5 years; Soundbridge moderate to severe to about 70 dB, word score at least 50%, normal middle ear; vibroplasty on round window for conductive or mixed, gain near 30 dB; Esteem facial weakness 8%, taste 30%; review: as good as aids, better satisfaction, steep high-frequency loss gains most",
+  "cu_ci1": "Refer anyone frustrated with aids, better ear about 60 dB at 1 kHz or worse, discrimination under 60%; FDA children from 9 months profound, implant by about 12 months; MSTB CNC, AzBio, BKB-SIN, HINT dropped; vestibular weakness common; genetics for bilateral congenital (40%); imaging first for unilateral (about 30% anomaly); JLNS ECG, TIVA, no sevoflurane, beta-blockade; CT and MRI; contraindications only absent cochlea or ossification preventing insertion",
+  "cu_ci2": "Causes in candidates GJB2 45% recessive, anomalies 25%, CMV 11%; CMV with abnormal MRI lags, vestibular areflexia; IAC under 2 mm relative contraindication; gusher with IP-I and IP-III, pack, head up; subtotal petrosectomy for persistent leak",
+  "cu_ci3": "Which ear: uninvolved if other has COM, cavity, tumour; otherwise poorer ear for bimodal; avoid ear deaf over 10 years if other recent; precurved perimodiolar vs straight lateral wall for preservation; short arrays spare low tones but beware progression; EAS for ski-slope loss, residual hearing lost in up to 40%; dexamethasone 8 mg adults",
+  "cu_ci4": "Special: cochlear nerve deficiency IAC 1.5 mm or less, cochlear nerve canal under 1.4 mm, up to 20% of apparent AN, fewer than 20% benefit; AN try aids first, MRI every child; after meningitis repeat MRI and implant as soon as T2 cochlear signal lost; far-advanced otosclerosis implant usually beats stapedotomy, facial stimulation; older adults similar results; shunts reset by magnet",
+  "cu_ci5": "Bilateral implants head shadow, squelch, localisation 24 to 29 vs 50 to 67 degrees; sequential gap under a year; SSD implant beats BCD and CROS, tinnitus 95%, reverses cortical reorganisation; FDA SSD from 5 years; cochlear nerve deficiency up to half of congenital SSD so MRI first; infants fixation, mapping acceptance, ECAP, eSRT",
+  "cu_ci6": "Pneumococcal meningitis 0.6% of implanted children; vaccinate per national schedule at least 2 weeks before; complications 3 to 20%, major under 5%; revision 8.3% (device failure 58%, migration 23%, infection 17%); soft failure exclude external, OM, image for tip fold-over, re-implant; AOM first 2 months parenteral ceftriaxone; mastoiditis drainage with grommet saves device; wound magnet strength, exposed device washout, uncontrolled explant receiver leaving lead",
+  "cu_ci7": "Outcomes: duration of deafness and pre-op speech scores; over 85% meaningful speech, sentences over 80%; prelingual adults sound awareness; tinnitus improves 50 to 90%, worse up to 28%; children implanted under 12 months match peers; auditory-verbal therapy 70% vs 39%; after about 5 years deprivation cortex taken over",
+  "cu_ab": "ABI first 1979 NF2, FDA 2000 from 12 years; placed at first-side tumour removal; non-tumour indications nerve avulsion, ossification, aplasia, otosclerosis, intractable facial stimulation, do better; 18 to 24 months children; target cochlear nucleus via foramen of Luschka between VII and IX roots; translabyrinthine or retrosigmoid; switch-on about 6 weeks with cardiac monitoring; non-auditory sensations up to 42%; NF2 81% hear something, open-set about 10%"
  },
  "cases": [
   {
@@ -426,6 +439,329 @@
     }
    ],
    "take": "Implant urgently after meningitis, without an aid trial. With no cochlear nerve, only a brainstem implant can help."
+  },
+  {
+   "id": "cu1",
+   "title": "The reluctant aid user",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 74-year-old with symmetric moderate sloping sensorineural loss comes because his daughter insists; he struggles in restaurants, with loudness discomfort at about 95 dB; he asks whether an over-the-counter aid is enough and whether one aid would do.",
+   "steps": [
+    {
+     "q": "What advice and fitting fit best?",
+     "o": [
+      "His motivation; two fitted, verified aids",
+      "OTC aids; no real-ear check needed",
+      "One aid in the worse ear",
+      "Linear amplification for his loss",
+      "Coupler testing replaces real-ear"
+     ],
+     "a": 0,
+     "ex": "Candidacy depends less on the audiogram than on communication difficulty and motivation; a patient pushed by family rarely succeeds. Over-the-counter aids (USA, since 2022) are legal for adults with self-perceived mild to moderate loss, but self-selection is unreliable (25 to 42% of volunteers were unsuitable) and they are not real-ear verified. Directional microphones are the best tool for speech in noise; wide dynamic range compression suits the narrow dynamic range of sensorineural loss. Fit both ears in symmetrical loss (localisation, noise, sound quality); if only one, the better ear. Prescribe with NAL-NL2 (DSL v5 for children); take impressions only after checking the canal and drum, with a block deep in the canal; quality control in a 2 cc coupler; verify with a real-ear probe and speech mapping; counsel and review with questionnaires. CROS, BiCROS and transcranial CROS serve an unaidable ear. Older adults: directional and remote microphones, rechargeable batteries, larger controls.",
+     "no": [
+      null,
+      "Self-selection is unreliable; verify the fit.",
+      "Fit both; if one, the better ear.",
+      "WDRC for a narrow dynamic range.",
+      "Real-ear probe and speech mapping verify."
+     ],
+     "f": [
+      "cu_ha1",
+      "cu_ha2"
+     ],
+     "sec": "Hearing aids"
+    }
+   ],
+   "take": "Hearing aid success depends on the patient's own motivation, not the family's. Fit both ears in symmetrical loss, set gain by prescription and verify with real-ear measurement."
+  },
+  {
+   "id": "cu2",
+   "title": "Bone conduction: who gains, and the child",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "An adult with chronically discharging ears has bone-conduction thresholds averaging 50 dB with good discrimination; a 3-year-old with bilateral atresia has been on a softband since infancy; a 4-year-old with a percutaneous implant fell and the abutment was driven into the skull.",
+   "steps": [
+    {
+     "q": "What fits?",
+     "o": [
+      "Power processor; two-stage with sleeper; remove abutment",
+      "Standard processor for 50 dB bone",
+      "Single-stage 3 mm countersunk fixture, CT",
+      "Leave the driven-in abutment",
+      "BCD contraindicated over 45 dB"
+     ],
+     "a": 0,
+     "ex": "Bone-conduction success depends on cochlear reserve: bone average under 45 dB, 89% improved; 46 to 60 dB, 61%; over 60 dB, 22%. Standard processors suit bone thresholds up to 45 dB, power up to 55 dB and super-power up to 65 dB. The air–bone gap closed to within 10 dB in 80%. Contraindications: bone worse than 65 dB with poor discrimination, or inability to care for the skin. Passive transcutaneous devices give 10 to 15 dB less output; Bonebridge needs a 9 mm well. In SSD patients preferred the device to a CROS but localisation does not improve. Children: softband by 6 months; percutaneous from about 18 months for bilateral loss, about 5 years for unilateral; two stages 6 to 9 months apart with 4 mm fixtures and a sleeper; no CT needed; complications frequent, traumatic fracture in 8%; an abutment driven into the skull is removed urgently and the sleeper activated within 6 weeks.",
+     "no": [
+      null,
+      "Standard suits up to 45 dB.",
+      "Two stages, 4 mm without countersinking, sleeper; no CT.",
+      "Remove it urgently.",
+      "Contraindicated worse than 65 dB with poor discrimination."
+     ],
+     "f": [
+      "cu_bc1",
+      "cu_bc2"
+     ],
+     "sec": "Bone-conduction devices"
+    }
+   ],
+   "take": "Bone-conduction benefit falls as cochlear reserve falls: choose a power processor for bone thresholds of 46 to 55 dB. In young children, implant in two stages with a sleeper fixture, and remove an abutment driven into the skull urgently."
+  },
+  {
+   "id": "cu3",
+   "title": "Feedback and an implant in the middle ear",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 55-year-old with moderate-to-severe sloping sensorineural loss (averaging 65 dB, word score 70%) normal tympanometry and recurrent otitis externa from occlusive moulds asks about a middle ear implant.",
+   "steps": [
+    {
+     "q": "Which statement is right?",
+     "o": [
+      "Soundbridge suits; satisfaction better than aids",
+      "Totally implantable devices need no battery surgery",
+      "Speech scores far better than aids",
+      "Vibroplasty only for pure SN loss",
+      "Esteem has no facial risk"
+     ],
+     "a": 0,
+     "ex": "Conventional aids hit limits: feedback, distortion, occlusion (discomfort, autophony, otitis externa). Middle ear implants are electromagnetic (Vibrant Soundbridge floating mass transducer on the incus; MAXUM) or piezoelectric (Carina, Esteem). Soundbridge: moderate to severe sensorineural loss to about 70 dB, word score at least 50%, normal middle ear, over 18; functional gain better than aids especially at 2 to 6 kHz, speech similar, much better comfort and satisfaction. Vibroplasty on the round window or stapes serves conductive or mixed loss (gain near 30 dB). Totally implantable devices need battery replacement about every 5 years; Esteem: facial weakness 8%, taste change 30%. A review of 643 patients found them safe, at least as good as aids, preferred for satisfaction; steep high-frequency losses gained most.",
+     "no": [
+      null,
+      "About every 5 years.",
+      "Similar; comfort and satisfaction better.",
+      "Vibroplasty serves conductive or mixed loss.",
+      "Facial weakness 8%, taste change 30%."
+     ],
+     "f": [
+      "cu_me"
+     ],
+     "sec": "Middle ear implants"
+    }
+   ],
+   "take": "A middle ear implant such as the Soundbridge suits moderate-to-severe loss with a normal middle ear when moulds cause problems. Speech scores are similar to aids, but comfort and satisfaction are better."
+  },
+  {
+   "id": "cu4",
+   "title": "Is he a candidate, and which ear?",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 60-year-old has bilateral severe-profound loss; best-aided sentence scores are 8% right, 55% left; the right ear has been profoundly deaf for 20 years, the left only 3; he has a dry left ear and a right mastoid cavity.",
+   "steps": [
+    {
+     "q": "Which ear, and why?",
+     "o": [
+      "Left: dry, deafened only 3 years",
+      "Right, always the poorer ear",
+      "Bilateral simultaneous required",
+      "Short array for everyone",
+      "He is not a candidate"
+     ],
+     "a": 0,
+     "ex": "Refer anyone frustrated with aids whose better ear is about 60 dB HL at 1 kHz or worse with discrimination under 60%. Test with the Minimum Speech Test Battery (CNC, AzBio, BKB-SIN). Which ear: implant the uninvolved ear if the other has chronic otitis, a cavity or tumour; otherwise the poorer ear so the better keeps an aid (bimodal); avoid an ear profoundly deaf for more than about 10 years if the other was deafened more recently. Precurved arrays hug the modiolus; straight arrays suit hearing preservation; short arrays spare low frequencies but beware progressive loss. Electroacoustic stimulation for ski-slope loss; residual hearing lost in up to 40%; dexamethasone 8 mg in adults. Contraindications: only an absent cochlea or ossification preventing insertion. Contrast MRI in asymmetric loss.",
+     "no": [
+      null,
+      "Cavity and long deafness favour the left.",
+      "Sequential is usual in adults.",
+      "Short arrays only for preservation; beware progression.",
+      "Best-aided 55% is under the 60% criterion."
+     ],
+     "f": [
+      "cu_ci1",
+      "cu_ci3"
+     ],
+     "sec": "Cochlear implants"
+    }
+   ],
+   "take": "Implant the dry ear that was deafened more recently rather than an ear with a cavity and 20 years of deafness. Refer for implant assessment when aided discrimination is under 60%."
+  },
+  {
+   "id": "cu5",
+   "title": "Implanting children: timing, testing and safety",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 7-month-old has bilateral profound congenital loss; GJB2 is positive; genetic testing finds biallelic KCNQ1 variants; an ECG shows a long QT and a sibling died suddenly.",
+   "steps": [
+    {
+     "q": "What is right?",
+     "o": [
+      "By 12 months; JLNS: TIVA, beta-block",
+      "Wait to 18 months to confirm aid failure",
+      "Sevoflurane gas anaesthesia as usual",
+      "Skip the ECG; it adds nothing",
+      "GJB2 children do poorly with implants"
+     ],
+     "a": 0,
+     "ex": "FDA labelling from 9 months for bilateral profound loss; implantation ideally by about 12 months, many centres from 9 months, bilateral at once. Under 12 months, comprehension and expression match hearing peers; after about 5 years of deprivation the auditory cortex is taken over by vision. Jervell and Lange-Nielsen (recessive deafness with long QT; about 6 per 1000 deaf children): ECG before implanting a deaf child; cardiology; total intravenous anaesthesia (sevoflurane lengthens QT), corrected electrolytes, beta-blockade, pacing to hand. Causes in candidates: recessive genes 45% (GJB2 do very well), anomalies 25%, CMV 11%; CMV with abnormal MRI lags and vestibular areflexia raises device failure. Genetic testing for bilateral congenital loss (about 40%); imaging first in unilateral loss. Internal auditory canal under 2 mm is a relative contraindication; IP-I and IP-III gush.",
+     "no": [
+      null,
+      "Implant by about 12 months.",
+      "It lengthens QT.",
+      "Perioperative deaths in JLNS.",
+      "GJB2 children do very well."
+     ],
+     "f": [
+      "cu_ci1",
+      "cu_ci2",
+      "cu_ci7"
+     ],
+     "sec": "Cochlear implants"
+    }
+   ],
+   "take": "Implant a profoundly deaf infant by about 12 months. An ECG before anaesthesia can reveal Jervell and Lange-Nielsen syndrome, which needs TIVA without sevoflurane, beta-blockade and cardiology input."
+  },
+  {
+   "id": "cu6",
+   "title": "After meningitis, and other special ears",
+   "kind": "On-call",
+   "level": "Hard",
+   "stem": "A 2-year-old is profoundly deaf in both ears after pneumococcal meningitis 3 weeks ago; a child with auditory neuropathy has an internal auditory canal of 1.4 mm; a 65-year-old with far-advanced otosclerosis has air thresholds over 85 dB and no measurable bone conduction.",
+   "steps": [
+    {
+     "info": "Cochlear ossification after meningitis in another patient is shown.",
+     "img": {
+      "k": "fig:cu159-7",
+      "mod": "CT",
+      "cap": "Coronal CT: near-complete ossification of the cochlea after meningitis.",
+      "src": "Cummings Otolaryngology: Head and Neck Surgery, 8th ed. · figure 159.7"
+     },
+     "q": "What is right for each?",
+     "o": [
+      "MRI, implant early; MRI nerve; implant",
+      "Wait a year to see if hearing recovers",
+      "Implant the 1.4 mm canal child without MRI",
+      "Stapedotomy always beats implant here",
+      "Auditory neuropathy: implant without aid trial"
+     ],
+     "a": 0,
+     "ex": "After meningitis, hearing may recover, but fibrosis can start within a month: repeat MRI and implant (both ears if both deaf) as soon as T2 signal is lost from the cochlea. Cochlear nerve deficiency: internal auditory canal 1.5 mm or less or a cochlear nerve canal under 1.4 mm; up to 20% of apparent auditory neuropathy; fewer than 20% benefit; MRI for every child with auditory neuropathy; try aids first; implants do well when the inner hair cells or synapse are at fault. Far-advanced otosclerosis (air over 85 dB, no bone conduction): implants usually beat stapedotomy plus aids; facial stimulation commoner. Older adults gain similar results. Shunt valves can be reset by MRI or the magnet. Michel aplasia is an absolute contraindication.",
+     "no": [
+      null,
+      "Fibrosis can start within a month.",
+      "MRI for nerve deficiency; fewer than 20% benefit.",
+      "Implants usually beat it without bone reserve.",
+      "Try aids first."
+     ],
+     "f": [
+      "cu_ci4"
+     ],
+     "sec": "Cochlear implants"
+    }
+   ],
+   "take": "Deafness after meningitis is urgent: watch with repeat MRI and implant both ears as soon as cochlear fluid signal starts to go. A tiny internal auditory canal needs MRI for nerve deficiency before any implant."
+  },
+  {
+   "id": "cu7",
+   "title": "Two ears, one ear",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 6-year-old with sudden single-sided deafness after mumps a year ago struggles in class; his other ear is normal; parents ask about a second implant for their deaf older child implanted on one side 4 years ago.",
+   "steps": [
+    {
+     "q": "What is right?",
+     "o": [
+      "MRI, CI; late second implant helps less",
+      "A CROS aid restores binaural hearing",
+      "SSD implants harm the good ear",
+      "Sequential gap does not matter",
+      "A bone-conduction device restores localisation"
+     ],
+     "a": 0,
+     "ex": "Single-sided deafness in children (FDA-approved implants from 5 years): unilateral loss affects language, attention and school; a CROS or bone-conduction device helps situationally but does not restore binaural hearing; cochlear nerve deficiency underlies up to half of congenital SSD, so MRI first; results best with shorter deafness. An implant improves speech in noise, localisation and quality of life, suppresses tinnitus and reverses cortical reorganisation within 3 months, beating BCD and CROS; UK practice tries a CROS first. Two implants restore head shadow, summation and squelch and localisation (error 24 to 29 degrees against 50 to 67); keep sequential intervals under a year; later second implants give less.",
+     "no": [
+      null,
+      "Helps situationally, not binaural.",
+      "No harm to the good ear.",
+      "Under a year is best.",
+      "Localisation does not improve."
+     ],
+     "f": [
+      "cu_ci5"
+     ],
+     "sec": "Cochlear implants"
+    }
+   ],
+   "take": "In a child with single-sided deafness, get an MRI first; a cochlear implant gives the most benefit and doesn't harm the good ear. A second implant helps most when the gap between implants is under a year."
+  },
+  {
+   "id": "cu8",
+   "title": "Problems after the implant",
+   "kind": "On-call",
+   "level": "Hard",
+   "stem": "An implanted 3-year-old, 6 weeks after surgery, has acute otitis media with fever; another child has redness and tenderness over the magnet; an adult's performance has declined with aversive sounds although integrity testing is normal.",
+   "steps": [
+    {
+     "info": "Tip fold-over in another patient is shown.",
+     "img": {
+      "k": "fig:cu159-9",
+      "mod": "X-ray",
+      "cap": "Tip fold-over on intraoperative X-ray, and a smooth spiral after re-insertion.",
+      "src": "Cummings Otolaryngology: Head and Neck Surgery, 8th ed. · figure 159.9"
+     },
+     "q": "What is right for each?",
+     "o": [
+      "IV ceftriaxone; ease magnet; image",
+      "Oral amoxicillin and review in a week",
+      "Explant the device for magnet redness",
+      "Soft failure is psychological",
+      "Pneumococcal vaccine is not needed"
+     ],
+     "a": 0,
+     "ex": "Pneumococcal meningitis occurred in 0.6% of implanted children in 2003; vaccinate per the national schedule at least 2 weeks before surgery. Complications 3 to 20%, under 5% major; revision in one series 8.3% (device failure 58%, migration 23%, infection 17%). Acute otitis media in the first 2 months: parenteral ceftriaxone; later oral co-amoxiclav; mastoiditis with abscess: early drainage with myringotomy and a grommet saves the device. Wound: redness at the magnet, rest it or use a weaker magnet; breakdown without pus, antibiotics and 12-hourly review; exposed device, washout and flap revision; uncontrolled infection, explant the receiver leaving the intracochlear lead. Soft failure: exclude external causes, otitis and autoimmune flares; image for migration or tip fold-over; re-implant; results usually match. Device failure affects 6 to 13% of children over time.",
+     "no": [
+      null,
+      "Parenteral in the first 2 months.",
+      "Rest the magnet, weaker magnet.",
+      "Image for fold-over; re-implant if needed.",
+      "Meningitis risk; vaccinate."
+     ],
+     "f": [
+      "cu_ci6"
+     ],
+     "sec": "Cochlear implants"
+    }
+   ],
+   "take": "Otitis media in the first 2 months after implantation needs parenteral ceftriaxone. Redness over the magnet means a weaker magnet, not explantation, and declining performance with normal integrity tests needs imaging for tip fold-over."
+  },
+  {
+   "id": "cu9",
+   "title": "When there is no nerve",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 25-year-old with NF2 is listed for removal of a large first-side vestibular schwannoma; his other ear still hears. MRI in a child suggests bilateral cochlear nerve aplasia, though a thin nerve cannot be excluded.",
+   "steps": [
+    {
+     "info": "An intraoperative view of a brainstem implant in another patient is shown.",
+     "img": {
+      "k": "fig:cu161-4",
+      "mod": "Intraoperative photo",
+      "cap": "Intraoperative view: brainstem implant paddle in the lateral recess, glossopharyngeal and vagus nerves alongside.",
+      "src": "Cummings Otolaryngology: Head and Neck Surgery, 8th ed. · figure 161.4"
+     },
+     "q": "What is right?",
+     "o": [
+      "ABI at first-side removal; child: try CI then ABI",
+      "Wait until both ears are deaf",
+      "ABI target is the inferior colliculus",
+      "Most NF2 ABI users get open-set speech",
+      "Children never get ABIs"
+     ],
+     "a": 0,
+     "ex": "The auditory brainstem implant (first 1979 in NF2; FDA 2000 from 12 years) is usually placed at first-side tumour removal as a sleeper. Without tumour (nerve avulsion, ossification, aplasia, otosclerosis, facial stimulation) patients do better than in NF2. Consensus: 18 to 24 months for congenitally deaf children, and a trial of cochlear implantation first wherever any nerve may be present. The paddle goes to the cochlear nucleus through the foramen of Luschka between VII and IX (translabyrinthine or retrosigmoid), positioned by electrical ABR. Switch-on at about 6 weeks with cardiac monitoring. Complications: CSF leak, migration, non-auditory sensations up to 42%. NF2: 81% hear something; open-set recognition only about 10%.",
+     "no": [
+      null,
+      "Placed as a sleeper at first-side removal.",
+      "Cochlear nucleus via foramen of Luschka.",
+      "Only about 10%.",
+      "18 to 24 months; try CI first if any nerve."
+     ],
+     "f": [
+      "cu_ab"
+     ],
+     "sec": "Auditory brainstem implant"
+    }
+   ],
+   "take": "In NF2, the brainstem implant goes in at the first-side tumour removal as a sleeper. A child without cochlear nerves gets a cochlear implant trial first if any nerve may be present, then a brainstem implant."
   }
  ]
 }

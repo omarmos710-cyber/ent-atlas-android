@@ -28,7 +28,14 @@
   "sk3": "Hyaluronic acid filler lasts 6 to 18 months and dissolves with hyaluronidase; permanent fillers risk granulomas; danger zones glabella, dorsum, nasolabial fold, temple; blanching and pain mean occlusion (stop, high-dose hyaluronidase, massage, warmth); visual loss from ophthalmic embolism is an emergency",
   "sk4": "Scar revision into relaxed skin tension lines; Z-plasty at 30, 45 and 60° lengthens by about 25, 50 and 75% and turns up to 90°; W-plasty or broken-line for long scars against the lines; dermabrasion or laser at 6 to 8 weeks; steroid or silicone for hypertrophic scars",
   "sk5": "Hair: androgenetic alopecia graded by Norwood; minoxidil, finasteride, platelet-rich plasma; follicular unit grafts from occipital scalp by strip or extraction; shed then regrow from about three months",
-  "pt1": "Pitfalls: hump removal without osteotomies or spreaders, aggressive cephalic trim, blepharoplasty missing ptosis, dry eye or lax lid, filler in danger zones without precautions, operating on body dysmorphic disorder"
+  "pt1": "Pitfalls: hump removal without osteotomies or spreaders, aggressive cephalic trim, blepharoplasty missing ptosis, dry eye or lax lid, filler in danger zones without precautions, operating on body dysmorphic disorder",
+  "cu_lm": "Landmarks: nasion deepest nasofrontal point, rhinion over the bony-cartilaginous junction where skin thinnest, pogonion, menton, subnasale; Frankfurt horizontal porion to orbitale for photographs",
+  "cu_pr": "Thirds equal; lower third upper lip a third; fifths each an eye width; intercanthal equals eye width and nasal base; neoclassical proportions describe white faces, aim for harmony with ethnicity; brow medial end on vertical through ala, peak above lateral limbus in women; upper lid crease about 11 mm, low or absent in East Asian; ears tilted about 15 degrees, protrude 20 to 30 degrees",
+  "cu_an": "Nasofrontal 115 to 135, nasofacial 30 to 40, nasolabial 90 to 95 men, 95 to 110 women; chin on zero meridian; weak chin makes nose look big; microgenia normal bite implant or sliding genioplasty vs retrognathia class II orthognathic; male chins about 20% larger",
+  "cu_sk": "Fitzpatrick I to VI, III to VI pigment risk; Glogau I to IV; nasal skin thick at tip, thin at rhinion; photography blue background, 90 to 105 mm lens, Frankfurt level; selfies distort",
+  "cu_na": "Nasal analysis: radix between lash line and crease; Goode projection 0.55 to 0.6 of length; columellar show 2 to 4 mm; supratip break; base equilateral triangle columella to lobule 2:1; Cottle manoeuvre valve; motivation, body dysmorphia commonest cause of unhappy outcome; PROMs and BDD screen in every assessment; avoid NSAIDs",
+  "cu_gf": "Approach vs manoeuvre reductive, structural, preservative; septal cartilage first choice leaving 10 to 15 mm L-strut; conchal shape not support, composite; costal sixth rib, warps; synthetic implants infection up to 24%, extrusion up to 25%; preserve and conserve, not resect and regret",
+  "cu_pv": "Joseph hump removal destroys keystone: middle vault collapse, inverted V, valve narrowing, so spreader grafts or flaps; preservation rhinoplasty dorsal preservation: septal strip then push-down or let-down, suits well-shaped dorsum with hump; piezo; revision 5 to 15%, wait about a year; taping, triamcinolone first"
  },
  "cases": [
   {
@@ -657,6 +664,130 @@
     }
    ],
    "take": "Toxin ptosis is spread to the levator and settles; apraclonidine helps. Filler blanching means stop and flood with hyaluronidase. A 60° Z-plasty lengthens most; monitor the ECG during phenol peels."
+  },
+  {
+   "id": "cu1",
+   "title": "Analysing the face before the nose",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 24-year-old woman of West African descent wants a 'smaller nose'; her chin sits well behind the zero meridian with a normal class I bite; she asks whether her nose is too big.",
+   "steps": [
+    {
+     "info": "The zero meridian is illustrated.",
+     "img": {
+      "k": "fig:cu15-27",
+      "mod": "Illustration",
+      "cap": "The zero meridian for chin projection.",
+      "src": "Cummings Otolaryngology: Head and Neck Surgery, 8th ed. · figure 15.27"
+     },
+     "q": "Which analysis is right?",
+     "o": [
+      "Microgenia; implant or sliding genioplasty",
+      "Retrognathia; orthognathic surgery",
+      "Aim for neoclassical white proportions",
+      "Microgenia: sagittal split osteotomy",
+      "Plan the nose alone, chin later"
+     ],
+     "a": 0,
+     "ex": "Thirds and fifths describe white faces; almost all black faces have a nasal base wider than the intercanthal distance; the aim is harmony with the patient's own features and ethnicity. Nasofrontal angle 115 to 135, nasofacial 30 to 40, nasolabial 90 to 95 in men and 95 to 110 in women. The chin sits on or near the zero meridian (a line through soft-tissue nasion perpendicular to the Frankfurt horizontal). A weak chin makes the nose look bigger, so assess it before rhinoplasty: microgenia (small chin, normal occlusion: implant or sliding genioplasty) or retrognathia (retruded mandible, class II: orthognathic surgery); look at the bite. Landmarks: nasion, rhinion (thinnest skin), pogonion; photograph in the Frankfurt plane with a 90 to 105 mm lens. Brow medial end on a vertical through the ala; upper lid crease about 11 mm, low or absent in many East Asian lids. Fitzpatrick types III to VI risk pigment change after peels and lasers.",
+     "no": [
+      null,
+      "Normal bite means microgenia.",
+      "Harmony with her own features and ethnicity.",
+      "That is for retrognathia with a class II bite.",
+      "A weak chin makes the nose look bigger."
+     ],
+     "f": [
+      "cu_lm",
+      "cu_pr",
+      "cu_an",
+      "cu_sk"
+     ],
+     "sec": "Facial analysis"
+    }
+   ],
+   "take": "A weak chin with a normal bite is microgenia, corrected with an implant or sliding genioplasty. Assess it before any rhinoplasty, and aim for harmony with the patient's ethnicity rather than one ideal."
+  },
+  {
+   "id": "cu2",
+   "title": "The nose consultation",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 30-year-old white woman has a dorsal hump, underprojected tip (Goode ratio 0.5) and blockage on deep inspiration with lateral wall collapse; she checks her nose in the mirror for hours and has had two previous consultations.",
+   "steps": [
+    {
+     "info": "Goode's method is illustrated.",
+     "img": {
+      "k": "fig:cu15-21",
+      "mod": "Illustration",
+      "cap": "Goode's method: projection is 0.55 to 0.60 of nasal length.",
+      "src": "Cummings Otolaryngology: Head and Neck Surgery, 8th ed. · figure 15.21"
+     },
+     "q": "What must the assessment include?",
+     "o": [
+      "BDD screen, PROM, valve exam",
+      "Proceed after computer imaging alone",
+      "Routine CT for every rhinoplasty",
+      "Goode 0.5 is ideal",
+      "Septum explains it; no valve testing"
+     ],
+     "a": 0,
+     "ex": "Ask about motivation, expectations and body dysmorphic disorder; BDD and unrealistic expectations are the commonest causes of an unhappy outcome after technically sound surgery; every assessment includes a PROM (SCHNOS, NOSE, FACE-Q), a BDD screening questionnaire and a functional valve examination. Projection by the Goode ratio 0.55 to 0.6 of nasal length; columellar show 2 to 4 mm; radix between lash line and crease; base an equilateral triangle with columella to lobule 2:1. Cottle manoeuvre (lateral cheek traction improving the airway) suggests valve collapse; a modified test localises it. Imaging is not routinely needed; avoid NSAIDs; at least six standard photographs.",
+     "no": [
+      null,
+      "Imaging aligns expectations but does not screen BDD or assess the valve.",
+      "Not routinely needed.",
+      "0.55 to 0.6.",
+      "Lateral wall collapse needs Cottle and modified Cottle."
+     ],
+     "f": [
+      "cu_na"
+     ],
+     "sec": "Rhinoplasty"
+    }
+   ],
+   "take": "Every rhinoplasty assessment needs a body dysmorphic disorder screen, a patient-reported outcome measure and a valve examination. BDD and unrealistic expectations are the commonest causes of an unhappy patient after sound surgery."
+  },
+  {
+   "id": "cu3",
+   "title": "The hump: resect or preserve?",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A surgeon plans to remove a 4 mm dorsal hump on a well-shaped dorsum en bloc; a second patient, after a previous hump resection, has an inverted V and valve narrowing; a third needs structural reconstruction of a collapsed L-strut for a revision saddle nose with little septum left.",
+   "steps": [
+    {
+     "info": "Dorsal preservation is illustrated.",
+     "img": {
+      "k": "fig:cu31-17",
+      "mod": "Illustration",
+      "cap": "Dorsal preservation: push-down and let-down.",
+      "src": "Cummings Otolaryngology: Head and Neck Surgery, 8th ed. · figure 31.17"
+     },
+     "q": "Which plan fits the three patients, in order?",
+     "o": [
+      "Preservation; spreaders; costal cartilage",
+      "Joseph resection without spreaders",
+      "Silicone dorsal implant for the saddle",
+      "Conchal cartilage for dorsal support",
+      "Revise at 3 months"
+     ],
+     "a": 0,
+     "ex": "Removing a hump in one piece destroys the keystone junction of nasal bones, upper laterals and septum, risking middle vault collapse, an inverted V and internal valve narrowing; hence spreader grafts or flaps. Dorsal preservation (Daniel) suits a well-shaped dorsum with a hump: a septal strip removed then push-down or let-down of the bony pyramid. Grafts: septal cartilage first, leaving a 10 to 15 mm L-strut; conchal gives shape not support; costal (sixth rib) is plentiful for revisions and saddle noses but warps; synthetic implants carry infection up to 24% and extrusion up to 25%. Preserve and conserve, not resect and regret. Revision rate 5 to 15%; wait about a year, trying taping, massage or triamcinolone first.",
+     "no": [
+      null,
+      "Risks middle vault collapse.",
+      "Infection up to 24%, extrusion up to 25%.",
+      "Shape, not support.",
+      "Wait about a year."
+     ],
+     "f": [
+      "cu_gf",
+      "cu_pv"
+     ],
+     "sec": "Rhinoplasty"
+    }
+   ],
+   "take": "Preserve a well-shaped dorsum rather than resecting the hump; if you do resect, use spreader grafts to avoid an inverted V. Rebuild a saddle nose with costal cartilage, not silicone, and wait about a year before revising."
   }
  ]
 }
