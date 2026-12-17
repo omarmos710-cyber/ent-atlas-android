@@ -18,13 +18,21 @@
   "v2": "Table: longitudinal has a torn drum, conductive loss, less vertigo, palsy 10 to 20% often delayed; transverse has haemotympanum behind an intact drum, sensorineural loss, severe vertigo, palsy about 50% often immediate",
   "v3": "Otic capsule sparing (commonest) or violating (about 6%, far more facial palsy, sensorineural loss, CSF leak and meningitis); in 820 fractures capsule-violating ones had far more complications, and later comparisons showed this scheme predicts outcome better; Dhingra teaches the old scheme, Lee the capsule scheme",
   "m1": "On call: trauma protocols, document facial function before sedation, look for haemotympanum, canal step, CSF and nystagmus, do not syringe, probe or pack, HRCT and CTA if needed",
-  "m2": "CSF leak: most stop in one to two weeks with head up, bed rest, stool softeners and no nose blowing; no prophylactic antibiotics (Cochrane); lumbar drain or repair if persistent; pneumococcal vaccination for capsule-violating fractures and advice about fever and headache",
+  "m2": "CSF leak: most stop in one to two weeks with head up, bed rest, stool softeners and no nose blowing; no prophylactic antibiotics (Cochrane); lumbar drain or repair if persistent; pneumococcal vaccination (PCV20) for any CSF leak or capsule-violating fracture and advice about fever and headache",
   "m3": "Immediate complete palsy with nerve injury is explored; delayed palsy gets steroids (prednisolone 1 mg/kg, maximum about 60 mg) and serial ENoG; Sunnybrook records synkinesis better than House-Brackmann",
   "m4": "Haemotympanum clears in weeks; a conductive loss persisting at six to eight weeks suggests ossicular injury, explored and reconstructed; sensorineural loss gets aids or a cochlear implant",
   "m5": "Vertigo: short-term sedatives then vestibular rehabilitation; repositioning for post-traumatic BPPV",
   "cx1": "Complications: meningitis early or years later, permanent deafness, facial palsy, late cholesteatoma from trapped skin, chronic vertigo and fistula, carotid injury",
   "cx2": "Otic capsule bone heals only by fibrous union, so leaks recur, meningitis can occur years later, and meningoceles or encephaloceles present late",
-  "pit": "Pitfalls: not recording facial function before sedation, syringing or packing a bleeding ear, assuming a conductive loss is permanent before the blood clears, missing late meningitis or cholesteatoma"
+  "pit": "Pitfalls: not recording facial function before sedation, syringing or packing a bleeding ear, assuming a conductive loss is permanent before the blood clears, missing late meningitis or cholesteatoma",
+  "cu_ep": "Temporal bone involved in 30 to 70% of head injuries, true fracture 14 to 22%; intracranial injury the rule; about 60% open; bilateral 9 to 20%; children more intracranial complications (58%), less facial palsy, conductive losses recover in six weeks",
+  "cu_cf": "Haemotympanum commonest; never irrigate or pack the canal unless bleeding; uncontrolled bleeding carotid; torn canal stenosis and cholesteatoma risk, stent when narrowing starts; scutum gap traps skin; Weber to fractured side capsule-sparing, away capsule-violating; BPPV commonest vertigo after head injury; no fistula test acutely",
+  "cu_fn": "Facial palsy about 7% overall (Cummings), capsule-violating 30 to 50%, sparing 6 to 14%; delayed onset 73%, good prognosis; delayed diagnosis (unknown onset, up to 10%) managed as immediate, test grimace or corneal reflex; perigeniculate 80 to 93%, second lesion possible",
+  "cu_csf": "CSF leak about 17%, 28% start after a week; beta-2 transferrin or beta-trace, not glucose strips; HRCT shows defect in about 70%, cisternography, intrathecal fluorescein low dose; 57 to 85% stop within a week conservatively; no routine prophylactic antibiotics (Cochrane); lumbar drain after 5 days, closure after 7 to 10; meningitis 1% no leak, 5 to 11% under 7 days, 55 to 88% over 7 days",
+  "cu_ct": "Temporal bone CT only for facial palsy, CSF leak, vascular injury, disrupted canal roof, planned surgery, not hearing loss alone; pneumolabyrinth profound loss; carotid canal fracture carotid injury 18 to 35%, CTA with any neurological deficit; otic capsule sparing vs violating (2.5 to 6%) predicts outcome better",
+  "cu_rp": "Repair: capsule violating dead ear subtotal petrosectomy blind sac, fat; sparing lateral tegmen mastoidectomy fascia fat; medial tegmen or herniation middle fossa; pneumococcal vaccine (PCV20) for any CSF leak or capsule-violating fracture",
+  "cu_fm": "Facial path: penetrating immediate complete explore; delayed or incomplete steroids observe; immediate or unknown complete ENoG from day 3, 90 to 95% within 14 days offer exploration and decompression; cut nerve repair or great auricular graft; delayed onset 94% complete recovery; steroids no trial, increased mortality in TBI trial; Sunnybrook",
+  "cu_os": "80% conductive losses resolve; persisting 6 to 8 weeks explore; incudostapedial separation 82%, incus dislocation 57%, stapes crura 30%; surgery if over 30 dB for over 2 months, not only hearing ear, not bone 30 dB worse; gap within 10 dB in about 78%"
  },
  "cases": [
   {
@@ -392,6 +400,131 @@
     }
    ],
    "take": "A blow to the back of the head with deafness, violent vertigo and an immediate palsy is a capsule-violating fracture. Confirm the leak with beta-2 transferrin, give no prophylactic antibiotics, test the nerve, vaccinate, and warn about late meningitis."
+  },
+  {
+   "id": "cu1",
+   "title": "Clear fluid after the fall",
+   "kind": "On-call",
+   "level": "Hard",
+   "stem": "A 30-year-old fell 4 m; he has a haemotympanum and a salty trickle down the throat worse on leaning forward; HRCT shows a capsule-sparing fracture through the lateral tegmen; on day 6 it still leaks; the ED doctor has started prophylactic antibiotics and syringed blood from the canal.",
+   "steps": [
+    {
+     "info": "The Cummings leak algorithm is shown; its antibiotic box predates the Cochrane review, and prophylactic antibiotics are no longer routine.",
+     "img": {
+      "k": "fig:cu146-13",
+      "mod": "Illustration",
+      "cap": "Management of a traumatic CSF leak (Cummings).",
+      "src": "Cummings Otolaryngology: Head and Neck Surgery, 8th ed. · figure 146.13"
+     },
+     "q": "How do you confirm the fluid, what about antibiotics, and what is the next step on day 6?",
+     "o": [
+      "Beta-2 transferrin; no routine antibiotics; lumbar drain",
+      "Glucose strip; no routine antibiotics; observe a month",
+      "Beta-2 transferrin; routine antibiotics; observe a month",
+      "Glucose strip; routine antibiotics; lumbar drain",
+      "Beta-2 transferrin; routine antibiotics; tegmen repair now"
+     ],
+     "a": 0,
+     "ex": "A CSF leak complicates about 17% of fractures; 28% start more than a week later; flow increases on leaning forward. Confirm with beta-2 transferrin or beta-trace protein; glucose strips give false positives. HRCT shows the defect in about 70%; cisternography or low-dose intrathecal fluorescein if not. Conservative care (head up, bed rest, stool softeners, no nose blowing) stops 57 to 85% within a week. Routine prophylactic antibiotics are not recommended (Cochrane, Ratilal 2015; meta-analyses disagree). Lumbar drain if the leak lasts more than 5 days, closure if more than 7 to 10. Meningitis: 1% without a leak, 5 to 11% if under 7 days, 55 to 88% over 7 days; S. pneumoniae and H. influenzae. Never irrigate or pack the canal unless bleeding demands it. Repair: capsule-sparing lateral tegmen by mastoidectomy, fascia and fat; medial tegmen or brain herniation by combined middle fossa approach; capsule-violating with a dead ear by subtotal petrosectomy and blind sac. Pneumococcal vaccination (PCV20) for anyone with a CSF leak, and after any capsule-violating fracture.",
+     "no": [
+      null,
+      "Glucose strips give false positives; drain after 5 days.",
+      "No routine prophylaxis; drain after 5 days.",
+      "Glucose strips give false positives; no routine prophylaxis.",
+      "No routine prophylaxis; drain first, close if it lasts beyond 7 to 10 days."
+     ],
+     "f": [
+      "cu_csf",
+      "cu_rp",
+      "cu_cf"
+     ],
+     "sec": "Management"
+    }
+   ],
+   "take": "Confirm a traumatic CSF leak with beta-2 transferrin, not glucose strips. Routine prophylactic antibiotics aren't recommended; add a lumbar drain after 5 days and close a leak lasting more than 7 to 10 days."
+  },
+  {
+   "id": "cu2",
+   "title": "Capsule, carotid and face",
+   "kind": "On-call",
+   "level": "Hard",
+   "stem": "An intubated 45-year-old after a car crash has an occipital fracture crossing the otic capsule with pneumolabyrinth and extending through the carotid canal; nobody examined his face before intubation and he now has a complete right palsy.",
+   "steps": [
+    {
+     "info": "A carotid canal fracture in another patient is shown.",
+     "img": {
+      "k": "fig:cu146-10",
+      "mod": "CT",
+      "cap": "A fracture through the carotid canal on axial CT.",
+      "src": "Cummings Otolaryngology: Head and Neck Surgery, 8th ed. · figure 146.10"
+     },
+     "q": "Classify the fracture and its hearing, decide on vascular imaging, and say how to manage the palsy.",
+     "o": [
+      "Violating, profound loss; CTA; as immediate onset",
+      "Sparing, conductive loss; no CTA; as immediate onset",
+      "Sparing, conductive loss; CTA; as delayed onset",
+      "Violating, profound loss; no CTA as no deficit; as delayed",
+      "Violating, profound loss; CTA; ENoG on day 1"
+     ],
+     "a": 0,
+     "ex": "Classify by the otic capsule: violating fractures (2.5 to 6%) cause sensorineural loss almost always, facial palsy in 30 to 50%, more CSF leaks and lifelong meningitis risk; sparing fractures cause conductive or mixed loss and palsy in 6 to 14%. Pneumolabyrinth predicts profound loss. Carotid canal fractures carry carotid injury in 18 to 35%; CT angiography in most centres and always with any neurological deficit. Temporal bone CT is for palsy, leak, vascular injury, a disrupted canal roof or planned surgery, not hearing loss alone. Palsy about 7% overall; delayed onset (73% of palsies) recovers well; up to 10% have unknown onset because nobody looked before intubation, and they are managed as immediate. Even in coma, a grimace to pain or a corneal reflex shows facial movement. The perigeniculate region is injured in 80 to 93%.",
+     "no": [
+      null,
+      "The capsule is broken; carotid canal fracture needs CTA.",
+      "Capsule broken: sensorineural; unknown onset is managed as immediate.",
+      "Intubated, so a deficit cannot be excluded; unknown onset as immediate.",
+      "ENoG cannot separate block from transection before day 3."
+     ],
+     "f": [
+      "cu_ct",
+      "cu_fn",
+      "cu_ep"
+     ],
+     "sec": "Subtypes and variants"
+    }
+   ],
+   "take": "An occipital blow breaking the otic capsule means profound sensorineural loss, and a carotid canal fracture needs CT angiography. A palsy nobody checked before intubation is managed as immediate onset."
+  },
+  {
+   "id": "cu3",
+   "title": "Exploring the face, fixing the ossicles",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A patient with immediate complete palsy after blunt injury shows 95% degeneration on ENoG on day 10; another with a capsule-sparing fracture has a 40 dB conductive loss at 3 months with a dislocated incus, normal bone conduction and a normal other ear; a third, with a delayed palsy, is in the ICU with a severe brain injury.",
+   "steps": [
+    {
+     "info": "A dislocated incus in another patient is shown.",
+     "img": {
+      "k": "fig:cu146-14",
+      "mod": "Otoscopy",
+      "cap": "A dislocated incus pushing through the drum after a temporal bone fracture.",
+      "src": "Cummings Otolaryngology: Head and Neck Surgery, 8th ed. · figure 146.14"
+     },
+     "q": "What fits each?",
+     "o": [
+      "Offer decompression; ossiculoplasty; cautious steroids",
+      "Observe; ossiculoplasty; high-dose steroids",
+      "Offer decompression; wait a year; high-dose steroids",
+      "Observe; wait a year; cautious steroids",
+      "Repeat ENoG at day 21; aid only; explore delayed palsy"
+     ],
+     "a": 0,
+     "ex": "Traumatic palsy path: penetrating immediate complete, explore at once; delayed or incomplete, observe with steroids unless contraindicated; immediate or unknown onset complete after blunt injury, ENoG or EMG from day 3; loss of stimulability or 90 to 95% degeneration within 14 days, offer exploration and total decompression; cut nerve, direct repair or great auricular graft. Delayed onset recovers to HB I or II in nearly all (94%). Complete palsy: conservative series about 75% good, decompression series about 60% (not comparable). No trial supports steroids, and a large trial in traumatic brain injury found steroids increased mortality. About 80% of conductive losses resolve; a loss persisting 6 to 8 weeks suggests ossicular injury: incudostapedial separation 82%, incus dislocation 57%, stapes crura 30%. Operate when over 30 dB for more than 2 months, not on an only hearing ear, and not if bone conduction is more than 30 dB worse; the gap closes to within 10 dB in about 78%.",
+     "no": [
+      null,
+      "95% degeneration within 14 days: offer exploration; steroids raised mortality in TBI.",
+      "A gap over 30 dB beyond 2 months: ossiculoplasty; steroids cautious in TBI.",
+      "Offer decompression; repair the ossicles now.",
+      "Decide within 14 days; ossiculoplasty; delayed palsy recovers without surgery."
+     ],
+     "f": [
+      "cu_fm",
+      "cu_os"
+     ],
+     "sec": "Management"
+    }
+   ],
+   "take": "Offer decompression when ENoG shows 90 to 95% degeneration within 14 days of an immediate complete palsy. Repair ossicles when a conductive loss over 30 dB lasts beyond 2 months, and be cautious with steroids after brain injury."
   }
  ]
 }

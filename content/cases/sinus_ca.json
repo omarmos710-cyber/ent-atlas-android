@@ -31,7 +31,16 @@
   "on3": "Olfactory neuroblastoma: craniofacial or endoscopic resection with radiotherapy; up to 20% spread to the neck, sometimes late, so long-term neck surveillance",
   "mm1": "Mucosal melanoma: older adults, septum or lateral wall, pigmented or amelanotic, bleeding, blood and lymph spread, poor prognosis; wide excision and radiotherapy; TNM starts at T3 (mucosal disease), T4a deep tissue, cartilage, bone or skin, T4b brain, dura, skull base, lower cranial nerves, masticator space, carotid, prevertebral space or mediastinum",
   "ot1": "Other malignancies: NK/T-cell lymphoma, extramedullary plasmacytoma, rhabdomyosarcoma in children; SNUC aggressive with intracranial and nodal spread, responds to induction chemotherapy then chemoradiotherapy, surgery when response is poor (responders best with chemoradiotherapy, non-responders with surgery then chemoradiotherapy); NUT carcinoma (NUTM1 rearrangement) in young adults with very poor prognosis; neuroendocrine carcinoma treated with chemotherapy and radiotherapy",
-  "pt1": "Pitfalls: months of antibiotics for one-sided sinus symptoms; removing a one-sided polyp without histology; calling cheek numbness sinusitis"
+  "pt1": "Pitfalls: months of antibiotics for one-sided sinus symptoms; removing a one-sided polyp without histology; calling cheek numbness sinusitis",
+  "cu_ep": "Sinonasal cancer under 1%, maxillary 50 to 70%; men twice; neck 3 to 20%, distant 17 to 25%; SCC commonest 40 to 50% (Cummings), HPV 25 to 30% test all; intestinal-type adenocarcinoma wood dust up to 900-fold, latency 40 years; adenoid cystic perineural, late recurrence; ONB best, SSTR2; SNUC IDH2, induction responders chemoradiation; mucosal melanoma always T3+, NRAS; NUT under 12 months; rhabdomyosarcoma children biopsy and chemoradiation; WHO 2022 SWI/SNF, HPV-related multiphenotypic",
+  "cu_ap": "One-sided blockage commonest; endoscopy then imaging before biopsy; MRI separates tumour from secretions, excludes cephalocele; never biopsy suspected angiofibroma; discuss switch to external",
+  "cu_ip1": "Papillomas inverted, oncocytic (KRAS), exophytic (septum, HPV 6/11); inverted men 40 to 70, lateral wall; EGFR mutations; malignancy 5 to 15%, smokers 26.4% vs 2.8%; CT focal hyperostosis at attachment; MRI convoluted cerebriform pattern",
+  "cu_ip2": "Endoscopic gold standard, recurrence 13.8% vs 18.7% external; pedicle-oriented drill only insertion, but multiple maxillary insertions or dysplasia need wider; prelacrimal, TuNa-saving, Sturmann-Canfield; frontal Draf IIb/III or osteoplastic; follow-up endoscopy 4-monthly 2 years to 10 years; risks incomplete, smoking, dysplasia, Krouse 3",
+  "cu_va": "Lobular capillary haemangioma anterior septum, adolescent boys and pregnancy (30%), bleeding 75%, excise base submucosal, regress after delivery; schwannoma S-100; REAH olfactory cleft CK7 with p63; chondromesenchymal hamartoma DICER1",
+  "cu_bo": "Osteoma 3% of CTs, ethmoid 55%, frontal 37.5%; multiple Gardner APC; watch asymptomatic, operate symptomatic; cavitation eggshell; Draf III; fibrous dysplasia ground glass, McCune-Albright, operate for symptoms after maturity, no prophylactic optic decompression (visual loss 43%), no radiotherapy, bisphosphonates; ossifying fibroma eggshell rim wide resection, psammomatoid recurs; ABC fluid-fluid USP6",
+  "cu_mx1": "Suspicion over 50, insidious, no previous sinusitis; blockage 61%, pain, bleeding; epiphora, diplopia, trismus pterygoids, numbness perineural V2 V3, hearing loss unresectable; CT bone, MRI T2 secretions bright, perineural fat-suppressed T1, dura; orbit PPV 48% judged at surgery; PET distant; biopsy via natural route not Caldwell-Luc, exclude encephalocele",
+  "cu_mx2": "Surgery plus radiotherapy best (DFS 53% vs 6%); exenterate only through periorbita into fat or muscle; inoperable distant, brain, central skull base, both optic nerves, cavernous, carotid, marked trismus; endoscopic equivalent with clear margins, segmental; limits skin, frontal bone, dura lateral to mid-orbit, brain over 2 cm, carotid, palate, orbit; nasoseptal flap; Brown and Shaw classes, obturator vs free flap (fibula, DCIA, scapula); IMRT avoids eye toxicity (35% conventional); survival T1 94% T4 27%; positive margins, intracranial, histology predict",
+  "cu_onb": "ONB olfactory epithelium, peaks second and sixth decades, dumb-bell, Kadish poor, Dulguerov; DOTATATE PET; resection plus radiotherapy; neck 20 to 25% late; endoscopic better survival, fewer complications in meta-analysis (selection bias)"
  },
  "cases": [
   {
@@ -787,6 +796,221 @@
     }
    ],
    "take": "A friable septal mass in pregnancy is a haemangioma, while a dark one in an older adult is melanoma. SNUC is treated by its response to induction chemotherapy, and a fast-growing nasal mass in a small child suggests rhabdomyosarcoma."
+  },
+  {
+   "id": "cu1",
+   "title": "Histology drives everything",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "Three sinonasal cancers: a 62-year-old cabinet maker with an ethmoid adenocarcinoma with CDX2 and CK20-positive intestinal-like glands; a 55-year-old with a squamous carcinoma that is p16 and HPV-positive; a 50-year-old with a high-grade undifferentiated tumour with an IDH2 mutation that shrank on induction chemotherapy.",
+   "steps": [
+    {
+     "q": "Name the first tumour and cause, the HPV effect in the second, and the best treatment for the third.",
+     "o": [
+      "Wood-dust ITAC; HPV better; SNUC chemoradiation",
+      "Salivary type; HPV worse; SNUC chemoradiation",
+      "Wood-dust ITAC; HPV worse; SNUC surgery anyway",
+      "Salivary type; HPV better; SNUC surgery anyway",
+      "Leather-dust SCC; HPV irrelevant; SNUC observe"
+     ],
+     "a": 0,
+     "ex": "Sinonasal cancer: under 1% of cancers, maxillary sinus 50 to 70%, men twice, neck metastases 3 to 20%, distant 17 to 25%. SCC is commonest (40 to 50% in Cummings; over 80% in older texts); 25 to 30% HPV positive (younger, better survival but locally aggressive): test every case. Intestinal-type adenocarcinoma: ethmoid and nasal cavity, wood dust (up to 900-fold, latency about 40 years), about 50% at 5 years. Adenoid cystic: perineural spread, late recurrence for decades. Olfactory neuroblastoma: best outlook, SSTR2 positive in 82%. SNUC: IDH2 in about 82%; responders to induction chemotherapy do better with chemoradiation than surgery. Mucosal melanoma: always at least T3, NRAS. NUT carcinoma under 12 months. Rhabdomyosarcoma in children: biopsy and chemoradiation. WHO 2022 added SWI/SNF-deficient and HPV-related multiphenotypic carcinomas. Image before biopsy (MRI separates tumour from secretions, excludes cephalocele); never biopsy a suspected angiofibroma.",
+     "no": [
+      null,
+      "Intestinal type from wood dust; HPV-positive does better.",
+      "HPV-positive does better; induction responders do better with chemoradiation.",
+      "Intestinal type from wood dust; responders do better with chemoradiation.",
+      "ITAC from wood dust; test HPV in every case; treat SNUC."
+     ],
+     "f": [
+      "cu_ep",
+      "cu_ap"
+     ],
+     "sec": "Pathophysiology"
+    }
+   ],
+   "take": "Histology drives treatment: intestinal-type adenocarcinoma follows wood dust, HPV-positive squamous carcinoma does better, and SNUC that responds to induction chemotherapy does better with chemoradiation. Test every squamous carcinoma for HPV."
+  },
+  {
+   "id": "cu2",
+   "title": "Papilloma: where it starts and how to take it",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 55-year-old smoker has a cerebriform unilateral mass from the middle meatus; CT shows focal hyperostosis at two sites on the medial and posterior maxillary walls; biopsy shows inverted papilloma with dysplasia.",
+   "steps": [
+    {
+     "info": "An inverted papilloma in another patient is shown.",
+     "img": {
+      "k": "fig:cu49-1",
+      "mod": "Endoscopy",
+      "cap": "An inverted papilloma protruding from the middle meatus.",
+      "src": "Cummings Otolaryngology: Head and Neck Surgery, 8th ed. · figure 49.1"
+     },
+     "q": "What is the plan?",
+     "o": [
+      "Endoscopic wide; drill; stop smoking; 10 years",
+      "Endoscopic pedicle-only; discharge at 2 years",
+      "Lateral rhinotomy; drill; discharge at 2 years",
+      "Endoscopic polypectomy only; stop smoking; 10 years",
+      "Lateral rhinotomy; pedicle-only; smoking irrelevant"
+     ],
+     "a": 0,
+     "ex": "Papillomas: inverted (EGFR mutations; commonest needing surgery), oncocytic (KRAS), exophytic (anterior septum, HPV 6 and 11). Inverted: men 40 to 70, lateral wall; malignancy 5 to 15%, 26.4% in smokers against 2.8%. CT shows focal hyperostosis at the attachment; MRI the convoluted cerebriform pattern. Endoscopic surgery is gold standard (recurrence 13.8% against 18.7% external). Pedicle-oriented resection drills only the insertion, but multiple maxillary insertions or dysplasia need the wider resection. Frontal disease: Draf IIb or III or osteoplastic flap. Follow-up endoscopy every 4 months for 2 years, then 6-monthly to 5 years, yearly to 10. Recurrence risks: incomplete resection, smoking, dysplasia, Krouse 3.",
+     "no": [
+      null,
+      "Dysplasia needs wider resection; follow to 10 years.",
+      "Endoscopic has lower recurrence; follow to 10 years.",
+      "Recurs unless the bone at the insertion is drilled.",
+      "Endoscopic, wide for dysplasia; smoking raises malignancy."
+     ],
+     "f": [
+      "cu_ip1",
+      "cu_ip2"
+     ],
+     "sec": "Inverted papilloma"
+    }
+   ],
+   "take": "Inverted papilloma with dysplasia needs a wide endoscopic resection with drilling of the insertion, not a pedicle-only resection. Smoking multiplies the cancer risk, so stop smoking and follow up for 10 years."
+  },
+  {
+   "id": "cu3",
+   "title": "Bleeding polyps and bony lumps",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 28-year-old at 20 weeks of pregnancy has a friable red mass on the anterior septum bleeding often, needing repeated packing; a 14-year-old has painless maxillary swelling with ground-glass bone and narrowing of the optic canal but normal vision; a 35-year-old has an expansile ethmoid lesion with an eggshell rim.",
+   "steps": [
+    {
+     "info": "This vascular lesion in another patient is shown.",
+     "img": {
+      "k": "fig:cu49-17",
+      "mod": "MRI and endoscopy",
+      "cap": "Lobular capillary haemangioma on MRI and endoscopy.",
+      "src": "Cummings Otolaryngology: Head and Neck Surgery, 8th ed. · figure 49.17"
+     },
+     "q": "What is right?",
+     "o": [
+      "Excise base; observe canal; wide resection",
+      "Cautery only; decompress canal; wide resection",
+      "Excise base; decompress canal; curettage",
+      "Cautery only; observe canal; curettage",
+      "Watch until delivery; radiotherapy; curettage"
+     ],
+     "a": 0,
+     "ex": "Lobular capillary haemangioma (bleeding septal polyp): anterior septum, peaks in adolescent boys and pregnant women (about 30% of affected women pregnant), bleeding in 75%; excise at the base in the submucosal plane; pregnancy lesions may regress after delivery. Osteoma: about 3% of CTs, ethmoid commonest (55%) then frontal; multiple suggests Gardner syndrome; watch asymptomatic ones, remove symptomatic by cavitation. Fibrous dysplasia: ground glass, first two decades, McCune-Albright with café-au-lait and endocrinopathy; operate for symptoms after maturity; no prophylactic optic canal decompression (permanent visual loss in 43% in one review); no radiotherapy; bisphosphonates for pain. Ossifying fibroma: eggshell rim, wide resection, psammomatoid type recurs. Aneurysmal bone cyst: fluid-fluid levels, USP6.",
+     "no": [
+      null,
+      "Cautery lets it recur; prophylactic decompression risks vision (43%).",
+      "Decompression not advised; ossifying fibroma needs wide resection.",
+      "Excise at the base; resect the fibroma widely.",
+      "Repeated packing needs excision; never radiotherapy; wide resection."
+     ],
+     "f": [
+      "cu_va",
+      "cu_bo"
+     ],
+     "sec": "Benign bony tumours"
+    }
+   ],
+   "take": "Excise a bleeding septal haemangioma at its base, because cautery alone lets it recur. Don't decompress a narrowed optic canal in fibrous dysplasia while vision is normal, and resect an ossifying fibroma widely."
+  },
+  {
+   "id": "cu4",
+   "title": "Staging the maxillary cancer",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 65-year-old has cheek numbness, epiphora, trismus and a maxillary mass; MRI shows V2 enlarged and enhancing on fat-suppressed post-contrast T1 back to Meckel's cave, and intermediate-signal tissue replacing the medial pterygoid; bright T2 signal fills the frontal sinus.",
+   "steps": [
+    {
+     "q": "Which interpretation is right?",
+     "o": [
+      "Perineural; pterygoids; frontal is secretions",
+      "Perineural; masseter only; frontal is tumour",
+      "Normal nerve; pterygoids; frontal is tumour",
+      "Normal nerve; masseter only; frontal is secretions",
+      "Reactive nerve; TMJ ankylosis; frontal mucocele"
+     ],
+     "a": 0,
+     "ex": "Suspicion rests on age over 50, insidious onset and no previous sinusitis. Symptoms: blockage 61%, pain, bleeding; epiphora (nasolacrimal), diplopia (orbit), trismus (pterygoids), numbness (perineural along V2 or V3 to Meckel's cave), hearing loss (Eustachian tube, unresectability). CT shows bone; MRI: tumour intermediate on T2, secretions bright; fat-suppressed post-contrast T1 shows perineural spread; thick enhancing dura means extradural spread. Orbital invasion PPV only about 48%, judged at surgery. PET for distant staging. Biopsy through natural routes, not Caldwell-Luc; exclude encephalocele or vascular tumour first. Öhngren's line: suprastructure worse.",
+     "no": [
+      null,
+      "Trismus means pterygoid invasion; bright T2 is secretions.",
+      "Enhancing V2 is perineural spread; bright T2 is secretions.",
+      "Enhancing V2 is perineural; trismus is pterygoid invasion.",
+      "Perineural spread; pterygoid invasion; retained secretions."
+     ],
+     "f": [
+      "cu_mx1"
+     ],
+     "sec": "Carcinoma of the maxillary sinus"
+    }
+   ],
+   "take": "Trismus means pterygoid invasion, and nerve enhancement back to Meckel's cave means perineural spread. Bright T2 signal is retained secretions, not tumour, and the orbit is judged at surgery."
+  },
+  {
+   "id": "cu5",
+   "title": "Can it come out, and how?",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 60-year-old has an ethmoid adenocarcinoma reaching the dura medially without brain invasion, treated by a team experienced in endoscopic skull base surgery; another has a maxillary adenocarcinoma invading through periorbita into orbital fat and the inferior rectus; a third has cavernous sinus invasion.",
+   "steps": [
+    {
+     "q": "What is right?",
+     "o": [
+      "Endoscopic; exenteration; inoperable",
+      "Endoscopic; floor reconstruction only; resect cavernous",
+      "Open craniofacial; spare the eye; inoperable",
+      "Open craniofacial; exenteration; resect cavernous",
+      "Radiotherapy alone; spare the eye; inoperable"
+     ],
+     "a": 0,
+     "ex": "Surgery with clear margins then radiotherapy gives the best control (5-year DFS 53% against 6% with radiotherapy alone). Exenterate only when tumour passes through the periorbita into fat or muscle; floor erosion alone needs maxillectomy with floor reconstruction. Inoperable: distant metastases, gross brain invasion, central skull base, both optic nerves, cavernous sinus, carotid encasement, marked trismus. Endoscopic resection is now equivalent for most tumours with clear margins, by planned segmental resection; limits: skin, frontal bone, dura lateral to mid-orbit, brain over 2 cm, carotid, palate, orbital muscle. Nasoseptal flap for dural defects. Palatal defects: Brown and Shaw classes; obturator or free flap (fibula, DCIA, scapula). IMRT avoids the eye toxicity (35%) of conventional radiotherapy. Survival: T1 94%, T4 27%; positive margins, intracranial extent and aggressive histology predict.",
+     "no": [
+      null,
+      "Fat and muscle invasion needs exenteration; cavernous sinus is inoperable.",
+      "Endoscopic suits with experience and clear margins; exenterate.",
+      "Endoscopic is equivalent here; cavernous sinus is inoperable.",
+      "Surgery plus radiotherapy where resectable; exenterate."
+     ],
+     "f": [
+      "cu_mx2"
+     ],
+     "sec": "Carcinoma of the maxillary sinus"
+    }
+   ],
+   "take": "Medial dura without brain invasion can be resected endoscopically with clear margins. Exenterate only when tumour is through the periorbita into fat or muscle, and cavernous sinus invasion is inoperable."
+  },
+  {
+   "id": "cu6",
+   "title": "High in the nose, and the neck years later",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 45-year-old has unilateral obstruction, epistaxis and anosmia from a mass high in the nose extending through the cribriform plate in a dumb-bell shape; DOTATATE PET is avid.",
+   "steps": [
+    {
+     "q": "What is it, and what follow-up does it need?",
+     "o": [
+      "ONB; resection plus RT; long neck surveillance",
+      "ONB; radiotherapy alone; no neck follow-up",
+      "SNUC; induction; no neck follow-up",
+      "ONB; resection plus RT; discharge at 2 years",
+      "Melanoma; immunotherapy; Kadish staging"
+     ],
+     "a": 0,
+     "ex": "Olfactory neuroblastoma arises from the olfactory epithelium at the roof of the nose, peaks in the second and sixth decades, and may extend through the cribriform plate as a dumb-bell. Kadish staging discriminates poorly, so the Dulguerov TNM-based system is often preferred; somatostatin-receptor PET (DOTATATE) helps staging and follow-up. Craniofacial or endoscopic resection with radiotherapy; up to 20 to 25% spread to the neck, sometimes late, so long-term neck surveillance. In a meta-analysis endoscopic resection had better survival and fewer complications, with selection bias.",
+     "no": [
+      null,
+      "Resection plus radiotherapy; late neck disease 20 to 25%.",
+      "Avid somatostatin receptors and olfactory origin: ONB.",
+      "Neck metastases can appear late.",
+      "ONB; Kadish discriminates poorly; Dulguerov preferred."
+     ],
+     "f": [
+      "cu_onb"
+     ],
+     "sec": "Olfactory neuroblastoma"
+    }
+   ],
+   "take": "A dumb-bell mass through the cribriform plate with anosmia is olfactory neuroblastoma. Resect and irradiate it, then watch the neck for years because nodes can appear late."
   }
  ]
 }

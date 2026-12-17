@@ -17,7 +17,14 @@
   "p3": "Superior canal dehiscence also gives autophony, but with vertigo or a conductive gap and an intact stapedial reflex; audiogram with reflexes, CT if suspected",
   "p4": "Reassurance (most settle), stop decongestants, regain weight, saline drops head tilted, stop oestrogen if implicated; grommet, filler injection or plugging if persistent; balloon dilation not for patulous tube",
   "b1": "Barotrauma: on descent a tube that fails to open locks at about 90 mm Hg, causing pain, effusion, haemorrhage or perforation",
-  "pit": "Pitfalls: missing nasopharyngeal carcinoma in an adult with one-sided fluid, decongestants for a patulous tube, Valsalva with an infected nose or atrophic drum"
+  "pit": "Pitfalls: missing nasopharyngeal carcinoma in an adult with one-sided fluid, decongestants for a patulous tube, Valsalva with an infected nose or atrophic drum",
+  "cu_an": "Adult tube about 36 mm, bony third, cartilaginous two-thirds; narrowest just on cartilaginous side of junction, where balloon stops; carotid medial to bony tube, dehiscent about 2%; dura about 3.6 mm above; tensor veli palatini (V3) main dilator, levator (vagus) rotates torus; open 0.3 to 0.5 s per swallow; venous pressure aids closure so lying down helps patulous; mucociliary clearance active; middle ear gas like venous blood",
+  "cu_in": "Infant tube about 17.5 mm, nearly horizontal 10 degrees, floppy cartilage; adult pattern by about 7; cleft palate shorter, horizontal, weak tensor anchoring; Down syndrome poor tone",
+  "cu_dx": "Pressure tests (tubomanometry, sonotubometry, inflation-deflation) poorly reproducible; pneumatic otoscopy negative pressure is current dysfunction; dynamic endoscopy angled scope, ka-ka-ka, swallow, yawn, grades I to IV, lateral adenoid can thrust torus; adult unilateral: nasopharynx and contrast imaging",
+  "cu_af": "Aural fullness differential: obstructive, patulous (breathing autophony), third window (voice and eye movements, not breathing), hydrops, TMJ, vestibular migraine; fullness despite Valsalva or grommet probably not the tube; modified Valsalva safer",
+  "cu_ob": "Obstructive: mucosal inflammation commonest (colds, allergy, LPR, CRS, adenoid, tubal tonsil, smoking); barochallenge-induced with normal drum between; treat nose, autoinflation, grommet; nasal steroids alone little proven effect; balloon indications 3 months symptoms, failed medical treatment, plus effusion or retraction or barochallenge, plus endoscopic tubal pathology; cartilaginous only, stops at isthmus; crushes lymphoid tissue, regenerates in 5 weeks; risks emphysema, patulous, carotid injury; CT after skull base surgery or fracture",
+  "cu_pt1": "Patulous: weight loss, pregnancy, OCP, MS, but most allergy or reflux with mucosal atrophy; autophony voice and breathing, relieved lying down or head between knees; drum moves with respiration through same nostril; worse with exercise, caffeine, decongestants; sniffing causes retraction and cholesteatoma; examine sitting with symptoms; endoscopy concave membranous wall",
+  "cu_pt2": "Patulous management: reassurance, stop decongestants, caffeine, steroid sprays; regain weight only if underweight; drops head hanging 15 degrees, turned 45; mass loading drum, grommet up to 54%; shim (CT first for carotid); calcium hydroxyapatite injection, Teflon abandoned; valve reconstruction; obliteration last; balloon not for patulous"
  },
  "cases": [
   {
@@ -200,7 +207,7 @@
    "title": "She hears her own breathing",
    "kind": "Clinic",
    "level": "Hard",
-   "stem": "A 29-year-old has lost 15 kg on a strict diet. She now hears her own voice and breathing loudly in the right ear, which is relieved when she lies down or puts her head between her knees. She has been using a decongestant spray for 'blocked ears'.",
+   "stem": "A 29-year-old has lost 15 kg on a strict diet and is now underweight (BMI 17). She now hears her own voice and breathing loudly in the right ear, which is relieved when she lies down or puts her head between her knees. She has been using a decongestant spray for 'blocked ears'.",
    "steps": [
     {
      "q": "What is the diagnosis?",
@@ -309,6 +316,191 @@
     }
    ],
    "take": "Flying with a cold can lock the tube on descent. Avoid flying with a cold; a decongestant for no more than 7 days helps prevent it."
+  },
+  {
+   "id": "cu1",
+   "title": "Anatomy for the balloon",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A surgeon plans balloon tuboplasty and asks where the narrowest point is, which muscle opens the tube, and what lies medial to the bony tube; a 3-year-old with a cleft palate has recurrent effusions.",
+   "steps": [
+    {
+     "info": "The balloon position is illustrated.",
+     "img": {
+      "k": "fig:cu130-6",
+      "mod": "Illustration",
+      "cap": "The balloon dilates only the cartilaginous tube and stops at the isthmus; the carotid lies beside the bony tube.",
+      "src": "Cummings Otolaryngology: Head and Neck Surgery, 8th ed. · figure 130.6"
+     },
+     "q": "Where is the tube narrowest, which muscle opens it, and what lies medial to the bony tube?",
+     "o": [
+      "Cartilaginous side of junction; tensor; carotid",
+      "Cartilaginous side of junction; levator; dura",
+      "Mid-cartilage; tensor; dura",
+      "Pharyngeal orifice; levator; carotid",
+      "Mid-cartilage; salpingopharyngeus; jugular bulb"
+     ],
+     "a": 0,
+     "ex": "The adult tube is about 36 mm, the bony third posterolateral and the cartilaginous two-thirds anteromedial; the narrowest point lies just on the cartilaginous side of the bony–cartilaginous junction (1 to 1.5 mm wide), where a balloon must stop. Medial to the bony tube is the internal carotid (bone dehiscent in about 2%); the middle fossa dura is about 3.6 mm above. Tensor veli palatini (mandibular nerve) is the main dilator; levator veli palatini (vagus) rotates the torus. The tube opens for only 0.3 to 0.5 seconds per swallow; venous pressure aids closure, so lying down relieves a patulous tube. Clearance is mucociliary and active. ",
+     "no": [
+      null,
+      "Tensor opens it; dura lies above, the carotid medial.",
+      "Narrowest at the junction; dura lies above.",
+      "Narrowest at the junction; tensor opens it.",
+      "Narrowest at the junction; tensor; carotid medial."
+     ],
+     "f": [
+      "cu_an"
+     ],
+     "sec": "Applied anatomy"
+    },
+    {
+     "q": "Why does the 3-year-old with a cleft palate get recurrent effusions?",
+     "o": [
+      "Short, horizontal tube; poorly anchored tensor",
+      "Long, steep tube; rigid cartilage",
+      "Short, horizontal tube; overactive levator holds it open",
+      "Patulous tube from loss of fat",
+      "Normal tube; dehiscent carotid canal"
+     ],
+     "a": 0,
+     "ex": "The infant tube is about 17.5 mm, nearly horizontal (about 10 degrees), wide, with floppy cartilage; it refluxes secretions and protects poorly; function approaches the adult pattern by about 7 to 10 years. In cleft palate the tube is shorter and more horizontal, the lateral lamina often underdeveloped and the tensor poorly anchored, so it opens poorly; Down syndrome gives poor muscle tone.",
+     "no": [
+      null,
+      "The infant tube is short and horizontal with floppy cartilage.",
+      "The problem is failure to open, not to close.",
+      "That is an adult patulous cause.",
+      "The carotid has nothing to do with effusion."
+     ],
+     "f": [
+      "cu_in"
+     ],
+     "sec": "Applied anatomy"
+    }
+   ],
+   "take": "The tube is narrowest just on the cartilaginous side of the junction, where the balloon must stop, with the carotid medial to the bony tube. Tensor veli palatini is the main dilator."
+  },
+  {
+   "id": "cu2",
+   "title": "Is it really the tube?",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 40-year-old has a full ear with a normal drum and type A tympanogram; Valsalva pops easily without relief; she hears her eye movements and footsteps, and loud sounds make her dizzy; a grommet placed elsewhere did not help.",
+   "steps": [
+    {
+     "info": "The aural fullness algorithm is illustrated.",
+     "img": {
+      "k": "fig:cu130-5",
+      "mod": "Illustration",
+      "cap": "Working through aural fullness: drum, tympanogram, autophony and endoscopy.",
+      "src": "Cummings Otolaryngology: Head and Neck Surgery, 8th ed. · figure 130.5"
+     },
+     "q": "What is likely, and what next?",
+     "o": [
+      "Third window; CT and VEMPs",
+      "Obstructive ETD; balloon dilation",
+      "Patulous tube; mass loading",
+      "Obstructive ETD; second grommet",
+      "Hydrops; betahistine"
+     ],
+     "a": 0,
+     "ex": "Aural fullness has a differential: obstructive dysfunction (retracted drum, negative pressure, relief on popping), patulous tube (autophony of voice and breathing, drum moving with breathing), third window such as superior canal dehiscence (conductive loss with supranormal bone conduction, autophony of voice and eye movements but not breathing, sound- or pressure-induced vertigo; CT), endolymphatic hydrops, temporomandibular disorder and vestibular migraine. Fullness persisting despite a successful Valsalva or a grommet is probably not the tube. In superior canal dehiscence VEMPs show low thresholds and large amplitudes, and high-resolution CT confirms it. The modified Valsalva is safer. Pressure tests of tubal function are poorly reproducible; negative pressure on pneumatic otoscopy marks current obstruction; dynamic endoscopy (angled scope; 'ka-ka-ka', swallow, yawn) grades inflammation I to IV and shows a lateral adenoid thrusting the torus.",
+     "no": [
+      null,
+      "Normal drum, Valsalva works, grommet failed.",
+      "Breathing autophony would be expected; eye movement autophony is third window.",
+      "Fullness despite a grommet is not the tube.",
+      "No fluctuating low-frequency loss or vertigo for hours; eye-movement autophony points to a third window."
+     ],
+     "f": [
+      "cu_af",
+      "cu_dx"
+     ],
+     "sec": "Diagnosis"
+    }
+   ],
+   "take": "Fullness that persists despite an easy Valsalva or a grommet is probably not the tube. Autophony of eye movements with sound-induced vertigo points to a third window: get CT and VEMPs."
+  },
+  {
+   "id": "cu3",
+   "title": "Balloon or not?",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 38-year-old with allergic rhinitis has had 9 months of fullness and popping, a retracted drum with persistent negative pressure on insufflation and a type C trace despite nasal treatment and autoinflation; dynamic endoscopy shows inflamed, cobblestoned mucosa in the cartilaginous tube; she had skull base surgery years ago.",
+   "steps": [
+    {
+     "info": "Inflammation grades are shown.",
+     "img": {
+      "k": "fig:cu130-4",
+      "mod": "Endoscopy",
+      "cap": "Endoscopic inflammation grades of the Eustachian tube, I to IV.",
+      "src": "Cummings Otolaryngology: Head and Neck Surgery, 8th ed. · figure 130.4"
+     },
+     "q": "What is right?",
+     "o": [
+      "Meets criteria; CT first; cartilaginous only",
+      "Grommet only; MRI first; via the bony tube",
+      "Not a candidate; nasal steroid alone",
+      "Needs effusion first; no imaging; cartilaginous only",
+      "Needs effusion first; CT first; into the bony tube"
+     ],
+     "a": 0,
+     "ex": "Obstructive dysfunction: mucosal inflammation is commonest (colds, allergy, reflux, sinusitis, adenoid, tubal tonsil, smoking); some have only barochallenge-induced symptoms with a normal drum between. Treat the nose and allergy, autoinflation, grommet for effusion or retraction; nasal steroids alone have little proven effect without rhinitis. Balloon criteria: symptoms 3 months or more, failure of medical treatment, endoscopic tubal pathology, plus effusion or retraction with negative pressure (type B or C) or barochallenge symptoms. The balloon goes only into the cartilaginous tube and stops at the isthmus; it crushes inflamed lymphoid tissue and the lining regenerates in about 5 weeks. Risks: emphysema, temporary patulous tube, carotid injury through a false passage. CT first after skull base or ear surgery, fracture or anomalies.",
+     "no": [
+      null,
+      "She meets balloon criteria; CT after skull base surgery; never the bony tube.",
+      "Failed medical treatment with endoscopic pathology: candidate.",
+      "Retraction with negative pressure suffices; CT first after skull base surgery.",
+      "Retraction suffices; never enter the bony tube beside the carotid."
+     ],
+     "f": [
+      "cu_ob"
+     ],
+     "sec": "Obstructive dysfunction"
+    }
+   ],
+   "take": "Persistent obstructive symptoms after failed medical treatment, with tubal pathology on endoscopy, meet balloon criteria. Get CT first after skull base surgery, and keep the balloon in the cartilaginous tube."
+  },
+  {
+   "id": "cu4",
+   "title": "The sniffer and the patulous tube",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 30-year-old runner hears her voice and breathing echo in her left ear during exercise and after coffee, relieved by lying down; she sniffs often; the drum is retracted with an attic pocket; she has had a grommet with partial relief.",
+   "steps": [
+    {
+     "info": "Normal and patulous tubes are shown.",
+     "img": {
+      "k": "fig:cu130-8",
+      "mod": "Endoscopy",
+      "cap": "Endoscopy: the normal convex membranous wall, and the concave wall of a patulous tube.",
+      "src": "Cummings Otolaryngology: Head and Neck Surgery, 8th ed. · figure 130.8"
+     },
+     "q": "What is happening, and what helps?",
+     "o": [
+      "Patulous; sniffing retracts; stop caffeine, mass load",
+      "Obstructive; sniffing harmless; balloon dilation",
+      "Obstructive; sniffing harmless; decongestant spray",
+      "Patulous; sniffing harmless; regain weight",
+      "Obstructive; sniffing retracts; balloon dilation"
+     ],
+     "a": 0,
+     "ex": "Patulous tube: idiopathic, weight loss, pregnancy, oral contraceptives, MS, but most have allergy or reflux with valve mucosal atrophy; long-standing obstruction can turn patulous. Autophony of voice and breathing, relieved lying down or with the head between the knees; worse with exercise, dehydration, caffeine and decongestants; the drum moves with respiration through the same nostril; examine sitting while symptomatic; endoscopy shows a concave membranous wall. Sniffing sucks the valve shut but retracts the drum and can cause effusion and cholesteatoma, mimicking obstruction. Management: reassurance; stop caffeine, decongestants, steroid sprays and diuretics; regain weight only if underweight; drops with the head hanging 15 degrees and turned 45 degrees; mass loading the drum (grommet helps up to 54%; cartilage tympanoplasty lasting); shim (CT first for carotid), calcium hydroxyapatite injection (Teflon abandoned), valve reconstruction, obliteration last. Balloon dilation is not for patulous tube. Partial relief from the grommet supports mass loading; a cartilage tympanoplasty both loads the drum and reinforces the attic pocket.",
+     "no": [
+      null,
+      "Breathing autophony relieved lying down is patulous.",
+      "Breathing autophony relieved lying down is patulous; sniffing retracts; decongestants worsen.",
+      "Sniffing retracts the drum; regain weight only if underweight.",
+      "It is patulous; balloon dilation is not for patulous tube."
+     ],
+     "f": [
+      "cu_pt1",
+      "cu_pt2"
+     ],
+     "sec": "Patulous tube"
+    }
+   ],
+   "take": "Autophony of voice and breathing relieved by lying down is a patulous tube, and habitual sniffing causes retraction. Stop caffeine and decongestants, then try mass loading the drum; balloon dilation is not for patulous tubes."
   }
  ]
 }

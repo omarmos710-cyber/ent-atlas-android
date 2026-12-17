@@ -92,7 +92,13 @@
   "cst2": "CST: abrupt with rigors, both eyes, chemosis and proptosis, sequential III/IV/VI palsies, fixed dilated pupil, reduced V1, papilloedema",
   "cst3": "Orbital cellulitis vs CST: gradual vs abrupt; one eye vs both; moderate vs marked chemosis; swelling vs palsies; pupil normal vs fixed; unwell vs toxic",
   "des1": "Descending infection: pharyngitis, laryngitis, bronchitis; sinus as a focus for distant disease",
-  "pit1": "Pitfalls: antibiotics for every cold; calling an orbital abscess preseptal without checking vision and movement; missing the extradural abscess beneath Pott's puffy tumour"
+  "pit1": "Pitfalls: antibiotics for every cold; calling an orbital abscess preseptal without checking vision and movement; missing the extradural abscess beneath Pott's puffy tumour",
+  "cu_ep": "Only 0.5 to 2% of colds become bacterial; discoloured mucus not bacterial; children 6 to 8 colds a year; S pneumoniae 20 to 45%, H influenzae 20 to 43% (beta-lactamase), Moraxella, S aureus 8 to 11%; anginosus in complicated adolescent disease, intracranial abscess",
+  "cu_dx": "Two of blockage or discharge plus pain or smell loss; bacterial AAO-HNS over 10 days or worsening after 5 to 7 days; EPOS three of fever over 38, double sickening, unilateral, severe pain, raised ESR/CRP; endoscopic middle meatal swab replaces puncture, for failure, immunocompromise, complications; no imaging uncomplicated; odontogenic one-sided or anterior sinuses, periapical abscess, treat the tooth",
+  "cu_ra": "Recurrent acute 4 or more a year each over 7 to 10 days, clear between, one documented by CT or endoscopy; mimics migraine, rhinitis, immune deficiency, examine in attack; surgery criteria 4 episodes, one confirmed, steroid trial, shared decision; AECRS never clears, co-amoxiclav no benefit in trial",
+  "cu_ab": "Watchful waiting mild; co-amoxiclav first line (IDSA), high dose at risk; not macrolides (30% resistance), co-trimoxazole, cephalosporins alone; allergy doxycycline or quinolone US, doxycycline or clarithromycin UK; 10 days or fewer; change if worse at 72 hours; UK phenoxymethylpenicillin five days; oral decongestants not recommended; antihistamines only with allergy",
+  "cu_cx": "Orbital 60 to 80%, intracranial 15 to 20%, bony 5%; valveless ophthalmic veins; orbital under 7, intracranial adolescent boys, frontal source; polymicrobial, anginosus; preseptal oral antibiotics, postseptal admit IV contrast CT ophthalmology; small medial subperiosteal abscess with normal vision IV 48 hours; reduced acuity RAPD or no improvement drain; steroids not for orbital; CT and surgery disagree 15%",
+  "cu_ic": "Intracranial: subdural empyema rapid deterioration emergency; brain abscess 40% normal consciousness, 20% die; extradural mild; contrast MRI; LP only after imaging with focal signs; drain sinus and collection same sitting; steroids may help intracranial"
  },
  "cases": [
   {
@@ -1287,6 +1293,155 @@
     }
    ],
    "take": "Severe from day one counts as bacterial. Know the allergy line (doxycycline or clarithromycin) and the separate pregnancy line (erythromycin)."
+  },
+  {
+   "id": "cu1",
+   "title": "Is this one bacterial?",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 35-year-old has had a cold for 12 days with green discharge and blocked nose that has not improved; another, on day 5, has fever of 39 °C, severe one-sided cheek pain and a raised CRP after initially improving; a third has one-sided maxillary sinusitis that keeps recurring, with a carious upper first molar.",
+   "steps": [
+    {
+     "info": "Odontogenic sinusitis in another patient is shown.",
+     "img": {
+      "k": "fig:cu39-2",
+      "mod": "CT",
+      "cap": "Odontogenic maxillary sinusitis: opaque sinus above a periapical abscess.",
+      "src": "Cummings Otolaryngology: Head and Neck Surgery, 8th ed. · figure 39.2"
+     },
+     "q": "By the American (AAO-HNS) criteria, what fits each?",
+     "o": [
+      "Bacterial; bacterial; treat the tooth",
+      "Viral; bacterial; sinus surgery first",
+      "Bacterial; viral; sinus surgery first",
+      "Viral; viral; treat the tooth",
+      "Viral; bacterial; long antibiotics alone"
+     ],
+     "a": 0,
+     "ex": "Only 0.5 to 2% of viral episodes become bacterial, and discoloured mucus alone does not mean bacteria. American criteria: symptoms beyond 10 days without improvement (EPOS calls persistence alone post-viral), or worsening after 5 to 7 days of improvement. EPOS 2020: at least three of fever over 38 °C, double sickening, one-sided disease, severe local pain, raised ESR or CRP. Organisms: S. pneumoniae 20 to 45%, H. influenzae 20 to 43% (beta-lactamase rising), M. catarrhalis, S. aureus 8 to 11%. Endoscopic middle meatal swab replaces antral puncture; culture for failure, immunocompromise and complications. No imaging for uncomplicated disease. One-sided maxillary or anterior-sinus disease suggests an odontogenic source: CT for a periapical abscess; it will not settle until the tooth is treated.",
+     "no": [
+      null,
+      "By AAO-HNS, over 10 days without improvement is bacterial; treat the tooth.",
+      "Double sickening with fever and raised CRP is bacterial; treat the tooth.",
+      "Both meet bacterial criteria.",
+      "By AAO-HNS, over 10 days is bacterial; antibiotics fail until the tooth is treated."
+     ],
+     "f": [
+      "cu_ep",
+      "cu_dx"
+     ],
+     "sec": "Diagnosis"
+    }
+   ],
+   "take": "Symptoms beyond 10 days without improvement (AAO-HNS; EPOS calls these post-viral unless other criteria are met), or double sickening with fever and one-sided pain, suggest bacterial sinusitis. One-sided maxillary disease after dental work is odontogenic and won't settle until the tooth is treated."
+  },
+  {
+   "id": "cu2",
+   "title": "Which antibiotic, and when to operate",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A UK adult with severe bacterial sinusitis who needs an antibiotic has penicillin anaphylaxis and cannot take doxycycline; another, in the USA, has recurrent episodes: she reports 'sinusitis every month' but no episode has been examined; a third with polyps has flares that never fully clear.",
+   "steps": [
+    {
+     "q": "What is right?",
+     "o": [
+      "Clarithromycin; examine in attack; AECRS",
+      "Co-amoxiclav; operate now; AECRS",
+      "Co-amoxiclav; examine in attack; recurrent acute",
+      "Clarithromycin; operate now; recurrent acute",
+      "Cefalexin; operate now; recurrent acute"
+     ],
+     "a": 0,
+     "ex": "Watchful waiting suits mild disease. When an antibiotic is needed, American guidance: co-amoxiclav first line (beta-lactamase H. influenzae), high dose in at-risk groups; not macrolides (about 30% pneumococcal resistance), co-trimoxazole or cephalosporins alone empirically; penicillin allergy doxycycline or a respiratory quinolone in the US, doxycycline or clarithromycin in the UK (erythromycin in pregnancy); 10 days or fewer; change if worse at 72 hours. UK: phenoxymethylpenicillin for five days. Oral decongestants not recommended; antihistamines only with allergy. Recurrent acute: 4 or more episodes a year, each over 7 to 10 days, clear between, at least one documented by CT or endoscopy; mimics include migraine, rhinitis and immune deficiency, so examine during an attack; surgery criteria include documented episodes, a steroid trial and shared decision-making. Acute exacerbation of CRS never clears between attacks; co-amoxiclav showed no benefit in the only trial.",
+     "no": [
+      null,
+      "Penicillin anaphylaxis; document episodes and try steroid first.",
+      "Penicillin anaphylaxis; never clearing between flares is AECRS.",
+      "Document episodes before surgery; never clearing is AECRS.",
+      "Cephalosporins alone are not used empirically; document episodes first; never clearing is AECRS."
+     ],
+     "f": [
+      "cu_ab",
+      "cu_ra"
+     ],
+     "sec": "Management"
+    }
+   ],
+   "take": "In a UK adult with penicillin anaphylaxis, NICE allows doxycycline or clarithromycin. Confirm recurrent acute sinusitis by examining during an attack before operating, and flares that never fully clear are exacerbations of chronic disease."
+  },
+  {
+   "id": "cu3",
+   "title": "The swollen eye: when to drain",
+   "kind": "On-call",
+   "level": "Hard",
+   "stem": "A 6-year-old has a swollen, red left eye with proptosis and painful, limited movements; contrast CT shows a small medial subperiosteal abscess; vision is normal; after 48 hours of IV ceftriaxone, acuity falls and an afferent pupil defect appears.",
+   "steps": [
+    {
+     "info": "A diagram is shown.",
+     "img": {
+      "k": "fig:d38-7",
+      "mod": "Illustration",
+      "cap": "Orbital complications: (A) normal, (B) subperiosteal abscess, the stage in this child, (C) orbital abscess.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 38.7"
+     },
+     "q": "What is right now?",
+     "o": [
+      "Drain abscess and sinuses; no steroids",
+      "Continue IV antibiotics; add steroids",
+      "Repeat CT and wait; add steroids",
+      "Drain the abscess only; add steroids",
+      "Continue IV 24 more hours; no steroids"
+     ],
+     "a": 0,
+     "ex": "Orbital complications are the commonest (60 to 80%), then intracranial (15 to 20%) and bony; spread is direct or through valveless ophthalmic veins; orbital complications peak under about 7, intracranial in adolescent boys from the frontal sinus. Organisms: polymicrobial; S. anginosus leads. Preseptal (Chandler I): oral antibiotics and review; any postseptal sign: admit, IV antibiotics, contrast CT, ophthalmology. Small medial subperiosteal abscess with normal vision: IV antibiotics for 48 hours, favoured in children. Reduced acuity, an afferent pupil defect or no improvement at 48 hours: drain the abscess and sinuses (endoscopic usually suffices; combined for orbital abscess). Systemic steroids have no proven role in orbital complications and are not routine. CT and operative findings disagree in up to 15%.",
+     "no": [
+      null,
+      "Falling acuity and RAPD mean drain now; no steroids.",
+      "Examination drives surgery; steroids not recommended.",
+      "Drain the sinuses too; no steroids for orbital disease.",
+      "Falling acuity and an afferent pupil defect mean drain now."
+     ],
+     "f": [
+      "cu_cx"
+     ],
+     "sec": "Complications"
+    }
+   ],
+   "take": "A small medial subperiosteal abscess with normal vision can have 48 hours of IV antibiotics. Falling acuity or an afferent pupil defect means draining the abscess and sinuses now, without systemic steroids."
+  },
+  {
+   "id": "cu4",
+   "title": "Headache after frontal sinusitis",
+   "kind": "On-call",
+   "level": "Hard",
+   "stem": "A 15-year-old boy with frontal sinusitis has worsening headache, fever, drowsiness and a new left hemiparesis over 12 hours; the junior plans a lumbar puncture before imaging.",
+   "steps": [
+    {
+     "q": "What is right?",
+     "o": [
+      "Empyema; image (MRI) first; drain both",
+      "Meningitis; LP first; drain both",
+      "Subdural empyema; LP first; antibiotics alone",
+      "Meningitis; MRI first; antibiotics alone",
+      "Brain abscess; MRI first; antibiotics alone"
+     ],
+     "a": 0,
+     "ex": "Intracranial complications: meningitis, extradural abscess (mild), subdural empyema (most often from sinusitis; rapid deterioration with focal signs; a neurosurgical emergency), brain abscess (40% normal consciousness, about 20% die), cavernous and sagittal sinus thrombosis, Pott's puffy tumour. Contrast MRI is better than CT, but do not delay: urgent contrast CT if MRI is not immediately available; lumbar puncture only after imaging when there are focal signs (coning). Drain the sinuses and the intracranial collection, at the same sitting where possible; unlike orbital disease, systemic steroids may help (cerebral oedema).",
+     "no": [
+      null,
+      "Focal signs with rapid decline is empyema; image before LP.",
+      "Risk of coning; collections need drainage.",
+      "Focal signs and rapid decline: empyema needing drainage.",
+      "Rapid decline over hours favours subdural empyema; drain sinus and collection."
+     ],
+     "f": [
+      "cu_ic",
+      "cu_cx"
+     ],
+     "sec": "Complications"
+    }
+   ],
+   "take": "Rapid deterioration with focal signs after frontal sinusitis in a teenage boy is subdural empyema. Image before any LP, drain the collection and sinuses together, and steroids may be used for cerebral oedema, unlike in orbital disease."
   }
  ]
 }
