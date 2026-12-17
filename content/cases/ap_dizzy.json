@@ -1,0 +1,502 @@
+{
+ "topic": "ap_dizzy",
+ "facts": {
+  "hx1": "Describe without the word dizzy: vertigo illusion of movement vestibular; disequilibrium bilateral loss, neuropathy, cerebellar; presyncope orthostatic or cardiac; visual or motion sensitivity migraine, PPPD or uncompensated loss",
+  "hx2": "Timing: BPPV seconds positional; third window seconds with pressure or sound; paroxysmia many spells seconds; Ménière 20 minutes to 12 hours with fluctuating hearing; vestibular migraine 5 minutes to 72 hours; neuritis or stroke days; TIA minutes; chronic over 3 months PPPD",
+  "hx3": "Triggers: rolling in bed BPPV; standing orthostatic; straining or noise third window; sleep loss, stress, foods, fans migraine; salt Ménière; 5 to 10 second spells vascular loop; sustained rotation bow hunter; acute vertigo with sudden hearing loss can be AICA stroke; background migraine, gentamicin, head injury",
+  "hx4": "Central red flags: cannot stand, new occipital headache or neck pain (dissection), diplopia, dysarthria, weakness, ataxia, direction-changing or vertical nystagmus not suppressed by fixation, normal head impulse in acute vertigo, vascular risk with acute vertigo and hearing loss",
+  "ex1": "Peripheral nystagmus horizontal-torsional direction-fixed fast phase away, Alexander's law, suppressed by fixation (Frenzel); central changes direction, vertical or torsional, not suppressed; head impulse corrective saccade means weak canal; skew central; pursuit normal in peripheral",
+  "ex2": "Dix-Hallpike: head 45 degrees to test ear, lie back with head 20 degrees below, watch 30 seconds; positive upbeating torsional, latency, under a minute, reverses, fatigues; supine roll test horizontal canal geotropic or apogeotropic; no latency, no fatigue, downbeating or without vertigo central",
+  "ex3": "Otoscopy, tuning forks, fistula test; cerebellar exam, Romberg, tandem; orthostatic fall 20 systolic or 10 diastolic within 3 minutes; PoTS heart rate rise 30; walk",
+  "hi1": "HINTS in acute continuous vertigo (stroke about one in ten): more sensitive than early MRI in 48 hours; peripheral only if abnormal head impulse, direction-fixed nystagmus, no skew; any central feature stroke; HINTS-plus new hearing loss AICA; cannot stand central",
+  "hi2": "Central: urgent MRI DWI and stroke team; peripheral: short-term sedatives and antiemetics a few days (slow compensation), fluids, early mobilisation and rehabilitation, short oral steroids for neuritis",
+  "bp1": "BPPV commonest cause of vertigo; older adults, after head injury or bed rest; posterior canal 85 to 95%; Dix-Hallpike; Epley or Semont; horizontal Lempert or Gufoni; recurrence, self-treatment; no medication; atypical or refractory MRI; guideline against routine imaging and suppressants",
+  "me1": "Definite Ménière: two or more spontaneous episodes 20 minutes to 12 hours, audiometric low to mid frequency SNHL on at least one occasion, fluctuating aural symptoms, not better explained; audiogram essential, asymmetric loss MRI; ladder: sedatives, salt moderation (weak evidence), betahistine (no benefit over placebo in a large trial), diuretics, IT steroid, IT gentamicin, surgery",
+  "vm1": "Vestibular migraine commonest spontaneous recurrent vertigo, often no headache; definite: five episodes 5 minutes to 72 hours, migraine history, half with migrainous features; clinical; lifestyle; prochlorperazine, triptan; prophylaxis propranolol, amitriptyline, candesartan; trial of prophylaxis when in doubt vs Ménière",
+  "oe1": "SCD vertigo with straining or sound, autophony, low bone thresholds, VEMP and CT; perilymph fistula after stapes, head injury, barotrauma; paroxysmia carbamazepine; episodic ataxia 2 acetazolamide; vertebrobasilar TIA",
+  "ch1": "Chronic: uncompensated unilateral loss quick head turns; bilateral loss oscillopsia, worse in dark (gentamicin, meningitis); PPPD most days over 3 months, upright and busy visual, after vestibular event, normal tests, rehabilitation, CBT, SSRIs; multisensory elderly; central rare; rehabilitation and stop sedatives",
+  "ol1": "Older adults: 20 to 30%, over half past 80; falls doubled to trebled; fractures; depression; rehabilitation underused; multifactorial falls clinic",
+  "md1": "Medical: presyncope orthostatic, arrhythmia, aortic stenosis; hypoglycaemia, anaemia, thyroid; drugs antihypertensives, anticonvulsants, sedatives, aminoglycosides; hyperventilation without nystagmus; alcohol positional nystagmus",
+  "iv1": "Audiogram for ear symptoms; MRI IAM for asymmetry, central signs, atypical positional nystagmus; vestibular tests (VNG, calorics, vHIT, VEMP) when history unclear, before ablation, bilateral loss, dehiscence; CT temporal bones; ECG, BP, glucose for presyncope",
+  "pc1": "Children: vestibular migraine and benign paroxysmal vertigo of childhood (migraine precursor) commonest; OME, neuritis, BPPV after trauma, enlarged vestibular aqueduct; exclude posterior fossa tumour, seizures, cardiac",
+  "pt1": "Pitfalls: labelling labyrinthitis without examining the eyes; long-term sedatives delay compensation; missing vestibular migraine without headache; betahistine for BPPV instead of Epley"
+ },
+ "cases": [
+  {
+   "id": "dz1",
+   "title": "Spinning on rolling over",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 64-year-old woman has 20-second spells of spinning when she rolls to the right in bed or looks up, for 3 weeks since a fall; hearing is normal; her GP prescribed betahistine.",
+   "steps": [
+    {
+     "info": "The Dix-Hallpike manoeuvre is shown.",
+     "img": {
+      "k": "fig:d6-1",
+      "mod": "Diagram",
+      "cap": "The Dix-Hallpike manoeuvre.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 6.1"
+     },
+     "q": "What is it, and what confirms it?",
+     "o": [
+      "Right posterior canal BPPV; Dix-Hallpike",
+      "Ménière's disease; audiogram",
+      "Vestibular neuritis; HINTS",
+      "Vestibular migraine",
+      "Orthostatic hypotension"
+     ],
+     "a": 0,
+     "ex": "Ask the patient to describe the sensation without the word dizzy; timing and triggers make the diagnosis. Episodic vertigo triggered by head position lasting seconds (under a minute) is BPPV: rolling over in bed, looking up or bending down; the commonest cause of vertigo, typically older adults, after head injury or a period in bed. The posterior canal is involved in about 85 to 95%. Dix-Hallpike: turn the head 45 degrees towards the test ear, lie back quickly with the head about 20 degrees below horizontal and watch 30 seconds; positive: upbeating torsional nystagmus with the upper pole beating towards the lower ear, after a latency of a few seconds, lasting under a minute, reversing on sitting up, fatiguing with repetition.",
+     "no": [
+      null,
+      "Seconds, positional, no hearing change.",
+      "Days of continuous vertigo.",
+      "Positional seconds after head injury.",
+      "Triggered by rolling, not standing."
+     ],
+     "f": [
+      "hx1",
+      "hx2",
+      "hx3",
+      "ex2",
+      "bp1"
+     ],
+     "sec": "The history"
+    },
+    {
+     "info": "The Epley manoeuvre is shown.",
+     "img": {
+      "k": "fig:d7-1",
+      "mod": "Diagram",
+      "cap": "The Epley manoeuvre for posterior canal BPPV, with the position of the debris at each step.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 7.1"
+     },
+     "q": "How is it treated?",
+     "o": [
+      "Epley manoeuvre; stop betahistine",
+      "Continue betahistine",
+      "MRI first",
+      "Long-term prochlorperazine",
+      "Lempert roll"
+     ],
+     "a": 0,
+     "ex": "Cure is a repositioning manoeuvre: Epley (or Semont) for the posterior canal; Lempert (barbecue) roll or Gufoni for the horizontal canal (diagnosed with the supine roll test: geotropic or apogeotropic horizontal nystagmus). Recurrence is common, so patients can be taught self-treatment. Medication has no role; atypical or refractory cases need MRI. The American guideline advises against routine imaging, vestibular testing and vestibular suppressants. Giving betahistine for BPPV instead of an Epley manoeuvre is a pitfall.",
+     "no": [
+      null,
+      "Medication has no role; a pitfall.",
+      "Only atypical or refractory.",
+      "Delays compensation; no role.",
+      "For horizontal canal."
+     ],
+     "f": [
+      "bp1",
+      "ex2",
+      "pt1"
+     ],
+     "sec": "Recurrent episodic vertigo"
+    },
+    {
+     "q": "In another patient, positional testing gives downbeating nystagmus without latency or fatigue and no vertigo. What does it mean?",
+     "o": [
+      "Central lesion: MRI",
+      "Anterior canal BPPV; Epley",
+      "Positional alcohol nystagmus; reassure",
+      "Horizontal canal BPPV",
+      "Ménière's disease"
+     ],
+     "a": 0,
+     "ex": "Positional nystagmus that has no latency, does not fatigue, is purely vertical (especially downbeating) or comes without vertigo suggests a central lesion. MRI of the brain and internal auditory meati for central signs and atypical positional nystagmus.",
+     "no": [
+      null,
+      "Downbeating without latency or fatigue is central.",
+      "No alcohol in the history; persistent downbeat without fatigue needs MRI.",
+      "Horizontal nystagmus.",
+      "Not positional."
+     ],
+     "f": [
+      "ex2",
+      "iv1"
+     ],
+     "sec": "Examination"
+    },
+    {
+     "q": "A third patient's spells come when lying and turning the head to either side; supine roll testing gives horizontal geotropic nystagmus. What is it, and what treats it?",
+     "o": [
+      "Horizontal canal BPPV; Lempert roll or Gufoni",
+      "Posterior canal BPPV; Epley",
+      "Central lesion; MRI",
+      "Ménière's disease; betahistine",
+      "Vestibular paroxysmia; carbamazepine"
+     ],
+     "a": 0,
+     "ex": "The supine roll test (turn the head to each side lying flat) diagnoses horizontal canal BPPV, giving horizontal geotropic or apogeotropic nystagmus; treatment is the Lempert (barbecue) roll or Gufoni manoeuvre.",
+     "no": [
+      null,
+      "Dix-Hallpike gives torsional upbeat; roll test horizontal.",
+      "Geotropic horizontal positional nystagmus with vertigo is horizontal canal.",
+      "Positional seconds.",
+      "Triggered by position in the roll test."
+     ],
+     "f": [
+      "ex2",
+      "bp1"
+     ],
+     "sec": "Examination"
+    }
+   ],
+   "take": "Seconds of vertigo on rolling over after a fall is posterior canal BPPV. Confirm it with Dix-Hallpike and cure it with an Epley manoeuvre, not betahistine. Downbeating positional nystagmus without fatigue is central."
+  },
+  {
+   "id": "dz2",
+   "title": "Continuous vertigo for a day",
+   "kind": "On call",
+   "level": "Hard",
+   "stem": "A 62-year-old hypertensive diabetic has had continuous vertigo, nausea and vomiting for 18 hours; there is left-beating horizontal nystagmus; the head impulse test to each side shows no corrective saccade.",
+   "steps": [
+    {
+     "q": "What does the normal head impulse mean?",
+     "o": [
+      "Central: stroke until proved otherwise",
+      "Reassuring: vestibular neuritis",
+      "Labyrinthitis; sedate",
+      "BPPV; Epley",
+      "Peripheral: the left canal is weak"
+     ],
+     "a": 0,
+     "ex": "In a patient continuously vertiginous for hours or days with nausea and spontaneous nystagmus, the question is vestibular neuritis or posterior circulation stroke (roughly one in ten). HINTS (Head Impulse, Nystagmus, Test of Skew), done by a trained examiner, is more sensitive for stroke in the first 48 hours than early MRI. A peripheral pattern is reassuring only when all three agree: an abnormal head impulse (corrective saccade), direction-fixed horizontal nystagmus, and no skew. Any central feature, including a normal head impulse, means stroke until proved otherwise. HINTS beat early MRI (Kattah 2009) and the ABCD2 score (Newman-Toker 2013). Central red flags include vascular risk factors with acute vertigo.",
+     "no": [
+      null,
+      "A normal head impulse in acute vertigo is a central sign.",
+      "A normal head impulse is central; labyrinthitis needs a peripheral HINTS and hearing loss; sedation would miss a stroke.",
+      "Continuous, not positional.",
+      "A weak canal gives a corrective saccade; none was seen."
+     ],
+     "f": [
+      "hi1",
+      "hx4",
+      "ex1"
+     ],
+     "sec": "Acute continuous vertigo"
+    },
+    {
+     "q": "What else is central, and what happens next?",
+     "o": [
+      "Skew or inability to stand; MRI",
+      "Nystagmus suppressed by fixation; MRI",
+      "Increases on gaze to fast phase",
+      "Discharge with prochlorperazine",
+      "New hearing loss excludes stroke"
+     ],
+     "a": 0,
+     "ex": "Peripheral nystagmus: horizontal-torsional, direction-fixed, fast phase away from the affected ear, increases on gaze towards the fast phase (Alexander's law), suppressed by fixation (Frenzel lenses remove fixation). Central: changes direction with gaze, or purely vertical or torsional, not suppressed by fixation. Test of skew: alternate cover reveals vertical refixation in skew deviation. HINTS-plus adds new hearing loss as a central warning (AICA infarcts supply labyrinth and lateral pons). Inability to stand unaided is central. Central pattern: urgent MRI with diffusion-weighted imaging and the stroke team.",
+     "no": [
+      null,
+      "Peripheral.",
+      "Alexander's law, peripheral.",
+      "Urgent MRI-DWI and stroke team.",
+      "AICA stroke (HINTS-plus)."
+     ],
+     "f": [
+      "ex1",
+      "hi1",
+      "hi2",
+      "hx3"
+     ],
+     "sec": "Acute continuous vertigo"
+    },
+    {
+     "q": "Another patient with acute vertigo has sudden left hearing loss and vascular risk factors; HINTS looks peripheral. What is the concern?",
+     "o": [
+      "AICA stroke: HINTS-plus is central",
+      "Labyrinthitis; reassure",
+      "Ménière's disease",
+      "BPPV",
+      "Vestibular migraine"
+     ],
+     "a": 0,
+     "ex": "Acute vertigo with sudden hearing loss can be an anterior inferior cerebellar artery stroke, because that artery supplies both labyrinth and lateral pons; HINTS-plus adds new hearing loss as a central warning. New occipital headache or neck pain suggests vertebral dissection. Urgent MRI-DWI.",
+     "no": [
+      null,
+      "New hearing loss with vascular risk can be AICA infarct.",
+      "Single acute continuous attack.",
+      "Not positional.",
+      "Vascular risk and hearing loss: exclude stroke."
+     ],
+     "f": [
+      "hi1",
+      "hx3",
+      "hx4"
+     ],
+     "sec": "Acute continuous vertigo"
+    }
+   ],
+   "take": "In acute continuous vertigo, a normal head impulse, skew or direction-changing nystagmus means stroke, even when MRI is normal early. Arrange urgent MRI-DWI and the stroke team."
+  },
+  {
+   "id": "dz3",
+   "title": "Vestibular neuritis",
+   "kind": "On call",
+   "level": "Medium",
+   "stem": "A 35-year-old had a cold a week ago and now has 2 days of continuous vertigo; right-beating direction-fixed horizontal nystagmus suppressed by fixation, a corrective saccade on turning the head to the left, no skew; she can stand, leaning left; hearing is normal.",
+   "steps": [
+    {
+     "q": "What is it, and how is it managed?",
+     "o": [
+      "Left neuritis; mobilise early",
+      "Posterior circulation stroke; MRI now",
+      "Left labyrinthitis; sedate",
+      "Left neuritis; weeks of sedatives",
+      "Right neuritis; mobilise early"
+     ],
+     "a": 0,
+     "ex": "Head impulse test: the patient fixes on your nose while the head is turned briskly about 15 degrees to each side; a corrective saccade after a turn towards one side means that canal is weak. Peripheral nystagmus beats away from the affected ear. All three HINTS peripheral with ability to stand: vestibular neuritis (with hearing loss: labyrinthitis). Management: short-term vestibular sedatives and antiemetics (prochlorperazine, cyclizine) for no more than a few days, because continued sedatives slow compensation; fluids; early mobilisation with vestibular rehabilitation; a short course of oral steroids may be given early.",
+     "no": [
+      null,
+      "All three HINTS peripheral; can stand.",
+      "Hearing normal.",
+      "Slow compensation.",
+      "Saccade on turning left: left canal weak."
+     ],
+     "f": [
+      "ex1",
+      "hi1",
+      "hi2",
+      "hx2"
+     ],
+     "sec": "Acute continuous vertigo"
+    }
+   ],
+   "take": "Direction-fixed nystagmus, an abnormal head impulse to the left, no skew and the ability to stand mean left vestibular neuritis. Give sedatives for a few days only and mobilise early."
+  },
+  {
+   "id": "dz4",
+   "title": "Hours of vertigo with a full ear",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 45-year-old has had four spontaneous attacks of vertigo lasting 2 to 4 hours, with roaring tinnitus and fullness in the left ear and fluctuating hearing; audiogram shows a left low-frequency sensorineural loss.",
+   "steps": [
+    {
+     "info": "Endolymphatic hydrops is shown.",
+     "img": {
+      "k": "fig:d15-1",
+      "mod": "Diagram",
+      "cap": "(A) The normal cochlear duct. (B) Endolymphatic hydrops: the duct distended and Reissner's membrane bulging.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 15.1"
+     },
+     "q": "Does she meet criteria, and what else is needed?",
+     "o": [
+      "Definite Ménière's; MRI for asymmetric loss",
+      "Probable Ménière's; no audiogram needed",
+      "Vestibular migraine; prophylaxis",
+      "Posterior canal BPPV; Epley",
+      "Definite Ménière's; no MRI needed"
+     ],
+     "a": 0,
+     "ex": "Definite Ménière's disease (Bárány): two or more spontaneous episodes of vertigo each 20 minutes to 12 hours; audiometrically documented low- to mid-frequency sensorineural loss in the affected ear on at least one occasion; fluctuating aural symptoms (hearing, tinnitus, fullness); not better explained. An audiogram is essential, and asymmetric sensorineural loss means MRI of the internal auditory meati. Salt can worsen Ménière's.",
+     "no": [
+      null,
+      "Audiogram documents loss: definite.",
+      "Documented low-frequency loss favours Ménière's.",
+      "Spontaneous hours.",
+      "Asymmetric SNHL means MRI."
+     ],
+     "f": [
+      "me1",
+      "hx2",
+      "iv1"
+     ],
+     "sec": "Recurrent episodic vertigo"
+    },
+    {
+     "q": "Which statement about treatment is correct?",
+     "o": [
+      "Betahistine no better than placebo in a large trial",
+      "Salt restriction has strong evidence",
+      "IT gentamicin is first line",
+      "Surgery is common",
+      "Vestibular sedatives long term"
+     ],
+     "a": 0,
+     "ex": "Treatment aims to reduce number and severity of attacks: acute vestibular sedatives; lifestyle (moderation of salt, caffeine and alcohol, though the evidence is weak); betahistine (in widespread use despite a large trial showing no benefit over placebo) and diuretics; intratympanic steroid, intratympanic gentamicin and rarely surgery. Vestibular tests help before ablative treatment.",
+     "no": [
+      null,
+      "The evidence is weak.",
+      "Late on the ladder.",
+      "Rarely.",
+      "Acute use only."
+     ],
+     "f": [
+      "me1",
+      "iv1"
+     ],
+     "sec": "Recurrent episodic vertigo"
+    }
+   ],
+   "take": "Spontaneous vertigo lasting hours, with documented low-frequency loss and fluctuating aural symptoms, is definite Ménière's disease. Get an MRI for the asymmetry. Betahistine was no better than placebo."
+  },
+  {
+   "id": "dz5",
+   "title": "Vertigo without headache",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 32-year-old woman has had eight spontaneous vertigo attacks over a year, lasting 30 minutes to a day, with sensitivity to light and sound in most and no headache; she had migraines as a teenager; hearing tests are normal; attacks follow sleep loss.",
+   "steps": [
+    {
+     "q": "What is it, and how is it treated?",
+     "o": [
+      "Vestibular migraine; lifestyle first",
+      "Ménière's disease; betahistine",
+      "Posterior canal BPPV; Epley",
+      "Anxiety disorder; reassure",
+      "PPPD; SSRIs and rehabilitation"
+     ],
+     "a": 0,
+     "ex": "Vestibular migraine is the commonest cause of spontaneous recurrent vertigo and is underdiagnosed because many attacks come without headache (missing it is a pitfall). Definite: at least five episodes of moderate or severe vestibular symptoms lasting 5 minutes to 72 hours; current or previous migraine; at least half with a migrainous feature (migraine headache, photophobia with phonophobia, visual aura). Diagnosis is clinical. Triggers: sleep loss, stress, caffeine, menstruation, bright light, foods, weather, fans, screens. Lifestyle first; acute attacks prochlorperazine, triptan with NSAID; frequent attacks need prophylaxis (propranolol, amitriptyline or nortriptyline, candesartan; evidence from migraine headache; CGRP antibodies emerging). Ménière's or migraine: documented progressive low-frequency loss favours Ménière's; headache, photophobia, aura, motion sensitivity, long migraine history and attacks over 12 hours or only minutes favour migraine; a trial of prophylaxis is safe and often diagnostic.",
+     "no": [
+      null,
+      "Normal hearing; migrainous features.",
+      "Spontaneous, not positional.",
+      "Meets migraine criteria.",
+      "Episodic, not daily for months."
+     ],
+     "f": [
+      "vm1",
+      "hx3",
+      "pt1"
+     ],
+     "sec": "Recurrent episodic vertigo"
+    }
+   ],
+   "take": "Spontaneous vertigo with photophobia and a migraine history meets criteria for vestibular migraine, even without headache. Start with lifestyle measures, then prophylaxis."
+  },
+  {
+   "id": "dz6",
+   "title": "Rarer episodic causes",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "Three patients: vertigo on straining and loud sound with autophony and hearing her own pulse; dozens of 5 to 10 second spells a day; vertigo whenever he turns his head fully to the right while reversing the car.",
+   "steps": [
+    {
+     "q": "Which pairing is correct?",
+     "o": [
+      "SCD (VEMP, CT); paroxysmia (carbamazepine)",
+      "SCD: MRI only",
+      "Paroxysmia: acetazolamide",
+      "Bow hunter's: BPPV",
+      "Bow hunter's: carbamazepine"
+     ],
+     "a": 0,
+     "ex": "Superior canal dehiscence: vertigo with straining or loud sound, autophony and pulsatile tinnitus, low bone conduction thresholds; confirmed by VEMPs and CT. Perilymph fistula follows stapes surgery, head injury or barotrauma (fistula test on the tragus). Vestibular paroxysmia: a vascular loop compressing the eighth nerve, many brief spells a day, responds to carbamazepine. Episodic ataxia type 2 (CACNA1A) responds to acetazolamide. Vertigo with sustained head rotation to one side: vertebral artery compression (bow hunter's syndrome). Vertebrobasilar TIAs: minutes of vertigo with brainstem symptoms in vascular patients.",
+     "no": [
+      null,
+      "CT and VEMPs.",
+      "Carbamazepine; acetazolamide for EA2.",
+      "Vertebral artery compression.",
+      "Vertebral artery compression on rotation; carbamazepine is for paroxysmia."
+     ],
+     "f": [
+      "oe1",
+      "hx3",
+      "ex3"
+     ],
+     "sec": "Recurrent episodic vertigo"
+    }
+   ],
+   "take": "Vertigo with straining or sound and autophony is superior canal dehiscence, confirmed by CT and VEMPs. Dozens of brief spells a day is vestibular paroxysmia, which responds to carbamazepine."
+  },
+  {
+   "id": "dz7",
+   "title": "Months of unsteadiness",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 50-year-old had vestibular neuritis 8 months ago; she now has non-spinning dizziness most days, worse standing, in supermarkets and scrolling screens; examination and vestibular tests are normal; she takes prochlorperazine daily.",
+   "steps": [
+    {
+     "q": "What is it, and what helps?",
+     "o": [
+      "PPPD; rehabilitation, CBT, SSRI; stop sedatives",
+      "Uncompensated loss; more sedatives",
+      "Bilateral loss",
+      "Vestibular migraine; triptan",
+      "Recurrent neuritis; steroids"
+     ],
+     "a": 0,
+     "ex": "Persistent postural-perceptual dizziness: non-spinning dizziness and unsteadiness on most days for three months or more, worse upright, moving or in busy visual surroundings, usually following a vestibular event, migraine or anxiety, with normal examination and tests; treated with vestibular rehabilitation, CBT and SSRIs. Other chronic causes: uncompensated unilateral loss (quick head turns); bilateral loss (gentamicin, meningitis, bilateral Ménière's; oscillopsia and unsteadiness in the dark); multisensory imbalance of the elderly; central causes. Vestibular rehabilitation treats most chronic vestibular dizziness; stop vestibular sedatives (long-term sedatives delay compensation, a pitfall).",
+     "no": [
+      null,
+      "Tests normal; sedatives delay.",
+      "Oscillopsia, worse in dark; tests abnormal.",
+      "No migraine history; daily continuous, not episodic attacks.",
+      "Chronic daily non-spinning."
+     ],
+     "f": [
+      "ch1",
+      "hx1",
+      "pt1"
+     ],
+     "sec": "Chronic dizziness"
+    },
+    {
+     "q": "An 82-year-old with several medicines, poor vision and two falls is unsteady. What fits?",
+     "o": [
+      "Multisensory imbalance; falls clinic, rehabilitation",
+      "Bilateral vestibular loss; vestibular tests only",
+      "BPPV; Epley manoeuvre",
+      "PPPD; SSRI",
+      "Add a vestibular sedative"
+     ],
+     "a": 0,
+     "ex": "Dizziness affects 20 to 30% of older adults and over half past 80; risk factors include many medicines, hearing and vision loss and diabetes; dizziness doubles to trebles falls (vestibular asymmetry adds wrist and hip fractures), brings isolation and depression. Vestibular rehabilitation is safe, effective and underused; fallers need a multifactorial falls assessment in a multidisciplinary clinic, with ENT vestibular testing. Medical causes: presyncope (orthostatic hypotension: fall of at least 20 mmHg systolic or 10 diastolic within three minutes of standing; PoTS heart rate rise of 30 or more), arrhythmia, aortic stenosis; hypoglycaemia, anaemia, thyroid; drugs (antihypertensives, anticonvulsants, sedatives, aminoglycosides); hyperventilation without nystagmus. For presyncope: ECG, lying and standing BP, glucose, blood count.",
+     "no": [
+      null,
+      "No oscillopsia or gentamicin; deficits are multisensory and need a falls assessment.",
+      "No positional spells; unsteady, not spinning.",
+      "Falls with multiple sensory and drug factors, not visually provoked dizziness after a vestibular event.",
+      "Drugs contribute."
+     ],
+     "f": [
+      "ol1",
+      "md1",
+      "ex3",
+      "iv1"
+     ],
+     "sec": "Chronic dizziness"
+    }
+   ],
+   "take": "Daily non-spinning dizziness worse in busy visual places after neuritis, with normal tests, is PPPD. Treat it with rehabilitation, CBT and an SSRI, and stop sedatives. Older fallers need a falls clinic."
+  },
+  {
+   "id": "dz8",
+   "title": "The dizzy child",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 3-year-old has brief attacks where she suddenly clutches her mother, looks frightened and has nystagmus for a minute while remaining conscious, then plays normally; her mother has migraine.",
+   "steps": [
+    {
+     "q": "What is most likely, and what must be excluded?",
+     "o": [
+      "BPV of childhood; exclude tumour, fits",
+      "Posterior fossa tumour; urgent MRI",
+      "Ménière's disease; audiogram",
+      "BPPV; Epley manoeuvre",
+      "Vestibular neuritis; steroids"
+     ],
+     "a": 0,
+     "ex": "Dizziness in children is uncommon and usually benign: commonest are vestibular migraine and benign paroxysmal vertigo of childhood (now termed recurrent vertigo of childhood; brief attacks in toddlers, a migraine precursor); next otitis media with effusion, vestibular neuritis, head injury and BPPV after trauma, and the third-window effect of an enlarged vestibular aqueduct. Rare serious causes to exclude: posterior fossa tumours, seizures and cardiac causes.",
+     "no": [
+      null,
+      "Rare; but exclude.",
+      "Rare in toddlers.",
+      "Not positional; BPPV mostly after trauma in children.",
+      "Continuous for days."
+     ],
+     "f": [
+      "pc1"
+     ],
+     "sec": "Investigations"
+    }
+   ],
+   "take": "Brief frightened attacks with nystagmus in a toddler with a family history of migraine suggest benign paroxysmal vertigo of childhood, a migraine precursor. Exclude tumour, seizures and cardiac causes."
+  }
+ ]
+}
