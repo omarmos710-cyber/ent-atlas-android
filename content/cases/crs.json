@@ -19,7 +19,16 @@
   "mg3": "Biologics (dupilumab 300 mg every 2 weeks, mepolizumab 100 mg every 4 weeks, omalizumab) for bilateral polyps after surgery or if unfit, with at least three of: type 2 evidence (tissue eosinophils 10 or more per high-power field, blood eosinophils 0.25 or more, IgE 100 or more), systemic steroids (two or more courses a year), SNOT-22 40 or more, anosmia, asthma on inhaled steroids; review at 16 weeks and one year",
   "mg4": "Endoscopic sinus surgery for symptoms despite adequate medical treatment (usually at least eight weeks): removes polyps, opens ostia, corrects anatomy, creating access for topical steroids; wide neo-sinus for diffuse type 2 disease, limited for localised; medicines continue; revision common in polyposis; wide dependent drainage in CF and ciliary disease; MACRO showed surgery improved symptoms and quality of life at six months; dupilumab reduced polyp size and need for steroids or surgery; saline supported by Cochrane",
   "cx1": "An acute exacerbation is a sudden worsening that returns to baseline after treatment",
-  "pt1": "Pitfalls: repeated antibiotics without steroids or saline, calling a one-sided polyp benign without histology, operating before proper medical treatment, forgetting the sweat test in a child with polyps"
+  "pt1": "Pitfalls: repeated antibiotics without steroids or saline, calling a one-sided polyp benign without histology, operating before proper medical treatment, forgetting the sweat test in a child with polyps",
+  "cu_en": "Endotypes: type 2 IL-4, IL-5, IL-13, eosinophils, IgE about 87% of CRS with polyps, steroid-responsive, biologic target, recurs; type 3 IL-17, neutrophils, steroid-resistant, macrolides; Asian polyps neutrophilic; polyps a remodelling result; tissue eosinophils over 10 per HPF matter; blood eosinophils over 0.25 type 2, over 0.45 recurrence; S aureus superantigens local polyclonal IgE; fungal hypothesis failed (amphotericin no benefit); alarmins IL-25, IL-33, TSLP",
+  "cu_ho": "S aureus commonest isolate about 28% but colonises a third of healthy; biofilms worse after surgery; smoking strongest environmental link; microbiome loses Corynebacterium; anatomical variants not commoner; relatives 2 to 5-fold; ALOX15 protects; central compartment atopic disease middle turbinate head, inhalant allergy, few asthma, better prognosis",
+  "cu_ae": "AERD polyps, asthma, NSAID intolerance; cysteinyl leukotrienes, PGD2; rhinitis, polyps, asthma, then reactions; younger, women, recurrence 36 to 96%; aspirin desensitisation after surgery recommended (A), risks anaphylaxis, GI bleeding",
+  "cu_ch1": "Children CRS: two or more of discharge, blockage, cough, pain 12 weeks; adenoiditis identical; cough commonest; CT abnormal three quarters aged 2 to 10; siblings 57-fold; one CFTR mutation 12%; adenoid biofilm 80 to 99%; comorbidities asthma 18%, immune deficiency 12% (immunoglobulins, vaccine titres), PCD (nasal NO, EM, genes), CF (sweat test, modulators); reflux treatment not justified",
+  "cu_ch2": "Polyps in child CF or AFS until proved otherwise; CT only after failed treatment, low dose; Lund-Mackay 2 or less unlikely, 5 or more strongly suggests (86%, 85%); saline mainstay over 80% tolerate; steroids, 3 weeks antibiotics; IV alone not justified; adenoidectomy first up to 12 (65%), with washout 88% vs 61% if score over 5; ESS after failed adenoidectomy 88%, no facial growth effect; CF, polyps, AFS ESS first; failure adhesions, missed ostium; balloon no extra benefit",
+  "cu_ev": "ICAR:RS: sprays strong A; high-volume saline adjunct B over 60 ml; steroid irrigation for uncontrolled polyps, beat spray after surgery; aspirin desensitisation A; biologics B for severe uncontrolled polyps, none without polyps; oral steroid option up to 14 days, keep infrequent; leukotriene antagonists option; steroid-eluting implants; macrolide option B, better without polyps, MACRO 2025 no better than placebo, CYP450 statin interaction, arrhythmia; against routine non-macrolide, IV (complications 16 to 29%), topical antibiotics, antifungals",
+  "cu_bi": "Dupilumab IL-4R alpha best efficacy and safety, AERD responds equally, conjunctivitis; omalizumab; mepolizumab reduced surgery; benralizumab not approved; not disease-modifying, maybe lifelong; surgery shrinks polyps more, more cost-effective, dupilumab matches SNOT-22 and smell",
+  "cu_oc": "SNOT-22 0 to 110, MCID about 9 after surgery, 12 medical; about 75% meaningful improvement; English audit 41 to 28; baseline 31 or more over 70% chance, under 20 rarely; durable to 10 years; waiting worsens 8.5; asthma control improves in three quarters; surgery cost-effective; repeated steroids riskier than surgery beyond about one course every 2 years with polyps; revision 14 to 24% polyps",
+  "cu_ax": "Acute exacerbation returns to baseline; viral trigger; asthma and high SNOT-22 predispose, polyps do not; co-amoxiclav trial no benefit, topical steroid may help more"
  },
  "cases": [
   {
@@ -503,6 +512,191 @@
     }
    ],
    "take": "Situs inversus with bronchiectasis and sinusitis is Kartagener syndrome. EPOS 2020 calls it secondary CRS; know the localised, diffuse type 2 and secondary groups."
+  },
+  {
+   "id": "cu1",
+   "title": "Which endotype, which treatment?",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 45-year-old has bilateral polyps, asthma, anosmia and blood eosinophils of 0.6 x 10⁹/L; histology shows over 10 eosinophils per high-power field. A second patient has CRS without polyps, purulent discharge, normal IgE and no eosinophilia.",
+   "steps": [
+    {
+     "info": "The endotypes are illustrated.",
+     "img": {
+      "k": "fig:cu40-3",
+      "mod": "Illustration",
+      "cap": "The inflammatory endotypes (untypeable, type 1, 2 and 3) and their treatments.",
+      "src": "Cummings Otolaryngology: Head and Neck Surgery, 8th ed. · figure 40.3"
+     },
+     "q": "Which endotype is each, and which treatment suits each?",
+     "o": [
+      "Type 2: steroids, biologics; type 3: macrolide trial",
+      "Type 3 for the polyp patient",
+      "Antifungal lavage for the first",
+      "Steroids work best in neutrophilic disease",
+      "Long-term clarithromycin for the polyps"
+     ],
+     "a": 0,
+     "ex": "Endotypes: type 2 (IL-4, IL-5, IL-13, TSLP; eosinophils, mast cells, IgE) is about 87% of Western CRS with polyps: polyps, asthma, smell loss, allergic mucin; responds to steroids; target of biologics; recurs. Type 3 (IL-17, IL-8, neutrophils) is about 27% without polyps: pus, steroid resistance, possible macrolide response. Asian polyps are often neutrophilic. Tissue eosinophils over 10 per HPF matter for quality of life; blood eosinophils over 0.25 x 10⁹/L support type 2 and over 0.45 predict recurrence. S. aureus superantigens drive local polyclonal IgE independent of skin tests. The fungal hypothesis failed. Damaged epithelium releases alarmins (IL-25, IL-33, TSLP). Polyps are a fibrin-rich remodelling result, not a separate disease. S. aureus is the commonest isolate (about 28%) but colonises a third of healthy people; smoking is the strongest environmental link; anatomical variants are not commoner in CRS. Central compartment atopic disease (middle turbinate head, inhalant allergy) has a better prognosis.",
+     "no": [
+      null,
+      "Eosinophils and asthma: type 2.",
+      "Amphotericin trial showed no benefit.",
+      "Neutrophils resist steroids.",
+      "Macrolides suit non-type 2 disease; type 2 polyps need steroids or biologics."
+     ],
+     "f": [
+      "cu_en",
+      "cu_ho"
+     ],
+     "sec": "Pathophysiology"
+    }
+   ],
+   "take": "Polyps with asthma and eosinophilia are type 2 disease, which responds to steroids and biologics and tends to recur. Neutrophilic type 3 disease without polyps may respond to a macrolide."
+  },
+  {
+   "id": "cu2",
+   "title": "Polyps, asthma and aspirin",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 38-year-old woman with asthma and polyps had wheeze after ibuprofen; her polyps recurred within a year of surgery; CT scores are high.",
+   "steps": [
+    {
+     "q": "What is it, and what controls it?",
+     "o": [
+      "AERD; desensitise after surgery or biologic",
+      "Keep repeating oral steroids instead",
+      "Desensitise before surgery",
+      "Dupilumab fails in AERD",
+      "Mechanism is IgE to aspirin"
+     ],
+     "a": 0,
+     "ex": "Aspirin-exacerbated respiratory disease: polyps, asthma and NSAID intolerance from overproduction of cysteinyl leukotrienes and prostaglandin D2; usual order rhinitis, polyps, asthma, then reactions; younger onset, women, higher CT scores, recurrence 36 to 96%. Aspirin desensitisation after surgery (ICAR:RS recommendation A) reduces regrowth and revisions; risks anaphylaxis at the start, bronchospasm and GI bleeding. Dupilumab (anti-IL-4 receptor alpha) has the best efficacy and safety among biologics and works as well in AERD; patients on a biologic rate aspirin as less useful. Repeated oral steroids beyond about twice a year in AERD carry more cumulative risk than surgery.",
+     "no": [
+      null,
+      "Beyond about two courses a year in AERD, steroids carry more risk than surgery.",
+      "After surgery.",
+      "Responds as well as other polyp patients.",
+      "Leukotriene and PGD2 overproduction."
+     ],
+     "f": [
+      "cu_ae",
+      "cu_bi",
+      "cu_oc"
+     ],
+     "sec": "Subtypes and variants"
+    }
+   ],
+   "take": "Polyps, asthma and NSAID-induced wheeze are aspirin-exacerbated respiratory disease, which recurs in 36 to 96%. Desensitise to aspirin after surgery or use a biologic such as dupilumab."
+  },
+  {
+   "id": "cu3",
+   "title": "Medical treatment by the evidence",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 50-year-old with CRS without polyps has used a steroid spray and saline for 12 weeks; the GP wants IV antibiotics, antifungal rinses and long-term clarithromycin; she takes simvastatin and has a long QT.",
+   "steps": [
+    {
+     "info": "The medical algorithm is illustrated.",
+     "img": {
+      "k": "fig:cu41-3",
+      "mod": "Illustration",
+      "cap": "The evidence-based medical algorithm for CRS.",
+      "src": "Cummings Otolaryngology: Head and Neck Surgery, 8th ed. · figure 41.3"
+     },
+     "q": "What does the evidence support?",
+     "o": [
+      "No IV/antifungal/macrolide; consider ESS",
+      "IV antibiotics for chronic disease",
+      "Antifungal irrigation",
+      "Culture-directed long-term antibiotic",
+      "Biologic for CRS without polyps"
+     ],
+     "a": 0,
+     "ex": "ICAR:RS grades: standard steroid sprays strongly recommended (A); high-volume saline (over 60 ml) as an adjunct (B); steroid irrigation for polyps not controlled by sprays, and after surgery (beat sprays in a 12-month trial); aspirin desensitisation (A); biologics for severe uncontrolled polyps (none without polyps); short oral steroid for polyps up to 14 days, infrequently; leukotriene antagonists and steroid implants as options. Macrolides: option (B), better without polyps and without allergy or eosinophilia; MACRO (2025): three months of clarithromycin no better than placebo in UK adults; CYP450 interactions (stop statins), arrhythmia; reserve for selected non-type 2 patients with ECG and interaction checks. Recommended against: routine non-macrolide, IV (complications 16 to 29%) and topical antibiotics, antifungals. After failed maximal treatment, CT and consider endoscopic sinus surgery: in MACRO, surgery improved SNOT-22 over placebo at 6 months, clarithromycin did not.",
+     "no": [
+      null,
+      "Complications 16 to 29%; recommended against.",
+      "Recommended against (A).",
+      "Routine non-macrolide oral antibiotics are recommended against.",
+      "None recommended without polyps."
+     ],
+     "f": [
+      "cu_ev"
+     ],
+     "sec": "Management"
+    }
+   ],
+   "take": "IV antibiotics and antifungal rinses are recommended against in CRS. A macrolide is optional at best (the MACRO trial was negative) and unwise with a statin or a long QT."
+  },
+  {
+   "id": "cu4",
+   "title": "Will surgery help me?",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 42-year-old with polyps and asthma has a SNOT-22 of 58 after maximal medical treatment, needing three oral steroid courses a year; she asks how likely surgery is to help and whether a biologic is better.",
+   "steps": [
+    {
+     "q": "Which advice is right?",
+     "o": [
+      "~75% meaningful gain; surgery first",
+      "High baseline SNOT predicts little gain",
+      "Biologics are disease-modifying",
+      "Waiting does not change scores",
+      "MCID after surgery is 30 points"
+     ],
+     "a": 0,
+     "ex": "SNOT-22 (0 to 110) is the standard; MCID about 9 after surgery and 12 with medical treatment. About 75% of primary surgery patients gain a meaningful improvement; English audit 41 to 28; the worse the baseline, the bigger the gain (31 or more gives over a 70% chance of MCID; under 20 rarely improves); durable up to 10 years. Waiting worsens scores by about 8.5. Asthma control improves in about three quarters. Surgery is cost-effective over a lifetime; repeated oral steroids beyond about one course every 2 years with polyps or once a year with polyps and asthma carry more risk than surgery. Surgery shrinks polyps more than any biologic; dupilumab matches it for SNOT-22 and smell; biologics are not disease-modifying and suit polyps with asthma after failed treatment. Revision 14 to 24% with polyps. An acute exacerbation returns to baseline; co-amoxiclav showed no benefit in its only placebo trial.",
+     "no": [
+      null,
+      "Worse baseline, bigger gain.",
+      "Not; may be lifelong.",
+      "Waiting worsens about 8.5 points.",
+      "About 9."
+     ],
+     "f": [
+      "cu_oc",
+      "cu_bi",
+      "cu_ax"
+     ],
+     "sec": "Management"
+    }
+   ],
+   "take": "About three-quarters of patients gain meaningfully from primary sinus surgery, and the worse the baseline SNOT-22, the bigger the gain. Several oral steroid courses a year carry more cumulative risk than surgery."
+  },
+  {
+   "id": "cu5",
+   "title": "The child with a constant cough and runny nose",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 6-year-old has had a wet cough, rhinorrhoea and blockage for 4 months despite saline, steroid spray and 3 weeks of antibiotics; CT shows a Lund-Mackay score of 7; she has had recurrent chest infections and otitis media; her brother has polyps; endoscopy shows mucopus but no polyps.",
+   "steps": [
+    {
+     "q": "What work-up and surgery fit?",
+     "o": [
+      "Screen; then adenoidectomy, washout",
+      "Treat reflux routinely with a PPI",
+      "IV antibiotics alone for weeks",
+      "ESS first for all",
+      "CT before any medical treatment"
+     ],
+     "a": 0,
+     "ex": "Paediatric CRS: two or more of discharge, blockage, cough, facial pain for 12 weeks, with endoscopy or CT findings; adenoiditis gives the same picture; cough is commonest. CT only after failed medical treatment (low-dose); Lund-Mackay 2 or less makes CRS unlikely, 5 or more strongly suggests it (86% sensitive, 85% specific). Comorbidities: asthma about 18%, immune deficiency about 12% (immunoglobulins, vaccine titres), PCD (nasal nitric oxide, electron microscopy, gene panel), CF (sweat chloride; polyps in a child mean CF or AFS until proved otherwise). Siblings have 57-fold risk; one CFTR mutation in 12%. Routine reflux treatment not justified. Treatment: saline (over 80% tolerate), steroids, about 3 weeks of antibiotics; IV antibiotics alone not justified. Surgery: adenoidectomy first up to 12 years (about 65%); with washout 88% against 61% when the score is over 5; ESS after failed adenoidectomy (about 88%, no growth effect); CF, polyps and AFS get ESS first. Balloon added nothing.",
+     "no": [
+      null,
+      "Not justified.",
+      "Not justified without surgery.",
+      "Adenoidectomy first in under 12s without polyps.",
+      "Only after failed treatment."
+     ],
+     "f": [
+      "cu_ch1",
+      "cu_ch2"
+     ],
+     "sec": "Subtypes and variants"
+    }
+   ],
+   "take": "A child with chronic sinus symptoms and a Lund-Mackay score of 5 or more needs adenoidectomy with antral washout, plus screening for CF, PCD and immune deficiency. Polyps in a child mean CF or AFS until proved otherwise."
   }
  ]
 }

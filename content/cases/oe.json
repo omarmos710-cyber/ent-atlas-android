@@ -39,7 +39,18 @@
   "n13": "Surgery only for biopsy, deep sampling, and draining abscesses or sequestra; debridement, nerve decompression and hyperbaric oxygen are unproven",
   "n14": "Systematic review of 70 studies (2,274 patients): 84% diabetic, Pseudomonas 62%, no organism 14%, median treatment 7.2 weeks; cure rates have fallen",
   "n15": "Complications: cranial neuropathies, sigmoid sinus thrombosis, sepsis; mortality around 5 to 20%",
-  "pit": "Pitfalls: oral antibiotics instead of cleaning and drops, missing necrotising infection in a diabetic, neomycin allergy mistaken for failure, drops into a canal full of debris"
+  "pit": "Pitfalls: oral antibiotics instead of cleaning and drops, missing necrotising infection in a diabetic, neomycin allergy mistaken for failure, drops into a canal full of debris",
+  "cu_an": "Outer third cartilaginous with hairs and glands, inner two-thirds bony thin skin bound to bone; spread via fissures of Santorini, tympanomastoid suture, foramen of Huschke to parotid; canal about 2.5 cm, isthmus narrowest; wax pH about 6.0 to 6.5, rising pH goes with OE; normal flora gram-positive, Pseudomonas and fungi mean disease; peak 5 to 10 years",
+  "cu_dx": "Criteria (Rosenfeld 2014) rapid onset within 48 hours in past 3 weeks, canal symptoms, canal signs; stages preinflammatory to severe to chronic; about 90% bacterial, Pseudomonas commonest; drum moves normally; pinna tenderness vs mastoid tip; Weber to affected ear; examine facial and lower cranial nerves; drum hidden until cleaned",
+  "cu_tx": "Clean under vision, anteroinferior recess; wick with antibiotic-steroid or aluminium acetate 8% or silver nitrate 3%, review two to three days, no later than five; no ototoxic drops while drum unseen; drops a week to ten days; ear up, pump tragus; oral antibiotics only for spread, diabetes, radiotherapy, immunosuppression, concurrent OM, failure; analgesia NSAIDs, avoid anaesthetic drops",
+  "cu_dr": "All drop classes clinical cure 65 to 80% at 10 days; steroid shortens symptoms about 0.8 days; quinolones safe with perforation, ofloxacin once daily; neomycin under 20% Pseudomonas sensitive, commonest sensitiser, not with perforation; resistance not practical as skin levels about 3000 micrograms/ml; acidifying agents never with perforation; Burow's most active vs MRSA",
+  "cu_fl": "Failure: drops not reaching (clean, wick), wrong technique, wetting, contact allergy (itch, clear discharge, rash where drops pool; neomycin 76%, about a third of chronic OE allergic), resistant organism, diabetes or NOE, wrong diagnosis (keratosis obturans, carcinoma, TB); recurrent bilateral dermatitis: triamcinolone 0.025% for 2 to 4 weeks",
+  "cu_ot": "Aminoglycosides and polymyxin ototoxic in animals, human risk about 1 in 10,000, vestibular more than cochlear, mitochondrial 12S susceptibility; quinolones no ototoxicity, only licensed for middle ear; steroids none; gentian violet extremely ototoxic; chloramphenicol powder ototoxic",
+  "cu_fu": "Furuncle only in hair-bearing outer canal; analgesia, oral antistaphylococcal antibiotics, warm compresses, ichthammol-glycerine, incise fluctuant; recurrent test for diabetes and treat nasal carriage",
+  "cu_fg": "Otomycosis about 10% of infective OE, superinfection after drops; Aspergillus 80 to 90%; wet newspaper, itch more than pain, can perforate; debride, acidify (aluminium acetate over 80%); perforation clotrimazole or tolnaftate, not gentian violet or acid; clotrimazole-betamethasone cream via cannula; refractory perforated: tolnaftate, cream via cannula, oral itraconazole; silver nitrate gel 92% in complicated OE",
+  "cu_ch": "Chronic OE 3 to 5%, bilateral in more than half; Cummings over 4 weeks or 4 a year, others 3 months; causes contact allergy, dermatitis, psoriasis, granular OE in hearing aid users; biofilms over 90%; wet and dry types, wax absent; patch test 58% reacted; remove trigger, clean, steroid mainstay (hydrocortisone 1% then step up); tacrolimus wicks 85%; pimecrolimus 34 of 36; packing mixture; silver nitrate cautery not in operated ear; powders mastoid powder; papillomatosis HPV 6",
+  "cu_ni": "NOE older diabetics, 1 in 10 not immunosuppressed; spreads via Santorini and tympanomastoid suture, not air cells, middle ear spared until late; Pseudomonas over 90% (Cummings) vs about 62% with 14% culture-negative; granulation floor at bony-cartilaginous junction; facial first at stylomastoid foramen, then IX to XI, XII; children more facial palsy; ESR often only abnormal test",
+  "cu_nm": "CT erosion only after about 30% demineralisation; SPECT/CT more sensitive; gallium 71% vs technetium 85%; no scan separates cancer, biopsy; MRI fat suppression and diffusion, FDG PET-CT to monitor; CT and MRI changes persist up to a year; at least six weeks antibiotics until examination and ESR normal; culture-negative ceftazidime with ciprofloxacin; fungal voriconazole; surgery limited to biopsy, sampling, abscess drainage; last resort skull base resection with vascularised flap; hyperbaric unproven"
  },
  "cases": [
   {
@@ -603,6 +614,284 @@
     }
    ],
    "take": "An itchy, scaly canal is a skin problem: treat the dermatitis and stop the scratching. Blood blisters with influenza are bullous myringitis."
+  },
+  {
+   "id": "cu1",
+   "title": "Why does it hurt so much, and where can it go?",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 28-year-old with otitis externa asks why it hurts so much. On examination there is tender pre-auricular swelling, and the GP worries the infection has reached the parotid.",
+   "steps": [
+    {
+     "q": "Which anatomical points are right?",
+     "o": [
+      "Bony skin on bone; Santorini and Huschke spread",
+      "The isthmus lies at the drum annulus",
+      "Spread mainly through mastoid air cells",
+      "Wax is alkaline; raising pH protects",
+      "Pseudomonas is normal canal flora"
+     ],
+     "a": 0,
+     "ex": "The outer third of the canal is cartilaginous with hair follicles and glands; the inner two-thirds is bony with thin skin bound directly to bone with no subcutaneous layer, so infection there is painful and reaches bone easily. Infection spreads through the fissures of Santorini and the tympanomastoid suture to the parotid, skull base and TMJ; the foramen of Huschke in the anterior wall leads to the deep parotid. The canal is about 2.5 cm; the isthmus is narrowest. Wax is water-repellent and slightly acidic (pH about 6.0 to 6.5); a rise in pH goes with onset and severity, the rationale for acidifying drops. Normal flora is gram-positive (Staphylococcus auricularis, S. epidermidis); Pseudomonas and fungi mean disease. Peak incidence 5 to 10 years, mostly one-sided.",
+     "no": [
+      null,
+      "The isthmus is at the bony-cartilaginous junction.",
+      "Not via air cells; via fissures and sutures.",
+      "Wax is slightly acidic; rising pH goes with OE.",
+      "Its growth means disease."
+     ],
+     "f": [
+      "cu_an"
+     ],
+     "sec": "Etiology and applied anatomy"
+    }
+   ],
+   "take": "Canal infection is so painful because the bony canal skin sits directly on bone. It spreads to the parotid and skull base through the fissures of Santorini, the tympanomastoid suture and the foramen of Huschke."
+  },
+  {
+   "id": "cu2",
+   "title": "Diagnosing and treating acute OE properly",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 30-year-old has 2 days of severe left ear pain and itch after a holiday of swimming; the tragus is very tender, the canal is swollen almost shut with debris, and the drum cannot be seen; he asks for tablets and numbing drops.",
+   "steps": [
+    {
+     "info": "Acute otitis externa before and after cleaning in another patient is shown.",
+     "img": {
+      "k": "fig:cu138-1",
+      "mod": "Endoscopy",
+      "cap": "Acute otitis externa under the endoscope before and after debridement, showing an intact drum.",
+      "src": "Cummings Otolaryngology: Head and Neck Surgery, 8th ed. · figure 138.1"
+     },
+     "q": "What is the treatment?",
+     "o": [
+      "Clean, wick, non-ototoxic drops; NSAID",
+      "Oral ciprofloxacin first-line",
+      "Neomycin drops while drum unseen",
+      "Anaesthetic ear drops",
+      "Leave the wick in for two weeks"
+     ],
+     "a": 0,
+     "ex": "Diagnostic criteria (Rosenfeld 2014): rapid onset within 48 hours in the past 3 weeks, canal symptoms (otalgia, itch, fullness) and signs (tragal or pinna tenderness, oedema, redness). About 90% are bacterial, Pseudomonas the commonest. Clean under vision (debris collects anteroinferiorly); cleaning shows the drum. A swollen canal gets an expanding wick soaked in antibiotic-steroid drops or an astringent (aluminium acetate 8%, silver nitrate 3%), reviewed at two to three days and no later than five; avoid potentially ototoxic drops while the drum cannot be seen. Drops for a week to ten days: lie ear up, fill the canal, pump the tragus. Oral antibiotics only for spread beyond the canal, diabetes, radiotherapy, immunosuppression, concurrent otitis media, or failure. Pain is underestimated: paracetamol or NSAID, short opioid; avoid anaesthetic drops. Examine facial and lower cranial nerves in every patient. Pinna tenderness must be told from mastoid tip tenderness.",
+     "no": [
+      null,
+      "Drops give far higher skin levels.",
+      "Avoid ototoxic drops until the drum is seen.",
+      "Ototoxic if the drum is open; not approved in the USA.",
+      "Review at two to three days, no later than five."
+     ],
+     "f": [
+      "cu_dx",
+      "cu_tx"
+     ],
+     "sec": "Acute diffuse otitis externa"
+    },
+    {
+     "q": "Which statement about drop choice is right?",
+     "o": [
+      "All classes cure about equally",
+      "Quinolones cure clinically far more",
+      "Steroid adds a week of benefit",
+      "Resistance makes drops fail often",
+      "Neomycin covers most Pseudomonas"
+     ],
+     "a": 0,
+     "ex": "In 18 trials, clinical cure at 10 days was 65 to 80% whatever the drop; quinolones gave about 8% more bacteriological cure. A steroid shortens symptoms by about 0.8 days. Quinolones (ofloxacin, ciprofloxacin with steroid) are safe with a perforation or grommet. Neomycin–polymyxin–hydrocortisone is cheap but fewer than 20% of Pseudomonas are neomycin-sensitive, neomycin is the commonest sensitiser, and it is advised against with a perforation. Resistance is not practical with drops: skin levels about 3000 micrograms/ml. Acidifying agents (alcohol–vinegar, Burow's, acetic acid) never with a perforation; Burow's is most active against MRSA.",
+     "no": [
+      null,
+      "Same clinical cure; about 8% more bacteriological.",
+      "Shortens symptoms by about 0.8 days.",
+      "Skin levels dwarf inhibitory concentrations.",
+      "Under 20% remain sensitive."
+     ],
+     "f": [
+      "cu_dr"
+     ],
+     "sec": "Acute diffuse otitis externa"
+    }
+   ],
+   "take": "Clean the canal, place a wick and use non-ototoxic antibiotic-steroid drops while the drum can't be seen. Oral antibiotics are for spread or host risk only, and all drop classes cure about equally."
+  },
+  {
+   "id": "cu3",
+   "title": "Worse on the drops",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 50-year-old has used neomycin–polymyxin–hydrocortisone drops for 3 weeks for otitis externa; the ear is now more itchy, with clear discharge and a red, oedematous, weeping rash of the concha where the drops run; he is not diabetic, and the canal shows no granulation or fungal debris.",
+   "steps": [
+    {
+     "q": "What is it, and what next?",
+     "o": [
+      "Contact allergy; stop, topical steroid",
+      "Resistant Pseudomonas; oral ciprofloxacin",
+      "Switch to framycetin",
+      "NOE; admit",
+      "Otomycosis; gentian violet"
+     ],
+     "a": 0,
+     "ex": "Contact hypersensitivity looks like failed treatment: itch, tenderness, clear discharge and a red, oedematous rash where the drops pool. Neomycin is the commonest sensitiser (76% of drug reactions in one series), then framycetin, gentamicin and clioquinol; aminoglycosides cross-react; about a third of chronic otitis externa patients are allergic to a drop on patch testing; preservatives can also sensitise. Stop the drop; topical steroid or calcineurin inhibitor. Other causes of failure: drops not reaching (clean, wick), wrong technique, wetting, resistant organism (swab), diabetes or NOE, wrong diagnosis (keratosis obturans, carcinoma, TB). Recurrent bilateral OE with no wax suggests dermatitis: triamcinolone 0.025% for 2 to 4 weeks. Ototoxicity: aminoglycosides and polymyxin are ototoxic in animals (human risk perhaps 1 in 10,000), vestibular more than cochlear; quinolones and steroids have shown none.",
+     "no": [
+      null,
+      "Rash where drops pool is allergy; drop levels beat resistance.",
+      "Aminoglycosides cross-react.",
+      "No diabetes or granulation; allergic picture.",
+      "Rash and clear discharge: allergy."
+     ],
+     "f": [
+      "cu_fl",
+      "cu_ot"
+     ],
+     "sec": "Acute diffuse otitis externa"
+    }
+   ],
+   "take": "Worse itch with a clear discharge and a rash where the drops pool is contact allergy, most often to neomycin. Stop the drops, avoid other aminoglycosides, and use a topical steroid."
+  },
+  {
+   "id": "cu4",
+   "title": "Boils and fungus, harder versions",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 45-year-old with his third canal furuncle this year; another patient with refractory Aspergillus otomycosis and a small perforation has failed clotrimazole drops twice.",
+   "steps": [
+    {
+     "info": "Otomycosis in another patient is shown.",
+     "img": {
+      "k": "fig:cu137-2",
+      "mod": "Otoscopy",
+      "cap": "Florid Aspergillus flavus otomycosis with white-capped conidiophores.",
+      "src": "Cummings Otolaryngology: Head and Neck Surgery, 8th ed. · figure 137.2"
+     },
+     "q": "What is right for each?",
+     "o": [
+      "Check glucose, carriage; debride, itraconazole",
+      "Incise every furuncle early",
+      "Gentian violet for the perforated ear",
+      "Acidifying drops through the perforation",
+      "Nystatin drops for the Aspergillus"
+     ],
+     "a": 0,
+     "ex": "A furuncle arises only in the hair-bearing outer canal: analgesia, oral antistaphylococcal antibiotics, warm compresses, ichthammol-glycerine pack, incision if fluctuant; recurrent furuncles prompt diabetes testing and treatment of nasal staphylococcal carriage. Otomycosis is about 10% of infective OE, usually after antibacterial drops; Aspergillus causes 80 to 90%; wet newspaper debris, itch more than pain, can perforate the drum. Debride; acidifying drops cure most mild cases (aluminium acetate over 80%). With a perforation, clotrimazole and tolnaftate are safe; avoid gentian violet and acidifying drops. Clotrimazole–betamethasone cream instilled via a cannula clears most cases. After failed courses with a perforation: meticulous debridement, a safe topical (tolnaftate or clotrimazole–betamethasone cream via a cannula) and oral itraconazole for persistent Aspergillus. Silver nitrate gel cured 92% of complicated otitis externa, but its safety through a perforation is unknown.",
+     "no": [
+      null,
+      "Incise only when fluctuant.",
+      "Extremely ototoxic.",
+      "Avoid with a perforation.",
+      "Nystatin is for Candida; Aspergillus needs an azole."
+     ],
+     "f": [
+      "cu_fu",
+      "cu_fg",
+      "cu_ot"
+     ],
+     "sec": "Otomycosis"
+    }
+   ],
+   "take": "Recurrent furuncles mean checking for diabetes and treating nasal carriage. Refractory otomycosis with a perforation needs debridement, a perforation-safe topical and oral itraconazole; never use gentian violet through a perforation."
+  },
+  {
+   "id": "cu5",
+   "title": "Itchy canals that never settle",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 55-year-old with psoriasis has had itchy, scaly, dry canals with no wax in both ears for a year, treated with repeated antibiotic drops; a hearing aid user has granulations on the canal skin; a patient with a mastoid cavity has granulations in the cavity.",
+   "steps": [
+    {
+     "info": "Chronic otitis externa in another patient is shown.",
+     "img": {
+      "k": "fig:cu137-1",
+      "mod": "Otoscopy",
+      "cap": "Chronic otitis externa: atrophic canal skin and narrowing.",
+      "src": "Cummings Otolaryngology: Head and Neck Surgery, 8th ed. · figure 137.1"
+     },
+     "q": "What is the approach?",
+     "o": [
+      "Steroid; cauterise canal, not cavity",
+      "More antibiotic drops; biofilms clear",
+      "Cauterise the cavity granulations",
+      "Start with clobetasol in the canal",
+      "Cauterise the cavity under LA in clinic"
+     ],
+     "a": 0,
+     "ex": "Chronic otitis externa affects 3 to 5%, bilateral in more than half; Cummings defines it as over 4 weeks or 4 or more episodes a year, others over 3 months. Causes: contact allergy, seborrhoeic dermatitis, psoriasis, eczema, chronic infection (granular OE in hearing aid users), moisture. Biofilms in over 90% explain failure of repeated drops. Wet and dry types; wax absent. Patch testing: 58% reacted in one series. Remove the trigger, clean, antibiotics only for proven superinfection, then anti-inflammatory treatment: start mild (hydrocortisone 1%) and step up; calcineurin inhibitors avoid atrophy (tacrolimus wicks improved 85%; pimecrolimus eased itch in 34 of 36). Packing with antibiotic ointment, clotrimazole and betamethasone for refractory cases. Cauterise granulations with silver nitrate, but not in an operated ear or mastoid cavity where the facial nerve may be exposed. Powders dry a wet cavity (ciprofloxacin–clotrimazole–dexamethasone–boric acid; avoid chloramphenicol powder through a perforation). Return of wax marks success. Aural papillomatosis (HPV 6) is excised or lasered.",
+     "no": [
+      null,
+      "Biofilms over 90%; anti-inflammatory treatment.",
+      "Facial nerve may be exposed.",
+      "Start mild, step up.",
+      "Facial nerve may be exposed in a cavity."
+     ],
+     "f": [
+      "cu_ch",
+      "cu_ot"
+     ],
+     "sec": "Chronic and reactive otitis externa"
+    }
+   ],
+   "take": "Chronic itchy canals with no wax are dermatitis, not infection: remove the trigger and use a steroid, starting mild, or a calcineurin inhibitor. Never cauterise granulations in a mastoid cavity."
+  },
+  {
+   "id": "cu6",
+   "title": "Necrotising OE: imaging and how long",
+   "kind": "On-call",
+   "level": "Hard",
+   "stem": "A 78-year-old diabetic has severe otalgia with granulation at the canal floor; ESR is 95; CT of the temporal bone is normal; culture grows nothing after previous drops.",
+   "steps": [
+    {
+     "info": "Granulation in another patient is shown.",
+     "img": {
+      "k": "fig:cu137-3",
+      "mod": "Otoscopy",
+      "cap": "Granulation tissue on the canal floor at the bony-cartilaginous junction.",
+      "src": "Cummings Otolaryngology: Head and Neck Surgery, 8th ed. · figure 137.3"
+     },
+     "q": "How is it confirmed, and what treatment?",
+     "o": [
+      "SPECT/CT or MRI, biopsy; ≥6 weeks ceftazidime plus cipro",
+      "Normal CT excludes NOE",
+      "Stop when the gallium scan normalises",
+      "Mastoidectomy and facial decompression",
+      "A positive scan replaces biopsy"
+     ],
+     "a": 0,
+     "ex": "NOE affects older diabetics (1 in 10 have no immunosuppression); it spreads through the fissures of Santorini and tympanomastoid suture, not air cells, so the middle ear is spared until late. Granulation on the canal floor at the bony-cartilaginous junction is classic; the facial nerve is first affected at the stylomastoid foramen, then IX to XI and XII; children get facial palsy more often; the ESR may be the only abnormal test. Pseudomonas in over 90% (Cummings) but about 62% in a recent review, with 14% culture-negative. CT erodes only after about 30% demineralisation; SPECT/CT is more sensitive; technetium 85% against gallium 71%; contrast MRI and FDG PET-CT show disease and monitor it; no scan separates infection from cancer, so biopsy; CT and MRI changes persist up to a year. At least six weeks of antibiotics, until examination and ESR are normal; culture-negative: IV ceftazidime with oral ciprofloxacin; fungal: voriconazole. Surgery is limited to biopsy, deep sampling and drainage; last resort skull base resection with vascularised tissue; hyperbaric oxygen unproven.",
+     "no": [
+      null,
+      "CT shows erosion only after about 30% demineralisation.",
+      "Scans lag; stop when examination and ESR normal.",
+      "Surgery limited; no proven benefit.",
+      "No scan separates infection from cancer."
+     ],
+     "f": [
+      "cu_ni",
+      "cu_nm"
+     ],
+     "sec": "Necrotising otitis externa"
+    },
+    {
+     "q": "Before cultures return, what empirical treatment is usual?",
+     "o": [
+      "Ceftazidime plus a quinolone",
+      "Flucloxacillin alone, oral",
+      "Topical quinolone drops alone",
+      "Hyperbaric oxygen as first step",
+      "Amphotericin first-line"
+     ],
+     "a": 0,
+     "ex": "Empirical treatment is often dual: piperacillin-tazobactam or ceftazidime with a fluoroquinolone, adjusted to cultures, continued for at least six weeks, with diabetic control as treatment and a marker of recovery; the team includes otology, endocrinology, infectious disease, radiology and microbiology.",
+     "no": [
+      null,
+      "No Pseudomonas cover.",
+      "Skull base osteomyelitis needs systemic treatment.",
+      "Unproven.",
+      "Only for fungal disease; voriconazole preferred."
+     ],
+     "f": [
+      "cu_nm"
+     ],
+     "sec": "Necrotising otitis externa"
+    }
+   ],
+   "take": "A normal CT does not exclude necrotising otitis externa, because erosion shows only after about 30% demineralisation. Confirm with SPECT/CT or MRI and biopsy, and treat for at least six weeks until the examination and ESR are normal."
   }
  ]
 }

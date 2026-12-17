@@ -12,7 +12,7 @@
 
 # Epidemiology | Proportions.
 About half of congenital sensorineural loss is genetic, about a quarter environmental and about a quarter unexplained. Of the genetic cases, about 70% are non-syndromic (mostly autosomal recessive) and 30% syndromic. Half of children with sensorineural loss have no risk factor at all, which is why screening must be universal.
-- **Numbers:** at least 1 in 500 newborns; 2 to 4 per 1000 on universal screening (profound loss about 4 per 10,000), rising to about 31 per 1000 by 18 years as late-onset genetic and acquired losses appear. Commoner than Down syndrome (about threefold), spina bifida and phenylketonuria: the commonest birth defect.
+- **Numbers:** at least 1 in 500 newborns; 2 to 4 per 1000 on universal screening (profound loss about 4 per 10,000), rising to about 31 per 1000 by 18 years as late-onset genetic and acquired losses appear. Commoner than Down syndrome (about threefold), spina bifida and phenylketonuria: the commonest congenital sensory disorder.
 - In developed countries, 70 to 80% of congenital loss is genetic; in children with a genetic cause, about 70 to 80% is non-syndromic and, of that, about 80% recessive, 15% dominant, 2 to 5% X-linked and about 1% mitochondrial.
 !differ How much congenital deafness is genetic
 Older texts: about half genetic, a quarter environmental, a quarter unknown.
@@ -37,7 +37,7 @@ Postnatal | Meningitis | viral infections, otitis media with effusion, ototoxic 
 The commonest non-genetic cause. The loss can be absent at birth and appear later, so a normal newborn screen does not exclude it.
 - **Numbers:** congenital infection in 0.5 to 1.7% of newborns; up to 20% have lasting disability, hearing loss above all. Loss in about a third (up to 75% in older series) of symptomatic and about 10% of asymptomatic infants; it progresses in about a fifth of those with loss at birth. Most infected babies look well, so diagnosis depends on testing.
 - **Diagnosis:** saliva or urine PCR **within 3 weeks** of birth (postnatal infection does not cause deafness).
-  - Saliva can be falsely positive from breast milk: sample at least 90 minutes after a feed and confirm a positive with urine.
+  - Saliva can be falsely positive from breast milk: sample at least 1 hour (some protocols 90 minutes) after a breastfeed and confirm a positive with urine.
   - After 3 weeks, test the archived **dried blood spot** (sensitivity 34% in older work, about 73 to 77% now; positive in 5 to 27% of older children with unexplained loss).
 - **Screening strategies:** **hearing-targeted** testing of every baby who refers (Utah law, 2013; compliance over 90%; cost per case of CMV hearing loss found far lower) or **universal** screening (Ontario, Minnesota), which also finds babies who pass the hearing screen but will lose hearing later (targeted testing missed 43% of CMV-related loss at birth in one study).
 - **Evidence for treatment:**
@@ -116,7 +116,7 @@ Exact ages vary between services; the tests themselves are described in [[t:audi
 - From about thirty months to five years: play audiometry.
 - Older: conventional and speech audiometry.
 ## Finding the cause
-Imaging (CT and MRI) before implantation; ECG for long QT; urinalysis; thyroid function; eye examination; CMV PCR on newborn saliva, urine or dried blood spot (within 21 days); and genetic testing (GJB2, GJB6 and gene panels). Comprehensive gene panels find a cause in about 40% of children with non-syndromic loss, most often *GJB2*.
+Imaging (CT and MRI) before implantation; ECG for long QT; urinalysis; thyroid function; eye examination; CMV PCR on newborn saliva, urine or dried blood spot (within 21 days); and genetic testing (a hearing-loss gene panel covering GJB2, GJB6 and copy number). Comprehensive gene panels find a cause in about 40% of children with non-syndromic loss, most often *GJB2*.
 !flag Long QT
 A deaf child who faints needs an urgent ECG: Jervell and Lange-Nielsen syndrome can cause sudden death. Treat with beta-blockers.
 !!
@@ -125,10 +125,10 @@ A deaf child who faints needs an urgent ECG: Jervell and Lange-Nielsen syndrome 
 !table Childhood hearing loss: investigations
 Role | Test | When and what it shows
 Screening (well babies) | Automated otoacoustic emissions, then automated ABR if no clear response | First weeks of life (target by 1 month)
-Screening (NICU over 48 hours) | Automated otoacoustic emissions and automated ABR together | Catches auditory neuropathy
+Screening (NICU over 48 hours in the UK NHSP; over 5 days in JCIH 2019) | Automated otoacoustic emissions and automated ABR together | Catches auditory neuropathy
 Diagnosis (gold standard in infants) | Diagnostic ABR with frequency-specific tone pips, and tympanometry | Ear-specific thresholds; target by 3 months
 First line for cause | Congenital CMV PCR on saliva or urine (or dried blood spot later) | Must be within 21 days to prove congenital infection
-First line for cause | Genetic testing (GJB2, then hearing-loss gene panel) | Commonest single cause of non-syndromic loss
+First line for cause | Genetic testing (comprehensive hearing-loss panel or exome, including GJB2, GJB6 and copy number) | GJB2 is the commonest single cause of non-syndromic loss
 Imaging | MRI of the internal auditory canals and brain; CT of the temporal bones | Nerve deficiency, malformations, enlarged aqueduct; essential before implant
 Selected | ECG (long QT); urinalysis (Alport); thyroid function (Pendred); ophthalmology (Usher) | Syndromes
 !!
@@ -216,8 +216,8 @@ Down | Effusion, narrow canals | Conductive
 !!
 !fig d19-1a | Waardenburg syndrome: white forelock, heterochromia of the irides and depigmented skin.
 !pearl Syndrome pearls
-- Usher type 1: profound loss and absent vestibular function; type 2: moderate loss, normal or reduced vestibular function.
-- Pendred: the goitre appears around age eight; the perchlorate discharge test is positive.
+- Usher type 1: profound loss and absent vestibular function; type 2: moderate-severe loss, normal vestibular function.
+- Pendred: goitre usually in the second decade; the perchlorate test is insensitive, so test SLC26A4.
 - Waardenburg type 1 has dystopia canthorum; type 2 does not.
 - Treacher Collins: lower lid coloboma; Goldenhar: upper lid.
 !!
@@ -228,7 +228,7 @@ Down | Effusion, narrow canals | Conductive
   - *Type 3 (Klein-Waardenburg):* type 1 plus upper limb anomalies.
   - *Type 4 (Shah-Waardenburg):* with Hirschsprung disease (*EDN3*, *EDNRB*, *SOX10*); the only recessive type.
   - *Hearing:* congenital loss in 36 to 67% of type 1 and 57 to 85% of type 2; usually profound and stable; implants straightforward.
-- **Branchio-oto-renal** (1 in 40,000; 2% of profoundly deaf children; dominant, nearly full penetrance): loss in about 90%, mixed 50%, conductive 30%, sensorineural 20%; preauricular pits 82%; renal anomalies 25%; ossicular malformations, facial nerve dehiscence, hypoplastic cochlea, wide aqueducts. *EYA1* in about 25%, also *SIX1*, *SIX5*. Implant results are good.
+- **Branchio-oto-renal** (1 in 40,000; 2% of profoundly deaf children; dominant, nearly full penetrance): loss in about 90%, mixed 50%, conductive 30%, sensorineural 20%; preauricular pits 82%; renal anomalies 25%; ossicular malformations, facial nerve dehiscence, hypoplastic cochlea, wide aqueducts. *EYA1* in about 40%, also *SIX1*, *SIX5*. Implant results are good.
 - **Stickler** (1 in 10,000):
   - *Genes:* *COL2A1* (type 1, membranous vitreous, highest detachment risk), *COL11A1* (type 2, beaded vitreous), *COL11A2* (type 3, no eye disease), recessive *COL9A1-3*.
   - *Eyes:* retinal detachment in about 50%, usually in adolescence.
@@ -236,10 +236,10 @@ Down | Effusion, narrow canals | Conductive
   - *Hearing:* conductive (cleft) or sensorineural, worsening with age.
   - Ophthalmology review is mandatory.
 - **HDR (Barakat)**, *GATA3*: hearing loss 97% (early, high-frequency, progressive), hypoparathyroidism 93% (tetany, fits), renal anomalies 72%. Check calcium and renal tract.
-- **NLRP3 autoinflammatory disease** (DFNA34): progressive high-frequency loss with enhancing cochlea on MRI, often with rash, joint and eye inflammation; **anakinra** halts and partly reverses it, so refer to rheumatology.
+- **NLRP3 autoinflammatory disease** (cryopyrin-associated periodic syndrome such as Muckle-Wells; DFNA34 when hearing loss is isolated): progressive high-frequency loss with enhancing cochlea on MRI, often with rash, joint and eye inflammation; **anakinra** halts and partly reverses it, so refer to rheumatology.
 - **Pendred** (7.5 to 10 per 100,000; perhaps 10% of hereditary deafness): goitre in the second decade, usually euthyroid; imaging always abnormal (enlarged aqueduct or Mondini); perchlorate discharge over 10% is insensitive, so test the gene.
 - **Usher** (up to 1 in 6000; half of combined deafness and blindness):
-  - *Type 1:* profound congenital loss, absent vestibular function, retinitis pigmentosa in childhood (*MYO7A* in 75%).
+  - *Type 1:* profound congenital loss, absent vestibular function, retinitis pigmentosa in childhood (*MYO7A* the commonest gene).
   - *Type 2:* moderate-severe loss, normal balance, retinal disease from the third or fourth decade (*USH2A*, the commonest overall).
   - *Type 3:* progressive loss, variable balance and retina.
   - It presents as non-syndromic loss, so panels include Usher genes.
@@ -356,12 +356,12 @@ Auditory-oral approaches, sign language, or total communication; radio aids at s
 - **Toxoplasmosis:** pyrimethamine and sulfadiazine can prevent hearing loss.
 - **Long QT:** beta-blockers.
 - **Pendred goitre:** thyroid hormone.
-- **Enlarged aqueduct:** avoid head injury and contact sport.
+- **Enlarged aqueduct:** helmets, and avoid diving and contact sport where practical; no restriction is proven to prevent progression.
 ### Drugs and doses
 !table Childhood hearing loss: specific drug treatments
 Cause | Drug and dose | Course and notes
 Symptomatic congenital CMV | Valganciclovir 16 mg/kg by mouth twice a day | 6 months, started within the first month of life; weekly then monthly blood counts (neutropenia)
-Isolated hearing loss with congenital CMV | Valganciclovir is not routinely recommended by the 2017 consensus; some centres treat | Specialist decision; trials ongoing
+Isolated hearing loss with congenital CMV | Valganciclovir 16 mg/kg twice daily recommended by the 2024 European consensus (grade C, no randomised trial; the 2017 consensus did not recommend it routinely) | Start before 1 month (possible benefit up to 3 months); specialist decision
 Congenital toxoplasmosis | Pyrimethamine with sulfadiazine and folinic acid | About 12 months; paediatric infectious disease dosing
 Long QT (Jervell and Lange-Nielsen) | Beta-blocker (for example propranolol) under cardiology | Lifelong
 Pendred syndrome with hypothyroidism | Levothyroxine | Lifelong

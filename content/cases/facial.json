@@ -37,7 +37,23 @@
   "bi1": "Bilateral palsy: Lyme, Guillain-Barré, sarcoidosis, leukaemia, Möbius, HIV, NF2, bilateral fractures",
   "bi2": "Recurrent same-side palsy: tumour in about a third; Melkersson-Rosenthal (recurrent palsy, lip swelling, fissured tongue)",
   "hs1": "Hemifacial spasm: all facial muscles and platysma contract together, usually from a vascular loop at the brainstem; botulinum toxin or microvascular decompression",
-  "pit": "Pitfalls: Bell's palsy without examining the ear and parotid, forgetting eye care, missing a slow or recurrent palsy, not recording timing after trauma"
+  "pit": "Pitfalls: Bell's palsy without examining the ear and parotid, forgetting eye care, missing a slow or recurrent palsy, not recording timing after trauma",
+  "cu_gr": "House-Brackmann designed for chronic dysfunction, agreement 33 to 80%; FNGS 2.0 for acute; Sunnybrook regional, eFACE; Sunderland I to V, mixed",
+  "cu_et": "About 6000 axons; distal nerve conducts 3 to 5 days, no test separates block from degeneration in first 72 hours; tests only in complete palsy; ENoG day 3 to 14 to 21; NET over 3.5 mA; MST absent 86% incomplete; ENoG over 90% within 14 days; EMG voluntary units despite ENoG over 90% mean dyssynchrony good; fibrillations 10 to 14 days; polyphasic before recovery; ENoG test-retest 20%",
+  "cu_dp": "Decompression protocol: complete palsy, ENoG over 90% within 14 days and no voluntary units, middle fossa, HB I or II 91% vs 58% (or 42%) controls; not randomised, few operate, not routinely recommended; transmastoid abandoned; after repair no polyphasics or movement by 15 to 18 months failed",
+  "cu_mr": "MRI with contrast not for typical Bell's; for second same-side palsy, isolated branch, other cranial nerves, slow onset, no recovery by 3 months; Bell's and Hunt linear enhancement geniculate, tumour nodular; block at meatal foramen 94%",
+  "cu_ey": "Eye: lubricants, ointment, taping, moisture chamber; tarsorrhaphy for insensate cornea; platinum weight sized with trial kit, not a blink; corneal neurotisation sural graft; lower lid vector, lateral tarsal strip, canthopexy, spacer grafts",
+  "cu_mo": "Monitoring standard for CPA tumours, cost-effective in mastoid surgery, unproven in primary parotid; no relaxant; normal nerve 0.03 to 0.1 mA, none at 1.0 mA means not there; distal stimulation works 72 hours so stimulate proximally; brainstem threshold 0.1 mA or less good, 2 to 3 mA poor; A-trains linked to weakness; silence does not guarantee safety; MEP ratio over 50% good",
+  "cu_pl": "Rehab planning: slow onset or no recovery by 3 to 6 months not Bell's, skin cancers perineural; record masseter and hypoglossal; flaccid vs non-flaccid opposite treatments; nasal valve collapse; end plates fibrose 18 to 24 months; no meaningful recovery at 6 months predicts permanent palsy 97%, transfer then",
+  "cu_rp": "Nerve disrupted: repair within 3 months, tension-free epineurial, cable graft great auricular (not with neck metastases), sural; proximal to stylomastoid HB III at best; cross-face graft spontaneous smile, weak, under 6 months; hypoglossal partial 40 to 50% with graft; masseter nerve subzygomatic triangle, twice buccal axons, movement 4 months, 6 to 24 months palsies; free gracilis gold standard chronic, masseter or cross-face; temporalis tendon transfer static plus bite movement, needs V3",
+  "cu_sy": "Static: brow lift, alar suspension, midface lifts; 3 mm difference visible; synkinesis: retraining, botulinum toxin 3 to 6 months (orbicularis oculi, DAO, mentalis, platysma, contralateral), selective neurectomy keeping zygomatic, myectomy",
+  "cu_bp": "Bell's 60 to 75% of palsies, 23 to 37 per 100,000, about 70% complete, 0.3% bilateral; commoner in diabetes and pregnancy (3.3 times, third trimester, pre-eclampsia six times); HSV-1 in geniculate; zoster sine herpete; meatal foramen 0.68 mm; polyneuritis; Taverner criteria all muscle groups; prednisolone within 72 hours, 50 mg ten days or 60 mg five days then taper, 83% vs 64%; aged 16 and over; antiviral alone useless, added small benefit in severe; 85 to 90% full recovery; poor signs complete, over 60, diabetes, pain, hyperacusis",
+  "cu_rh": "Ramsay Hunt VZV, second commonest cause, older or immunosuppressed; vesicles concha, canal, palate, pain, SNHL, vertigo; rash after palsy in about 10%; high-dose steroid with antiviral; ophthalmic division needs ophthalmology; about 60% normal with treatment, 16 to 22% without",
+  "cu_om": "Otitis media about 3% of palsies; AOM dehiscent nerve, incomplete, parenteral antibiotics and wide myringotomy, no exploration; cholesteatoma urgent exploration, leave invading granulation; TB rare",
+  "cu_tr": "Temporal bone fracture labyrinthine segment and geniculate vulnerable; conservative series good, delayed palsy recovers; Fisch explored over 90% within 6 days, can wait up to 3 weeks; temporal lobe contusion 14 of 15; chronic wait 12 months; gunshot conservative if in continuity; iatrogenic recognised repair, found after remove packing, wait LA, re-explore complete if not seen",
+  "cu_tu": "Progressive palsy beyond 72 hours, one branch first, no tone by 4 months tumour: facial schwannoma, paraganglioma, venous malformation, parotid cancer, perineural skin cancer, metastases; CT and contrast MRI whole course, serial, biopsy; recurrent same side tumour 20%",
+  "cu_bl": "Bilateral 0.3 to 2%: Guillain-Barre (raised CSF protein normal cells), Lyme, sarcoid, leukaemia, HIV, syphilis, Mobius; LP, serology, MRI; both eyes; recurrent 9 to 11%; Melkersson-Rosenthal lip swelling, palsy, fissured tongue; Lyme half of childhood palsies endemic, two-tier serology, doxycycline 21 days, steroids unproven; Heerfordt; Kawasaki",
+  "cu_ch": "Newborn palsy 0.23%, 78% birth trauma with bruising; congenital unilateral lower lip palsy DAO, heart, 22q11; Mobius VI and VII, upper face more; CHARGE facial 43%; Bell's in children 2 to 8%, good recovery, steroid evidence weaker"
  },
  "cases": [
   {
@@ -798,6 +814,340 @@
     }
    ],
    "take": "Contraction of the whole side of the face is hemifacial spasm. A palsy from an infected ear is an otological emergency: myringotomy for otitis media, exploration for cholesteatoma."
+  },
+  {
+   "id": "cu1",
+   "title": "Testing a complete palsy",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 45-year-old has a complete right Bell's palsy for 2 days and asks for nerve tests today; on day 9 ENoG shows 95% degeneration, and needle EMG shows no voluntary motor units.",
+   "steps": [
+    {
+     "q": "What is true about testing and decompression?",
+     "o": [
+      "None before 72 h; criteria met, not routine",
+      "ENoG today shows the final damage",
+      "Test an incomplete palsy too",
+      "Voluntary EMG units with high ENoG mean a bad outlook",
+      "Transmastoid decompression is right"
+     ],
+     "a": 0,
+     "ex": "The facial nerve has about 6000 axons; after injury the distal nerve still conducts for 3 to 5 days until Wallerian degeneration, so no test separates block from degeneration in the first 72 hours. Tests help only in complete palsy, until recovery starts. ENoG (amplitude at the nasolabial fold after supramaximal stimulation) is meaningful from about day 3 to 14 to 21; concern at over 90% degeneration within 14 days. Voluntary EMG units despite ENoG over 90% mean dyssynchrony with a good outlook; fibrillations from 10 to 14 days mean degeneration; polyphasic potentials herald reinnervation. Nerve excitability difference over 3.5 mA; maximal stimulation absent predicts incomplete recovery in 86%. ENoG test-retest error up to 20%. Decompression protocol: complete palsy, ENoG over 90% within 14 days and no voluntary units: middle fossa decompression gave HB I or II in 91% against 58% (42% in another chapter) of controls; not randomised; few surgeons operate; not routinely recommended. Transmastoid decompression cannot reach the meatal foramen (0.68 mm), the site of block (94%). House-Brackmann is for chronic dysfunction; FNGS 2.0 or Sunnybrook for acute.",
+     "no": [
+      null,
+      "Distal nerve conducts 3 to 5 days.",
+      "Useful only in complete palsy.",
+      "Dyssynchrony; good outlook.",
+      "Abandoned; cannot reach the meatal foramen."
+     ],
+     "f": [
+      "cu_et",
+      "cu_dp",
+      "cu_gr"
+     ],
+     "sec": "Diagnosis"
+    }
+   ],
+   "take": "No electrical test can separate block from degeneration in the first 72 hours. Decompression is only debated for complete palsy with over 90% ENoG degeneration within 14 days and no voluntary EMG units, and it is not routinely recommended."
+  },
+  {
+   "id": "cu2",
+   "title": "Bell's: who to scan and how to treat",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 30-year-old woman, 34 weeks pregnant, developed complete left facial weakness over 24 hours, including the forehead, with retroauricular pain; ears and neurology are otherwise normal. A second patient has had a slowly worsening right palsy over 6 weeks starting in the lower lip, and had a scalp skin cancer excised.",
+   "steps": [
+    {
+     "q": "What is right for each?",
+     "o": [
+      "Prednisolone now, check BP; contrast MRI",
+      "No steroid in pregnancy",
+      "Antiviral alone for the first",
+      "MRI for every Bell's palsy",
+      "Second patient: Bell's, steroids"
+     ],
+     "a": 0,
+     "ex": "Bell's palsy is 60 to 75% of palsies; about 70% complete; HSV-1 reactivation in the geniculate ganglion swelling at the meatal foramen; often a polyneuritis with retroauricular pain. Taverner criteria: all muscle groups, sudden onset, no CNS signs, no ear or angle disease. Prednisolone within 72 hours (50 mg daily for ten days, or 60 mg for five days then taper): 83% full recovery against 64%; recommended from 16 years. Antiviral alone does not help; added in severe palsy it may give a small benefit. Pregnancy: 3.3 times commoner, mostly third trimester; pre-eclampsia six times commoner; prednisolone reasonably safe; involve the obstetrician. 85 to 90% recover fully. Contrast MRI not for typical Bell's but for a second same-side palsy, isolated branch, other cranial nerves, slow onset or no recovery by 3 months; a tumour enhances nodularly. Progressive palsy over days to weeks, one branch first, or no tone by 4 months is tumour until proved otherwise: perineural spread from skin cancer, schwannoma, parotid cancer, metastases; image the whole course.",
+     "no": [
+      null,
+      "Prednisolone is reasonably safe late in pregnancy.",
+      "Antiviral alone does not help.",
+      "Not for typical Bell's.",
+      "Progressive, one branch, skin cancer: perineural spread."
+     ],
+     "f": [
+      "cu_bp",
+      "cu_mr",
+      "cu_tu"
+     ],
+     "sec": "Bell's palsy"
+    }
+   ],
+   "take": "Bell's palsy in late pregnancy still gets prednisolone within 72 hours, with blood pressure checked for pre-eclampsia. A slowly progressive palsy starting in one branch after a skin cancer needs contrast MRI of the whole course."
+  },
+  {
+   "id": "cu3",
+   "title": "Hunt, otitis and trauma",
+   "kind": "On-call",
+   "level": "Hard",
+   "stem": "A 68-year-old on chemotherapy has ear pain, vertigo, hearing loss and a complete palsy, with vesicles appearing in the concha 2 days later; a child with acute otitis media has an incomplete palsy; a man with a temporal bone fracture had a palsy that began on day 2.",
+   "steps": [
+    {
+     "q": "What is right for each?",
+     "o": [
+      "Steroid + antiviral; IV antibiotics, myringotomy; observe",
+      "Steroid alone for Hunt",
+      "Explore the nerve in AOM",
+      "Explore delayed post-traumatic palsy at once",
+      "Hunt outlook equals Bell's"
+     ],
+     "a": 0,
+     "ex": "Ramsay Hunt: VZV reactivation, more over 60 or with low cell-mediated immunity; the second commonest cause; vesicles in the concha, canal or palate, severe pain, sensorineural loss and vertigo; the rash follows the palsy in about 10%. Consensus: high-dose steroids with aciclovir or valaciclovir and analgesia; on chemotherapy or severe immunosuppression, IV aciclovir; ophthalmology if V1 involved. Only about 60% regain normal function with treatment, 16 to 22% without. Otitis media causes about 3%: acute otitis media inflames a dehiscent nerve, usually incomplete: parenteral antibiotics and a wide myringotomy, no exploration; cholesteatoma needs urgent exploration. Temporal bone fracture: the labyrinthine segment and geniculate are vulnerable; delayed palsy recovers well and is observed with steroids; exploration for immediate complete palsy with over 90% degeneration (Fisch within 6 days, but surgery can wait up to 3 weeks); temporal lobe contusion was found in 14 of 15 before middle fossa craniotomy. Iatrogenic palsy found after surgery: remove packing, let local anaesthetic wear off, re-explore a complete palsy if the nerve was not seen.",
+     "no": [
+      null,
+      "High-dose steroid with antiviral.",
+      "Myringotomy; nerve not explored.",
+      "Delayed palsy recovers well; observe.",
+      "Worse: about 60% normal with treatment."
+     ],
+     "f": [
+      "cu_rh",
+      "cu_om",
+      "cu_tr"
+     ],
+     "sec": "Ramsay Hunt syndrome"
+    }
+   ],
+   "take": "Ramsay Hunt needs high-dose steroid plus an antiviral, and its outlook is worse than Bell's. Palsy with acute otitis media needs IV antibiotics and a myringotomy, and a delayed post-traumatic palsy is observed."
+  },
+  {
+   "id": "cu4",
+   "title": "Protecting the eye",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 60-year-old with a complete palsy 18 months after vestibular schwannoma surgery, with no recovery, has lagophthalmos, poor Bell's phenomenon, reduced corneal sensation and an ectropic lower lid with a negative vector.",
+   "steps": [
+    {
+     "info": "Upper lid loading in another patient is shown.",
+     "img": {
+      "k": "fig:cu28-11",
+      "mod": "Clinical photo",
+      "cap": "Upper lid loading: trial weight, then a platinum weight with better closure.",
+      "src": "Cummings Otolaryngology: Head and Neck Surgery, 8th ed. · figure 28.11"
+     },
+     "q": "Which eye plan is right?",
+     "o": [
+      "Lubricate; platinum weight; lid sling or spacer",
+      "Lateral tarsal strip alone despite negative vector",
+      "Gold weight gives a normal blink",
+      "Tarsorrhaphy never indicated",
+      "Corneal neurotisation is useless here"
+     ],
+     "a": 0,
+     "ex": "Lubricating drops by day, ointment and taping at night, sunglasses or a moisture chamber. Upper lid: taping or external weights while recovery is possible; tarsorrhaphy for an insensate cornea threatening sight; for lasting lagophthalmos a platinum weight (denser, less reactive than gold) sized first with a trial kit, placed between orbicularis and tarsus; gravity closes the eye slowly, not a blink. Corneal neurotisation (sural graft from the opposite supraorbital nerve) restores sensation. Lower lid: check the vector; a negative vector means shortening alone pulls the lid down; lateral tarsal strip, canthopexy, slings, spacer grafts (hard palate, cartilage) and midface lift.",
+     "no": [
+      null,
+      "Shortening pulls the lid down.",
+      "Gravity closure, not a blink.",
+      "For an insensate cornea threatening sight.",
+      "It restores sensation to a numb cornea."
+     ],
+     "f": [
+      "cu_ey"
+     ],
+     "sec": "Management"
+    }
+   ],
+   "take": "Protect the eye with lubricants and taping, then a platinum weight sized with a trial kit. A lower lid with a negative vector needs a sling or spacer graft, not shortening alone."
+  },
+  {
+   "id": "cu5",
+   "title": "Monitoring the nerve in theatre",
+   "kind": "On-call",
+   "level": "Hard",
+   "stem": "During vestibular schwannoma removal a sustained high-frequency sinusoidal EMG train lasts 20 seconds; at the end the brainstem stimulation threshold is 0.05 mA.",
+   "steps": [
+    {
+     "info": "EMG train patterns are illustrated.",
+     "img": {
+      "k": "fig:cu177-5",
+      "mod": "Illustration",
+      "cap": "Free-run EMG: A-train, burst, B-train and C-train.",
+      "src": "Cummings Otolaryngology: Head and Neck Surgery, 8th ed. · figure 177.5"
+     },
+     "q": "Which interpretation is right?",
+     "o": [
+      "A-train risk, yet good final threshold",
+      "C-trains predict weakness",
+      "Silence guarantees safety",
+      "Activity on every channel means injury",
+      "Distal stimulation proves continuity"
+     ],
+     "a": 0,
+     "ex": "Monitoring is standard for cerebellopontine angle tumours, cost-effective in mastoid surgery and unproven in primary parotidectomy. No muscle relaxant after intubation; TIVA for motor evoked potentials; several channels. Mapping: a normal nerve responds at 0.03 to 0.1 mA; no response at 1.0 mA means the nerve is not there; stimulate proximally because a distal segment responds for 72 hours after injury. Free-run: A-trains (60 to 210 Hz, stretch) are the only pattern linked to weakness (over about 10 seconds predicts worse early function); C-trains usually benign; silence does not guarantee safety. A brainstem threshold of 0.1 mA or less predicts good function (delayed palsy still occurs); 2 to 3 mA poor; motor evoked potential ratio over 50% good.",
+     "no": [
+      null,
+      "A-trains do; C-trains usually benign.",
+      "Sharp transection can be silent.",
+      "Light anaesthesia.",
+      "Distal works 72 hours after injury."
+     ],
+     "f": [
+      "cu_mo"
+     ],
+     "sec": "Management"
+    }
+   ],
+   "take": "A-trains are the only free-run EMG pattern linked to postoperative weakness. A final brainstem threshold of 0.1 mA or less still predicts good function, though a delayed palsy can occur."
+  },
+  {
+   "id": "cu6",
+   "title": "Reanimation by timing",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "Three patients: a parotid cancer resection divided the facial trunk 2 weeks ago; a 40-year-old has an intact nerve and a normal contrast MRI but no recovery 8 months after a palsy; a 30-year-old has had a flaccid palsy for 5 years.",
+   "steps": [
+    {
+     "info": "Hypoglossal-facial transfer options are illustrated.",
+     "img": {
+      "k": "fig:cu28-5",
+      "mod": "Illustration",
+      "cap": "Hypoglossal-facial transfers: end to end, split, interposition graft, and mobilised facial nerve.",
+      "src": "Cummings Otolaryngology: Head and Neck Surgery, 8th ed. · figure 28.5"
+     },
+     "q": "Which plan fits each?",
+     "o": [
+      "Graft now; masseter transfer; free gracilis",
+      "Cross-face graft alone for 5 years",
+      "Wait 2 years for the 8-month palsy",
+      "Partial hypoglossal for the 5-year palsy",
+      "Great auricular graft despite neck metastases"
+     ],
+     "a": 0,
+     "ex": "Planning: record masseter and hypoglossal function; flaccid versus non-flaccid need opposite treatments; nasal valve collapse often missed. Motor end plates fibrose after about 18 to 24 months; no meaningful recovery at 6 months predicts permanent palsy (about 97%), so transfer then. Nerve disrupted: repair within 3 months, tension-free epineurial, cable graft (great auricular unless neck metastases, sural, medial antebrachial cutaneous); repair proximal to the stylomastoid foramen gives HB III at best. Cross-face graft: spontaneous emotional smile but weak, alone only under about 6 months. Hypoglossal: partial 40 to 50% with a graft. Masseter nerve: subzygomatic triangle about 3 cm in front of the tragus, twice buccal axons, movement at about 4 months, preferred for 6 to 24 months. Chronic flaccid: free gracilis (gold standard) powered by masseter or cross-face; temporalis tendon transfer for frail patients (needs V3).",
+     "no": [
+      null,
+      "Weak; only under about 6 months.",
+      "End plates fibrose; transfer at 6 months.",
+      "Native muscles fibrose after 18 to 24 months; new muscle needed.",
+      "Not with neck metastases."
+     ],
+     "f": [
+      "cu_pl",
+      "cu_rp"
+     ],
+     "sec": "Management"
+    }
+   ],
+   "take": "Graft a divided nerve within 3 months. With an intact nerve and no recovery at 6 months, transfer the masseter nerve; a palsy flaccid for years needs a free gracilis."
+  },
+  {
+   "id": "cu7",
+   "title": "The tight, twitchy face",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "Two years after Bell's palsy, a 50-year-old's eye narrows when she smiles, the nasolabial fold is deep, the mouth corner is pulled down and the platysma is tight.",
+   "steps": [
+    {
+     "info": "Flaccid and non-flaccid patterns are shown.",
+     "img": {
+      "k": "fig:cu28-1",
+      "mod": "Clinical photo",
+      "cap": "Two long-standing palsy patterns: flaccid, and non-flaccid with synkinesis.",
+      "src": "Cummings Otolaryngology: Head and Neck Surgery, 8th ed. · figure 28.1"
+     },
+     "q": "What is it, and what helps?",
+     "o": [
+      "Synkinesis; retraining, toxin, neurectomy",
+      "Flaccid palsy; free gracilis",
+      "Recurrent Bell's; steroids",
+      "Hypoglossal transfer",
+      "Cut the zygomatic branch"
+     ],
+     "a": 0,
+     "ex": "Non-flaccid palsy after aberrant regrowth: narrow eye, deep horizontal fold, mouth corner pulled down, tight platysma, synkinesis. Treatment reduces unwanted movement: neuromuscular retraining (education, massage, EMG biofeedback, video); botulinum toxin for 3 to 6 months into orbicularis oculi, depressor anguli oris, mentalis, platysma and the healthy side for balance; selective neurectomy keeps zygomatic and marginal branches that make a good smile and cuts buccal and cervical branches that pull the corner sideways or down; selective myectomy. Static procedures support the brow, nose and mouth; a 3 mm difference is visible to anyone.",
+     "no": [
+      null,
+      "Non-flaccid: reduce unwanted movement.",
+      "Aberrant regeneration.",
+      "Adds movement; wrong direction.",
+      "Keep zygomatic; cut buccal and cervical."
+     ],
+     "f": [
+      "cu_sy",
+      "cu_pl"
+     ],
+     "sec": "Management"
+    }
+   ],
+   "take": "An eye that narrows on smiling with a pulled-down mouth corner is non-flaccid synkinesis. Treat it with retraining, botulinum toxin and selective neurectomy, not by adding movement."
+  },
+  {
+   "id": "cu8",
+   "title": "Both sides, or again",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 35-year-old has bilateral facial weakness developing over a week with ascending leg weakness; a 20-year-old from a Lyme-endemic area has a palsy after hiking; a third has recurrent palsy, lip swelling and a fissured tongue.",
+   "steps": [
+    {
+     "q": "What fits each?",
+     "o": [
+      "GBS; Lyme; Melkersson-Rosenthal",
+      "Bilateral Bell's palsy; give steroids",
+      "Lyme: add steroids to help recovery",
+      "Melkersson: steroids cure it reliably",
+      "Recurrent same side never needs MRI"
+     ],
+     "a": 0,
+     "ex": "Bilateral palsy (0.3 to 2%) is usually systemic: Guillain-Barré (raised CSF protein with normal cells), Lyme, sarcoidosis (Heerfordt: parotid swelling, uveitis, fever), leukaemia, HIV, syphilis, Möbius, NF2; work-up includes LP, serology and MRI; both eyes need protection. Lyme: palsy in 0.9 to 4.5% of infections, half of childhood palsies in endemic areas; two-tier serology; doxycycline 100 mg twice daily for 21 days (IDSA 14 to 21) or amoxicillin 1 g three times daily for 21 days; steroids unproven, possibly worse. Recurrent palsy in 9 to 11%; a second same-side palsy had a tumour in 20%, so image with contrast MRI. Melkersson-Rosenthal: recurrent lip swelling, palsy and fissured tongue, full triad in a quarter; no consistent treatment. Kawasaki palsy marks severe disease.",
+     "no": [
+      null,
+      "Bilateral is usually systemic.",
+      "No proven benefit; possibly worse outcome.",
+      "No treatment works consistently.",
+      "Tumour in about 20%."
+     ],
+     "f": [
+      "cu_bl",
+      "cu_tu"
+     ],
+     "sec": "Bilateral or recurrent palsy"
+    }
+   ],
+   "take": "Bilateral facial palsy is systemic until proved otherwise; with ascending weakness think Guillain-Barré and do an LP. Lyme palsy is treated with doxycycline (steroids may harm), and a recurrent same-side palsy needs contrast MRI."
+  },
+  {
+   "id": "cu9",
+   "title": "The baby with a crooked cry",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A newborn delivered by forceps has a left facial palsy with bruising over the mastoid; another infant has bilateral facial weakness with inability to abduct either eye; a third has only the lower lip failing to depress on crying.",
+   "steps": [
+    {
+     "q": "What fits?",
+     "o": [
+      "Birth trauma; Möbius; congenital lower lip palsy",
+      "Möbius for the forceps baby",
+      "Bell's palsy in all",
+      "Steroids clearly help newborns",
+      "CHARGE spares the facial nerve"
+     ],
+     "a": 0,
+     "ex": "Newborn palsy occurs in 0.23% of births, 78% from birth trauma (forceps or the maternal sacrum) with bruising or haemotympanum; other cranial nerve deficits suggest a congenital cause. Möbius syndrome: VI and VII, often bilateral, upper face more affected, facial nerve absent on MRI. Congenital unilateral lower lip palsy (asymmetric crying facies): absent or hypoplastic depressor anguli oris; check the heart (Cayler cardiofacial syndrome, 22q11). CHARGE affects a cranial nerve in 75%, the facial in 43%. Bell's palsy in children is uncommon (2 to 8%), recovers well, and steroid benefit is less certain.",
+     "no": [
+      null,
+      "Bruising and forceps: trauma.",
+      "Bell's is uncommon in children.",
+      "Evidence weaker in children.",
+      "Facial nerve affected in 43%."
+     ],
+     "f": [
+      "cu_ch"
+     ],
+     "sec": "Facial palsy in children"
+    }
+   ],
+   "take": "A newborn palsy after forceps with bruising is birth trauma. Bilateral facial weakness with failed eye abduction is Möbius syndrome, and a lower lip that won't depress on crying is congenital unilateral lower lip palsy."
   }
  ]
 }

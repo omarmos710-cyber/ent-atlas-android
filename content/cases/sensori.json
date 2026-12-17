@@ -23,7 +23,17 @@
   "i2": "Diagnosis: bilateral loss of 30 dB or more progressing within three months; ESR, CRP, ANA, RF, ANCA, complement, syphilis, thyroid, glucose; anti-Hsp70 not specific; MRI; slit lamp for Cogan; steroid response the best practical test",
   "i3": "Secondary: Cogan syndrome (interstitial keratitis with audiovestibular loss), granulomatosis with polyangiitis, lupus, antiphospholipid syndrome",
   "i4": "Prednisolone 1 mg/kg up to 60 mg for four weeks; responders (15 dB at one frequency or 10 dB at consecutive, or better discrimination) continue to plateau and taper over months; non-responders taper over about 2 weeks; glucose, blood pressure, bone and gastric protection; methotrexate no better than placebo (Harris 2003); intratympanic steroid; implant if lost",
-  "pit": "Pitfalls: not asking about drugs and noise, missing mitochondrial susceptibility in the family history, calling rapidly progressive bilateral loss presbycusis"
+  "pit": "Pitfalls: not asking about drugs and noise, missing mitochondrial susceptibility in the family history, calling rapidly progressive bilateral loss presbycusis",
+  "cu_od": "Other ototoxics: loop diuretics potentiate aminoglycosides; salicylates reversible up to 30 dB; quinine; macrolides high IV dose with liver or kidney disease, keep 1.5 g or less if creatinine over 180; vancomycin potentiates gentamicin; deferoxamine 6 kHz, test 6-monthly, dose/ferritin 0.025 or less; opioid misuse rapid bilateral, implants work; radiotherapy cochlear dose 45 Gy or less, follow 10 years",
+  "cu_ag": "Aminoglycosides about 20% hearing after 7 days, 15% balance; kanamycin MDR-TB 82%; m.1555A>G about 17% cochlea only; trough and AUC predict, once daily not more ototoxic; 20 dB at two adjacent frequencies; ultra-high-frequency earliest; delayed 1 to 3 weeks; vestibular toxicity unpredictable, sudden, oscillopsia, rotational low frequencies first; aspirin protected 13 to 3%",
+  "cu_cp": "Cisplatin 49%, carboplatin 13.5%; risks under 5, over 400 mg/m2, cranial radiation, genes; over 100 mg/m2 speech frequencies; retained in cochlea, delayed progressive in children (5 to 44%), follow years; 8 kHz after two cycles warns; IMRT cut loss 64 to 13%; oxaliplatin rarely; sodium thiosulfate six hours after cisplatin halves loss in localised tumours, licensed; carboplatin high dose with mannitol 79%, infants with retinoblastoma",
+  "cu_mn": "Monitoring by risk: short course audiograms before and after; long amikacin weekly or fortnightly high-frequency; cisplatin baseline, each cycle, after; DPOAE earlier; rapid MT-RNR1 test in neonatal units",
+  "cu_nm": "Noise second commonest; TTS recovers up to two weeks; hair cells die over 7 to 10 days; synapse loss with normal audiogram; OSHA features: over 85 dB(A) 8 hours, gradual 5 to 10 years, 3 to 8 kHz notch, stabilises after exposure stops; symmetric, shooting worse opposite dominant hand; A-weighting regulatory; dosimeter; impulsive noise more harmful; 70 dB(A) 24 h protects all",
+  "cu_np": "UK protection from 80, compulsory 85 dB(A); US programme baseline and annual audiometry, standard threshold shift 10 dB average at 2, 3, 4 kHz; protectors worn throughout, 15 minutes off halves; double protection adds about 5 dB; musicians' earplugs; no drug approved; medicolegal exclude other causes, allow TTS recovery, impairment vs handicap vs disability, 4 kHz omitted so early notch no impairment",
+  "cu_pb": "Presbycusis doubles each decade, nearly 90% over 80; 15 to 20% use aids; male, darker skin protective, genes half, smoking, diabetes; can't understand speech in noise, recruitment, dry wax; Schuknecht sensory steep aids help, neural discrimination poor aids disappointing, strial flat discrimination preserved does well, cochlear conductive, indeterminate a quarter; OTC aids 2022; implants in elderly similar complications, use falls 7.8% per year age, implant early",
+  "cu_dm": "Hearing loss largest modifiable dementia risk (Lancet Commission), mild doubles, severe fivefold; ACHIEVE no overall difference, 48% slower in higher-risk cohort; falls three times, 20% higher mortality",
+  "cu_ai": "AIED under 1%, average age 50, 15% other autoimmune; endolymphatic sac; hydrops in half; rapidly progressive bilateral asymmetric over weeks to months, one ear active at a time, vertigo half; no diagnostic test (Hsp70 non-specific); ESR, ANA, MRI; ask eyes; Cogan interstitial keratitis, Susac retinal artery, VKH, Behcet, Muckle-Wells IL-1 antagonists; secondary to active systemic disease",
+  "cu_at": "Steroids 70% respond at presentation, 14% after 3 years; trial gain modest but hold hearing; bone density after 3 months; intratympanic in diabetes; methotrexate no better than placebo; systemic TNF antagonists no better, useful in Cogan; anakinra in steroid-resistant; implants work, expect fibrosis and remapping"
  },
  "cases": [
   {
@@ -421,6 +431,184 @@
     }
    ],
    "take": "Bilateral loss progressing over weeks is immune inner ear disease until proven otherwise. Give a four-week steroid trial, and look at the eyes for Cogan syndrome."
+  },
+  {
+   "id": "cu1",
+   "title": "Monitoring the ears on toxic drugs",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 30-year-old starts amikacin for multidrug-resistant TB; his mother went deaf after a short gentamicin course; separately, a thalassaemia patient on deferoxamine has a new 6 kHz dip.",
+   "steps": [
+    {
+     "q": "What is right?",
+     "o": [
+      "All-oral regimen; test mutation; check ratio",
+      "Amikacin; peak level predicts toxicity; check ratio",
+      "Amikacin twice daily is safer; test; stop deferoxamine",
+      "All-oral regimen; mutation affects balance; check ratio",
+      "Amikacin; final audiogram on last day; stop"
+     ],
+     "a": 0,
+     "ex": "Aminoglycosides: about 20% lose hearing after 7 days or more, 15% balance; kanamycin in MDR-TB caused loss in 82%, amikacin more severe; WHO regimens now rely less on injectables. The m.1555A>G mutation (about 17% of aminoglycoside loss) sensitises the cochlea only; a maternal history suggests it, so avoid the aminoglycoside (all-oral regimens); if it must be used, weekly or fortnightly high-frequency audiometry. Trough and AUC predict toxicity better than peaks; once-daily dosing is not more ototoxic. Ototoxicity: 20 dB or more at two adjacent frequencies; ultra-high-frequency audiometry detects it earliest; delayed loss 1 to 3 weeks after the course. Vestibular toxicity is unpredictable, appears over 1 or 2 days with oscillopsia. Monitoring by risk: long amikacin courses weekly or fortnightly conventional and high-frequency audiometry; cisplatin at baseline, each cycle and after. Deferoxamine: 6 kHz loss in about a third, test every 6 months, keep dose/ferritin at or below 0.025. Others: loop diuretics potentiate, macrolides at high IV doses, vancomycin, opioid misuse (implants work), radiotherapy (cochlear dose 45 Gy or less, follow 10 years).",
+     "no": [
+      null,
+      "Avoid aminoglycoside; trough and AUC predict better.",
+      "Once-daily is not more ototoxic; avoid the aminoglycoside.",
+      "The mutation affects the cochlea only.",
+      "Avoid it; delayed loss appears 1 to 3 weeks later."
+     ],
+     "f": [
+      "cu_ag",
+      "cu_od",
+      "cu_mn"
+     ],
+     "sec": "Ototoxicity"
+    }
+   ],
+   "take": "A maternal history of deafness after gentamicin suggests the m.1555A>G mutation, which affects the cochlea only. Monitor long amikacin courses with weekly or fortnightly high-frequency audiometry, and remember delayed loss appears 1 to 3 weeks later."
+  },
+  {
+   "id": "cu2",
+   "title": "Platinum and children",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 4-year-old with localised hepatoblastoma starts cisplatin; another child with medulloblastoma has twice the expected loss at 8 kHz after two cycles; parents ask about long-term hearing.",
+   "steps": [
+    {
+     "q": "What is right?",
+     "o": [
+      "Thiosulfate 6 h after (localised); follow years",
+      "Thiosulfate with cisplatin; follow years",
+      "Thiosulfate 6 h after; stop testing at end",
+      "No protector; oxaliplatin as ototoxic",
+      "Amifostine licensed; follow years"
+     ],
+     "a": 0,
+     "ex": "Cisplatin causes loss in about 49% (carboplatin alone 13.5%); risks: under 5, cumulative dose over 400 mg/m², cranial irradiation, poor nutrition, genetic variants. Over 100 mg/m² reaches speech frequencies. Platinum is retained in the cochlea for months to years: loss rose from 5% at end of treatment to 44% at 2 years in one series; follow children for years. Twice the loss at 8 kHz after two cycles predicted later need for aids. Cochlea-sparing IMRT cut grade 3 or 4 loss from 64% to 13%. Sodium thiosulfate given six hours after each cisplatin dose roughly halves loss in children with localised tumours and is licensed; amifostine had mixed evidence. Carboplatin at high doses with mannitol (79%) and in infants with retinoblastoma is ototoxic; oxaliplatin rarely.",
+     "no": [
+      null,
+      "Six hours after, to avoid reducing efficacy.",
+      "Platinum retained; progressive for years.",
+      "Thiosulfate helps; oxaliplatin is rarely ototoxic.",
+      "Sodium thiosulfate is licensed."
+     ],
+     "f": [
+      "cu_cp",
+      "cu_mn"
+     ],
+     "sec": "Ototoxicity"
+    }
+   ],
+   "take": "Give sodium thiosulfate six hours after each cisplatin dose to roughly halve hearing loss in children with localised tumours. Cisplatin loss can progress for years, so follow these children long term."
+  },
+  {
+   "id": "cu3",
+   "title": "Noise: the law and the evidence",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 45-year-old factory worker with a bilateral 4 kHz notch claims compensation; tested an hour after finishing a shift; he removes his ear defenders for short breaks; noise is 88 dB(A).",
+   "steps": [
+    {
+     "q": "What is right?",
+     "o": [
+      "Retest after quiet; wear throughout; maybe no impairment",
+      "Accept test; wear throughout; maybe no impairment",
+      "Retest after quiet; breaks harmless; maybe no impairment",
+      "Retest after quiet; double up for 20 dB more",
+      "Accept test; breaks harmless; loss keeps progressing"
+     ],
+     "a": 0,
+     "ex": "Occupational noise loss: exposure over 85 dB(A) for 8 hours, gradual over 5 to 10 years, starting at 3 to 8 kHz (the 4 kHz notch), symmetrical, stabilising after exposure stops; shooting damages the ear opposite the dominant hand more. Temporary threshold shift recovers within a day but allow up to two weeks; hair cells die over 7 to 10 days; synapse loss can coexist with a normal audiogram. A-weighting is regulatory; dosimeters integrate exposure; impulse noise does more harm than average energy predicts. UK: protection offered from 80 dB(A), compulsory with surveillance from 85, exposure limit 87 dB(A) at the ear, 3 dB exchange rate; Dhingra and the US: 90 dB(A) limit and the 5 dB rule. US programme: baseline and annual audiometry; a standard threshold shift is 10 dB average at 2, 3 and 4 kHz. Protectors only work if worn throughout; removing them for 15 minutes of 8 hours can halve protection; a second protector adds about 5 dB. Medicolegal: exclude other causes, allow recovery of the temporary shift, distinguish impairment, handicap and disability; because 4 kHz is omitted from most formulas an early notch may give no legal impairment.",
+     "no": [
+      null,
+      "Allow the temporary shift to recover.",
+      "15 minutes off can halve protection.",
+      "About 5 dB more.",
+      "Retest after quiet; wear throughout; loss stabilises."
+     ],
+     "f": [
+      "cu_nm",
+      "cu_np"
+     ],
+     "sec": "Noise-induced hearing loss"
+    }
+   ],
+   "take": "Test hearing for compensation only after the temporary shift has recovered. Ear protectors work only if worn throughout, and an early 4 kHz notch may count as no legal impairment."
+  },
+  {
+   "id": "cu4",
+   "title": "Age, aids, implants and the brain",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 78-year-old with flat bilateral moderate loss and good discrimination refuses aids, worried they will not help; her family fear dementia; an 82-year-old with severe-profound loss asks if he is too old for an implant.",
+   "steps": [
+    {
+     "info": "The proposed links to dementia are illustrated.",
+     "img": {
+      "k": "fig:cu132-2",
+      "mod": "Illustration",
+      "cap": "Why hearing loss may lead to dementia: cognitive load, brain change, social isolation, or a common cause.",
+      "src": "Cummings Otolaryngology: Head and Neck Surgery, 8th ed. · figure 132.2"
+     },
+     "q": "What is right?",
+     "o": [
+      "Strial; aids may help; assess for implant",
+      "Neural; aids disappointing; assess for implant",
+      "Strial; aids prevent dementia; assess",
+      "Strial; aids may help; complications higher over 80",
+      "Sensory; aids useless; delay implant"
+     ],
+     "a": 0,
+     "ex": "Presbycusis doubles each decade, nearly 90% over 80; only 15 to 20% use aids. Risk: age, male sex, genes (about half), smoking, diabetes; darker skin protective. Schuknecht: sensory (steep, aids help), neural (discrimination poor, aids often disappointing), strial (flat, discrimination preserved, does well with aids), cochlear conductive, indeterminate about a quarter. Over-the-counter aids since 2022. Implants in older adults: complications similar, over 80% still use them at 10 years; the chance of stopping use rises about 7.8% per year of age at implantation, so implant as soon as criteria are met; local anaesthetic with sedation for frail patients. Hearing loss is the largest modifiable dementia risk (Lancet Commission); ACHIEVE: no overall difference in 3-year decline but 48% slower in the higher-risk cohort. Loss also triples fall risk and raises mortality about 20%.",
+     "no": [
+      null,
+      "Flat with good discrimination: strial.",
+      "ACHIEVE: benefit only in the higher-risk cohort.",
+      "Complication rates similar; implant early.",
+      "Strial does well; use falls 7.8% per year of age."
+     ],
+     "f": [
+      "cu_pb",
+      "cu_dm"
+     ],
+     "sec": "Presbycusis"
+    }
+   ],
+   "take": "Flat presbycusis with good discrimination is the strial type, which does well with aids. Age alone doesn't rule out an implant, and implanting early keeps more patients using it."
+  },
+  {
+   "id": "cu5",
+   "title": "Hearing falling one ear at a time",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 48-year-old has bilateral sensorineural loss worsening over 6 weeks, first the left then the right, with vertigo; her eyes are red and photophobic with interstitial keratitis; treponemal serology is negative; contrast MRI is normal.",
+   "steps": [
+    {
+     "q": "What is it, and how is it treated?",
+     "o": [
+      "Cogan; steroids, rheumatology; anti-TNF if refractory",
+      "Ménière's; betahistine and diuretic",
+      "Primary AIED confirmed by Hsp70; steroids",
+      "Primary AIED; methotrexate keeps steroid gains",
+      "Susac; aspirin and immunosuppression"
+     ],
+     "a": 0,
+     "ex": "Immune-mediated inner ear disease: under 1% of sensorineural loss, average age about 50, 15% another autoimmune disease; rapidly progressive bilateral asymmetric loss over weeks to months, typically one ear active at a time, vertigo in about half; hydrops in half. No diagnostic laboratory test (anti-Hsp70 non-specific); ESR, ANA, rheumatoid factor, complement, contrast MRI; always ask about the eyes. Cogan syndrome: non-syphilitic interstitial keratitis with audiovestibular loss and systemic vasculitis: steroids, TNF antagonists, with rheumatology. Susac: branch retinal artery occlusion, encephalopathy. VKH: uveitis, vitiligo. Muckle-Wells: IL-1 antagonists. Steroids: about 70% respond at presentation, 14% after 3 years; the gain is modest but steroids hold hearing; bone density after 3 months; intratympanic in diabetes. Methotrexate no better than placebo; systemic TNF antagonists no better (but useful in Cogan); anakinra in steroid-resistant patients; implants work but expect fibrosis and remapping.",
+     "no": [
+      null,
+      "Interstitial keratitis: Cogan.",
+      "No diagnostic laboratory test; keratitis means Cogan.",
+      "Keratitis means Cogan; methotrexate was no better than placebo in AIED.",
+      "Susac gives retinal artery occlusion and encephalopathy."
+     ],
+     "f": [
+      "cu_ai",
+      "cu_at"
+     ],
+     "sec": "Immune-mediated inner ear disease"
+    }
+   ],
+   "take": "Rapidly progressive loss, one ear at a time, with interstitial keratitis is Cogan syndrome. Treat with steroids and rheumatology input; TNF blockade helps in Cogan, and no lab test diagnoses autoimmune inner ear disease."
   }
  ]
 }
