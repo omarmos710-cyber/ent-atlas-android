@@ -1,0 +1,277 @@
+{
+ "topic": "ap_crust",
+ "facts": {
+  "me1": "Crusts form when mucus dries faster than cleared: damaged or squamous mucosa, fast turbulent airflow (perforation edge, wide cavity), failed cilia, granulomatous or vasculitic inflammation; vicious circle of bacteria, obstruction, bleeding, odour",
+  "rf1": "Do not miss: systemic symptoms GPA, EGPA, sarcoid (ANCA, ACE, urinalysis, chest imaging, biopsy); perforation or palatal defect in cocaine user (levamisole vasculitis); unilateral ulceration, mass or bleeding NK/T lymphoma or SCC; saddle nose GPA, relapsing polychondritis, cocaine, surgery",
+  "hx1": "History: duration, after surgery, bleeding, whistle, smell noticed by others, blockage, smell loss; picking, sprays, decongestants, cocaine, chrome and dust exposure, radiotherapy, NG tubes; systems review vasculitis, sarcoid, TB, PCD, CF",
+  "iv1": "Endoscopy before and after cleaning: perforation, granulations, ulceration, yellow nodular sarcoid mucosa, wide cavity; palate, eyes, ears, skin; bloods FBC, renal, inflammatory, ANCA by immunoassay PR3 most GPA, MPO mainly MPA and EGPA, ACE, calcium, syphilis, TB; urinalysis; biopsy from active edge not crusts, may need repeating; CT",
+  "ca1": "Causes: dry air, picking, decongestants (anterior septum); surgical, empty nose; perforation (surgery, trauma, cocaine, chrome, vasculitis) whistle; atrophic primary ozaena or secondary; GPA, EGPA; sarcoid, TB, leprosy, syphilis, rhinoscleroma; cocaine, levamisole; NK/T lymphoma, SCC; PCD, CF",
+  "sy1": "GPA crusting 69%, perforation 33%, saddle 23%, c-ANCA 95% active 60% limited, ACR/EULAR 2022; sarcoid strawberry nodules, ACE raised about 60%; EGPA asthma, polyps, eosinophils over 10%, p-ANCA 40%; cocaine HNE ANCA; relapsing polychondritis McAdam; IgG4 serum normal 40%; NK/T CD56, EBV deep biopsy",
+  "at1": "Primary atrophic rhinitis ozaena women tropical low-income, atrophy, wide cavities, foul green crusts, anosmia so others notice odour, Klebsiella ozaenae; secondary after surgery, radiotherapy, trauma, granulomatous; empty nose after turbinate over-resection feels blocked",
+  "gp1": "GPA necrotising small-vessel vasculitis, upper airway in most, may be limited; crusting, bleeding, perforation, saddle; OME, SNHL, subglottic stenosis, lung nodules, glomerulonephritis; c-ANCA, biopsy; rheumatology and renal",
+  "mg1": "High-volume saline irrigation several times a day for all; ointments, humidification, glucose-glycerine drops or alkaline douches for atrophic; topical antibiotic for infected crusts or S aureus; stop sprays that worsen",
+  "mg2": "Perforation irrigation, silicone button or repair; atrophic irrigation, antibiotics for Klebsiella, Young's operation or implants for severe; GPA glucocorticoids with rituximab or cyclophosphamide, avacopan, rituximab maintenance; sarcoid steroids, methotrexate, infliximab; cocaine abstinence before reconstruction; malignancy oncological",
+  "pt1": "Pitfalls: treating vasculitis as CRS; biopsying crusts not active edge; repairing perforation in active cocaine user; over-resecting turbinates creating empty nose"
+ },
+ "cases": [
+  {
+   "id": "cr1",
+   "title": "Crusts, blood and a cough",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 45-year-old man has 4 months of nasal crusting, blood-stained discharge and blockage, with a cough, haemoptysis, painful joints and red eyes; urine dipstick shows blood and protein; his GP treated 'chronic sinusitis'.",
+   "steps": [
+    {
+     "q": "What is suspected, and what work-up?",
+     "o": [
+      "GPA; ANCA, urinalysis, chest imaging, biopsy",
+      "Chronic rhinosinusitis; FESS",
+      "Sarcoidosis; ACE only",
+      "Atrophic rhinitis; douches",
+      "GPA; c-ANCA alone, no biopsy"
+     ],
+     "a": 0,
+     "ex": "Crusting with systemic symptoms (cough, haemoptysis, arthralgia, rash, red eyes, deafness, kidney disease, weight loss) suggests granulomatosis with polyangiitis, EGPA or sarcoidosis: ANCA, ACE, urinalysis, chest imaging and biopsy. GPA is a necrotising small-vessel vasculitis affecting the upper airway in most and sometimes limited to it: crusting (69%), bleeding, obstruction, perforation (33%), saddle collapse (23%); also otitis media with effusion, SNHL, subglottic stenosis, lung nodules and glomerulonephritis. ANCA by antigen-specific immunoassay: PR3-ANCA (c-ANCA pattern; positive in 95% of active and 60% of limited disease) in most GPA, MPO-ANCA mainly in microscopic polyangiitis and EGPA; ACR/EULAR 2022 criteria weight crusting, bloody discharge and perforation with PR3-ANCA. Biopsy from the edge of active disease, not crusts, and repeat if non-diagnostic. Managed with rheumatology and renal teams: glucocorticoids with rituximab or cyclophosphamide, avacopan as a steroid-sparing option, then rituximab maintenance. Haemoptysis with blood and protein in the urine suggests pulmonary–renal disease: same-day renal function and urgent referral.",
+     "no": [
+      null,
+      "Treating vasculitis as CRS is a pitfall.",
+      "Haematuria, haemoptysis: GPA; full work-up.",
+      "Systemic features.",
+      "ANCA supports GPA, but biopsy from the active edge confirms it; urinalysis and chest imaging are needed too."
+     ],
+     "f": [
+      "rf1",
+      "gp1",
+      "sy1",
+      "iv1",
+      "pt1",
+      "mg2"
+     ],
+     "sec": "Causes"
+    }
+   ],
+   "take": "Nasal crusting with haemoptysis, joint pain, red eyes and an abnormal urine dipstick is GPA until proved otherwise. Check ANCA, urinalysis and chest imaging, and biopsy from the active edge."
+  },
+  {
+   "id": "cr2",
+   "title": "The whistling nose",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 34-year-old has a whistle when breathing, crusting and bleeding from the nose; there is a central septal perforation with crusted edges; he snorts cocaine regularly; his palate is intact.",
+   "steps": [
+    {
+     "info": "A septal perforation is illustrated.",
+     "img": {
+      "k": "fig:d26-10",
+      "mod": "Illustration",
+      "cap": "A septal perforation.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 26.10"
+     },
+     "q": "Why does it crust, and what is advised?",
+     "o": [
+      "Edge turbulence; irrigate, stop cocaine",
+      "Edge turbulence; immediate repair",
+      "Ciliary failure; antibiotics",
+      "A nasal steroid spray",
+      "No tests are needed here"
+     ],
+     "a": 0,
+     "ex": "Crusts form when mucus dries faster than it is cleared: damaged mucosa, fast or turbulent airflow across an area (the edge of a perforation, a wide postoperative cavity), failed cilia, granulomatous or vasculitic inflammation; then a vicious circle of bacteria, obstruction, bleeding and odour. Septal perforation causes: surgery, trauma, picking, cocaine, chrome workers and vasculitis. Cocaine-induced midline destructive lesions cause pain, perforation, palatal erosion and skin ulcers (toxicology; human neutrophil elastase ANCA); levamisole adds a vasculitis and ANCA positivity. Regular high-volume saline irrigation for everyone; symptomatic perforations: irrigation, a silicone button or surgical repair; cocaine abstinence before any reconstruction.",
+     "no": [
+      null,
+      "Repairing a perforation in an active cocaine user is a pitfall.",
+      "Crusting here comes from turbulent airflow drying the perforation edge, not ciliary failure.",
+      "May worsen crusting.",
+      "Exclude vasculitis and levamisole."
+     ],
+     "f": [
+      "me1",
+      "ca1",
+      "sy1",
+      "mg1",
+      "mg2",
+      "pt1"
+     ],
+     "sec": "Why the nose crusts"
+    },
+    {
+     "info": "A silicone septal button is shown.",
+     "img": {
+      "k": "fig:d26-12",
+      "mod": "Photo",
+      "cap": "A silicone septal button (before insertion).",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 26.12"
+     },
+     "q": "He declines surgery. What can close the hole simply?",
+     "o": [
+      "A silicone septal button",
+      "Turbinate resection",
+      "Vidian neurectomy",
+      "Decongestant spray",
+      "Young's operation"
+     ],
+     "a": 0,
+     "ex": "A silicone septal button closes a symptomatic perforation without an operation; surgical repair is the alternative. Over-resecting turbinates creates an empty nose, a pitfall.",
+     "no": [
+      null,
+      "Risks empty nose.",
+      "For rhinorrhoea.",
+      "Worsens crusting.",
+      "For atrophic rhinitis."
+     ],
+     "f": [
+      "mg2",
+      "pt1"
+     ],
+     "sec": "Management"
+    }
+   ],
+   "take": "Crusts collect at a septal perforation because turbulent airflow dries the mucosa at its edge. Irrigate, close it with a silicone button if needed, and only repair once the patient has stopped cocaine."
+  },
+  {
+   "id": "cr3",
+   "title": "Foul crusts the patient cannot smell",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 30-year-old woman from a rural tropical area has wide nasal cavities filled with greenish foul crusts; her family complain of the smell, but she has lost her own sense of smell; she has had no nasal surgery, trauma or radiotherapy and has no systemic symptoms; Klebsiella is cultured.",
+   "steps": [
+    {
+     "q": "What is it, and how is it treated?",
+     "o": [
+      "Ozaena; irrigation, antibiotic",
+      "Secondary atrophic rhinitis after surgery",
+      "GPA; rituximab",
+      "Empty nose syndrome; implants",
+      "Young's operation first-line"
+     ],
+     "a": 0,
+     "ex": "Primary atrophic rhinitis (ozaena): mainly women in tropical and low-income settings; the mucosa and turbinates atrophy and cavities widen; greenish foul crusts with anosmia, so the patient does not notice the odour others do; Klebsiella ozaenae often cultured. Secondary atrophic rhinitis follows excessive surgery, radiotherapy, trauma and granulomatous disease; empty nose syndrome follows over-resection of turbinates (wide clear cavity yet feels blocked). Treatment: irrigation, glucose-glycerine drops or warm alkaline douches to soften crusts, antibiotics for Klebsiella; surgery to narrow the cavity (Young's operation closing the nostrils for months, or submucosal implants) for severe cases. A topical antibiotic ointment helps infected crusts or Staphylococcus aureus carriage.",
+     "no": [
+      null,
+      "No surgery; primary.",
+      "No systemic features; wide cavities with Klebsiella.",
+      "Empty nose has a wide but clear cavity without foul crusts, and follows turbinate over-resection.",
+      "Severe cases only."
+     ],
+     "f": [
+      "at1",
+      "mg1",
+      "mg2"
+     ],
+     "sec": "Causes"
+    }
+   ],
+   "take": "Foul green crusts in wide cavities, which the patient cannot smell, are primary atrophic rhinitis (ozaena), often with Klebsiella. Treat with irrigation, douches and antibiotics, and keep Young's operation for severe cases."
+  },
+  {
+   "id": "cr4",
+   "title": "Other granulomas and the one-sided ulcer",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "Three patients: yellow 'strawberry' submucosal nodules with lupus pernio; asthma, polyps and eosinophils of 14%; a 50-year-old with a rapidly destructive, necrotic ulcer of one nasal cavity and the septum.",
+   "steps": [
+    {
+     "q": "Which diagnoses fit the three patients, in order?",
+     "o": [
+      "Sarcoid; EGPA; NK/T lymphoma",
+      "GPA; sarcoid; SCC",
+      "Sarcoid; GPA (c-ANCA); cocaine",
+      "TB; EGPA; NK/T lymphoma",
+      "Relapsing polychondritis; IgG4; SCC"
+     ],
+     "a": 0,
+     "ex": "Sarcoidosis: 'strawberry skin' submucosal nodules, lupus pernio; ACE raised in about 60% (normal does not exclude), biopsy of nodules. EGPA: asthma, polyps, eosinophils over 10%, p-ANCA in about 40%. NK/T-cell lymphoma: necrotic, rapidly destructive midline ulcer; deep biopsy, CD56 and EBV. Unilateral crusting with ulceration, a mass or bleeding suggests NK/T-cell lymphoma or squamous carcinoma. Others: relapsing polychondritis (auricular chondritis, saddle nose; McAdam criteria), IgG4-related disease (serum IgG4 normal in 40%), rhinoscleroma, TB, leprosy, syphilis and fungi (biopsy, culture, serology). Unilateral disease needs a deep biopsy, repeated if the first is non-diagnostic.",
+     "no": [
+      null,
+      "Strawberry nodules are sarcoid; asthma with eosinophils is EGPA.",
+      "Eosinophilia with asthma is EGPA.",
+      "Lupus pernio and strawberry nodules are sarcoid.",
+      "Nodules with lupus pernio are sarcoid."
+     ],
+     "f": [
+      "sy1",
+      "rf1",
+      "ca1"
+     ],
+     "sec": "Causes"
+    }
+   ],
+   "take": "Strawberry nodules with lupus pernio are sarcoidosis, asthma with polyps and eosinophilia is EGPA, and a necrotic destructive midline ulcer is NK/T-cell lymphoma until a deep biopsy says otherwise."
+  },
+  {
+   "id": "cr5",
+   "title": "After the turbinate surgery",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 40-year-old had bilateral total inferior turbinectomy 2 years ago; he feels blocked and short of breath through a nose that is wide and clear on endoscopy, with thin dry crusts; another patient, who picks his nose and uses a decongestant spray daily, has crusts only on the anterior septum.",
+   "steps": [
+    {
+     "q": "What are they, and what helps?",
+     "o": [
+      "Empty nose; anterior dryness; stop spray",
+      "Primary ozaena; Klebsiella antibiotics",
+      "GPA for both; ANCA alone",
+      "Nasal polyps; revision surgery",
+      "NK/T lymphoma; deep biopsy"
+     ],
+     "a": 0,
+     "ex": "Empty nose syndrome follows over-resection of the turbinates: the cavity is wide and clear, yet the patient feels blocked and short of breath; secondary atrophic rhinitis follows excessive surgery, radiotherapy, trauma and granulomatous disease. Over-resecting turbinates is a pitfall. Treatment: irrigation, humidification, ointments; submucosal implants to narrow the cavity. Crusting confined to the anterior septum comes from dryness, picking and decongestants: stop sprays that worsen it, irrigate, and use a topical antibiotic ointment for infected crusts or Staphylococcus aureus carriage. Clearance failure from primary ciliary dyskinesia or cystic fibrosis also causes crusting.",
+     "no": [
+      null,
+      "Ozaena has foul green crusts without surgery.",
+      "No systemic or destructive features.",
+      "Over-resecting further worsens empty nose.",
+      "No ulceration or mass."
+     ],
+     "f": [
+      "at1",
+      "mg1",
+      "ca1",
+      "pt1",
+      "me1"
+     ],
+     "sec": "Management"
+    }
+   ],
+   "take": "A wide, clear nose that feels blocked after turbinectomy is empty nose syndrome. Crusts confined to the anterior septum come from dryness, picking and decongestants."
+  },
+  {
+   "id": "cr6",
+   "title": "Cocaine, purpura and a palatal hole",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 32-year-old cocaine user has nasal pain, a large septal perforation and a palatal defect, with purpura on his ears; ANCA is positive; the first nasal biopsy showed only necrotic debris; he asks for reconstruction.",
+   "steps": [
+    {
+     "q": "What is right?",
+     "o": [
+      "Levamisole; repeat biopsy; repair after abstinence",
+      "GPA proven by ANCA; rituximab",
+      "Reconstruct now",
+      "Biopsy was enough; no repeat",
+      "Atrophic rhinitis; Young's operation"
+     ],
+     "a": 0,
+     "ex": "A perforation or palatal defect in a cocaine user is a red flag: cocaine-induced midline destructive lesions cause severe pain, perforation, palatal erosion and skin ulcers (toxicology; human neutrophil elastase ANCA). Cocaine cut with levamisole produces ANCA positivity and a vasculitis that mimics GPA, with skin purpura. Biopsy from the edge of active disease, not the crusts, and repeat if non-diagnostic, also to exclude NK/T lymphoma or SCC. Cocaine abstinence is essential before any reconstruction. The history also covers picking, sprays, chrome and dust exposure, radiotherapy and nasogastric tubes. Saddle nose: GPA, relapsing polychondritis (auricular chondritis; McAdam criteria), cocaine and surgery.",
+     "no": [
+      null,
+      "Levamisole-cut cocaine causes ANCA positivity mimicking vasculitis.",
+      "Abstinence before any reconstruction.",
+      "Repeat from the active edge if non-diagnostic.",
+      "Destructive midline lesion in a user."
+     ],
+     "f": [
+      "rf1",
+      "sy1",
+      "iv1",
+      "mg2",
+      "pt1",
+      "hx1"
+     ],
+     "sec": "Causes"
+    }
+   ],
+   "take": "A cocaine user with a palatal defect, purpura and positive ANCA may have levamisole vasculitis, not GPA. Repeat a non-diagnostic biopsy from the active edge, and repair only after abstinence."
+  }
+ ]
+}
