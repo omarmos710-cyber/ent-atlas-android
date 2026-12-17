@@ -20,7 +20,13 @@
   "on1": "Drug-induced: reserpine, methyldopa, beta-blockers, anticholinesterases, oral contraceptives, aspirin or NSAIDs; rhinitis medicamentosa is rebound congestion from topical decongestants used beyond about five to seven days, treated by stopping, a steroid course and turbinate reduction if fixed",
   "on2": "Hormonal: pregnancy (oestrogen oedema; saline and topical steroid, avoid oral decongestants, loratadine or cetirizine if needed), hypothyroidism (thyroxine), honeymoon rhinitis",
   "on3": "NARES: eosinophils on smear with negative allergy tests, responds to topical steroid, may precede aspirin sensitivity and polyps; gustatory rhinitis: watery rhinorrhoea with spicy food, ipratropium before meals; emotional rhinitis; non-airflow rhinitis after laryngectomy; local allergic rhinitis: negative skin and blood tests with nasal IgE shown by provocation, treated as allergic",
-  "pt1": "Pitfalls: calling one-sided symptoms allergy without examining, decongestant drops without a time limit, turbinate surgery before a proper steroid trial, missing CSF rhinorrhoea in clear one-sided dripping"
+  "pt1": "Pitfalls: calling one-sided symptoms allergy without examining, decongestant drops without a time limit, turbinate surgery before a proper steroid trial, missing CSF rhinorrhoea in clear one-sided dripping",
+  "cu_ep": "Allergic rhinitis one in five; rhinitis four times more likely to develop asthma; allergy in child 20% one parent, 47% two; farm exposure, siblings protect; early phase 5 to 30 minutes histamine, late phase 2 to 10 hours eosinophils; priming; allergic march around three; itch most suggestive",
+  "cu_ts": "Skin prick positive 3 mm over negative control; positive means sensitisation only, half of positives have disease; stop oral antihistamines 2 to 7 days, omalizumab suppresses 4 to 6 months, montelukast and steroids do not; dermatographism; contraindications uncontrolled asthma, anaphylaxis, beta-blockers, pregnancy; intradermal adds little, risk; specific IgE comparable; component-resolved (Can f 5); nasal provocation for local allergic rhinitis; RCAT 21 or less poor control",
+  "cu_tx": "ICAR-AR 2023: intranasal steroid first line (A), review at 2 weeks; second-generation antihistamines; intranasal antihistamine; steroid plus azelastine when one fails; oral decongestants against routine (phenylephrine ineffective); topical decongestant about 3 days; ipratropium rhinorrhoea; montelukast not first-line, boxed warning; systemic steroids against routine, never depot; pregnancy budesonide, loratadine or cetirizine; ritonavir raises fluticasone and budesonide, use beclometasone; athletes decongestants banned",
+  "cu_it": "Immunotherapy only disease-modifying, reduces asthma about 40%; subcutaneous 3 to 5 years, observe 30 minutes, contraindications uncontrolled asthma, beta-blockers relative, do not start in pregnancy; sublingual tablets grass 16 weeks before season, mite; omalizumab safer build-up",
+  "cu_nar": "Non-allergic: mixed rhinitis 50 to 70% of allergic; onset 30 to 60, women; predictor onset after 35, no family history, perfume triggers 96%; idiopathic TRPV1, rhinopathy, quarter later allergic; treatment steroid, azelastine, ipratropium; hypertonic saline; capsaicin; botulinum 12 weeks; vidian neurectomy dry eye 30.8%, replaced by posterior nasal nerve ablation over 80% responders; never total turbinectomy",
+  "cu_sub": "NARES eosinophils over 10%, steroid-responsive, aspirin sensitivity; pregnancy rhinitis up to 30%, gone within 2 weeks of delivery; drug-induced (medicamentosa, NSAIDs, sildenafil, beta-blockers); occupational low-molecular-weight irritant, predicts occupational asthma; gustatory ipratropium; elderly ipratropium; local allergic rhinitis nasal provocation or nasal IgE, 47 to 62.5% of test-negative in Europe; unilateral watery think CSF"
  },
  "cases": [
   {
@@ -461,6 +467,148 @@
     }
    ],
    "take": "Turbinate surgery comes only after a proper 2 to 3 month steroid trial with correct technique; reduce the conchal bone and preserve the mucosa."
+  },
+  {
+   "id": "cu1",
+   "title": "Reading the allergy tests",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 25-year-old with itchy eyes and sneezing in spring takes cetirizine daily and is booked for skin prick tests tomorrow; another patient with negative skin and serum tests has typical allergic symptoms with house dust mite exposure; a third, on propranolol, has a large wheal to the negative control.",
+   "steps": [
+    {
+     "q": "What is right?",
+     "o": [
+      "Stop cetirizine; nasal provocation; serum IgE",
+      "Stop cetirizine; no allergy; skin test anyway",
+      "Test on cetirizine; nasal provocation; skin test anyway",
+      "Test on cetirizine; no allergy; serum IgE",
+      "Stop the night before; total IgE; intradermal test"
+     ],
+     "a": 0,
+     "ex": "Skin prick: positive if the wheal is at least 3 mm larger than the negative control; it shows sensitisation only (only about half of positives have allergic disease). Stop oral antihistamines 2 to 7 days before; omalizumab suppresses wheals for 4 to 6 months; montelukast and steroids do not. Dermatographism gives false positives. Contraindications: uncontrolled asthma, previous anaphylaxis; relative: beta-blockers (anaphylaxis harder to treat), pregnancy. A large wheal to the negative control means dermatographism and an unreadable test; both point to serum IgE. Serum specific IgE is comparable and unaffected by drugs or skin. Component-resolved diagnosis separates cross-reactivity (Can f 5, male dogs). Local allergic rhinitis: negative systemic tests but positive nasal provocation or nasal specific IgE; 47 to 62.5% of test-negative European patients. Itch is the most suggestive symptom; early phase in 5 to 30 minutes, late phase 2 to 10 hours.",
+     "no": [
+      null,
+      "Negative systemic tests may be local allergy; dermatographism makes skin tests unreadable.",
+      "Antihistamines blunt the test; skin test unreadable with dermatographism.",
+      "Stop antihistamines 2 to 7 days before; consider local allergic rhinitis.",
+      "Stop 2 to 7 days; total IgE shows atopy only; intradermal adds little."
+     ],
+     "f": [
+      "cu_ts",
+      "cu_ep",
+      "cu_sub"
+     ],
+     "sec": "Allergic rhinitis"
+    }
+   ],
+   "take": "Stop oral antihistamines 2 to 7 days before skin testing, and use serum IgE for patients on beta-blockers or with dermatographism. Negative systemic tests with typical symptoms may be local allergic rhinitis, shown by nasal provocation."
+  },
+  {
+   "id": "cu2",
+   "title": "Treating by the evidence",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 30-year-old with moderate-severe persistent allergic rhinitis has residual blockage after 2 weeks of a steroid spray; she asks for montelukast, a phenylephrine decongestant or a depot steroid injection before her wedding; another patient on ritonavir uses fluticasone.",
+   "steps": [
+    {
+     "q": "What is right?",
+     "o": [
+      "Add azelastine; avoid all three; beclometasone",
+      "Add azelastine; montelukast, avoid others; keep fluticasone",
+      "Add cetirizine; avoid all three; keep fluticasone",
+      "Add cetirizine; montelukast, avoid others; beclometasone",
+      "Stop spray; one depot injection; halve fluticasone"
+     ],
+     "a": 0,
+     "ex": "ICAR-AR 2023: intranasal steroid first line (A), the most effective drug, including for eyes; review at 2 weeks. Second-generation oral antihistamines and intranasal antihistamines (azelastine, olopatadine) strong for. Steroid plus intranasal antihistamine when one agent fails. Oral decongestants strongly against routine use (phenylephrine ineffective); topical decongestants about 3 days. Ipratropium for rhinorrhoea. Montelukast against as first-line monotherapy (boxed warning for mood). Systemic steroids against routine use; never depot injections. First check spray technique and adherence. Pregnancy: budesonide, loratadine or cetirizine. Ritonavir and cobicistat block CYP3A4 and raise fluticasone, budesonide and triamcinolone levels (Cushing syndrome, adrenal suppression): switch to beclometasone. Athletes: systemic decongestants banned. RCAT 21 or less means poor control.",
+     "no": [
+      null,
+      "Montelukast is weaker for blockage and reserved; ritonavir raises fluticasone.",
+      "Oral antihistamines barely help blockage; ritonavir raises fluticasone.",
+      "Intranasal antihistamine targets blockage; montelukast is reserved.",
+      "Never depot injections; switch to beclometasone."
+     ],
+     "f": [
+      "cu_tx"
+     ],
+     "sec": "Allergic rhinitis"
+    }
+   ],
+   "take": "For residual blockage on a steroid spray, add intranasal azelastine. Avoid montelukast as first line, phenylephrine and depot steroids, and switch from fluticasone to beclometasone with ritonavir."
+  },
+  {
+   "id": "cu3",
+   "title": "Immunotherapy questions",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 22-year-old with grass pollen rhinitis uncontrolled on maximal treatment, with mild well-controlled asthma, asks about immunotherapy; she wants to start in May, just before the season, and is planning pregnancy next year.",
+   "steps": [
+    {
+     "q": "What advice is right?",
+     "o": [
+      "16 weeks before; 3–5 years; not started pregnant",
+      "16 weeks before; 6 months; start in pregnancy",
+      "From May; 3–5 years; start in pregnancy",
+      "From May; 6 months; not started pregnant",
+      "Home injections; 1 year; stop if pregnant"
+     ],
+     "a": 0,
+     "ex": "Immunotherapy is the only disease-modifying treatment: regulatory T cells, blocking IgG4 or IgA, fewer new sensitisations, about 40% less later asthma. Subcutaneous: build-up then monthly maintenance for 3 to 5 years; observe 30 minutes (systemic reactions 0.1% of visits); contraindications uncontrolled asthma, autoimmune disease, malignancy; relative: beta-blockers, heart disease; do not start in pregnancy (maintenance may continue). Sublingual grass tablets started 16 weeks before the season cut symptoms and medication; mite tablets work from about 8 weeks; safer, at home. Omalizumab makes build-up safer.",
+     "no": [
+      null,
+      "3 to 5 years; do not start in pregnancy.",
+      "Start about 16 weeks before; not in pregnancy.",
+      "Start 16 weeks before the season; continue 3 to 5 years.",
+      "Injections need supervision and 30 minutes' observation; 3 to 5 years; maintenance may continue."
+     ],
+     "f": [
+      "cu_it"
+     ],
+     "sec": "Allergic rhinitis"
+    }
+   ],
+   "take": "Start sublingual grass immunotherapy about 16 weeks before the season and continue for 3 to 5 years. It is the only disease-modifying treatment, but don't start it during pregnancy."
+  },
+  {
+   "id": "cu4",
+   "title": "Not allergic",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 50-year-old woman with no family history of allergy has year-round blockage and watery rhinorrhoea triggered by perfume and cold air, negative allergy tests and no eosinophils; a 75-year-old has a clear drip when eating; a 40-year-old woman in her third trimester is blocked.",
+   "steps": [
+    {
+     "info": "The treatment ladder is illustrated.",
+     "img": {
+      "k": "fig:cu38-2",
+      "mod": "Illustration",
+      "cap": "Treatment ladder for non-allergic rhinitis.",
+      "src": "Cummings Otolaryngology: Head and Neck Surgery, 8th ed. · figure 38.2"
+     },
+     "q": "What fits each?",
+     "o": [
+      "Idiopathic: azelastine; ipratropium; resolves",
+      "Idiopathic: azelastine; oral decongestant; persists",
+      "NARES: oral antihistamine; ipratropium; persists",
+      "NARES: oral antihistamine; oral decongestant; resolves",
+      "Allergic: immunotherapy; vidian neurectomy; turbinate reduction"
+     ],
+     "a": 0,
+     "ex": "Non-allergic rhinitis: onset 30 to 60, women, perennial; more blockage, pressure and smell loss, less itch; onset after 35, no family history, no symptoms outdoors or with cats, and perfume triggers predicted non-allergic rhinitis in 96%. Idiopathic (vasomotor): TRPV1 C fibres, rhinopathy, about a quarter later test positive. Mixed rhinitis in 50 to 70% of allergic patients. Treatment: intranasal steroid, azelastine (combined with fluticasone beats either), ipratropium 0.03% for rhinorrhoea (gustatory, idiopathic, elderly), hypertonic saline, capsaicin, botulinum toxin (12 weeks). NARES: eosinophils over 10%, steroid-responsive. Pregnancy rhinitis: up to 30%, gone within 2 weeks of delivery. Drug-induced: medicamentosa, NSAIDs, sildenafil, beta-blockers. Occupational low-molecular-weight irritants predict occupational asthma. Surgery: mucosa-sparing turbinate reduction; vidian neurectomy (dry eye 30.8%) replaced by posterior nasal nerve ablation (over 80% responders). One-sided watery drip: think CSF.",
+     "no": [
+      null,
+      "Ipratropium for the drip; pregnancy rhinitis goes within 2 weeks.",
+      "No eosinophils, so not NARES; it resolves after delivery.",
+      "No eosinophils; ipratropium for the drip.",
+      "Negative tests; ipratropium; pregnancy rhinitis resolves without surgery."
+     ],
+     "f": [
+      "cu_nar",
+      "cu_sub"
+     ],
+     "sec": "Vasomotor rhinitis"
+    }
+   ],
+   "take": "Perennial rhinitis with perfume triggers and negative tests in a middle-aged woman is idiopathic rhinitis: use azelastine and a steroid spray. Gustatory and elderly drips respond to ipratropium, and pregnancy rhinitis clears after delivery."
   }
  ]
 }
