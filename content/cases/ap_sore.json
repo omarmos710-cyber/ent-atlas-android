@@ -1,0 +1,286 @@
+{
+ "topic": "ap_sore",
+ "facts": {
+  "ac1": "Acute days to two weeks, usually infective; chronic beyond three weeks: reflux, chronic tonsillitis, tonsilloliths, postnasal drip, smoking, voice misuse, malignancy; first judgement airway and swallow",
+  "rf1": "Red flags: drooling, cannot swallow saliva, muffled voice, stridor, sitting forward supraglottitis or deep abscess, protect airway, no tongue depressor in child; trismus, unilateral swelling, uvular deviation quinsy; neck swelling, torticollis deep abscess; fever, rigors, neck tenderness after tonsillitis Lemierre; carbimazole, clozapine, chemotherapy urgent FBC; unilateral persistent with otalgia in smoker cancer",
+  "as1": "Ask duration, fever, swallowing, voice, breathing, earache, trismus; cough and coryza viral; examine oropharynx, tonsils, nodes, airway; suspected supraglottitis flexible endoscopy in safe setting",
+  "ab1": "Most viral; antibiotics shorten bacterial tonsillitis by about a day; FeverPAIN fever, purulence, attend within three days, inflamed tonsils, no cough or coryza: 0 to 1 none, 2 to 3 delayed or none, 4 to 5 immediate or delayed; Centor three or four; phenoxymethylpenicillin five to ten days, clarithromycin if allergic; avoid amoxicillin (rash in EBV); analgesia for all (NG84); routine steroids not recommended",
+  "ad1": "Admit if cannot swallow fluids, dehydrated, collection, airway compromise, systemically unwell: IV fluids, analgesia, IV benzylpenicillin, often single dexamethasone",
+  "ca1": "Acute tonsillitis group A strep; infectious mononucleosis exudative tonsillitis, palatal petechiae, nodes, splenomegaly, monospot, atypical lymphocytes, no contact sports, steroids for airway; quinsy trismus, hot potato voice, deviated uvula, needle aspiration or incision; supraglottitis severe odynophagia with near-normal oropharynx",
+  "ca2": "Deep neck infections contrast CT and drainage; Lemierre septic thrombophlebitis of IJV, Fusobacterium necrophorum; HIV seroconversion, diphtheria, gonococcal, herpangina, hand foot and mouth",
+  "ch1": "Chronic causes: recurrent tonsillitis, tonsilloliths, LPR, postnasal drip, smoking, dry mouth, voice misuse, glossopharyngeal neuralgia and Eagle syndrome, malignancy; every adult over three weeks full head and neck exam with flexible endoscopy; biopsy or tonsillectomy and imaging for asymmetric, firm or ulcerated tonsil or node",
+  "tx1": "SIGN tonsillectomy: disabling documented adequately treated episodes, seven in one year, five in each of two, three in each of three; also two quinsies, suspected malignancy, OSA in children",
+  "pt1": "Pitfalls: tongue depressor in child with supraglottitis; amoxicillin in glandular fever; missing agranulocytosis on carbimazole; repeated antibiotics for unilateral chronic sore throat in smoker"
+ },
+ "cases": [
+  {
+   "id": "st1",
+   "title": "Score and decide",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 22-year-old has had a sore throat for 2 days with fever and inflamed, pus-covered tonsils; no cough or coryza; he swallows fluids; the airway is safe.",
+   "steps": [
+    {
+     "info": "The oropharynx is shown.",
+     "img": {
+      "k": "fig:d47-7",
+      "mod": "Diagram",
+      "cap": "The structures seen in the oropharynx.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 47.7"
+     },
+     "q": "What is his FeverPAIN score, and the plan?",
+     "o": [
+      "5: immediate or delayed penicillin V",
+      "3: amoxicillin now",
+      "5: no antibiotic",
+      "2: admit for IV penicillin",
+      "4: delayed antibiotic only, no analgesia"
+     ],
+     "a": 0,
+     "ex": "FeverPAIN gives one point each for fever, purulence, attending rapidly (within three days), inflamed tonsils and no cough or coryza: 0 to 1 no antibiotic; 2 to 3 delayed or no antibiotic; 4 to 5 an immediate antibiotic or a delayed one. Centor (exudate, tender anterior nodes, fever, absent cough) considers antibiotics at three or four. Most acute sore throats are viral; antibiotics shorten bacterial tonsillitis by only about a day. Choice: phenoxymethylpenicillin 500 mg four times daily for five to ten days, clarithromycin 250 to 500 mg twice daily for five days in penicillin allergy; amoxicillin is avoided because it causes a rash in infectious mononucleosis. NICE NG84 advises paracetamol or ibuprofen for all; routine steroids are not recommended (a single 10 mg dexamethasone dose helped only at 48 hours).",
+     "no": [
+      null,
+      "Score is 5 (all five present); amoxicillin causes a rash in EBV.",
+      "4 to 5: immediate or delayed antibiotic.",
+      "He swallows fluids.",
+      "Score is 5; NG84 advises paracetamol or ibuprofen for all."
+     ],
+     "f": [
+      "ab1",
+      "as1",
+      "ac1"
+     ],
+     "sec": "The acute sore throat"
+    }
+   ],
+   "take": "Fever, purulence, early attendance, inflamed tonsils and no cough give FeverPAIN 5, so an immediate or delayed course of penicillin V. Avoid amoxicillin."
+  },
+  {
+   "id": "st2",
+   "title": "Glandular fever",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 17-year-old has a week of severe exudative tonsillitis with palatal petechiae, posterior and anterior cervical nodes and a palpable spleen; he plays rugby.",
+   "steps": [
+    {
+     "q": "What is it, and what advice is given?",
+     "o": [
+      "Infectious mononucleosis; monospot; no contact sport",
+      "Streptococcal tonsillitis; amoxicillin",
+      "Quinsy; drain",
+      "Glandular fever; play next week",
+      "Glandular fever; ampicillin, rugby when afebrile"
+     ],
+     "a": 0,
+     "ex": "Infectious mononucleosis (EBV): severe exudative tonsillitis with palatal petechiae, generalised lymphadenopathy and splenomegaly; confirmed by monospot or EBV serology and atypical lymphocytes; no contact sports for several weeks (splenic rupture); steroids for airway compromise; amoxicillin is avoided. Giving amoxicillin in glandular fever is a pitfall. Admission for those who cannot swallow fluids, are dehydrated, have a suspected collection or airway compromise, or are systemically unwell: IV fluids, analgesia, IV benzylpenicillin and often a single dose of dexamethasone.",
+     "no": [
+      null,
+      "Posterior nodes and splenomegaly point to EBV; amoxicillin causes a rash.",
+      "No trismus or uvular deviation.",
+      "Splenic rupture risk for several weeks.",
+      "Ampicillin rash; splenic rupture risk for several weeks."
+     ],
+     "f": [
+      "ca1",
+      "ad1",
+      "pt1"
+     ],
+     "sec": "The acute sore throat"
+    }
+   ],
+   "take": "Exudative tonsillitis with palatal petechiae, nodes and a palpable spleen is glandular fever. Confirm it with a monospot, avoid amoxicillin and stop contact sport for several weeks."
+  },
+  {
+   "id": "st3",
+   "title": "The emergencies",
+   "kind": "On call",
+   "level": "Hard",
+   "stem": "Four patients: trismus, a hot-potato voice and a bulge above the left tonsil with uvula deviated right; a toddler with fever, torticollis and reduced neck movement; a teenager with fever, rigors and neck tenderness a week after tonsillitis; a patient on carbimazole with a sore throat.",
+   "steps": [
+    {
+     "info": "The spaces around the pharynx are shown.",
+     "img": {
+      "k": "fig:d52-6",
+      "mod": "Diagram",
+      "cap": "The spaces around the pharynx where abscesses form.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 52.6"
+     },
+     "q": "Which management fits the first and second?",
+     "o": [
+      "Quinsy: drain; toddler: contrast CT for deep abscess",
+      "Quinsy: aspirate; toddler: X-ray, discharge if normal",
+      "Toddler: reassure, viral",
+      "Quinsy: immediate tonsillectomy always",
+      "Toddler: tongue depressor exam"
+     ],
+     "a": 0,
+     "ex": "Trismus with unilateral swelling above the tonsil and a deviated uvula is a peritonsillar abscess (quinsy), drained by needle aspiration or incision. Neck swelling, torticollis or reduced neck movement, especially in a child, suggests a retropharyngeal or parapharyngeal abscess: contrast CT and drainage. Drooling, muffled voice, stridor or sitting forward mean supraglottitis or a deep neck abscess: protect the airway, do not lie the patient flat, and do not examine a child's throat with a tongue depressor (a pitfall); examine the larynx with a flexible endoscope in a safe setting.",
+     "no": [
+      null,
+      "A deep neck abscess needs contrast CT; do not discharge.",
+      "Torticollis with fever: retropharyngeal abscess.",
+      "Drain; tonsillectomy after two quinsies.",
+      "A suspected retropharyngeal abscess needs contrast CT and airway vigilance; a depressor does not reach it and risks the airway."
+     ],
+     "f": [
+      "rf1",
+      "ca1",
+      "ca2",
+      "pt1"
+     ],
+     "sec": "Acute or chronic?"
+    },
+    {
+     "q": "What is the diagnosis in the third, and the first step in the fourth?",
+     "o": [
+      "Lemierre's; urgent FBC",
+      "Viral pharyngitis; reassure",
+      "Quinsy; continue carbimazole",
+      "Glandular fever; continue carbimazole",
+      "Supraglottitis; penicillin first"
+     ],
+     "a": 0,
+     "ex": "Lemierre's syndrome: septic thrombophlebitis of the internal jugular vein after a sore throat, usually with Fusobacterium necrophorum, diagnosed by contrast CT (IJV thrombus) and blood cultures and treated with prolonged IV antibiotics covering anaerobes; persistent sore throat with fever, rigors and neck tenderness after tonsillitis. A sore throat on carbimazole, clozapine or chemotherapy means possible neutropenia: stop the drug and check an urgent full blood count; missing agranulocytosis is a pitfall. Others: HIV seroconversion, diphtheria in the unvaccinated, gonococcal pharyngitis, herpangina and hand, foot and mouth disease in children.",
+     "no": [
+      null,
+      "Rigors and neck tenderness; carbimazole risk.",
+      "Rigors and neck tenderness after tonsillitis suggest Lemierre's; stop carbimazole.",
+      "Withhold carbimazole and check an urgent FBC first; neutropenia must be excluded.",
+      "Septic thrombophlebitis; FBC first."
+     ],
+     "f": [
+      "ca2",
+      "rf1",
+      "pt1"
+     ],
+     "sec": "Acute or chronic?"
+    },
+    {
+     "q": "An adult has severe odynophagia, a muffled voice and drooling, but the oropharynx looks nearly normal. What next?",
+     "o": [
+      "Supraglottitis; scope safely, admit",
+      "Reassure: throat looks normal",
+      "Lie flat for an immediate CT",
+      "Oral penicillin and home",
+      "Urgent tonsillectomy"
+     ],
+     "a": 0,
+     "ex": "Supraglottitis gives severe odynophagia with a relatively normal oropharynx, a muffled voice and drooling; examine the larynx with a flexible endoscope in a safe setting, involve the airway team and admit. Admission is needed for those who cannot swallow fluids, are dehydrated, have a suspected collection or airway compromise, or are systemically unwell: IV fluids, analgesia, IV benzylpenicillin and often a single dose of dexamethasone.",
+     "no": [
+      null,
+      "Near-normal oropharynx with severe odynophagia is supraglottitis.",
+      "Do not lie flat; airway first.",
+      "Admit; airway at risk.",
+      "Not tonsillar."
+     ],
+     "f": [
+      "ca1",
+      "ad1",
+      "as1"
+     ],
+     "sec": "The acute sore throat"
+    },
+    {
+     "info": "An elongated styloid in another patient is shown.",
+     "img": {
+      "k": "fig:d53-6",
+      "mod": "X-ray",
+      "cap": "An elongated styloid process (Eagle syndrome): on radiograph and excised.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 53.6"
+     },
+     "q": "Biopsy is benign. Another patient has sharp throat pain on swallowing and turning the head, with a hard prominence in the tonsillar fossa. What is likely?",
+     "o": [
+      "Eagle syndrome: elongated styloid",
+      "Laryngopharyngeal reflux",
+      "Tonsilloliths",
+      "Postnasal drip",
+      "Chronic tonsillitis"
+     ],
+     "a": 0,
+     "ex": "Chronic causes: recurrent tonsillitis (repeated episodes, halitosis, nodes), tonsilloliths (halitosis, white stones), laryngopharyngeal reflux (throat clearing, hoarseness, globus, morning symptoms), postnasal drip, smoking and dry mouth, voice misuse; sharp pain triggered by swallowing suggests glossopharyngeal neuralgia or Eagle syndrome (an elongated styloid).",
+     "no": [
+      null,
+      "Throat clearing, hoarseness, morning symptoms.",
+      "Halitosis, white stones.",
+      "Nasal symptoms.",
+      "Repeated episodes, halitosis, nodes."
+     ],
+     "f": [
+      "ch1"
+     ],
+     "sec": "The chronic sore throat"
+    }
+   ],
+   "take": "Trismus with a deviated uvula is a quinsy, which needs draining. A febrile toddler with torticollis needs contrast CT. Rigors and neck tenderness after tonsillitis suggest Lemierre's syndrome. Sore throat on carbimazole needs an urgent blood count."
+  },
+  {
+   "id": "st4",
+   "title": "Five weeks on one side",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 60-year-old smoker has had a sore throat on the right for 5 weeks with right earache; antibiotics twice did not help; the right tonsil is firm and larger than the left.",
+   "steps": [
+    {
+     "q": "What is done?",
+     "o": [
+      "Full endoscopy; tonsillectomy or biopsy and imaging",
+      "Third course of antibiotics",
+      "PPI for laryngopharyngeal reflux",
+      "Reassure: chronic tonsillitis only",
+      "Observe for three months"
+     ],
+     "a": 0,
+     "ex": "A chronic sore throat persists beyond three weeks: reflux, chronic tonsillitis, tonsilloliths, postnasal drip, smoking, voice misuse and malignancy. A persistent unilateral sore throat with referred otalgia, dysphagia, hoarseness, weight loss or a neck lump, especially in a smoker, is cancer until proven otherwise. Every adult with a sore throat over three weeks needs a full head and neck examination with flexible endoscopy of nasopharynx to larynx, palpation of tongue base and tonsils and the neck; biopsy or tonsillectomy for histology and imaging for asymmetric tonsils, a firm or ulcerated tonsil, or a neck node. Sharp pain triggered by swallowing suggests glossopharyngeal neuralgia or Eagle syndrome (elongated styloid).",
+     "no": [
+      null,
+      "Repeated antibiotics in a smoker is a pitfall.",
+      "Unilateral, otalgia, firm tonsil.",
+      "Cancer until proved otherwise.",
+      "Investigate now."
+     ],
+     "f": [
+      "ch1",
+      "rf1",
+      "pt1",
+      "ac1"
+     ],
+     "sec": "The chronic sore throat"
+    }
+   ],
+   "take": "A one-sided sore throat for five weeks with earache and a firm, larger tonsil in a smoker is cancer until proved otherwise. Examine fully, and take a biopsy or do a tonsillectomy, with imaging."
+  },
+  {
+   "id": "st5",
+   "title": "Is tonsillectomy justified?",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 24-year-old has had 5 documented, adequately treated, disabling episodes of tonsillitis in each of the last 2 years; another adult has had two quinsies.",
+   "steps": [
+    {
+     "q": "Who meets criteria?",
+     "o": [
+      "Both: SIGN 5 in each of 2 years; two quinsies",
+      "Neither: SIGN needs seven in a year",
+      "Only the first",
+      "Only the second",
+      "Only the first: quinsy needs three"
+     ],
+     "a": 0,
+     "ex": "SIGN criteria for tonsillectomy in recurrent tonsillitis (adults and children): sore throats due to acute tonsillitis that are disabling and prevent normal functioning, with well-documented, clinically significant, adequately treated episodes: seven or more in the preceding year, five or more in each of the preceding two years, or three or more in each of the preceding three years. Other indications: two episodes of quinsy, suspected malignancy and obstructive sleep-disordered breathing in children.",
+     "no": [
+      null,
+      "Five or more in each of two years also qualifies.",
+      "Two quinsies is an indication.",
+      "Five in each of two years meets SIGN.",
+      "Two quinsies is an indication."
+     ],
+     "f": [
+      "tx1"
+     ],
+     "sec": "Tonsillectomy"
+    }
+   ],
+   "take": "Five documented, disabling episodes in each of two years meets SIGN criteria for tonsillectomy, and so do two quinsies."
+  }
+ ]
+}

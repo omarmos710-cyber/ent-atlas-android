@@ -1,0 +1,143 @@
+{
+ "topic": "ap_pnd",
+ "facts": {
+  "df1": "Normal 600 to 700 mL mucus a day swallowed unnoticed; sensation when volume rises, mucus thicker, clearance slows, pharyngeal nerves hypersensitive; upper airway cough syndrome, but many have no cough or have cough hypersensitivity",
+  "rf1": "Do not miss: unilateral nasal symptoms, blood, neck lump nasopharyngeal or sinonasal tumour; hoarseness, dysphagia, weight loss, odynophagia malignancy; changed cough urgent chest X-ray, haemoptysis over 40 cancer referral; ACE inhibitor cough",
+  "hx1": "History: mucus or sensation, colour; nose blockage, sneezing, smell loss; reflux heartburn, sour taste, morning hoarseness, globus; chronic cough eight weeks or more, smoking, asthma; drugs ACE inhibitors, drying drugs; RSI and SNOT-22",
+  "ex1": "Nasal endoscopy pus in middle meatus or sphenoethmoidal recess, polyps, adenoids, Thornwaldt cyst, mass; larynx reflux signs and lesions; neck; CT sinuses only if CRS suspected and not settling",
+  "ca1": "Causes: rhinitis, CRS, dental sinusitis, fungal ball, adenoiditis, Thornwaldt cyst, tumour, PCD, CF, atrophic nose, LPR, globus, cough and laryngeal hypersensitivity, ACE inhibitors; non-allergic rhinitis congestion and postnasal discharge in older women; allergic posterior rhinorrhoea",
+  "mg1": "Rhinitis saline and steroid spray, antihistamine, ipratropium for watery; CRS pathway with macrolide in selected and surgery; reflux lifestyle, alginates, PPI trial for typical symptoms (weak evidence in throat symptoms); review drugs",
+  "mg2": "Normal nose and larynx: explanation, hydration, steam; throat clearing perpetuates irritation, speech therapy for laryngeal hygiene and cough suppression; refractory cough amitriptyline or gabapentin under specialist; EPOS against repeated antibiotics",
+  "pt1": "Pitfalls: repeated antibiotics for catarrh; missing ACE inhibitor in chronic cough; sinus surgery for postnasal drip alone with normal CT and endoscopy"
+ },
+ "cases": [
+  {
+   "id": "pn1",
+   "title": "Catarrh for years",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 52-year-old woman has felt mucus dripping down her throat for 3 years with constant throat clearing; she has had five courses of antibiotics; she has no nasal blockage, smell loss, heartburn or sour taste; nasal endoscopy, laryngoscopy and CT are normal; she takes no regular drugs.",
+   "steps": [
+    {
+     "q": "What explains it, and what helps?",
+     "o": [
+      "Hypersensitivity; explanation, hydration, SLT",
+      "Chronic sinusitis; FESS",
+      "More antibiotics",
+      "Trial of PPI for laryngopharyngeal reflux",
+      "Excess mucus volume; mucolytics"
+     ],
+     "a": 0,
+     "ex": "About 600 to 700 mL of mucus a day is carried back by the cilia and swallowed unnoticed; the sensation arises when volume rises, mucus thickens, clearance slows or pharyngeal sensory nerves become hypersensitive. Many patients with persistent catarrh have a normal nose, larynx and CT, and their symptom reflects altered sensation rather than excess mucus. Help: explanation and reassurance, hydration and steam inhalation; throat clearing perpetuates the irritation, so speech and language therapy for laryngeal hygiene and cough suppression is effective; refractory chronic cough may need gabapentin, low-dose morphine or amitriptyline under specialist care. Pitfalls: repeated antibiotics for catarrh with no infection, and sinus surgery for postnasal drip alone when CT and endoscopy are normal.",
+     "no": [
+      null,
+      "Normal CT and endoscopy; surgery a pitfall.",
+      "EPOS advises against repeated antibiotics; a pitfall.",
+      "No typical reflux symptoms and a normal larynx; PPI evidence for throat symptoms alone is weak.",
+      "Endoscopy and laryngoscopy show no excess mucus; the problem is sensation."
+     ],
+     "f": [
+      "df1",
+      "mg2",
+      "pt1"
+     ],
+     "sec": "Management"
+    },
+    {
+     "info": "Normal posterior nasal endoscopic anatomy is shown for orientation.",
+     "img": {
+      "k": "fig:d89-1",
+      "mod": "Endoscopy",
+      "cap": "The region of the Eustachian tube, sphenoethmoidal recess, choana and fossa of Rosenmüller.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 89.1"
+     },
+     "q": "A second patient has postnasal drip with sneezing and watery rhinorrhoea; a third has thick unilateral foul postnasal discharge from the middle meatus after a dental extraction. What fits?",
+     "o": [
+      "Rhinitis; dental sinusitis",
+      "Both: a course of antibiotics",
+      "Rhinitis; FESS for both",
+      "Rhinitis; fungal ball",
+      "Ipratropium for the pus too"
+     ],
+     "a": 0,
+     "ex": "Nose: allergic and non-allergic rhinitis (sneezing, watery discharge, triggers; in allergic rhinitis posterior rhinorrhoea causes snorting and throat clearing); saline and a steroid spray, an antihistamine for allergy and ipratropium for watery discharge. Non-allergic rhinitis presents with congestion, postnasal discharge and rhinorrhoea, commonly perennial in older women. Sinuses: chronic rhinosinusitis, dental sinusitis, fungal ball (pus in the meatus, smell loss, unilateral); CRS has its own pathway with a long macrolide course in selected patients and surgery if medical treatment fails. Nasal endoscopy looks for pus in the middle meatus or sphenoethmoidal recess, polyps, adenoids, a Thornwaldt cyst or a mass; CT only if CRS is suspected and not settling. Unilateral foul pus after a dental extraction suggests odontogenic maxillary sinusitis (consider an oroantral fistula); unilateral disease also raises fungal ball and tumour, so endoscopy and CT are needed.",
+     "no": [
+      null,
+      "Rhinitis is not infective, so antibiotics do not help it; dental sinusitis needs the dental source treated as well.",
+      "FESS is not a treatment for rhinitis; dental sinusitis first needs the dental source treated.",
+      "After an extraction with foul pus, dental sinusitis fits best; fungal ball and tumour still need CT.",
+      "Ipratropium is for watery discharge."
+     ],
+     "f": [
+      "ca1",
+      "mg1",
+      "ex1"
+     ],
+     "sec": "Causes"
+    },
+    {
+     "q": "A fourth patient has a blood-stained postnasal drip from one side, a unilateral middle ear effusion and a neck lump. What next?",
+     "o": [
+      "Endoscopy of nasopharynx, biopsy and imaging",
+      "Saline rinses and review in months",
+      "A PPI trial for reflux",
+      "Grommet insertion only",
+      "Speech therapy for clearing"
+     ],
+     "a": 0,
+     "ex": "Unilateral nasal symptoms, blood-stained mucus or a neck lump suggest a nasopharyngeal or sinonasal tumour: full endoscopic examination, biopsy of any nasopharyngeal lesion and imaging. Nasal endoscopy also shows adenoiditis or a Thornwaldt cyst. Clearance problems (primary ciliary dyskinesia, cystic fibrosis, atrophic rhinitis, after sinus surgery) give thick mucus and lifelong symptoms.",
+     "no": [
+      null,
+      "Unilateral blood and a neck lump are red flags.",
+      "Red flags first.",
+      "Exclude nasopharyngeal carcinoma.",
+      "Red flags first."
+     ],
+     "f": [
+      "rf1",
+      "ex1",
+      "ca1"
+     ],
+     "sec": "Examination"
+    }
+   ],
+   "take": "Long-standing catarrh with a normal nose, larynx and CT is usually throat hypersensitivity. Explain, hydrate and refer to speech therapy, and avoid more antibiotics or sinus surgery."
+  },
+  {
+   "id": "pn2",
+   "title": "The cough that is not the nose",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 61-year-old smoker with 'postnasal drip' has a cough for 3 months that has changed in character, with streaks of blood in the sputum he coughs up; nasal endoscopy is normal; he started lisinopril 6 months ago.",
+   "steps": [
+    {
+     "q": "What must be done?",
+     "o": [
+      "Urgent CXR, cancer referral; review lisinopril",
+      "Treat as upper airway cough syndrome",
+      "A PPI trial for reflux only",
+      "Nasal steroid spray and review",
+      "Urgent CXR and referral; ignore lisinopril"
+     ],
+     "a": 0,
+     "ex": "Red flags: a smoker or anyone 40 or over with a persistent or changed cough needs an urgent chest X-ray, and unexplained haemoptysis at 40 or over a suspected-cancer referral for lung cancer (NICE NG12); ACE-inhibitor cough is dry and cannot explain blood, so both issues are addressed; a persistent cough on an ACE inhibitor suggests the drug (missing it is a pitfall); unilateral nasal symptoms, blood-stained mucus or a neck lump suggest a nasopharyngeal or sinonasal tumour; hoarseness, dysphagia, weight loss or odynophagia suggest laryngeal or pharyngeal malignancy. Chronic cough lasts eight weeks or more. In chest medicine a nasal cough is upper airway cough syndrome, one of the commonest causes with asthma and reflux, but many with chronic cough have a sensitised cough reflex. Ask about reflux, asthma and drying drugs (antidepressants, anticholinergics); RSI and SNOT-22 score symptoms. Drugs are reviewed with the prescriber.",
+     "no": [
+      null,
+      "Changed cough with haemoptysis in a smoker.",
+      "Haemoptysis in a smoker is not explained by reflux; exclude lung cancer first.",
+      "Haemoptysis and a changed cough in a smoker are chest red flags, not a nasal problem.",
+      "ACE inhibitors cause chronic cough."
+     ],
+     "f": [
+      "rf1",
+      "hx1",
+      "pt1",
+      "df1"
+     ],
+     "sec": "What the patient means"
+    }
+   ],
+   "take": "A changed cough with blood in a smoker needs an urgent chest X-ray and a suspected-cancer referral, not nasal treatment. A cough after starting an ACE inhibitor may be the drug."
+  }
+ ]
+}
