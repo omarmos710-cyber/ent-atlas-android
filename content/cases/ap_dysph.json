@@ -1,0 +1,462 @@
+{
+ "topic": "ap_dysph",
+ "facts": {
+  "wh1": "Oropharyngeal: difficulty starting, coughing, nasal regurgitation, wet voice, repeated swallows; neuromuscular, pouch, bar, cancer; oesophageal: sticking after swallowing behind sternum; solids progressing to liquids mechanical (cancer rapid with weight loss, peptic stricture slow, ring intermittent); solids and liquids from start motility (achalasia); localised poorly",
+  "rf1": "Red flags: progressive, weight loss, odynophagia, haematemesis, anaemia urgent OGD any age; hoarseness, otalgia, neck lump, smoking head and neck cancer; cannot swallow saliva bolus emergency; coughing and chest infections aspiration; new neurological signs",
+  "ns1": "Phases: oral preparatory voluntary; oral 1 to 1.5 seconds tongue sweeps, palate closes; pharyngeal reflex under 1 second (NTS and nucleus ambiguus): velopharyngeal closure, hyolaryngeal elevation, true then false folds close, epiglottis inverts, cricopharyngeus relaxes; oesophageal 8 to 20 seconds; penetration above folds, aspiration below",
+  "hx1": "History: what, where, how long, progression; cough, nasal regurgitation, regurgitation of undigested food with halitosis (pouch), chest infections, weight loss; drugs causing oesophagitis (doxycycline, bisphosphonates, potassium, NSAIDs); EAT-10, MDADI; screening water swallow or TOR-BSST by trained staff predicts aspiration poorly; 100 ml water test; clinical examination misses silent aspiration",
+  "ex1": "Examine mouth, tongue, palate, cranial nerves, neck (pouch gurgles); flexible endoscopy pooling in piriform fossae, lesions, cord movement; trial swallow",
+  "iv1": "Tests: flexible endoscopy first; FEES pharyngeal phase, residue, aspiration at bedside, preferred in head and neck cancer, misses oral and oesophageal phases (white-out); videofluoroscopy all phases, cricopharyngeal opening, preferred over barium swallow for oropharyngeal, standard 3 months after RT; barium swallow pouch, webs, rings; OGD oesophageal and red flags; HRM Chicago achalasia; EoE biopsies even if normal; pharyngeal manometry guides botulinum",
+  "pc1": "Pouch: pulsion diverticulum through Killian's dehiscence between thyropharyngeus and cricopharyngeus; older adults, regurgitation, halitosis, gurgling, aspiration; barium swallow; endoscopic stapling or laser dividing the wall with cricopharyngeus; open excision or inversion with myotomy for small or difficult; blind rigid oesophagoscopy risks perforation",
+  "sc1": "Cricopharyngeal dysfunction dilatation, botulinum or myotomy; Plummer-Vinson post-cricoid web with iron deficiency, risk of post-cricoid cancer; osteophytes, thyroid, post-radiotherapy fibrosis",
+  "nm1": "Stroke commonest cause of oropharyngeal dysphagia, most improve in weeks; validated swallow screen before oral intake after stroke reduces pneumonia; Parkinson, MND, MS, myasthenia, inclusion body myositis, oculopharyngeal dystrophy need neurology and long-term management",
+  "oe1": "Oesophageal cancer not to miss; peptic stricture after reflux; Schatzki ring intermittent bolus; achalasia failed LOS relaxation absent peristalsis, pneumatic dilatation, Heller or POEM; EoE young atopic men bolus, PPI, topical steroid, diet",
+  "hn1": "Head and neck cancer: up to two-thirds at diagnosis, 45% to 50% after; oral tongue resections highest risk, floor of mouth tethering; TORS or laser preferred; laryngeal and hypopharyngeal resections threaten safety, oropharyngeal efficiency; supraglottic laryngectomy loses protection; total laryngectomy ends aspiration but impairs efficiency",
+  "hn2": "After RT and CRT: xerostomia, fibrosis, trismus; DARS sparing; CRT worse than RT; delayed trigger, reduced hyolaryngeal excursion, tongue base weakness, aspiration; gastrostomy to 12 months; late radiation-associated dysphagia years later",
+  "hn3": "MDT with therapist from diagnosis; keep oral diet; prophylactic exercises not better than reactive therapy (PRO-ACTIVE); compensation bolus changes, head turn to paretic side, supraglottic swallow, devices, tested instrumentally; rehabilitation strength, lymphoedema therapy",
+  "mg1": "Safety first by SLT: textures, chin tuck, head turn; protect nutrition with NG or gastrostomy; treat cause; food bolus emergency endoscopy with biopsies at the same endoscopy, follow-up for stricture or cancer; NICE NG12 urgent direct-access OGD within two weeks for dysphagia",
+  "pt1": "Pitfalls: attributing progressive dysphagia to reflux without endoscopy; blind rigid oesophagoscopy with a pouch; forgetting swallow safety assessment before oral intake"
+ },
+ "cases": [
+  {
+   "id": "dy1",
+   "title": "Food sticking behind the breastbone",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 68-year-old man has had progressive difficulty swallowing solids for 3 months, now soft foods too, felt behind the sternum; he has lost 7 kg; his GP started a PPI for 'reflux'.",
+   "steps": [
+    {
+     "q": "What pattern is this, and what is done?",
+     "o": [
+      "Oesophageal mechanical; urgent OGD",
+      "Oropharyngeal; videofluoroscopy",
+      "Motility; manometry first",
+      "Reflux; continue PPI",
+      "Globus; reassure"
+     ],
+     "a": 0,
+     "ex": "Oesophageal dysphagia is a sensation of food sticking after swallowing, usually behind the sternum (patients localise poorly; a lower obstruction can be felt in the neck). Solids progressing to liquids means mechanical obstruction: cancer if rapid with weight loss, peptic stricture if slow with reflux, a ring or web if intermittent; solids and liquids from the start suggest a motility disorder such as achalasia. Red flags (progressive dysphagia, weight loss, odynophagia, haematemesis, anaemia) need urgent upper GI endoscopy at any age; NICE NG12 recommends urgent direct-access OGD within two weeks for dysphagia. Attributing progressive dysphagia to reflux without endoscopy is a pitfall.",
+     "no": [
+      null,
+      "Food sticks after swallowing behind the sternum.",
+      "Solids progressing to liquids is mechanical.",
+      "A pitfall without endoscopy.",
+      "Weight loss and progression."
+     ],
+     "f": [
+      "wh1",
+      "rf1",
+      "mg1",
+      "pt1",
+      "oe1"
+     ],
+     "sec": "Where is the problem?"
+    },
+    {
+     "q": "Another patient, 30, has solids and liquids sticking from the start with regurgitation; OGD with oesophageal biopsies is normal. What next?",
+     "o": [
+      "High-resolution manometry for achalasia",
+      "Repeat OGD with biopsies for EoE",
+      "Videofluoroscopy for aspiration",
+      "Pouch stapling",
+      "PPI and discharge"
+     ],
+     "a": 0,
+     "ex": "High-resolution manometry (Chicago classification) diagnoses achalasia and motility disorders. Achalasia: failure of lower oesophageal sphincter relaxation with absent peristalsis; treated with pneumatic dilatation, Heller myotomy or peroral endoscopic myotomy. Eosinophilic oesophagitis (young atopic men, bolus obstruction) needs biopsies even when the oesophagus looks normal; responds to PPI, topical steroids and dietary elimination. Schatzki rings give intermittent bolus obstruction; peptic strictures follow long-standing reflux.",
+     "no": [
+      null,
+      "Biopsies were already normal; liquids from the start point to motility.",
+      "Oesophageal motility.",
+      "No pouch.",
+      "Investigate motility."
+     ],
+     "f": [
+      "iv1",
+      "oe1"
+     ],
+     "sec": "Causes"
+    }
+   ],
+   "take": "Progressive solid-to-soft dysphagia with weight loss is oesophageal cancer until proved otherwise, so arrange urgent OGD, not more PPI. Dysphagia to solids and liquids from the start suggests achalasia: do manometry."
+  },
+  {
+   "id": "dy2",
+   "title": "Coughing at every meal",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 74-year-old woman coughs and chokes as soon as she swallows, has a wet voice afterwards and fluid comes down her nose; she has ptosis and weakness worse at the end of the day; two chest infections this year.",
+   "steps": [
+    {
+     "q": "What pattern, and what is suspected?",
+     "o": [
+      "Oropharyngeal; myasthenia gravis",
+      "Oesophageal peptic stricture",
+      "Achalasia of the oesophagus",
+      "Pharyngeal pouch only",
+      "Oculopharyngeal muscular dystrophy"
+     ],
+     "a": 0,
+     "ex": "Oropharyngeal dysphagia is difficulty starting a swallow: food sticks at once, coughing or choking, nasal regurgitation, a wet voice, repeated swallows; usually neuromuscular (stroke, Parkinson's, MND, myasthenia, myopathy) or a pouch, cricopharyngeal bar or head and neck cancer. New neurological signs (ptosis, fatigable weakness, fasciculation, dysarthria) point to a neurological cause; coughing on swallowing with chest infections and weight loss means aspiration. Progressive neurological diseases need neurological diagnosis and long-term swallow management. Penetration is entry into the laryngeal vestibule above the folds; aspiration below them.",
+     "no": [
+      null,
+      "Immediate cough and nasal regurgitation are oropharyngeal.",
+      "Immediate cough, nasal regurgitation and wet voice are oropharyngeal, not oesophageal.",
+      "Fatigable ptosis points to myasthenia.",
+      "OPMD ptosis is slowly progressive, not worse at day's end; fatigability points to myasthenia."
+     ],
+     "f": [
+      "wh1",
+      "rf1",
+      "nm1",
+      "ns1"
+     ],
+     "sec": "Where is the problem?"
+    },
+    {
+     "q": "Which assessment shows aspiration best at the bedside?",
+     "o": [
+      "FEES",
+      "Barium swallow",
+      "Clinical swallow examination alone",
+      "High-resolution manometry",
+      "Bedside water screen alone"
+     ],
+     "a": 0,
+     "ex": "Safety first: a speech and language therapist assesses whether oral intake is safe (textures, chin tuck, head turn, exercises). Bedside screens (water swallow, TOR-BSST) predict aspiration poorly and are validated mainly in stroke; the clinical swallowing examination misses silent aspiration, so instrumental tests usually follow. FEES shows the pharyngeal phase, secretions, sensation, residue and penetration or aspiration at the bedside, portable and radiation-free, but misses the oral and oesophageal phases and the moment of swallow (white-out). Videofluoroscopy shows all phases and cricopharyngeal opening and tests postures and textures, preferred over a barium swallow when oropharyngeal dysphagia is likely. Protect nutrition with nasogastric or gastrostomy feeding when necessary. Forgetting a swallow safety assessment before oral intake is a pitfall.",
+     "no": [
+      null,
+      "Structural; large supine volumes.",
+      "Misses silent aspiration.",
+      "Motility.",
+      "Predicts aspiration poorly."
+     ],
+     "f": [
+      "iv1",
+      "hx1",
+      "mg1",
+      "pt1"
+     ],
+     "sec": "Investigation"
+    },
+    {
+     "q": "FEES shows aspiration from a weak right pharynx. Which compensation fits, and how is it checked?",
+     "o": [
+      "Head turn to the weak right side; test it instrumentally",
+      "Head turn to the strong side",
+      "Thin liquids for a delayed trigger",
+      "No testing needed",
+      "Barium swallow to test it"
+     ],
+     "a": 0,
+     "ex": "Compensation: bolus changes (thicker liquids for a delayed trigger), postures (head turn towards a paretic side, chin tuck), manoeuvres (supraglottic swallow), devices; test every compensation instrumentally first. Videofluoroscopy is preferred for oral-phase problems and is the standard study 3 months after radiotherapy; FEES misses the oral and oesophageal phases and the moment of swallow (white-out). After stroke a validated swallow screen comes before any oral intake.",
+     "no": [
+      null,
+      "Turn towards the paretic side to close it off.",
+      "Thicker liquids.",
+      "Test every compensation instrumentally first.",
+      "Videofluoroscopy or FEES."
+     ],
+     "f": [
+      "hn3",
+      "iv1",
+      "nm1"
+     ],
+     "sec": "Management"
+    }
+   ],
+   "take": "Immediate coughing, nasal regurgitation and a wet voice mean oropharyngeal dysphagia, and fatigable ptosis suggests myasthenia. FEES or videofluoroscopy shows aspiration, which bedside screens miss."
+  },
+  {
+   "id": "dy3",
+   "title": "Gurgling and old food",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 79-year-old man brings back undigested food hours after meals, has halitosis and a gurgling neck on swallowing, and has had pneumonia.",
+   "steps": [
+    {
+     "info": "A pouch on barium swallow in another patient is shown.",
+     "img": {
+      "k": "bk9_37",
+      "mod": "Barium swallow",
+      "cap": "Lateral barium swallow: a diverticulum as long as two cervical vertebrae.",
+      "src": "Imaging library"
+     },
+     "q": "What is it, and where does it arise?",
+     "o": [
+      "Pharyngeal pouch through Killian's dehiscence",
+      "Laimer's triangle diverticulum",
+      "Achalasia with megaoesophagus",
+      "Oesophageal cancer",
+      "Plummer-Vinson post-cricoid web"
+     ],
+     "a": 0,
+     "ex": "A pharyngeal pouch (Zenker's diverticulum) is a pulsion diverticulum through Killian's dehiscence between the thyropharyngeus and cricopharyngeus parts of the inferior constrictor, with failure of cricopharyngeal relaxation; older adults with dysphagia, regurgitation of undigested food (often hours later), halitosis, gurgling, aspiration and weight loss. A barium swallow confirms it. Performing a rigid oesophagoscopy blind in a patient with a pouch risks perforation.",
+     "no": [
+      null,
+      "Below cricopharyngeus; Killian's is the pouch site.",
+      "Pharyngeal regurgitation and gurgling.",
+      "Undigested food hours later, gurgling: pouch.",
+      "A web gives dysphagia, not regurgitation of old food with gurgling, and comes with anaemia."
+     ],
+     "f": [
+      "pc1",
+      "hx1",
+      "pt1"
+     ],
+     "sec": "Causes"
+    },
+    {
+     "info": "Killian's dehiscence is shown.",
+     "img": {
+      "k": "s199_7",
+      "mod": "Anatomy",
+      "cap": "Killian's dehiscence and a pharyngeal pouch.",
+      "src": "Anatomy atlas"
+     },
+     "q": "How is a symptomatic large pouch treated?",
+     "o": [
+      "Endoscopic stapling",
+      "Dilatation of the cricopharyngeus alone",
+      "Long-term PPI therapy",
+      "Observation despite pneumonia",
+      "Open excision for every pouch"
+     ],
+     "a": 0,
+     "ex": "Symptomatic pouches: endoscopic stapling or laser diverticulotomy divides the wall between pouch and oesophagus together with the cricopharyngeus; open excision or inversion with cricopharyngeal myotomy for small or difficult pouches. Cricopharyngeal dysfunction without a pouch may respond to dilatation, botulinum toxin or myotomy; pharyngeal manometry guides botulinum.",
+     "no": [
+      null,
+      "Does not treat the pouch.",
+      "Not reflux.",
+      "Symptomatic with aspiration.",
+      "Open for small or difficult pouches."
+     ],
+     "f": [
+      "pc1",
+      "sc1",
+      "iv1"
+     ],
+     "sec": "Causes"
+    }
+   ],
+   "take": "Regurgitating undigested food with halitosis and gurgling is a pharyngeal pouch through Killian's dehiscence. Confirm it with barium, treat with endoscopic stapling, and never pass a rigid scope blind."
+  },
+  {
+   "id": "dy4",
+   "title": "The web and the anaemia",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A 50-year-old woman with fatigue, koilonychia and iron-deficiency anaemia has high dysphagia for solids; barium swallow shows a thin post-cricoid web. A 70-year-old man's barium shows large cervical osteophytes indenting the oesophagus.",
+   "steps": [
+    {
+     "q": "What is the first diagnosis, and why does it matter?",
+     "o": [
+      "Plummer-Vinson: risk of post-cricoid cancer",
+      "Schatzki ring; harmless",
+      "Achalasia of the cardia",
+      "Pharyngeal pouch",
+      "Eosinophilic oesophagitis; biopsy"
+     ],
+     "a": 0,
+     "ex": "Post-cricoid webs with iron-deficiency anaemia are the Plummer-Vinson (Paterson-Brown-Kelly) syndrome, a risk factor for post-cricoid cancer. Other structural narrowing: cervical osteophytes, an enlarged thyroid, head and neck cancer and post-radiotherapy fibrosis. Barium swallow shows pouches, webs, rings and strictures.",
+     "no": [
+      null,
+      "Lower oesophagus; this is post-cricoid with anaemia.",
+      "Motility.",
+      "Web, not diverticulum.",
+      "Young atopic men."
+     ],
+     "f": [
+      "sc1",
+      "iv1"
+     ],
+     "sec": "Causes"
+    },
+    {
+     "info": "Cervical osteophytes on barium in another patient are shown.",
+     "img": {
+      "k": "fig:d69-1",
+      "mod": "Barium swallow",
+      "cap": "Large cervical osteophytes pressing on the oesophagus on barium swallow.",
+      "src": "Dhingra, Diseases of Ear, Nose and Throat · figure 69.1"
+     },
+     "q": "What narrows the second patient's swallow?",
+     "o": [
+      "Cervical osteophytes",
+      "Post-cricoid web",
+      "Pharyngeal pouch",
+      "Schatzki ring",
+      "Achalasia"
+     ],
+     "a": 0,
+     "ex": "Structural narrowing of the pharynx also comes from cervical osteophytes, an enlarged thyroid, head and neck cancer and post-radiotherapy fibrosis; a barium swallow shows them.",
+     "no": [
+      null,
+      "That is the first patient.",
+      "No diverticulum.",
+      "Lower oesophagus.",
+      "Motility, lower sphincter."
+     ],
+     "f": [
+      "sc1",
+      "iv1"
+     ],
+     "sec": "Causes"
+    }
+   ],
+   "take": "A post-cricoid web with iron-deficiency anaemia is Plummer-Vinson syndrome, a risk factor for post-cricoid cancer. Cervical osteophytes can also narrow the pharynx."
+  },
+  {
+   "id": "dy5",
+   "title": "Bolus stuck",
+   "kind": "On call",
+   "level": "Medium",
+   "stem": "A 28-year-old atopic man cannot swallow his saliva after eating steak; he has had two milder episodes.",
+   "steps": [
+    {
+     "q": "What is done now and later?",
+     "o": [
+      "Emergency endoscopy with biopsies",
+      "Wait a week",
+      "Blind bougie push",
+      "Discharge once passed, no follow-up",
+      "Remove the bolus; biopsy only if abnormal"
+     ],
+     "a": 0,
+     "ex": "Total dysphagia with inability to swallow saliva is food bolus obstruction: an emergency. Complete obstruction needs emergency endoscopy (within 2 to 6 hours); the bolus is gently pushed into the stomach or retrieved, and oesophageal biopsies are taken at the same endoscopy even if the mucosa looks normal (BSG 2022), with follow-up to exclude a stricture or cancer. EoE typically affects young atopic men with bolus obstruction; biopsies are taken even when the oesophagus looks normal; treated with PPIs, topical steroids and dietary elimination.",
+     "no": [
+      null,
+      "Total dysphagia with saliva is an emergency.",
+      "Endoscopic.",
+      "Endoscopy to exclude stricture, EoE, cancer.",
+      "Biopsies at the same endoscopy even if the mucosa looks normal (BSG 2022)."
+     ],
+     "f": [
+      "rf1",
+      "mg1",
+      "oe1",
+      "iv1"
+     ],
+     "sec": "Management"
+    }
+   ],
+   "take": "Inability to swallow saliva after a meal is food bolus obstruction and needs urgent endoscopy. Take oesophageal biopsies at that same endoscopy, even if the mucosa looks normal, to look for eosinophilic oesophagitis."
+  },
+  {
+   "id": "dy6",
+   "title": "Swallowing after head and neck cancer",
+   "kind": "Clinic",
+   "level": "Hard",
+   "stem": "A 60-year-old is about to start chemoradiotherapy for tonsil cancer; another had a supraglottic laryngectomy; a third had a total laryngectomy and washes food down with water.",
+   "steps": [
+    {
+     "q": "Which swallowing approach is recommended for the first patient?",
+     "o": [
+      "Therapist from diagnosis; keep eating",
+      "Routine early gastrostomy and nil by mouth",
+      "No therapist until symptoms last a year",
+      "Nil by mouth to rest the pharynx",
+      "Exercises proven to cut tube use"
+     ],
+     "a": 0,
+     "ex": "Up to two-thirds have dysphagia at diagnosis and 45% to 50% of survivors after treatment. After radiotherapy and chemoradiotherapy: acute mucositis and pain; chronic xerostomia, fibrosis, lymphoedema, trismus, ORN; typical deficits are delayed trigger, reduced hyolaryngeal excursion, tongue base weakness and poor epiglottic inversion with aspiration; chemoradiotherapy worse than radiotherapy alone; gastrostomy use often to 12 months; late radiation-associated dysphagia years or decades later. Sparing dysphagia and aspiration related structures (DARS) has variable results. Keeping an oral diet with therapist support from diagnosis is standard; the PRO-ACTIVE trial (2025) found no added benefit of prophylactic over reactive therapy, or of added exercises, for feeding-tube use or swallow outcomes. FEES is preferred in head and neck cancer; videofluoroscopy is the standard study 3 months after radiotherapy.",
+     "no": [
+      null,
+      "Disuse worsens long-term swallow.",
+      "Therapist involvement and oral intake start before treatment.",
+      "Disuse worsens long-term swallow.",
+      "PRO-ACTIVE found no added benefit of prophylactic over reactive therapy."
+     ],
+     "f": [
+      "hn2",
+      "hn3",
+      "iv1"
+     ],
+     "sec": "Head and neck cancer"
+    },
+    {
+     "q": "Which statement about surgical patients is correct?",
+     "o": [
+      "Laryngeal resections threaten safety; oropharyngeal efficiency",
+      "Total laryngectomy causes aspiration",
+      "Small lateral tongue resections do worst",
+      "Open oropharyngeal surgery preferred to TORS",
+      "Test compensations without imaging"
+     ],
+     "a": 0,
+     "ex": "Larynx and hypopharynx resections threaten safety (airway protection); oropharyngeal resections threaten efficiency. Supraglottic laryngectomy removes most protection above the folds (supraglottic swallow manoeuvre helps). Total laryngectomy ends aspiration but impairs efficiency (weak pharyngeal contraction, pseudoepiglottis, long meals, washing food down). Oral cavity: tongue resections highest risk; floor-of-mouth involvement tethers the tongue and reduces hyolaryngeal elevation. Oropharynx: TORS or laser preferred to open approaches; predictors older age, larger resections, tongue base. Compensation: bolus changes, head turn towards a paretic side, supraglottic swallow, devices (glossectomy spoon), each tested instrumentally first; rehabilitation and lymphoedema therapy.",
+     "no": [
+      null,
+      "Ends aspiration; impairs efficiency.",
+      "Large or floor of mouth do worse.",
+      "TORS or laser preferred.",
+      "Test every compensation instrumentally."
+     ],
+     "f": [
+      "hn1",
+      "hn3"
+     ],
+     "sec": "Head and neck cancer"
+    }
+   ],
+   "take": "Keep eating by mouth with a therapist involved from diagnosis; PRO-ACTIVE found no added benefit from prophylactic exercises. Laryngeal surgery threatens airway safety, while oropharyngeal surgery threatens efficiency."
+  },
+  {
+   "id": "dy7",
+   "title": "The normal swallow",
+   "kind": "Clinic",
+   "level": "Medium",
+   "stem": "A student asks about the phases of swallowing and what EAT-10 measures.",
+   "steps": [
+    {
+     "q": "Which statement is correct?",
+     "o": [
+      "Pharyngeal phase is a reflex under 1 second",
+      "Pharyngeal phase is voluntary",
+      "Oesophageal phase lasts 1 second",
+      "Oral phase is a reflex under 1 second",
+      "Aspiration is entry above the folds"
+     ],
+     "a": 0,
+     "ex": "Phases: oral preparatory (voluntary: lip seal, buccinators, chewing, bolus held by the raised tongue); oral (about 1 to 1.5 seconds: tongue sweeps the bolus back, palate closes the nasopharynx); pharyngeal (reflex, under 1 second, via the nucleus tractus solitarius and nucleus ambiguus: velopharyngeal closure, tongue base retraction, constrictor contraction, hyolaryngeal elevation, airway closure from below upwards (true folds, false folds with arytenoid tilt, then epiglottic inversion), cricopharyngeal relaxation pulled open by elevation); oesophageal (8 to 20 seconds). Penetration is entry above the vocal folds; aspiration below them. EAT-10 screens for and measures dysphagia; MDADI and the Sydney Swallowing Questionnaire measure quality of life in head and neck cancer. Examination includes cranial nerves, the neck and flexible endoscopy for pooling in the piriform fossae.",
+     "no": [
+      null,
+      "Oral preparatory is voluntary.",
+      "8 to 20 seconds.",
+      "The oral phase is voluntary, about 1 to 1.5 seconds.",
+      "That is penetration."
+     ],
+     "f": [
+      "ns1",
+      "hx1",
+      "ex1"
+     ],
+     "sec": "The normal swallow"
+    },
+    {
+     "q": "What does EAT-10 do?",
+     "o": [
+      "Screens for and measures dysphagia",
+      "Measures quality of life in head and neck cancer only",
+      "Detects silent aspiration",
+      "Grades penetration on videofluoroscopy",
+      "Measures oesophageal pressures"
+     ],
+     "a": 0,
+     "ex": "EAT-10 screens for and measures dysphagia; the MD Anderson Dysphagia Inventory and the Sydney Swallowing Questionnaire are validated quality-of-life measures in head and neck cancer. Silent aspiration is missed by the clinical swallowing examination and needs instrumental tests.",
+     "no": [
+      null,
+      "That is MDADI.",
+      "Needs FEES or videofluoroscopy.",
+      "An instrumental scale.",
+      "Manometry."
+     ],
+     "f": [
+      "hx1"
+     ],
+     "sec": "History and examination"
+    }
+   ],
+   "take": "The pharyngeal phase is a brainstem reflex lasting under a second. Penetration is above the vocal folds and aspiration below. EAT-10 screens for dysphagia."
+  }
+ ]
+}
