@@ -67,10 +67,10 @@
      "q": "How is it confirmed and managed?",
      "o": [
       "Awake scope; reassure, treat reflux",
-      "Laryngoscopy under GA only, paralysed",
-      "Immediate supraglottoplasty",
-      "Tracheostomy to be safe",
-      "CT of the neck and chest"
+      "Laryngoscopy under GA only, paralysed; reassure",
+      "Awake scope; immediate supraglottoplasty",
+      "Tracheostomy to be safe; treat reflux",
+      "CT of the neck and chest; reassure"
      ],
      "a": 0,
      "ex": "Under topical anaesthesia the awake child can be examined for laryngomalacia, vocal fold movement, cysts, papillomas and webs, which an anaesthetised child cannot show: dynamic problems need a breathing patient. Findings: short aryepiglottic folds, omega-shaped epiglottis and prolapsing arytenoid mucosa. It resolves at a median of seven to nine months, almost always by 18 months. Most infants need only reassurance and treatment of reflux; poor weight gain, apnoeas, cyanosis or pectus excavatum are indications for supraglottoplasty. A synchronous second airway lesion is found in a substantial minority.",
@@ -79,7 +79,7 @@
       "Dynamic problems need a breathing patient.",
       "Only with poor weight gain, apnoeas, cyanosis.",
       "Rarely needed.",
-      "Endoscopy."
+      "Diagnosis is by awake flexible endoscopy, not CT."
      ],
      "f": [
       "cc1",
@@ -280,10 +280,10 @@
      "q": "Which investigation helps, and what is definitive?",
      "o": [
       "Expiratory films or fluoroscopy; bronchoscopy",
-      "Normal chest film excludes FB",
-      "CT before bronchoscopy always",
-      "Observe at home",
-      "Flexible nasendoscopy only"
+      "Normal chest film excludes FB; observe",
+      "CT before bronchoscopy always; then bronchoscopy",
+      "Expiratory films; observe at home",
+      "Flexible nasendoscopy only; then discharge"
      ],
      "a": 0,
      "ex": "Witnessed choking on a toy, nut or food points to a foreign body; sudden onset while eating or playing: foreign body, bronchoscopy. Expiratory sounds and unilateral wheeze, hyperinflation or collapse come from the bronchi. Chest radiographs with inspiratory and expiratory films (or fluoroscopy) show radiolucent bronchial foreign bodies through air trapping and mediastinal shift. Stridor with no source on flexible endoscopy means a lesion lower down: tracheoscopy and bronchoscopy.",
@@ -426,19 +426,19 @@
      "q": "A neonate with hydrocephalus has a weak cry, stridor and choking feeds. What is true of congenital vocal fold paralysis?",
      "o": [
       "Over half non-iatrogenic recover; bilateral with Chiari",
-      "It never recovers",
-      "Bilateral is linked with Down syndrome",
-      "It is the commonest congenital cause",
-      "Unilateral needs tracheostomy"
+      "It never recovers; bilateral with Down syndrome",
+      "Over half recover; bilateral with Down syndrome",
+      "It is the commonest congenital cause; unilateral recovers",
+      "Unilateral needs tracheostomy; bilateral with Down syndrome"
      ],
      "a": 0,
      "ex": "Vocal fold paralysis is the second commonest congenital cause of stridor: stridor, weak cry and aspiration; causes Chiari, birth trauma and cardiac surgery. More than half of non-iatrogenic neonatal paralyses recover spontaneously; bilateral paralysis is associated with Arnold-Chiari malformation and hydrocephalus (image the brain). Bilateral: feeding support, tracheostomy, posterior graft; unilateral: injection. Laryngeal ultrasound and EMG assess fold movement.",
      "no": [
       null,
-      "Over half of non-iatrogenic cases recover.",
+      "Over half of non-iatrogenic cases recover, and bilateral paralysis goes with Arnold-Chiari and hydrocephalus, not Down syndrome.",
       "Arnold-Chiari and hydrocephalus.",
       "Second after laryngomalacia.",
-      "Injection; bilateral may need tracheostomy."
+      "Unilateral paralysis is treated by injection, not tracheostomy, and bilateral goes with Arnold-Chiari, not Down syndrome."
      ],
      "f": [
       "cc2",
@@ -550,10 +550,10 @@
      "q": "Which management pairing is correct?",
      "o": [
       "Supraglottitis: airway in theatre; angioedema: stop ACE inhibitor",
-      "Supraglottitis: examine with tongue depressor",
-      "Angioedema: antibiotics only",
-      "Post-thyroidectomy palsy: discharge",
-      "Supraglottitis: lie flat for neck X-ray"
+      "Supraglottitis: examine with a tongue depressor; angioedema: stop ACE inhibitor",
+      "Supraglottitis: airway in theatre; angioedema: antibiotics only",
+      "Post-thyroidectomy palsy: discharge; angioedema: antibiotics only",
+      "Supraglottitis: lie flat for a neck X-ray; angioedema: adrenaline only"
      ],
      "a": 0,
      "ex": "Gurgling and a muffled voice point to the pharynx and supraglottis. Febrile and toxic: drooling and sitting forward suggest supraglottitis (airway in theatre); high fever with poor response to croup treatment suggests bacterial tracheitis; also retropharyngeal abscess and diphtheria. Post-thyroidectomy bilateral palsy: reintubate or tracheostomy. Allergic angioedema: IM adrenaline, steroids, antihistamine; ACE-inhibitor angioedema is bradykinin-mediated and often resistant: stop the drug, secure the airway early, consider icatibant or C1-esterase inhibitor. In adults without stridor, flexible nasendoscopy is safe in supraglottitis. Never let a full examination or a scan come before a safe airway; tracheostomy for prolonged obstruction or laryngeal trauma.",

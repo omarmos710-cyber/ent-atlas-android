@@ -277,19 +277,19 @@
     {
      "q": "What about his apixaban?",
      "o": [
-      "Stop it and give andexanet alfa now",
+      "Stop it; give andexanet alfa now",
       "Don't reverse; control the bleed locally",
-      "Switch to warfarin",
-      "Give vitamin K",
-      "Stop it for a month"
+      "Switch to warfarin; pack the nose",
+      "Give vitamin K; pack and stop apixaban",
+      "Stop it for a month; control the bleed locally"
      ],
      "a": 1,
      "ex": "Don't stop or reverse anticoagulants for a bleed that local measures can control: control the bleed locally first, with resorbable packing, because removing a non-resorbable pack can restart bleeding. Reversal and withholding are for life-threatening bleeds, decided with the prescribing team: andexanet alfa or prothrombin complex concentrate for factor Xa inhibitors, and idarucizumab for dabigatran. Stopping anticoagulation reflexively is a named pitfall.",
      "no": [
       "Reversal is for life-threatening bleeding, decided with the prescribing team.",
       null,
-      "This adds nothing.",
-      "Vitamin K reverses warfarin, not apixaban.",
+      "Anticoagulants are not stopped or switched for a bleed that local measures can control.",
+      "Vitamin K reverses warfarin, not apixaban, and stopping it reflexively is a pitfall.",
       "Stopping it for weeks risks stroke; any pause is short and agreed with the prescriber."
      ],
      "f": [
@@ -332,11 +332,11 @@
     {
      "q": "If a postnasal gauze pack is used instead, what is the third tie for?",
      "o": [
-      "Tying over a dental roll at the columella",
+      "Tying over a dental roll at the columella; secures the pack",
       "Removing the pack; taped to the cheek",
-      "Fixing the pack to the septum",
-      "Inflating the pack",
-      "Suturing to the soft palate"
+      "Fixing the pack to the septum; anchors it",
+      "Inflating the pack; tamponade",
+      "Suturing to the soft palate; stops it slipping"
      ],
      "a": 1,
      "ex": "A rolled gauze cone with three silk ties is drawn into the nasopharynx on a catheter passed through the nose and out of the mouth, then pushed into place with a finger. An anterior pack goes in front and two ties are secured over a dental roll at the columella. The third tie is left in the oropharynx, taped to the cheek, to pull the pack out later.",
@@ -437,11 +437,11 @@
      "info": "He is controlled and discharged.",
      "q": "What outlook should the team expect for patients like him?",
      "o": [
-      "Re-bleeding is rare after admission",
+      "Re-bleeding is rare after admission; 3.4% die in 30 days",
       "About 1 in 7 return; 3.4% die in 30 days",
-      "Most die of the bleed itself",
-      "Most re-bleeds come after six months",
-      "No follow-up is needed"
+      "Most die of the bleed itself; about 1 in 7 return",
+      "Most re-bleeds come after six months; few deaths",
+      "No follow-up is needed; few return"
      ],
      "a": 1,
      "ex": "In a UK national audit of 1,826 cases, 13.9% re-presented within 30 days and 3.4% died within 30 days of any cause, reflecting how frail these patients are. Recurrence is common in the elderly, the anticoagulated and those with HHT. In the NoPAC trial (496 patients), topical tranexamic acid did not reduce anterior packing (43.7% vs 41.3%), so it must not delay standard treatment, though it may help patients on antiplatelets.",
@@ -670,11 +670,11 @@
     {
      "q": "How is each managed?",
      "o": [
-      "Both: stop warfarin and give fresh frozen plasma",
+      "Both: stop warfarin; give fresh frozen plasma",
       "Minor: withhold, IV K 1 to 3 mg; major: IV K, PCC",
-      "Both: continue warfarin unchanged",
-      "Minor: IV vitamin K and PCC",
-      "Major: tranexamic acid alone"
+      "Both: continue warfarin unchanged; observe",
+      "Minor: IV vitamin K and PCC; major: the same",
+      "Minor: withhold, IV K 1 to 3 mg; major: tranexamic acid alone"
      ],
      "a": 1,
      "ex": "For an INR above 5 with minor bleeding, withhold warfarin and give vitamin K 1 to 3 mg by slow intravenous injection (BNF); oral vitamin K is for a high INR without bleeding. For warfarin with major, life-threatening bleeding, give intravenous vitamin K (5 to 10 mg) with prothrombin complex concentrate per local haematology protocol, using fresh frozen plasma only if that is unavailable, decided with the prescribing team. Check the INR in warfarinised patients, ask about natural blood thinners such as garlic, ginger, ginkgo, turmeric and vitamin E, and use resorbable packs.",

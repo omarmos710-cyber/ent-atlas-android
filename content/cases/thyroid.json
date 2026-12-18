@@ -126,10 +126,10 @@
      "q": "Cytology is Bethesda IV (follicular neoplasm). Why can FNA not settle it, and what is done?",
      "o": [
       "Invasion needs whole capsule; diagnostic lobectomy",
-      "Repeat FNA until diagnostic",
-      "Total thyroidectomy with neck dissection",
-      "Discharge: risk 4%",
-      "Radioiodine"
+      "Repeat FNA until diagnostic; then lobectomy",
+      "Invasion needs whole capsule; total thyroidectomy with neck dissection",
+      "Discharge; risk only 4%",
+      "Invasion needs whole capsule; radioiodine"
      ],
      "a": 0,
      "ex": "Follicular carcinoma is diagnosed by capsular or vascular invasion, which needs histology of the whole capsule; an aspirate cannot do this. A follicular neoplasm therefore needs molecular testing or a diagnostic lobectomy, with completion thyroidectomy if invasion is found; oncocytic neoplasms behave the same. Bethesda (2023): I non-diagnostic 13% repeat; II benign 4% follow; III AUS 22% repeat, molecular or lobectomy; IV follicular neoplasm 30%; V suspicious 74%; VI malignant 97%. Thy3 and above, and discordance between imaging and cytology, go to the MDT. Molecular panels (BRAF, RAS, RET/PTC, PAX8/PPARg) help.",
@@ -184,10 +184,10 @@
      "q": "Histology confirms a 2.5 cm classic papillary carcinoma with no adverse features (ATA low risk). Is radioiodine needed?",
      "o": [
       "No; low-risk disease omits radioiodine",
-      "Yes, 3.7 GBq ablation for all",
-      "Completion thyroidectomy then radioiodine routinely",
-      "External beam radiotherapy",
-      "Lenvatinib"
+      "Yes; 3.7 GBq ablation for all",
+      "Yes; completion thyroidectomy then radioiodine routinely",
+      "No; external beam radiotherapy instead",
+      "No; lenvatinib instead"
      ],
      "a": 0,
      "ex": "ATA 2025 uses four tiers of structural recurrence risk: low under 10% (lobectomy or total without radioiodine usual), low-intermediate 10 to 15% (case by case), intermediate-high 16 to 30% (radioiodine usually favoured), high over 30% (total thyroidectomy, radioiodine, closer surveillance). ESTIMABL2 (776 patients): omitting radioiodine in low-risk disease was non-inferior at three years (95.6% vs 95.9% event-free). A low ablation activity (1.1 GBq) works as well as 3.7 GBq. Microcarcinoma: hemithyroidectomy without TSH suppression or active surveillance.",
@@ -276,10 +276,10 @@
      "q": "What follows surgery?",
      "o": [
       "Radioiodine; contrast avoided before it",
-      "No radioiodine for node-positive disease",
-      "Iodinated contrast CT the week before",
-      "Radioiodine in place of completion surgery",
-      "Low-iodine diet is unnecessary"
+      "No radioiodine for node-positive disease; low-iodine diet",
+      "Radioiodine; iodinated contrast CT the week before",
+      "Radioiodine in place of completion surgery; avoid contrast",
+      "Radioiodine; low-iodine diet is unnecessary"
      ],
      "a": 0,
      "ex": "Radioiodine (I-131) ablates the remnant and treats microscopic or metastatic disease: given for high risk, selectively for intermediate. Preparation: recombinant TSH (thyrotropin alfa 0.9 mg IM on 2 consecutive days) or withdrawal of thyroxine for 3 to 4 weeks to raise TSH above 30, a low-iodine diet for 1 to 2 weeks, no iodinated contrast for about 2 months, pregnancy excluded. Side effects: sialadenitis, xerostomia, taste change, nasolacrimal obstruction, second cancers. Radioiodine must not replace completion thyroidectomy. Giving iodinated contrast before planned radioiodine is a pitfall.",
@@ -406,10 +406,10 @@
      "q": "What is the plan?",
      "o": [
       "Total thyroidectomy, then radioiodine; TSH below 0.1",
-      "Lobectomy alone, then observe",
-      "Radioiodine without thyroidectomy",
-      "Lenvatinib as first treatment",
-      "Cytotoxic chemotherapy first"
+      "Lobectomy alone; then observe",
+      "Radioiodine without thyroidectomy; TSH below 0.1",
+      "Total thyroidectomy; lenvatinib as first treatment",
+      "Cytotoxic chemotherapy first; then thyroidectomy"
      ],
      "a": 0,
      "ex": "Distant metastases need total thyroidectomy, which allows thyroglobulin monitoring and radioiodine scanning and treatment; radioiodine at higher activity for known metastases (100 to 150 mCi for distant disease, more than 200 adds little); TSH suppression below 0.1 mU/L for high risk. External beam radiotherapy for unresectable disease. Radioiodine-refractory progressive disease: lenvatinib 24 mg daily or sorafenib 400 mg twice daily; selpercatinib for RET fusions; PET-CT for thyroglobulin-positive, iodine-negative disease.",
@@ -539,10 +539,10 @@
      "q": "How would MEN 2B differ from his syndrome?",
      "o": [
       "Mucosal neuromas, marfanoid; no hyperparathyroidism",
-      "Hyperparathyroidism in most",
-      "No medullary carcinoma",
-      "Pituitary and pancreatic tumours",
-      "Later-onset, milder medullary"
+      "Mucosal neuromas; hyperparathyroidism in most",
+      "Marfanoid; no medullary carcinoma",
+      "Pituitary and pancreatic tumours; hyperparathyroidism",
+      "Mucosal neuromas; later-onset, milder medullary"
      ],
      "a": 0,
      "ex": "MEN 2B (RET M918T): early, aggressive medullary carcinoma, phaeochromocytoma, mucosal neuromas of the lips and tongue, marfanoid habitus and intestinal ganglioneuromatosis, with no hyperparathyroidism; prophylactic thyroidectomy within the first year. MEN 2A: medullary, phaeochromocytoma about 50%, hyperparathyroidism 20 to 30%, lichen amyloidosis, Hirschsprung.",
@@ -733,10 +733,10 @@
      "q": "What is the diagnosis, and what drives it?",
      "o": [
       "Graves; stimulating TSH-receptor antibodies",
-      "Toxic multinodular goitre",
-      "De Quervain thyroiditis",
-      "Toxic adenoma",
-      "Exogenous thyroxine"
+      "Toxic multinodular goitre; autonomous nodules",
+      "De Quervain thyroiditis; viral inflammation",
+      "Toxic adenoma; a single autonomous nodule",
+      "Exogenous thyroxine; hidden tablet use"
      ],
      "a": 0,
      "ex": "Graves disease is autoimmune: stimulating TSH-receptor antibodies drive the gland; women five to ten times more, third and fourth decades; diffuse vascular goitre with bruit, thyrotoxicosis, ophthalmopathy (lid retraction, proptosis, diplopia, optic neuropathy) and pretibial myxoedema. Causes of toxicity: Graves 60% to 85%, toxic multinodular 10% to 30%, toxic adenoma 2% to 20%. Scans: Graves diffuse high uptake; toxic multinodular patchy; adenoma one hot nodule; thyroiditis very low. TSI is found in 90% to 95% but needed only when unclear.",
@@ -758,10 +758,10 @@
      "q": "What are her treatment options, and what is warned with carbimazole?",
      "o": [
       "Drugs, radioiodine or surgery; report sore throat",
-      "Radioiodine is forbidden for all",
-      "Propylthiouracil first-line for 18 months",
-      "Carbimazole is safe without warnings",
-      "Beta-blockers cure it"
+      "Drugs only; radioiodine is forbidden for all",
+      "Propylthiouracil first-line for 18 months; no warnings needed",
+      "Drugs, radioiodine or surgery; carbimazole is safe without warnings",
+      "Beta-blockers cure it; no further treatment"
      ],
      "a": 0,
      "ex": "Textbook practice uses antithyroid drugs first; ATA offers drugs, radioiodine or surgery equally; NICE NG145 offers radioiodine as first-line definitive treatment for most adults. Carbimazole 20 to 40 mg titrated to 5 to 15 mg daily for 12 to 18 months (or block-and-replace); warn about sore throat (agranulocytosis about 0.2%): stop and check a count; rash, joint pain, fever in about 5%. Propylthiouracil in the first trimester or intolerance (liver failure). Propranolol 40 mg three or four times a day for symptoms. Radioiodine: never in pregnancy or breastfeeding, defer conception at least six months, can worsen eye disease especially in smokers (steroid cover); hypothyroidism follows in most (about 90% at a year). Relapse after drugs is common.",
@@ -1038,10 +1038,10 @@
      "q": "Where is the recurrent laryngeal nerve most at risk, and how is it found?",
      "o": [
       "At Berry's ligament; find it in the RLN triangle",
-      "At the superior pole",
-      "Lateral to the carotid",
-      "It is always deep to the inferior thyroid artery",
-      "The left nerve runs more obliquely"
+      "At the superior pole; find it lateral to the carotid",
+      "Lateral to the carotid; find it at the superior pole",
+      "At Berry's ligament; always deep to the inferior thyroid artery",
+      "At the thoracic inlet; the left nerve runs more obliquely"
      ],
      "a": 0,
      "ex": "The recurrent laryngeal nerve supplies all intrinsic muscles except cricothyroid. The right hooks round the subclavian and runs obliquely; the left hooks round the aortic arch and runs vertically in the tracheo-oesophageal groove. It crosses the inferior thyroid artery branches superficially, deeply or between; branches before entry in about a third; enters behind the inferior cornu. Find it in the recurrent nerve triangle (trachea medially, straps laterally, lower pole above) or near the tubercle of Zuckerkandl. Berry's ligament binds the back of each lobe to the cricoid and first rings (why the gland rises on swallowing): the nerve runs deep to or through it beside small arterial branches, the commonest injury site; thyroid left here explains bed uptake. A non-recurrent nerve (0.5 to 1%, right) accompanies an aberrant retro-oesophageal subclavian (dysphagia lusoria).",
@@ -1094,10 +1094,10 @@
      "q": "Which statement about the operation is correct?",
      "o": [
       "Laryngoscopy before; nerve monitoring helps",
-      "Drains prevent haematoma",
-      "Cautery at Berry's ligament is safe",
-      "A devascularised parathyroid is discarded",
-      "Patients need not be euthyroid"
+      "Drains prevent haematoma; nerve monitoring helps",
+      "Cautery at Berry's ligament is safe; laryngoscopy before",
+      "A devascularised parathyroid is discarded; laryngoscopy before",
+      "Drains prevent haematoma; patients need not be euthyroid"
      ],
      "a": 0,
      "ex": "Before operating: euthyroid, calcium and vitamin D measured, the larynx examined (a palsy may coexist with a near-normal voice), ultrasound with FNA, CT for retrosternal extension, calcitonin if medullary suspected. Technique: collar incision two fingerbreadths above the notch, subplatysmal flaps, straps separated, middle vein divided, superior pole vessels individually, nerve traced with monitoring (loss of signal on the first side may stop a bilateral operation), parathyroids kept on their supply with a devascularised gland confirmed, minced and reimplanted, Berry's ligament divided carefully, Valsalva for haemostasis; drains optional. Operations: lobectomy with isthmus, isthmusectomy, near-total (under 1 g), total, completion. Indications: cancer, suspicion, compression, cosmesis, hyperthyroidism.",
@@ -1106,7 +1106,7 @@
       "They do not.",
       "Dangerous near the nerve.",
       "Minced and reimplanted into sternomastoid.",
-      "They should be euthyroid."
+      "Drains do not prevent haematoma, and patients should be euthyroid."
      ],
      "f": [
       "mg2",
@@ -1321,10 +1321,10 @@
      "q": "A 31-year-old woman is 16 weeks pregnant with a new 2 cm nodule. What is appropriate?",
      "o": [
       "Ultrasound and FNA; defer surgery",
-      "Radioiodine scan",
-      "Advise ending the pregnancy",
-      "Immediate total thyroidectomy",
-      "Ignore until delivery"
+      "Radioiodine scan; surgery after delivery",
+      "Advise ending the pregnancy; then thyroidectomy",
+      "Ultrasound and FNA; immediate total thyroidectomy",
+      "Ignore until delivery; then ultrasound"
      ],
      "a": 0,
      "ex": "2% to 10% of pregnant women develop a nodule. Never give radioiodine in pregnancy or lactation. Assess with ultrasound and FNA; surgery for cancer can usually wait until after delivery without harm, or be done in the second trimester for documented growth (more maternal and fetal complications). Papillary carcinoma: usually women 30 to 50; Orphan Annie nuclei, grooves, inclusions and psammoma bodies, often multifocal, diagnosable on cytology; aggressive variants tall cell, columnar, diffuse sclerosing and hobnail; BRAF V600E linked to aggression; ten-year survival over 90% (AGES, AMES).",

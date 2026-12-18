@@ -93,18 +93,18 @@
     {
      "q": "What is the expected course, and when is surgery offered?",
      "o": [
-      "Most persist and need surgery",
+      "Most persist; repair at once",
       "Most heal; repair if persisting at 3 months",
-      "Blast injuries always need surgery",
-      "In-turned edges never heal",
-      "Repair at one week"
+      "Blast injuries always need surgery; most persist",
+      "In-turned edges never heal; repair at 3 months",
+      "Most heal; repair at one week if not"
      ],
      "a": 1,
      "ex": "Most perforations heal within weeks. Large ones with in-turned edges may be repositioned and splinted with a paper patch under the microscope. Those that persist beyond about three months are repaired by myringoplasty. In a prospective series, most healed within three months, small perforations closed faster than large ones, and dry ears healed better than wet ones. In a trial of perforations with inverted or everted edges, healing rates were similar with observation, gelfoam patching, and edge approximation with patching, but closure was faster with intervention.",
      "no": [
       "Most heal by themselves.",
       null,
-      "This is not the rule.",
+      "Most perforations, blast ones included, heal by themselves; surgery is for those persisting beyond about three months.",
       "In-turned edges heal at similar rates.",
       "Surgery is for perforations persisting beyond about three months."
      ],

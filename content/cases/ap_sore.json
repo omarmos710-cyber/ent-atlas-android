@@ -65,11 +65,11 @@
     {
      "q": "What is it, and what advice is given?",
      "o": [
-      "Infectious mononucleosis; monospot; no contact sport",
+      "Infectious mononucleosis on monospot; no contact sport for weeks",
       "Streptococcal tonsillitis; amoxicillin",
       "Quinsy; drain",
       "Glandular fever; play next week",
-      "Glandular fever; ampicillin, rugby when afebrile"
+      "Glandular fever, give ampicillin; rugby when afebrile"
      ],
      "a": 0,
      "ex": "Infectious mononucleosis (EBV): severe exudative tonsillitis with palatal petechiae, generalised lymphadenopathy and splenomegaly; confirmed by monospot or EBV serology and atypical lymphocytes; no contact sports for several weeks (splenic rupture); steroids for airway compromise; amoxicillin is avoided. Giving amoxicillin in glandular fever is a pitfall. Admission for those who cannot swallow fluids, are dehydrated, have a suspected collection or airway compromise, or are systemically unwell: IV fluids, analgesia, IV benzylpenicillin and often a single dose of dexamethasone.",
@@ -159,10 +159,10 @@
      "q": "An adult has severe odynophagia, a muffled voice and drooling, but the oropharynx looks nearly normal. What next?",
      "o": [
       "Supraglottitis; scope safely, admit",
-      "Reassure: throat looks normal",
-      "Lie flat for an immediate CT",
-      "Oral penicillin and home",
-      "Urgent tonsillectomy"
+      "Viral pharyngitis; reassure, the throat looks normal",
+      "Supraglottitis; lie flat for an immediate CT",
+      "Tonsillitis; oral penicillin and home",
+      "Quinsy; urgent tonsillectomy"
      ],
      "a": 0,
      "ex": "Supraglottitis gives severe odynophagia with a relatively normal oropharynx, a muffled voice and drooling; examine the larynx with a flexible endoscope in a safe setting, involve the airway team and admit. Admission is needed for those who cannot swallow fluids, are dehydrated, have a suspected collection or airway compromise, or are systemically unwell: IV fluids, analgesia, IV benzylpenicillin and often a single dose of dexamethasone.",
@@ -224,10 +224,10 @@
      "q": "What is done?",
      "o": [
       "Full endoscopy; tonsillectomy or biopsy and imaging",
-      "Third course of antibiotics",
-      "PPI for laryngopharyngeal reflux",
-      "Reassure: chronic tonsillitis only",
-      "Observe for three months"
+      "Third course of antibiotics; review in a month",
+      "PPI for reflux; review",
+      "Reassure; chronic tonsillitis only",
+      "Observe for three months; then biopsy"
      ],
      "a": 0,
      "ex": "A chronic sore throat persists beyond three weeks: reflux, chronic tonsillitis, tonsilloliths, postnasal drip, smoking, voice misuse and malignancy. A persistent unilateral sore throat with referred otalgia, dysphagia, hoarseness, weight loss or a neck lump, especially in a smoker, is cancer until proven otherwise. Every adult with a sore throat over three weeks needs a full head and neck examination with flexible endoscopy of nasopharynx to larynx, palpation of tongue base and tonsils and the neck; biopsy or tonsillectomy for histology and imaging for asymmetric tonsils, a firm or ulcerated tonsil, or a neck node. Sharp pain triggered by swallowing suggests glossopharyngeal neuralgia or Eagle syndrome (elongated styloid).",
@@ -259,17 +259,17 @@
     {
      "q": "Who meets criteria?",
      "o": [
-      "Both: SIGN 5 in each of 2 years; two quinsies",
-      "Neither: SIGN needs seven in a year",
-      "Only the first",
-      "Only the second",
-      "Only the first: quinsy needs three"
+      "Both; five in each of 2 years and two quinsies both qualify",
+      "Neither; SIGN needs seven in a year and quinsy three",
+      "Only the first; two quinsies do not qualify",
+      "Only the second; five in each of 2 years is too few",
+      "Only the first; quinsy needs three episodes"
      ],
      "a": 0,
      "ex": "SIGN criteria for tonsillectomy in recurrent tonsillitis (adults and children): sore throats due to acute tonsillitis that are disabling and prevent normal functioning, with well-documented, clinically significant, adequately treated episodes: seven or more in the preceding year, five or more in each of the preceding two years, or three or more in each of the preceding three years. Other indications: two episodes of quinsy, suspected malignancy and obstructive sleep-disordered breathing in children.",
      "no": [
       null,
-      "Five or more in each of two years also qualifies.",
+      "Five or more in each of two years also qualifies, and two quinsies is an indication.",
       "Two quinsies is an indication.",
       "Five in each of two years meets SIGN.",
       "Two quinsies is an indication."

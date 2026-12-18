@@ -168,10 +168,10 @@
      "q": "How is it removed?",
      "o": [
       "Excision at its base, sparing the cover; then therapy",
-      "Deep excision including the ligament",
-      "Laser stripping of both folds and the commissure",
-      "Radiotherapy",
-      "Voice therapy alone for a pedunculated polyp"
+      "Deep excision including the ligament; then therapy",
+      "Laser stripping of both folds and the commissure; then rest",
+      "Radiotherapy; then therapy",
+      "Voice therapy alone; no excision"
      ],
      "a": 0,
      "ex": "Phonomicrosurgery under suspension microlaryngoscopy with cold instruments or laser: a microflap is raised through a small incision on the upper surface, the lesion dissected from beneath and the epithelium laid back, preserving the superficial lamina propria and the vocal ligament. The anterior commissure is never stripped on both sides at once, to avoid a web; stripping both sides is a named pitfall. Voice therapy before and after reduces recurrence.",
@@ -180,7 +180,7 @@
       "The superficial lamina propria and ligament are preserved.",
       "Never strip both sides of the anterior commissure.",
       "It is benign.",
-      "A pedunculated polyp is excised, then therapy."
+      "A polyp is treated by microsurgical excision followed by voice therapy."
      ],
      "f": [
       "mg1",
@@ -232,18 +232,18 @@
     {
      "q": "What is the treatment?",
      "o": [
-      "Stop smoking; thyroid, reflux, therapy; decortication",
-      "Strip both folds completely at once",
-      "Inhaled steroid for several months",
-      "Voice therapy alone, continuing to smoke",
-      "Nothing; it resolves on its own in time"
+      "Stop smoking, therapy; decortication",
+      "Strip both folds completely at once; keep smoking",
+      "Inhaled steroid for several months; no surgery",
+      "Voice therapy alone, continuing to smoke; no surgery",
+      "Nothing, it resolves on its own; no surgery"
      ],
      "a": 0,
      "ex": "Stop smoking; treat reflux and thyroid disease; voice therapy; decortication by a lateral incision, suction of the gel and trimming of excess epithelium, traditionally one side at a time.",
      "no": [
       null,
-      "Decortication is by lateral incision, traditionally one side at a time.",
-      "Not effective.",
+      "Smoking must stop, and decortication is traditionally one side at a time.",
+      "Steroid is not a treatment for Reinke's oedema; stop smoking, then decortication for large swellings.",
       "Smoking must stop; therapy alone will not shrink large swellings.",
       "Smoking must stop, and decortication helps large swellings."
      ],
@@ -574,11 +574,11 @@
     {
      "q": "Her uncle, a 40-year-old man, has a papilloma at the anterior commissure. How does adult-onset disease differ?",
      "o": [
-      "Less aggressive; office KTP; licensed immunotherapy",
-      "More aggressive than juvenile disease",
-      "Always malignant",
-      "Treated by early tracheostomy",
-      "Caused by HPV 16 only"
+      "Less aggressive; office KTP and licensed immunotherapy",
+      "More aggressive than juvenile disease; office KTP",
+      "Always malignant; radiotherapy",
+      "Less aggressive; early tracheostomy",
+      "Caused by HPV 16 only; vaccination"
      ],
      "a": 0,
      "ex": "Adult-onset papillomatosis affects men of thirty to fifty, often at the anterior fold or commissure, and is less aggressive; malignant change is rare (more with HPV 16 and 18, smoking and irradiation). Office KTP laser is used in adults. Intralesional cidofovir is an off-label adjuvant; zopapogene imadenovec (Papzimeos), an HPV 6/11-targeted immunotherapy given as four subcutaneous injections over 12 weeks, was FDA-approved in 2025 for adults as the first licensed therapy.",
@@ -638,11 +638,11 @@
     {
      "q": "A 50-year-old man has dyspnoea and a hard, smooth submucosal mass on the posterior cricoid lamina; CT shows a calcified cartilaginous lesion. What is needed?",
      "o": [
-      "Biopsy for chondrosarcoma; excision",
-      "Total laryngectomy at once",
-      "Primary radiotherapy",
-      "Observation with yearly CT",
-      "Intralesional steroid injection"
+      "Possible chondrosarcoma; biopsy, then excision",
+      "Chondrosarcoma; total laryngectomy at once",
+      "Chondroma; primary radiotherapy",
+      "Chondroma; observation with yearly CT",
+      "Chondroma; intralesional steroid injection"
      ],
      "a": 0,
      "ex": "Chondroma usually arises from the posterior lamina of the cricoid, also thyroid, arytenoid or epiglottis, in men of forty to sixty: a slow, hard submucosal mass causing dyspnoea when subglottic, or dysphagia when growing into the hypopharynx. CT shows a calcified cartilaginous mass; biopsy (with the laser through hard tissue) excludes chondrosarcoma. Excision through a laryngofissure or lateral pharyngotomy preserves as much cricoid as possible; laryngectomy for large or recurrent tumours.",

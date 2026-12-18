@@ -142,11 +142,11 @@
     {
      "q": "What is the most appropriate management today?",
      "o": [
-      "Phenoxymethylpenicillin for 5 days",
+      "Phenoxymethylpenicillin for 5 days; a safety net",
       "No antibiotic; symptomatic care and a safety net",
-      "Co-amoxiclav for 5 days",
-      "Oral antihistamine and a decongestant",
-      "Occipitomental (Waters') X-ray first"
+      "Co-amoxiclav for 5 days; symptomatic care",
+      "Oral antihistamine and a decongestant; no safety net needed",
+      "Occipitomental X-ray first; then antibiotic"
      ],
      "a": 1,
      "ex": "With symptoms for 10 days or less, give no antibiotic. Treat symptoms with saline, analgesics (not aspirin), a short course of decongestant and fluids, and tell her honestly that the illness usually lasts 2 to 3 weeks. Antibiotics are greatly overused (over 90% of patients in some UK primary-care series), and early antibiotics do not prevent complications. In a Cochrane review, antibiotics cured about one extra patient in 19, but caused side effects in one in eight. A safety net matters more than a prescription.",
@@ -154,7 +154,7 @@
       "Last year's response is no guide. Most of these illnesses are viral, and an antibiotic adds side effects without changing the course.",
       null,
       "Co-amoxiclav is kept for patients who are systemically very unwell, at high risk, or worse after 2 to 3 days of a first-choice antibiotic. She needs no antibiotic at all.",
-      "Antihistamines thicken mucus and are for coexisting allergy only; a decongestant on its own is just one short-term part of symptomatic care.",
+      "Antihistamines are for coexisting allergy only, a decongestant alone is one short-term part of care, and a safety net is essential.",
       "Plain films are historical. Uncomplicated acute disease needs no imaging."
      ],
      "f": [
@@ -958,10 +958,10 @@
      "q": "Which combination is most appropriate?",
      "o": [
       "Contrast MRV; ceftriaxone and metronidazole",
-      "Non-contrast CT, IV ceftriaxone once daily",
-      "Oral co-amoxiclav and a nasal steroid",
-      "Lumbar puncture before any imaging",
-      "External ethmoidectomy before imaging"
+      "Non-contrast CT; IV ceftriaxone once daily",
+      "Oral co-amoxiclav; nasal steroid",
+      "Lumbar puncture before any imaging; ceftriaxone and metronidazole",
+      "External ethmoidectomy before imaging; IV antibiotics"
      ],
      "a": 0,
      "ex": "Intracranial or cavernous sinus spread is confirmed with contrast MRI with venography, or with contrast CT. Treat it at the intracranial dose of ceftriaxone (2 g twice daily) with metronidazole, and involve neurosurgery and ophthalmology.",

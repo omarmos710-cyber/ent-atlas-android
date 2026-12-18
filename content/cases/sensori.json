@@ -173,11 +173,11 @@
     {
      "q": "How is the test done, and what supports a medicolegal diagnosis?",
      "o": [
-      "Test straight off the shop floor",
+      "Test straight off the shop floor; any loss qualifies",
       "After 16 hours of quiet; CLB criteria",
-      "Any loss qualifies",
-      "Speech audiometry only",
-      "Tympanometry only"
+      "Any time; any loss qualifies",
+      "After 16 hours of quiet; speech audiometry only",
+      "Tympanometry only; any loss qualifies"
      ],
      "a": 1,
      "ex": "The pure-tone audiogram is done after at least 16 hours away from noise, and shows a bilateral notch at 3 to 6 kHz, typically 4 kHz, with recovery at 8 kHz. The Coles, Lutman and Buffin (CLB) guidelines require high-frequency loss beyond that expected for age, a cumulative noise immission level of at least 100 dB (roughly 85 dB(A) daily for many years), and a notch or bulge at 3 to 6 kHz at least 10 dB deeper than the thresholds at 1 or 2 kHz and at 6 or 8 kHz. Asymmetry over about 15 dB, or unilateral tinnitus, needs MRI to exclude vestibular schwannoma. Not asking about drugs and noise is a named pitfall. Other causes to exclude include Ménière's disease, syphilis, multiple sclerosis and familial progressive loss.",
@@ -199,11 +199,11 @@
     {
      "q": "What are the UK workplace limits?",
      "o": [
-      "No limits exist",
+      "No limits exist; voluntary protection",
       "Action values 80 and 85 dB(A); limit 87",
-      "100 dB(A) for 8 hours",
-      "Only impulse noise is regulated",
-      "Protection only from 115 dB(A)"
+      "100 dB(A) for 8 hours; limit 115",
+      "Action values 80 and 85 dB(A); only impulse noise counts",
+      "Protection only from 115 dB(A); no upper limit"
      ],
      "a": 1,
      "ex": "The UK Control of Noise at Work Regulations 2005 set a lower action value of 80 dB(A), when protection must be offered and information given, and an upper action value of 85 dB(A), when protection is compulsory and hearing surveillance required. The absolute limit is 87 dB(A) at the ear, allowing for protection. European and UK practice uses a 3 dB exchange rate. Dhingra gives an occupational limit of 90 dB(A) for 8 hours, no continuous exposure over 115 dB(A), no impulse over 140 dB(A), and the 5 dB rule (each 5 dB rise halves the safe duration), with hearing conservation from 85 dB(A). Limits differ by country.",
@@ -553,19 +553,19 @@
      "q": "What is right?",
      "o": [
       "Strial; aids may help; assess for implant",
-      "Neural; aids disappointing; assess for implant",
-      "Strial; aids prevent dementia; assess",
-      "Strial; aids may help; complications higher over 80",
+      "Strial; aids disappointing; delay implant",
+      "Neural; aids may help; delay implant",
+      "Neural; aids prevent dementia; assess for implant",
       "Sensory; aids useless; delay implant"
      ],
      "a": 0,
      "ex": "Presbycusis doubles each decade, nearly 90% over 80; only 15 to 20% use aids. Risk: age, male sex, genes (about half), smoking, diabetes; darker skin protective. Schuknecht: sensory (steep, aids help), neural (discrimination poor, aids often disappointing), strial (flat, discrimination preserved, does well with aids), cochlear conductive, indeterminate about a quarter. Over-the-counter aids since 2022. Implants in older adults: complications similar, over 80% still use them at 10 years; the chance of stopping use rises about 7.8% per year of age at implantation, so implant as soon as criteria are met; local anaesthetic with sedation for frail patients. Hearing loss is the largest modifiable dementia risk (Lancet Commission); ACHIEVE: no overall difference in 3-year decline but 48% slower in the higher-risk cohort. Loss also triples fall risk and raises mortality about 20%.",
      "no": [
       null,
-      "Flat with good discrimination: strial.",
-      "ACHIEVE: benefit only in the higher-risk cohort.",
-      "Complication rates similar; implant early.",
-      "Strial does well; use falls 7.8% per year of age."
+      "Strial loss does well with aids; complication rates are similar in the elderly, so assess for an implant.",
+      "Flat loss with good discrimination is strial; complication rates are similar, so implant early.",
+      "Flat loss with good discrimination is strial; ACHIEVE showed benefit only in the higher-risk cohort.",
+      "Flat loss with good discrimination is strial and does well; implant early (use falls 7.8% per year of age)."
      ],
      "f": [
       "cu_pb",
@@ -586,7 +586,7 @@
     {
      "q": "What is it, and how is it treated?",
      "o": [
-      "Cogan; steroids, rheumatology; anti-TNF if refractory",
+      "Cogan; steroids with rheumatology, anti-TNF if refractory",
       "Ménière's; betahistine and diuretic",
       "Primary AIED confirmed by Hsp70; steroids",
       "Primary AIED; methotrexate keeps steroid gains",

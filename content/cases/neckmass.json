@@ -167,10 +167,10 @@
      "q": "No primary is found. How is it staged and treated?",
      "o": [
       "As oropharynx T0; fields limited to oropharynx",
-      "As unknown primary T0 N1: stage III",
-      "As nasopharynx T0",
-      "Irradiate all mucosa and both necks always",
-      "Chemoradiotherapy for every single small node"
+      "As unknown primary T0 N1, stage III; wide fields",
+      "As nasopharynx T0; nasopharyngeal fields",
+      "As oropharynx T0; irradiate all mucosa and both necks always",
+      "As oropharynx T0; chemoradiotherapy for every small node"
      ],
      "a": 0,
      "ex": "Staging (UICC TNM 9; AJCC 8): an EBV-positive node is staged as nasopharynx T0; an HPV or p16-positive node as HPV-associated oropharynx T0 (clinical T0 N1 stage I); EBV-negative, HPV-independent nodes as cervical nodes with unknown primary T0 (N1 III, N2 IVA, N3 IVB). About 10% of p16-positive oropharyngeal cancers lack HPV DNA, and about a third of metastatic skin SCCs are p16-positive without HPV, so add HPV testing where skin cancer is possible (skin SCC metastasises in 3% to 9%, usually within 1 to 2 years). Fields: with no primary, radiotherapy covers all at-risk mucosa and both necks (II to V); an HPV-positive node allows the field to be limited to the oropharynx, even ipsilateral for unilateral disease (91% control at 2 years). Small-volume disease: surgery or radiotherapy; bulky bilateral or gross ENE: chemoradiotherapy; multiple nodes or ENE need adjuvant treatment. Outcomes are better than many expect, especially HPV-positive.",
@@ -421,11 +421,11 @@
      },
      "q": "How is it diagnosed and treated?",
      "o": [
-      "FNA, ZN, GeneXpert; HRZE 2 then HR 4 months",
-      "Incise and drain the abscess",
-      "Excise first-line",
-      "Stop if nodes enlarge",
-      "HR only for 2 months"
+      "FNA with ZN and GeneXpert; HRZE for 2 months, then HR for 4",
+      "Incise and drain the abscess; HRZE for 2 months, then HR for 4",
+      "Excise first-line; then drugs",
+      "FNA; stop the drugs if nodes enlarge",
+      "FNA with ZN; HR only for 2 months"
      ],
      "a": 0,
      "ex": "Diagnosis: FNA or biopsy showing caseating granulomas, acid-fast bacilli on Ziehl-Neelsen staining, culture, and GeneXpert with rifampicin resistance; supported by chest radiograph, tuberculin test or IGRA, and HIV test. Treatment: isoniazid, rifampicin, pyrazinamide and ethambutol for two months, then isoniazid and rifampicin for four; nodes may enlarge temporarily (paradoxical reaction); surgery for drug failure or residual masses; abscesses aspirated rather than incised; pyridoxine with isoniazid; in HIV start antiretrovirals within 2 weeks, and paradoxical enlargement may be IRIS (incising a tuberculous or atypical mycobacterial abscess is a pitfall).",
@@ -714,17 +714,17 @@
      "q": "Which statement fits?",
      "o": [
       "Scalp angiosarcoma (elective neck); MPNST in NF1",
-      "Angiosarcoma: low grade",
-      "Elective neck dissection for all sarcomas",
-      "PET-CT grades sarcomas reliably",
-      "MPNST risk in NF1 under 1%"
+      "Angiosarcoma is low grade; MPNST in NF1",
+      "Elective neck dissection for all sarcomas; MPNST risk in NF1 under 1%",
+      "PET-CT grades sarcomas reliably; elective neck for angiosarcoma",
+      "Scalp angiosarcoma, elective neck; MPNST risk in NF1 under 1%"
      ],
      "a": 0,
      "ex": "Sarcomas are about 1% of head and neck malignancies (10% to 15% of sarcomas arise there); rhabdomyosarcoma commonest in children, osteosarcoma, angiosarcoma and fibrosarcoma in adults. High grade: rhabdomyosarcoma, pleomorphic sarcoma, angiosarcoma, osteosarcoma, Ewing; low grade: DFSP and desmoid. PET-CT is sensitive (about 94%) but cannot reliably grade. Management: sarcoma MDT, wide excision with clear margins, radiotherapy for high grade, large or close margins. Elective neck dissection not needed for most (nodal spread under about 10% to 15%); exceptions: scalp angiosarcoma, oral pleomorphic sarcoma and RMS with clinical nodes. Angiosarcoma: elderly men, scalp and face, bruise-like nodules, multicentric, half recur, 5-year survival under 25%. MPNST: neck most often, arises in neurofibromas in NF1 (lifetime up to 13%), pain and rapid growth, over 40% recur.",
      "no": [
       null,
       "High grade; 5-year survival under 25%.",
-      "Rare; exceptions include scalp angiosarcoma.",
+      "Elective neck is rarely needed, and the lifetime MPNST risk in NF1 is up to 13%.",
       "Sensitive but cannot grade.",
       "Lifetime up to 13%."
      ],
@@ -787,10 +787,10 @@
      "q": "Which pairing is right?",
      "o": [
       "Oral N0: supraomohyoid I to III; larynx: lateral II to IV",
-      "Oral N0: radical neck",
-      "Larynx: supraomohyoid",
-      "Elective dissection only if risk over 50%",
-      "Modified radical removes XI, IJV and SCM"
+      "Oral N0: radical neck; larynx: supraomohyoid",
+      "Oral N0: supraomohyoid I to III; larynx: supraomohyoid",
+      "Elective dissection only if risk over 50%; larynx: radical neck",
+      "Modified radical removes XI, IJV and SCM; oral N0: radical neck"
      ],
      "a": 0,
      "ex": "Neck dissection is en bloc removal of the nodes and fat: radical (levels I to V with accessory nerve, IJV and sternomastoid); modified radical (same levels, preserving one or more of those structures); selective (levels at risk: supraomohyoid I to III for oral cavity, lateral II to IV for larynx and pharynx); extended (additional nodes or structures). Therapeutic for clinically positive nodes; elective for N0 when occult risk exceeds about 15 to 20%.",
@@ -798,7 +798,7 @@
       null,
       "Selective is enough for N0.",
       "Lateral II to IV.",
-      "15 to 20%.",
+      "Elective dissection is for occult risk over about 15 to 20%, and the N0 larynx needs a selective lateral II to IV dissection.",
       "That is radical; modified preserves."
      ],
      "f": [

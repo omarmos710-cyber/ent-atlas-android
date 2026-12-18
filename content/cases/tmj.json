@@ -178,19 +178,19 @@
      "q": "What do these signs mean?",
      "o": [
       "Left retrodiscitis; roughened, perforated joint",
-      "Right retrodiscitis, intact disc",
-      "Crepitus means a reducing disc",
-      "Normal findings for her age",
-      "Spasm of the lateral pterygoid"
+      "Right retrodiscitis; intact disc",
+      "Left retrodiscitis; crepitus means a reducing disc",
+      "Normal findings for her age; no damage",
+      "Lateral pterygoid spasm; reducing disc"
      ],
      "a": 0,
      "ex": "The direct pressure loading test: biting on two tongue blades between the canines loads the opposite joint; pain there indicates retrodiscitis. Crepitus means roughened joint surfaces: degenerative joint disease, often with a perforation of the retrodiscal tissue. The later the opening click, the further the disc has slipped. The masseter is palpated bimanually and temporalis in the temple; the pterygoids cannot be felt, but resisted opening with preauricular pain suggests lateral pterygoid spasm.",
      "no": [
       null,
-      "Loading test indicates the opposite joint.",
+      "The loading test indicates the opposite (left) joint, and crepitus means roughened or perforated surfaces.",
       "Clicking means a reducing disc; crepitus means roughened or perforated surfaces.",
       "Both are abnormal.",
-      "Tested by resisted opening."
+      "Resisted opening tests lateral pterygoid spasm, and crepitus means roughened or perforated surfaces, not a reducing disc."
      ],
      "f": [
       "dx2",
@@ -288,10 +288,10 @@
      "q": "After reduction, what follows, and what if it keeps happening?",
      "o": [
       "Limit opening; recurrent: blood or eminectomy",
-      "Wide-opening exercises from day one",
-      "Total joint replacement for recurrence",
-      "Recurrent dislocation: discectomy",
-      "No aftercare once it is reduced"
+      "Wide-opening exercises from day one; eminectomy",
+      "Limit opening; total joint replacement for recurrence",
+      "Limit opening; recurrent dislocation needs discectomy",
+      "No aftercare once reduced; discectomy"
      ],
      "a": 0,
      "ex": "Afterwards restrict opening for 4 to 6 weeks (awareness, a jaw bandage, occasionally maxillomandibular fixation). Chronic recurrent dislocation may respond to autologous blood or sclerosant injection; otherwise eminectomy.",
@@ -300,7 +300,7 @@
       "Restrict opening for 4 to 6 weeks.",
       "Not for dislocation.",
       "Autologous blood or sclerosant, then eminectomy.",
-      "Restrict opening."
+      "Opening is restricted for 4 to 6 weeks, and recurrent dislocation gets autologous blood or sclerosant, then eminectomy."
      ],
      "f": [
       "tr1"
@@ -321,19 +321,19 @@
      "q": "What distinguishes these?",
      "o": [
       "Rheumatoid; septic (normal early films)",
-      "Both are degenerative disease",
-      "Rheumatoid displaces the disc first",
-      "Septic: wait for films to change",
-      "Synovial chondromatosis"
+      "Both degenerative; films diagnostic",
+      "Rheumatoid displaces the disc first; septic is chronic",
+      "Rheumatoid; septic: wait for films to change",
+      "Synovial chondromatosis; septic shows early erosions"
      ],
      "a": 0,
      "ex": "Rheumatoid arthritis: bilateral pain, tenderness, swelling and limited movement with other joints; films may be normal early, later the condyle erodes and resorbs while the disc may stay in position (unlike degenerative disease); a conventional DMARD (methotrexate) started promptly with steroid bridging, biologics later, total joint replacement for a destroyed joint. Septic arthritis from skin, ear or mastoid infection or blood: sudden severe pain, tenderness, inflammation; films normal at first; aspirate for Gram stain and culture, blood cultures, then IV antibiotics, fluids, analgesia, rest, drainage or sequestrectomy for suppuration.",
      "no": [
       null,
       "Rheumatoid keeps disc position; septic is acute.",
-      "Disc may stay in position.",
+      "In rheumatoid arthritis the disc may stay in position, and septic arthritis is sudden and acute.",
       "Films normal at first; treat.",
-      "Loose bodies, crepitus."
+      "Chondromatosis gives loose bodies and crepitus, and films are normal early in septic arthritis."
      ],
      "f": [
       "ia1"
@@ -343,11 +343,11 @@
     {
      "q": "A 60-year-old has painless remodelled joints with flattening and osteophytes; another has crepitus with cartilaginous loose bodies; a teenager has a chin deviated away from an enlarging condyle. Which pairing is right?",
      "o": [
-      "Osteoarthrosis; chondromatosis; condylar hyperplasia",
-      "Osteoarthritis is the painless phase",
-      "Loose bodies mean osteochondroma",
-      "Hyperplasia deviates the chin towards",
-      "Agenesis is typical of condylar hyperplasia"
+      "Osteoarthrosis and chondromatosis; condylar hyperplasia",
+      "Osteoarthritis is the painless phase; chondromatosis, condylar hyperplasia",
+      "Osteoarthrosis; osteochondroma for loose bodies, hyperplasia",
+      "Osteoarthrosis and chondromatosis; hyperplasia deviates the chin towards",
+      "Osteoarthritis and osteochondroma; condylar agenesis"
      ],
      "a": 0,
      "ex": "Degenerative joint disease: CT shows flattening, joint space loss, sclerosis, erosions, cysts, osteophytes; osteoarthritis is the active painful phase, osteoarthrosis the painless remodelled state (images look the same); NSAIDs, soft diet, splint, then arthrocentesis or arthroscopy, discectomy or total joint replacement. Synovial chondromatosis: cartilaginous bodies in synovium and joint space with pain, swelling and crepitus. Tumours are rare (chondroma, osteochondroma, osteoma; chondrosarcoma, myeloma; metastases usually from lung) and primary sarcomas are relatively radioresistant (myeloma and metastases receive radiotherapy). The condyle drives mandibular growth: agenesis (Treacher Collins, Goldenhar) or hypoplasia give asymmetry and malocclusion; condylar hyperplasia deviates the chin away.",
@@ -356,7 +356,7 @@
       "Osteoarthrosis is painless.",
       "Synovial chondromatosis.",
       "Away.",
-      "Agenesis occurs in Treacher Collins and Goldenhar."
+      "Painless remodelling is osteoarthrosis, loose bodies mean synovial chondromatosis, and an enlarging condyle is hyperplasia."
      ],
      "f": [
       "dj1",

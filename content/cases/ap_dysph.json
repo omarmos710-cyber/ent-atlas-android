@@ -90,10 +90,10 @@
      "q": "What pattern, and what is suspected?",
      "o": [
       "Oropharyngeal; myasthenia gravis",
-      "Oesophageal peptic stricture",
-      "Achalasia of the oesophagus",
-      "Pharyngeal pouch only",
-      "Oculopharyngeal muscular dystrophy"
+      "Oesophageal; peptic stricture",
+      "Oesophageal; achalasia",
+      "Oropharyngeal; pharyngeal pouch only",
+      "Oropharyngeal; oculopharyngeal muscular dystrophy"
      ],
      "a": 0,
      "ex": "Oropharyngeal dysphagia is difficulty starting a swallow: food sticks at once, coughing or choking, nasal regurgitation, a wet voice, repeated swallows; usually neuromuscular (stroke, Parkinson's, MND, myasthenia, myopathy) or a pouch, cricopharyngeal bar or head and neck cancer. New neurological signs (ptosis, fatigable weakness, fasciculation, dysarthria) point to a neurological cause; coughing on swallowing with chest infections and weight loss means aspiration. Progressive neurological diseases need neurological diagnosis and long-term swallow management. Penetration is entry into the laryngeal vestibule above the folds; aspiration below them.",
@@ -102,7 +102,7 @@
       "Immediate cough and nasal regurgitation are oropharyngeal.",
       "Immediate cough, nasal regurgitation and wet voice are oropharyngeal, not oesophageal.",
       "Fatigable ptosis points to myasthenia.",
-      "OPMD ptosis is slowly progressive, not worse at day's end; fatigability points to myasthenia."
+      "Ptosis and weakness worse at the end of the day (fatigability) point to myasthenia gravis."
      ],
      "f": [
       "wh1",
@@ -142,19 +142,19 @@
      "q": "FEES shows aspiration from a weak right pharynx. Which compensation fits, and how is it checked?",
      "o": [
       "Head turn to the weak right side; test it instrumentally",
-      "Head turn to the strong side",
-      "Thin liquids for a delayed trigger",
-      "No testing needed",
-      "Barium swallow to test it"
+      "Head turn to the strong side; test it instrumentally",
+      "Thin liquids; check at the bedside",
+      "Head turn to the weak side; no testing needed",
+      "Chin tuck; test it with a barium swallow"
      ],
      "a": 0,
      "ex": "Compensation: bolus changes (thicker liquids for a delayed trigger), postures (head turn towards a paretic side, chin tuck), manoeuvres (supraglottic swallow), devices; test every compensation instrumentally first. Videofluoroscopy is preferred for oral-phase problems and is the standard study 3 months after radiotherapy; FEES misses the oral and oesophageal phases and the moment of swallow (white-out). After stroke a validated swallow screen comes before any oral intake.",
      "no": [
       null,
       "Turn towards the paretic side to close it off.",
-      "Thicker liquids.",
+      "A delayed trigger needs thicker liquids, and every compensation is tested instrumentally, not at the bedside.",
       "Test every compensation instrumentally first.",
-      "Videofluoroscopy or FEES."
+      "A weak right pharynx is closed off by turning the head to that side, and testing uses videofluoroscopy or FEES."
      ],
      "f": [
       "hn3",
@@ -352,10 +352,10 @@
      "q": "Which swallowing approach is recommended for the first patient?",
      "o": [
       "Therapist from diagnosis; keep eating",
-      "Routine early gastrostomy and nil by mouth",
-      "No therapist until symptoms last a year",
-      "Nil by mouth to rest the pharynx",
-      "Exercises proven to cut tube use"
+      "Routine early gastrostomy; nil by mouth",
+      "No therapist until symptoms last a year; early gastrostomy",
+      "Therapist from diagnosis; nil by mouth to rest the pharynx",
+      "Prophylactic exercises proven to cut tube use; nil by mouth"
      ],
      "a": 0,
      "ex": "Up to two-thirds have dysphagia at diagnosis and 45% to 50% of survivors after treatment. After radiotherapy and chemoradiotherapy: acute mucositis and pain; chronic xerostomia, fibrosis, lymphoedema, trismus, ORN; typical deficits are delayed trigger, reduced hyolaryngeal excursion, tongue base weakness and poor epiglottic inversion with aspiration; chemoradiotherapy worse than radiotherapy alone; gastrostomy use often to 12 months; late radiation-associated dysphagia years or decades later. Sparing dysphagia and aspiration related structures (DARS) has variable results. Keeping an oral diet with therapist support from diagnosis is standard; the PRO-ACTIVE trial (2025) found no added benefit of prophylactic over reactive therapy, or of added exercises, for feeding-tube use or swallow outcomes. FEES is preferred in head and neck cancer; videofluoroscopy is the standard study 3 months after radiotherapy.",
@@ -364,7 +364,7 @@
       "Disuse worsens long-term swallow.",
       "Therapist involvement and oral intake start before treatment.",
       "Disuse worsens long-term swallow.",
-      "PRO-ACTIVE found no added benefit of prophylactic over reactive therapy."
+      "PRO-ACTIVE found no added benefit of prophylactic over reactive therapy, and eating continues."
      ],
      "f": [
       "hn2",
@@ -376,11 +376,11 @@
     {
      "q": "Which statement about surgical patients is correct?",
      "o": [
-      "Laryngeal resections threaten safety; oropharyngeal efficiency",
-      "Total laryngectomy causes aspiration",
-      "Small lateral tongue resections do worst",
-      "Open oropharyngeal surgery preferred to TORS",
-      "Test compensations without imaging"
+      "Laryngeal resections threaten safety; oropharyngeal ones efficiency",
+      "Total laryngectomy causes aspiration; oropharyngeal resections threaten efficiency",
+      "Small lateral tongue resections do worst; laryngeal resections threaten safety",
+      "Open oropharyngeal surgery is preferred to TORS; laryngeal resections threaten safety",
+      "Compensations need no imaging; oropharyngeal resections threaten efficiency"
      ],
      "a": 0,
      "ex": "Larynx and hypopharynx resections threaten safety (airway protection); oropharyngeal resections threaten efficiency. Supraglottic laryngectomy removes most protection above the folds (supraglottic swallow manoeuvre helps). Total laryngectomy ends aspiration but impairs efficiency (weak pharyngeal contraction, pseudoepiglottis, long meals, washing food down). Oral cavity: tongue resections highest risk; floor-of-mouth involvement tethers the tongue and reduces hyolaryngeal elevation. Oropharynx: TORS or laser preferred to open approaches; predictors older age, larger resections, tongue base. Compensation: bolus changes, head turn towards a paretic side, supraglottic swallow, devices (glossectomy spoon), each tested instrumentally first; rehabilitation and lymphoedema therapy.",

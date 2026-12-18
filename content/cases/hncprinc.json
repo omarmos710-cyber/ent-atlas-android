@@ -60,8 +60,8 @@
      "o": [
       "Erythroplakia; tobacco and alcohol multiply",
       "Leukoplakia; additive risks",
-      "Leukoplakia; tobacco and alcohol multiply",
-      "Erythroplakia; risks simply add",
+      "Leukoplakia; synergy only with betel",
+      "Submucous fibrosis; tobacco and alcohol multiply",
       "Submucous fibrosis; risks simply add"
      ],
      "a": 0,
@@ -70,7 +70,7 @@
       null,
       "Erythroplakia highest; synergistic.",
       "Erythroplakia carries the highest risk.",
-      "Multiplicative, not additive.",
+      "Erythroplakia, not submucous fibrosis, carries the highest risk.",
       "Erythroplakia highest; multiplicative."
      ],
      "f": [
@@ -178,16 +178,16 @@
      "q": "What does HPV ctDNA offer?",
      "o": [
       "Two positives PPV 94%; never-positive NPV 100%",
-      "Sensitivity under 50% for HPV cancer",
-      "No lead time over clinical recurrence",
-      "Useful in all HPV-negative cancers",
-      "Rises after complete surgery"
+      "Sensitivity under 50% for HPV cancer; no lead time",
+      "Good sensitivity; no lead time over clinical recurrence",
+      "Useful in all HPV-negative cancers; NPV 100%",
+      "Rises after complete surgery; PPV 94%"
      ],
      "a": 0,
      "ex": "Circulating tumour DNA (150 to 200 base-pair fragments): HPV ctDNA diagnosed HPV-positive cancer with sensitivity 98.4% and specificity 98.6%; levels track tumour volume and response and fall by the first day after complete surgery (persisting with adverse pathology). Surveillance: two consecutive positives gave a positive predictive value of 94% and a never-positive result a negative predictive value of 100%, about 3.9 months ahead of clinical recurrence; PET-CT at 12 weeks may have a PPV as low as 30%. EBV DNA is established in nasopharyngeal carcinoma (half-life 139 minutes after resection; persistent or mid-treatment detection predicts relapse). In HPV-negative cancer ctDNA is detected in only 42% to 51%.",
      "no": [
       null,
-      "98.4%.",
+      "Sensitivity 98.4%; about 3.9 months ahead of clinical recurrence.",
       "About 3.9 months ahead.",
       "Detected in only 42% to 51%.",
       "Falls by day 1."
@@ -369,17 +369,17 @@
      "q": "What changed in TNM 9 for these?",
      "o": [
       "NPC M1a; dry lip vermilion staged as skin",
-      "No changes from the eighth edition",
-      "Thyroid T categories changed",
-      "Lip vermilion staged as oral cavity",
-      "NPC M1 is not subdivided"
+      "No changes from the eighth edition; lip unchanged",
+      "Thyroid T categories changed; lip as oral cavity",
+      "Lip vermilion staged as oral cavity; NPC unchanged",
+      "NPC M1 is not subdivided; lip as skin"
      ],
      "a": 0,
      "ex": "UICC TNM 9 was published in mid-2025 and is used from 1 January 2026 (AJCC version 9 aligned). Nasopharynx: advanced radiological or clinical ENE added to N3; M1 split into M1a (three or fewer lesions) and M1b (more than three); new stage groups. HPV-associated oropharynx: imaging and clinical ENE as a cN modifier; pN1a/pN1b; new pathological groups. HPV-independent sites: unequivocal imaging ENE accepted for cN3b; T unchanged. Oral cavity: dry lip (vermilion) and commissure now staged as head and neck skin. Salivary: major and minor together; N1 one to three nodes, N2 more than three or ENE. Parathyroid carcinoma: TNM for the first time (T only). Thyroid, larynx, mucosal melanoma unchanged. The eighth edition introduced DOI, ENE, p16 staging and unknown primary staging by EBV and HPV. Always state the edition; using older definitions without saying so is a pitfall.",
      "no": [
       null,
       "NPC, HPV oropharynx, salivary and lip changed.",
-      "Thyroid unchanged.",
+      "Thyroid is unchanged; dry lip vermilion is now staged as skin.",
       "Now staged as head and neck skin.",
       "M1a three or fewer, M1b more than three."
      ],
@@ -428,10 +428,10 @@
      "q": "Which imaging plan fits?",
      "o": [
       "CT larynx and neck; PET-CT for stage III-IV",
-      "MRI larynx alone",
-      "Chest X-ray only for distant staging",
-      "No imaging before panendoscopy",
-      "PET-CT only for stage I"
+      "MRI larynx alone; no distant staging",
+      "Chest X-ray only for distant staging; CT neck",
+      "No imaging before panendoscopy; PET-CT for all",
+      "CT neck; PET-CT only for stage I"
      ],
      "a": 0,
      "ex": "CT and MRI of the primary and neck are complementary: MRI better for the tongue, nasopharynx, skull base and perineural spread; CT for bone and the larynx. Distant staging: CT chest for advanced disease and PET-CT for stage III and IV, unknown primaries and recurrence; ultrasound with FNA for the neck. Assessment: history (risk factors, comorbidity, ECOG or Karnofsky, nutrition, social support), examination of the whole head and neck with palpation and flexible nasendoscopy, cranial nerves, neck by level; biopsy and FNA; p16/HPV for oropharynx and unknown primaries, EBV for nasopharynx.",
@@ -439,7 +439,7 @@
       null,
       "CT better for larynx and bone; distant staging needed.",
       "CT chest or PET-CT for advanced disease.",
-      "Imaging guides biopsy and staging.",
+      "Imaging guides biopsy and staging; PET-CT is for stage III-IV, unknown primary and recurrence.",
       "Stage III and IV, unknown primaries, recurrence."
      ],
      "f": [
@@ -512,10 +512,10 @@
      "q": "Which pairing of treatment is correct?",
      "o": [
       "T4a larynx: laryngectomy then RT; NPC: CRT",
-      "T1 glottic: CRT",
-      "Oral tongue: CRT first",
-      "T4a larynx: CRT organ preservation",
-      "NPC: surgery then RT"
+      "T1 glottic: CRT; NPC: CRT",
+      "Oral tongue: CRT first; NPC: surgery",
+      "T4a larynx: CRT organ preservation; NPC: CRT",
+      "Oral tongue: surgery then RT; NPC: surgery then RT"
      ],
      "a": 0,
      "ex": "Early disease (stages I and II) is treated with a single modality, surgery or radiotherapy, with similar cure; the choice depends on function, access, morbidity, wishes and keeping options open for second primaries (TLM or RT for T1 glottic; surgery for a small oral tongue cancer). Advanced disease (III and IV) needs combined treatment. Surgery followed by radiotherapy (or chemoradiotherapy for positive margins or ENE) is preferred for oral cavity cancer and cancers destroying cartilage or bone (T4a larynx, mandibular invasion). Primary concurrent chemoradiotherapy with surgical salvage is the organ-preservation approach for larynx, hypopharynx and oropharynx, and the standard for nasopharynx (after induction gemcitabine-cisplatin for stage III-IVA). Unresectable T4b: chemoradiotherapy or palliation. Every patient is discussed at the MDT (surgeons, oncologists, radiologist, pathologist, restorative dentist, SLT, dietitian, nurse, palliative care); the patient's priorities (cure, voice, swallowing, appearance, time) are central.",
@@ -577,10 +577,10 @@
      "q": "Should the tongue cancer neck be treated, and why?",
      "o": [
       "Yes: DOI over 3 to 4 mm; D'Cruz survival benefit",
-      "No: watch and wait proved better",
-      "Only if occult risk over 50%",
-      "Radiotherapy to both necks",
-      "Sentinel biopsy has no role"
+      "No; watch and wait proved better",
+      "Only if occult risk over 50%; DOI is irrelevant",
+      "Yes; radiotherapy to both necks",
+      "Yes; sentinel biopsy has no role"
      ],
      "a": 0,
      "ex": "The clinically N0 neck is treated electively (selective dissection or elective radiotherapy) when occult risk exceeds about 15 to 20% (Cummings: classically 20%, but in practice offered at 5 to 10%; most units 10 to 20%, lower where salvage is difficult); in the oral cavity this means DOI over 3 to 4 mm; the D'Cruz trial showed a survival advantage for elective neck dissection in early oral cancer; sentinel node biopsy is an alternative. Oral cavity N0 levels I to III, adding IV for the tongue (especially the tip) because skip metastases exceed 10%; IIb probably unnecessary for oral, laryngeal and hypopharyngeal primaries. Lateralised N0-N1 tongue, gum, cheek, retromolar trigone and tonsil cancers are treated ipsilaterally.",
@@ -644,19 +644,19 @@
      "q": "Which statement about nodal spread is correct?",
      "o": [
       "Hypopharynx highest after NPC; NPC level V a third",
-      "Oral level V involved in 15%",
-      "NPC rarely bilateral",
-      "HPV-positive less often node-positive",
-      "Retropharyngeal nodes rare in N0 NPC"
+      "Oral level V involved in 15%; NPC rarely bilateral",
+      "NPC rarely bilateral; hypopharynx lowest",
+      "HPV-positive less often node-positive; NPC level V a third",
+      "Retropharyngeal nodes rare in N0 NPC; oral level V common"
      ],
      "a": 0,
      "ex": "Spread is predictable in an untreated neck: apart from the nasopharynx (75% to 90%), the hypopharynx has the highest nodal rate (about 70%); oral cavity drains to levels I to III; larynx to II and III and less to IV and V; ipsilateral level V is involved in under 1% of oral, under 10% of oropharyngeal and laryngeal and about 15% of hypopharyngeal cancers. Nasopharyngeal cancer is the exception: equal bilateral risk, level V in a third, level I rarely. Nodal rates rise with T stage (44% T1, 70% T4). Retropharyngeal nodes follow nasopharynx, pharyngeal wall and soft palate tumours: 16% to 40% in N0 NPC, 8% to 24% in N0-N1 oropharyngeal cancer. MSKCC: 33% of elective and 82% of therapeutic dissections positive; therapeutic dissections add one level. HPV-positive is more often node-positive (88.3% against 54%) with the same distribution. The Robbins system has six levels, extended to VII to X for radiotherapy; the TNM atlas has 12 groups.",
      "no": [
       null,
-      "Under 1%.",
-      "Equal bilateral risk.",
+      "Oral level V is under 1%; NPC has equal bilateral risk.",
+      "NPC has equal bilateral risk; hypopharynx is highest after NPC.",
       "88.3% against 54%: more often.",
-      "16% to 40%."
+      "16% to 40% in N0 NPC; oral level V under 1%."
      ],
      "f": [
       "nk2"
@@ -674,10 +674,10 @@
      "q": "Which levels are treated for N2b oropharyngeal cancer and for N0 nasopharyngeal cancer?",
      "o": [
       "N2b: I to V; NPC: both necks, II to V, RP",
-      "N2b: levels II to IV only",
-      "NPC N0: no neck treatment needed",
-      "NPC: level I always included",
-      "Level VI for all oropharynx"
+      "N2b: levels II to IV only; NPC: both necks",
+      "N2b: I to V; NPC N0: no neck treatment",
+      "NPC: level I always included; N2b: II to IV",
+      "Level VI for all oropharynx; NPC: ipsilateral only"
      ],
      "a": 0,
      "ex": "N0 oropharynx, hypopharynx and larynx: levels II to IVa; retropharyngeal for posterior wall tumours; level VI for subglottic, transglottic and hypopharyngeal tumours with oesophageal extension. N1 without ENE: as N0, adding the next level at a boundary. N2b: levels I to V (level I may be omitted for larynx, level V for oral cancers with nodes in I to III), retropharyngeal for oro- and hypopharynx, retrostyloid for upper level II nodes. N2c: each side on its merits. Nasopharynx: both necks, levels II to V and retropharyngeal even when N0; Ib if submandibular gland, oral cavity or anterior nasal cavity involved or bulky level II. After surgery levels I to V are usually irradiated when indicated, but a dissected pN0 side may be spared (5-year control 97%). After unilateral treatment of pN2b lateralised cancers contralateral control was only 73%.",
@@ -685,8 +685,8 @@
       null,
       "N2b: I to V.",
       "Both necks even when N0.",
-      "Level Ib only with specific features.",
-      "Subglottic, hypopharynx with oesophageal extension."
+      "Level Ib only with specific features; N2b needs I to V.",
+      "Level VI is for subglottic or hypopharyngeal disease with oesophageal extension; NPC treats both necks."
      ],
      "f": [
       "nk3"
@@ -707,10 +707,10 @@
      "q": "What did PET-NECK show, and what is done for each patient?",
      "o": [
       "Surveillance safe; watch HPV+, dissect HPV−",
-      "Planned dissection for every N2-N3",
-      "Dissect both necks at once",
-      "Watch both nodes with repeat PET",
-      "MRI at 2 months is best"
+      "Planned dissection for every N2-N3; dissect both",
+      "Surveillance safe; dissect both necks at once",
+      "Surveillance safe; watch both nodes with repeat PET",
+      "MRI at 2 months is best; dissect HPV+"
      ],
      "a": 0,
      "ex": "PET-NECK (562 patients): PET-CT surveillance was non-inferior to planned dissection (2-year survival 84.9% against 81.5%) with far fewer operations (54 against 221), lower cost and slightly better early quality of life. PET-CT is best at 12 weeks or later, read with the Hopkins criteria (meta-analysis: sensitivity 72.7%, specificity 87.6%, NPV 94.5%); CT has high NPV but specificity about 28%; MRI at 2 months PPV only 15%. HPV-positive disease is slow to resolve (PPV at 12 weeks only 30%; two-thirds of equivocal responses complete by 24 weeks), so equivocal nodes are watched; in HPV-negative disease an equivocal scan usually means residual tumour (72%) and is dissected. A residual mass (30% to 60%) is dissected at once because later salvage rarely succeeds; selective or superselective dissection suffices. N3 was barely represented.",
@@ -729,11 +729,11 @@
     {
      "q": "Which radiotherapy fact about the neck is correct?",
      "o": [
-      "Elective 50 Gy; therapeutic 70 Gy; postop 60 to 66",
-      "Elective 70 Gy",
-      "Cetuximab equals cisplatin for neck control",
-      "Altered fractionation adds much",
-      "De-escalation with cetuximab succeeded in HPV"
+      "Elective about 50 Gy, therapeutic 70 Gy; postoperative 60 to 66",
+      "Elective 70 Gy; postoperative 50 Gy",
+      "Cetuximab equals cisplatin for neck control; elective 50 Gy",
+      "Altered fractionation adds much; therapeutic 70 Gy",
+      "De-escalation with cetuximab succeeded in HPV; elective 50 Gy"
      ],
      "a": 0,
      "ex": "Doses: elective about 50 Gy in 2 Gy fractions; therapeutic 70 Gy over 7 weeks, usually as a simultaneous integrated boost (elective 54.25 Gy at 1.55 Gy); postoperative 60 to 66 Gy. Radiotherapy controls over 92% of N0 necks; control of the positive neck falls with stage (98%, 90%, 88%, 71% for N0 to N3) and size (failure 6% under 3 cm, 39% over 7 cm). Altered fractionation adds little (MARCH 1.4%); concurrent chemotherapy improves control (69% to 81%); cetuximab less than cisplatin (ARTSCAN 23% against 9%). HPV-related cancer is about 52% to 71% (around 60%) of oropharyngeal cancers in the West, under 10% elsewhere; it recurs less; treatment is unchanged until de-escalation succeeds.",
@@ -763,10 +763,10 @@
      "q": "What is true about salvage?",
      "o": [
       "Carotid over 270° contraindicates; limited post-CRT does better",
-      "Salvage after RT usually succeeds",
-      "Carotid encasement is never a contraindication",
-      "Re-irradiation is free of risk",
-      "Recurrence in dissected level II means bad luck"
+      "Salvage after RT usually succeeds; carotid encasement no barrier",
+      "Carotid encasement is never a contraindication; post-CRT does worse",
+      "Re-irradiation is free of risk; limited post-CRT does better",
+      "Recurrence in dissected level II means bad luck; salvage usually succeeds"
      ],
      "a": 0,
      "ex": "Neck recurrence prognosis is dismal: ENE and multiple levels are the rule. Contraindications to salvage dissection: brain or skull base invasion, foramen involvement, the need to sacrifice both hypoglossal nerves, a retropharyngeal N3 node, prevertebral invasion, carotid encasement over 270 degrees. Recurrence in a previously dissected level II reflects inadequate first surgery. After radiotherapy, salvage of neck-only recurrence rarely succeeds (5-year neck control 9%); after chemoradiotherapy, selected limited disease did better (control 79%, survival 36%); predictive scores range from 96.2% success with no adverse factors to 28.6% with all three. Unresectable: re-irradiation (RTOG hyperfractionated, 2-year survival 15.2% to 25.9%, 8% to 9% treatment deaths; SBRT with cetuximab; protons), otherwise pembrolizumab with or without chemotherapy for CPS 1 or more, EXTREME for PD-L1-negative, nivolumab second line; median survival under a year.",
@@ -903,11 +903,11 @@
     {
      "q": "How are his pain, ulcers and weight loss approached?",
      "o": [
-      "Ladder plus neuropathic adjuvant; check B12; dietitian",
-      "Opioids alone for burning neuropathic pain",
-      "Ketogenic diet to starve the tumour",
-      "Antioxidants reverse cachexia",
-      "Ulcers are always mucositis"
+      "WHO ladder, neuropathic adjuvant; B12, dietitian",
+      "Opioids alone for burning neuropathic pain; dietitian",
+      "Analgesic ladder; ketogenic diet to starve the tumour",
+      "Antioxidants reverse cachexia; neuropathic adjuvant",
+      "Ulcers are always mucositis; opioids alone"
      ],
      "a": 0,
      "ex": "Pain by the patient's score on the WHO ladder with a neuropathic adjuvant for burning pain, dietitian-led enteral feeding for weight loss, always with a bowel regimen (mild paracetamol or NSAIDs; moderate codeine or tramadol; severe morphine, oxycodone or fentanyl); one clinician prescribes opioids. Neuropathic pain responds poorly to opioids: amitriptyline or carbamazepine/gabapentin, or nerve blocks. Micronutrient deficiencies mimic treatment effects: B12, folate and thiamine (neuropathy), magnesium (burning tongue), niacin (ulcers mimicking mucositis), vitamin D; PPIs lower magnesium and B12; metformin lowers B12. Cachexia (over 10% weight loss with muscle wasting not reversed by feeding) is cytokine-driven and an independent risk of death; megestrol or steroids may help appetite; ketogenic diets or fasting are not recommended outside trials. Mucositis affects about 90% irradiated, heals 2 to 4 weeks after treatment; saline, benzydamine, opioids; palifermin has trial support. Acupuncture has evidence for xerostomia and pain; cannabis users interact with anaesthetics and drugs (CBD inhibits CYP3A4).",

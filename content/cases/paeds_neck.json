@@ -87,10 +87,10 @@
      "q": "What must be done before surgery?",
      "o": [
       "Ultrasound for a normal thyroid; TFTs",
-      "Nothing: proceed to excision",
-      "FNA in every child",
-      "CT neck with contrast",
-      "Barium swallow"
+      "Nothing; proceed to excision",
+      "FNA in every child; TFTs",
+      "CT neck with contrast; TFTs",
+      "Barium swallow; then excise"
      ],
      "a": 0,
      "ex": "The cyst may contain the only functioning thyroid tissue, and about 1% contain carcinoma, almost always papillary. Ultrasound therefore confirms not only the cyst (anechoic or mixed, rising with the tongue) but also a normal thyroid gland, with thyroid function tests; if no normal gland is seen, scintigraphy follows and blind excision is avoided. Solid areas in adults are sampled by FNA. Removing a thyroglossal cyst that is the patient's only thyroid tissue is a classic pitfall.",
@@ -111,18 +111,18 @@
      "q": "The thyroid is normal. What operation, and why?",
      "o": [
       "Sistrunk; tract runs through hyoid",
-      "Simple cystectomy of the cyst",
-      "Incision and drainage now",
-      "Total thyroidectomy with it",
-      "Observation and reassurance"
+      "Simple cystectomy; the tract ends at the cyst",
+      "Incision and drainage now; the cyst is infected",
+      "Total thyroidectomy with it; the tract arises from the gland",
+      "Observation; most resolve"
      ],
      "a": 0,
      "ex": "The Sistrunk operation removes the cyst and tract with the central body of the hyoid bone and a core of tongue-base muscle up to the foramen caecum, because the tract passes through or around the hyoid. Simple cystectomy recurs in up to half (46% in one series); the Sistrunk operation brings recurrence below 5 to 10% (5.8% after a modified Sistrunk in that series). If the cyst contains carcinoma, there is a 6.6% risk of microcarcinoma in the gland, which is watched for life; thyroidectomy is not mandatory.",
      "no": [
       null,
       "Recurs in up to half (46%).",
-      "Leaves a sinus.",
-      "Not indicated.",
+      "The cyst is not infected, and incision leaves a sinus.",
+      "Thyroidectomy is not indicated; the tract runs from the foramen caecum through the hyoid.",
       "It tends to become infected."
      ],
      "f": [
@@ -135,10 +135,10 @@
      "q": "In an adult with the same operation, histology shows a small papillary carcinoma in the cyst wall, with a normal gland on ultrasound. What next?",
      "o": [
       "Watch the gland; no mandatory thyroidectomy",
-      "Total thyroidectomy is mandatory",
-      "Radioiodine ablation for all",
-      "Repeat the Sistrunk operation",
-      "Bilateral elective neck dissection"
+      "Total thyroidectomy is mandatory; then radioiodine",
+      "Radioiodine ablation for all; watch the gland",
+      "Repeat the Sistrunk operation; then watch",
+      "Watch the gland; bilateral elective neck dissection"
      ],
      "a": 0,
      "ex": "About 1% of thyroglossal cysts contain carcinoma, almost always papillary. It comes with a 6.6% risk of microcarcinoma in the gland, which should then be watched for life; thyroidectomy is not mandatory.",
@@ -168,10 +168,10 @@
      "q": "How is it managed now?",
      "o": [
       "Antibiotics and aspiration; Sistrunk later",
-      "Incise and drain widely",
-      "Emergency Sistrunk tonight",
-      "Observation only",
-      "Excise the cyst alone now"
+      "Incise and drain widely; Sistrunk later",
+      "Emergency Sistrunk tonight; antibiotics after",
+      "Observation only; Sistrunk if it recurs",
+      "Antibiotics; excise the cyst alone now"
      ],
      "a": 0,
      "ex": "Infection follows an upper respiratory infection. Settle it first with antibiotics (co-amoxiclav 625 mg three times a day in adults, IV 1.2 g every 8 hours if unwell; children by age or weight per BNF for Children; 7 to 10 days) and aspiration rather than incision, then perform the Sistrunk operation usually about 6 weeks later. A cyst that ruptures or is incised leaves a thyroglossal sinus or fistula.",
@@ -489,10 +489,10 @@
      "q": "What is it, and what explains the sudden enlargement?",
      "o": [
       "Lymphatic malformation; infected",
-      "An infantile haemangioma",
-      "A second cleft cyst",
-      "Fibromatosis colli",
-      "A thymic cyst"
+      "An infantile haemangioma; proliferating phase",
+      "A second cleft cyst; infected",
+      "Fibromatosis colli; muscle spasm",
+      "A thymic cyst; haemorrhage"
      ],
      "a": 0,
      "ex": "A lymphatic malformation arises from sequestration of the primitive jugular lymph sacs; about half are present at birth and 90% appear by two years; most often in the posterior triangle, extending into the floor of mouth, tongue, parotid, axilla and mediastinum. Macrocystic lesions (the classic cystic hygroma) are soft, multilocular, compressible and brilliantly transilluminant; microcystic lesions infiltrate tongue and face with clear or blood-stained mucosal vesicles. Both swell suddenly with infection or bleeding into the cysts; large ones can obstruct labour, the airway or feeding. MRI shows the extent.",
@@ -676,10 +676,10 @@
      "q": "What is normal, and when must you investigate?",
      "o": [
       "Normal; biopsy if hard or supraclavicular",
-      "Excision biopsy now",
-      "Any palpable node at 4 is abnormal",
-      "Full blood panel for all",
-      "CT neck with contrast"
+      "Abnormal; excision biopsy now",
+      "Any palpable node at 4 is abnormal; ultrasound",
+      "Normal; full blood panel for all",
+      "Normal; CT neck with contrast"
      ],
      "a": 0,
      "ex": "Reactive and infective nodes are the commonest childhood neck masses. Infants under 1 rarely have nodes over 1 cm; toddlers and school children often have several up to 2 cm, the jugulodigastric often 1.5 cm or more; palpable nodes are found in about half at routine checks, peaking at 3 to 5 years. Viral nodes shrink within 4 to 6 weeks; a mass after a cold is likely inflammatory, and one that grows then shrinks is unlikely to be malignant. Biopsy for a hard, fixed or matted node over 2 to 3 cm, a supraclavicular node, growth over two to six weeks despite antibiotics, B symptoms or blasts on the film. Malignancy: lymphoma (Hodgkin in adolescents), rhabdomyosarcoma, neuroblastoma, thyroid carcinoma, nasopharyngeal carcinoma in endemic areas.",
@@ -762,11 +762,11 @@
     {
      "q": "What is the best treatment?",
      "o": [
-      "Excision; cure 96% versus 66% with antibiotics",
-      "Incision and drainage",
-      "Clarithromycin and rifabutin are superior",
-      "Anti-tuberculous therapy for 6 months",
-      "Curettage as first choice"
+      "Excision; cure 96% against 66% with antibiotics",
+      "Incision and drainage; quickest cure",
+      "Clarithromycin and rifabutin; superior to surgery",
+      "Anti-tuberculous therapy for 6 months; then excise",
+      "Curettage as first choice; cures more than excision"
      ],
      "a": 0,
      "ex": "Excision cures it; curettage is the alternative; incision and drainage leaves a sinus (a pitfall). In a Dutch randomised trial, excision cured 96% against 66% with clarithromycin and rifabutin, with a better cosmetic result, at a small risk to the marginal mandibular nerve (Lindeboom 2007); observation alone is acceptable because most nodes resolve over months. Multidrug treatment should be guided by an infectious disease specialist. A suppurative bacterial node under about 2.2 cm in a stable child is treated with IV antibiotics and drained if no improvement after 48 hours.",
@@ -788,10 +788,10 @@
      "q": "A different 2-year-old is febrile with a red, tender, fluctuant 2 cm node; she is otherwise stable. What is done?",
      "o": [
       "IV antibiotics; drain if no better at 48 hours",
-      "Excise immediately",
-      "Observe without antibiotics",
-      "FNA for lymphoma",
-      "Drain at once in every case"
+      "Excise immediately; antibiotics after",
+      "Observe without antibiotics; drain if it grows",
+      "FNA for lymphoma; then antibiotics",
+      "Drain at once in every case; oral antibiotics"
      ],
      "a": 0,
      "ex": "A suppurative node under about 2.2 cm in a stable child is treated with intravenous antibiotics, and drained if there is no improvement after 48 hours. Viral nodes shrink within 4 to 6 weeks.",

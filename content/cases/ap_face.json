@@ -102,10 +102,10 @@
      "q": "What is the treatment?",
      "o": [
       "Prednisolone within 72 hours; eye care",
-      "Aciclovir alone",
-      "MRI and audiogram before any treatment",
-      "Urgent decompression",
-      "Steroids after 2 weeks"
+      "Aciclovir alone; eye care",
+      "MRI and audiogram first; then steroids",
+      "Urgent decompression; eye care",
+      "Prednisolone after 2 weeks; eye care"
      ],
      "a": 0,
      "ex": "Prednisolone started within 72 hours improves the chance of full recovery (50 mg once daily for 10 days, or 60 mg daily for 5 days then reduced by 10 mg a day; Sullivan 2007: full recovery at three months 64% to 83%). Antivirals alone do not help; with steroids at most a small benefit, so reserved for severe palsy or suspected zoster. About 85% begin to recover within three weeks and most recover fully; worse with complete palsy, age over 60, severe pain, diabetes, hypertension, no recovery by three weeks. A typical Bell's palsy needs no tests at presentation, though an audiogram is useful in every patient. Bell's palsy is about 70% of acute LMN palsies, 30 per 100,000 a year, peaks around 40, recurs in about 7%. Decompression of the labyrinthine segment (about 0.6 mm) remains controversial.",
@@ -160,11 +160,11 @@
     {
      "q": "What is it, and how does its outlook compare?",
      "o": [
-      "Ramsay Hunt; steroid plus antiviral; worse prognosis",
-      "Bell's; steroid alone",
-      "Ramsay Hunt; better than Bell's",
-      "Otitis externa; drops",
-      "Cholesteatoma; mastoidectomy"
+      "Ramsay Hunt, steroid plus antiviral; worse prognosis",
+      "Bell's, steroid alone; same prognosis",
+      "Ramsay Hunt, steroid plus antiviral; better than Bell's",
+      "Otitis externa, drops; good prognosis",
+      "Cholesteatoma, mastoidectomy; recovery depends on surgery"
      ],
      "a": 0,
      "ex": "Ramsay Hunt syndrome (VZV reactivation in the geniculate ganglion) is the second commonest acute LMN palsy with a worse prognosis: only about 20% recover completely without treatment, about 60% with treatment. Vesicles may appear late or not at all (zoster sine herpete), so a 'Bell's palsy' with severe pain, hearing loss or vertigo deserves antiviral treatment. Look for vesicles in the concha, canal, soft palate and anterior tongue; a PCR swab confirms zoster; an audiogram is essential with hearing loss or vertigo. Treat with steroids and valaciclovir 1 g three times daily or aciclovir 800 mg five times daily for 7 days, protect the eye, manage pain and vertigo, refer for facial therapy early.",
@@ -307,20 +307,20 @@
      },
      "q": "What is done for each?",
      "o": [
-      "Explore the first; steroids for second",
-      "Explore both patients immediately",
-      "Observe both without intervention",
-      "ENoG on day 1 for both",
-      "EMG at day 3 to decide"
+      "Explore the first; steroids for the second",
+      "Explore the first; explore the second",
+      "Observe the first; steroids for the second",
+      "ENoG on day 1 for the first; ENoG on day 1 for the second",
+      "Observe the first; EMG at day 3 for the second"
      ],
      "a": 0,
      "ex": "An immediate complete palsy after a temporal bone fracture, with CT disruption of the canal or more than 90% degeneration on ENoG, is considered for exploration and repair; a delayed or incomplete palsy almost always recovers with steroids and eye care; a nerve known to have been cut at surgery is repaired at once. Fractures crossing the otic capsule are especially likely to injure the nerve. ENoG compares CMAP between sides in a complete palsy between about day 3 and day 14 to 21; over 90% degeneration predicts poor recovery. EMG after three weeks: fibrillation (degeneration with viable muscle), polyphasic potentials (early reinnervation), silence (muscle no longer viable).",
      "no": [
       null,
-      "Delayed or incomplete almost always recovers.",
-      "Immediate complete with canal disruption is explored.",
+      "Delayed or incomplete palsy almost always recovers: steroids, not exploration.",
+      "Immediate complete palsy with canal disruption is explored.",
       "ENoG is valid only from about day 3, and only in a complete palsy.",
-      "After three weeks."
+      "The immediate complete palsy is explored; EMG is used after three weeks."
      ],
      "f": [
       "mg3",
@@ -427,10 +427,10 @@
      "q": "What is the plan now?",
      "o": [
       "Eye weight; EMG, then nerve transfer",
-      "Wait another year for recovery",
-      "Free gracilis transfer now",
-      "Botulinum toxin for the flaccid side",
-      "No imaging needed with an intact nerve"
+      "Wait another year; then EMG",
+      "Eye weight; free gracilis transfer now",
+      "Botulinum toxin for the flaccid side; eye care",
+      "Eye weight; no imaging needed with an intact nerve"
      ],
      "a": 0,
      "ex": "No recovery at all by three to four months needs imaging and a facial nerve clinic. No meaningful recovery by 6 months makes useful spontaneous recovery unlikely: EMG confirms viable muscle (fibrillation) without reinnervation (no polyphasic potentials), then refer for nerve transfer rather than waiting beyond 12 months. Reanimation depends on muscle viability (unlikely after 18 to 24 months): viable muscles allow nerve repair, grafting or transfer (masseteric or hypoglossal); otherwise muscle transposition or free gracilis. A divided nerve is repaired or grafted at once (best within 3 months). Supportive care: facial therapy, gold or platinum upper lid weights, lower lid tightening; botulinum toxin and retraining for synkinesis and tightness (non-flaccid palsy). The American guideline advises no electrodiagnosis in incomplete palsy and referral if recovery is incomplete at three months; Sunnybrook and eFACE capture synkinesis better than House-Brackmann.",
@@ -439,7 +439,7 @@
       "No recovery by 6 months makes useful recovery unlikely; confirm with EMG and refer.",
       "Muscles still viable before 18 to 24 months.",
       "For synkinesis.",
-      "No recovery by 3 to 4 months needs imaging."
+      "With no movement at 6 months, EMG and referral for nerve transfer are needed."
      ],
      "f": [
       "mg4",

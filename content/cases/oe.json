@@ -286,11 +286,11 @@
     {
      "q": "What is the most appropriate treatment?",
      "o": [
-      "Outpatient antibiotic-steroid drops",
+      "Outpatient antibiotic-steroid drops; review in a week",
       "Admit; IV piperacillin-tazobactam for weeks",
-      "Radical skull base debridement",
-      "Hyperbaric oxygen first line",
-      "Oral ciprofloxacin for one week"
+      "Admit; radical skull base debridement",
+      "Admit; hyperbaric oxygen first line",
+      "Oral ciprofloxacin for one week; outpatient"
      ],
      "a": 1,
      "ex": "Admit for multidisciplinary care (otology, diabetes, microbiology, radiology, elderly care). Control the diabetes, clean the canal regularly, and start empirical intravenous antipseudomonal treatment at once. Dual therapy is common: piperacillin-tazobactam 4.5 g every 6 hours (or ceftazidime 2 g every 8 hours in non-severe penicillin allergy) with a fluoroquinolone, adjusted to cultures. The IV phase usually lasts 1 to 3 weeks, followed by oral ciprofloxacin 750 mg twice a day. Oral ciprofloxacin alone suits early, limited disease. There is no agreed duration, but consensus favours at least six weeks.",
@@ -485,11 +485,11 @@
     {
      "q": "What is the treatment?",
      "o": [
-      "Antifungal drops",
+      "Antifungal drops; heat",
       "Oral flucloxacillin, heat; incise if it points",
-      "Incise now, before it points",
-      "Antibiotic-steroid drops alone",
-      "Oral ciprofloxacin"
+      "Oral flucloxacillin; incise now, before it points",
+      "Antibiotic-steroid drops alone; incise if it points",
+      "Oral ciprofloxacin; incise now"
      ],
      "a": 1,
      "ex": "Give analgesia, an oral antistaphylococcal antibiotic (flucloxacillin, adults 500 mg four times a day for 7 days, or clarithromycin in penicillin allergy), heat, and an ichthammol-glycerine pack. Incise and drain it when it points, and send the pus for culture (MRSA).",
@@ -510,11 +510,11 @@
      "info": "This is his third furuncle this year.",
      "q": "What else should be done?",
      "o": [
-      "Nothing more",
+      "Nothing more; reassure",
       "Test for diabetes; treat nasal carriage",
-      "Long-term antibiotic drops",
-      "CT of the temporal bones",
-      "Remove the hair from the canal"
+      "Long-term antibiotic drops; test for diabetes",
+      "CT of the temporal bones; treat nasal carriage",
+      "Remove the hair from the canal; no tests"
      ],
      "a": 1,
      "ex": "Recurrent furuncles call for testing for diabetes and treating nasal staphylococcal carriage, with mupirocin 2% nasal ointment three times a day for 5 days.",
@@ -523,7 +523,7 @@
       null,
       "Drops do not prevent a boil.",
       "Imaging is not indicated.",
-      "This is not part of the advice."
+      "Hair removal is not advised; recurrent furuncles need diabetes testing and treatment of nasal carriage."
      ],
      "f": [
       "f3"
@@ -543,11 +543,11 @@
     {
      "q": "What is the most appropriate management?",
      "o": [
-      "Antibiotic-steroid drops for six weeks",
+      "Antibiotic-steroid drops for six weeks; stop cotton buds",
       "Treat the dermatitis; stop the cotton buds",
-      "Oral antibiotics",
-      "Canalplasty now",
-      "Antifungal drops"
+      "Oral antibiotics; treat the dermatitis",
+      "Canalplasty now; stop the cotton buds",
+      "Antifungal drops; keep using cotton buds gently"
      ],
      "a": 1,
      "ex": "Chronic otitis externa gives long-standing itch and irritation, with thick, dry, scaling skin that may narrow the canal. Treat the underlying eczema or seborrhoeic dermatitis, use steroid drops or ointment (betamethasone 0.1%, 2 to 3 drops every 2 to 3 hours, reducing as it settles, after treating any infection), and stop the patient scratching. Avoid soaps and cotton buds, and use an emollient. The reactive forms are eczematous (from drops or hearing-aid moulds), seborrhoeic with scalp involvement, and neurodermatitis from habitual scratching.",
@@ -665,11 +665,11 @@
      },
      "q": "What is the treatment?",
      "o": [
-      "Clean, wick, non-ototoxic drops; NSAID",
-      "Oral ciprofloxacin first-line",
-      "Neomycin drops while drum unseen",
-      "Anaesthetic ear drops",
-      "Leave the wick in for two weeks"
+      "Clean, wick and non-ototoxic drops; NSAID",
+      "Oral ciprofloxacin first-line; NSAID",
+      "Clean and wick; neomycin drops while the drum is unseen",
+      "Anaesthetic ear drops; oral antibiotic",
+      "Clean, wick and drops; leave the wick in for two weeks"
      ],
      "a": 0,
      "ex": "Diagnostic criteria (Rosenfeld 2014): rapid onset within 48 hours in the past 3 weeks, canal symptoms (otalgia, itch, fullness) and signs (tragal or pinna tenderness, oedema, redness). About 90% are bacterial, Pseudomonas the commonest. Clean under vision (debris collects anteroinferiorly); cleaning shows the drum. A swollen canal gets an expanding wick soaked in antibiotic-steroid drops or an astringent (aluminium acetate 8%, silver nitrate 3%), reviewed at two to three days and no later than five; avoid potentially ototoxic drops while the drum cannot be seen. Drops for a week to ten days: lie ear up, fill the canal, pump the tragus. Oral antibiotics only for spread beyond the canal, diabetes, radiotherapy, immunosuppression, concurrent otitis media, or failure. Pain is underestimated: paracetamol or NSAID, short opioid; avoid anaesthetic drops. Examine facial and lower cranial nerves in every patient. Pinna tenderness must be told from mastoid tip tenderness.",
@@ -677,7 +677,7 @@
       null,
       "Drops give far higher skin levels.",
       "Avoid ototoxic drops until the drum is seen.",
-      "Ototoxic if the drum is open; not approved in the USA.",
+      "Anaesthetic drops are ototoxic if the drum is open; clean, wick and non-ototoxic drops are the treatment.",
       "Review at two to three days, no later than five."
      ],
      "f": [
@@ -763,17 +763,17 @@
      },
      "q": "What is right for each?",
      "o": [
-      "Check glucose, carriage; debride, itraconazole",
-      "Incise every furuncle early",
-      "Gentian violet for the perforated ear",
-      "Acidifying drops through the perforation",
-      "Nystatin drops for the Aspergillus"
+      "Check glucose and carriage; debride and itraconazole",
+      "Incise every furuncle early; nystatin drops",
+      "Check glucose; gentian violet for the perforated ear",
+      "Acidifying drops through the perforation; itraconazole",
+      "Treat carriage; nystatin drops for the Aspergillus"
      ],
      "a": 0,
      "ex": "A furuncle arises only in the hair-bearing outer canal: analgesia, oral antistaphylococcal antibiotics, warm compresses, ichthammol-glycerine pack, incision if fluctuant; recurrent furuncles prompt diabetes testing and treatment of nasal staphylococcal carriage. Otomycosis is about 10% of infective OE, usually after antibacterial drops; Aspergillus causes 80 to 90%; wet newspaper debris, itch more than pain, can perforate the drum. Debride; acidifying drops cure most mild cases (aluminium acetate over 80%). With a perforation, clotrimazole and tolnaftate are safe; avoid gentian violet and acidifying drops. Clotrimazole–betamethasone cream instilled via a cannula clears most cases. After failed courses with a perforation: meticulous debridement, a safe topical (tolnaftate or clotrimazole–betamethasone cream via a cannula) and oral itraconazole for persistent Aspergillus. Silver nitrate gel cured 92% of complicated otitis externa, but its safety through a perforation is unknown.",
      "no": [
       null,
-      "Incise only when fluctuant.",
+      "Incise only when fluctuant, and nystatin is for Candida, not Aspergillus.",
       "Extremely ototoxic.",
       "Avoid with a perforation.",
       "Nystatin is for Candida; Aspergillus needs an azole."
@@ -846,11 +846,11 @@
      },
      "q": "How is it confirmed, and what treatment?",
      "o": [
-      "SPECT/CT or MRI, biopsy; ≥6 weeks ceftazidime plus cipro",
-      "Normal CT excludes NOE",
-      "Stop when the gallium scan normalises",
-      "Mastoidectomy and facial decompression",
-      "A positive scan replaces biopsy"
+      "SPECT/CT or MRI plus biopsy; 6 weeks ceftazidime-cipro",
+      "Normal CT excludes NOE; 6 weeks of ceftazidime",
+      "SPECT/CT; stop when the gallium scan normalises",
+      "MRI; mastoidectomy and facial decompression",
+      "A positive scan replaces biopsy; ceftazidime plus cipro"
      ],
      "a": 0,
      "ex": "NOE affects older diabetics (1 in 10 have no immunosuppression); it spreads through the fissures of Santorini and tympanomastoid suture, not air cells, so the middle ear is spared until late. Granulation on the canal floor at the bony-cartilaginous junction is classic; the facial nerve is first affected at the stylomastoid foramen, then IX to XI and XII; children get facial palsy more often; the ESR may be the only abnormal test. Pseudomonas in over 90% (Cummings) but about 62% in a recent review, with 14% culture-negative. CT erodes only after about 30% demineralisation; SPECT/CT is more sensitive; technetium 85% against gallium 71%; contrast MRI and FDG PET-CT show disease and monitor it; no scan separates infection from cancer, so biopsy; CT and MRI changes persist up to a year. At least six weeks of antibiotics, until examination and ESR are normal; culture-negative: IV ceftazidime with oral ciprofloxacin; fungal: voriconazole. Surgery is limited to biopsy, deep sampling and drainage; last resort skull base resection with vascularised tissue; hyperbaric oxygen unproven.",

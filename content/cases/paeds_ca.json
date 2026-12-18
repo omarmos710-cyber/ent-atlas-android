@@ -151,10 +151,10 @@
      "q": "The chest X-ray shows a large anterior mediastinal mass. What next?",
      "o": [
       "Plan with anaesthetist; biopsy under LA",
-      "Proceed with GA and muscle paralysis",
-      "Steroids to shrink the mass first",
-      "Tracheostomy, then GA",
-      "Radiotherapy before taking any tissue"
+      "Proceed with GA and muscle paralysis; excision biopsy",
+      "Steroids to shrink the mass first; then biopsy",
+      "Tracheostomy; then GA",
+      "Radiotherapy before taking any tissue; then biopsy"
      ],
      "a": 0,
      "ex": "If there is a mediastinal mass, discuss with the anaesthetist and oncologist and consider biopsy under local anaesthetic or sampling another site (an effusion, marrow or a peripheral node). Never give steroids when lymphoma is possible. A tracheostomy cannot bypass a mediastinal obstruction; avoid general anaesthesia with untreated bulky mediastinal disease.",
@@ -217,10 +217,10 @@
      "q": "Which statement about work-up and treatment is correct?",
      "o": [
       "PET-CT replaces marrow biopsy; risk-adapted chemo ± low-dose RT",
-      "Staging laparotomy and splenectomy",
-      "Extended high-dose RT alone preferred",
-      "CT abdomen better than MRI in children",
-      "Prognosis poor even when early"
+      "Staging laparotomy and splenectomy; chemotherapy",
+      "Extended high-dose RT alone; preferred in children",
+      "CT abdomen better than MRI in children; risk-adapted chemo",
+      "PET-CT replaces marrow biopsy; prognosis poor even when early"
      ],
      "a": 0,
      "ex": "Work-up: FBC, ESR, CRP, ferritin, copper, alkaline phosphatase; chest X-ray and CT of neck and chest; abdominal MRI (better than CT in children) or ultrasound. PET-CT stages FDG-avid lymphoma and replaces routine marrow biopsy in Hodgkin, changing stage in 10% to 20%. Staging laparotomy and splenectomy are obsolete. Treatment is chemotherapy, sometimes with radiotherapy; risk-adapted combined treatment (less chemotherapy plus low-dose limited-volume radiotherapy) because extended high-dose radiotherapy alone causes growth failure, coronary disease and second cancers; paediatric regimens OEPA then COPDAC (EuroNet-PHL) or ABVE-PC (COG), radiotherapy omitted in PET-negative early responders, brentuximab added for high risk (AHOD1331), nivolumab-AVD from age 12 in advanced disease (S1826). 4-year event-free survival 87% and survival 90% even in advanced disease; early disease cured in about 90%. Childhood NHL uses the International Paediatric NHL Staging System (2015).",
@@ -310,7 +310,7 @@
     {
      "q": "What is suspected, and how is it managed?",
      "o": [
-      "PTLD; tonsils fresh; reduce immunosuppression",
+      "PTLD with tonsils sent fresh; reduce immunosuppression",
       "Adenotonsillar hypertrophy; routine surgery, formalin",
       "PTLD; FNA of a neck node and wait",
       "Infectious mononucleosis; reassure",
@@ -440,11 +440,11 @@
      },
      "q": "Which statement about the alveolar tumour and treatment is correct?",
      "o": [
-      "Fusion-positive metastatic: high risk; VAC, RT",
-      "Alveolar has better prognosis",
-      "Debulking surgery helps",
-      "Elective neck dissection is standard",
-      "Margins of 2 cm required"
+      "Fusion-positive metastatic is high risk; VAC and RT",
+      "Alveolar has better prognosis; VAC alone",
+      "Debulking surgery helps; high risk",
+      "Elective neck dissection is standard; VAC",
+      "High risk; margins of 2 cm required"
      ],
      "a": 0,
      "ex": "Embryonal (about 60%, better, including botryoid): spindle cells with rhabdomyoblasts, younger children, head and neck and urogenital tract, IGF2, fusions uncommon. Alveolar (about 20%, worse): small round cells around alveolus-like spaces, any age, PAX3 or PAX7-FOXO1 from t(2;13) or t(1;13). Confirmed by muscle-specific stains; predisposition NF1, Li-Fraumeni, Beckwith-Wiedemann, Costello. Multimodal treatment under protocol: vincristine, actinomycin and cyclophosphamide; radiotherapy for residual disease and nodes; surgery with 5 mm margins (1 mm in critical areas) for non-parameningeal tumours, not offered unless clear margins likely; elective neck dissection not done. High risk: fusion-positive metastatic disease, or fusion-negative metastatic disease over 10 years. Failure to respond is ominous. Survival rose from about 50% to 70% through IRS trials.",
@@ -572,11 +572,11 @@
     {
      "q": "How does paediatric thyroid cancer differ, and what is done?",
      "o": [
-      "Spreads more, survives well; total",
-      "Lobectomy alone for every child",
-      "Poor survival because of spread",
-      "Nodules less often malignant than adults",
-      "Radioiodine for every child"
+      "Spreads more yet survives well; total",
+      "Lobectomy alone for every child; survives well",
+      "Poor survival because of spread; total",
+      "Nodules less often malignant than adults; lobectomy",
+      "Spreads more; radioiodine for every child"
      ],
      "a": 0,
      "ex": "Paediatric thyroid cancer is mostly papillary; a thyroid nodule in a child is more likely malignant, and children more often present with cervical node and lung metastases, yet survival is excellent (over 95%); previous neck radiation is a risk factor. ATA paediatric guideline: total thyroidectomy for most differentiated cancers (more often multifocal and node-positive), appropriate neck dissection, radioiodine selected by risk, managed by a specialist thyroid team.",
@@ -596,11 +596,11 @@
     {
      "q": "Her RET test is positive. What must be done before her thyroidectomy?",
      "o": [
-      "Metanephrines, calcitonin, CEA; then total thyroidectomy",
-      "Proceed without biochemistry",
-      "Lobectomy because RET is papillary",
-      "Annual ultrasound instead of surgery",
-      "Parathyroid exploration for MEN1"
+      "Metanephrines with calcitonin and CEA; then total thyroidectomy",
+      "Proceed without biochemistry; total thyroidectomy",
+      "Lobectomy because RET is papillary; calcitonin first",
+      "Annual ultrasound instead of surgery; calcitonin",
+      "Parathyroid exploration for MEN1; then thyroidectomy"
      ],
      "a": 0,
      "ex": "Medullary carcinoma occurs in MEN2 (RET): carriers are offered prophylactic thyroidectomy timed by ATA risk (highest risk MEN2B M918T in the first year of life; high risk C634 at or before 5 years, guided by calcitonin; moderate risk when calcitonin rises), after genetic testing in at-risk families. Before any thyroidectomy in a RET carrier, phaeochromocytoma must be excluded with plasma metanephrines, and calcitonin and CEA checked. MEN 2A adds phaeochromocytoma and parathyroid adenomas; 2B mucosal neuromas. Other syndromes: Beckwith-Wiedemann (RMS, neuroblastoma), Li-Fraumeni (sarcomas), Gorlin (BCC), Fanconi and Bloom (squamous cancers), NF1 and NF2, Down (leukaemia), immunodeficiencies (lymphoma). Previous radiotherapy and chemotherapy matter, hence ALARA imaging doses.",
@@ -766,11 +766,11 @@
     {
      "q": "An infant has a fibrous neck sarcoma that is not rhabdomyosarcoma. What is likely and how is it managed?",
      "o": [
-      "Infantile fibrosarcoma; NTRK, conservative",
-      "Synovial sarcoma",
-      "Radical resection on adult principles",
-      "Non-RMS sarcomas are very rare",
-      "MPNST in infants"
+      "Infantile fibrosarcoma (NTRK); conservative treatment",
+      "Synovial sarcoma; radical resection",
+      "Infantile fibrosarcoma; radical resection on adult principles",
+      "Rhabdomyosarcoma variant; non-RMS sarcomas are very rare",
+      "MPNST; conservative"
      ],
      "a": 0,
      "ex": "Non-rhabdomyosarcoma soft tissue sarcomas are about as common as rhabdomyosarcoma (3% to 4% of childhood cancer, 6% in adolescents): fibrosarcoma commonest in infants; in older children DFSP, synovial sarcoma, MPNST and others; predisposition Li-Fraumeni, NF1 and FAP. Work-up and staging as for rhabdomyosarcoma, with molecular tests for characteristic fusions; treatment follows adult principles, ideally in trials, except infantile fibrosarcoma (ETV6-NTRK3 fusion), which is chemosensitive: conservative resection, vincristine and actinomycin, or a TRK inhibitor (larotrectinib); mutilating surgery is avoided.",

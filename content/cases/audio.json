@@ -95,11 +95,11 @@
      "info": "A different man has a dead right ear after a fracture. His right Rinne is negative, and the Weber goes to the left.",
      "q": "How should this Rinne be interpreted?",
      "o": [
-      "A right conductive loss",
+      "A right conductive loss; true result",
       "False negative; mask the good ear",
-      "A normal right ear",
-      "Non-organic loss",
-      "Bilateral conductive loss"
+      "A normal right ear; no masking needed",
+      "Non-organic loss; repeat the test",
+      "Bilateral conductive loss; mask the right ear"
      ],
      "a": 1,
      "ex": "In a severe one-sided sensorineural loss, the fork on the mastoid is heard by the other cochlea, so bone seems louder. Mask the good ear with a Barany noise box, and use the Weber. Reading a false-negative Rinne as a conductive loss is a named pitfall.",
@@ -264,18 +264,18 @@
     {
      "q": "When and how should masking be done?",
      "o": [
-      "Only when the air-bone gap is large",
-      "Ears 40 dB apart on air, or any gap; plateau",
-      "Only for bone conduction",
-      "Only in young children",
-      "Mask the test ear itself"
+      "Only when the air-bone gap is large; plateau method",
+      "Ears 40 dB apart on air, or any air-bone gap; plateau method",
+      "Only for bone conduction with an air-bone gap; plateau method",
+      "Only in young children; fixed masking level",
+      "Ears 40 dB apart on air; mask the test ear itself"
      ],
      "a": 1,
      "ex": "Mask whenever the ears differ by 40 dB or more on air conduction, and for bone conduction whenever there is an air-bone gap in the test ear. In the plateau (Hood) technique, noise in the non-test ear is raised in 10 dB steps while the test-ear threshold is re-measured. While the threshold keeps rising with the noise, the other ear was answering; once it stays the same across several steps (the plateau), the true threshold has been found. The masking dilemma arises in large bilateral conductive losses, as in bilateral atresia, when the noise needed to mask one ear crosses over and masks the test ear too. Insert earphones and ABR by bone conduction help.",
      "no": [
       "Air needs masking when the ears differ by 40 dB.",
       null,
-      "Air needs masking too.",
+      "Air also needs masking when the ears differ by 40 dB.",
       "Adults need masking.",
       "The non-test ear is masked."
      ],
@@ -288,16 +288,16 @@
     {
      "q": "How much change between audiograms is significant, and how is loss graded?",
      "o": [
-      "Any 5 dB change",
+      "Any 5 dB change; average of both ears",
       "10 dB at two frequencies; better-ear average",
-      "Only the worse ear counts",
-      "Grade by 8000 Hz",
-      "Any change at one frequency"
+      "10 dB at two frequencies; only the worse ear counts",
+      "10 dB at one frequency; grade by 8000 Hz",
+      "Any change at one frequency; worse-ear average"
      ],
      "a": 1,
      "ex": "Normal repeat audiograms agree within about 5 dB, so a change of 10 dB or more at two frequencies is significant. Grades use the average of 500, 1000, 2000 and 4000 Hz in the better ear. The WHO World Report on Hearing (2021) grades: normal under 20 dB, mild 20 to under 35, moderate 35 to under 50, moderately severe 50 to under 65, severe 65 to under 80, profound 80 to under 95, and complete 95 dB or more. Older textbooks use different cut-offs, so say which system you quote. The British Society of Audiology recommended procedure sets the standard technique. Speech-in-noise tests and extended high-frequency audiometry above 8 kHz detect problems the standard audiogram misses, such as early ototoxicity and possible hidden hearing loss.",
      "no": [
-      "5 dB is within test variation.",
+      "5 dB is within test variation; the better ear is graded.",
       null,
       "The better ear is used.",
       "Four mid frequencies are averaged.",
@@ -347,11 +347,11 @@
      "info": "A man claims a severe bilateral loss after a workplace accident, yet follows quiet conversation easily. His speech reception threshold is 20 dB, though his pure-tone average is 70 dB, and his acoustic reflexes are present at 60 dB HL, below his claimed threshold.",
      "q": "What is suggested, and what confirms it?",
      "o": [
-      "Retrocochlear disease",
+      "Retrocochlear disease; MRI",
       "Non-organic loss; objective tests",
-      "Cochlear loss",
-      "Auditory neuropathy",
-      "Conductive loss"
+      "Cochlear loss; repeat audiogram",
+      "Auditory neuropathy; OAEs",
+      "Conductive loss; tympanometry"
      ],
      "a": 1,
      "ex": "Non-organic (functional) loss is suggested when thresholds vary between tests, the patient converses easily despite a severe loss, the speech reception threshold is much better than the pure-tone average, a unilateral dead ear shows no shadow curve, or acoustic reflexes are present at levels near or below the claimed threshold. The SRT is the level at which half of two-syllable spondee words are repeated correctly, and normally lies within 10 dB of the pure-tone average. Objective tests establish true thresholds, and the Stenger test detects a feigned unilateral loss. Accepting a severe loss in a patient who follows quiet conversation is a named pitfall.",
@@ -531,11 +531,11 @@
      "info": "His right I-V interval is prolonged, and wave V on the right is clearly delayed compared with the left.",
      "q": "What does this suggest, and what follows?",
      "o": [
-      "Conductive loss",
+      "Conductive loss; tympanometry",
       "Retrocochlear lesion; MRI",
-      "Normal",
-      "Cochlear loss",
-      "Non-organic"
+      "Normal; reassure",
+      "Cochlear loss; hearing aid",
+      "Non-organic; repeat audiogram"
      ],
      "a": 1,
      "ex": "In a conductive loss, all the waves are delayed but the I-V interval is normal. In a cochlear loss, wave I may be small or absent, and the latency of V falls steeply as loudness rises (recruitment). In a retrocochlear lesion, the I-V interval is prolonged or the waves after I are lost, and wave V on the affected side is delayed compared with the other ear. Dhingra treats an interaural wave V difference over 0.2 ms as abnormal, and Lee 0.4 to 0.5 ms, so treat a clearly prolonged difference as suspicious and get an MRI. In vestibular schwannoma reflexes are absent or decay, with poor speech and roll-over.",
@@ -580,11 +580,11 @@
      "info": "A child has present OAEs and a cochlear microphonic, but an absent ABR. Another adult has episodic vertigo and fluctuating low-frequency loss. A third child has profound loss beyond ABR range.",
      "q": "Which test interpretations are correct?",
      "o": [
-      "The first child is normal",
-      "Neuropathy; ECochG; ASSR for profound loss",
-      "A normal ECochG excludes Ménière's",
-      "ASSR is less sensitive than ABR",
-      "Present OAEs exclude deafness"
+      "The first child is normal; ASSR for profound loss",
+      "Neuropathy; ECochG, ASSR for profound loss",
+      "Neuropathy; a normal ECochG excludes Ménière's",
+      "Neuropathy; ASSR is less sensitive than ABR",
+      "Deafness excluded by present OAEs; ECochG"
      ],
      "a": 1,
      "ex": "Auditory neuropathy shows present otoacoustic emissions and cochlear microphonic with an absent or abnormal ABR: the hair cells work but the nerve does not carry the signal synchronously. Electrocochleography records the summating potential, action potential and cochlear microphonic; a raised SP/AP ratio suggests endolymphatic hydrops (texts put the cut-off between about 0.3 and 0.4 to 0.5), but a normal result does not exclude it. The auditory steady-state response gives frequency-specific thresholds into the profound range, beyond the reach of ABR (about 80 dB). Forks at the bedside, audiogram and tympanogram in clinic, OAE and ABR in newborns and uncooperative patients, and ASSR for profound loss complete the toolkit.",
@@ -662,20 +662,20 @@
      "info": "Two patients: one with wax, one with ossicular discontinuity behind an intact drum after a head injury.",
      "q": "Which tympanogram is expected in each?",
      "o": [
-      "Both give type B, normal volume",
+      "Wax B normal volume; discontinuity B normal volume",
       "Wax B low volume; discontinuity Ad",
-      "Both give type As",
-      "Discontinuity gives type B",
-      "Wax gives type Ad"
+      "Wax As; discontinuity As",
+      "Wax B low volume; discontinuity B",
+      "Wax Ad; discontinuity As"
      ],
      "a": 1,
      "ex": "Wax gives a negative Rinne, Weber to the ear, a conductive loss, a type B tympanogram with low volume, absent reflexes and absent OAEs. Effusion gives the same but type B with normal volume, and a perforation type B with high volume. Ossicular discontinuity gives a conductive loss up to 60 dB and a type Ad tympanogram with absent reflexes. Presbycusis gives a positive Rinne, a bilateral high-frequency sensorineural loss, type A and present reflexes.",
      "no": [
-      "Discontinuity gives type Ad.",
+      "Discontinuity gives type Ad; wax gives B with low volume.",
       null,
       "As is otosclerosis.",
       "Discontinuity gives Ad.",
-      "Wax gives type B with low volume."
+      "Wax gives type B with low volume; discontinuity gives Ad."
      ],
      "f": [
       "bt1"

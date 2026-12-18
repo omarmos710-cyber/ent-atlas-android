@@ -82,10 +82,10 @@
      "q": "What should happen now?",
      "o": [
       "Urgent laryngoscopy; hoarseness over 3 weeks",
-      "A third course of antibiotics",
-      "Voice therapy first",
-      "Review in three months",
-      "CT chest only"
+      "A third course of antibiotics; likely bacterial laryngitis",
+      "Voice therapy first; likely a functional dysphonia",
+      "Review in three months; hoarseness often settles",
+      "CT chest only; look for a lung primary first"
      ],
      "a": 0,
      "ex": "Any patient of cancer age with hoarseness for more than two to three weeks needs laryngoscopy (urgent pathway, NICE NG12). Glottic cancer makes the voice hoarse early, because even a tiny lesion alters vibration, and rarely spreads to nodes; supraglottic and subglottic cancers are silent and spread early. Symptoms by site: glottic dysphonia, then dyspnoea and stridor; supraglottic hot potato voice, dysphagia, odynophagia, otalgia, haemoptysis or a neck node alone; subglottic dyspnoea and stridor, mistaken for asthma. Tobacco gives a ten- to twentyfold risk, falling after ten years of stopping but not to baseline for at least 15 years; it is linked most strongly to glottic cancer. Alcohol multiplies the risk (about fifteenfold together) and especially drives supraglottic cancer.",
@@ -147,10 +147,10 @@
      "q": "How is the lesion diagnosed and staged?",
      "o": [
       "Excisional biopsy at microlaryngoscopy; no imaging for T1",
-      "CT neck is essential for every T1",
-      "Multiple deep biopsies of a small lesion",
-      "Office biopsy replaces direct laryngoscopy",
-      "PET-CT for all"
+      "Excisional biopsy; CT neck is essential for every T1",
+      "Multiple deep biopsies; imaging not needed for small tumours",
+      "Office biopsy replaces direct laryngoscopy; no staging needed",
+      "Microlaryngoscopy and biopsy; PET-CT for all stages"
      ],
      "a": 0,
      "ex": "Direct laryngoscopy remains the standard: small lesions are best excised whole (less sampling error), whereas bilateral or larger lesions (T1b, T2) with likely radiotherapy get small biopsies to protect the voice. Imaging is not needed for Tis, T1 or premalignant lesions; contrast CT (or MRI) for anterior commissure involvement, T2 to T4, nodes or suspected deep spread; PET-CT for T3 to T4 or N1 or more. Chest films are not advised; low-dose chest CT follows lung-screening rules, since second primary lung cancer affects 5% to 19%. Glottic cancer arises on the free edge and upper surface of the anterior and middle thirds; over 90% squamous; men 5:1, mean age 67.",
@@ -181,10 +181,10 @@
      "q": "What are his options, and what favours each?",
      "o": [
       "Laser (one day) or RT (voice); similar control",
-      "Total laryngectomy",
-      "Chemoradiotherapy",
-      "Radiotherapy plus elective neck dissection",
-      "Observation after excision"
+      "Total laryngectomy; the most reliable cure",
+      "Chemoradiotherapy; best voice and control",
+      "Radiotherapy plus elective neck dissection; occult nodes are common",
+      "Observation after excision; the lesion is already out"
      ],
      "a": 0,
      "ex": "Early cancers (stage I and II) are treated by one modality, radiotherapy or surgery, with similar control; the choice turns on voice, swallowing, access, fitness and preference. T1 glottic: radiotherapy or laser cordectomy, both about 85 to 95% local control; laser is completed in a day, cheaper and keeps radiotherapy in reserve (it cannot be repeated, and up to a third develop a second primary); radiotherapy takes three to seven weeks (likely non-attendance over 6 to 7 weeks is its main contraindication). One small randomised trial in T1a found similar voice and quality of life; larger comparisons failed to recruit. NCCN supports either, with endoscopic excision preferred for Tis; surgery is preferred for most Tis and T1a. Laser excision suits a mid-fold lesion; the anterior commissure less so. The N0 neck is not treated in T1 and T2.",
@@ -207,16 +207,16 @@
      "q": "He chooses radiotherapy. What dose, and what threatens control?",
      "o": [
       "55 Gy in 20; delays and low haemoglobin lose control",
-      "70 Gy in 35 with cisplatin",
-      "Breaks do not matter",
-      "Fractions under 2 Gy are better",
-      "Erythropoietin improves outcome"
+      "70 Gy in 35 with cisplatin; cisplatin protects against delays",
+      "Standard dose; breaks do not matter",
+      "Fractions under 2 Gy; smaller fractions control better",
+      "Standard dose; erythropoietin improves control"
      ],
      "a": 0,
      "ex": "UK: T1 55 Gy in 20 fractions (or 50 to 52.5 Gy in 16); T2 about 65 Gy in 30 or 63 Gy in 28; NCCN and Cummings schedules differ, and fractions of at least 2 Gy and finishing without breaks matter more than the exact schedule; hypofractionation is equally effective with more mucositis and oedema. The field runs from the thyroid notch to the lower cricoid; nodes are not treated for Tis or T1. T1 control was 100% within 46 days but 50% to 65% beyond 51 days (Rudoltz); about 1.4% lost for every day beyond about 42 days. Haemoglobin 13 g/dL or less cut 2-year control from 95% to 66%; erythropoietin worsened outcomes; continued smoking is adverse. Results: carcinoma in situ 90% to 98%, T1 80% to 95% (90% to 99% after salvage). Single vocal cord irradiation achieved 97% control for T1a.",
      "no": [
       null,
-      "That is for T3 preservation.",
+      "70 Gy with cisplatin is for T3 preservation, and no regimen makes breaks harmless.",
       "About 1.4% control lost per day beyond about 42 days.",
       "At least 2 Gy fractions control better.",
       "It made outcomes worse."
@@ -273,17 +273,17 @@
      "q": "Why is the anterior commissure a concern, and what is reasonable?",
      "o": [
       "Understaging and laser web risk; radiotherapy reasonable",
-      "It never affects outcome",
-      "Bilateral involvement upstages to T2",
-      "Laser always gives the best voice here",
-      "Total laryngectomy is required"
+      "It never affects outcome; laser is best",
+      "Bilateral involvement upstages to T2; add chemotherapy",
+      "Laser always gives the best voice here; webs are rare",
+      "Commissure cartilage invasion is certain; total laryngectomy"
      ],
      "a": 0,
      "ex": "The anterior commissure tendon (Broyles' ligament, about 1 mm by 10 mm) inserts into thyroid cartilage without perichondrium; whole-organ sections show it is a strong barrier, and cartilage invasion needs vertical spread above or below. Involvement is controversial: understaging (CT or preferably MRI), anatomy and treatment issues (radiotherapy underdosing, poor laser exposure). Steiner: T1a local control 90% without and 84% with commissure involvement. Radiotherapy gave better disease-free survival (87% against 75%), and laser excision risks an anterior web; T1b and bilateral disease often do better with radiotherapy for voice. Alternatives: frontolateral vertical laryngectomy or supracricoid laryngectomy with CHEP. T1b (both folds) does not upstage.",
      "no": [
       null,
       "Controversial: most studies find no independent effect, but several show poorer control.",
-      "T1b involves both folds; it does not upstage.",
+      "T1b involves both folds without upstaging, and chemotherapy has no role in early glottic cancer.",
       "Laser excision risks an anterior web.",
       "Not for T1b."
      ],
@@ -308,11 +308,11 @@
     {
      "q": "Why does impaired mobility matter, and what does the evidence favour?",
      "o": [
-      "Muscle invasion; RT worse for T2b, favouring surgery",
-      "It does not affect control",
-      "It means paraglottic invasion: T3",
-      "Chemoradiotherapy is standard for T2N0",
-      "Treat both necks electively"
+      "Muscle invasion; RT worse for T2b so surgery favoured",
+      "It does not affect control; radiotherapy as for T2a",
+      "It means paraglottic invasion; stage as T3",
+      "Chemoradiotherapy is standard for T2N0; mobility is irrelevant",
+      "Mobility predicts nodes; treat both necks electively"
      ],
      "a": 0,
      "ex": "Impaired mobility means deep invasion of muscle; fixation means paraglottic, cricoarytenoid joint or nerve invasion (T3). T2 radiotherapy control is about 85% with normal mobility but about 63 to 70% when impaired; Harwood: 70% T2a against 51% T2b; radiotherapy failed in about 30% of T2 (salvage brought control to 94%). A systematic review favoured surgery for T2 (similar local control, 77% and 76%, with better preservation, 89% against 79%). Arguments for surgery: radiotherapy cannot be repeated, surgery stages better, patients chose its short duration. T2: radiotherapy if mobile and commissure and arytenoid free, otherwise conservation surgery. Nodes are under 5% in T1 and T2.",
@@ -449,10 +449,10 @@
      "q": "He chooses chemoradiotherapy. What are the two rules?",
      "o": [
       "Complete without breaks; salvage laryngectomy for failure",
-      "Pause freely for toxicity",
-      "Non-responders continue to observe",
-      "RTOG 91-11 showed a survival gain at 10 years",
-      "Toxicity is minimal"
+      "Pause freely for toxicity; salvage is rarely needed",
+      "Complete the course; non-responders are simply observed",
+      "Breaks are harmless; RTOG 91-11 showed a survival gain at 10 years",
+      "Toxicity is minimal; no breaks needed"
      ],
      "a": 0,
      "ex": "VA Larynx trial (1991): induction cisplatin and fluorouracil then radiotherapy in responders gave the same survival as laryngectomy, preserving the larynx in 64% (fully functioning 39%). RTOG 91-11 (518 patients): concurrent cisplatin gave the best preservation (84% against 72% induction and 67% radiotherapy alone) and locoregional control, with similar 5-year survival and no difference at ten years (late non-cancer deaths with concurrent treatment); high-grade toxicity 82%. Salvage laryngectomy rescued about three-quarters of failures (fistula up to 30%). The protocol must be completed without breaks, and non-responders must have salvage laryngectomy; treatment mortality 2% to 4%. Cetuximab or carboplatin for those unfit for cisplatin. Late dysphagia, aspiration, dryness and stenosis are the price.",
@@ -460,7 +460,7 @@
       null,
       "Breaks reduce efficacy.",
       "They must have salvage laryngectomy.",
-      "No overall survival difference at ten years.",
+      "Breaks reduce efficacy, and RTOG 91-11 showed no overall survival difference at ten years.",
       "High-grade toxicity 82%."
      ],
      "f": [
@@ -542,10 +542,10 @@
      "q": "Before surgery, his stridor worsens. How is the airway secured?",
      "o": [
       "Debulk endoscopically; high local tracheostomy if unavoidable",
-      "Emergency laryngectomy tonight",
-      "Low tracheostomy through ring four",
-      "Tracheostomy raises stomal recurrence, so never",
-      "Intubate and wait weeks"
+      "Emergency laryngectomy tonight; it improves survival",
+      "Endoscopic debulking; low tracheostomy through ring four",
+      "Tracheostomy raises stomal recurrence; never perform one",
+      "Intubate and wait weeks; stage after the swelling settles"
      ],
      "a": 0,
      "ex": "For the obstructed airway, debulk the tumour (cup forceps, microdebrider, coblation or CO2 laser) to avoid a tracheostomy and allow full staging. If a tracheostomy is unavoidable (under local anaesthetic), place it high to save trachea. Emergency laryngectomy gives no survival advantage over tracheostomy and delayed laryngectomy, and denies the patient preparation. In most series tracheostomy does not itself raise stomal recurrence, which follows advanced, especially subglottic, disease.",
@@ -571,11 +571,11 @@
      },
      "q": "What must he be told about life after laryngectomy, and what is planned for his voice?",
      "o": [
-      "Stoma, no swimming, smell loss; tracheo-oesophageal voice",
-      "He can swim freely",
-      "Smell is unchanged",
-      "Oesophageal speech is easiest",
-      "Primary puncture is unsafe after radiotherapy"
+      "Stoma with no swimming and smell loss; tracheo-oesophageal voice",
+      "He can swim freely; tracheo-oesophageal voice",
+      "Smell is unchanged; an electrolarynx only",
+      "Stoma care for life; oesophageal speech is easiest to learn",
+      "Smell loss is likely; primary puncture is unsafe after radiotherapy"
      ],
      "a": 0,
      "ex": "Selection: fit for anaesthesia, dexterity for stoma care; informed about the stoma (drowning risk, no swimming, no smell of smoke or fumes); correct diabetes, hypothyroidism, anaemia, malnutrition and anticipate alcohol withdrawal. Tracheo-oesophageal speech through a valved prosthesis gives the best voice and is most used; primary puncture is effective and safe even after radiotherapy (defer for wound risk or high-dose stomal radiotherapy; stoma at least 1 cm). Valves fail mainly from candida biofilm (life 4 to 6 months); leaks through the valve mean replacement, around it a shortened tract and reflux; pharyngo-oesophageal hypertonicity, the commonest failure, is prevented by myotomy and treated with botulinum toxin. Oesophageal speech is hard to learn; an electrolarynx is easy but mechanical; voice banking synthesises his own voice. The polite yawning manoeuvre restores smell in about half; heat-moisture exchangers worn day and night recover 60% to 70% of the 500 mL daily water loss (level I evidence).",
@@ -679,11 +679,11 @@
     {
      "q": "Months later he struggles to swallow solids and his stoma is narrowing. What is done?",
      "o": [
-      "Exclude recurrence; dilate to 36 Fr; revise the stoma",
-      "Dilate without excluding recurrence",
-      "Stomal stenosis is rare",
-      "Treat as stomal recurrence without endoscopy",
-      "A permanent gastrostomy only"
+      "Exclude recurrence by endoscopy; then dilate or revise the stoma",
+      "Dilate at once; recurrence need not be excluded",
+      "Stomal stenosis is rare; reassure and review",
+      "Treat as recurrence without endoscopy; refer for chemotherapy",
+      "Exclude recurrence by endoscopy; then a permanent gastrostomy only"
      ],
      "a": 0,
      "ex": "Pharyngo-oesophageal stricture: exclude recurrence, then dilate (36 Fr is needed for swallowing and tracheo-oesophageal speech); a flap if dilatation fails; dysphagia also from tongue weakness, fibrosis or spasm (botulinum toxin or myotomy). Stomal stenosis occurs in 12% to 40%: revise with V-Y flaps, Z-plasties or a fish-mouth stomaplasty. Radiotherapy plus hemithyroidectomy usually causes hypothyroidism: check thyroid function 6 to 8 weeks after treatment, then every 6 to 12 months.",
@@ -720,10 +720,10 @@
      "q": "Where is the primary likely, and why did it present this way?",
      "o": [
       "Supraglottis; rich lymphatics",
-      "Glottis, with early hoarseness",
-      "Subglottis, with stridor first",
-      "Glottis, which has rich lymphatics",
-      "Thyroid cancer invading the larynx"
+      "Glottis; early hoarseness",
+      "Subglottis; stridor first",
+      "Glottis; rich lymphatics",
+      "Thyroid cancer; invasion of the larynx"
      ],
      "a": 0,
      "ex": "Supraglottic cancer (epiglottis, false folds, aryepiglottic folds) is often silent for long: throat discomfort, lump sensation, odynophagia, referred otalgia, a neck mass; hoarseness late; a hot potato voice. The supraglottis arises from arches 3 and 4 without midline fusion, with rich bilateral lymphatics draining to levels II and III, so nodes appear early: 25 to 50% at presentation, often bilateral, with occult nodes in 20 to 40% of N0 necks. Alcohol especially drives supraglottic cancer. Suprahyoid epiglottic tumours tend to be exophytic, infrahyoid ones ulcerative; spread to vallecula, tongue base, piriform fossa and pre-epiglottic space.",
@@ -812,11 +812,11 @@
     {
      "q": "Which operation fits, and what limits it?",
      "o": [
-      "Laser supraglottic resection; spares SLNs, few tracheostomies",
-      "Open supraglottic laryngectomy with no tracheostomy",
-      "Total laryngectomy",
-      "Laser despite poor exposure",
-      "Supraglottic laryngectomy with impaired mobility"
+      "Laser supraglottic resection; spares SLNs with few tracheostomies",
+      "Open supraglottic laryngectomy; no tracheostomy needed",
+      "Total laryngectomy; safest for T2",
+      "Laser resection despite poor exposure; spares the larynx",
+      "Supraglottic laryngectomy with impaired mobility; nodes treated by radiotherapy"
      ],
      "a": 0,
      "ex": "Transoral laser supraglottic resection is now often preferred: similar control with less morbidity, keeping extrinsic and pharyngeal muscles, framework and superior laryngeal nerves; fewer tracheostomies, less aspiration, fewer fistulas. Peretti: temporary tracheostomy 14% against 100%, stay 11 against 26 days; Ambrosch local control 100% pT1 and 89% pT2. Contraindications: incomplete exposure, great vessel involvement, extensive tongue base resection. Open supraglottic laryngectomy removes everything above the ventricles with the pre-epiglottic space, keeping folds, arytenoids, tongue base and hyoid; contraindicated by glottic involvement, impaired mobility, cartilage invasion, tongue base within 1 cm of the circumvallate papillae, poor lung function (everyone aspirates; Suarez 10% needed laryngectomy for aspiration). Climbing two flights of stairs predicts tolerance of early aspiration. TORS gives similar results.",
@@ -838,11 +838,11 @@
     {
      "q": "What does radiotherapy offer instead, and why has survival fallen nationally?",
      "o": [
-      "T2 control 72% to 89%; dryness; shift away from surgery",
-      "Radiotherapy without the neck",
-      "Radiotherapy alone suits T4",
-      "Survival has risen with chemoradiotherapy",
-      "Sessions found surgery clearly superior"
+      "T2 control 72% to 89%; survival fell as surgery declined",
+      "Radiotherapy without the neck; less dryness",
+      "Radiotherapy alone suits T4; equal to surgery",
+      "Good local control; survival has risen with chemoradiotherapy",
+      "Poorer local control; sessions found surgery clearly superior"
      ],
      "a": 0,
      "ex": "Radiotherapy: T1 local control 88% to 100%, T2 72% to 89%; because the nodes are treated even for T1, dryness is more of a drawback than in glottic cancer; radiotherapy alone controls T4 poorly (56% to 63%). Sessions (653): no modality superior, preservation 86% after open partial and 73% after radiotherapy. NCDB: 5-year relative survival from supraglottic cancer fell from 52.2% to 47.3% as radiotherapy and chemoradiotherapy replaced surgery (Hoffman).",
@@ -880,10 +880,10 @@
      "q": "Which open operation fits, and what is the functional unit?",
      "o": [
       "Supracricoid laryngectomy with CHEP; cricoarytenoid unit",
-      "Vertical hemilaryngectomy",
-      "Supraglottic laryngectomy",
-      "CHEP with no mobile arytenoid",
-      "Total laryngectomy is the only option"
+      "Vertical hemilaryngectomy; the thyroid ala unit",
+      "Supraglottic laryngectomy; the epiglottic unit",
+      "CHEP with no mobile arytenoid; the hyoid unit",
+      "Total laryngectomy only; no functional unit can be kept"
      ],
      "a": 0,
      "ex": "Supracricoid laryngectomy with cricohyoidoepiglottopexy removes both folds, false folds, thyroid cartilage and paraglottic spaces (up to one arytenoid), for selected T2 and T3 (and T1b) glottic cancer; not for transglottic tumours (use CHP). The cricoarytenoid unit (an arytenoid, the cricoid, their muscles and the superior and recurrent nerves) is the functional unit, not the fold: one mobile unit and an intact cricoid allow speech and swallowing without a stoma. Principles: local control first, know the 3D extent, the cricoarytenoid unit, resect normal tissue for predictable function; every patient consents to possible total laryngectomy. Results: pooled 5-year local control 93% in 1,400; nasogastric tube 2 to 3 weeks; aspiration 8%; completion laryngectomy for aspiration 0% to 3.8%; voice rough but functional.",
@@ -891,7 +891,7 @@
       null,
       "Bilateral anterior disease needs supracricoid surgery.",
       "The tumour is glottic.",
-      "At least one mobile arytenoid is required.",
+      "At least one mobile cricoarytenoid unit is required; that unit, not the hyoid, is the functional unit.",
       "Conservation surgery is possible."
      ],
      "f": [
@@ -961,10 +961,10 @@
      "q": "How is recurrence detected?",
      "o": [
       "PET-CT first; deep biopsy if positive",
-      "Superficial biopsy excludes recurrence",
-      "Oedema after radiotherapy is always benign",
-      "CT is more accurate than PET",
-      "A positive PET is certain recurrence"
+      "Superficial biopsy; it excludes recurrence",
+      "Observe oedema; it is always benign after radiotherapy",
+      "CT first; it is more accurate than PET",
+      "PET-CT first; a positive scan is certain recurrence"
      ],
      "a": 0,
      "ex": "Up to 36% recur, almost half as transglottic rT3 or rT4. After radiotherapy look for oedema, thickening, reduced mobility, leukoplakia, a mass or ulcer; recurrence may be submucosal, needing deep biopsies, which risk perichondritis and chondroradionecrosis; biopsy remains the gold standard. PET: sensitivity 80%, specificity 81% (accuracy 79% against 61% for CT); RELAPS: PET-CT first avoided biopsy in over half; positive predictive value 55.6% but negative 100%, so a negative PET-CT allows surveillance. Persistent oedema beyond 6 months hid deep recurrence in 45%. Laryngeal cancer has the best salvage rate of head and neck sites (nearly 50%).",
@@ -1011,10 +1011,10 @@
      "q": "If he needs salvage laryngectomy and the neck is N0, should it be dissected?",
      "o": [
       "Contested; Dasse criteria can spare many",
-      "Always: occult disease is universal",
-      "Never: no occult nodes",
-      "Neck dissection adds no complications",
-      "Paratracheal nodes are never involved"
+      "Always; occult disease is universal",
+      "Never; no occult nodes",
+      "Always; neck dissection adds no complications",
+      "Central neck only; paratracheal nodes are never involved"
      ],
      "a": 0,
      "ex": "The N0 neck at salvage laryngectomy is contested: occult nodes in up to 28% (more with rT4, supraglottic and transglottic recurrence) against systematic reviews showing 11% to 14% occult disease, more complications (relative risk 1.29) and no survival gain. Dasse: avoid dissection if originally cN0 and rcT1 to T2, or rcT3 to T4 more than 12 months after treatment (sparing 58%). Paratracheal dissection found occult nodes in 14%.",
@@ -1075,10 +1075,10 @@
      "q": "Another patient has bulky nodes with skin infiltration. Is induction chemotherapy useful?",
      "o": [
       "TPF for bulky disease or delays; no gain before CRT",
-      "PF beats TPF",
-      "Induction improves survival in every patient",
-      "Induction always completed safely",
-      "Never used"
+      "PF for bulky disease; PF beats TPF",
+      "TPF for everyone; induction improves survival in all",
+      "TPF before chemoradiotherapy; it is always completed safely",
+      "Never used; no role in any setting"
      ],
      "a": 0,
      "ex": "Induction chemotherapy gives only about 2% survival benefit in meta-analysis; TPF beats PF (TAX 323, TAX 324, GORTEC 2000-01 10-year larynx preservation 70.3% against 46.5%), but 21% to 25% then fail to complete radiotherapy, and induction before chemoradiotherapy did not improve survival in DECIDE or PARADIGM. Use it when radiotherapy will be delayed (dental extractions), or for very bulky tumours or nodes with skin infiltration. IMRT delivers 70, 63 and 56 Gy to graded volumes and is standard except for early glottic cancer; accelerated fractionation adds nothing with concurrent cisplatin.",
@@ -1158,11 +1158,11 @@
     {
      "q": "It is staged as advanced with cricoid invasion. What is the treatment?",
      "o": [
-      "Laryngectomy, thyroidectomy, level VI; mediastinal RT",
-      "Radiotherapy alone",
-      "Partial laryngectomy",
-      "Laryngectomy without thyroidectomy",
-      "Tracheostomy and observe"
+      "Laryngectomy, thyroid and level VI; mediastinal RT",
+      "Radiotherapy alone; surgery only for salvage",
+      "Partial laryngectomy; rebuild the cricoid",
+      "Laryngectomy without thyroidectomy; no adjuvant treatment",
+      "Tracheostomy and observe; palliative care only"
      ],
      "a": 0,
      "ex": "Early subglottic disease: radiotherapy equals surgery (43 patients: initial control 56%, 81.4% with salvage). Advanced: surgery first for stage IV, because cartilage invasion is common and the airway cannot be rebuilt once the cricoid is resected: total laryngectomy with low tracheal resection, hemithyroidectomy or total thyroidectomy, paratracheal and bilateral neck dissection, and radiotherapy including the superior mediastinum to lower stomal recurrence. 5-year survival 25% to 80%; stage for stage, prognosis is similar to glottic and supraglottic cancer.",
@@ -1170,7 +1170,7 @@
       null,
       "Surgery first for stage IV with cricoid invasion.",
       "The cricoid cannot be rebuilt once resected.",
-      "Thyroid and paratracheal nodes must be removed.",
+      "Thyroid and paratracheal nodes must be removed, and mediastinal radiotherapy is given.",
       "Curative treatment is possible."
      ],
      "f": [
@@ -1345,10 +1345,10 @@
      "q": "A pathologist reports an infiltrative invasive front. What does this mean, and what mimics carcinoma?",
      "o": [
       "Worse than pushing; PEH and sialometaplasia mimic",
-      "Better than pushing",
-      "Grade is strongly prognostic",
-      "Necrotising sialometaplasia needs laryngectomy",
-      "Verrucous carcinoma is irradiated"
+      "Better than pushing; necrotising sialometaplasia mimics",
+      "Grade is strongly prognostic; PEH mimics",
+      "Worse than pushing; necrotising sialometaplasia needs laryngectomy",
+      "No prognostic meaning; verrucous carcinoma is irradiated"
      ],
      "a": 0,
      "ex": "Squamous cell carcinoma makes up 85 to 95%; glottic tumours tend to be well differentiated, supraglottic less so. Grading is subjective and weakly prognostic; an infiltrative invasion front (tongues and single cells) is worse than a pushing one; microinvasive carcinoma just breaches the basement membrane. Mimics: pseudoepitheliomatous hyperplasia (irritation, infection, granular cell tumour; orientation matters) and necrotising sialometaplasia (after ischaemia or trauma, resolves). WHO 2017 lists squamous variants, neuroendocrine, salivary, cartilage and haematolymphoid tumours; verrucous carcinoma (1 to 2%) is excised rather than irradiated.",
@@ -1357,7 +1357,7 @@
       "Infiltrative is worse.",
       "Grading is subjective and only weakly prognostic.",
       "It resolves on its own.",
-      "Excised rather than irradiated."
+      "An infiltrative front is worse than a pushing one, and verrucous carcinoma is excised rather than irradiated."
      ],
      "f": [
       "hi1"
@@ -1385,17 +1385,17 @@
      "q": "What must be done for the larynx, and how is the lung nodule regarded?",
      "o": [
       "Deep biopsy; nodule a second primary",
-      "A superficial biopsy is enough",
-      "The laryngocele excludes cancer",
-      "The nodule is a metastasis",
-      "Biopsy first, before any imaging"
+      "A superficial biopsy is enough; nodule benign until it grows",
+      "The laryngocele excludes cancer; nodule a metastasis",
+      "Deep biopsy; the nodule is a metastasis",
+      "Biopsy first, before any imaging; nodule needs no work-up"
      ],
      "a": 0,
      "ex": "Ventriculosaccular carcinoma arises in the paraglottic space, so early on there may be only false fold fullness: take deep biopsies. A laryngocele can hide a ventricular carcinoma: inspect with angled telescopes. When the airway is safe, image before biopsy because swelling distorts staging. The greatest risk factor for head and neck cancer is a previous one: second primaries arise at 1% to 7% a year for at least 10 years (cumulative at least 20%), most in the head and neck, lung and oesophagus; synchronous within 6 months; stage I and II patients more often die of a second primary. A solitary lung lesion is a second primary until proved otherwise; field cancerisation (Slaughter) is clonal. Direct laryngoscopy shows hidden areas (infrahyoid epiglottis, anterior commissure, ventricle, subglottis); missing them is a pitfall.",
      "no": [
       null,
-      "Ventriculosaccular carcinoma is in the paraglottic space.",
-      "A laryngocele can hide a ventricular carcinoma.",
+      "Ventriculosaccular carcinoma is paraglottic, so deep biopsy is needed, and a solitary lung nodule is a second primary until proved otherwise.",
+      "A laryngocele can hide a ventricular carcinoma, and a solitary lung lesion is a second primary until proved otherwise.",
       "A solitary lung lesion is a second primary until proved otherwise.",
       "Image before biopsy when the airway is safe."
      ],
@@ -1555,10 +1555,10 @@
      "q": "What predicts survival overall?",
      "o": [
       "Stage, N more than T; glottic best",
-      "T stage more than N",
-      "Subglottic best",
-      "A molecular marker reliably",
-      "Comorbidity is irrelevant"
+      "Stage, T more than N; supraglottic best",
+      "Stage, N more than T; subglottic best",
+      "A molecular marker reliably; supraglottic best",
+      "Stage alone; comorbidity is irrelevant"
      ],
      "a": 0,
      "ex": "Five-year survival is about 90% for T1 glottic cancer; overall 5-year relative survival 64%: glottic 79%, supraglottic 47%, subglottic 30% to 50%. Stage is the strongest predictor, N more than T; extracapsular spread lowers survival further; distant metastases under 10% at 5 years (oligometastatic lung resection 29.1%). Distant metastases: lung, liver, bone; glottic 3.1% to 8.8%, supraglottic 3.7% to 15%, subglottic about 14%. Patient factors: comorbidity index, age over 65, performance status, haemoglobin, marital status; no reliable molecular marker.",
@@ -1589,10 +1589,10 @@
      "q": "What should she be told?",
      "o": [
       "Choice of CRT or surgery; non-surgical shift lowered survival",
-      "Chemoradiotherapy always gives better survival",
-      "Laryngectomy is the only option",
-      "Quality of life is much worse after surgery",
-      "Breaks in treatment do not matter"
+      "Chemoradiotherapy always gives better survival; surgery only for salvage",
+      "Laryngectomy is the only option; radiotherapy fails at T3",
+      "Choice of treatment; quality of life is much worse after surgery",
+      "Choice of treatment; breaks in chemoradiotherapy do not matter"
      ],
      "a": 0,
      "ex": "Concurrent chemoradiation is standard for many T3 and node-positive T2 cancers, with salvage laryngectomy for failure. Outside trials, survival fell between 1985 and 2001 for advanced glottic and supraglottic cancer as non-surgical treatment rose (Hoffman); in 7,019 patients laryngectomy gave better survival than chemoradiotherapy for stage IV (Chen and Halpern). NICE: offer T3 a choice of chemoradiotherapy or surgery with adjuvant (chemo)radiotherapy; surgery first for T4a. Favouring laryngectomy: a poorly functioning larynx, tracheostomy, cartilage invasion, preference. Quality of life is similar overall; one in five would trade some survival to keep their voice. ASCO counts surgical and non-surgical preservation as standard. Laryngectomy remains the benchmark and most cost-effective treatment; chemoradiotherapy leaves many dead or laryngectomised at 5 years (disease-free survival 39%, laryngectomy-free survival 46%).",

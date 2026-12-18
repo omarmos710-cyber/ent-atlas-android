@@ -439,20 +439,20 @@
     {
      "q": "Which choices are correct?",
      "o": [
-      "Calorics for all three",
+      "Calorics; check the other ear; MRI",
       "Chair; check the other ear; posturography",
-      "Posturography for the child",
-      "No tests before gentamicin",
-      "MRI for all three"
+      "Posturography; no tests needed; posturography",
+      "Calorics; no tests needed; MRI",
+      "Chair; no tests needed; MRI"
      ],
      "a": 1,
      "ex": "The rotary chair tests both labyrinths together over a range of frequencies, and is useful in bilateral loss, in children, and when a canal cannot be irrigated. Posturography shows how the patient uses each sense to balance, and is useful in rehabilitation and in non-organic imbalance. Order vestibular tests when the side or site is unclear, before a destructive procedure to check the other ear, for planning rehabilitation and tracking recovery, and to monitor gentamicin, where daily head impulse and visual acuity testing help detect toxicity. Losing three to five or more lines of dynamic visual acuity is typical of bilateral loss. The Bárány Society's International Classification of Vestibular Disorders gives consensus definitions for BPPV, vestibular migraine, Ménière's disease, persistent postural-perceptual dizziness and bilateral vestibulopathy.",
      "no": [
-      "The child cannot tolerate irrigation.",
+      "The child cannot tolerate irrigation, so a rotary chair suits; MRI does not test function, posturography does.",
       null,
-      "Posturography does not suit a child who needs both labyrinths tested.",
-      "The other ear must be checked before a destructive treatment.",
-      "MRI does not test function."
+      "Posturography does not test both labyrinths in the child; the other ear must be checked before a destructive treatment.",
+      "The child cannot tolerate irrigation; the other ear must be checked before gentamicin; MRI does not test function.",
+      "The other ear must be checked before a destructive treatment; MRI does not test function."
      ],
      "f": [
       "r1",
@@ -475,18 +475,18 @@
      "q": "Which explanation set is right?",
      "o": [
       "Cut-off; lost velocity storage; tilt left",
-      "Canals summate; lost velocity storage; tilt left",
-      "Cut-off; preserved velocity storage; tilt left",
-      "Cut-off; lost velocity storage; tilt right",
+      "Cut-off; preserved velocity storage; tilt right",
+      "Canals summate; lost velocity storage; tilt right",
+      "Canals summate; preserved velocity storage; tilt left",
       "Canals summate; cerebellar substitution; tilt right"
      ],
      "a": 0,
      "ex": "Each labyrinth sends about 30,000 afferents firing tonically at 10 to 100 spikes a second; firing can rise to 300 or more but cannot fall below zero (inhibitory cut-off), so in a fast turn the far canal is silenced and the near canal alone drives the response: the basis of the head impulse test and Ewald's second law. Canal pairs: the lateral canals, LARP and RALP. The VOR is a three-neuron arc with a 7 ms delay, gain near 1. Brainstem velocity storage prolongs nystagmus; it is lost after peripheral damage, so such a patient walks straight off a spinning chair. Loss of one utricle is read as tilt to the other side: ocular tilt reaction with head tilt and the lower eye towards the lesion, subjective vertical tilted towards it. Ewald's first law: the plane of nystagmus identifies the canal. The lateral canal tilts up 30 degrees, hence calorics with the head raised 30 degrees. Superior nerve: anterior and lateral cristae and utricle; inferior: posterior crista and saccule. Separate arterial supply lets ischaemia spare part of the labyrinth; the labyrinthine artery usually arises from the AICA. The cupula has the same specific gravity as endolymph; alcohol (about 0.79) entering it causes positional alcohol nystagmus. Commissural fibres allow compensation.",
      "no": [
       null,
-      "Fast turns silence the far canal (inhibitory cut-off).",
-      "Velocity storage is lost permanently after peripheral damage.",
-      "Head tilts towards the lesion.",
+      "Velocity storage is lost permanently after peripheral damage; the head tilts towards the lesion.",
+      "Fast turns silence the far canal (inhibitory cut-off); the head tilts towards the lesion.",
+      "Fast turns silence the far canal (inhibitory cut-off); velocity storage is lost permanently.",
       "Cut-off; storage lost; tilt towards the lesion."
      ],
      "f": [
@@ -509,19 +509,19 @@
      "q": "Which localisation is right?",
      "o": [
       "Cervicomedullary; nodulus; right skew; midbrain",
-      "Labyrinth; nodulus; right skew; midbrain",
-      "Cervicomedullary; labyrinth; right skew; midbrain",
-      "Cervicomedullary; nodulus; left IV palsy; midbrain",
-      "Cervicomedullary; nodulus; right skew; pons"
+      "Cervicomedullary; labyrinth; left IV palsy; pons",
+      "Labyrinth; nodulus; left IV palsy; pons",
+      "Labyrinth; labyrinth; right skew; pons",
+      "Labyrinth; labyrinth; left IV palsy; midbrain"
      ],
      "a": 0,
      "ex": "Acute unilateral loss: horizontal-torsional nystagmus towards the intact ear, visible with fixation at first. Constant slow-phase velocity is vestibular, decreasing gaze-evoked, increasing congenital. Central patterns: down-beating (cervicomedullary junction, flocculus; Chiari, cerebellar degeneration; may respond to 4-aminopyridine), up-beating (medulla, pontine junctions), purely torsional (vestibular nuclei), periodic alternating (nodulus), acquired pendular (MS; memantine or gabapentin), see-saw (parasellar). Skew deviation by alternate cover test: with peripheral or vestibular nucleus lesions the lower eye is on the lesion side with head tilt towards it; above the decussation the higher eye; a fourth nerve palsy follows Bielschowsky and skew lessens lying down. Saccades: dysmetria (dorsal vermis); slow horizontal (pons, SCA2), slow vertical (midbrain: PSP); square-wave jerks in PSP and cerebellar disease; opsoclonus in paraneoplastic disease. Monocular nystagmus in a child needs imaging.",
      "no": [
       null,
-      "Down-beat is central: cervicomedullary or flocculus.",
-      "Periodic alternating is the cerebellar nodulus.",
-      "Same in all gaze, halving supine, with ocular tilt: skew.",
-      "Slow vertical saccades are midbrain (PSP); pons slows horizontal."
+      "Periodic alternating nystagmus is the cerebellar nodulus; same in all gaze, halving supine, with ocular tilt is skew; slow vertical saccades are midbrain.",
+      "Down-beat is central (cervicomedullary or flocculus); the vertical deviation is skew; slow vertical saccades are midbrain (PSP).",
+      "Down-beat is central; periodic alternating is the nodulus; slow vertical saccades are midbrain, while pons slows horizontal.",
+      "Down-beat is central; periodic alternating is the nodulus; the vertical deviation is skew, not a IV palsy."
      ],
      "f": [
       "cu_ny",
@@ -550,18 +550,18 @@
      "q": "Which is right?",
      "o": [
       "Small, fast turns; towards tumour; vestibular loss",
-      "Large, slow turns; towards tumour; vestibular loss",
-      "Small, fast turns; away from tumour; vestibular loss",
-      "Small, fast turns; towards tumour; normal",
+      "Small, fast turns; away from tumour; normal",
+      "Large, slow turns; towards tumour; normal",
+      "Large, slow turns; away from tumour; vestibular loss",
       "Large, slow turns; away from tumour; normal"
      ],
      "a": 0,
      "ex": "Head impulse: small (10 to 15 degrees), fast and unpredictable turns while fixing on the examiner's nose; beginners turn too far and too slowly; acute vertigo with a normal head impulse suggests cerebellar ischaemia. Dynamic visual acuity: normal people lose no more than one line; more than one or two suggests vestibular loss, three to five or more is typical of bilateral loss. Head-shaking about 30 times: brisk nystagmus towards the good ear in unilateral loss; vertical after horizontal shaking is central. Vibration gives nystagmus towards the intact side. Hyperventilation for 30 to 60 seconds provokes nystagmus towards the affected side when the nerve is compressed or demyelinated (schwannoma, vascular loop, MS). Positional tests: hold at least 30 seconds; typical latency 2 to 10 seconds. Valsalva against pinched nose (middle ear) or closed glottis (intracranial), and tones at 100 to 110 dB for dehiscence. Romberg does not localise; failing 30 seconds on foam with eyes closed suggests vestibular loss.",
      "no": [
       null,
-      "Small (10 to 15 degrees), fast, unpredictable.",
-      "Towards the affected side: conduction improves.",
-      "Normal people lose no more than one line.",
+      "Towards the affected side, where conduction improves; normal people lose no more than one line.",
+      "Small (10 to 15 degrees), fast, unpredictable turns; normal people lose no more than one line.",
+      "Small (10 to 15 degrees), fast, unpredictable turns; towards the affected side.",
       "Small fast turns; towards; four lines is vestibular loss."
      ],
      "f": [
@@ -583,18 +583,18 @@
      "q": "What fits?",
      "o": [
       "Frequency difference; central warning; dehiscence",
-      "vHIT faulty; central warning; dehiscence",
-      "Frequency difference; neuritis; dehiscence",
-      "Frequency difference; central warning; otosclerosis",
-      "Calorics faulty; neuritis; otosclerosis"
+      "Frequency difference; neuritis; otosclerosis",
+      "vHIT faulty; central warning; otosclerosis",
+      "Calorics faulty; neuritis; dehiscence",
+      "vHIT faulty; neuritis; otosclerosis"
      ],
      "a": 0,
      "ex": "Calorics: convection plus about 25% non-convective effect; alternate bithermal irrigation with water at 30 and 44 °C for about 30 to 40 seconds, at least 5 minutes apart; clear wax first; mental arithmetic; read the raw tracings; failure of fixation suppression suggests cerebellar disease; directional preponderance is less reliable than canal paresis. vHIT: gain about 0.8 or more laterally, 0.7 vertically; overt and covert saccades; tests six canals at high frequency, calorics only the lateral canal at very low frequency; Ménière's often shows abnormal calorics with normal vHIT; a normal vHIT in acute continuous vertigo warns of a central cause; it titrates gentamicin. VEMPs: cervical (saccule; SCM relaxation 12 to 16 ms after a 95 dB click), ocular (utricle; inferior oblique; bone conduction); work in deaf ears; low thresholds in third windows including EVA; in superior canal dehiscence low thresholds and high ocular amplitudes, an enlarged 4 kHz ocular VEMP highly suggestive.",
      "no": [
       null,
-      "Calorics test low, vHIT high frequency; both can be right.",
-      "A normal vHIT in acute vertigo warns of a central cause.",
-      "Otosclerosis abolishes air-conducted VEMPs; low thresholds mean a third window.",
+      "A normal vHIT in acute vertigo warns of a central cause; otosclerosis abolishes air-conducted VEMPs, while low thresholds mean a third window.",
+      "Calorics test low and vHIT high frequency, so both can be right; low VEMP thresholds mean a third window.",
+      "Both tests can be right (different frequencies); a normal vHIT in acute vertigo warns of a central cause.",
       "Frequency difference; central warning; third window."
      ],
      "f": [
@@ -618,18 +618,18 @@
      "q": "What is right?",
      "o": [
       "Chair suits; compensation; aphysiological",
-      "Calorics needed; compensation; aphysiological",
-      "Chair suits; HIT faulty; aphysiological",
-      "Chair suits; compensation; bilateral loss",
-      "Calorics needed; chair faulty; vestibular pattern"
+      "Chair suits; HIT faulty; bilateral loss",
+      "Calorics needed; compensation; vestibular pattern",
+      "Calorics needed; chair faulty; aphysiological",
+      "Calorics needed; HIT faulty; bilateral loss"
      ],
      "a": 0,
      "ex": "Rotary chair: bilateral loss, ototoxic monitoring, children, ears that cannot be irrigated; loss lowers gain and increases phase lead (often more sensitive); bias does not show the side; a compensated unilateral loss can give a normal chair while the head impulse stays abnormal. SVV: acute utricular lesion tilts it 10 to 15 degrees towards the lesion. Sensory organisation test: conditions 5 and 6 leave only vestibular input; falls there in poorly compensated or bilateral loss; worse on the easy conditions is aphysiological; tailors rehab and NPH assessment. ECochG SP/AP over 0.4 does not diagnose Ménière's alone; stapedial reflexes present in a third window, absent in otosclerosis; CT over-calls dehiscence. Compensation: static signs settle in days, dynamic in weeks; velocity storage and responses to fast turns towards the weak side never recover; compensation needs movement and substitution (covert saccades), so tests and symptoms drift apart.",
      "no": [
       null,
-      "The chair suits children and ears that cannot be irrigated.",
-      "Compensation can normalise the chair while HIT stays abnormal.",
-      "Worse on easy conditions is aphysiological.",
+      "Compensation can normalise the chair while HIT stays abnormal; worse on easy conditions is aphysiological.",
+      "The chair suits children and ears that cannot be irrigated; worse on easy conditions is aphysiological.",
+      "The chair suits children; compensation explains a normal chair with an abnormal HIT.",
       "Chair; compensation; aphysiological."
      ],
      "f": [

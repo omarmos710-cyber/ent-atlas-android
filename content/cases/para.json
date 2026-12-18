@@ -62,10 +62,10 @@
      "q": "What must be checked before she is offered surgery?",
      "o": [
       "Urine calcium ratio; vitamin D",
-      "Sestamibi scan to make the diagnosis",
-      "Nothing more is needed",
-      "Bone marrow biopsy for myeloma",
-      "Serum calcitonin and CEA"
+      "Sestamibi scan to make the diagnosis; vitamin D",
+      "Nothing more is needed; proceed",
+      "Bone marrow biopsy for myeloma; urine calcium",
+      "Serum calcitonin and CEA; sestamibi"
      ],
      "a": 0,
      "ex": "Familial hypocalciuric hypercalcaemia (autosomal dominant calcium-sensing receptor mutation) gives lifelong mild hypercalcaemia with normal or slightly raised PTH and a low urinary calcium (calcium/creatinine clearance ratio under 0.01; primary hyperparathyroidism usually above 0.02, 0.01 to 0.02 indeterminate); it is benign and surgery does not help, so always check urine calcium before operating. Measure 25-OH vitamin D and replace it if low, because deficiency confuses the picture and worsens bone disease; normocalcaemic primary hyperparathyroidism is diagnosed only after excluding vitamin D deficiency and renal calcium leak. End-organ assessment: DEXA including the forearm (bone loss is mainly cortical) and renal ultrasound (silent stones in up to 22%). Operating on FHH is a pitfall.",
@@ -154,16 +154,16 @@
      "q": "Where should an inferior gland lie, and why does it vary more than the superior?",
      "o": [
       "Ventral to the RLN near the lower pole; third pouch descends further",
-      "Dorsal to the RLN at the cricothyroid joint",
-      "From the fourth pouch",
-      "Always inside the thyroid",
-      "Supplied by the superior thyroid artery"
+      "Dorsal to the RLN at the cricothyroid joint; fourth pouch descends further",
+      "Ventral to the RLN; from the fourth pouch",
+      "Always inside the thyroid; third pouch",
+      "Supplied by the superior thyroid artery; third pouch descends further"
      ],
      "a": 0,
      "ex": "Superior glands arise from the fourth pouch and travel only a short way, so their position is constant: at the level of the cricothyroid joint on the back of the upper lobe, about 1 cm above the crossing of the RLN and inferior thyroid artery, dorsal to the nerve. Inferior glands arise from the third pouch with the thymus and descend much further: from the jaw angle to the mediastinum, usually within 1 to 2 cm of the lower pole, ventral to the nerve, often in the thyrothymic ligament or thymus. Normal glands are about 5 × 3 × 1 mm, about 40 mg, caramel to mahogany, darker than the surrounding fat, gliding when pushed; about 5% have supernumerary glands; usually mirror images. Both draw most blood from the inferior thyroid artery.",
      "no": [
       null,
-      "That is the superior gland.",
+      "That is the superior gland, which comes from the fourth pouch and descends only a short way.",
       "Inferior glands come from the third pouch.",
       "Usually near the lower pole or thyrothymic ligament.",
       "Both draw mostly from the inferior thyroid artery."
@@ -333,10 +333,10 @@
      "q": "What is the immediate treatment?",
      "o": [
       "IV saline, then zoledronic acid; urgent surgery",
-      "Furosemide alone first",
-      "Zoledronic acid before fluids",
-      "Cinacalcet alone",
-      "Emergency surgery before any medical treatment"
+      "Furosemide alone first; then surgery",
+      "Zoledronic acid before fluids; urgent surgery",
+      "Cinacalcet alone; elective surgery",
+      "Emergency surgery before any medical treatment; then saline"
      ],
      "a": 0,
      "ex": "Hypercalcaemic crisis (dehydration, confusion, arrhythmia at very high calcium) is treated with IV 0.9% saline (4 to 6 litres in 24 hours as tolerated, less in heart failure or the elderly), then zoledronic acid 4 mg IV over at least 15 minutes (or pamidronate 30 to 90 mg; reduce in renal impairment; effect in 2 to 4 days), calcitonin, denosumab or dialysis if refractory, followed by urgent surgery. Features of hypercalcaemia: bones, stones, abdominal groans (constipation, peptic ulcer, pancreatitis), psychic moans (fatigue, depression, confusion), hypertension, short QT. Avoid dehydration and thiazides.",
@@ -422,11 +422,11 @@
     {
      "q": "Reoperation is considered. What is required?",
      "o": [
-      "Confirm diagnosis; 4D CT; laryngoscopy; expert team",
-      "Reoperate at once without imaging",
-      "Midline approach is mandatory",
-      "Larynx need not be checked",
-      "Any surgeon can do it"
+      "Confirm the diagnosis, 4D CT and laryngoscopy; an expert team",
+      "Reoperate at once without imaging; an expert team",
+      "Confirm the diagnosis; midline approach is mandatory",
+      "4D CT; the larynx need not be checked",
+      "Any surgeon can do it; no imaging"
      ],
      "a": 0,
      "ex": "Reoperation has lower cure rates, more unilateral cord palsy (about 7% to 8%) and occasional bilateral palsy, so avoid it where possible and concentrate it in experienced teams. Confirm the diagnosis and symptoms (exclude FHH), localise precisely (4D CT, surgeon ultrasound, MRI or selective venous sampling in difficult cases), examine the larynx, use nerve monitoring, and consider a lateral approach between sternomastoid and the straps. Localisation is essential before reoperation.",
@@ -572,10 +572,10 @@
      "q": "How is she continued, and how could this have been predicted?",
      "o": [
       "Oral calcium and alfacalcidol; early PTH predicts",
-      "Lifelong treatment from day one",
-      "Aim for high-normal calcium",
-      "Vitamin D status is irrelevant",
-      "Prevention is impossible"
+      "Lifelong treatment from day one; nothing predicts it",
+      "Oral calcium aiming high-normal; unpredictable",
+      "Oral calcium; vitamin D status is irrelevant",
+      "Oral calcium and alfacalcidol; prevention is impossible"
      ],
      "a": 0,
      "ex": "A PTH level a few hours after surgery predicts who will become hypocalcaemic and who can go home. Mild symptoms: oral calcium (about 1 to 1.5 g elemental a day) with calcitriol or alfacalcidol (0.25 to 1 microgram daily), monitoring calcium. Without vitamin D the gut absorbs only 10% to 15% of dietary calcium (30% to 40% when replete), so correct it before surgery. Permanent hypoparathyroidism lasts beyond six months: lifelong calcium and active vitamin D, aiming for low-normal calcium to avoid hypercalciuria; recombinant PTH (palopegteriparatide) in selected cases. Prevention: capsular dissection, preserving glands with their blood supply, autotransplanting a devascularised gland, and near-infrared autofluorescence.",

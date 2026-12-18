@@ -33,10 +33,10 @@
      "q": "What is the plan?",
      "o": [
       "Rhinitis; saline and steroid spray",
-      "Septoplasty now",
-      "Turbinectomy",
-      "Long-term decongestant spray",
-      "MRI for tumour"
+      "Septal deviation; septoplasty now",
+      "Turbinate hypertrophy; turbinectomy",
+      "Rhinitis; long-term decongestant spray",
+      "Tumour; MRI"
      ],
      "a": 0,
      "ex": "Inflammatory obstruction from rhinitis and CRS fluctuates, alternates and is usually bilateral; structural obstruction from the septum and valves is fixed and often one-sided. Rhinitis: sneezing, itch, watery discharge; CRS: smell loss, facial pressure, discoloured discharge. Allergic rhinitis (one in five to a quarter of people) mainly swells the inferior turbinates and responds well to decongestant; CRS (one in ten) affects the middle meatus and responds less. Mucosal swelling that shrinks is reversible; deviation, spur or polyp does not change. Treat the mucosa first: saline irrigation and topical steroid for at least six to eight weeks, head bent forward and nozzle aimed away from the septum; then antihistamines, allergen avoidance, a leukotriene antagonist in selected patients, immunotherapy for confirmed allergy. Decongestants only for a few days. Treating the mucosa often settles symptoms despite a deviated septum.",
@@ -60,10 +60,10 @@
      "q": "How should he use the steroid spray, and what if endoscopy later shows middle meatal pus, polyps and smell loss?",
      "o": [
       "Head forward, nozzle away; CRS pathway",
-      "Head back, aim at the septum",
-      "Sniff hard, aim medially",
-      "Septoplasty for the polyps",
-      "Decongestant for months"
+      "Head back, aim at the septum; CRS pathway",
+      "Sniff hard, aim medially; septoplasty",
+      "Head forward; septoplasty for the polyps",
+      "Head back; decongestant for months"
      ],
      "a": 0,
      "ex": "The spray is used with the head bent forward and the nozzle aimed away from the septum. Middle meatal pus, polyps and smell loss mean chronic rhinosinusitis, treated on its own pathway; it affects the middle meatus and responds less to decongestant. The endoscope also shows the posterior septum, choanae and nasopharynx.",
@@ -212,20 +212,20 @@
      },
      "q": "What is right for each?",
      "o": [
-      "Scan, biopsy man; scan boy; remove FB",
-      "Steroid spray and review for all",
-      "Biopsy the boy's mass in clinic",
-      "Oral antibiotics for the child",
-      "Septoplasty for the woodworker first"
+      "Scan and biopsy the man; scan the boy; remove the foreign body",
+      "Steroid spray for the man; scan the boy; review the child",
+      "Scan and biopsy the man; biopsy the boy in clinic; oral antibiotics for the child",
+      "Septoplasty for the man; biopsy the boy in clinic; remove the foreign body",
+      "Steroid spray for the man; biopsy the boy in clinic; oral antibiotics for the child"
      ],
      "a": 0,
      "ex": "Unilateral obstruction with blood-stained discharge, pain, facial swelling, numbness, loose teeth, diplopia or a neck node suggests sinonasal or nasopharyngeal malignancy: endoscopy, MRI and CT, biopsy unless angiofibroma is suspected. An adolescent boy with unilateral obstruction and heavy epistaxis has juvenile angiofibroma until proven otherwise: contrast imaging first, do not biopsy in clinic. A child with unilateral foul discharge has a foreign body. Masses: polyps, antrochoanal polyp (older children and young adults), inverted papilloma, malignancy, angiofibroma; unilateral and progressive. CT for sinus disease or before surgery; MRI for suspected tumour. The woodworker needs endoscopy, CT and MRI, then biopsy (wood dust is linked to ethmoid adenocarcinoma); the child needs the foreign body removed, usually without imaging.",
      "no": [
       null,
-      "Red flags in each.",
-      "Pitfall: angiofibroma.",
-      "Foreign body until proven otherwise.",
-      "Malignancy suspected."
+      "The woodworker has red flags for malignancy (scan and biopsy); the child's unilateral discharge is a foreign body until proven otherwise.",
+      "Never biopsy a possible angiofibroma in clinic; the child has a foreign body until proven otherwise.",
+      "Malignancy is suspected in the woodworker; never biopsy the boy's mass in clinic (angiofibroma).",
+      "Red flags in each: scan and biopsy the man, scan the boy without biopsy, remove the foreign body."
      ],
      "f": [
       "rf1",
@@ -249,20 +249,20 @@
     {
      "q": "What is right for each?",
      "o": [
-      "Oral airway, CT, repair; adenoids; image first",
-      "Watch the newborn; neonates mouth-breathe",
-      "Biopsy the midline mass",
-      "Steroid spray alone; never refer",
-      "Decongestant for the newborn"
+      "Oral airway, CT, repair; adenoids assessed; image first",
+      "Watch, as neonates mouth-breathe; adenoids assessed; biopsy the mass",
+      "Oral airway, CT, repair; steroid spray, never refer; biopsy the mass",
+      "Decongestant drops; steroid spray, never refer; image first",
+      "Watch, as neonates mouth-breathe; steroid spray, never refer; biopsy the mass"
      ],
      "a": 0,
      "ex": "Neonates are obligate nasal breathers: bilateral choanal atresia causes cyclical cyanosis relieved by crying and needs an oral airway, CT and endoscopic repair; unilateral atresia presents later with unilateral discharge; rarer are piriform aperture stenosis, nasolacrimal duct cysts and midline masses (dermoid, glioma, encephalocele), which need imaging before intervention. Failure to pass a catheter through either nostril supports bilateral atresia; a midline mass enlarging on crying or jugular compression (Furstenberg sign) suggests an encephalocele: MRI and CT before any biopsy. In children the commonest cause of bilateral obstruction is adenoidal hypertrophy (mouth breathing, snoring, hyponasal speech); rhinitis is common; a unilateral foul discharge is a foreign body.",
      "no": [
       null,
-      "Obligate nasal breathers.",
-      "Possible encephalocele: image first.",
-      "Adenoidal hypertrophy needs assessment for adenoidectomy.",
-      "Bilateral atresia needs an airway."
+      "Neonates are obligate nasal breathers, so bilateral atresia needs an airway; a midline mass may be an encephalocele, so image first.",
+      "Adenoidal hypertrophy needs assessment for adenoidectomy; image a midline mass before any biopsy (encephalocele).",
+      "Bilateral atresia needs an oral airway, CT and repair; adenoidal hypertrophy needs assessment.",
+      "Obligate nasal breathers need an airway; assess the adenoids; image the midline mass first."
      ],
      "f": [
       "ch1",

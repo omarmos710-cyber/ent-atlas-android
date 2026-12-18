@@ -163,20 +163,20 @@
      },
      "q": "What is the next step, and which ossicular injury is commonest?",
      "o": [
-      "Accept the loss",
+      "Accept the loss; incudostapedial separation",
       "Explore; incudostapedial separation",
-      "A hearing aid is the only option",
-      "Stapedectomy",
-      "Grommet"
+      "A hearing aid only; stapes fracture",
+      "Stapedectomy; stapes fixation",
+      "Grommet; malleus fracture"
      ],
      "a": 1,
      "ex": "Haemotympanum clears in weeks. A conductive loss persisting at six to eight weeks suggests ossicular injury, which is explored and reconstructed. An ossicular injury gives a conductive loss of at least 30 dB. Incudostapedial joint separation is the commonest (about 80% of ossicular injuries), then dislocation of the incus, then fracture of the stapes crura.",
      "no": [
       "A persistent loss suggests ossicular injury, which can be repaired.",
       null,
-      "Reconstruction is possible.",
-      "Stapedectomy is for otosclerosis.",
-      "A grommet does not repair an ossicular injury."
+      "A persistent conductive loss is explored and reconstructed, and incudostapedial separation is the commonest injury.",
+      "Stapedectomy is for otosclerosis, and trauma most often separates the incudostapedial joint.",
+      "A grommet does not repair an ossicular injury, and incudostapedial separation is commonest."
      ],
      "f": [
       "m4",
@@ -461,19 +461,19 @@
      "q": "Classify the fracture and its hearing, decide on vascular imaging, and say how to manage the palsy.",
      "o": [
       "Violating, profound loss; CTA; as immediate onset",
-      "Sparing, conductive loss; no CTA; as immediate onset",
+      "Violating, profound loss; no CTA; as delayed onset",
       "Sparing, conductive loss; CTA; as delayed onset",
-      "Violating, profound loss; no CTA as no deficit; as delayed",
-      "Violating, profound loss; CTA; ENoG on day 1"
+      "Sparing, conductive loss; no CTA; as immediate onset",
+      "Sparing, conductive loss; no CTA; ENoG on day 1"
      ],
      "a": 0,
      "ex": "Classify by the otic capsule: violating fractures (2.5 to 6%) cause sensorineural loss almost always, facial palsy in 30 to 50%, more CSF leaks and lifelong meningitis risk; sparing fractures cause conductive or mixed loss and palsy in 6 to 14%. Pneumolabyrinth predicts profound loss. Carotid canal fractures carry carotid injury in 18 to 35%; CT angiography in most centres and always with any neurological deficit. Temporal bone CT is for palsy, leak, vascular injury, a disrupted canal roof or planned surgery, not hearing loss alone. Palsy about 7% overall; delayed onset (73% of palsies) recovers well; up to 10% have unknown onset because nobody looked before intubation, and they are managed as immediate. Even in coma, a grimace to pain or a corneal reflex shows facial movement. The perigeniculate region is injured in 80 to 93%.",
      "no": [
       null,
-      "The capsule is broken; carotid canal fracture needs CTA.",
-      "Capsule broken: sensorineural; unknown onset is managed as immediate.",
-      "Intubated, so a deficit cannot be excluded; unknown onset as immediate.",
-      "ENoG cannot separate block from transection before day 3."
+      "Intubated, a deficit cannot be excluded, so the carotid canal fracture needs CTA; unknown onset is managed as immediate.",
+      "The capsule is broken, so the loss is sensorineural; unknown onset is managed as immediate.",
+      "The capsule is broken (sensorineural loss); a carotid canal fracture needs CTA.",
+      "The capsule is broken; the carotid canal fracture needs CTA; ENoG cannot separate block from transection before day 3."
      ],
      "f": [
       "cu_ct",
