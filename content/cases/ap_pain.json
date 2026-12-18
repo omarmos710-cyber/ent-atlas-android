@@ -62,10 +62,10 @@
      "q": "How is she treated?",
      "o": [
       "Triptan acutely; preventive if needed",
-      "A longer course of antibiotics",
-      "Functional endoscopic sinus surgery",
-      "Daily triptans to stop attacks",
-      "Topiramate without contraception counselling"
+      "A longer course of antibiotics; decongestant",
+      "Functional endoscopic sinus surgery; then triptan",
+      "Daily triptans to stop attacks; no preventive",
+      "Triptan acutely; topiramate without contraception counselling"
      ],
      "a": 0,
      "ex": "Acute: NSAIDs for mild attacks; triptans (with or without naproxen) with antiemetics for moderate to severe; dexamethasone reduces early recurrence; triptans on no more than a few days a week to avoid medication-overuse headache. Prevention: propranolol, topiramate (contraindicated in pregnancy) or amitriptyline first; then candesartan, botulinum toxin for chronic migraine, CGRP antibodies for refractory cases. A triptan trial while awaiting neurology is reasonable (sumatriptan 50 mg, rizatriptan 10 mg or eletriptan 40 mg; a second dose only if the migraine returns), avoiding ischaemic heart disease, vasospasm, peripheral vascular disease, uncontrolled hypertension and previous stroke. Topiramate needs the pregnancy prevention programme in women who could become pregnant; CGRP antibodies or atogepant after three failed preventives.",
@@ -172,10 +172,10 @@
      },
      "q": "What is it, and what must be done?",
      "o": [
-      "Trigeminal neuralgia; MRI; carbamazepine",
+      "Trigeminal neuralgia; MRI, then carbamazepine",
       "Dental abscess; extract",
-      "Persistent idiopathic facial pain",
-      "Glossopharyngeal neuralgia",
+      "Persistent idiopathic facial pain; amitriptyline",
+      "Glossopharyngeal neuralgia; carbamazepine",
       "Trigeminal neuralgia; MVD first"
      ],
      "a": 0,
@@ -322,10 +322,10 @@
      "q": "Which diagnoses and treatments fit?",
      "o": [
       "PHN (topical lidocaine); PIFP (avoid procedures)",
-      "PHN: antivirals now prevent it",
-      "PIFP: re-do the root canal",
-      "PHN most often in V3",
-      "PIFP: carbamazepine as for shocks"
+      "PHN (antivirals now prevent it); PIFP (avoid procedures)",
+      "PHN (topical lidocaine); PIFP (re-do the root canal)",
+      "PHN most often in V3; PIFP (carbamazepine)",
+      "PHN (antivirals now prevent it); PIFP (carbamazepine as for shocks)"
      ],
      "a": 0,
      "ex": "Post-herpetic neuralgia is pain persisting 3 months after zoster rash; most trigeminal zoster is ophthalmic (about 80%); antivirals within 72 hours shorten the rash but may not prevent neuralgia; topical 5% lidocaine was the most effective and tolerable topical, gabapentin and pregabalin are licensed (a 50% fall may take 2 to 3 months), tricyclics work but are poorly tolerated; consider vaccination. Post-traumatic trigeminal neuropathy (inferior alveolar, mental, lingual injury): only about 3% become painful. Persistent idiopathic facial pain: daily facial or oral pain over 2 hours a day for more than 3 months, poorly localised, dull, not in one nerve, no deficit, sleep usually undisturbed; often after minor dental or ENT procedures; avoid further procedures; treat as neuropathic pain (amitriptyline 10 to 150 mg, duloxetine 60 mg, gabapentin or pregabalin). Painful post-traumatic trigeminal neuropathy is excluded here because the pain is poorly localised, not in one nerve territory, and there is no sensory deficit.",
@@ -333,8 +333,8 @@
       null,
       "Antivirals within 72 hours of rash; may not prevent PHN.",
       "Avoid further procedures.",
-      "Ophthalmic about 80%.",
-      "Treat as neuropathic: amitriptyline, duloxetine, gabapentin."
+      "Trigeminal zoster is ophthalmic in about 80%, and PIFP is not treated as shock-like neuralgia.",
+      "Antivirals may not prevent PHN, and PIFP is not treated with carbamazepine as for shocks."
      ],
      "f": [
       "ne1",

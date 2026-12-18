@@ -90,10 +90,10 @@
      "q": "Classic Hodgkin is confirmed. How is she staged?",
      "o": [
       "FDG PET-CT; no marrow biopsy needed",
-      "Chest film and marrow biopsy",
-      "CT only",
-      "MRI neck alone",
-      "No staging needed"
+      "Chest film; marrow biopsy",
+      "CT only; marrow biopsy",
+      "MRI neck alone; no marrow biopsy",
+      "No staging needed; treat now"
      ],
      "a": 0,
      "ex": "FDG PET-CT of chest, abdomen and pelvis is the staging test of choice (sensitivity about 97%), changing management in a tenth to a third; no chest radiograph; no bone marrow biopsy in Hodgkin staged by PET-CT; the surgeon can order it to save time. Ann Arbor with Cotswolds: I one region (Waldeyer's ring counts), II two or more regions on one side of the diaphragm, III both sides, IV extranodal; A or B symptoms, E limited contiguous extranodal, X bulk (over a third of chest width or over 10 cm).",
@@ -147,10 +147,10 @@
      "q": "Which statement about treatment is correct?",
      "o": [
       "Combined chemo and RT; interim PET guides it",
-      "Extended-field radiotherapy alone",
-      "Surgery to remove the nodes",
-      "Bulky early disease needs only two ABVD",
-      "Interim PET is useless"
+      "Extended-field radiotherapy alone; no PET",
+      "Surgery to remove the nodes; then radiotherapy",
+      "Two ABVD for bulky early disease; PET only at the end",
+      "Combined chemo and RT; interim PET is useless"
      ],
      "a": 0,
      "ex": "Early favourable (no B symptoms, bulk, three or more sites, extranodal disease, raised ESR): two ABVD and 20 Gy involved-field radiotherapy (HD10); chemotherapy alone avoids late radiation deaths (young women, smokers, heart risk). Early unfavourable: four ABVD and 30 Gy; bulky early disease gets combined treatment. Advanced: six ABVD (about 70% cured), escalated BEACOPP (more control; sterility, leukaemia), brentuximab-AVD (ECHELON-1: 6-year survival 94% against 89%). Interim PET after two or three cycles predicts outcome (2-year PFS 13% if positive, 95% if negative); negative allows dropping radiotherapy (RAPID, H10) or bleomycin (RATHL). Results: 90% to 95% non-bulky I-II, about 80% bulky I-II, about 70% III-IV. Relapsed or refractory disease (10% to 20%): salvage then autologous transplant, brentuximab, PD-1 inhibitors.",
@@ -158,7 +158,7 @@
       null,
       "Obsolete.",
       "Surgery cures none.",
-      "Bulky early disease is unfavourable: four cycles plus radiotherapy, not two.",
+      "Bulky early disease is unfavourable (four ABVD plus radiotherapy), and interim PET guides treatment.",
       "It predicts outcome and adapts therapy."
      ],
      "f": [
@@ -229,10 +229,10 @@
      "q": "DLBCL, stage II, LDH raised, age 64, PS 1. How is it treated?",
      "o": [
       "R-CHOP; RT guided by interim PET",
-      "Involved-field radiotherapy alone",
-      "Surgical excision of all disease",
-      "Watch and wait",
-      "CAR-T cells as first line"
+      "Involved-field radiotherapy alone; PET to follow",
+      "Surgical excision of all disease; then R-CHOP",
+      "Watch and wait; treat if it grows",
+      "CAR-T cells as first line; no radiotherapy"
      ],
      "a": 0,
      "ex": "DLBCL is the commonest NHL. Revised IPI: age over 60, PS 2 or more, stage III-IV, more than one extranodal site, raised LDH (no factors about 94% 4-year survival, three or more about 55%); activated B-cell type and double hit (MYC with BCL2 or BCL6) do worse. Limited stage: R-CHOP for three to six cycles with or without involved-field radiotherapy; interim PET helps decide who can omit radiotherapy (sparing dry mouth and taste loss); radiotherapy alone is not recommended. Advanced: six R-CHOP; pola-R-CHP for intermediate and high risk; R-miniCHOP over 80; intensive regimens for double hit. About 55% to 60% are cured first time; relapse: anti-CD19 CAR-T (durable about 30%; cytokine release treated with tocilizumab), transplant, polatuzumab-BR, tafasitamab-lenalidomide, loncastuximab.",
@@ -349,11 +349,11 @@
     {
      "q": "It is lymphoblastic lymphoma. How is treatment started?",
      "o": [
-      "Inpatient; hydration, rasburicase, CNS prophylaxis",
-      "Outpatient chemotherapy next week",
-      "Radiotherapy alone",
-      "R-CHOP without CNS prophylaxis",
-      "Surgical debulking"
+      "Inpatient with hydration and rasburicase; CNS prophylaxis",
+      "Outpatient chemotherapy next week; CNS prophylaxis",
+      "Radiotherapy alone; hydration",
+      "Inpatient; R-CHOP without CNS prophylaxis",
+      "Surgical debulking; then chemotherapy"
      ],
      "a": 0,
      "ex": "Treatment is like acute leukaemia: intensive chemotherapy with CNS prophylaxis (intrathecal methotrexate and cytarabine), adding rituximab in Burkitt lymphoma. Tumours melt within days, so start as an inpatient with hydration and allopurinol or rasburicase to prevent tumour lysis.",
@@ -406,10 +406,10 @@
      "q": "How are the two types treated?",
      "o": [
       "DLBCL R-CHOP plus RT; MALT 24 Gy RT",
-      "Thyroidectomy for both",
-      "MALT needs 50 Gy",
-      "Observation for DLBCL",
-      "Radioiodine"
+      "Thyroidectomy for both; then radiotherapy",
+      "DLBCL R-CHOP; MALT needs 50 Gy",
+      "Observation for DLBCL; MALT 24 Gy RT",
+      "Radioiodine for both; observation"
      ],
      "a": 0,
      "ex": "DLBCL is treated as nodal DLBCL (R-CHOP with radiotherapy for early stage); surgery has no role; 10-year survival about 60%. Stage IE-IIE MALT lymphoma: involved-field radiotherapy (24 Gy as good as higher doses), 10-year recurrence-free about 95%; after incidental thyroidectomy, radiotherapy if the margin is involved, otherwise radiotherapy or observation. Check thyroid function after neck radiotherapy.",
@@ -439,17 +439,17 @@
      "q": "How is it treated and followed?",
      "o": [
       "24 Gy radiotherapy; lifelong follow-up",
-      "Bilateral total parotidectomy",
-      "R-CHOP",
-      "Discharge after treatment",
-      "Bendamustine-rituximab for all stages"
+      "Bilateral total parotidectomy; follow for a year",
+      "R-CHOP; follow for five years",
+      "24 Gy radiotherapy; discharge after treatment",
+      "Bendamustine-rituximab for all stages; discharge at five years"
      ],
      "a": 0,
      "ex": "Salivary lymphoma is under 2% of salivary malignancies and about 12% of head and neck extranodal lymphomas; parotid most. MALT 60% to 70% (often several glands, rarely nodes; linked with Sjögren and hepatitis C with cryoglobulinaemia; some advise upper GI endoscopy), DLBCL 20% to 30% (treated as nodal). Stage IE-IIE MALT: radiotherapy 24 Gy, 10-year disease-specific survival about 71%; at least a third relapse, usually elsewhere and late, so follow up for life and irradiate new sites; advanced: rituximab alone or with bendamustine or CVP. MALT lymphoma: about a third occur in the head and neck, linked with Hashimoto and Sjögren, which it may precede. NHL risks include infections (EBV, H. pylori, hepatitis C) and autoimmune disease.",
      "no": [
       null,
-      "Radiotherapy for localised MALT.",
-      "For DLBCL.",
+      "Localised MALT gets 24 Gy radiotherapy, and late relapse means lifelong follow-up.",
+      "R-CHOP is for DLBCL, and MALT needs lifelong follow-up because it relapses late.",
       "A third relapse late elsewhere.",
       "Systemic therapy is for advanced disease; localised MALT gets 24 Gy."
      ],
@@ -531,10 +531,10 @@
      "q": "Which choice is correct?",
      "o": [
       "Core if open biopsy impractical; open if non-diagnostic",
-      "FNA alone for every first diagnosis",
-      "Biopsy only the smallest node",
-      "Only a necrotic node",
-      "Delay biopsy a week after steroids"
+      "FNA alone for every first diagnosis; core if FNA fails",
+      "Core of the smallest node; open if non-diagnostic",
+      "Core of a necrotic node only; open if non-diagnostic",
+      "Delay biopsy a week after steroids; then core"
      ],
      "a": 0,
      "ex": "Choose the largest node, or one growing faster than the rest (to catch transformation), or a necrotic node plus a non-necrotic one; one site is usually enough. FNA loses architecture; acceptable for relapse and for small lymphocytic and lymphoblastic lymphoma. Core biopsy (12 to 16 gauge, several cores from periphery and centre) is diagnostic in about 80% to 95% (sensitivity about 92% against about 74% for FNA); use it when open biopsy is impractical and go to open biopsy if non-diagnostic. Open excision or incision remains the gold standard. The WHO classification groups lymphomas by morphology, immunophenotype, genetics and clinical features, not by site. Non-Hodgkin is staged by Lugano (limited I-II, advanced III-IV; Waldeyer's ring nodal) with LDH, blood count, liver, renal function, calcium and performance status.",

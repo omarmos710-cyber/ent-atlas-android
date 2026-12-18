@@ -73,11 +73,11 @@
      "info": "Her automated ABR fails twice.",
      "q": "What are the targets and the next step?",
      "o": [
-      "Recheck at school age",
+      "Recheck at school age; aid by school entry",
       "ABR now; diagnose by 3, aid by 6 months",
-      "Wait for her to start talking",
-      "Hearing aids without testing",
-      "Repeat the OAE"
+      "Wait for her to start talking; then ABR",
+      "Hearing aids without testing; ABR later",
+      "Repeat the OAE; ABR if it fails again"
      ],
      "a": 1,
      "ex": "Because language is built on hearing in the first years, every newborn is screened, following the 1-3-6 rule: screen by one month, diagnose by three months, and start intervention by six months. The JCIH encourages 1-2-3 months in well-performing programmes. Repeat a failed screen, and if it fails again arrange a diagnostic ABR (ear-specific thresholds under natural sleep or sedation, with tone pips and tympanometry). Don't reassure. Reassuring parents after a failed screen is a named pitfall.",
@@ -376,10 +376,10 @@
      "q": "What is the first investigation for the cause, and how is it taken?",
      "o": [
       "Saliva or urine CMV PCR now; urine confirms",
-      "CT temporal bones first",
-      "GJB2 single gene first",
-      "CMV serology at 6 months",
-      "No tests until speech is delayed"
+      "CT temporal bones first; CMV later",
+      "GJB2 single gene first; then CMV",
+      "CMV serology at 6 months; blood confirms",
+      "No tests until speech is delayed; then CMV"
      ],
      "a": 0,
      "ex": "Congenital CMV affects 0.5 to 1.7% of newborns; loss in about a third of symptomatic and about 10% of asymptomatic babies; it progresses in about a fifth. Test saliva or urine PCR within 3 weeks of birth (postnatal infection does not deafen); saliva can be falsely positive from breast milk, so sample at least 90 minutes after a feed and confirm a positive with urine; after 3 weeks test the dried blood spot. Hearing-targeted testing (Utah) versus universal testing, which also finds babies who pass but lose hearing later (targeted testing missed 43%). Work-up order: CMV first, then genetics (exome found a cause in 41% of bilateral loss), then MRI if unexplained; imaging first in auditory neuropathy.",
@@ -399,10 +399,10 @@
      "q": "CMV is positive. What is the evidence on treatment?",
      "o": [
       "Proven if symptomatic; isolated unproven",
-      "Ganciclovir proven for isolated loss",
-      "Six weeks of valganciclovir equals six months",
-      "Treat any baby first found after 3 months",
-      "No toxicity monitoring needed"
+      "Ganciclovir proven for isolated loss; six weeks enough",
+      "Proven if symptomatic; six weeks equals six months",
+      "Treat any baby first found after 3 months; isolated loss responds well",
+      "Proven for all; no toxicity monitoring needed"
      ],
      "a": 0,
      "ex": "Six weeks of IV ganciclovir in babies with CNS disease: no worsening at 6 months against 41% untreated. Six months of oral valganciclovir started in the first month beat 6 weeks. Neutropenia is the main toxicity (grade 3 to 4 in 63% on ganciclovir). For isolated hearing loss there is no trial evidence, though the 2024 European consensus recommends treatment (grade C), so it is a specialist decision. Valganciclovir 16 mg/kg twice daily, with blood counts. Up to 20% of infected babies have lasting disability, hearing loss above all.",
@@ -466,11 +466,11 @@
     {
      "q": "Which genes and implications fit?",
      "o": [
-      "GJB2 recessive; POU3F4 gusher; STRC",
-      "Dominant GJB2; stapedotomy is fine",
-      "STRC for the cousins",
-      "Single GJB2 Sanger as first test",
-      "Mitochondrial for all"
+      "GJB2 recessive and POU3F4 gusher; STRC",
+      "Dominant GJB2; stapedotomy is fine for POU3F4",
+      "STRC for the cousins; POU3F4 gusher",
+      "Single GJB2 Sanger as the first test; STRC",
+      "Mitochondrial for all; no gusher risk"
      ],
      "a": 0,
      "ex": "Recessive: hearing parents, affected siblings, consanguinity; 25% recurrence. GJB2 (connexin 26) causes up to 50% of recessive severe-profound loss, stable and symmetric with normal temporal bones; excellent implant results. POU3F4 (DFNX2) gives mixed loss in boys with incomplete partition type III: stapes surgery or implant causes a gusher. STRC gives flat mild-moderate loss; deletions need copy-number testing; deletion of CATSPER2 adds male infertility. Others: SLC26A4 (EVA, Pendred), OTOF (auditory neuropathy, gene therapy), KCNQ4 (progressive high), TECTA (cookie-bite), WFS1 (low-frequency; Wolfram), COCH (mimics Meniere's), 1555A>G (aminoglycoside deafness). A hearing couple with one deaf child has about 17.5% recurrence risk. Testing: a multigene panel or exome next after audiometry (yield about 40%, nearly 60% in bilateral profound congenital loss); a VUS is not a diagnosis (trio analysis helps); discuss incidental and secondary findings; MLPA for copy number; counselling before and after.",
@@ -501,20 +501,20 @@
     {
      "q": "Which pairing is right?",
      "o": [
-      "BOR; HDR; Usher 1; NLRP3 (anakinra)",
-      "Waardenburg for the pits",
-      "Usher 2 for the night blindness",
-      "Alport for the tetany",
-      "NLRP3 untreatable"
+      "BOR and HDR; Usher 1 and NLRP3 (anakinra)",
+      "Waardenburg and HDR; Usher 1 and NLRP3 (anakinra)",
+      "BOR and Alport; Usher 2 and NLRP3 (anakinra)",
+      "Waardenburg and Alport; Usher 1 and NLRP3, untreatable",
+      "BOR and Alport; Usher 2 and NLRP3, untreatable"
      ],
      "a": 0,
      "ex": "Branchio-oto-renal: preauricular pits 82%, renal anomalies 25%, mixed loss; EYA1. HDR (Barakat, GATA3): hearing loss 97%, hypoparathyroidism 93%, renal 72%; check calcium. Usher type 1: profound congenital loss, absent vestibular function (late walking), retinitis pigmentosa in childhood (MYO7A); type 2 (USH2A, commonest) moderate-severe with normal balance; Usher presents as non-syndromic, so panels include it. NLRP3 autoinflammatory disease (Muckle-Wells or CAPS; DFNA34 when isolated): progressive high-frequency loss with enhancing cochlea; anakinra. Waardenburg: type 1 PAX3 with dystopia canthorum, type 4 with Hirschsprung (recessive). Stickler: retinal detachment in about 50%; ophthalmology mandatory. Pendred: goitre in the second decade; gene test, not perchlorate. JLNS: beta-blockers. Biotinidase: biotin. Refsum: phytanic acid. Alport (COL4A5): haematuria, renal failure, early ACE inhibitors. MIDD 3243A>G.",
      "no": [
       null,
-      "Pits with mixed loss suggest BOR; Waardenburg gives pigmentary signs and SN loss.",
-      "Absent vestibular function and profound loss: type 1.",
-      "Hypoparathyroidism: HDR (GATA3).",
-      "Anakinra halts and partly reverses it."
+      "Pits with mixed loss suggest BOR; Waardenburg gives pigmentary signs and sensorineural loss.",
+      "Hypoparathyroidism is HDR (GATA3), not Alport; absent vestibular function with profound loss is Usher type 1.",
+      "Pits with mixed loss are BOR; tetany means HDR, not Alport; NLRP3 disease responds to anakinra.",
+      "Tetany means HDR, not Alport; absent vestibular function with profound loss is Usher type 1; anakinra halts and partly reverses NLRP3 loss."
      ],
      "f": [
       "cu_sy"
@@ -541,11 +541,11 @@
      },
      "q": "What are they, and what matters for surgery?",
      "o": [
-      "Cavity (leak risk); IP-II; nerve: MRI",
-      "Michel aplasia for the first",
-      "IP-I for the second",
-      "Implant the 2 mm canal ear first",
-      "Lateral canal dysplasia for the first"
+      "Common cavity (leak risk) and IP-II; nerve needs MRI",
+      "Michel aplasia and IP-II; nerve needs MRI",
+      "Common cavity and IP-I; nerve needs MRI",
+      "Common cavity and IP-II; implant the 2 mm canal ear first",
+      "Lateral canal dysplasia and IP-I; nerve needs MRI"
      ],
      "a": 0,
      "ex": "About 20% of congenital sensorineural loss has a visible malformation; the rest are membranous (Scheibe). Most arrests fall between weeks 3 and 8: the earlier, the worse. Michel (week 3): no otic capsule, no implant (brainstem implant). Cochlear aplasia: brainstem implant. Common cavity: one cyst anterior to the canal, highest CSF leak risk; a dysplastic lateral canal lies posterior. Incomplete partition: IP-I cystic without modiolus (gusher, electrode into canal); IP-II normal basal turn with cystic apex, true Mondini, with EVA; IP-III septa without modiolus (POU3F4). An internal auditory canal under 3 mm suggests an absent or hypoplastic nerve; cochlear nerve aplasia is a common cause of single-sided deafness in children; MRI parasagittal through the canal. Implants in malformed ears: facial nerve anomaly 16%, gusher about 40%, electrode entering the canal (image before switch-on). Radiological canal dehiscence is common under 2 years and disappears; cochlear aqueduct enlargement is a myth; never biopsy an aberrant carotid.",
@@ -554,7 +554,7 @@
       "Michel has no otic capsule.",
       "IP-II: normal basal turn, cystic apex (Mondini).",
       "Nerve may be absent; MRI first.",
-      "That lies posterior to the canal."
+      "The lateral canal lies posterior; a normal basal turn with a cystic apex is IP-II."
      ],
      "f": [
       "cu_ml",
@@ -608,11 +608,11 @@
     {
      "q": "What is the work-up and repair?",
      "o": [
-      "CT temporal bones; pack vestibule; vaccinate",
-      "Antibiotics only; it is bad luck",
-      "Eustachian tube closure alone",
-      "Repair through the cochlear aqueduct",
-      "MRI brain only"
+      "CT temporal bones; pack the vestibule and vaccinate",
+      "Antibiotics only; bad luck",
+      "Eustachian tube closure alone; vaccinate",
+      "CT temporal bones; repair through the cochlear aqueduct",
+      "MRI brain only; vaccinate"
      ],
      "a": 0,
      "ex": "A transotic CSF leak needs two openings: subarachnoid space into the inner ear (usually a fundus defect of the internal auditory canal) and inner ear to middle ear (usually the footplate); common cavities carry the highest risk. Presents as recurrent meningitis (pneumococcus, meningococcus), often triggered by otitis media, or clear fluid behind the drum. Every child with recurrent meningitis needs CT of the temporal bones; after one episode an audiogram, then CT if abnormal. Repair: with hearing, tympanotomy and grafting; without hearing, remove the footplate and pack the vestibule with muscle, or obliterate; Eustachian tube closure alone is poor. Afterwards head up, acetazolamide, fluid restriction, sometimes a lumbar drain. Prevent with pneumococcal vaccination. Perilymph fistula in children is controversial; explore only a malformed ear with sudden loss after a clear event.",

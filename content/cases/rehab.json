@@ -485,19 +485,19 @@
      "q": "What fits?",
      "o": [
       "Power processor; two-stage with sleeper; remove abutment",
-      "Standard processor for 50 dB bone",
-      "Single-stage 3 mm countersunk fixture, CT",
-      "Leave the driven-in abutment",
-      "BCD contraindicated over 45 dB"
+      "Standard processor; two-stage with sleeper; leave the abutment",
+      "Power processor; single-stage countersunk, CT; leave the abutment",
+      "Standard processor; single-stage countersunk, CT; remove abutment",
+      "BCD contraindicated; single-stage countersunk, CT; leave the abutment"
      ],
      "a": 0,
      "ex": "Bone-conduction success depends on cochlear reserve: bone average under 45 dB, 89% improved; 46 to 60 dB, 61%; over 60 dB, 22%. Standard processors suit bone thresholds up to 45 dB, power up to 55 dB and super-power up to 65 dB. The air–bone gap closed to within 10 dB in 80%. Contraindications: bone worse than 65 dB with poor discrimination, or inability to care for the skin. Passive transcutaneous devices give 10 to 15 dB less output; Bonebridge needs a 9 mm well. In SSD patients preferred the device to a CROS but localisation does not improve. Children: softband by 6 months; percutaneous from about 18 months for bilateral loss, about 5 years for unilateral; two stages 6 to 9 months apart with 4 mm fixtures and a sleeper; no CT needed; complications frequent, traumatic fracture in 8%; an abutment driven into the skull is removed urgently and the sleeper activated within 6 weeks.",
      "no": [
       null,
-      "Standard suits up to 45 dB.",
-      "Two stages, 4 mm without countersinking, sleeper; no CT.",
-      "Remove it urgently.",
-      "Contraindicated worse than 65 dB with poor discrimination."
+      "Standard suits up to 45 dB; the driven-in abutment must be removed urgently.",
+      "Two stages, 4 mm without countersinking, with a sleeper and no CT; remove the driven-in abutment urgently.",
+      "Standard suits up to 45 dB; use two stages, 4 mm without countersinking, with a sleeper.",
+      "A BCD is contraindicated only worse than 65 dB with poor discrimination; two stages without countersinking; remove the abutment."
      ],
      "f": [
       "cu_bc1",
@@ -519,10 +519,10 @@
      "q": "Which statement is right?",
      "o": [
       "Soundbridge suits; satisfaction better than aids",
-      "Totally implantable devices need no battery surgery",
-      "Speech scores far better than aids",
-      "Vibroplasty only for pure SN loss",
-      "Esteem has no facial risk"
+      "Totally implantable devices need no battery surgery; speech similar to aids",
+      "Soundbridge suits; speech scores far better than aids",
+      "Vibroplasty only for pure SN loss; satisfaction better",
+      "Esteem has no facial risk; speech scores similar"
      ],
      "a": 0,
      "ex": "Conventional aids hit limits: feedback, distortion, occlusion (discomfort, autophony, otitis externa). Middle ear implants are electromagnetic (Vibrant Soundbridge floating mass transducer on the incus; MAXUM) or piezoelectric (Carina, Esteem). Soundbridge: moderate to severe sensorineural loss to about 70 dB, word score at least 50%, normal middle ear, over 18; functional gain better than aids especially at 2 to 6 kHz, speech similar, much better comfort and satisfaction. Vibroplasty on the round window or stapes serves conductive or mixed loss (gain near 30 dB). Totally implantable devices need battery replacement about every 5 years; Esteem: facial weakness 8%, taste change 30%. A review of 643 patients found them safe, at least as good as aids, preferred for satisfaction; steep high-frequency losses gained most.",
@@ -627,20 +627,20 @@
      },
      "q": "What is right for each?",
      "o": [
-      "MRI, implant early; MRI nerve; implant",
-      "Wait a year to see if hearing recovers",
-      "Implant the 1.4 mm canal child without MRI",
-      "Stapedotomy always beats implant here",
-      "Auditory neuropathy: implant without aid trial"
+      "MRI and implant early; MRI for the nerve; cochlear implant",
+      "MRI and implant early; implant without MRI; stapedotomy",
+      "Wait a year for recovery; MRI for the nerve; stapedotomy",
+      "Wait a year for recovery; implant without MRI; cochlear implant",
+      "Wait a year for recovery; implant without MRI; stapedotomy"
      ],
      "a": 0,
      "ex": "After meningitis, hearing may recover, but fibrosis can start within a month: repeat MRI and implant (both ears if both deaf) as soon as T2 signal is lost from the cochlea. Cochlear nerve deficiency: internal auditory canal 1.5 mm or less or a cochlear nerve canal under 1.4 mm; up to 20% of apparent auditory neuropathy; fewer than 20% benefit; MRI for every child with auditory neuropathy; try aids first; implants do well when the inner hair cells or synapse are at fault. Far-advanced otosclerosis (air over 85 dB, no bone conduction): implants usually beat stapedotomy plus aids; facial stimulation commoner. Older adults gain similar results. Shunt valves can be reset by MRI or the magnet. Michel aplasia is an absolute contraindication.",
      "no": [
       null,
-      "Fibrosis can start within a month.",
-      "MRI for nerve deficiency; fewer than 20% benefit.",
-      "Implants usually beat it without bone reserve.",
-      "Try aids first."
+      "A 1.4 mm canal needs MRI for nerve deficiency (fewer than 20% benefit); without bone reserve an implant usually beats stapedotomy.",
+      "Fibrosis can start within a month of meningitis, so image and implant early; without bone reserve an implant usually beats stapedotomy.",
+      "Fibrosis can start within a month of meningitis; a 1.4 mm canal needs MRI for nerve deficiency first.",
+      "Implant early after meningitis; MRI the narrow canal first; an implant usually beats stapedotomy without bone reserve."
      ],
      "f": [
       "cu_ci4"
@@ -660,20 +660,20 @@
     {
      "q": "What is right?",
      "o": [
-      "MRI, CI; late second implant helps less",
-      "A CROS aid restores binaural hearing",
-      "SSD implants harm the good ear",
-      "Sequential gap does not matter",
-      "A bone-conduction device restores localisation"
+      "MRI, then cochlear implant; a late second implant helps less",
+      "MRI, then cochlear implant; the gap does not matter",
+      "A CROS aid restores binaural hearing; a late second implant helps less",
+      "A bone-conduction device restores localisation; the gap does not matter",
+      "No implant, as it harms the good ear; the gap does not matter"
      ],
      "a": 0,
      "ex": "Single-sided deafness in children (FDA-approved implants from 5 years): unilateral loss affects language, attention and school; a CROS or bone-conduction device helps situationally but does not restore binaural hearing; cochlear nerve deficiency underlies up to half of congenital SSD, so MRI first; results best with shorter deafness. An implant improves speech in noise, localisation and quality of life, suppresses tinnitus and reverses cortical reorganisation within 3 months, beating BCD and CROS; UK practice tries a CROS first. Two implants restore head shadow, summation and squelch and localisation (error 24 to 29 degrees against 50 to 67); keep sequential intervals under a year; later second implants give less.",
      "no": [
       null,
-      "Helps situationally, not binaural.",
-      "No harm to the good ear.",
-      "Under a year is best.",
-      "Localisation does not improve."
+      "Under a year between implants is best; a late second implant helps less.",
+      "A CROS aid helps situationally but does not give binaural hearing.",
+      "Localisation does not improve with a bone-conduction device; under a year between implants is best.",
+      "Implanting single-sided deafness does not harm the good ear; under a year between implants is best."
      ],
      "f": [
       "cu_ci5"
@@ -700,20 +700,20 @@
      },
      "q": "What is right for each?",
      "o": [
-      "IV ceftriaxone; ease magnet; image",
-      "Oral amoxicillin and review in a week",
-      "Explant the device for magnet redness",
-      "Soft failure is psychological",
-      "Pneumococcal vaccine is not needed"
+      "IV ceftriaxone; ease the magnet; image",
+      "IV ceftriaxone; explant the device; reassure, it is psychological",
+      "Oral amoxicillin, review in a week; ease the magnet; reassure, it is psychological",
+      "Oral amoxicillin, review in a week; explant the device; image",
+      "Oral amoxicillin, review in a week; explant the device; reassure, it is psychological"
      ],
      "a": 0,
      "ex": "Pneumococcal meningitis occurred in 0.6% of implanted children in 2003; vaccinate per the national schedule at least 2 weeks before surgery. Complications 3 to 20%, under 5% major; revision in one series 8.3% (device failure 58%, migration 23%, infection 17%). Acute otitis media in the first 2 months: parenteral ceftriaxone; later oral co-amoxiclav; mastoiditis with abscess: early drainage with myringotomy and a grommet saves the device. Wound: redness at the magnet, rest it or use a weaker magnet; breakdown without pus, antibiotics and 12-hourly review; exposed device, washout and flap revision; uncontrolled infection, explant the receiver leaving the intracochlear lead. Soft failure: exclude external causes, otitis and autoimmune flares; image for migration or tip fold-over; re-implant; results usually match. Device failure affects 6 to 13% of children over time.",
      "no": [
       null,
-      "Parenteral in the first 2 months.",
-      "Rest the magnet, weaker magnet.",
-      "Image for fold-over; re-implant if needed.",
-      "Meningitis risk; vaccinate."
+      "Rest the magnet or use a weaker one rather than explant; soft failure needs imaging for fold-over and re-implantation if needed.",
+      "Parenteral antibiotics in the first 2 months after implantation; soft failure needs imaging, not reassurance.",
+      "Parenteral antibiotics in the first 2 months; rest the magnet or use a weaker one rather than explant.",
+      "Parenteral antibiotics early after implantation; ease the magnet; image a soft failure."
      ],
      "f": [
       "cu_ci6"
@@ -740,20 +740,20 @@
      },
      "q": "What is right?",
      "o": [
-      "ABI at first-side removal; child: try CI then ABI",
-      "Wait until both ears are deaf",
-      "ABI target is the inferior colliculus",
-      "Most NF2 ABI users get open-set speech",
-      "Children never get ABIs"
+      "ABI at first-side removal; child: try CI, then ABI",
+      "ABI at first-side removal; child: never an ABI",
+      "Wait until both ears are deaf; child: ABI first, skipping a CI trial",
+      "Wait until both ears are deaf; child: never an ABI",
+      "Most NF2 ABI users get open-set speech; child: a hearing aid trial only"
      ],
      "a": 0,
      "ex": "The auditory brainstem implant (first 1979 in NF2; FDA 2000 from 12 years) is usually placed at first-side tumour removal as a sleeper. Without tumour (nerve avulsion, ossification, aplasia, otosclerosis, facial stimulation) patients do better than in NF2. Consensus: 18 to 24 months for congenitally deaf children, and a trial of cochlear implantation first wherever any nerve may be present. The paddle goes to the cochlear nucleus through the foramen of Luschka between VII and IX (translabyrinthine or retrosigmoid), positioned by electrical ABR. Switch-on at about 6 weeks with cardiac monitoring. Complications: CSF leak, migration, non-auditory sensations up to 42%. NF2: 81% hear something; open-set recognition only about 10%.",
      "no": [
       null,
-      "Placed as a sleeper at first-side removal.",
-      "Cochlear nucleus via foramen of Luschka.",
-      "Only about 10%.",
-      "18 to 24 months; try CI first if any nerve."
+      "Children can have ABIs (18 to 24 months), after a CI trial if any nerve may exist.",
+      "The ABI is placed as a sleeper at first-side removal; try a CI first if a thin nerve may exist.",
+      "The ABI is placed as a sleeper at first-side removal, not when both ears are deaf; children can have ABIs after a CI trial.",
+      "Only about 10% of NF2 ABI users get open-set speech; with likely nerve aplasia, try a CI and then an ABI."
      ],
      "f": [
       "cu_ab"

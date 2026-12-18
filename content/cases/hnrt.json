@@ -41,11 +41,11 @@
     {
      "q": "What must happen before radiotherapy starts?",
      "o": [
-      "Extract bad teeth; stop smoking; treat anaemia",
+      "Extract bad teeth and stop smoking; treat anaemia",
       "Start now; extract teeth after treatment",
-      "Extract all teeth, healthy ones included",
-      "Erythropoietin to raise haemoglobin",
-      "Smoking does not matter"
+      "Extract all teeth, healthy ones included; stop smoking",
+      "Extract bad teeth; erythropoietin to raise haemoglobin",
+      "Extract bad teeth; smoking does not matter"
      ],
      "a": 0,
      "ex": "Prevention of osteoradionecrosis begins with dental assessment before radiotherapy: unsalvageable teeth are extracted at least two weeks before starting, healthy teeth kept, then fluoride and atraumatic dentistry for life; starting radiotherapy before the teeth are assessed is a pitfall. Oxygen fixes radiation damage, so hypoxic cells are two to three times more resistant: anaemia is corrected to about 12 g/dL and smoking stopped (erythropoietin worsened control). Before treatment the dietitian, speech and swallowing therapist and nurse specialist see the patient; prophylactic gastrostomy for selected high-risk patients.",
@@ -92,10 +92,10 @@
      "q": "Which cisplatin schedule is preferred?",
      "o": [
       "100 mg/m2 three-weekly; weekly 40 mg/m2 acceptable",
-      "Weekly 30 mg/m2",
-      "Cisplatin plus cetuximab",
-      "Induction TPF routinely, then chemoradiotherapy",
-      "Chemotherapy alone"
+      "Weekly 30 mg/m2; equal to three-weekly",
+      "Cisplatin plus cetuximab; improves control",
+      "Induction TPF routinely; then chemoradiotherapy",
+      "Chemotherapy alone; spares the mucosa"
      ],
      "a": 0,
      "ex": "Concurrent chemoradiation is the standard for locally advanced disease (MACH-NC: about 6.5% absolute 5-year survival gain, most from concurrent treatment). Cisplatin 100 mg/m2 on days 1, 22 and 43 is the trial standard; three-weekly where tolerated (a cumulative dose of at least 200 mg/m2); weekly 40 mg/m2 is an accepted alternative (JCOG1008 non-inferior postoperatively, with less toxicity); weekly 30 mg/m2 is avoided (Tata Memorial: locoregional control 73.1% against 58.5%). Adding other drugs adds toxicity rather than cure; mucositis must never be allowed to interrupt radiotherapy. Chemotherapy alone does not cure; adjuvant chemotherapy helps only in nasopharyngeal cancer.",
@@ -183,19 +183,19 @@
      "q": "Which radiation fits each job?",
      "o": [
       "Electrons for the lip; protons for skull base or children",
-      "Electrons for deep skull base tumours",
-      "Protons have a large exit dose",
-      "Megavoltage photons burn the skin most",
-      "Orthovoltage is the standard for deep tumours"
+      "Electrons for deep skull base tumours; photons for children",
+      "Protons have a large exit dose; electrons for the lip",
+      "Megavoltage photons burn the skin most; protons for the lip",
+      "Orthovoltage for deep tumours; protons have no role"
      ],
      "a": 0,
      "ex": "Most treatment uses megavoltage photons (4 to 25 MV) from a linear accelerator, sparing the skin because dose builds up below the surface. Electrons deposit dose near the surface and fall off sharply: skin, lip and superficial nodes over the cord. Protons deposit most energy at the Bragg peak with almost no exit dose: skull base, orbit, brainstem, re-irradiation and children (less second cancer risk); a phase 3 oropharyngeal trial found less gastrostomy dependence. Neutrons and carbon ions have high LET: salivary and radioresistant tumours (carbon ions for adenoid cystic). The Compton effect dominates therapy and is independent of atomic number.",
      "no": [
       null,
-      "They deposit dose near the surface.",
+      "Electrons deposit dose near the surface, and protons, not photons, are preferred for children.",
       "Bragg peak with almost no exit dose.",
-      "They spare the skin (Dmax below surface).",
-      "Megavoltage 4 to 25 MV linacs."
+      "Megavoltage photons spare the skin, and electrons, not protons, treat the lip.",
+      "Megavoltage (4 to 25 MV) photons treat deep tumours, and protons suit skull base and children."
      ],
      "f": [
       "rb1",
@@ -223,11 +223,11 @@
      },
      "q": "What does planning involve, and what does IMRT achieve?",
      "o": [
-      "Mask, CT with MRI, GTV-CTV-PTV and OARs; parotid sparing",
-      "Two parallel opposed fields",
-      "No organs at risk are contoured",
-      "Planning takes one day",
-      "Adaptive replanning weekly improves saliva"
+      "Mask with CT-MRI contouring; IMRT spares the parotids",
+      "Two parallel opposed fields; spares the parotids",
+      "No organs at risk are contoured; IMRT spares the cord only",
+      "Planning takes one day; IMRT spares the parotids",
+      "Mask and CT planning; weekly adaptive replanning improves saliva"
      ],
      "a": 0,
      "ex": "Planning: a thermoplastic mask with a mouth bite, planning CT fused with MRI or PET, contouring the GTV, the CTV (microscopic spread and nodal levels), the PTV (set-up margin) and organs at risk (spinal cord, brainstem, parotids, optic apparatus, cochlea, larynx, mandible, constrictors), dose calculation and daily image verification; simulation to treatment takes 10 to 14 days. IMRT uses inverse planning with modulated beams or arcs (VMAT, 3 to 5 minutes), curving dose around the cord and parotids, with a simultaneous integrated boost (70, 63 and 56 Gy). Keeping one parotid below a mean of 26 Gy preserves saliva (PARSPORT: grade 2 xerostomia at 12 months 74% to 38%); DARS spared constrictors under a mean 50 Gy. Common maxima: cord 45 Gy, brainstem 54, optic pathway 54, mandible 70. Weekly adaptive replanning did not improve saliva, so it is reserved for marked weight loss.",
@@ -373,16 +373,16 @@
      "q": "What is the standard non-surgical treatment, and is de-escalation an option?",
      "o": [
       "70 Gy with cisplatin; de-escalate only in trials",
-      "60 Gy alone",
-      "Radiotherapy with cetuximab instead",
-      "60 Gy with nivolumab",
-      "Radiotherapy with durvalumab"
+      "60 Gy alone; de-escalation is standard",
+      "Radiotherapy with cetuximab instead; as effective",
+      "60 Gy with nivolumab; proven in trials",
+      "Radiotherapy with durvalumab; better than cetuximab"
      ],
      "a": 0,
      "ex": "HPV-positive oropharyngeal cancer has a much better outlook (RTOG 0129: 3-year survival 82% against 57%); under 10 pack-years 5-year survival over 90%. Cetuximab substitution failed: RTOG 1016 (849): 5-year survival 84.6% with cisplatin against 77.9%; De-ESCALaTE agreed. HN002: 60 Gy with weekly cisplatin met its target, 60 Gy alone did not; HN005 closed for futility (2-year PFS 98.1% with 70 Gy and cisplatin), so ASTRO advises a full 70 Gy to gross tumour. E3311 after transoral surgery supported 50 Gy for intermediate risk (phase 2). De-escalation is done only within trials (PATHOS ongoing). Cetuximab is not a substitute for cisplatin; it is for platinum-unfit patients.",
      "no": [
       null,
-      "Accelerated 60 Gy alone missed its target (HN002).",
+      "Accelerated 60 Gy alone missed its target (HN002); de-escalation is only done in trials.",
       "Cisplatin beat cetuximab (RTOG 1016, De-ESCALaTE).",
       "HN005 closed for futility.",
       "Worse than cetuximab (HN004)."
@@ -398,10 +398,10 @@
      "q": "Twelve weeks after chemoradiotherapy, PET-CT shows complete response in the neck node. What next?",
      "o": [
       "Surveillance; no neck dissection",
-      "Planned neck dissection",
-      "Re-irradiate the neck",
-      "Adjuvant chemotherapy",
-      "Dissect any residual CT node despite negative PET"
+      "Planned neck dissection; residual cells are common",
+      "Re-irradiate the neck; boost the node",
+      "Adjuvant chemotherapy; lowers distant spread",
+      "Dissect any residual CT node; PET can miss disease"
      ],
      "a": 0,
      "ex": "After chemoradiation, PET-CT at 12 weeks decides the neck: dissection only for PET-positive residual disease (PET-NECK trial). Adjuvant chemotherapy after definitive treatment brings no benefit except in nasopharyngeal cancer.",
@@ -522,10 +522,10 @@
      "q": "What is the outlook, and when can metastases be resected?",
      "o": [
       "About a year now; lung metastases resectable",
-      "Median survival 5 years",
-      "Bone is the commonest site",
-      "Single agents give 70% response",
-      "Metastases are never treated locally"
+      "Median survival 5 years; lung metastases resectable",
+      "About a year; bone metastases resectable",
+      "Single agents give 70% response; metastases never treated locally",
+      "About a year; metastases are never treated locally"
      ],
      "a": 0,
      "ex": "30% to 50% of locally advanced cancers die of recurrence within 5 years; distant metastases are found clinically in a third (lung, then bone); median survival was historically 6 to 9 months, about 10 months with EXTREME and 13 to 15 months with first-line pembrolizumab. Poor prognosis: low performance status, poor nutrition, large burden, short disease-free interval, recurrence in an irradiated field. Isolated lung metastases may be resected (5-year survival 26.5% to 35.5%) or treated with SBRT. Single agents give 10% to 30% responses; weekly methotrexate is cheap and gentle.",
@@ -533,7 +533,7 @@
       null,
       "Far shorter: historically 6 to 9 months, about 10 to 15 months with EXTREME or pembrolizumab.",
       "Lung, then bone.",
-      "10% to 30%.",
+      "Single agents give 10% to 30% responses, and isolated lung metastases may be resected or treated with SBRT.",
       "Oligometastatic lung disease may be resected or treated with SBRT."
      ],
      "f": [
@@ -554,11 +554,11 @@
     {
      "q": "How should he be managed?",
      "o": [
-      "Analgesia, nutrition support, skin care; no break",
-      "Agree to a two-week break",
-      "Stop cisplatin and radiotherapy for good",
-      "Admit only if he develops a fever",
-      "Nil by mouth without feeding"
+      "Analgesia with nutrition and skin care; no break",
+      "Agree to a two-week break; analgesia",
+      "Stop cisplatin and radiotherapy for good; palliative care",
+      "Analgesia; admit only if he develops a fever",
+      "Nil by mouth without feeding; analgesia"
      ],
      "a": 0,
      "ex": "Acute effects appear from the second week: dermatitis from 2 weeks (worse with 5-FU; gentle washing without rubbing, no irritants, sun or unprescribed creams, some of which act as bolus), mucositis from 2 to 3 weeks (clinically significant in 64%, worse with chemotherapy) with pain, odynophagia and weight loss: hygiene, salt and bicarbonate rinses, topical anaesthetics, analgesia including opioids, candida treatment, dietitian, nasogastric or gastrostomy feeding. Mucositis must never interrupt radiotherapy: a 5-day delay cost 3.5% to 8% of local control. Weekly review of weight, counts, renal function, mucositis, skin and analgesia; admit for dehydration, neutropenic sepsis, aspiration or uncontrolled pain.",
@@ -590,11 +590,11 @@
     {
      "q": "Which statement about her late effects is correct?",
      "o": [
-      "Check TSH; jaw and swallow exercises; fluoride",
-      "Late effects are temporary",
-      "Xerostomia is permanent only above 70 Gy",
-      "Hypothyroidism is rare after neck RT",
-      "Pilocarpine works without residual gland"
+      "Check TSH; jaw and swallow exercises with fluoride",
+      "Late effects are temporary; no follow-up tests",
+      "Xerostomia is permanent only above 70 Gy; fluoride",
+      "Hypothyroidism is rare after neck RT; jaw exercises",
+      "Pilocarpine works without residual gland; check TSH"
      ],
      "a": 0,
      "ex": "Late effects are permanent and depend on dose per fraction and total dose. Xerostomia: temporary after about 10 Gy, permanent above a mean parotid dose of about 26 Gy; caries, candida, dysphagia; prevention by parotid-sparing IMRT and submandibular transfer; treatment with substitutes, sips, sour stimuli, pilocarpine or cevimeline for residual glands. Radiation caries: daily fluoride trays and lifelong dental care. Trismus: jaw exercises and devices. Dysphagia: constrictor fibrosis, stricture and aspiration ('use it or lose it' exercises throughout). Hypothyroidism in up to half (median 1.4 to 1.8 years): TSH every 6 to 12 months; forgetting TSH and audiometry is a pitfall. Also serous otitis, SNHL worse with cisplatin, laryngeal chondronecrosis, carotid atherosclerosis and second cancers.",
@@ -679,11 +679,11 @@
     {
      "q": "How is it treated?",
      "o": [
-      "Conservative, PENTOCLO; resection with fibula if advanced",
-      "Hyperbaric oxygen cures established ORN",
-      "Wide local excision without reconstruction",
-      "Immediate segmental resection in every case",
-      "Observation only"
+      "Conservative and PENTOCLO; resection with fibula if advanced",
+      "Hyperbaric oxygen; it cures established ORN",
+      "Wide local excision; no reconstruction needed",
+      "Immediate segmental resection; for every stage",
+      "Observation only; ORN heals on its own"
      ],
      "a": 0,
      "ex": "Conservative: irrigation, antibiotics and removal of loose sequestra. Medical: pentoxifylline and tocopherol with or without clodronate (PENTOCLO); hyperbaric oxygen in selected cases, though a randomised trial in established mandibular ORN found no benefit (healing 19% against 32% with placebo). Advanced: segmental resection and reconstruction with vascularised bone such as a fibula free flap.",
@@ -713,17 +713,17 @@
      "q": "Which statement about re-irradiation is correct?",
      "o": [
       "Salvage surgery first; second primary years later best",
-      "Re-irradiate within 6 months freely",
-      "Re-irradiation cures most",
-      "Toxicity is low",
-      "Surgery is never possible after RT"
+      "Re-irradiate within 6 months freely; low toxicity",
+      "Re-irradiation cures most; surgery is rarely possible",
+      "Toxicity is low; salvage surgery first",
+      "Surgery is never possible after RT; re-irradiate early"
      ],
      "a": 0,
      "ex": "Recurrence: salvage surgery is preferred. Re-irradiation (hyperfractionated with chemotherapy, SBRT or protons) cures a minority at high risk of toxicity; avoid re-irradiating within 6 months (radioresistant disease). RTOG 96-10: 2- and 5-year survival 15.2% and 3.8%, 7.6% treatment deaths, longer survival beyond a 1-year interval; carotid blowout after re-irradiation about 2.6%. The best candidates have a second primary many years after the first treatment.",
      "no": [
       null,
       "Avoid within 6 months (radioresistant).",
-      "Cures a minority (RTOG 96-10 5-year 3.8%).",
+      "Re-irradiation cures a minority (RTOG 96-10 5-year 3.8%); salvage surgery is preferred.",
       "7.6% treatment deaths; carotid blowout about 2.6%.",
       "Salvage surgery is preferred."
      ],
@@ -776,19 +776,19 @@
      "q": "Separately, a trainee is asked: what has the genetic biology of head and neck cancer taught?",
      "o": [
       "HPV-positive tumours have few changes; TP53 in 50 to 60%",
-      "HPV-negative tumours lack TP53 mutation",
-      "PI3K inhibitors transformed outcomes",
-      "Smoking does not affect HPV-positive prognosis",
-      "EGFR mutation drives most tumours"
+      "HPV-negative tumours lack TP53 mutation; EGFR mutation drives most",
+      "PI3K inhibitors transformed outcomes; HPV-positive tumours have many changes",
+      "Smoking does not affect HPV-positive prognosis; TP53 rare",
+      "EGFR mutation drives most tumours; PI3K inhibitors transformed outcomes"
      ],
      "a": 0,
      "ex": "TP53 is mutated in 50% to 60%; the PI3K-AKT-mTOR pathway is altered in 30% to 66% but its inhibitors disappointed; HPV-positive tumours have few genomic changes while HPV-negative ones carry TP53, NOTCH1, FAT1, PIK3CA, HRAS mutations and p16 loss. More than 10 pack-years worsen prognosis independently. EGFR is overexpressed in over 90% (worse prognosis) but rarely mutated; cetuximab benefit correlated with the rash, not EGFR level. Tipifarnib gave 55% responses in HRAS-mutant tumours.",
      "no": [
       null,
-      "TP53 mutated in HPV-negative tumours.",
-      "They disappointed.",
-      "Over 10 pack-years worsen it.",
-      "Overexpressed, rarely mutated."
+      "TP53 is mutated in HPV-negative tumours, and EGFR is overexpressed but rarely mutated.",
+      "PI3K inhibitors disappointed, and HPV-positive tumours have few genomic changes.",
+      "Over 10 pack-years worsen prognosis, and TP53 is mutated in 50% to 60%.",
+      "EGFR is overexpressed but rarely mutated, and PI3K inhibitors disappointed."
      ],
      "f": [
       "ta2",
@@ -845,17 +845,17 @@
      "q": "How is the T1a tumour treated by radiotherapy, and should chemotherapy be added?",
      "o": [
       "RT alone (55 Gy in 20) or laser; no chemo",
-      "Chemoradiotherapy with cisplatin",
-      "70 Gy in 35 with cisplatin",
-      "Total laryngectomy",
-      "Elective neck irradiation"
+      "Chemoradiotherapy with cisplatin; chemotherapy improves control",
+      "70 Gy in 35 with cisplatin; laser is inferior",
+      "Total laryngectomy; no chemotherapy",
+      "Radiotherapy with elective neck irradiation; no chemotherapy"
      ],
      "a": 0,
      "ex": "Early glottic cancer is treated by radiotherapy alone or transoral laser surgery, with control around 90% for T1. Doses: T1 55 Gy in 20 fractions (or 50 to 52.5 Gy in 16); T2 about 65 Gy in 30 or 63 Gy in 28. Early disease is single-modality treatment: adding chemotherapy to radiotherapy for T2N0 glottic cancer increased disease-specific mortality in a registry study.",
      "no": [
       null,
       "Adding chemotherapy to early glottic RT increased mortality.",
-      "That is for gross advanced disease.",
+      "70 Gy with cisplatin is for gross advanced disease, and laser gives similar control in T1.",
       "For T4a cartilage destruction.",
       "Not for T1 glottic."
      ],

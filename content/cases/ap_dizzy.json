@@ -74,10 +74,10 @@
      "q": "How is it treated?",
      "o": [
       "Epley manoeuvre; stop betahistine",
-      "Continue betahistine",
-      "MRI first",
-      "Long-term prochlorperazine",
-      "Lempert roll"
+      "Epley manoeuvre; continue betahistine",
+      "MRI first; then Epley",
+      "Long-term prochlorperazine; review",
+      "Lempert roll; continue betahistine"
      ],
      "a": 0,
      "ex": "Cure is a repositioning manoeuvre: Epley (or Semont) for the posterior canal; Lempert (barbecue) roll or Gufoni for the horizontal canal (diagnosed with the supine roll test: geotropic or apogeotropic horizontal nystagmus). Recurrence is common, so patients can be taught self-treatment. Medication has no role; atypical or refractory cases need MRI. The American guideline advises against routine imaging, vestibular testing and vestibular suppressants. Giving betahistine for BPPV instead of an Epley manoeuvre is a pitfall.",
@@ -86,7 +86,7 @@
       "Medication has no role; a pitfall.",
       "Only atypical or refractory.",
       "Delays compensation; no role.",
-      "For horizontal canal."
+      "The Lempert roll is for the horizontal canal, and medication has no role in BPPV."
      ],
      "f": [
       "bp1",
@@ -246,7 +246,7 @@
       "Posterior circulation stroke; MRI now",
       "Left labyrinthitis; sedate",
       "Left neuritis; weeks of sedatives",
-      "Right neuritis; mobilise early"
+      "Right neuritis; weeks of sedatives"
      ],
      "a": 0,
      "ex": "Head impulse test: the patient fixes on your nose while the head is turned briskly about 15 degrees to each side; a corrective saccade after a turn towards one side means that canal is weak. Peripheral nystagmus beats away from the affected ear. All three HINTS peripheral with ability to stand: vestibular neuritis (with hearing loss: labyrinthitis). Management: short-term vestibular sedatives and antiemetics (prochlorperazine, cyclizine) for no more than a few days, because continued sedatives slow compensation; fluids; early mobilisation with vestibular rehabilitation; a short course of oral steroids may be given early.",
@@ -255,7 +255,7 @@
       "All three HINTS peripheral; can stand.",
       "Hearing normal.",
       "Slow compensation.",
-      "Saccade on turning left: left canal weak."
+      "A saccade on turning left means the left canal is weak; sedatives slow compensation."
      ],
      "f": [
       "ex1",
@@ -379,20 +379,20 @@
     {
      "q": "Which pairing is correct?",
      "o": [
-      "SCD (VEMP, CT); paroxysmia (carbamazepine)",
-      "SCD: MRI only",
-      "Paroxysmia: acetazolamide",
-      "Bow hunter's: BPPV",
-      "Bow hunter's: carbamazepine"
+      "SCD: VEMP and CT; paroxysmia: carbamazepine",
+      "SCD: MRI only; paroxysmia: carbamazepine",
+      "SCD: MRI only; paroxysmia: acetazolamide",
+      "Bow hunter's: BPPV; paroxysmia: acetazolamide",
+      "Bow hunter's: carbamazepine; SCD: MRI only"
      ],
      "a": 0,
      "ex": "Superior canal dehiscence: vertigo with straining or loud sound, autophony and pulsatile tinnitus, low bone conduction thresholds; confirmed by VEMPs and CT. Perilymph fistula follows stapes surgery, head injury or barotrauma (fistula test on the tragus). Vestibular paroxysmia: a vascular loop compressing the eighth nerve, many brief spells a day, responds to carbamazepine. Episodic ataxia type 2 (CACNA1A) responds to acetazolamide. Vertigo with sustained head rotation to one side: vertebral artery compression (bow hunter's syndrome). Vertebrobasilar TIAs: minutes of vertigo with brainstem symptoms in vascular patients.",
      "no": [
       null,
       "CT and VEMPs.",
-      "Carbamazepine; acetazolamide for EA2.",
-      "Vertebral artery compression.",
-      "Vertebral artery compression on rotation; carbamazepine is for paroxysmia."
+      "SCD needs CT and VEMPs; paroxysmia takes carbamazepine (acetazolamide is for EA2).",
+      "Bow hunter's is vertebral artery compression; paroxysmia takes carbamazepine.",
+      "Bow hunter's is vertebral artery compression on rotation; SCD needs CT and VEMPs."
      ],
      "f": [
       "oe1",
@@ -414,9 +414,9 @@
     {
      "q": "What is it, and what helps?",
      "o": [
-      "PPPD; rehabilitation, CBT, SSRI; stop sedatives",
+      "PPPD; rehabilitation, CBT or SSRI, stopping sedatives",
       "Uncompensated loss; more sedatives",
-      "Bilateral loss",
+      "Bilateral loss; rehabilitation",
       "Vestibular migraine; triptan",
       "Recurrent neuritis; steroids"
      ],

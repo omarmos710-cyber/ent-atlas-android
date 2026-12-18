@@ -125,10 +125,10 @@
      "q": "Why do superpulsed and Q-switched modes reduce collateral damage?",
      "o": [
       "Pulses shorter than thermal relaxation; heat dissipates",
-      "They use more total energy",
-      "Pulses longer than thermal relaxation",
-      "They change the wavelength",
-      "They focus to a larger spot"
+      "They use more total energy; heat dissipates",
+      "Pulses longer than thermal relaxation; heat builds",
+      "They change the wavelength; less absorbed",
+      "They focus to a larger spot; less power density"
      ],
      "a": 0,
      "ex": "Exposure can be continuous (gated by a shutter), pulsed (0.05 to 0.5 s) or superpulsed and Q-switched, in which very short pulses are separated by intervals longer than the tissue's thermal relaxation time, so heat dissipates between pulses; a pulse much shorter than the thermal diffusion time ablates before heat spreads (the 'quick dump into a leaking bucket'). Flashlamp long pulses (about 0.5 ms to hundreds of ms) suit the pulsed dye laser; Q-switching (10 to 50 ns) blocks a mirror while inversion builds (Q-switched Nd:YAG for pigment); cavity dumping is shorter; mode locking gives picoseconds.",
@@ -165,10 +165,10 @@
      "q": "A child has papillomas on the folds and an adult has recurrent papillomas suited to office treatment. Which lasers fit?",
      "o": [
       "CO2 under GA; office KTP angiolytic",
-      "Nd:YAG for both",
-      "Er:YAG for both",
-      "Pulsed dye is still the main office laser",
-      "CO2 through an ordinary fibre in the office"
+      "Nd:YAG for both; deep coagulation",
+      "Er:YAG for both; precise ablation",
+      "CO2 under GA; pulsed dye in the office",
+      "CO2 under GA; CO2 through an ordinary fibre in the office"
      ],
      "a": 0,
      "ex": "Papillomatosis: CO2 excision (preferred by 92% of surgeons in 1995, though many paediatric surgeons now prefer the microdebrider), or office KTP for its vascular effect. KTP (532 nm, a crystal doubling Nd:YAG frequency) is absorbed by oxyhaemoglobin and melanin and passes down a fibre, even through a 3 mm paediatric bronchoscope or a flexible laryngoscope channel; the pulsed office angiolytic KTP is now the best available office laser. Thulium (2013 nm, water) suits office and TORS, with better haemostasis than CO2 but more ablative than KTP. The pulsed dye laser was the first office laryngeal laser until production for that use stopped. CO2 cannot pass through ordinary fibres: it uses an articulated arm to a micromanipulator or a hollow waveguide; CO2 and Nd:YAG are invisible, so a red helium-neon aiming beam is used.",
@@ -257,10 +257,10 @@
      "q": "Which eye protection applies, and why?",
      "o": [
       "Clear for CO2 (cornea); amber for KTP, green-blue for Nd:YAG",
-      "Any sunglasses for all lasers",
-      "CO2 burns the retina",
-      "Only the surgeon needs protection",
-      "No protection for Nd:YAG with filters"
+      "Any sunglasses for all lasers; the surgeon only",
+      "CO2 burns the retina; amber for KTP, green-blue for Nd:YAG",
+      "Clear for CO2; only the surgeon needs protection",
+      "Clear for CO2; no protection for Nd:YAG with filters"
      ],
      "a": 0,
      "ex": "Goggles for everyone including the patient, wavelength-specific: clear glass or plastic for CO2; orange or amber for argon and KTP; green-blue for Nd:YAG. Visible and near-infrared lasers (400 to 1400 nm) pass the transparent media and burn the retina; CO2 and far-infrared are absorbed at the front and burn the cornea; chronic exposure risks corneal and lens opacities. The surgeon is protected by the microscope optics (CO2), a shuttering filter (KTP) and bronchoscope filters (Nd:YAG), with others in side shields because a broken fibre can send the beam anywhere. Patient: eyes taped with double saline pads, skin under wet towels (a dry layer next to skin), teeth with gauze or a metal tray. Two suctions (smoke and blood) with filters; continuous with a closed circuit, intermittent with jet; the plume may be mutagenic and carries HPV. Organisation: a laser safety officer and committee, credentialing, training, a sign on a closed door with spare glasses; giving the wrong goggles is a pitfall.",
@@ -363,10 +363,10 @@
      "q": "A man with field cancerisation of the oral mucosa is offered PDT. How does it work, and what must he avoid?",
      "o": [
       "Sensitiser plus red light; avoid sun for weeks",
-      "Direct heat vaporisation of mucosa",
-      "Light alone, without a sensitiser",
-      "Blue 415 nm light from an endoscope",
-      "Sunlight helps healing afterwards"
+      "Direct heat vaporises the mucosa; no precautions",
+      "Light alone, without a sensitiser; avoid sun",
+      "Blue 415 nm light from an endoscope; avoid bright light for a day",
+      "Sensitiser plus red light; sunlight helps healing afterwards"
      ],
      "a": 0,
      "ex": "Photodynamic therapy: a photosensitiser given systemically (porphyrins, temoporfin) or topically to skin (aminolaevulinic acid) concentrates in tumour cells; light around 630 to 652 nm generates oxygen free radicals that kill them. Uses: superficial cancers of skin, oral cavity and larynx, field cancerisation and palliation. After a systemic photosensitiser patients avoid sunlight for weeks (about two with temoporfin, a month or more with porfimer); after topical aminolaevulinic acid only about 48 hours.",
@@ -426,17 +426,17 @@
      "q": "His turbinates are treated with radiofrequency; later, after a sleep study and DISE show tongue-base obstruction, tongue-base RFA is considered. How does RFA work, and what must be respected?",
      "o": [
       "Coagulates, then fibrosis; spare hypoglossal",
-      "Vaporises tissue at about 300°C",
-      "Shrinks the tongue base instantly",
-      "Needs GA and admission every time",
-      "Hypoglossal bundle is superficial"
+      "Vaporises tissue at about 300°C; treat the midline only",
+      "Shrinks the tongue base instantly; hypoglossal is superficial",
+      "Coagulates, then fibrosis; needs GA and admission every time",
+      "Coagulates; the hypoglossal bundle is superficial"
      ],
      "a": 0,
      "ex": "Radiofrequency ablation passes a high-frequency current (about 350 kHz to 4 MHz, commonly 460 kHz) through a probe within the tissue; ionic agitation heats it to about 70 to 85 C, coagulating without charring, and fibrosis over three to six weeks shrinks it. Uses: turbinates, soft palate and tongue base in snoring and OSA, tonsil reduction, lingual thyroid, thyroid nodules, microcystic lymphatic malformations. At the tongue base respect the hypoglossal neurovascular bundle, about 2.7 cm deep and 1.6 cm lateral to the foramen caecum. Done as an outpatient, little pain, repeatable.",
      "no": [
       null,
       "It coagulates without charring at 70 to 85 C.",
-      "Fibrosis shrinks over three to six weeks.",
+      "Fibrosis shrinks tissue over three to six weeks, and the hypoglossal bundle lies about 2.7 cm deep.",
       "Outpatient and repeatable.",
       "It lies about 2.7 cm deep and 1.6 cm lateral to the foramen caecum."
      ],
@@ -466,10 +466,10 @@
      "q": "How is cryotherapy done, and why does it suit him?",
      "o": [
       "Freeze fast, thaw slowly, repeat; safe on warfarin",
-      "Freeze slowly, thaw fast",
-      "Contraindicated over cartilage",
-      "Gives histology and margins",
-      "Needs GA and causes keloid"
+      "Freeze slowly, thaw fast; safe on warfarin",
+      "Contraindicated over cartilage; freeze fast",
+      "Gives histology and margins; freeze fast, thaw slowly",
+      "Needs GA and causes keloid; repeat"
      ],
      "a": 0,
      "ex": "Cryogens: liquid nitrogen by spray or probe down to -196 C; nitrous oxide and CO2 probes using the Joule-Thomson effect reach about -70 C or below. Freeze rapidly to -20 to -30 C or colder, thaw slowly, repeat, with a margin and a thermocouple if needed. Cells die from ice crystals and dehydration, lipoprotein denaturation, thermal shock and vascular stasis with microthrombosis (why vascular lesions respond well), perhaps with cryoimmunisation; slough separates in three to six weeks and heals with little scarring. Treats vascular malformations and selected haemangiomas (oral propranolol is first-line for infantile haemangioma), leukoplakia, actinic keratosis, Bowen's and small superficial low-risk-site BCC with over 90% cure, including over cartilage; not for high-risk sites or morphoeic BCC. Advantages: outpatient, safe in bleeding disorders, little pain, no keloid, cheap; limits: no histology or margins, imprecise depth, hypopigmentation, hair loss, unsuitable for recurrent or ill-defined cancers. Treating an undiagnosed lesion without biopsy is a pitfall.",
@@ -477,7 +477,7 @@
       null,
       "Freeze rapidly, thaw slowly.",
       "Cartilage resists freezing.",
-      "No histology or margin control.",
+      "The cycle is right, but cryotherapy gives no histology or margin control.",
       "Outpatient, no keloid."
      ],
      "f": [
@@ -507,11 +507,11 @@
      },
      "q": "How does it work, and where is it used in ENT?",
      "o": [
-      "100% O2 at 2 to 2.5 ATA; NOE, ORN adjunct, flaps, SSNHL",
-      "Air at normal pressure",
-      "Proven to prevent ORN after extraction",
-      "A single session cures",
-      "For SSNHL only after a year"
+      "100% oxygen at 2 to 2.5 ATA; NOE, ORN adjunct, flaps, SSNHL",
+      "Air at normal pressure; NOE, ORN adjunct, flaps",
+      "100% oxygen; proven to prevent ORN after extraction",
+      "100% oxygen at 2 to 2.5 ATA; a single session cures",
+      "100% oxygen; SSNHL only after a year"
      ],
      "a": 0,
      "ex": "Breathing 100% oxygen at more than one atmosphere absolute, usually 2.0 to 2.5 ATA for 90 to 120 minutes over 10 to 40 sessions, raises dissolved oxygen several-fold, stimulating angiogenesis and fibroblasts, improving leucocyte killing, reducing oedema and shrinking bubbles. ENT uses: osteoradionecrosis and radiation injury (an adjunct with mixed evidence; Marx's protocol supported it before extraction, but the HOPON trial found no reduction; pentoxifylline-tocopherol is an alternative), refractory necrotising otitis externa and skull base osteomyelitis, compromised flaps and grafts, sudden SNHL (with steroids within two weeks of onset, or as salvage within one month; mainly severe to profound loss). Outside ENT: decompression sickness, air embolism, CO poisoning, necrotising fasciitis.",
@@ -531,19 +531,19 @@
      "q": "What complications and contraindications apply?",
      "o": [
       "Ear barotrauma commonest; untreated pneumothorax absolute",
-      "Oxygen seizures are the commonest complication",
-      "Epilepsy is an absolute contraindication",
-      "Previous bleomycin is no concern",
-      "Eustachian dysfunction is an absolute contraindication"
+      "Oxygen seizures commonest; pneumothorax is no concern",
+      "Ear barotrauma commonest; epilepsy absolute",
+      "Ear barotrauma commonest; previous bleomycin is no concern",
+      "Oxygen seizures commonest; Eustachian dysfunction absolute"
      ],
      "a": 0,
      "ex": "Complications: middle ear barotrauma (commonest; may need grommets), sinus barotrauma, oxygen toxicity seizures, temporary myopia, claustrophobia. Absolute contraindication: an untreated pneumothorax. Relative: Eustachian tube dysfunction, upper respiratory infection, emphysema with bullae, uncontrolled epilepsy, previous bleomycin; concurrent doxorubicin, cisplatin or disulfiram is usually treated as absolute. Forgetting ear barotrauma is a pitfall.",
      "no": [
       null,
-      "Middle ear barotrauma is commonest.",
+      "Middle ear barotrauma is commonest, and an untreated pneumothorax is the absolute contraindication.",
       "Uncontrolled epilepsy is relative.",
       "A relative contraindication.",
-      "It is relative; grommets may be needed."
+      "Middle ear barotrauma is commonest, and Eustachian tube dysfunction is only relative."
      ],
      "f": [
       "hb2",
@@ -572,10 +572,10 @@
      "q": "How does narrow band imaging help, and what limits it?",
      "o": [
       "415 and 540 nm show IPCL; limited by radiation change",
-      "Uses 630 nm red light",
-      "Shows submucosal veins brown",
-      "Unaffected by secretions or keratosis",
-      "Less sensitive than white light"
+      "Uses 630 nm red light; limited by secretions",
+      "Shows submucosal veins brown; IPCL hidden",
+      "415 and 540 nm; unaffected by secretions or keratosis",
+      "Less sensitive than white light; unaffected by keratosis"
      ],
      "a": 0,
      "ex": "Narrow band imaging filters light into 415 nm (blue) and 540 nm (green) bands absorbed by haemoglobin and penetrating only superficially: superficial capillaries appear brown and submucosal veins cyan. Abnormal intraepithelial papillary capillary loops (dilated, tortuous, brown dots) mark dysplasia and early cancer. Uses: small cancers under 1 cm and second primaries, targeting biopsy, defining margins, surveillance after radiotherapy. Accuracy is reduced by secretions, bleeding, keratosis and post-radiation change. Meta-analyses show higher sensitivity than white light for laryngeal and pharyngeal cancer and dysplasia, and better margins in transoral laser surgery.",

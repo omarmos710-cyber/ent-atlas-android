@@ -317,11 +317,11 @@
     {
      "q": "Which complications must be considered over time?",
      "o": [
-      "None, because they are benign",
+      "None; they are benign",
       "Nerve palsies; metastasis with SDHB",
-      "Palsies arise only after surgery",
-      "Cholesteatoma formation",
-      "Otosclerosis"
+      "Palsies only after surgery; metastasis with SDHB",
+      "Cholesteatoma formation; nerve palsies",
+      "Otosclerosis; metastasis common"
      ],
      "a": 1,
      "ex": "The complications are catastrophic bleeding after biopsy in clinic, lower cranial nerve palsies from jugulare tumours or from surgery, and metastasis in a few, more often with SDHB mutations.",
@@ -330,7 +330,7 @@
       null,
       "Jugulare tumours cause palsies themselves.",
       "Cholesteatoma is not a complication of these tumours.",
-      "Otosclerosis is unrelated."
+      "Otosclerosis is unrelated, and metastasis is uncommon, more often with SDHB mutations."
      ],
      "f": [
       "g14",
@@ -379,11 +379,11 @@
      "info": "The biopsy shows squamous cell carcinoma.",
      "q": "Which work-up stages it?",
      "o": [
-      "Plain mastoid X-rays",
+      "Plain mastoid X-rays; Fisch staging",
       "HRCT, MRI, chest; Pittsburgh staging",
-      "PET-CT on its own",
-      "Lumbar puncture for cytology",
-      "An audiogram alone"
+      "PET-CT on its own; Pittsburgh staging",
+      "Lumbar puncture for cytology; MRI",
+      "An audiogram alone; no staging"
      ],
      "a": 1,
      "ex": "CT of the temporal bone shows erosion of the canal, middle ear, facial canal and temporomandibular joint. Contrast MRI shows dural and perineural spread, and the parotid and infratemporal fossa. CT or MRI of the neck, and CT chest or PET-CT, complete the staging. An audiogram and facial nerve grading give a baseline. The modified Pittsburgh system guides treatment.",

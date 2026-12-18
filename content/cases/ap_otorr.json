@@ -196,10 +196,10 @@
      "q": "What test confirms it, and what then?",
      "o": [
       "Beta-2 transferrin; HRCT for tegmen defect",
-      "Swab and quinolone ear drops",
-      "Glucose dipstick of the fluid only",
-      "Syringe the ear and look again",
-      "Prophylactic antibiotics and discharge"
+      "Swab; quinolone ear drops",
+      "Glucose dipstick of the fluid only; HRCT",
+      "Syringe the ear and look again; HRCT",
+      "Beta-2 transferrin; prophylactic antibiotics and discharge"
      ],
      "a": 0,
      "ex": "Clear, watery, profuse discharge worse on straining or bending forwards comes from the subarachnoid space: CSF otorrhoea after temporal bone fracture, surgery, erosive disease, or a spontaneous tegmen defect linked to raised intracranial pressure. Suspect it with copious watery discharge after grommet insertion or clear fluid pulsing at myringotomy. Confirmed by beta-2 transferrin; high-resolution CT looks for the defect in the middle fossa floor. Mucus discriminates: the canal has no mucous glands, so mucoid discharge means the middle ear is open. Management is conservative at first after trauma (head up, no straining or nose blowing, never syringe or pack the ear), with lumbar drainage or tegmen repair if it persists; spontaneous leaks need repair and treatment of raised intracranial pressure. A mastoid abscess, or a parotid or skin process, can discharge into the canal.",
@@ -208,7 +208,7 @@
       "Clear fluid after trauma is CSF.",
       "Beta-2 transferrin confirms.",
       "Do not irrigate a CSF leak.",
-      "Confirm with beta-2 transferrin and image first."
+      "Beta-2 transferrin is right, but HRCT must then look for the defect; discharge without imaging is wrong."
      ],
      "f": [
       "cs1",
@@ -237,20 +237,20 @@
      },
      "q": "What is right?",
      "o": [
-      "Short aminoglycoside course; quinolone; biopsy",
-      "Never use aminoglycoside drops",
-      "Oral antibiotics for grommet otorrhoea",
-      "Avulse the polyp in clinic",
-      "Tympanoplasty while wet"
+      "Short aminoglycoside course; quinolone drops; biopsy the polyp",
+      "Short aminoglycoside course; oral antibiotics; avulse the polyp in clinic",
+      "Never aminoglycosides; quinolone drops; avulse the polyp in clinic",
+      "Never aminoglycosides; oral antibiotics; biopsy the polyp",
+      "Never aminoglycosides; oral antibiotics; tympanoplasty while wet"
      ],
      "a": 0,
      "ex": "Mucosal chronic otitis media: microsuction and topical antibiotic drops; quinolone drops are preferred when the middle ear is open; if only aminoglycosides are available, a course of no more than two weeks, only when clearly infected, is acceptable, with the patient told to stop if dizziness or hearing loss appears (ENT-UK consensus); quinolone-resistant Pseudomonas is growing. Swab only when the ear does not settle; once dry, repair by tympanoplasty. Cochrane: topical quinolones probably resolve discharge better than antiseptics or systemic antibiotics. Grommet otorrhoea in children: non-ototoxic quinolone drops after cleaning; antibiotic–steroid drops beat oral antibiotics and observation (van Dongen et al. 2014); recurrent episodes need the adenoids checked and a swab. Bloody discharge with a persistent polyp: image first to exclude a glomus tumour, then biopsy to exclude carcinoma; never avulse it; examine the neck, mouth and pharynx with an endoscope. Perforated AOM in an adult: analgesia and often amoxicillin.",
      "no": [
       null,
-      "A short course is acceptable with warning.",
-      "Drops beat oral antibiotics.",
-      "Never avulse: it may be carcinoma or arise from the facial nerve, stapes or a glomus tumour.",
-      "Repair once dry."
+      "Drops beat oral antibiotics for grommet otorrhoea; never avulse a polyp (carcinoma, facial nerve, stapes or glomus).",
+      "A short aminoglycoside course is acceptable with a warning; never avulse a polyp in clinic.",
+      "A short aminoglycoside course is acceptable with a warning; drops beat oral antibiotics.",
+      "A short aminoglycoside course is acceptable; drops beat oral antibiotics; biopsy the polyp and repair only once dry."
      ],
      "f": [
       "mm1",

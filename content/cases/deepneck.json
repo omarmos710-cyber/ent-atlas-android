@@ -103,11 +103,11 @@
     {
      "q": "Which antibiotics, given his diabetes?",
      "o": [
-      "Oral penicillin V at home",
+      "Oral penicillin V at home; glucose later",
       "IV piperacillin-tazobactam; tight glucose",
-      "IV metronidazole on its own",
-      "IV vancomycin on its own",
-      "No antibiotics until pus is cultured"
+      "IV metronidazole on its own; tight glucose",
+      "IV vancomycin on its own; tight glucose",
+      "No antibiotics until pus is cultured; insulin"
      ],
      "a": 1,
      "ex": "IV antibiotics start at once, broad-spectrum with anaerobic cover: co-amoxiclav 1.2 g IV every 8 hours, or ceftriaxone 2 g daily with metronidazole 500 mg every 8 hours; clindamycin in allergy; vancomycin for MRSA. In diabetes or necrotising infection cover is broadened (for example piperacillin-tazobactam 4.5 g every 8 hours) with tight glucose control, because diabetics have more multi-space spread and complications and more often grow Klebsiella pneumoniae (a meta-analysis found risk ratios of 1.96 and 2.42). Mouth flora are mixed: streptococci, peptostreptococci, staphylococci, Bacteroides and Fusobacterium.",
@@ -293,11 +293,11 @@
     {
      "q": "Why does this space matter for the chest?",
      "o": [
-      "It ends at the level of the hyoid",
+      "It ends at the level of the hyoid; no chest risk",
       "Reaches the mediastinum; danger space lies behind",
-      "It is sealed off from all other spaces",
-      "It contains the carotid artery",
-      "It drains into the parotid space"
+      "It is sealed off from all other spaces; mediastinum spared",
+      "It contains the carotid artery; danger space in front",
+      "It drains into the parotid space; then the chest"
      ],
      "a": 1,
      "ex": "The retropharyngeal space reaches the superior mediastinum (about T2); the danger space, between the alar and prevertebral fascia, runs behind it to the diaphragm; the prevertebral space runs to the coccyx; and the carotid sheath carries infection to the root of the neck. Mediastinitis presents with chest pain, dyspnoea, tachycardia and a wide mediastinum, carries high mortality, and survival improves with combined cervical and thoracic drainage. The deep fascia has superficial, middle (visceral) and deep (prevertebral, with alar) layers, all contributing to the carotid sheath.",
@@ -305,7 +305,7 @@
       "It runs to the mediastinum.",
       null,
       "It connects with other spaces.",
-      "The carotid lies in its own sheath.",
+      "The carotid lies in its own sheath, and the danger space lies behind the retropharyngeal space.",
       "It does not."
      ],
      "f": [

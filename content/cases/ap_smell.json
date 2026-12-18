@@ -234,19 +234,19 @@
      "q": "What does this score suggest, and how should smell be tested?",
      "o": [
       "Below chance: non-organic; use validated tests",
-      "Genuine anosmia",
-      "Self-report is enough",
-      "Threshold alone is most sensitive",
-      "Electrophysiology is routine"
+      "Genuine anosmia; electrophysiology routinely",
+      "Below chance: non-organic; self-report is enough",
+      "Genuine anosmia; threshold alone is most sensitive",
+      "Hyposmia; self-report is enough"
      ],
      "a": 0,
      "ex": "Smell should be measured with validated psychophysical tests (UPSIT: 40 scratch-and-sniff items; Sniffin' Sticks: threshold, discrimination and identification giving a TDI score); never rely on self-report (only 27.5% judged their own smell correctly). Threshold reflects the periphery; discrimination and identification load memory and reflect central processing; the composite TDI is most sensitive. Hyposmia is below the 10th percentile of healthy young people; report change against the minimal clinically important change. A score well below chance means the odours are being recognised to avoid them: malingering. Electro-olfactogram and evoked potentials are for research and medicolegal work.",
      "no": [
       null,
-      "True anosmia scores around chance.",
+      "True anosmia scores around chance; electrophysiology is for research and medicolegal work.",
       "Never rely on self-report alone.",
       "Composite TDI most sensitive.",
-      "Not routine clinically; reserved for research and medicolegal cases such as this one, after validated psychophysical testing."
+      "A score below chance is not hyposmia but non-organic; never rely on self-report alone."
      ],
      "f": [
       "ts1",
@@ -259,19 +259,19 @@
      "q": "Her head injury was occipital. What is the outlook for true post-traumatic loss?",
      "o": [
       "Some recovery in about 30%; full rare",
-      "Full recovery in most",
-      "Frontal blows are worse",
-      "Never follows head injury",
-      "Training is useless after trauma"
+      "Full recovery in most; frontal blows worse",
+      "Some recovery in about 30%; frontal blows are worse",
+      "Never follows head injury; training useless",
+      "Full recovery in most; training is useless after trauma"
      ],
      "a": 0,
      "ex": "Post-traumatic loss: 8 to 20% of clinic patients; follows 5 to 10% of adult head injuries (children 3.2% transient, 1.2% permanent); occipital blows worse (contrecoup shearing at the cribriform plate and bruising of bulbs and frontal lobes); often anosmic, phantosmia; some recovery in about 30%, full recovery rare; loss may be delayed; counsel guardedly and offer training.",
      "no": [
       null,
-      "Rare.",
+      "Full recovery is rare; occipital blows are worse.",
       "Occipital worse.",
       "5 to 10% of adult head injuries.",
-      "It helps."
+      "Full recovery is rare; training helps."
      ],
      "f": [
       "ca2",
@@ -326,19 +326,19 @@
      "q": "How do receptors encode thousands of odours?",
      "o": [
       "One receptor per neuron; combinatorial code",
-      "One receptor gene per odour",
-      "Ion channel receptors",
-      "Axons cross to the other bulb",
-      "Trigeminal input is identical"
+      "One receptor gene per odour; one neuron per odour",
+      "Ion channel receptors; axons cross to the other bulb",
+      "One receptor per neuron; axons cross to the other bulb",
+      "Trigeminal input is identical; one gene per odour"
      ],
      "a": 0,
      "ex": "About 1000 receptor genes (around 400 functional), the largest gene family; each neuron expresses one receptor and each odour activates a unique combination (combinatorial code). The receptor is G protein-coupled: G-olf, adenylyl cyclase III, cAMP opening cyclic nucleotide-gated channels, TMEM16B chloride amplification; calcium feedback terminates. Axons of neurons with the same receptor converge on glomeruli and synapse with mitral and tufted cells on the same side; then piriform cortex, amygdala, entorhinal cortex and orbitofrontal cortex, with limbic links explaining mood and memory effects. The trigeminal system gives pungency and airflow sensation, reduced in acquired anosmia and CRS.",
      "no": [
       null,
       "About 400 functional receptors.",
-      "G protein-coupled.",
+      "Receptors are G protein-coupled; axons go to the same-side bulb.",
       "Same side.",
-      "Pungency and airflow; separate."
+      "Trigeminal input is separate (pungency, airflow); receptors code combinatorially."
      ],
      "f": [
       "an2"
@@ -383,17 +383,17 @@
      "q": "What is true about phantosmia and her safety?",
      "o": [
       "May mean poorer outlook; detectors",
-      "Always a temporal lobe seizure",
-      "Epithelial excision as first line",
-      "Safety advice is unnecessary here",
-      "Phantosmia predicts better training response"
+      "Always a temporal lobe seizure; driving ban only",
+      "Epithelial excision as first line; no safety advice",
+      "May mean poorer outlook; safety advice is unnecessary",
+      "Predicts better training response; no detectors needed"
      ],
      "a": 0,
      "ex": "Parosmia and phantosmia are volunteered by 5 to 10% but found more on direct questioning (about 19% and 11%). Parosmia may come from miswired regrowth (thiols, pyrazines, furans trigger it) and predicts better training response, though after COVID it also marked prolonged dysfunction; phantosmia may be deafferentation with poorer prognosis. Most improve with time; intractable phantosmia: cocaine to the cleft or saline drops for temporary relief, excision of olfactory epithelium or blocking cleft airflow as last resorts. Safety advice for every patient: smoke and gas detectors, avoid gas cookers if possible, food dates, hygiene; living alone matters. Anosmic older adults have more than three times the odds of dying within 5 years; over 80, 62.5% have impaired smell. Depression affects about a third with smell loss.",
      "no": [
       null,
       "Brief episodic phantosmia suggests seizures; hers is persistent, and phantosmia has many other causes.",
-      "Last resort in expert centres.",
+      "Excision is a last resort; every patient needs safety advice (smoke and gas detectors).",
       "Smoke and gas detectors.",
       "Parosmia does; phantosmia may mean poorer prognosis."
      ],
@@ -409,10 +409,10 @@
      "q": "A different patient, 28, lost smell suddenly with COVID-19 a year ago. What is known?",
      "o": [
       "Sustentacular cells; 7% at a year",
-      "Receptor neurons carry ACE2",
-      "Most never recover their smell",
-      "Omicron caused more smell loss",
-      "No role for olfactory training"
+      "Receptor neurons carry ACE2; most never recover",
+      "Sustentacular cells; most never recover",
+      "Omicron caused more smell loss; most never recover",
+      "Receptor neurons carry ACE2; no role for training"
      ],
      "a": 0,
      "ex": "COVID-19 was 50 to 85% of new clinic patients in 2020 to 2023; the virus infects sustentacular cells (ACE2 and TMPRSS2); sudden complete anosmia, most recovered within weeks, qualitative loss around 3 months; omicron caused less; about 7% still had loss at 12 months. Training helps; after COVID, training with palmitoylethanolamide and luteolin and PRP injection have been trialled.",
@@ -420,8 +420,8 @@
       null,
       "Sustentacular cells.",
       "Most recover in weeks.",
-      "Less.",
-      "Training helps COVID loss."
+      "Omicron caused less loss; most recover in weeks.",
+      "Sustentacular cells carry ACE2; training helps COVID loss."
      ],
      "f": [
       "ca2",

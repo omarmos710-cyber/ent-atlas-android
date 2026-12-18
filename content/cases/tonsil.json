@@ -663,11 +663,11 @@
     {
      "q": "She is still oozing actively from the right fossa. What next?",
      "o": [
-      "Observe with peroxide gargles",
+      "Observe; peroxide gargles",
       "Theatre under GA; check haemoglobin and clotting",
-      "Ligate the external carotid now",
-      "Discharge with oral antibiotics",
-      "Pack under local anaesthetic in a child"
+      "Theatre; ligate the external carotid now",
+      "Discharge; oral antibiotics",
+      "Pack under local anaesthetic; check haemoglobin"
      ],
      "a": 1,
      "ex": "Every patient is admitted. A clot alone is observed with antibiotics and peroxide gargles; active bleeding returns to theatre under general anaesthesia, with haemoglobin and clotting checked and transfusion if needed; external carotid ligation is very rarely required. Induction in a bleeding child is a high-risk airway.",
@@ -846,20 +846,20 @@
     {
      "q": "A 3-year-old has fevers every four weeks with mouth ulcers, sore throat and neck nodes, well in between. What first, and what treats attacks?",
      "o": [
-      "Antibiotics each attack",
+      "Antibiotics each attack; no tests",
       "Exclude cyclic neutropenia; single prednisolone dose",
-      "Immediate tonsillectomy, no tests",
-      "Daily prednisolone",
-      "Colchicine as first line"
+      "Immediate tonsillectomy; no tests",
+      "Exclude cyclic neutropenia; daily prednisolone",
+      "Colchicine as first line; no tests"
      ],
      "a": 1,
      "ex": "PFAPA affects young children with episodes every three to eight weeks of fever, aphthous ulcers, pharyngitis and cervical adenitis, with health in between. Cyclic neutropenia is excluded with serial counts. Prednisolone 1 to 2 mg/kg (maximum 60 mg) as a single dose at the start of fever aborts attacks; colchicine prevents in selected cases; tonsillectomy cures most.",
      "no": [
-      "Antibiotics do not help PFAPA.",
+      "Antibiotics do not help PFAPA, and cyclic neutropenia must first be excluded.",
       null,
       "Cyclic neutropenia must be excluded first.",
       "A single dose at fever onset is used.",
-      "Colchicine is a specialist preventive option."
+      "Colchicine is a specialist preventive option, and cyclic neutropenia must first be excluded."
      ],
      "f": [
       "pf1"

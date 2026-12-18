@@ -147,10 +147,10 @@
      "q": "She needs surgery every 8 weeks. What adjuvants exist, and what must be avoided at surgery?",
      "o": [
       "Cidofovir or bevacizumab; spare the commissures",
-      "Aggressive laser of the anterior commissure",
-      "Tracheostomy to protect the airway between procedures",
-      "HPV vaccination has no role",
-      "Radiotherapy"
+      "Cidofovir; aggressive laser of the anterior commissure",
+      "Bevacizumab; tracheostomy between procedures",
+      "HPV vaccination has no role; spare the commissures",
+      "Radiotherapy; spare the commissures"
      ],
      "a": 0,
      "ex": "For aggressive disease (more than about four procedures a year): intralesional cidofovir (discuss its small cancer risk with parents) or systemic bevacizumab, which has given striking responses. HPV vaccination prevents disease in the next generation and may reduce recurrences. Spare tissue at the anterior and posterior commissures: overly aggressive removal leaves anterior webs and posterior glottic stenosis.",
@@ -236,10 +236,10 @@
      "q": "At 5 years she still has a breathy voice and occasional aspiration. What surgical options suit a child?",
      "o": [
       "Injection now; ansa-recurrent reinnervation for lasting closure",
-      "Type I thyroplasty at 5",
-      "Injection with permanent materials",
-      "Reinnervation gives an instant voice",
-      "Reinnervation only within a month of injury"
+      "Type I thyroplasty at 5; permanent result",
+      "Injection with permanent materials; no reinnervation",
+      "Injection now; reinnervation gives an instant voice",
+      "Thyroplasty now; reinnervation only within a month of injury"
      ],
      "a": 0,
      "ex": "Injection laryngoplasty under GA at microlaryngoscopy into the paraglottic space gives immediate help for voice, cough and swallow; all materials (carboxymethylcellulose, hyaluronic acid, collagen, calcium hydroxylapatite, fat; Gelfoam about six weeks) are temporary, lasting 1 month to 1 year, so repeated anaesthetics are a concern with heart disease; overnight oximetry after. Type I thyroplasty gives immediate benefit but atrophy may worsen the voice, needs revision with growth and ideally an awake patient to tune, so is kept for teenagers. Non-selective ansa cervicalis to recurrent nerve reinnervation restores bulk and tone for lasting closure and is not limited by growth; the voice changes after about 4.5 months (bridge with injection); wait at least a year and usually operate from about 3 years; better when young and soon after injury, but benefit even decades later. Offering thyroplasty to a young child is a pitfall.",
@@ -248,7 +248,7 @@
       "Thyroplasty suits teenagers after puberty.",
       "All injectables are temporary.",
       "Voice changes after about 4.5 months.",
-      "Benefit is seen even decades later."
+      "Thyroplasty is kept for teenagers, and reinnervation benefit is seen even decades later."
      ],
      "f": [
       "mv2",
@@ -301,10 +301,10 @@
      "q": "If a fold were immobile at microlaryngoscopy, how would fixation and paralysis be told apart?",
      "o": [
       "Palpate the joints; EMG while breathing",
-      "Fold position alone at laryngoscopy",
-      "Laryngeal ultrasound under GA",
-      "Stroboscopy under general anaesthetic",
-      "EMG under full muscle paralysis"
+      "Fold position alone at laryngoscopy; no EMG",
+      "Laryngeal ultrasound under GA; palpate",
+      "Stroboscopy under general anaesthetic; EMG",
+      "Palpate the joints; EMG under full muscle paralysis"
      ],
      "a": 0,
      "ex": "Microlaryngoscopy under anaesthesia: palpation of the cricoarytenoid joints separates fixation from paralysis; tubeless spontaneous ventilation shows the posterior glottis. Laryngeal EMG is usually done under anaesthesia with spontaneous breathing, with hookwire or monopolar electrodes in the posterior cricoarytenoid and thyroarytenoid; polyphasic or giant potentials mean reinnervation; thyroarytenoid activity on breathing means synkinesis. A paralysed fold needs imaging of the nerve's course; contrast swallow or oesophagoscopy if reflux or EoE is suspected.",
@@ -427,11 +427,11 @@
      },
      "q": "What is likely, and how is it shown and treated?",
      "o": [
-      "ILO; exercise laryngoscopy; SLT retraining",
+      "ILO on exercise laryngoscopy; speech therapy retraining",
       "Asthma; more inhalers",
-      "Normal resting scope excludes it",
-      "Laryngomalacia of infancy",
-      "Emergency tracheostomy"
+      "ILO on resting laryngoscopy; a normal resting scope excludes it",
+      "Laryngomalacia of infancy; supraglottoplasty",
+      "ILO on exercise laryngoscopy; emergency tracheostomy"
      ],
      "a": 0,
      "ex": "Inducible laryngeal obstruction: episodic breathlessness and stridor from inappropriate narrowing, often mistaken for and coexisting with asthma; 5 to 7% of young adults in northern Europe; exercise and psychological stress trigger it in adolescents, irritants more in adults. Diagnose by continuous laryngoscopy during exercise or during a provoked episode; between attacks laryngoscopy is normal. Treat with education, reassurance (not life-threatening) and respiratory retraining by a speech and language therapist. Exercise-induced laryngomalacia (supraglottic collapse on exertion) looks similar and can be treated surgically.",
@@ -541,11 +541,11 @@
     {
      "q": "A type I cleft is found. How is it treated, and how do deeper clefts differ?",
      "o": [
-      "Thickened feeds; injection or endoscopic repair; deeper need more",
-      "Open repair with tracheostomy for type I",
-      "Gastrostomy for every type I",
-      "Type IV is managed with thickened feeds",
-      "No treatment; clefts close"
+      "Thickened feeds, injection or endoscopic repair; deeper clefts need more",
+      "Open repair with tracheostomy for type I; deeper clefts need the same",
+      "Gastrostomy for every type I; deeper clefts need repair",
+      "Thickened feeds; type IV managed with feeds too",
+      "No treatment as clefts close; deeper clefts need repair"
      ],
      "a": 0,
      "ex": "Type I: thickened feeds help many; persistent aspiration is treated by injection augmentation of the interarytenoid area or endoscopic repair. Deeper clefts present earlier and more severely: endoscopic or open repair, with tracheostomy and gastrostomy for types III and IV. Instrumental assessment is needed before deciding on thickened feeds or tube feeding.",
@@ -565,17 +565,17 @@
      "q": "How do videofluoroscopy and FEES compare?",
      "o": [
       "VFSS shows all phases; FEES has no radiation",
-      "FEES shows the moment of swallow best",
-      "VFSS has no radiation",
-      "Both detect all intermittent aspiration",
-      "Clinical evaluation assesses the pharynx"
+      "FEES shows the moment of swallow best; VFSS has radiation",
+      "VFSS has no radiation; FEES shows the oral phase",
+      "Both detect all intermittent aspiration; FEES has no radiation",
+      "Clinical evaluation assesses the pharynx; FEES is unnecessary"
      ],
      "a": 0,
      "ex": "Swallowing problems affect about 1% of children, more with prematurity, neurodisability and heart disease. Start with a feeding history and a therapist-observed meal. Videofluoroscopy (MBSImP, or BaByVFSSImP for bottle-fed infants) shows every phase including oesophageal transit and explains why a child aspirates, but uses radiation, a few swallows over 1 to 3 minutes and barium unlike real food. FEES (best with an otolaryngologist and therapist together) suits breastfed infants, positions flexibly, repeats without radiation, shows secretions and sensation and tests glottic closure, but misses the moment of the swallow and is less sensitive for aspiration. Both are comparable for the pharyngeal phase, are snapshots, and miss intermittent aspiration; the clinical evaluation cannot assess the pharynx.",
      "no": [
       null,
       "FEES misses the swallow moment.",
-      "It uses radiation.",
+      "VFSS uses radiation, and it is VFSS, not FEES, that shows every phase.",
       "Both miss intermittent aspiration.",
       "It cannot assess the pharynx."
      ],
@@ -725,18 +725,18 @@
     {
      "q": "EoE is confirmed. How is it treated?",
      "o": [
-      "Elimination diet, PPI, swallowed steroid; dupilumab",
-      "Allergy tests to choose the diet",
-      "Systemic steroids long term",
-      "Dilatation cures the inflammation",
-      "Elemental diet for life"
+      "Elimination diet, PPI or swallowed steroid; dupilumab",
+      "Allergy tests to choose the diet; dupilumab",
+      "Systemic steroids long term; dilatation",
+      "Elimination diet; dilatation cures the inflammation",
+      "Elemental diet for life; no drugs needed"
      ],
      "a": 0,
      "ex": "Diet: elemental diets work but are not sustainable; because it is not IgE-mediated, allergy tests do not find triggers, so use empirical elimination diets, then endoscopy and stepwise reintroduction. Drugs: swallowed topical steroids (budesonide 0.5 to 2 mg twice daily, fluticasone 220 to 880 micrograms twice daily), PPIs with anti-inflammatory effects (omeprazole 1 mg/kg twice daily, maximum 40 mg a day), and dupilumab (anti-IL-4 receptor alpha, FDA-approved in 2022 from 12 years and since 2024 from 1 year and 15 kg, blocking IL-4 and IL-13). Dilatation relieves strictures but not inflammation. In achalasia, botulinum toxin and pneumatic dilatation give temporary relief; Heller myotomy is often needed.",
      "no": [
       null,
       "Not IgE-mediated; empirical elimination.",
-      "Side effects; swallowed topical steroids act locally.",
+      "Systemic steroids have side effects (swallowed topical steroids act locally), and dilatation relieves strictures, not inflammation.",
       "It relieves strictures, not inflammation.",
       "Works but is not sustainable."
      ],
@@ -759,10 +759,10 @@
      "q": "What is advised for the infant?",
      "o": [
       "No treatment; reassure",
-      "An empirical PPI trial",
-      "Prone sleeping to reduce reflux",
-      "Metoclopramide before feeds",
-      "Laparoscopic fundoplication"
+      "An empirical PPI trial; reassure",
+      "Prone sleeping to reduce reflux; thickened feeds",
+      "Metoclopramide before feeds; review",
+      "Laparoscopic fundoplication; if it persists"
      ],
      "a": 0,
      "ex": "Physiological reflux is normal; reflux disease means complications or troublesome symptoms. Infant regurgitation peaks at 4 to 6 months and resolves, needing no treatment in a healthy infant; prematurity, syndromes, neurological disease, upper GI anomalies and dysmotility predispose to persistent disease. Infants: non-drug measures first; cow's milk protein intolerance mimics reflux, so try a hydrolysate or elemental formula; thicken feeds; smaller, more frequent feeds; prone sleeping reduces reflux but is contraindicated; acid suppression only with objective evidence, since infant RCTs show no benefit over placebo. After a brief resolved unexplained event routine reflux testing is not recommended.",
@@ -785,10 +785,10 @@
      "q": "For the 9-year-old, how is reflux shown, and which test helps most?",
      "o": [
       "pH-impedance; not a contrast study",
-      "Laryngeal signs at endoscopy alone",
-      "An empirical PPI trial for 8 weeks",
-      "Upper GI contrast series",
-      "A normal biopsy excludes reflux"
+      "Laryngeal signs at endoscopy; no further test",
+      "An empirical PPI trial for 8 weeks; then pH-impedance",
+      "Upper GI contrast series; best test",
+      "pH-impedance; a normal biopsy excludes reflux"
      ],
      "a": 0,
      "ex": "Extra-oesophageal symptoms (dysphonia, cough, pharyngitis) did not match pH-impedance results; only 25% of children with nodules had reflux; laryngeal signs have no standard criteria and do not predict pH-impedance; empirical PPI trials are not recommended in infants or for extra-oesophageal symptoms (a 4 to 8 week trial is acceptable only in older children with typical heartburn): seek objective evidence. Endoscopy with biopsy is about 85% sensitive for reflux histology but a normal result has a negative predictive value of only 60% to 70%; an upper GI contrast series shows anatomy but reflux in up to 50% regardless, so cannot diagnose reflux; pH-impedance detects acid and non-acid reflux and its height, correlates with respiratory events, and helps refractory cases; manometry for motility; lipid-laden macrophages and pepsin have limited accuracy. In infants, half of 202 stridulous infants had LPR and reflux is found in up to 90% with laryngomalacia, but no causal link in 1,295 neonates; treat reflux around laryngotracheal reconstruction.",

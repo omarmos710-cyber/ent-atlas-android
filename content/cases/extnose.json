@@ -207,7 +207,7 @@
    "title": "A sore on the side of the nose",
    "kind": "Clinic",
    "level": "Hard",
-   "stem": "A 68-year-old retired farmer has had a sore high on the bridge of her nose for a year that bleeds, scabs and never heals. His GP has tried several creams. It has a pearly, rolled edge. There are no neck nodes.",
+   "stem": "A 68-year-old retired farmer has had a sore high on the bridge of her nose for a year that bleeds, scabs and never heals. Her GP has tried several creams. It has a pearly, rolled edge. There are no neck nodes.",
    "steps": [
     {
      "info": "A similar lesion is shown.",
@@ -269,18 +269,18 @@
      "info": "Another patient has an infiltrating ulcer with everted edges on the columella and a palpable submandibular node. Biopsy shows squamous cell carcinoma.",
      "q": "How does it differ from basal cell carcinoma?",
      "o": [
-      "It never spreads to nodes",
+      "It never spreads to nodes; watch the neck",
       "Can spread to nodes; neck dissection if present",
-      "It is commoner than BCC",
-      "It has a pearly rolled edge",
-      "Cryotherapy is standard"
+      "It is commoner than BCC; neck dissection if nodes",
+      "It has a pearly rolled edge; rarely spreads",
+      "Cryotherapy is standard; rarely spreads"
      ],
      "a": 1,
      "ex": "Squamous cell carcinoma is the second commonest (about 11%): an infiltrating nodule or ulcer with everted edges on the side of the nose or columella, with nodal metastases in up to about 20% of high-risk and vestibular lesions. Radiotherapy suits early lesions; otherwise wide excision with reconstruction, and neck dissection for nodes. Melanoma is the least common, treated by wide excision, and advanced cancers need total rhinectomy with a prosthesis or forehead flap.",
      "no": [
       "Nodal spread occurs, in up to about 20% of high-risk lesions.",
       null,
-      "It is about 11%.",
+      "BCC is the commonest; SCC is second, at about 11%.",
       "SCC has everted edges.",
       "Radiotherapy or wide excision is used."
      ],
@@ -340,11 +340,11 @@
      },
      "q": "What is the difference?",
      "o": [
-      "Both have an S-shaped dorsum",
+      "Both have an S-shaped dorsum; both shifted",
       "Crooked is curved; deviated is straight but shifted",
-      "Deviated noses are congenital",
-      "Crooked noses need only septoplasty",
-      "Neither affects breathing"
+      "Deviated noses are congenital; crooked follow injury",
+      "Crooked noses need only septoplasty; deviated need osteotomy",
+      "Neither affects breathing; both are cosmetic"
      ],
      "a": 1,
      "ex": "In a crooked nose the dorsum from root to tip is C- or S-shaped; in a deviated nose the dorsum is straight but lies to one side. Both usually follow injury, often in childhood, and septorhinoplasty restores appearance and airway.",

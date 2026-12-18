@@ -56,10 +56,10 @@
      "q": "How is the larynx assessed?",
      "o": [
       "Flexible nasendoscopy; stroboscopy for the wave",
-      "Indirect mirror only",
-      "Plain neck X-ray",
-      "CT or MRI neck before laryngoscopy",
-      "Rigid endoscopy under GA first"
+      "Indirect mirror only; no stroboscopy",
+      "Plain neck X-ray; stroboscopy",
+      "CT or MRI neck before laryngoscopy; then scope",
+      "Rigid endoscopy under GA first; stroboscopy"
      ],
      "a": 0,
      "ex": "Listen: breathy (a gap), rough (irregular vibration), strained (muscle tension or dystonia), tremulous, voice breaks. Examine the neck (nodes, thyroid). Flexible nasendoscopy, ideally a distal-chip scope: mucosa, lesions, movement of each fold and arytenoid, closure; sniff, 'ee' and cough. Videostroboscopy shows the mucosal wave: nodules versus cysts, scar and sulcus, early cancer. Record the voice before treatment: VHI-10, GRBAS or CAPE-V, maximum phonation time, acoustics. A suspicious lesion: microlaryngoscopy and biopsy, staging, head and neck pathway.",
@@ -288,19 +288,19 @@
      "q": "What does each of the three need?",
      "o": [
       "Stop smoking; therapy; botulinum",
-      "Surgery; botulinum; therapy",
-      "Stop smoking; surgery; botulinum",
-      "Stop smoking; therapy; therapy",
-      "PPI; therapy; botulinum"
+      "Stop smoking; botulinum; therapy",
+      "Surgery; therapy; therapy",
+      "PPI; surgery; botulinum",
+      "Surgery; botulinum; therapy"
      ],
      "a": 0,
      "ex": "Reinke's oedema: diffuse swelling of the superficial lamina propria in smokers, giving a low-pitched voice especially in women; stopping smoking is essential, and surgery reduces the swelling while preserving the cover. Muscle tension dysphonia: the commonest functional voice disorder, a strained voice with laryngeal tension and normal or compensatory supraglottic squeezing; voice therapy. Functional aphonia has a normal cough. Laryngeal (spasmodic) dystonia: strangled voice breaks; botulinum toxin. The voice fails when the cover is stiff or heavy, a lesion interrupts closure, or muscles work against it.",
      "no": [
       null,
-      "Botulinum is for dystonia; MTD needs voice therapy.",
-      "Normal folds: voice therapy.",
-      "Dystonia needs botulinum toxin.",
-      "Smoking is the cause; stop smoking, surgery preserving the cover."
+      "Muscle tension dysphonia with normal folds needs voice therapy; dystonia needs botulinum toxin.",
+      "Smoking causes the swelling, so stopping comes first; dystonia needs botulinum toxin.",
+      "Smoking is the cause, not reflux; normal folds need voice therapy, not surgery.",
+      "Stop smoking first; the normal folds need therapy; the dystonia needs botulinum toxin."
      ],
      "f": [
       "ca2",

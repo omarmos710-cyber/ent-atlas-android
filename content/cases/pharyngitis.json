@@ -165,20 +165,20 @@
     {
      "q": "What three cautions apply?",
      "o": [
-      "Give amoxicillin; contact sport is fine",
+      "Give amoxicillin; watch the airway; contact sport is fine",
       "No amoxicillin; watch the airway; no contact sport",
-      "Antivirals for all",
-      "Admit all for IV steroids",
-      "Bed rest for six months"
+      "Antivirals for all; watch the airway; no contact sport",
+      "Admit all for IV steroids; amoxicillin for the exudate; contact sport is fine",
+      "Bed rest for six months; no amoxicillin; antivirals"
      ],
      "a": 1,
      "ex": "Amoxicillin or ampicillin produces a widespread rash in most; massive tonsillar enlargement can obstruct breathing (steroids with admission, rarely a nasopharyngeal airway or tonsillectomy); avoid contact sports for at least 3 to 4 weeks, longer with splenomegaly, because of splenic rupture. Antivirals are not recommended; analgesia, fluids and rest, with fatigue possibly lasting weeks. Giving amoxicillin to an exudative throat with big posterior nodes is a named pitfall.",
      "no": [
       "Amoxicillin causes a rash, and contact sport risks the spleen.",
       null,
-      "They are not recommended.",
-      "Steroids and admission only for a threatened airway.",
-      "Prolonged bed rest is not advised; resume activity as tolerated but avoid contact sport."
+      "Antivirals are not recommended.",
+      "Steroids and admission are only for a threatened airway, amoxicillin causes a rash, and contact sport risks the spleen.",
+      "Prolonged bed rest is not advised, and antivirals are not recommended; avoid contact sport."
      ],
      "f": [
       "im2",
@@ -212,11 +212,11 @@
     {
      "q": "In another clinic patient, a man on inhaled steroids has a sore mouth and white plaques that scrape off; he swallows normally. What is right?",
      "o": [
-      "Broad-spectrum antibiotics",
+      "Broad-spectrum antibiotics; rinse after the inhaler",
       "Miconazole or nystatin; spacer and rinse",
-      "Fluconazole for 6 months",
-      "Steroid mouthwash",
-      "Tonsillectomy to clear the plaques"
+      "Fluconazole for 6 months; spacer",
+      "Steroid mouthwash; spacer and rinse",
+      "Tonsillectomy to clear the plaques; antifungal"
      ],
      "a": 1,
      "ex": "Oropharyngeal candida occurs in the immunosuppressed, debilitated, diabetic and those on steroids, inhaled steroids or antibiotics: pain and dysphagia with white plaques and hyphae on microscopy. Mild disease: miconazole oral gel 2.5 ml four times a day after food (it interacts with warfarin) or nystatin suspension 1 ml four times a day, for 7 days and 2 days after healing. Extensive or immunocompromised: fluconazole 50 to 100 mg daily (200 to 400 mg severe) for 7 to 14 days. A spacer and mouth rinse prevent it.",
@@ -270,11 +270,11 @@
     {
      "q": "Beyond calling senior airway help, what is the specific management?",
      "o": [
-      "Antihistamine and steroid alone, then home",
+      "Antihistamine and steroid alone; then home",
       "Stop the ACE inhibitor for life; secure the airway",
-      "Continue ramipril",
-      "Lie him flat to examine",
-      "Tongue depressor examination now"
+      "Continue ramipril; secure the airway",
+      "Stop the ACE inhibitor; lie him flat to examine",
+      "Tongue depressor examination now; stop the ACE inhibitor"
      ],
      "a": 1,
      "ex": "For ACE inhibitor angioedema, stop the drug for life and secure the airway by awake fibreoptic intubation or tracheostomy if threatened; icatibant or C1 inhibitor are sometimes used with limited evidence; antihistamines and steroids work poorly. Allergic angioedema with airway compromise gets IM adrenaline 1:1000 (adults and over 12 years 500 micrograms; 6 to 12 years 300; 6 months to 6 years 150; under 6 months 100 to 150), repeated after 5 minutes, nebulised adrenaline, an antihistamine and a steroid only if persistent. If allergy cannot be excluded, IM adrenaline is still given. Hereditary attacks get C1 inhibitor concentrate (for example 20 units/kg IV) or icatibant 30 mg SC, repeated after 6 hours if needed.",

@@ -744,11 +744,11 @@
     {
      "q": "A 50-year-old has SNUC with orbital and nodal spread. What is the strategy?",
      "o": [
-      "Craniofacial resection first for all",
+      "Craniofacial resection first for all; radiotherapy after",
       "Induction chemotherapy; response decides",
-      "Radiotherapy alone to the primary",
-      "Surgery then radiotherapy, no chemotherapy",
-      "Endoscopic debulking with no further treatment"
+      "Radiotherapy alone to the primary; neck observed",
+      "Surgery then radiotherapy; no chemotherapy",
+      "Endoscopic debulking; no further treatment"
      ],
      "a": 1,
      "ex": "SNUC is aggressive, often with intracranial and nodal spread. It responds well to induction chemotherapy followed by chemoradiotherapy, with surgery when the response is poor: responders did best with definitive chemoradiotherapy and non-responders with surgery then chemoradiotherapy. NUT carcinoma (NUTM1 rearrangement) affects young adults with a very poor prognosis, and neuroendocrine carcinoma is treated with chemotherapy and radiotherapy.",
@@ -849,19 +849,19 @@
      "q": "What is the plan?",
      "o": [
       "Endoscopic wide; drill; stop smoking; 10 years",
-      "Endoscopic pedicle-only; discharge at 2 years",
-      "Lateral rhinotomy; drill; discharge at 2 years",
-      "Endoscopic polypectomy only; stop smoking; 10 years",
-      "Lateral rhinotomy; pedicle-only; smoking irrelevant"
+      "Endoscopic pedicle-only; drill; smoking irrelevant; discharge at 2 years",
+      "Lateral rhinotomy; drill; stop smoking; discharge at 2 years",
+      "Endoscopic polypectomy only; no drilling; stop smoking; discharge at 2 years",
+      "Lateral rhinotomy; no drilling; smoking irrelevant; 10 years"
      ],
      "a": 0,
      "ex": "Papillomas: inverted (EGFR mutations; commonest needing surgery), oncocytic (KRAS), exophytic (anterior septum, HPV 6 and 11). Inverted: men 40 to 70, lateral wall; malignancy 5 to 15%, 26.4% in smokers against 2.8%. CT shows focal hyperostosis at the attachment; MRI the convoluted cerebriform pattern. Endoscopic surgery is gold standard (recurrence 13.8% against 18.7% external). Pedicle-oriented resection drills only the insertion, but multiple maxillary insertions or dysplasia need the wider resection. Frontal disease: Draf IIb or III or osteoplastic flap. Follow-up endoscopy every 4 months for 2 years, then 6-monthly to 5 years, yearly to 10. Recurrence risks: incomplete resection, smoking, dysplasia, Krouse 3.",
      "no": [
       null,
-      "Dysplasia needs wider resection; follow to 10 years.",
+      "Dysplasia needs wider resection; smoking raises malignant change; follow to 10 years.",
       "Endoscopic has lower recurrence; follow to 10 years.",
-      "Recurs unless the bone at the insertion is drilled.",
-      "Endoscopic, wide for dysplasia; smoking raises malignancy."
+      "Recurs unless the bone at the insertion is drilled; follow to 10 years.",
+      "Endoscopic, wide for dysplasia, drilling the insertion; smoking raises malignancy."
      ],
      "f": [
       "cu_ip1",

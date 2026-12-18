@@ -115,11 +115,11 @@
      },
      "q": "How is she treated?",
      "o": [
-      "Betahistine and prochlorperazine",
+      "Betahistine and prochlorperazine; Epley if it persists",
       "Epley manoeuvre; no sedatives",
-      "Brandt-Daroff exercises first",
-      "Posterior canal occlusion",
-      "MRI first"
+      "Brandt-Daroff exercises first; sedatives for the nausea",
+      "Posterior canal occlusion; no sedatives",
+      "MRI first; then Epley"
      ],
      "a": 1,
      "ex": "The Epley manoeuvre repositions the debris into the utricle. About 80% are cured by one manoeuvre and over 90% after up to four, and most cases resolve in months anyway. A Cochrane review found the Epley resolved vertigo in 56% against 21% after a sham manoeuvre. The Semont manoeuvre is an equal alternative, and Brandt-Daroff exercises are less effective. No postural restrictions are needed, and patients can be taught to treat themselves. Vestibular sedatives and benzodiazepines have no role: they slow compensation and increase falls in the elderly. Posterior canal occlusion or singular neurectomy is rarely needed. Recurrence is common, in up to a third within four years.",
@@ -225,11 +225,11 @@
      "info": "He is still on prochlorperazine six weeks later and is no better.",
      "q": "What should be done now?",
      "o": [
-      "Continue the sedative",
+      "Continue the sedative; rehabilitation",
       "Stop it; rehabilitation and MRI",
-      "Add betahistine",
-      "Admit for intravenous fluids",
-      "Epley manoeuvre"
+      "Add betahistine; MRI",
+      "Admit for intravenous fluids; continue the sedative",
+      "Epley manoeuvre; stop the sedative"
      ],
      "a": 1,
      "ex": "Vestibular rehabilitation, with head and eye exercises that drive central compensation, is the mainstay after any peripheral loss, and a Cochrane review found it safe and effective. Long-term sedatives slow compensation. Failure to improve at two to three weeks means a central lesion such as a cerebellar infarct must be excluded with MRI with diffusion. BPPV follows neuritis in up to 15%. Persistent postural-perceptual dizziness often follows an acute vestibular event. Keeping patients on vestibular sedatives for weeks is a named pitfall.",
@@ -237,7 +237,7 @@
       "Long-term sedatives slow compensation.",
       null,
       "Betahistine is another vestibular drug and does not address compensation or the need for imaging.",
-      "Fluids do not address compensation or the need for imaging.",
+      "Fluids do not help compensation, and continuing the sedative slows it.",
       "His symptoms are continuous, not brief positional attacks."
      ],
      "f": [
@@ -318,11 +318,11 @@
      },
      "q": "Which syndrome and artery?",
      "o": [
-      "AICA syndrome",
+      "AICA syndrome; AICA",
       "Wallenberg syndrome; PICA",
-      "SCA syndrome",
-      "Vestibular schwannoma",
-      "Multiple sclerosis"
+      "SCA syndrome; superior cerebellar artery",
+      "Vestibular schwannoma; no artery involved",
+      "Multiple sclerosis; no artery involved"
      ],
      "a": 1,
      "ex": "Wallenberg syndrome gives violent vertigo with hoarseness, dysphagia, ipsilateral Horner syndrome, ipsilateral facial and contralateral body loss of pain and temperature, and ataxia. All posterior circulation strokes cause vertigo, nystagmus and ataxia. PICA adds dysphagia and hoarseness, sometimes facial palsy. AICA adds hearing loss, tinnitus and facial palsy. SCA adds contralateral loss of vibration and position. Vertebrobasilar insufficiency causes attacks lasting minutes in patients over 50, with visual disturbance, diplopia or drop attacks, sometimes on neck movement.",
@@ -377,11 +377,11 @@
      "info": "She has four attacks a month and wants to start a family next year.",
      "q": "How is she managed?",
      "o": [
-      "Topiramate without precautions",
+      "Triggers; topiramate without precautions",
       "Triggers; propranolol or amitriptyline",
-      "Betahistine only",
-      "Intratympanic gentamicin",
-      "Vestibular nerve section"
+      "Betahistine only; reassure",
+      "Intratympanic gentamicin; avoid triggers",
+      "Vestibular nerve section; propranolol"
      ],
      "a": 1,
      "ex": "Every patient needs regular sleep and meals, hydration, a trigger diary and avoidance of medication overuse. Treat an acute attack with an antiemetic (prochlorperazine 5 mg or metoclopramide 10 mg) and simple analgesia, with a triptan if headache dominates (for example sumatriptan 50 to 100 mg), avoiding triptans in vascular disease. For frequent attacks, prevention is propranolol 80 to 160 mg a day, amitriptyline 10 mg at night rising to 25 to 75 mg, or topiramate 25 mg rising to 50 mg twice a day, each trialled for 2 to 3 months. Topiramate is avoided in women who could become pregnant unless a pregnancy prevention programme is in place. Add vestibular rehabilitation. The evidence base for vestibular migraine itself is small.",
@@ -504,11 +504,11 @@
      },
      "q": "Which programme and measures fit her?",
      "o": [
-      "Gaze stability, habituation, gait; TUG over 11 s",
-      "A generic handout is equivalent",
-      "Romberg to track progress",
-      "Virtual reality is clearly better",
-      "Vestibular tests predict disability"
+      "Gaze stability, habituation and gait; TUG over 11 s",
+      "A generic handout is equivalent; TUG over 11 s",
+      "Gaze stability; Romberg to track progress",
+      "Virtual reality is clearly better; dynamic gait index",
+      "Habituation; vestibular tests predict disability"
      ],
      "a": 0,
      "ex": "Gaze stability: times one viewing (head moves, letter still), then times two (card moves opposite). Habituation to her own provoking movements, a few at a time, 2 or 3 times a day; symptoms worsen at first. Substitution in dim light or on foam for bilateral loss. Posture and gait: foam, head turns, obstacles, dual tasks. Then conditioning and a home maintenance programme. Measures: Dizziness Handicap Inventory, ABC under 67% predicts falls, Timed Up and Go over 11 seconds, DGI 19 or less or FGA 22 or less, gait speed under 0.6 m/s poor. Romberg misses compensated loss; test results do not predict disability. Supervised customised programmes beat handouts; early exercise after neuritis gives more patients symptom-free and off sedatives at 3 weeks.",
@@ -538,19 +538,19 @@
      "q": "Where is the debris in each?",
      "o": [
       "Left anterior canal; lateral canal near the cupula",
-      "Right posterior canal for the first",
-      "Central for the first, always",
-      "Lateral canal long arm far from ampulla for the second",
-      "Light cupula for both"
+      "Right posterior canal; lateral canal long arm, far from the ampulla",
+      "Central lesion; light cupula",
+      "Left anterior canal; lateral canal long arm, far from the ampulla",
+      "Right posterior canal; light cupula"
      ],
      "a": 0,
      "ex": "Posterior canal BPPV (canalithiasis): latency of seconds, under a minute, up-beating torsional towards the lower ear, reversal on sitting up, fatigue. Cupulolithiasis has no latency and lasts while the position is held, commoner in the lateral canal. Pure vertical nystagmus is not BPPV. Only about 2% is anterior canal; the right posterior and left anterior canals share a plane, so a right Dix-Hallpike tests the left anterior canal, which gives down-beating nystagmus with the upper poles towards the upper ear. Lateral canal: geotropic means debris in the long arm far from the ampulla; apogeotropic near the ampulla or on the cupula; it starts sooner and fatigues less. BPPV is 17 to 40% of peripheral vertigo; no cause in about half; head injury is the commonest identifiable cause, then neuritis (about 15% later develop BPPV). Diagnosis by watching the eyes, ideally with Frenzel lenses.",
      "no": [
       null,
-      "Up-beating towards the lower ear would be right posterior.",
-      "Torsional with latency and fatigue fits anterior canal; pure vertical is not BPPV.",
+      "The first is left anterior canal (right posterior would beat up towards the lower ear); debris in the long arm far from the ampulla gives geotropic nystagmus.",
+      "Torsional nystagmus with latency and fatigue fits anterior canal BPPV, not a central lesion; the second is lateral canal debris near the cupula.",
       "That gives geotropic nystagmus.",
-      "First is anterior canal."
+      "Up-beating towards the lower ear would be right posterior; the second is lateral canal debris near the cupula, not a light cupula."
      ],
      "f": [
       "cu_bp1",
@@ -569,19 +569,19 @@
      "q": "For a right posterior canal case, which statement about the Epley is right?",
      "o": [
       "Head in space matters; same-direction good",
-      "Neck twist alone repositions debris",
-      "Mastoid vibration is essential",
-      "Strict upright posture for a week",
-      "Singular neurectomy if one Epley fails"
+      "Neck twist alone repositions debris; same-direction nystagmus means failure",
+      "Mastoid vibration is essential; head in space matters",
+      "Head in space matters; strict upright posture for a week",
+      "Singular neurectomy if one Epley fails; neck twist suffices"
      ],
      "a": 0,
      "ex": "Epley: move head and body together where possible, start in the provoking position, wait, roll the head 180 degrees in two 90-degree steps to nose down, then sit up; nystagmus in the same direction at each position means the debris is moving the right way; over 80% are cleared. Semont holds 4 minutes then swings across; similar efficacy, harder to perform. Events: conversion to lateral canal BPPV, apparent anterior canal BPPV, a jammed common crus giving sustained torsional nystagmus. American guideline 2017: no postural restrictions. Recurrent or resistant BPPV: look for migraine. Posterior canal occlusion usually cures; singular neurectomy risks hearing loss in up to 41% and is rarely done.",
      "no": [
       null,
-      "Only the head's orientation to gravity moves debris.",
+      "Only the head's orientation to gravity moves debris, and same-direction nystagmus means the debris is moving the right way.",
       "Adds little.",
       "No routine restrictions.",
-      "Repeat; look for migraine; surgery rarely needed."
+      "Repeat the manoeuvre and look for migraine (surgery is rarely needed); only the head's orientation to gravity moves debris."
      ],
      "f": [
       "cu_bp3"
@@ -602,19 +602,19 @@
      "q": "What explains each?",
      "o": [
       "Inferior neuritis; bilateral gentamicin loss",
-      "Normal HIT excludes neuritis",
-      "Both are stroke",
-      "Gentamicin loss shows on day one in bed",
-      "Gentamicin toxicity tracks trough levels"
+      "Normal HIT excludes neuritis; stroke for the second",
+      "Stroke; stroke",
+      "Inferior neuritis; gentamicin loss shows on day one in bed",
+      "Superior neuritis; gentamicin toxicity tracks trough levels"
      ],
      "a": 0,
      "ex": "Neuritis is suspected to be viral; degeneration of the vestibular nerve with end organs spared. The superior division is affected far more often; isolated inferior neuritis is missed because the horizontal head impulse and calorics test the superior division; canal-plane testing and VEMPs separate them; inferior neuritis gives torsional down-beating nystagmus and a normal horizontal head impulse, so it fails HINTS and MRI must exclude stroke first. Acute vertigo lasts 24 to 72 hours; imbalance can last months; with sensorineural loss it is labyrinthitis. Early steroids speed caloric recovery but do not clearly improve long-term symptoms; valaciclovir had no effect. Bilateral loss causes no vertigo but permanent oscillopsia and imbalance. Gentamicin causes vestibular injury in about 3%, appearing about a week after exposure, not related to levels; a mitochondrial mutation increases susceptibility; check dynamic visual acuity and head impulse daily. No cause in about a third (31%). An enlarged vestibular aqueduct (over 1.5 mm) gives hearing that steps down after minor head injury; surgery does not help. Cogan syndrome and otosyphilis mimic Meniere's.",
      "no": [
       null,
-      "Inferior division is missed by horizontal HIT and calorics.",
+      "The inferior division is missed by horizontal HIT and calorics, and the second has bilateral gentamicin loss, not a stroke.",
       "Normal MRI and no skew; the second has a gentamicin history.",
       "Appears about a week later, not detected in bed.",
-      "Not level-related."
+      "This is inferior, not superior, neuritis, and gentamicin toxicity is not level-related."
      ],
      "f": [
       "cu_vn",
@@ -836,20 +836,20 @@
      },
      "q": "What fits each?",
      "o": [
-      "BPPV; Chiari I; SCA27B; episodic ataxia 2",
-      "MS plaque for the first",
-      "Chiari needs tonsils 2 mm below",
-      "Episodic ataxia 2 treated with betahistine",
-      "SCA27B untreatable"
+      "BPPV; Chiari I; SCA27B, 4-aminopyridine; EA2, acetazolamide",
+      "MS plaque; Chiari I; SCA27B, untreatable; EA2, betahistine",
+      "BPPV; normal tonsillar position; SCA27B, untreatable; EA2, betahistine",
+      "MS plaque; normal tonsillar position; SCA27B, 4-aminopyridine; EA2, betahistine",
+      "MS plaque; normal tonsillar position; SCA27B, untreatable; EA2, acetazolamide"
      ],
      "a": 0,
      "ex": "MS: vertigo is the first symptom in about 5%, occurs in up to 60% and causes about 10% of central acute vestibular syndromes, yet BPPV is the commonest cause of vertigo in MS. Chiari: tonsils more than 5 mm below the foramen magnum; type I presents at 25 to 35 years with cough headache, ataxia and lower cranial nerve palsies; incidental in about 3.6%. Posterior fossa tumours give non-fatiguing positional nystagmus in several positions; Bruns syndrome with fourth ventricle tumours. SCA27B (FGF14) causes late-onset ataxia with down-beating nystagmus and often improves with 4-aminopyridine (open-label evidence); CANVAS gives a saccadic visually enhanced VOR. Episodic ataxia type 2: dominant attacks from childhood, stopped by acetazolamide. Opsoclonus in an older adult is paraneoplastic until proved otherwise. Normal pressure hydrocephalus improves after large-volume lumbar puncture. Basilar impression: odontoid above Chamberlain's line; atlantoaxial instability in Down syndrome or Grisel syndrome.",
      "no": [
       null,
-      "BPPV is the commonest vertigo in MS.",
-      "Over 5 mm.",
-      "Acetazolamide.",
-      "Often improves with 4-aminopyridine."
+      "The first is BPPV (the commonest vertigo in MS); SCA27B often improves with 4-aminopyridine; EA2 is treated with acetazolamide.",
+      "Tonsils over 5 mm below the foramen magnum are Chiari I; SCA27B often improves with 4-aminopyridine; EA2 takes acetazolamide.",
+      "BPPV, not a plaque, gives latent fatiguing positional nystagmus; tonsils over 5 mm are Chiari I; EA2 takes acetazolamide.",
+      "The first is BPPV; tonsils over 5 mm are Chiari I; SCA27B often improves with 4-aminopyridine."
      ],
      "f": [
       "cu_oc"
@@ -870,10 +870,10 @@
      "q": "What fits each?",
      "o": [
       "Mal de débarquement; exclude VM, BPPV",
-      "Normal post-cruise rocking",
-      "Meclizine for the rocking",
-      "Cervicogenic vertigo is well defined",
-      "Motion sickness"
+      "Normal post-cruise rocking; reassure",
+      "Mal de débarquement; meclizine for the rocking",
+      "Cervicogenic vertigo; well-defined criteria apply",
+      "Motion sickness; hyoscine"
      ],
      "a": 0,
      "ex": "Mal de débarquement: continuous rocking starting within 48 hours of a voyage, relieved by passive motion such as driving; mostly women in their 40s; transient if it settles within a month, persistent if longer; tests normal; clonazepam, diazepam or amitriptyline may help, meclizine and hyoscine do not. Cervicogenic dizziness is controversial and probably over-diagnosed; a Bárány 2022 statement found too little evidence for criteria; the commonest cause of neck pain with vestibular symptoms is vestibular migraine. Motion sickness affects up to 41%; antihistamines protect better than placebo (40% against 25%); look at the horizon.",

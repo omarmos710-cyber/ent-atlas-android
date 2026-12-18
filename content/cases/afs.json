@@ -61,11 +61,11 @@
     {
      "q": "What is done now?",
      "o": [
-      "Wait for culture, then treat",
+      "Wait for culture; then amphotericin",
       "Frozen-section biopsy; liposomal amphotericin",
-      "Start voriconazole",
-      "Oral fluconazole",
-      "Steroids for the swelling"
+      "Biopsy; start voriconazole",
+      "Oral fluconazole; review tomorrow",
+      "Steroids for the swelling; antifungal later"
      ],
      "a": 1,
      "ex": "Urgent endoscopy and biopsy with frozen section, fungal stains (silver, PAS) and culture; start high-dose liposomal amphotericin B about 5 mg/kg daily immediately (5 to 10, and 10 with brain involvement), monitoring renal function, potassium and magnesium. Correct the ketoacidosis and glucose, stop or reduce immunosuppression, and involve ophthalmology, infectious diseases and the medical team.",
@@ -117,19 +117,19 @@
      },
      "q": "What does surgery involve, and what decides survival?",
      "o": [
-      "A small biopsy only",
+      "A small biopsy only; antifungals decide survival",
       "Repeated debridement; reversing the host defect",
-      "Wait for antifungals to work first",
-      "Surgery only if vision is lost",
-      "Antrostomy and saline"
+      "Wait for antifungals to work first; then debride",
+      "Surgery only if vision is lost; antifungals decide",
+      "Antrostomy and saline; steroids"
      ],
      "a": 1,
      "ex": "Urgent surgical debridement back to bleeding tissue, endoscopic or open, repeated as needed, may extend to medial or total maxillectomy and orbital exenteration, with later palatal obturator. Contrast CT and MRI map spread beyond bone, to the orbital apex, cavernous sinus and brain; MRI may show non-enhancing devitalised mucosa. Check glucose, ketones, blood gas, HbA1c, neutrophils and renal function; galactomannan and beta-D-glucan are supportive only and negative in Mucor. Mortality is high, especially with intracranial spread; survival depends on reversing the immune defect and early, complete debridement.",
      "no": [
-      "Debridement back to bleeding tissue is needed.",
+      "Debridement back to bleeding tissue is needed, and survival depends on reversing the immune defect and early, complete debridement.",
       null,
       "Debridement is urgent.",
-      "Early debridement is key.",
+      "Early debridement is key, and survival depends on reversing the immune defect, not antifungals alone.",
       "This is invasive disease."
      ],
      "f": [
@@ -274,11 +274,11 @@
      },
      "q": "Which imaging findings fit?",
      "o": [
-      "Air-fluid levels only",
+      "Air-fluid levels only; bright mucin on T2",
       "Double density on CT; dark mucin on T2",
-      "Bright mucin on T2",
-      "Aggressive bone destruction with a mass",
-      "Normal sinuses"
+      "Double density on CT; bright mucin on T2",
+      "Aggressive bone destruction with a mass; dark mucin on T2",
+      "Normal sinuses; enhancing mucosa"
      ],
      "a": 1,
      "ex": "CT shows expanded, opacified sinuses with heterogeneous high-density material (the double density sign), with thinning and remodelling of bone. On MRI the mucin is dark on T2. The Bent and Kuhn criteria are type I hypersensitivity to fungi, nasal polyposis, characteristic CT findings, eosinophilic mucin without fungal invasion, and a positive fungal stain of the mucin.",

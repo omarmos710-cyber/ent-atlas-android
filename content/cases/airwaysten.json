@@ -86,10 +86,10 @@
      "q": "Which flow-volume loop and monitoring fit?",
      "o": [
       "Both limbs flat; home peak flow monitoring",
-      "Inspiratory limb flattened only",
-      "A normal loop excludes any stenosis",
-      "Expiratory scooping as in COPD",
-      "No monitoring needed between procedures"
+      "Inspiratory limb flattened only; home peak flow",
+      "A normal loop; no stenosis",
+      "Expiratory scooping as in COPD; spirometry yearly",
+      "Both limbs flat; no monitoring needed between procedures"
      ],
      "a": 0,
      "ex": "A fixed obstruction flattens both inspiratory and expiratory limbs of the flow-volume loop; a variable extrathoracic obstruction (glottic, bilateral fold immobility) flattens the inspiratory limb. Home peak expiratory flow tracks idiopathic subglottic stenosis: a 30% fall over 90 days signals the need for another procedure. High-resolution CT (0.5 to 1 mm) shows framework, joints, length and healthy trachea; inspiratory and expiratory phases show malacia; 3D reconstruction gives a surgeon's view. Differentials: asthma and COPD, bilateral paralysis, tumours (adenoid cystic, papilloma), malacia and compression, inducible laryngeal obstruction.",
@@ -97,7 +97,7 @@
       null,
       "That is a variable extrathoracic obstruction such as bilateral palsy.",
       "Her stenosis narrows the airway, so the loop is abnormal with both limbs flattened.",
-      "That is the usual misdiagnosis.",
+      "Expiratory scooping is COPD, the usual misdiagnosis; a fixed stenosis flattens both limbs.",
       "Peak flow tracks recurrence."
      ],
      "f": [
@@ -116,18 +116,18 @@
      },
      "q": "How is she treated, and what does the large cohort show?",
      "o": [
-      "Endoscopic first; resection recurs least",
-      "Endoscopic resection with adjuvants recurs least",
-      "Mitomycin C as the proven standard",
-      "Expanding metal stent",
-      "Dilatation has the lowest 3-year recurrence"
+      "Endoscopic first; cricotracheal resection recurs least",
+      "Endoscopic first; endoscopic resection with adjuvants recurs least",
+      "Mitomycin C as the proven standard; stents recur least",
+      "Expanding metal stent; stents recur least",
+      "Open resection first; dilatation has the lowest recurrence"
      ],
      "a": 0,
      "ex": "Most are treated endoscopically (a procedure every 1.3 to 1.7 years; tracheostomy dependence 0% to 3%): radial incisions with cold steel or CO2 laser, steroid injection, then balloon or rigid dilatation as a day case (temporary tongue numbness, dental injury, transient emphysema). A prospective cohort of about 800 found recurrence within 3 years in 28% after dilatation, 12% after endoscopic resection with medical therapy (CO2 laser wedge resection, then inhaled steroid, PPI and co-trimoxazole; but a trial of the adjuvants found no effect and 29% reacted to co-trimoxazole), and very few after cricotracheal resection, which costs more voice; at 5 years repeat operation followed 5% of cricotracheal resections, 30% of endoscopic resections with medical therapy and 50% of dilatations. Serial office steroid injections (4 to 6, 4 to 5 weeks apart) have mixed evidence; the Maddern procedure (skin graft on a stent for 2 weeks) is promising. Mitomycin C (commonly 0.4 mg/ml for 2 to 4 minutes in other texts) has fallen out of favour (no consistent benefit, obstructive fibrinous exudate); steroid with dilatation is standard. Laser safety: FiO2 below 30%, laser-safe tube with saline in the cuff.",
      "no": [
       null,
       "12%; cricotracheal resection recurs least.",
-      "Mitomycin has largely fallen out of favour.",
+      "Mitomycin has largely fallen out of favour; cricotracheal resection, not stenting, recurs least.",
       "Avoided in benign disease.",
       "28% after dilatation, the highest; about 1% after cricotracheal resection."
      ],
@@ -149,19 +149,19 @@
      "q": "After three dilatations in a year she chooses cricotracheal resection. What should she be told?",
      "o": [
       "About 1.2% retreated; pitch may fall",
-      "Voice will be unchanged",
-      "About 28% need a further procedure in 3 years",
-      "No risk to the recurrent nerves",
-      "Follow-up for one year only"
+      "About 1.2% retreated; voice will be unchanged",
+      "About 28% need a further procedure; no nerve risk",
+      "No risk to the recurrent nerves; voice unchanged",
+      "Follow-up for one year only; voice unchanged"
      ],
      "a": 0,
      "ex": "Cricotracheal resection is the gold standard for subglottic stenosis (plan it within 2 cm of the folds): the anterior cricoid arch (up to two-thirds) is removed, the posterior plate thinned and covered with a trachealis flap, and a thyrotracheal anastomosis made. In idiopathic stenosis only 1.2% needed further treatment at a median 4.3 years (multicentre), single centres 8.7% to 13% with mean time to recurrence 12.5 years. Complications: temporary tracheostomy or T-tube 9.3%, return to theatre 9.3%, permanent unilateral palsy 8.1%, leak 3.5%, bilateral palsy 1.2%. Women lose pitch and loudness; promising a normal voice is a pitfall. Idiopathic stenosis needs follow-up for over a decade.",
      "no": [
       null,
       "Women lose pitch and loudness (cricothyroid divided).",
-      "That is after dilatation; about 1% after cricotracheal resection.",
+      "28% is after dilatation, about 1% after cricotracheal resection, which risks recurrent nerve palsy (8.1%).",
       "Permanent unilateral palsy about 8.1%.",
-      "Follow for over a decade."
+      "Follow for over a decade; women lose pitch and loudness."
      ],
      "f": [
       "op1",
@@ -226,10 +226,10 @@
      "q": "Why did this happen, and what made him high-risk?",
      "o": [
       "Tube ischaemia; diabetes, long intubation",
-      "Cuff on the anterior commissure",
-      "A small tube for a short time",
-      "Ischaemia below 5 mmHg",
-      "Smoking is irrelevant to scarring"
+      "Cuff on the anterior commissure; diabetes",
+      "A small tube for a short time; obesity",
+      "Ischaemia below 5 mmHg; a small tube",
+      "Tube ischaemia; smoking is irrelevant"
      ],
      "a": 0,
      "ex": "The tube bends round the tongue base and presses on the posterior glottis, and the cuff on the subglottic and tracheal mucosa; above capillary perfusion pressure (about 20 to 40 mmHg) the mucosa ulcerates (posterior keyhole deformity), with perichondritis and granulation; then neutrophils, macrophages, fibroblasts and myofibroblasts lay down and contract collagen (infection, pepsin, hyperglycaemia and autoimmunity prolong it); excess scar fixes the cricoarytenoid joints over weeks to months. Tube factors: long duration, tubes larger than 7.5, repeated attempts, movement, high cuff pressure; patient factors: diabetes, cardiovascular disease, obesity, COPD, smoking (each Charlson point raised permanent tracheostomy odds by 67%). Iatrogenic stenosis is hardest, often with malacia and several levels, and has the highest tracheostomy dependence.",
@@ -237,7 +237,7 @@
       null,
       "The tube presses on the posterior glottis.",
       "Long duration and tubes over 7.5 add risk.",
-      "Above capillary perfusion pressure (about 20 to 40 mmHg).",
+      "Injury occurs above capillary perfusion pressure (about 20 to 40 mmHg); large tubes and long intubation add risk.",
       "Smoking, diabetes and obesity add risk."
      ],
      "f": [
@@ -289,10 +289,10 @@
      "q": "Could this have been prevented or caught earlier?",
      "o": [
       "Early bedside endoscopy; treat granulation within weeks",
-      "Early tracheostomy within 7 days prevents it",
-      "Larger tubes protect the larynx",
-      "Cuff pressure 50 cm of water",
-      "Wait months for scar to mature"
+      "Early tracheostomy within 7 days; prevents it",
+      "Larger tubes protect the larynx; treat granulation early",
+      "Cuff pressure 50 cm of water; early endoscopy",
+      "Wait months for the scar to mature; then dilate"
      ],
      "a": 0,
      "ex": "Look early (bedside endoscopy) in patients intubated for long; debridement of granulation, intralesional steroid and balloon dilatation in the first weeks (within about 45 days in one series) reduce later interventions and tracheostomy. Prevention: the right-sized tube, cuff pressure below about 25 to 30 cm of water, avoid prolonged translaryngeal intubation where a tracheostomy is better, examine the larynx early, and never place a tracheostomy through the first ring or cricoid. Early tracheostomy within 7 days did not reduce stenosis in a systematic review.",
@@ -482,11 +482,11 @@
     {
      "q": "Before his operation he deteriorates with a chest infection and stridor at rest. How is the airway managed?",
      "o": [
-      "Steroid, heliox; theatre, confirm mask ventilation first",
-      "Paralyse at once for rapid intubation",
-      "Awake tracheostomy always",
-      "Large tube forced through the stenosis",
-      "Awake fibreoptic intubation with a large tube"
+      "Steroid and heliox; theatre, confirming mask ventilation first",
+      "Steroid; paralyse at once for rapid intubation",
+      "Heliox; awake tracheostomy always",
+      "Steroid and heliox; large tube forced through the stenosis",
+      "Heliox; awake fibreoptic intubation with a large tube"
      ],
      "a": 0,
      "ex": "Oxygen, systemic steroids, antibiotics and heliox buy time and avoid an emergency tube that injures further. Plan with the anaesthetist in theatre: laryngoscopy with intervention under intermittent apnoea, intubation with a small tube, or awake tracheostomy (often for glottic stenosis); for isolated subglottic or tracheal stenosis an awake tracheostomy is usually unnecessary because the supraglottis is open and mask ventilation works, but always confirm bag-mask ventilation before a relaxant. Ventilation during endoscopy: apnoeic technique, THRIVE (extending apnoea to 10 to 20 minutes), spontaneous ventilation under TIVA, a laryngeal mask, or jet ventilation (supraglottic jet under 1% intraoperative and under 3% postoperative complications).",
@@ -524,10 +524,10 @@
      "q": "A 66-year-old man treated with chemoradiotherapy for laryngeal cancer has new supraglottic narrowing two years later. What should he have been told, and what is the outlook?",
      "o": [
       "Warned before treatment; hard to treat, often recurs",
-      "Radiotherapy never causes stenosis",
-      "Fibrosis only occurs in the first month",
-      "Easily fixed endoscopically",
-      "Tracheostomy always comes out"
+      "Radiotherapy never causes stenosis; easily treated",
+      "Fibrosis only occurs in the first month; often recurs",
+      "Warned before treatment; easily fixed endoscopically",
+      "Warned before treatment; the tracheostomy always comes out"
      ],
      "a": 0,
      "ex": "After radiotherapy for laryngeal cancer, laryngeal dysfunction follows in 20% to 40%; in one chemoradiotherapy series 18.7% needed a tracheostomy and only 12.9% were later decannulated. Most present within 3 months but fibrosis can appear decades later. Supraglottic stenosis is most often from radiotherapy and hard to treat; warn patients before treatment. About 6% of thermal inhalation injuries develop stenosis; caustics scar the hypopharynx and larynx; amyloid is localised to the larynx in about 15%; reflux sustains posterior granulation. Supraglottic stenosis: minor scar endoscopically, otherwise transhyoid pharyngotomy with tracheostomy, flaps or grafts, a radial forearm flap for large defects; recurrence is common after radiotherapy.",
@@ -615,17 +615,17 @@
      "q": "How long does the stent stay, and what are the T-tube's dangers?",
      "o": [
       "6 to 8 weeks for cartilage; T-tube plugs",
-      "2 days for cartilage grafts",
-      "Months for skin grafts only",
-      "A T-tube is changed at the bedside weekly",
-      "Firm stents suit a sound framework"
+      "2 days for cartilage grafts; T-tube never blocks",
+      "Months for skin grafts only; T-tube is maintenance-free",
+      "6 to 8 weeks for cartilage; T-tube changed at the bedside weekly",
+      "Firm stents suit a sound framework; T-tube is safe"
      ],
      "a": 0,
      "ex": "Stents support grafts or fractured cartilage, hold skin grafts, separate raw surfaces and keep a lumen while scar matures. Soft stents (finger cot, silicone Swiss roll, Dumon, modified T-tube) when the framework is sound; firm (Montgomery, Aboulker) when splinting is needed; pressure above 20 to 40 mmHg stops mucosal flow. Duration: 2 to 3 weeks for mucosal or skin graft healing; 6 to 8 weeks for cartilage grafts or fragments; months when there is no framework. The Montgomery T-tube stents and, capped, allows speech, but its single lumen can plug with mucus: select patients, teach suction, live near help; change in theatre about every 6 months. Expanding metal stents are avoided in benign disease. After reconstruction, inhaled steroid and ciprofloxacin-dexamethasone reduce granulation; PPI twice daily for all.",
      "no": [
       null,
-      "2 to 3 weeks is for mucosal or skin grafts.",
-      "Months are for no framework.",
+      "Cartilage grafts need 6 to 8 weeks; the T-tube can plug.",
+      "Months are for no framework; the T-tube can plug and is changed in theatre.",
       "It is changed in theatre about every 6 months.",
       "Soft stents suit a sound framework; firm stents are for splinting."
      ],
@@ -639,10 +639,10 @@
      "q": "What complications follow open surgery, and what is the long-term outlook?",
      "o": [
       "Dehiscence, palsy; glottis fares worst",
-      "None after open surgery if done well",
-      "Glottic stenosis has the best outlook",
-      "Voice always improves after repair",
-      "Stents never migrate or block"
+      "None if done well; glottis fares best",
+      "Dehiscence; glottic stenosis has the best outlook",
+      "Palsy; voice always improves after repair",
+      "Stents never migrate or block; glottis fares worst"
      ],
      "a": 0,
      "ex": "Open surgery: anastomotic dehiscence (airway loss, mediastinitis), recurrent nerve palsy, aspiration (especially after laryngeal release or transglottic stents), restenosis, fistulae, worse voice; stents: granulation, migration, plugging, aspiration; endoscopic: restenosis, tongue numbness, dental injury, emphysema, airway fire. Tracheal stenosis is usually cured by resection with few lasting effects; laryngeal, especially posterior glottic, has a worse outlook: every gain in airway costs some voice or swallowing.",

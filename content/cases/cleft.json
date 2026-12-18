@@ -180,10 +180,10 @@
      "q": "Why will his ears need watching, and how are they treated?",
      "o": [
       "They will not; ears are separate",
-      "Tube opening fails; OME in over 90%; tubes or aids",
-      "Sensorineural loss is usual",
-      "Only after age ten",
-      "Grommets carry no extra risk"
+      "Tube opening fails, OME in over 90%; tubes or aids",
+      "Sensorineural loss is usual; aids",
+      "Tube opening fails; test only after age ten",
+      "OME is common; grommets carry no extra risk"
      ],
      "a": 1,
      "ex": "The tensor and levator insert abnormally so the Eustachian tube cannot open, and otitis media with effusion affects over 90% of children with a cleft palate. Hearing is tested from birth and throughout childhood; persistent loss is treated with ventilation tubes (often at lip or palate repair) or hearing aids, and usually improves after palate repair and with growth. NICE names cleft palate as a risk factor for glue ear and advises against adjuvant adenoidectomy when the palate is abnormal; the cleft team chooses between hearing aids and grommets, and grommets carry more otorrhoea and perforation. Long-term risks are chronic otitis media, retraction pockets and cholesteatoma; neglecting hearing after palate repair is a named pitfall.",
@@ -424,16 +424,16 @@
     {
      "q": "Another child has a large central gap with good lateral wall movement and a 22q11 deletion. What is checked before surgery, and which operation is done?",
      "o": [
-      "Sphincter pharyngoplasty without imaging",
+      "No imaging, no OSA check; sphincter pharyngoplasty",
       "Image carotids, check OSA; superiorly based pharyngeal flap",
-      "Pharyngeal flap without monitoring",
-      "Furlow alone for a large gap",
-      "Posterior wall augmentation for a large gap"
+      "Image carotids; pharyngeal flap without monitoring",
+      "Check OSA; Furlow alone for a large gap",
+      "Image carotids; posterior wall augmentation for a large gap"
      ],
      "a": 1,
      "ex": "Before pharyngeal surgery the child is checked for the 22q11 deletion with medialised carotids, ideally by MRA, and for obstructive sleep apnoea. A large central gap with good lateral wall movement suits a superiorly based pharyngeal flap, leaving two lateral ports; a circular or bow-tie gap with poor lateral movement suits a sphincter pharyngoplasty (Orticochea, Jackson or Hynes), transposing the posterior pillars with palatopharyngeus. A speech bulb or palatal lift helps poor candidates. No operation has proved superior in trials. The main risks are OSA and hyponasality, so saturation is monitored afterwards. Operating without imaging the carotids in 22q11 is a named pitfall.",
      "no": [
-      "Carotids must be imaged in 22q11.",
+      "Carotids must be imaged in 22q11, OSA checked, and a large central gap suits a pharyngeal flap.",
       null,
       "OSA risk requires saturation monitoring.",
       "A large central gap needs a pharyngeal flap.",
@@ -577,7 +577,7 @@
      "q": "He still has glue ear. Which palatal muscle opens the Eustachian tube, and what supplies it?",
      "o": [
       "Tensor veli palatini; the mandibular nerve",
-      "Levator veli palatini; the mandibular nerve",
+      "Levator veli palatini; the pharyngeal plexus",
       "Tensor veli palatini; the pharyngeal plexus",
       "Palatopharyngeus; the glossopharyngeal nerve",
       "Musculus uvulae; the facial nerve"
@@ -586,7 +586,7 @@
      "ex": "The levator veli palatini forms a sling that lifts the velum; the tensor veli palatini opens the Eustachian tube and is the only palatal muscle supplied by V3, the rest by the vagus through the pharyngeal plexus. The greater palatine artery is the pedicle of every palatal flap. In a cleft, the tensor and levator insert abnormally, so the tube cannot open.",
      "no": [
       null,
-      "The levator is supplied by the vagus through the pharyngeal plexus.",
+      "The levator, supplied by the pharyngeal plexus, lifts the palate; the tensor (V3) opens the tube.",
       "The tensor is the only palatal muscle supplied by V3.",
       "Palatopharyngeus does not open the tube.",
       "It does not open the tube."

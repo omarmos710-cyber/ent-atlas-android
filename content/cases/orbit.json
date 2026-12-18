@@ -202,11 +202,11 @@
      },
      "q": "Which imaging is needed?",
      "o": [
-      "Plain sinus X-ray",
+      "Plain sinus X-ray; MRI if needed",
       "CT for bone; MRI for soft tissue",
-      "Orbital ultrasound only",
-      "MRI only",
-      "Ultrasound B-scan of the globe"
+      "Orbital ultrasound only; no CT",
+      "MRI only; no CT needed",
+      "B-scan of the globe; then CT"
      ],
      "a": 1,
      "ex": "CT of the orbits and sinuses shows bone, sinus disease, fractures and muscle size; MRI shows soft tissue, the optic nerve, apex and intracranial extension. Mucoceles, fungal polyposis, inverted papilloma, angiofibroma, olfactory neuroblastoma and sinus carcinoma all invade the orbit, so missing a sinus cause in one-sided proptosis is a named pitfall. Biopsy undiagnosed masses endoscopically or by orbitotomy.",
@@ -262,11 +262,11 @@
     {
      "q": "How is he treated first?",
      "o": [
-      "Immediate external drainage",
+      "Immediate external drainage; IV antibiotics",
       "IV ceftriaxone, metronidazole; close checks",
-      "Oral amoxicillin at home",
-      "Steroids alone",
-      "Observation without antibiotics"
+      "Oral amoxicillin at home; review",
+      "Steroids alone; close checks",
+      "Observation without antibiotics; close checks"
      ],
      "a": 1,
      "ex": "Orbital cellulitis is the commonest cause of proptosis in children. Most children with orbital complications are treated medically at first with IV antibiotics covering Streptococcus anginosus, the commonest organism, plus nasal decongestant, checking vision, pupils, colour vision and eye movements every few hours. In children, ceftriaxone 50 to 80 mg/kg once daily with metronidazole 7.5 mg/kg every 8 hours (or clindamycin), switching to oral co-amoxiclav when improving, for about 10 to 14 days in total. A small medial subperiosteal abscess with normal vision often resolves without surgery; the Garcia and Harris criteria avoided surgery in most such children.",
@@ -312,11 +312,11 @@
      "info": "A 15-year-old girl on the same ward has frontal sinusitis with orbital cellulitis.",
      "q": "What else does she need, and why?",
      "o": [
-      "Repeat orbital CT at 48 hours only",
+      "Repeat orbital CT at 48 hours only; orbital spread",
       "Brain imaging; S. anginosus spreads inside",
-      "A lumbar puncture before imaging",
-      "A dental panoramic X-ray only",
-      "Discharge on oral co-amoxiclav"
+      "A lumbar puncture before imaging; meningitis",
+      "A dental panoramic X-ray only; dental source",
+      "Discharge on oral co-amoxiclav; settles quickly"
      ],
      "a": 1,
      "ex": "Adolescents with frontal sinusitis and orbital involvement need imaging of the brain as well, because Streptococcus anginosus readily forms intracranial abscesses and Pott's puffy tumour. Adolescents of adult weight and adults are treated with ceftriaxone 2 g daily and metronidazole 500 mg every 8 hours, or co-amoxiclav 1.2 g every 8 hours, with xylometazoline and saline.",
@@ -371,11 +371,11 @@
      "info": "Another patient, after a head injury, has traumatic optic neuropathy without an orbital haematoma.",
      "q": "What is the evidence on steroids or decompression?",
      "o": [
-      "High-dose steroids are proven",
+      "High-dose steroids are proven; decompression for all",
       "No clear benefit; steroids now avoided",
-      "Decompression always restores vision",
-      "Steroids reduce death after head injury",
-      "Observation is contraindicated"
+      "Decompression always restores vision; steroids optional",
+      "Steroids reduce death after head injury; give them",
+      "Observation is contraindicated; operate"
      ],
      "a": 1,
      "ex": "The International Optic Nerve Trauma Study found no clear benefit from high-dose steroids or surgical decompression over observation, and the CRASH trial showed that high-dose steroids increase death after head injury, so steroids are now avoided. Optic canal decompression through the sphenoid is still used for compressive neuropathy; its value in trauma is debated.",
