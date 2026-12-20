@@ -155,6 +155,8 @@ function vCTopic(arg){const v=V();const T=CTOP(),i=Math.max(0,Math.min(T.length-
  const P=parts[CT.tab];
  const note=CT.tab===2?"The level the curriculum expects by the end of each phase and in each special interest; phase 3 is highlighted.":"Level 4 by the end of phase 2, unless a level is shown. Tap a line to see where the app teaches it.";
  const tests=QUIZ.filter(q=>q.tp&&st.some(s=>s.go==="cl:t-"+q.tp)).length;
+ const cases=st.filter(x=>x.k!=="Anatomy"&&/^cl:t-/.test(x.go)).map(x=>{const id=x.go.slice(5),K=KB(id),n=K?K[0]:((QB[id]||{}).k||[]).length;if(!n)return "";
+  const h=K?`data-go="hub:kt-${id}"`:`data-hgo="case|t:${id}"`;return `<button class="ct-case" ${h}><span class="h-ico">${ic("kase",18)}</span><b>${E(x.t)}</b><small>${n} case${n>1?"s":""}${K?` · ${K[1]} decisions`:""}</small>${ic("chev",16)}</button>`}).filter(Boolean);
  v.innerHTML=`<div class="ct"><div class="ct-top"><button class="back" data-go="map" aria-label="Back to the curriculum">${ic("back",20)}</button><span class="ct-crumb">The curriculum</span>
   <span class="ct-nav"><button data-go="ctopic:${i-1}" aria-label="Previous topic"${i?"":" disabled"}>${ic("back",18)}</button><small>${k+1} / ${chT.length}</small><button data-go="ctopic:${i+1}" aria-label="Next topic"${i<T.length-1?"":" disabled"}>${ic("chev",18)}</button></span></div>
  <header class="ct-head"><span class="eyebrow">${E(tp.ch)}</span><h1>${E(tp.t)}</h1>
@@ -163,6 +165,7 @@ function vCTopic(arg){const v=V();const T=CTOP(),i=Math.max(0,Math.min(T.length-
  <div class="h-tabs ct-tabs" role="tablist">${parts.map((p,j)=>`<button role="tab" aria-selected="${j===CT.tab}" data-cttab="${j}">${p[0]}<small>${linked(p[1])}/${lines(p[1]).length}</small></button>`).join("")}</div>
  <p class="ct-note">${note}</p>
  <ol class="ct-list">${P[1].map((x,j)=>ctLine(x,j,D.cols)).join("")}</ol>
+ ${cases.length?`<section class="ct-cases"><h2 class="ct-sub">Clinical cases</h2><p class="ct-note">Patients from the topic's articles, played decision by decision.</p>${cases.join("")}</section>`:""}
  <p class="mono csrc">Joint Committee on Surgical Training, Otolaryngology Curriculum, August 2021, appendix 2, page ${D.p}. Levels: 1 has observed · 2 can do with assistance · 3 can do the whole but may need assistance · 4 competent without assistance, including complications.</p>
  <div class="ct-bar"><span class="ct-prog"><b>${sd} of ${st.length} stops done</b><i><em style="width:${st.length?Math.round(100*sd/st.length):0}%"></em></i></span>${tests?`<button class="ct-test" data-cttest="${i}">Test this topic<small>${Math.min(10,tests)} of ${tests} questions</small></button>`:`<button class="ct-test" data-go="study">Practise<small>Study hub</small></button>`}</div></div>`}
 document.addEventListener("click",e=>{const T=s=>e.target.closest(s);let b;
