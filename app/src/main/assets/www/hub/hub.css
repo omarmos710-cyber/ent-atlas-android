@@ -379,3 +379,43 @@ body.k-noscroll{overflow:hidden}
 .ct-case b{flex:1;min-width:0;font:500 15px/1.3 var(--f-body)}
 .ct-case small{flex:none;font-size:12px;color:var(--muted);text-align:right;max-width:40%}
 .ct-case>svg{flex:none;color:var(--muted)}
+
+/* ---------- how well each syllabus line is known ---------- */
+.ct-tag{font-style:normal;font-weight:700}
+.ct-tag.ok{color:var(--ok)}.ct-tag.rev{color:var(--brass)}
+.ct-rate{display:flex;gap:8px}
+.ct-rate button{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--muted);font:600 13.5px var(--f-body)}
+.ct-rate button[aria-pressed="true"]:first-child{border-color:var(--ok);color:var(--ok);background:color-mix(in srgb,var(--ok) 10%,var(--surface))}
+.ct-rate button[aria-pressed="true"]:last-child{border-color:var(--brass);color:var(--brass);background:color-mix(in srgb,var(--brass) 12%,var(--surface))}
+.ct-tags span.ok{color:var(--ok)}
+.ct-tags button.rev{font:600 12px/1.3 var(--f-body);padding:5px 10px;border-radius:999px;border:0;background:color-mix(in srgb,var(--brass) 14%,var(--surface));color:var(--brass)}
+.mrev{color:var(--brass);font-weight:700}
+.ctr-g{margin-top:22px}
+.ctr-h{display:flex;flex-direction:column;align-items:flex-start;gap:2px;width:100%;position:relative;padding:4px 28px 10px 2px;border:0;border-bottom:1px solid var(--line);background:none;text-align:left;color:var(--ink)}
+.ctr-h small{font:700 10.5px var(--f-body);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.ctr-h b{font:500 20px/1.2 var(--f-display)}
+.ctr-h svg{position:absolute;right:2px;top:50%;transform:translateY(-50%);color:var(--muted)}
+.ctr-l{display:flex;flex-direction:column;align-items:flex-start;gap:2px;width:100%;min-height:52px;padding:10px 2px 10px 16px;border:0;border-bottom:1px solid var(--line);background:none;text-align:left;color:var(--ink);font:400 16px/1.38 var(--f-display);position:relative}
+.ctr-l::before{content:"";position:absolute;left:2px;top:17px;width:7px;height:7px;border-radius:50%;border:1.5px solid var(--brass)}
+.ctr-l small{font:600 11px var(--f-body);color:var(--muted)}
+
+/* ---------- the exam plan (map and Today) ---------- */
+.eplan{margin:18px 0;padding:16px;border:1px solid var(--line);border-radius:18px;background:var(--surface);display:flex;flex-direction:column;gap:10px}
+.eplan-h{display:flex;align-items:center;gap:12px}
+.eplan-h>span:nth-child(2){flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.eplan-h b{font:500 20px/1.2 var(--f-display);color:var(--ink)}
+.eplan-h small{font-size:12.5px;color:var(--muted)}
+.eplan-h small.eyebrow{font-size:10.5px}
+.eplan-ico{flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--soft);color:var(--accent)}
+.eplan-sub{margin:0;font:italic 400 15px/1.45 var(--f-display);color:var(--muted)}
+.eplan-st{margin:0}
+.eplan-done{display:flex;align-items:center;gap:6px;margin:0;font:600 13px var(--f-body);color:var(--ok)}
+.eplan-row{display:flex;align-items:center;gap:10px;width:100%;min-height:46px;padding:8px 2px;border:0;border-top:1px solid var(--line);background:none;text-align:left;color:var(--ink);font:500 14.5px var(--f-body)}
+.eplan-row span{flex:1}.eplan-row small{color:var(--muted);font-weight:500}
+.eplan-row>svg:first-child{color:var(--brass)}.eplan-row>svg:last-child{color:var(--muted)}
+.eplan-go{align-self:flex-start;min-height:44px;padding:0 18px;border:0;border-radius:12px;background:var(--accent);color:var(--on-accent);font:700 14px var(--f-body)}
+.eplan-link{flex:none;min-height:44px;padding:0 6px;border:0;background:none;color:var(--accent);font:600 13px var(--f-body)}
+.eplan-form{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.eplan-form label{width:100%;font:600 12px var(--f-body);color:var(--muted)}
+.eplan-form input{flex:1;min-width:160px;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font:500 15px var(--f-body)}
+.eplan-save{min-height:44px;padding:0 20px;border:0;border-radius:12px;background:var(--accent);color:var(--on-accent);font:700 14px var(--f-body)}

@@ -79,6 +79,13 @@ const server = http.createServer((req, res) => {
   const nCurr = await page.evaluate(() => (window.CURR || []).length);
   if (!nCurr) add("curriculum topics (hub/curr.js) did not load");
   for (let i = 1; i < nCurr; i++) await open("ctopic:" + i, i => go("ctopic:" + i), i);
+  where = "exam plan and line marks";
+  await page.evaluate(() => { const d = new Date(Date.now() + 120 * 864e5); ST.plan = { exam: d.toISOString().slice(0, 10) }; ST.cur = { "0": { k2: 2, k3: 1 } }; save() });
+  await open("map (plan)", () => go("map"));
+  await open("home (plan)", () => go("home"));
+  await open("ctrev", () => go("ctrev"));
+  if (!(await page.locator(".ctr-l").count())) add("the lines to revise list is empty");
+  await page.evaluate(() => { delete ST.plan; delete ST.cur; save() });
   where = "ctopic tabs";
   await page.evaluate(() => go("ctopic:4")); await page.waitForTimeout(600);
   for (let tb = 0; tb < 3; tb++) {
