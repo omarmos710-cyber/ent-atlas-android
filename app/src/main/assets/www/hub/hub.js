@@ -120,10 +120,11 @@ function vMap(){const M=mapSum(),nt=M.ch.reduce((a,c)=>a+c.tp.length,0);
  ${M.next?`<button class="mhero" data-go="${E(M.next.go)}"><span class="eyebrow">Next stop · ${E(M.ch[M.ci].tp[M.ti].t)}</span><strong>${E(M.next.t)}</strong><span class="mhs">${E(M.next.k)} · about ${hrs(M.next.min||M.next.tot)}</span>
    <span class="mapmeter"><b>${M.pct}<i>%</i></b><small>${M.done} of ${M.all.length} stops · about ${hrs(M.left)} left</small></span><span class="mhbar"><i style="width:${M.pct}%"></i></span></button>`
   :`<div class="mhero"><span class="eyebrow">Complete</span><strong>You have covered the whole syllabus.</strong><span class="mhs">Keep it fresh with cards, questions and the surgical ladder.</span></div>`}
+ ${planCard(M,"map")}
  <ol class="mroute">${M.ch.map((c,i)=>{const d=c.st.filter(s=>s.done).length,n=c.st.length,state=d===n?"done":i===M.ci?"now":i<M.ci?"part":"todo";
    const left=c.st.reduce((a,s)=>a+s.min,0);
    return `<li class="mpst ${state}"><span class="mpdot">${state==="done"?ic("check",14):i+1}</span>${fold("map2-"+i,E(c.t),d===n?"Complete":`${c.tp.length} topics · ${d}/${n} · ${hrs(left)}`,
-    c.tp.map((x,j)=>{const xd=x.st.filter(s=>s.done).length,gi=M.ch.slice(0,i).reduce((a,c)=>a+c.tp.length,0)+j;return `<div class="mtop${xd===x.st.length?" done":""}"><button class="mtoph" data-go="ctopic:${gi}"><b>${E(x.t)}</b><small>${xd}/${x.st.length}${x.cc.length?` · <span class="mcrit" title="Critical condition">Critical</span>`:""}</small>${ic("chev",14)}</button><div class="mline">${x.st.map(s=>stopBtn(s,M)).join("")}</div></div>`}).join(""),{open:i===M.ci})}</li>`}).join("")}
+    c.tp.map((x,j)=>{const xd=x.st.filter(s=>s.done).length,gi=M.ch.slice(0,i).reduce((a,c)=>a+c.tp.length,0)+j;return `<div class="mtop${xd===x.st.length?" done":""}"><button class="mtoph" data-go="ctopic:${gi}"><b>${E(x.t)}</b><small>${xd}/${x.st.length}${x.cc.length?` · <span class="mcrit" title="Critical condition">Critical</span>`:""}${curCount(gi,2)?` · <span class="mrev">${curCount(gi,2)} to revise</span>`:""}</small>${ic("chev",14)}</button><div class="mline">${x.st.map(s=>stopBtn(s,M)).join("")}</div></div>`}).join(""),{open:i===M.ci})}</li>`}).join("")}
   <li class="mpst ${CRIT.every((_,k)=>critDone(M,k+1))?"done":"todo"}"><span class="mpdot">!</span>${fold("map2-crit","Critical conditions",`${CRIT.filter((_,k)=>critDone(M,k+1)).length}/${CRIT.length} covered`,
     `<p class="mchsub">The twelve conditions the curriculum requires you to manage safely by certification. Each is complete when every stop of its topics is done.</p><div class="mline">${CRIT.map((t,k)=>{const tps=M.ch.flatMap(c=>c.tp).filter(x=>x.cc.includes(k+1)),dn=critDone(M,k+1);
       return `<div class="mcritrow${dn?" done":""}"><b>${k+1}. ${E(t)}</b><small>${tps.map(x=>E(x.t)).join(" · ")}</small></div>`}).join("")}</div>`)}</li>
@@ -137,13 +138,19 @@ const CTOP=()=>SYL.flatMap((c,ci)=>c[1].map(t=>({ch:c[0],t:t[0],cc:t[1],codes:t[
 const CTKIND={Anatomy:"an",Clinical:"cl",Approach:"cl",Imaging:"im",Drug:"dr",Operation:"op","Surgical basics":"op"};
 function ctLevels(x,cols){if(!x.lv)return "";const C=cols.slice(0,x.lv.length);
  return `<div class="ct-lv" role="list">${x.lv.map((v,i)=>v?`<span role="listitem" class="${i===1?"me":""}"><small>${E(C[i]||"")}</small>${E(v)}</span>`:"").join("")}</div>`}
-function ctLine(x,i,cols){
+/* how well the user knows each syllabus line: ST.cur[topic][part+line] = 1 confident, 2 to revise (synced) */
+const CUR=()=>isObj(ST.cur)?ST.cur:(ST.cur={});
+const curOf=(ti,key)=>(CUR()[ti]||{})[key]||0;
+function curSet(ti,key,v){const C=CUR(),T=isObj(C[ti])?C[ti]:(C[ti]={});if(T[key]===v)delete T[key];else T[key]=v;if(!Object.keys(T).length)delete C[ti];save()}
+const curCount=(ti,v)=>Object.values(CUR()[ti]||{}).filter(x=>x===v).length;
+const curAll=v=>Object.keys(CUR()).reduce((a,ti)=>a+curCount(ti,v),0);
+function ctLine(x,i,cols,key,r){
  if(x.h)return `<li class="ct-h">${E(x.h)}</li>`;
  const n=(x.l||[]).length,open=CT.open===i;
  const meta=x.m==="-"?"Not in the app yet":x.m==="="?"Learnt on the job":(n?n+(n>1?" places":" place")+" in the app":"")+(x.m==="~"?" · covered in part":"");
  const lvs=x.lv?(x.lv[1]?` · P3 level ${x.lv[1]}`:` · ${cols[0]} level ${x.lv[0]}`):"";
- return `<li class="ct-ln ${x.m==="-"?"gap":x.m==="="?"job":x.m==="~"?"part":"ok"}"><button class="ct-q" data-ctl="${i}" aria-expanded="${open}"><i aria-hidden="true"></i><span><b>${E(x.x)}</b><small>${E(meta)}${E(lvs)}</small></span>${ic("chev",16)}</button>
-  ${open?`<div class="ct-a">${ctLevels(x,cols)}${n?`<div class="ct-links">${x.l.map(l=>`<button class="ct-link ${CTKIND[l.k]||"cl"}" data-go="${E(l.go)}"${l.sec?` data-sec="${E(l.sec)}"`:""}><small>${E(l.k)}</small>${E(l.t)}</button>`).join("")}</div>`:`<p class="ct-none">${x.m==="="?"A hands-on skill: learnt in clinic and theatre rather than from a page.":"Nothing in the app teaches this line yet."}</p>`}</div>`:""}</li>`}
+ return `<li class="ct-ln ${x.m==="-"?"gap":x.m==="="?"job":x.m==="~"?"part":"ok"}"><button class="ct-q" data-ctl="${i}" aria-expanded="${open}"><i aria-hidden="true"></i><span><b>${E(x.x)}</b><small>${r?`<em class="ct-tag ${r===1?"ok":"rev"}">${r===1?"Confident":"To revise"}</em> · `:""}${E(meta)}${E(lvs)}</small></span>${ic("chev",16)}</button>
+  ${open?`<div class="ct-a">${ctLevels(x,cols)}<div class="ct-rate" role="group" aria-label="How well do you know this line?"><button data-ctr="${key}:1" aria-pressed="${r===1}">${ic("check",16)}Confident</button><button data-ctr="${key}:2" aria-pressed="${r===2}">${ic("flag",16)}To revise</button></div>${n?`<div class="ct-links">${x.l.map(l=>`<button class="ct-link ${CTKIND[l.k]||"cl"}" data-go="${E(l.go)}"${l.sec?` data-sec="${E(l.sec)}"`:""}><small>${E(l.k)}</small>${E(l.t)}</button>`).join("")}</div>`:`<p class="ct-none">${x.m==="="?"A hands-on skill: learnt in clinic and theatre rather than from a page.":"Nothing in the app teaches this line yet."}</p>`}</div>`:""}</li>`}
 function vCTopic(arg){const v=V();const T=CTOP(),i=Math.max(0,Math.min(T.length-1,parseInt(arg,10)||0)),tp=T[i];
  if(!window.CURR){v.innerHTML=`<div class="ct"><p class="mnote">Opening the topic…</p></div>`;lj("hub/curr.js",()=>window.CURR).then(()=>{if(cur==="ctopic:"+arg)vCTopic(arg)}).catch(()=>{if(cur==="ctopic:"+arg)v.innerHTML=`<div class="ct"><p class="mnote">The topic could not load. Check your connection and try again.</p></div>`});return}
  const D=window.CURR[i];if(CT.i!==i){CT.i=i;CT.tab=0;CT.open=-1;CT.obj=false}
@@ -160,20 +167,65 @@ function vCTopic(arg){const v=V();const T=CTOP(),i=Math.max(0,Math.min(T.length-
  v.innerHTML=`<div class="ct"><div class="ct-top"><button class="back" data-go="map" aria-label="Back to the curriculum">${ic("back",20)}</button><span class="ct-crumb">The curriculum</span>
   <span class="ct-nav"><button data-go="ctopic:${i-1}" aria-label="Previous topic"${i?"":" disabled"}>${ic("back",18)}</button><small>${k+1} / ${chT.length}</small><button data-go="ctopic:${i+1}" aria-label="Next topic"${i<T.length-1?"":" disabled"}>${ic("chev",18)}</button></span></div>
  <header class="ct-head"><span class="eyebrow">${E(tp.ch)}</span><h1>${E(tp.t)}</h1>
-  <div class="ct-tags">${tp.cc.map(c=>`<span class="crit">Critical · ${E(CRIT[c-1])}</span>`).join("")}<span>${all.length-gaps} of ${all.length} lines in the app</span></div></header>
+  <div class="ct-tags">${tp.cc.map(c=>`<span class="crit">Critical · ${E(CRIT[c-1])}</span>`).join("")}<span>${all.length-gaps} of ${all.length} lines in the app</span>${curCount(i,1)?`<span class="ok">${curCount(i,1)} confident</span>`:""}${curCount(i,2)?`<button class="rev" data-go="ctrev">${curCount(i,2)} to revise</button>`:""}</div></header>
  <button class="ct-obj${CT.obj?" open":""}" data-ctobj aria-expanded="${CT.obj}"><span>${E(D.obj)}</span><small>${CT.obj?"Show less":"Read the objective"}</small></button>
  <div class="h-tabs ct-tabs" role="tablist">${parts.map((p,j)=>`<button role="tab" aria-selected="${j===CT.tab}" data-cttab="${j}">${p[0]}<small>${linked(p[1])}/${lines(p[1]).length}</small></button>`).join("")}</div>
  <p class="ct-note">${note}</p>
- <ol class="ct-list">${P[1].map((x,j)=>ctLine(x,j,D.cols)).join("")}</ol>
+ <ol class="ct-list">${P[1].map((x,j)=>{const key="kcs"[CT.tab]+j;return ctLine(x,j,D.cols,key,curOf(i,key))}).join("")}</ol>
  ${cases.length?`<section class="ct-cases"><h2 class="ct-sub">Clinical cases</h2><p class="ct-note">Patients from the topic's articles, played decision by decision.</p>${cases.join("")}</section>`:""}
  <p class="mono csrc">Joint Committee on Surgical Training, Otolaryngology Curriculum, August 2021, appendix 2, page ${D.p}. Levels: 1 has observed · 2 can do with assistance · 3 can do the whole but may need assistance · 4 competent without assistance, including complications.</p>
  <div class="ct-bar"><span class="ct-prog"><b>${sd} of ${st.length} stops done</b><i><em style="width:${st.length?Math.round(100*sd/st.length):0}%"></em></i></span>${tests?`<button class="ct-test" data-cttest="${i}">Test this topic<small>${Math.min(10,tests)} of ${tests} questions</small></button>`:`<button class="ct-test" data-go="study">Practise<small>Study hub</small></button>`}</div></div>`}
 document.addEventListener("click",e=>{const T=s=>e.target.closest(s);let b;
  if(b=T("[data-cttab]")){CT.tab=+b.dataset.cttab;CT.open=-1;vCTopic(String(CT.i));return}
  if(b=T("[data-ctl]")){const j=+b.dataset.ctl;CT.open=CT.open===j?-1:j;const y=b.getBoundingClientRect().top;vCTopic(String(CT.i));const nb=document.querySelector(`[data-ctl="${j}"]`);if(nb)window.scrollBy(0,nb.getBoundingClientRect().top-y);return}
- if(b=T("[data-ctobj]")){CT.obj=!CT.obj;vCTopic(String(CT.i));return}
+ if(b=T("[data-ctr]")){const [key,v]=b.dataset.ctr.split(":");curSet(String(CT.i),key,+v);vCTopic(String(CT.i));return}
+ if(b=T("[data-ctgo]")){const [ti,tab,j]=b.dataset.ctgo.split(":").map(Number);CT.i=ti;CT.tab=tab;CT.open=j;CT.obj=false;go("ctopic:"+ti);return}
+ if(b=T("[data-xpedit]")){XP.edit=!XP.edit;rerender();return}
+ if(b=T("[data-xpdel]")){delete ST.plan;XP.edit=false;save();rerender();return}
+ if(b=T("[data-xpsave]")){const f=document.getElementById("xpdate"),v=f&&f.value;
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(v||"")||v<=today()){toast("Choose a date after today.");return}
+  ST.plan={exam:v};XP.edit=false;save();rerender();return}
  if(b=T("[data-cttest]")){const tp=CTOP()[+b.dataset.cttest];const ids=tp.codes.split(" ").filter(c=>c.startsWith("c:")).map(c=>c.slice(2));startRun(QUIZ.filter(q=>ids.includes(q.tp)),tp.t,{n:10});return}});
 EXTRA.ctopic=vCTopic;
+function vCtRev(){const v=V();
+ if(!window.CURR){v.innerHTML=`<div class="ct"><p class="mnote">Opening…</p></div>`;lj("hub/curr.js",()=>window.CURR).then(()=>{if(cur==="ctrev")vCtRev()});return}
+ const T=CTOP(),C=CUR(),parts=["k","c","s"],names=["Knowledge","Clinical skills","Technical"];
+ const groups=Object.keys(C).map(Number).filter(ti=>window.CURR[ti]).sort((a,b)=>a-b).map(ti=>{const D=window.CURR[ti],arr=[D.k,D.c,D.s];
+  const L=Object.entries(C[ti]).filter(([,v])=>v===2).map(([k])=>({p:parts.indexOf(k[0]),j:+k.slice(1)})).filter(x=>x.p>=0&&arr[x.p][x.j]&&arr[x.p][x.j].x).sort((a,b)=>a.p-b.p||a.j-b.j);
+  return L.length?`<section class="ctr-g"><button class="ctr-h" data-go="ctopic:${ti}"><small>${E(T[ti].ch)}</small><b>${E(T[ti].t)}</b>${ic("chev",16)}</button>
+   ${L.map(x=>`<button class="ctr-l" data-ctgo="${ti}:${x.p}:${x.j}"><small>${names[x.p]}</small>${E(arr[x.p][x.j].x)}</button>`).join("")}</section>`:""}).filter(Boolean);
+ v.innerHTML=`<div class="ct"><div class="ct-top"><button class="back" data-go="map" aria-label="Back to the curriculum">${ic("back",20)}</button><span class="ct-crumb">The curriculum</span></div>
+ <header class="ct-head"><span class="eyebrow">Your marks</span><h1>Lines to revise</h1><p class="ct-note">Every syllabus line you marked "To revise", by topic. Tap a line to open it; mark it Confident when it is.</p></header>
+ ${groups.length?groups.join(""):`<p class="ct-none">Nothing marked yet. Open a topic, tap a line and choose To revise.</p>`}</div>`}
+EXTRA.ctrev=vCtRev;
+/* ---------- the exam plan: ST.plan = {exam:"YYYY-MM-DD", day:{d, ids}} (synced). What is left is spread over the days
+   to the exam, keeping the last week (a quarter of the time if less than four weeks remain) for revision. Each
+   day's stops are fixed when the day starts, so they can be ticked off; a missed day spreads over the days left. */
+const XP={edit:false};
+const rerender=()=>{const y=window.scrollY,[b,a]=cur.split(":");if(EXTRA[b])EXTRA[b](a);else if(b==="home")vToday();window.scrollTo(0,y)};
+const dayN=(a,b)=>Math.round((new Date(b+"T12:00")-new Date(a+"T12:00"))/864e5);
+function planInfo(M){const P=ST.plan;if(!isObj(P)||!/^\d{4}-\d{2}-\d{2}$/.test(P.exam||""))return null;
+ const t=today(),days=dayN(t,P.exam);if(days<0)return {P,past:true,days};
+ const rev=days>28?7:Math.floor(days/4),study=days-rev,learn=study>0&&!!M.next,per=learn?Math.max(10,Math.ceil(M.left/study)):0;
+ let ids=isObj(P.day)&&P.day.d===t&&Array.isArray(P.day.ids)?P.day.ids:null;
+ if(learn&&!ids){ids=[];let m=0;for(const s of M.all){if(s.done)continue;ids.push(s.id);m+=s.min||s.tot;if(m>=per||ids.length>=8)break}
+  P.day={d:t,ids};save()}
+ const st=learn?(ids||[]).map(id=>M.all.find(s=>s.id===id)).filter(Boolean):[];
+ return {P,days,rev,study,learn,per,st}}
+const fmtLong=d=>new Date(d+"T12:00").toLocaleDateString(undefined,{day:"numeric",month:"long",year:"numeric"});
+function planForm(P){return `<div class="eplan-form"><label for="xpdate">Exam date</label><input id="xpdate" type="date" min="${today()}" value="${P&&P.exam?E(P.exam):""}"><button class="eplan-save" data-xpsave>Save</button>${P?`<button class="eplan-link" data-xpdel>Remove the plan</button>`:""}</div>`}
+function planCard(M,where){const I=planInfo(M),rv=curAll(2);
+ if(!I){if(where==="today")return "";return `<section class="eplan"><div class="eplan-h"><span class="eplan-ico">${ic("cal",18)}</span><span><b>Plan to an exam</b><small>Set the date and each day shows what to cover.</small></span></div>${XP.edit?planForm(null):`<button class="eplan-go" data-xpedit>Set an exam date</button>`}</section>`}
+ const head=`<div class="eplan-h"><span class="eplan-ico">${ic("cal",18)}</span><span><small class="eyebrow">Exam plan · ${E(fmtLong(I.P.exam))}</small><b>${I.past?"The exam date has passed":I.days===0?"Exam day. Good luck.":`${I.days} day${I.days>1?"s":""} to go`}</b></span>${where==="map"?`<button class="eplan-link" data-xpedit>${XP.edit?"Close":"Change"}</button>`:""}</div>`;
+ if(XP.edit&&where==="map")return `<section class="eplan">${head}${planForm(I.P)}</section>`;
+ if(I.past||I.days===0)return `<section class="eplan">${head}${where==="map"?`<button class="eplan-go" data-xpedit>Set a new date</button>`:""}</section>`;
+ const revBtn=rv?`<button class="eplan-row" data-go="ctrev">${ic("flag",16)}<span>${rv} line${rv>1?"s":""} to revise</span>${ic("chev",14)}</button>`:"";
+ if(I.learn){const dn=I.st.filter(s=>s.done).length;
+  return `<section class="eplan">${head}<p class="eplan-sub">Today: ${I.st.length} stop${I.st.length>1?"s":""}${dn?`, ${dn} done`:""} · about ${hrs(I.per)} a day until ${I.rev?`the revision ${I.rev===7?"week":"days"}`:"the exam"}</p>
+   <div class="mline eplan-st">${I.st.map(s=>stopBtn(s,M)).join("")}</div>${dn===I.st.length?`<p class="eplan-done">${ic("check",16)}Today's stops are done.</p>`:""}${revBtn}</section>`}
+ const W=weak(3);
+ return `<section class="eplan">${head}<p class="eplan-sub">${M.next?"Revision time: the plan has moved to going over what you marked and your weakest areas.":"Every stop is done. Go over what you marked and your weakest areas."}</p>
+  ${revBtn}${W.map(w=>`<button class="eplan-row" data-hplan="weak:${E(w.k)}">${ic("quiz",16)}<span>10 questions: ${E(kname(w.k))} <small>${w.pct}%</small></span>${ic("chev",14)}</button>`).join("")}<button class="eplan-row" data-hplan="mix">${ic("quiz",16)}<span>10 mixed questions</span>${ic("chev",14)}</button></section>`}
 function critDone(M,k){const tps=M.ch.flatMap(c=>c.tp).filter(x=>x.cc.includes(k));return tps.length&&tps.every(x=>x.st.every(s=>s.done))}
 /* an operation chapter counts as read once you reach its end */
 window.addEventListener("scroll",()=>{if(typeof cur!=="string"||!/^th:op-\d+$/.test(cur))return;const n=cur.slice(6);if(THR()[n]||!OPN[n])return;
@@ -251,6 +303,7 @@ function vToday(){
  <header class="mhead"><span class="eyebrow">${E(fmtD(new Date()))}</span><h1>${greet}</h1>${sub?`<p class="msub">${E(sub)}</p>`:""}</header>
  <div id="hxrest">
   ${(()=>{const M=mapSum();return M.next?`<button class="mapstrip" data-go="map"><span class="msr"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.5"/><circle cx="18" cy="18" r="15.5" style="stroke-dasharray:${(M.pct*97.4/100).toFixed(1)} 97.4"/></svg><b>${M.pct}</b></span><span class="mst2"><small>The curriculum · ${M.done} of ${M.all.length} stops</small><b>Next: ${E(M.next.t)}</b></span>${ic("chev",16)}</button>`:""})()}
+  ${(()=>{try{return planCard(mapSum(),"today")}catch(e){globalThis.logErr?.(e);return ""}})()}
   <section class="h-plan"><div class="h-planh"><span class="eyebrow">Today</span><small>${P.length} step${P.length>1?"s":""}</small></div>
    <ol>${P.map((p,i)=>`<li><button data-hplan="${E(p.a)}"><span class="h-pn">${i+1}</span><span class="h-pt"><b>${E(p.t)}</b><small>${E(p.s)}</small></span>${ic("chev",16)}</button></li>`).join("")}</ol></section>
   ${cont1?`<div class="mrows mcont">${cont1}</div>`:""}

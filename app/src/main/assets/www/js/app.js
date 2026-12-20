@@ -875,6 +875,8 @@ const GCOL={"Ear":"var(--g-ear)","Nose & sinuses":"var(--g-nose)","Mouth & throa
 const GSHORT={"Ear":"Ear","Nose & sinuses":"Nose","Mouth & throat":"Throat","Larynx & neck":"Neck","Face, jaw & development":"Face"};
 const ICON={
 check:'<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+flag:'<path d="M5 21V4h12l-2 4 2 4H5"/>',
+cal:'<rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/>',
  home:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',
  atlas:'<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 21V5M8 7h7"/>',
  study:'<rect x="3" y="6" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/>',
