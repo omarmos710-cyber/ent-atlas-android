@@ -73,6 +73,21 @@ const server = http.createServer((req, res) => {
   const topics = await page.evaluate(() => (window.CLINIC_DATA ? CLINIC_DATA.t.map(t => t.id) : []));
   if (!topics.length) add("clinical topic list did not load");
   for (const t of topics) await open("cl:t-" + t, t => go(t), "cl:t-" + t);
+  // the curriculum: the map, every syllabus topic page, and one topic's tabs with a line opened on each
+  await open("map", () => go("map"));
+  await open("ctopic:0", () => go("ctopic:0")); await page.waitForTimeout(800);
+  const nCurr = await page.evaluate(() => (window.CURR || []).length);
+  if (!nCurr) add("curriculum topics (hub/curr.js) did not load");
+  for (let i = 1; i < nCurr; i++) await open("ctopic:" + i, i => go("ctopic:" + i), i);
+  where = "ctopic tabs";
+  await page.evaluate(() => go("ctopic:4")); await page.waitForTimeout(600);
+  for (let tb = 0; tb < 3; tb++) {
+    const t = page.locator(`[data-cttab="${tb}"]`);
+    if (!(await t.count())) { add("topic tab " + tb + " missing"); continue }
+    await t.click(); await page.waitForTimeout(250);
+    const ln = page.locator("[data-ctl]").first();
+    if (await ln.count()) { await ln.click(); await page.waitForTimeout(250); if (!(await page.locator(".ct-a").count())) add("a syllabus line did not open (tab " + tb + ")") }
+  }
   // the clinical case bank: a topic's case list, its coverage map, and a case played through every decision
   const caseTopic = await page.evaluate(() => Object.keys(window.CASEIDX || {})[0] || "");
   if (!caseTopic) throw new Error("case bank index (hub/cases/index.js) did not load");

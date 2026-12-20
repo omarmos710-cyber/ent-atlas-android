@@ -33,6 +33,10 @@ jobs:
       - name: Sync between devices
         run: node tools/test_sync.js
 
+      # every syllabus line's links must still point at a real article, operation or anatomy section
+      - name: Curriculum topic links
+        run: node tools/build_curriculum.js
+
       # opens every screen of the real app in a headless browser with the site's security headers; any script
       # error, missing file or blocked resource fails the check
       - name: App screens open without errors
