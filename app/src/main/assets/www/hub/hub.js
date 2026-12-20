@@ -123,13 +123,54 @@ function vMap(){const M=mapSum(),nt=M.ch.reduce((a,c)=>a+c.tp.length,0);
  <ol class="mroute">${M.ch.map((c,i)=>{const d=c.st.filter(s=>s.done).length,n=c.st.length,state=d===n?"done":i===M.ci?"now":i<M.ci?"part":"todo";
    const left=c.st.reduce((a,s)=>a+s.min,0);
    return `<li class="mpst ${state}"><span class="mpdot">${state==="done"?ic("check",14):i+1}</span>${fold("map2-"+i,E(c.t),d===n?"Complete":`${c.tp.length} topics · ${d}/${n} · ${hrs(left)}`,
-    c.tp.map((x,j)=>{const xd=x.st.filter(s=>s.done).length;return `<div class="mtop${xd===x.st.length?" done":""}"><div class="mtoph"><b>${E(x.t)}</b><small>${xd}/${x.st.length}${x.cc.length?` · <span class="mcrit" title="Critical condition">Critical</span>`:""}</small></div><div class="mline">${x.st.map(s=>stopBtn(s,M)).join("")}</div></div>`}).join(""),{open:i===M.ci})}</li>`}).join("")}
+    c.tp.map((x,j)=>{const xd=x.st.filter(s=>s.done).length,gi=M.ch.slice(0,i).reduce((a,c)=>a+c.tp.length,0)+j;return `<div class="mtop${xd===x.st.length?" done":""}"><button class="mtoph" data-go="ctopic:${gi}"><b>${E(x.t)}</b><small>${xd}/${x.st.length}${x.cc.length?` · <span class="mcrit" title="Critical condition">Critical</span>`:""}</small>${ic("chev",14)}</button><div class="mline">${x.st.map(s=>stopBtn(s,M)).join("")}</div></div>`}).join(""),{open:i===M.ci})}</li>`}).join("")}
   <li class="mpst ${CRIT.every((_,k)=>critDone(M,k+1))?"done":"todo"}"><span class="mpdot">!</span>${fold("map2-crit","Critical conditions",`${CRIT.filter((_,k)=>critDone(M,k+1)).length}/${CRIT.length} covered`,
     `<p class="mchsub">The twelve conditions the curriculum requires you to manage safely by certification. Each is complete when every stop of its topics is done.</p><div class="mline">${CRIT.map((t,k)=>{const tps=M.ch.flatMap(c=>c.tp).filter(x=>x.cc.includes(k+1)),dn=critDone(M,k+1);
       return `<div class="mcritrow${dn?" done":""}"><b>${k+1}. ${E(t)}</b><small>${tps.map(x=>E(x.t)).join(" · ")}</small></div>`}).join("")}</div>`)}</li>
   <li class="mpst ${INDEX.every(x=>x[2].every(c=>(stopOf(c)||{}).done))?"done":"todo"}"><span class="mpdot">${ic("ops",14)}</span>${fold("map2-idx","Index procedures","Logbook targets",
     `<p class="mchsub">The seven procedure groups with indicative logbook numbers for certification. Read the chapters, then log your cases in Surgical.</p>${INDEX.map(([t,n,codes])=>`<div class="mtop"><div class="mtoph"><b>${E(t)}</b><small>${E(n)}</small></div><div class="mline">${codes.map(stopOf).filter(Boolean).map(s=>stopBtn(s,M)).join("")}</div></div>`).join("")}`)}</li></ol>
  <p class="mono csrc">Structure from the Joint Committee on Surgical Training, Otolaryngology Curriculum, August 2021 (syllabus, appendix 2; critical conditions, appendix 3; index procedures, appendix 4). A stop that serves several topics is counted once. Times are rough: about ${MIN.a} min per anatomy section, ${MIN.c} min per article, ${MIN.l} min per imaging lesson and ${MIN.o} min per operation chapter.</p></div>`}
+/* ======================= one curriculum topic, laid out as the syllabus lays it out =======================
+   Data: hub/curr.js (tools/build_curriculum.js), loaded the first time a topic opens. */
+const CT={tab:0,obj:false};
+const CTOP=()=>SYL.flatMap((c,ci)=>c[1].map(t=>({ch:c[0],t:t[0],cc:t[1],codes:t[2],ci})));
+const CTKIND={Anatomy:"an",Clinical:"cl",Approach:"cl",Imaging:"im",Drug:"dr",Operation:"op","Surgical basics":"op"};
+function ctLevels(x,cols){if(!x.lv)return "";const C=cols.slice(0,x.lv.length);
+ return `<div class="ct-lv" role="list">${x.lv.map((v,i)=>v?`<span role="listitem" class="${i===1?"me":""}"><small>${E(C[i]||"")}</small>${E(v)}</span>`:"").join("")}</div>`}
+function ctLine(x,i,cols){
+ if(x.h)return `<li class="ct-h">${E(x.h)}</li>`;
+ const n=(x.l||[]).length,open=CT.open===i;
+ const meta=x.m==="-"?"Not in the app yet":x.m==="="?"Learnt on the job":(n?n+(n>1?" places":" place")+" in the app":"")+(x.m==="~"?" · covered in part":"");
+ const lvs=x.lv?(x.lv[1]?` · P3 level ${x.lv[1]}`:` · ${cols[0]} level ${x.lv[0]}`):"";
+ return `<li class="ct-ln ${x.m==="-"?"gap":x.m==="="?"job":x.m==="~"?"part":"ok"}"><button class="ct-q" data-ctl="${i}" aria-expanded="${open}"><i aria-hidden="true"></i><span><b>${E(x.x)}</b><small>${E(meta)}${E(lvs)}</small></span>${ic("chev",16)}</button>
+  ${open?`<div class="ct-a">${ctLevels(x,cols)}${n?`<div class="ct-links">${x.l.map(l=>`<button class="ct-link ${CTKIND[l.k]||"cl"}" data-go="${E(l.go)}"${l.sec?` data-sec="${E(l.sec)}"`:""}><small>${E(l.k)}</small>${E(l.t)}</button>`).join("")}</div>`:`<p class="ct-none">${x.m==="="?"A hands-on skill: learnt in clinic and theatre rather than from a page.":"Nothing in the app teaches this line yet."}</p>`}</div>`:""}</li>`}
+function vCTopic(arg){const v=V();const T=CTOP(),i=Math.max(0,Math.min(T.length-1,parseInt(arg,10)||0)),tp=T[i];
+ if(!window.CURR){v.innerHTML=`<div class="ct"><p class="mnote">Opening the topic…</p></div>`;lj("hub/curr.js",()=>window.CURR).then(()=>{if(cur==="ctopic:"+arg)vCTopic(arg)}).catch(()=>{if(cur==="ctopic:"+arg)v.innerHTML=`<div class="ct"><p class="mnote">The topic could not load. Check your connection and try again.</p></div>`});return}
+ const D=window.CURR[i];if(CT.i!==i){CT.i=i;CT.tab=0;CT.open=-1;CT.obj=false}
+ const chT=T.filter(x=>x.ci===tp.ci),k=chT.indexOf(tp);
+ const parts=[["Knowledge",D.k],["Clinical skills",D.c],["Technical",D.s]];
+ const lines=a=>a.filter(x=>x.x),linked=a=>lines(a).filter(x=>(x.l||[]).length||x.m==="=").length;
+ const all=parts.flatMap(p=>lines(p[1])),gaps=all.filter(x=>x.m==="-").length;
+ const st=tp.codes.split(" ").map(stopOf).filter(Boolean),sd=st.filter(s=>s.done).length;
+ const P=parts[CT.tab];
+ const note=CT.tab===2?"The level the curriculum expects by the end of each phase and in each special interest; phase 3 is highlighted.":"Level 4 by the end of phase 2, unless a level is shown. Tap a line to see where the app teaches it.";
+ const tests=QUIZ.filter(q=>q.tp&&st.some(s=>s.go==="cl:t-"+q.tp)).length;
+ v.innerHTML=`<div class="ct"><div class="ct-top"><button class="back" data-go="map" aria-label="Back to the curriculum">${ic("back",20)}</button><span class="ct-crumb">The curriculum</span>
+  <span class="ct-nav"><button data-go="ctopic:${i-1}" aria-label="Previous topic"${i?"":" disabled"}>${ic("back",18)}</button><small>${k+1} / ${chT.length}</small><button data-go="ctopic:${i+1}" aria-label="Next topic"${i<T.length-1?"":" disabled"}>${ic("chev",18)}</button></span></div>
+ <header class="ct-head"><span class="eyebrow">${E(tp.ch)}</span><h1>${E(tp.t)}</h1>
+  <div class="ct-tags">${tp.cc.map(c=>`<span class="crit">Critical · ${E(CRIT[c-1])}</span>`).join("")}<span>${all.length-gaps} of ${all.length} lines in the app</span></div></header>
+ <button class="ct-obj${CT.obj?" open":""}" data-ctobj aria-expanded="${CT.obj}"><span>${E(D.obj)}</span><small>${CT.obj?"Show less":"Read the objective"}</small></button>
+ <div class="h-tabs ct-tabs" role="tablist">${parts.map((p,j)=>`<button role="tab" aria-selected="${j===CT.tab}" data-cttab="${j}">${p[0]}<small>${linked(p[1])}/${lines(p[1]).length}</small></button>`).join("")}</div>
+ <p class="ct-note">${note}</p>
+ <ol class="ct-list">${P[1].map((x,j)=>ctLine(x,j,D.cols)).join("")}</ol>
+ <p class="mono csrc">Joint Committee on Surgical Training, Otolaryngology Curriculum, August 2021, appendix 2, page ${D.p}. Levels: 1 has observed · 2 can do with assistance · 3 can do the whole but may need assistance · 4 competent without assistance, including complications.</p>
+ <div class="ct-bar"><span class="ct-prog"><b>${sd} of ${st.length} stops done</b><i><em style="width:${st.length?Math.round(100*sd/st.length):0}%"></em></i></span>${tests?`<button class="ct-test" data-cttest="${i}">Test this topic<small>${Math.min(10,tests)} of ${tests} questions</small></button>`:`<button class="ct-test" data-go="study">Practise<small>Study hub</small></button>`}</div></div>`}
+document.addEventListener("click",e=>{const T=s=>e.target.closest(s);let b;
+ if(b=T("[data-cttab]")){CT.tab=+b.dataset.cttab;CT.open=-1;vCTopic(String(CT.i));return}
+ if(b=T("[data-ctl]")){const j=+b.dataset.ctl;CT.open=CT.open===j?-1:j;const y=b.getBoundingClientRect().top;vCTopic(String(CT.i));const nb=document.querySelector(`[data-ctl="${j}"]`);if(nb)window.scrollBy(0,nb.getBoundingClientRect().top-y);return}
+ if(b=T("[data-ctobj]")){CT.obj=!CT.obj;vCTopic(String(CT.i));return}
+ if(b=T("[data-cttest]")){const tp=CTOP()[+b.dataset.cttest];const ids=tp.codes.split(" ").filter(c=>c.startsWith("c:")).map(c=>c.slice(2));startRun(QUIZ.filter(q=>ids.includes(q.tp)),tp.t,{n:10});return}});
+EXTRA.ctopic=vCTopic;
 function critDone(M,k){const tps=M.ch.flatMap(c=>c.tp).filter(x=>x.cc.includes(k));return tps.length&&tps.every(x=>x.st.every(s=>s.done))}
 /* an operation chapter counts as read once you reach its end */
 window.addEventListener("scroll",()=>{if(typeof cur!=="string"||!/^th:op-\d+$/.test(cur))return;const n=cur.slice(6);if(THR()[n]||!OPN[n])return;

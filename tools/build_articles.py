@@ -508,6 +508,9 @@ def main():
         subprocess.run(['node', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'build_answers.js')], check=True)
     else:
         print('WARNING: node not found, answer map (search/sm_ans.js) not rebuilt')
+    # the curriculum topic pages (hub/curr.js): each syllabus line with its links; fails if a link no longer resolves
+    if shutil.which('node'):
+        subprocess.run(['node', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'build_curriculum.js')], check=True)
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import build_boards
     boards = build_boards.build()

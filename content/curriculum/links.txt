@@ -1,0 +1,1332 @@
+T0
+0 r:larynx@Paediatric larynx
+1 r:larynx@Paediatric larynx
+2 c:canal@Foreign bodies; c:nfb@Foreign bodies; c:fb@Clinical features; c:fbfood@Clinical features
+3 c:fb@Complications; c:fbfood@Complications; c:nfb@Rhinolith
+4 c:anaes@Planning together; b:anaes
+5 =
+6 =
+7 =
+8 =
+9 c:fb@Diagnosis; c:fbfood@Diagnosis
+10 c:stridor@Assessment; c:fb@Clinical features
+11 c:stridor@Management; c:anaes@Planning together
+12 o:126; c:canal@Foreign bodies
+13 c:nfb@Foreign bodies
+14 o:45; c:fbfood@Management
+15 o:198; c:fb@Management
+T1
+0 r:larynx@Paediatric larynx; c:im_paeds
+1 r:larynx@Paediatric larynx
+2 c:facefx@Diagnosis and management; o:186
+3 c:septum@Septal haematoma
+4 c:pinna@Wounds; c:tmperf@Traumatic perforation; c:tbfx
+5 c:lxtrauma@Penetrating neck injury; o:75; o:47
+6 c:facefx@Children; c:epistaxis@Etiology; c:earminor@Pinna haematoma ~
+7 -
+8 =
+9 c:ap_block
+10 c:otalgia@Assessment
+11 c:stridor@Assessment
+12 =
+13 c:audio
+14 c:stridor@Assessment
+15 c:epistaxis@Complications ~
+16 -
+17 c:facefx@Nasal fractures
+18 c:lxtrauma@Diagnosis; o:45
+19 c:septum@Septal haematoma
+20 c:earminor@Pinna haematoma; c:pinna@Haematoma
+21 o:75; c:lxtrauma@Penetrating neck injury
+22 o:19; c:trach
+T2
+0 r:nose@Blood supply; c:nphys
+1 c:epistaxis@Epidemiology; c:epistaxis@Subtypes
+2 c:epistaxis@Management
+3 c:epistaxis@Etiology; c:juv; c:hht
+4 c:epistaxis@Diagnosis
+5 =
+6 =
+7 =
+8 c:epistaxis@Diagnosis
+9 c:epistaxis@Management
+10 c:epistaxis@Management
+11 c:epistaxis@Management
+12 c:epistaxis@Management
+13 o:98
+14 o:122; c:juv@Management
+T3
+0 r:sinus; c:abs@Pathophysiology
+1 c:abs@Epidemiology; c:abs@Clinical features
+2 c:abs@Management
+3 c:abs@Complications; o:152
+4 =
+5 =
+6 =
+7 =
+8 c:im_orb@Infection; c:im_sin
+9 c:im_orb@Infection; c:im_sin
+10 c:abs@Management
+11 =
+12 o:108; c:crs
+13 o:152
+14 o:111
+15 o:152
+16 o:111
+T4
+0 r:larynx@Paediatric larynx
+1 c:stridor@Definition; c:dr_heliox ~
+2 c:stridor@Assessment
+3 c:stridor@Assessment
+4 c:stridor@Common causes in children
+5 c:lxcong; c:croup; c:rrp
+6 c:syndr ~
+7 c:lxcong@Laryngomalacia; c:paeds_vs ~
+8 =
+9 c:stridor@Assessment
+10 =
+11 c:stridor@Assessment; c:im_paeds
+12 c:croup; c:stridor@Management
+13 c:stridor@Management; c:anaes; c:fona
+14 =
+15 o:19; c:trach
+16 c:trach
+17 o:198
+18 o:198; o:3
+19 o:194; c:lxcong@Subglottic stenosis
+20 o:194; c:lxcong@Subglottic stenosis
+21 c:lxcong@Laryngeal cysts
+T5
+0 r:salivary
+1 r:oral; c:oralanat
+2 c:nphys ~
+3 c:mouthminor@Drooling; c:salivary@Sialorrhoea
+4 c:mouthminor@Drooling
+5 c:mouthminor@Drooling; c:dr_botox; c:dr_glyco
+6 c:mouthminor@Drooling
+7 =
+8 =
+9 o:192
+10 o:191
+11 =
+12 o:91
+13 c:mouthminor@Drooling
+14 c:dr_botox
+15 o:89; c:mouthminor@Drooling
+16 c:mouthminor@Drooling
+17 c:dr_botox; c:mouthminor@Drooling
+T6
+0 r:pharynx; c:pharanat
+1 c:tonsil@Acute tonsillitis; c:pharyngitis@Etiology
+2 c:tonsil; c:adenoid@Epidemiology
+3 c:tonsil@Management; c:ap_sore@Tonsillectomy
+4 c:tonsil@Management; c:syndr@Down syndrome ~
+5 =
+6 =
+7 =
+8 c:osa
+9 c:adenoid@Clinical features
+10 c:tonsil@Management; c:adenoid@Management
+11 c:tonsil@Peritonsillar abscess; o:192
+12 o:192
+13 o:191
+14 o:192; c:tonsil@Management
+15 o:191
+16 c:tonsil@Management
+17 c:osa
+T7
+0 r:embryo; c:cleft@Applied anatomy
+1 c:im_paeds
+2 c:syndr
+3 c:syndr
+4 c:syndr@Approach; c:anaes
+5 c:syndr
+6 =
+7 c:syndr@Approach
+8 c:audio; c:osa
+9 c:im_paeds
+10 c:syndr@Approach; c:cleft@Management
+11 c:syndr; c:stridor@Management
+12 c:cleft@Management; c:om; c:syndr@Down syndrome
+13 o:129
+14 =
+15 o:198
+16 o:19; c:trach
+T8
+0 r:neck; c:im_paeds@The neck lump
+1 r:embryo@Development of the thyroid; c:paeds_neck@Thyroglossal duct cyst
+2 r:embryo@Pharyngeal apparatus; c:paeds_neck@Second cleft
+3 c:deepneck; r:neck@Neck spaces; o:76
+4 c:paeds_neck@Lymphatic malformation; c:paeds_neck@Infantile haemangioma; c:vascneck ~
+5 c:paeds_neck; c:lxcong@Vallecular; c:paeds_ca@Teratoma
+6 c:neckmass@Children; c:hivent ~
+7 c:neckmass@Children; c:neckmass@Assessment
+8 c:paeds_neck; c:stridor@Causes
+9 =
+10 c:neckmass@Assessment
+11 c:stridor@Assessment
+12 c:im_paeds@The neck lump; c:im_test
+13 c:neckmass@Assessment ~
+14 c:im_paeds@The neck lump; c:im_spaces
+15 c:im_paeds@The neck lump
+16 c:paeds_neck; c:neckmass@Children
+17 =
+18 =
+19 o:76; c:deepneck@Management
+20 c:neckmass@Assessment; o:60
+21 o:200
+22 o:198
+23 o:19; c:trach
+24 o:197
+T9
+0 c:paeds_vs@The developing larynx; c:voice@Hoarseness
+1 c:om@Otitis media with effusion ~
+2 c:om@Otitis media with effusion; c:deaf@Clinical features ~
+3 c:deaf@Clinical features; c:om@Otitis media with effusion
+4 c:paeds_vs@The hoarse child; c:lxcong; o:3
+5 c:audio@Testing children
+6 c:tonguetie; c:mouthminor@Tongue-tie division
+7 =
+8 =
+9 =
+10 c:audio@Testing children
+11 c:audio@Impedance audiometry
+12 c:deaf@Management; c:cleft@Velopharyngeal dysfunction ~
+13 =
+14 c:mouthminor@Tongue-tie division; c:tonguetie
+15 o:129
+T10
+0 c:paeds_ca
+1 c:paeds_ca@Diagnosis; c:paeds_ca@Management
+2 -
+3 c:paeds_ca@Management; c:neckmass@Children
+4 =
+5 =
+6 =
+7 =
+8 =
+9 c:paeds_ca@Management
+10 c:paeds_ca@Diagnosis; c:im_paeds@The neck lump
+11 =
+12 c:paeds_ca@Diagnosis; o:60
+13 c:paeds_ca@Diagnosis
+14 c:paeds_ca@Thyroid carcinoma; o:78
+15 c:paeds_ca@Management; o:64
+16 c:paeds_ca@Salivary gland tumours; o:92
+T11
+0 r:embryo@Development of the ear; c:atresia@Etiology
+1 c:audio@Overview; r:inner@Organ of Corti
+2 c:atresia@Clinical features; c:pinna@Congenital anomalies
+3 c:atresia@Diagnosis; o:207
+4 o:207; c:atresia@Management; c:rehab@Bone-conduction devices
+5 =
+6 c:pinna@Congenital anomalies
+7 =
+8 c:audio@Bedside tests
+9 c:audio@Testing children
+10 c:audio@Impedance audiometry
+11 c:atresia@Management; c:rehab@Bone-conduction devices
+12 c:atresia@Management; o:207
+13 c:atresia@Management ~
+14 =
+15 c:earminor@Preauricular sinus
+16 c:extca; c:pinna@Keloid
+17 o:209
+18 o:135; c:rehab@Bone-conduction devices
+19 r:embryo@First branchial cleft; c:paeds_neck@First cleft
+20 o:207
+21 o:136; c:rehab@Middle ear implants
+T12
+0 r:embryo@Development of the ear; c:deaf@Etiology
+1 c:audio@Overview; r:inner@Organ of Corti
+2 c:deaf@Genetics
+3 c:deaf@Etiology
+4 c:audio@Testing children; c:deaf@Diagnosis
+5 c:deaf@Diagnosis; c:im_paeds@The deaf child
+6 c:deaf@Management; c:rehab
+7 c:rehab@Hearing aids
+8 c:rehab@Cochlear implants; o:205
+9 c:im_paeds@The deaf child; c:deaf@Diagnosis
+10 =
+11 =
+12 c:audio@Bedside tests
+13 c:audio@Testing children
+14 c:audio@Impedance audiometry
+15 c:rehab@Hearing aids
+16 =
+17 o:129
+18 o:205
+T13
+0 r:inner@Vestibular receptors; r:inner@Membranous labyrinth
+1 c:vest@Overview
+2 c:dizzychild@Causes
+3 c:dizzychild@Causes; c:deaf@Genetics
+4 c:dizzychild@Assessment; c:dizzychild@Management; c:vest
+5 =
+6 =
+7 c:vest@Bedside examination
+8 c:ap_dizzy@Examination
+9 c:audio@Testing children
+10 c:audio@Impedance audiometry
+11 c:vest@Laboratory tests
+12 c:dizzychild@Assessment; c:im_iac
+13 c:dizzychild@Management
+14 c:dizzychild@Management
+15 c:dizzychild@Management
+16 o:129
+17 o:134; c:chole@Management
+T14
+0 r:midear; r:et
+1 c:audio@Overview
+2 c:om; c:csom; c:chole
+3 c:im_tb; c:chole@Diagnosis
+4 c:om@Acute otitis media; c:om@Otitis media with effusion
+5 c:chole@Management; c:icc; c:mastoiditis
+6 c:rehab@Bone-conduction devices; c:rehab@Middle ear implants
+7 =
+8 =
+9 =
+10 c:audio@Bedside tests
+11 c:audio@Testing children
+12 c:audio@Impedance audiometry
+13 c:im_tb; c:icc@Diagnosis
+14 c:mastoiditis@Diagnosis; c:icc@Diagnosis
+15 c:om@Acute otitis media; c:csom@Management
+16 c:mastoiditis@Management; c:icc@Management
+17 c:oe@Acute diffuse otitis externa; c:ap_otorr@Management
+18 o:129
+19 o:131
+20 o:132
+21 o:134; c:mastoiditis@Management
+22 o:134; c:chole@Management
+23 o:135
+T15
+0 r:facial; c:facial@Facial palsy in children
+1 c:facial@Facial palsy in children; c:facial@Diagnosis
+2 c:facial@Facial palsy in children
+3 c:facial@Facial palsy in children
+4 r:facial@Testing the facial nerve; c:facial@Diagnosis
+5 =
+6 =
+7 =
+8 r:facial@Grading facial palsy
+9 c:audio@Bedside tests
+10 r:facial@Testing the facial nerve
+11 c:facial@Bell's palsy
+12 c:facial@Complications
+13 o:129
+14 o:134; c:mastoiditis@Management
+15 o:134; c:chole@Management
+T16
+0 r:nose; r:embryo@Development of the nose
+1 c:nphys
+2 c:rhinitis; c:atrophic
+3 c:rhinitis@Pathophysiology
+4 c:rhinitis@Allergic rhinitis
+5 c:rhinitis@Allergic rhinitis
+6 c:im_sin
+7 c:rhinitis@Allergic rhinitis; c:dr_immuno
+8 =
+9 =
+10 =
+11 =
+12 c:rhinitis@Allergic rhinitis; c:ap_crust@Assessment
+13 c:rhinitis@Management
+14 o:97
+15 =
+16 =
+17 c:sinussurg; o:108
+T17
+0 r:nose; r:embryo@Development of the nose
+1 c:nphys
+2 c:crs@Etiology; c:crs@Subtypes ~
+3 c:congnose; c:ap_block@Causes; c:juv
+4 c:congnose@Differential diagnosis; c:ap_block@Pathway
+5 c:gpa
+6 =
+7 =
+8 =
+9 =
+10 c:im_sin; c:ap_crust@Assessment
+11 c:crs@Management
+12 c:congnose@Differential diagnosis; c:sinus_ca
+13 o:108; c:crs@Management
+14 c:sinussurg; o:108
+15 =
+16 =
+17 o:189; c:congnose@Choanal atresia
+18 o:189; c:congnose@Pyriform aperture stenosis
+19 o:122; c:juv@Management
+20 o:189
+T18
+0 r:pharynx; c:pharanat
+1 c:osa@Pathophysiology ~
+2 c:osa@Pathophysiology; o:52
+3 c:osa@Summary
+4 c:osa@Complications; c:adenoid@Complications
+5 c:osa@Diagnosis; c:osa@Management
+6 c:osa@Subtypes; c:syndr@Down syndrome
+7 c:osa@Subtypes; c:adenoid@Management ~
+8 =
+9 =
+10 =
+11 =
+12 c:osa@Diagnosis
+13 c:osa@Complications; c:adenoid@Complications
+14 c:osa@Management
+15 o:191
+16 o:192
+17 o:19; c:trach
+T19
+0 r:pharynx; c:pharanat; c:tonsil@Applied anatomy
+1 c:tonsil; c:pharyngitis
+2 c:tonsil@Peritonsillar abscess; c:deepneck
+3 c:adenoid@Diagnosis; c:osa@Diagnosis
+4 c:ap_sore@Acute or chronic; c:tonsil_ca
+5 c:ap_sore
+6 o:192; c:tonsil@Management
+7 c:mouthminor@Quinsy drainage
+8 c:stridor@Management
+9 o:192; o:191
+10 o:192
+T20
+0 r:larynx; r:pharynx; r:oral
+1 c:stridor@Causes; c:croup
+2 c:stridor@Causes
+3 c:stridor@Management
+4 c:anaes@The airway options; c:fona; c:trach@Emergency airway
+5 c:lxca; c:benign@Recurrent respiratory papillomatosis ~
+6 c:fona; c:anaes@The airway options
+7 c:stridor@Assessment
+8 c:stridor@Assessment
+9 c:anaes; b:anaes
+10 c:stridor@Assessment
+11 o:45; o:18; c:trach@Airway endoscopy
+12 c:anaes@The airway options ~
+13 o:19; c:trach
+14 o:20
+15 o:18; c:fb@Management
+16 o:11; c:laser ~
+17 c:trach@Tracheostomy tubes
+18 c:fona; o:19
+T21
+0 r:vessels; r:neckbones
+1 c:lxtrauma@Penetrating neck injury; c:im_trauma; o:75
+2 c:facefx@Maxillary fractures; o:186
+3 c:facefx@Mandibular fractures; o:185
+4 c:tbfx; o:145
+5 c:lxtrauma@Penetrating neck injury; o:75
+6 c:im_trauma@The larynx and the neck; c:lxtrauma@Penetrating neck injury
+7 c:tbfx@Diagnosis ~
+8 c:lxtrauma@Management; o:75
+9 c:lxtrauma@Management ~
+10 c:lxtrauma@Intubation, burns and caustics; c:oesoph@Caustic injury
+11 c:lxtrauma@Clinical features
+12 c:lxtrauma@Clinical features; c:facefx@Diagnosis and management
+13 c:im_trauma
+14 c:lxtrauma@Management ~
+15 o:19
+16 c:anaes@The airway options ~
+17 o:75
+18 o:47
+19 o:178; c:hnrecon@Grafts
+T22
+0 c:pharanat@Swallowing; c:ap_dysph@The normal swallow
+1 c:ap_sore; c:ap_dysph@Causes
+2 c:ap_dysph@Causes
+3 c:ap_dysph@Investigation
+4 c:ap_dysph@Management
+5 c:aspir
+6 c:ap_globus
+7 c:laryngitis
+8 c:oesoph@Eosinophilic oesophagitis
+9 c:ap_dysph@History and examination
+10 =
+11 c:ap_dysph@Management ~
+12 c:ap_dysph@Head and neck cancer
+13 c:ap_dysph@Investigation; c:im_test
+14 =
+15 c:ap_dysph@Investigation; c:aspir
+16 o:45
+17 o:45; c:fbfood@Management
+18 c:pouch@Pharyngeal pouch
+19 c:pouch@Pharyngeal pouch
+T23
+0 r:neck@Deep cervical fascia; c:im_spaces
+1 c:deepneck@Etiology; c:im_spaces@Spaces as pathways
+2 c:deepneck@Etiology
+3 c:deepneck@Management; o:76
+4 c:deepneck@Complications
+5 c:deepneck@Diagnosis
+6 c:deepneck@Diagnosis
+7 c:deepneck@Diagnosis; c:im_spaces
+8 c:deepneck@Management
+9 o:45
+10 c:deepneck@Management; c:stridor@Management
+11 c:anaes ~
+12 o:76
+T24
+0 r:embryo
+1 r:neck
+2 c:pouch@Pharyngeal pouch; r:pharynx@Killian
+3 c:pouch@Management
+4 r:embryo@Pharyngeal apparatus; c:paeds_neck@Pathophysiology; r:embryo@First branchial cleft
+5 c:paeds_neck; o:200; o:201
+6 c:syndr; r:embryo@Syndromes in ENT
+7 c:cleft@Management ~
+8 c:lxcong; c:oesoph@Congenital anomalies
+9 c:cleft
+10 c:paeds_neck@Differential diagnosis; c:im_paeds@The neck lump
+11 =
+12 =
+13 c:paeds_neck@Differential diagnosis
+14 c:im_paeds@The neck lump
+15 c:cleft@Management
+16 o:45
+17 c:pouch@Pharyngeal pouch
+18 o:200
+19 o:19; c:trach
+20 o:201
+21 o:201
+T25
+0 c:neckmass@Lymph nodes; c:neckmass@Inflammatory causes
+1 c:neckmass@Assessment
+2 r:neck@Lymph node levels; c:im_nodes@Levels from landmarks
+3 c:neckmass@Inflammatory causes; c:neckmass@Neoplastic causes
+4 c:neckmass@Neoplastic causes; c:hncprinc@Tumour biology
+5 c:lymphoma
+6 c:neckmass@Pathway; o:61; c:im_ca@The unknown primary
+7 c:neckmass@Pathway; c:neckmass@Neck dissection
+8 =
+9 o:60
+10 o:45
+11 c:neckmass@Assessment ~
+12 o:66
+13 o:64
+14 o:65
+T26
+0 c:hncprinc@Staging
+1 c:hncprinc@Tumour biology
+2 c:hncprinc@Who and why
+3 c:hncprinc@Tumour biology
+4 c:hncprinc@Tumour biology; c:im_ca@The nodes and beyond
+5 c:hncprinc@Treatment
+6 c:im_ca@Choosing the scan; c:hncprinc@Work-up
+7 c:hncprinc@After treatment; c:hnrt@Toxicity
+8 c:hncprinc@Treatment; c:lxca@Management
+9 c:hncprinc@Treatment ~
+10 c:hnrecon; o:25
+11 c:hnrecon
+12 c:hncprinc@Work-up ~
+13 c:hnrt@Toxicity; c:hncprinc@After treatment
+14 c:hnrt@Radiation basics
+15 c:hnrt@Delivery; c:hnrt@Chemotherapy
+16 =
+17 c:hncprinc@Treatment ~
+18 =
+19 -
+20 b:postop; c:hncprinc@After treatment ~
+21 o:45; o:60
+22 o:16
+23 o:66
+24 o:64
+25 o:65
+26 o:40; o:33
+27 o:11
+28 o:170; c:hnrecon@Regional flaps
+29 o:162; c:hnrecon@Free flaps
+30 b:postop ~
+31 o:25
+T27
+0 r:neck@Lymph node levels; c:im_nodes@Levels from landmarks
+1 c:neckmass@Approach
+2 c:neckmass@Lymph nodes
+3 c:neckmass@Neoplastic causes
+4 c:neckmass@Assessment; o:61
+5 c:lymphoma ~
+6 c:neckmass@Pathway
+7 c:neckmass@Neck dissection ~
+8 c:neckmass@Assessment
+9 c:neckmass@Assessment; c:im_test
+10 o:60
+11 o:45
+12 c:neckmass@Assessment ~
+13 o:66
+14 o:64
+15 o:65
+16 o:201
+T28
+0 r:salivary
+1 r:neck
+2 r:oral; c:oralanat
+3 c:saltum
+4 c:saltum
+5 c:saltum@Clinical features
+6 c:saltum@Diagnosis; c:im_glands@The parotid
+7 c:ap_saliv@Causes; c:saltum@Diagnosis
+8 c:saltum@Management
+9 c:saltum@Complications; o:92
+10 c:saltum@Management
+11 c:saltum@Management ~
+12 c:ap_saliv@History and examination
+13 c:saltum@Clinical features
+14 c:im_glands@The parotid; c:ap_saliv@Investigation
+15 c:saltum@Management ~
+16 o:60
+17 b:never
+18 o:91
+19 c:mouthminor@Lip biopsy
+20 o:92
+21 o:93
+22 o:66
+23 o:64
+24 o:65
+25 o:178
+26 o:180
+T29
+0 r:salivary
+1 c:salivary
+2 c:salivary@Differential diagnosis; c:ap_saliv@Causes
+3 c:ap_saliv@Investigation; c:im_glands
+4 c:salivary@Diagnosis
+5 c:salivary; o:91
+6 c:ap_saliv@History and examination
+7 c:ap_saliv@Investigation; c:im_glands
+8 o:91; c:salivary@Sialolithiasis ~
+9 c:salivary@Sialolithiasis; o:88
+10 o:91
+11 o:89
+12 c:mouthminor@Lip biopsy
+13 o:92; c:salivary@Chronic recurrent sialadenitis ~
+T30
+0 r:thyroid; c:thyroid@Applied anatomy
+1 r:thyroid@Parathyroid glands; c:para@Applied anatomy
+2 c:thyroid@Hyperthyroidism; c:thyroid@Hypothyroidism; c:para
+3 c:thyroid@The thyroid nodule; r:thyroid@Differentiated thyroid cancer
+4 c:thyroid@Diagnosis
+5 c:para@Primary hyperparathyroidism
+6 c:thyroid@The thyroid nodule; c:para@Primary hyperparathyroidism
+7 c:thyroid@Graves disease; c:thyroid@Hyperthyroidism
+8 c:thyroid@Management of differentiated cancer; c:thyroid@Complications
+9 c:thyroid@Management of differentiated cancer
+10 r:thyroid@Differentiated thyroid cancer; c:thyroid@Management of differentiated cancer
+11 c:thyroid@Medullary carcinoma
+12 =
+13 =
+14 c:thyroid@The thyroid nodule; r:thyroid@Thyroid nodules
+15 c:im_glands@The thyroid
+16 c:thyroid@Diagnosis
+17 o:60; r:thyroid@Thyroid nodules
+18 c:im_test ~
+19 c:im_glands@The thyroid
+20 c:im_glands@The thyroid; r:thyroid@On imaging
+21 c:thyroid@Management of differentiated cancer
+22 c:para@Hypoparathyroidism and hypocalcaemia
+23 c:vfp; c:thyroid@Complications
+24 c:para@Primary hyperparathyroidism
+25 c:im_glands@The thyroid
+26 c:para@Primary hyperparathyroidism
+27 o:60
+28 c:im_test ~
+29 c:im_glands@The thyroid
+30 c:im_glands@The thyroid
+31 c:para@Primary hyperparathyroidism ~
+32 c:para@Hypoparathyroidism and hypocalcaemia
+33 c:vfp
+34 o:78
+35 o:78
+36 o:81
+37 o:78 ~
+38 o:82
+39 o:78; c:thyroid@Complications
+40 o:64
+41 o:67
+42 o:82; o:67 ~
+43 o:60
+44 o:84
+45 o:84; o:85
+46 o:78; c:thyroid@Complications
+47 c:para@Applied anatomy ~
+T31
+0 r:oral; c:oralanat
+1 c:oraldis@Candidiasis ~
+2 c:oralanat@Physiology of the mouth; c:pharanat@Swallowing
+3 c:oralanat@Physiology of the mouth; r:salivary
+4 c:ap_dysph@Causes ~
+5 c:salivary@Xerostomia
+6 c:mouthminor@Drooling
+7 c:jaw@Radicular ~
+8 c:oraldis; c:oralbenign; c:jaw
+9 c:oral_ca@Etiology
+10 c:oral_ca@Clinical features
+11 c:oral_ca@Management
+12 c:hnrt@Toxicity
+13 c:im_oral; c:jaw@Diagnosis
+14 c:ap_ulcer@History and examination
+15 c:ap_ulcer@Key causes; c:oral_ca@Clinical features
+16 c:im_oral; c:im_test
+17 c:jaw@Diagnosis; r:mandible@On imaging
+18 c:oral_ca@Management ~
+19 c:deepneck@Etiology; c:abs@Diagnosis
+20 c:ap_ulcer@Investigation and management
+21 c:oralbenign
+22 o:28
+23 c:mouthminor@Drooling
+24 -
+25 o:105
+26 o:30; o:183
+T32
+0 c:osa@Clinical features; c:osa@Subtypes
+1 c:osa@Complications
+2 c:osa@Diagnosis; o:52
+3 c:osa@Management
+4 o:59
+5 c:osa@Clinical features
+6 c:osa@Diagnosis; c:osa@Management
+7 o:53
+8 o:95; o:97
+9 o:52
+10 o:19; c:trach
+T33
+0 c:audio@Sound and the decibel ~
+1 c:lxcong; r:embryo@Pharyngeal apparatus
+2 c:lxanat@The child's larynx; c:paeds_vs@The developing larynx
+3 c:lxanat; r:larynx
+4 c:lxanat@Physiology
+5 c:ap_hoarse@Causes; c:voice
+6 c:voice@Resonance and fluency ~
+7 c:ap_hoarse@Examination ~
+8 c:ap_hoarse@Management; c:benign@Management
+9 c:voice@Voice care ~
+10 c:laryngitis; c:lxca; c:benign
+11 c:laser@Lasers
+12 c:laser@Lasers; b:energy
+13 c:anaes@Common scenarios; c:laser@Lasers
+14 c:airwaysten; o:10
+15 c:vfp
+16 c:voice@Hoarseness ~
+17 o:4 ~
+18 c:vfp@Management ~
+19 -
+20 c:ap_hoarse@History; c:ap_hoarse@Examination
+21 c:voice ~
+22 c:ap_dysph@Investigation ~
+23 c:neurolx; c:vfp@Diagnosis
+24 c:im_lx
+25 c:ap_hoarse@Examination ~
+26 c:ap_hoarse@Examination
+27 o:2
+28 c:ap_hoarse@Examination
+29 o:2; o:4
+30 o:5; o:6
+31 o:5; o:9
+32 c:voice@Spasmodic dysphonia ~
+33 o:4
+34 c:neurolx ~
+35 c:airwaysten; c:lxca@Management ~
+36 -
+37 o:193; c:lxcong@Laryngomalacia
+38 o:2; c:benign@Management
+39 o:1
+40 o:1; c:laser@Lasers
+41 c:vfp@Management ~
+T34
+0 r:larynx; r:neck
+1 c:trach@Tracheostomy ~
+2 c:trach@Tracheostomy
+3 c:trach@Tracheostomy tubes
+4 c:trach@Aftercare
+5 c:trach@Aftercare ~
+6 c:trach@Types; o:20
+7 c:trach@Technique
+8 c:trach@Aftercare
+9 c:trach@Tracheostomy tubes
+10 c:trach@Technique
+11 c:trach@Complications; c:trach@Emergency airway
+12 o:23
+13 c:trach@Emergency airway ~
+14 c:trach@Aftercare
+15 =
+16 c:trach@Emergency airway
+17 c:trach@Tracheostomy tubes
+18 o:23
+T35
+0 r:extear; r:temporal
+1 c:perich@Relapsing polychondritis; c:extca@Differential diagnosis
+2 c:extca@Benign lesions of the pinna; c:oe@Chronic and reactive
+3 c:dr_topear; c:oe
+4 c:extca@Benign lesions; c:extca@Ceruminous
+5 c:extca@Malignant tumours of the pinna; c:extca@Squamous cell carcinoma of the canal
+6 c:canal@Acquired canal stenosis
+7 c:hnrt@Toxicity ~
+8 c:extca@Osteoma and exostoses; c:canal@Exostoses
+9 c:canal@Foreign bodies; o:126
+10 c:pinna@Wounds; c:pinna@Haematoma
+11 c:extca; c:ko
+12 =
+13 =
+14 =
+15 c:audio
+16 c:im_tb
+17 o:125; c:oe@Acute diffuse otitis externa
+18 c:extca@Diagnosis
+19 c:extca@Malignant tumours of the pinna; o:161
+20 c:hnrecon@Local flaps; c:facplast@The ear ~
+21 c:canal@Acquired canal stenosis; o:208
+22 o:127
+23 o:126
+24 c:earminor@Pinna haematoma
+25 c:pinna@Wounds
+T36
+0 r:extear; c:oe@Etiology and applied anatomy
+1 c:oe; c:perich
+2 c:oe@Necrotising otitis externa
+3 c:oe@Etiology; c:perich@Perichondritis
+4 c:oe@Acute diffuse otitis externa; c:perich@Herpes zoster oticus
+5 c:perich@Differential diagnosis; c:myring@Differential diagnosis
+6 c:oe; c:perich@Management
+7 =
+8 =
+9 =
+10 =
+11 c:oe@Necrotising otitis externa; c:im_tb
+12 c:oe@Acute diffuse otitis externa
+13 =
+14 o:125
+15 c:extca@Diagnosis
+16 c:oe@Furuncle; c:perich@Perichondritis
+T37
+0 r:temporal; r:inner
+1 c:tbfx; c:tmperf@Traumatic perforation; c:pinna@Wounds
+2 c:tbfx@Clinical features ~
+3 c:tmperf@Barotrauma; c:et@Barotrauma
+4 c:tbfx@Management; o:145
+5 c:tbfx@Diagnosis ~
+6 r:facial@Grading facial palsy
+7 r:facial@Testing the facial nerve
+8 =
+9 c:tbfx@Clinical features
+10 =
+11 =
+12 c:audio; c:vest
+13 c:audio; c:vest@Laboratory tests
+14 c:im_tb; c:im_trauma@The temporal bone
+15 c:csf@Diagnosis; c:tbfx@Diagnosis
+16 c:tbfx@Management ~
+17 =
+18 c:anaes ~
+19 =
+20 o:125
+21 c:canal@Acquired canal stenosis
+22 c:earminor@Pinna haematoma
+23 c:pinna@Wounds
+24 o:145
+25 o:131
+26 o:132
+27 o:138; o:178
+28 c:fistula; o:146
+T38
+0 r:midear; r:temporal
+1 c:om@Acute otitis media; c:om@Etiology
+2 c:mastoiditis; c:icc
+3 c:mastoiditis@Diagnosis; c:icc@Diagnosis
+4 c:om@Acute otitis media; c:otalgia@Primary otalgia
+5 c:om@Acute otitis media; c:mastoiditis@Management
+6 c:om@Acute otitis media; c:dr_amox
+7 =
+8 =
+9 =
+10 =
+11 c:audio
+12 c:im_tb; c:icc@Diagnosis
+13 c:icc@Management ~
+14 c:anaes ~
+15 o:125
+16 o:129
+17 o:134; c:mastoiditis@Management
+T39
+0 r:midear; r:temporal
+1 c:csom; c:chole; c:tmperf@Retraction and atelectasis; c:myring
+2 c:csom@Etiology; c:chole@Pathophysiology
+3 c:csom@Etiology
+4 c:csom@Complications; c:chole@Complications; c:icc
+5 c:audio@Pure-tone audiometry; c:audio@Impedance audiometry
+6 c:audio@Speech audiometry; c:audio@Objective tests
+7 c:im_tb; c:chole@Diagnosis
+8 c:csom@Management; c:dr_topear
+9 c:csom@Management; c:chole@Management
+10 =
+11 =
+12 =
+13 =
+14 c:audio
+15 c:audio@Putting the tests together
+16 c:im_tb
+17 o:125
+18 o:129
+19 c:earsurg@Myringotomy and grommets ~
+20 c:earsurg@Myringotomy and grommets ~
+21 c:ap_otorr@Examination; c:csom@Clinical features ~
+22 o:131
+23 o:134
+24 o:134
+25 o:134; c:earsurg@Mastoid operations
+26 o:132
+T40
+0 r:embryo@Development of the ear
+1 r:inner; c:hl@Overview
+2 c:audio@Sound and the decibel
+3 c:audio
+4 c:hl@Assessment; c:im_iac
+5 c:deaf@Genetics; c:sensori ~
+6 c:hl@Conductive loss; c:otosc
+7 c:hl@Sensorineural loss; c:sensori
+8 c:meniere; c:sensori@Immune-mediated inner ear disease; c:vs
+9 c:ssnhl
+10 c:audio@Objective tests; c:deaf@Diagnosis ~
+11 c:rehab@Hearing aids
+12 c:hl@Special situations ~
+13 c:deaf@Management ~
+14 c:earsurg@Repairing the drum and chain; o:132
+15 c:rehab@Cochlear implants
+16 c:rehab
+17 c:sensori@Noise-induced hearing loss
+18 =
+19 =
+20 =
+21 =
+22 c:audio
+23 c:audio@Putting the tests together
+24 c:im_iac; c:im_tb
+25 c:hl@Assessment; c:ssnhl@Diagnosis
+26 =
+27 c:hl@Pathway ~
+28 c:hl@Pathway ~
+29 c:rehab@Overview
+30 c:deaf@Genetics ~
+31 c:audio@Pure-tone audiometry; c:audio@Impedance audiometry
+32 =
+33 o:125
+34 o:129
+35 o:131
+36 o:131
+37 o:132
+38 o:133
+39 o:137
+40 o:136
+41 o:135
+42 c:fistula@Perilymph fistula; o:146
+43 o:140
+44 o:140
+T41
+0 r:inner@Central auditory and vestibular pathways; c:tinnitus@Overview
+1 -
+2 c:tinnitus@Classification; c:tinnitus@Causes
+3 c:tinnitus@Causes
+4 c:tinnitus@Management ~
+5 c:tinnitus@Management
+6 c:tinnitus@Management; c:rehab@Hearing aids
+7 c:tinnitus@Assessment
+8 c:tinnitus@Assessment
+9 =
+10 c:tinnitus@Assessment; c:im_iac
+11 =
+12 c:tinnitus@Management
+13 c:tinnitus@Management ~
+14 c:audio@Pure-tone audiometry; c:audio@Impedance audiometry
+T42
+0 r:facial; c:facial@Applied anatomy
+1 c:facial@Pathophysiology; c:ap_face@Causes
+2 c:ap_face@Investigation; c:facial@Diagnosis
+3 r:facial@Grading facial palsy
+4 c:facial@Management; c:ap_face@Management
+5 c:facial@Complications; o:179
+6 b:never
+7 c:hnrecon@Facial reanimation; o:180
+8 c:ap_face@History
+9 c:ap_face@Examination; r:facial@Testing the facial nerve
+10 =
+11 r:facial@Testing the facial nerve
+12 c:im_iac@The labyrinth and the facial nerve; r:facial@On imaging
+13 c:ap_face@Investigation
+14 =
+15 -
+16 c:ap_face@Management
+17 b:never
+18 o:134
+19 o:134
+20 o:138
+21 o:178; o:180
+22 o:139
+T43
+0 c:vest@Overview; r:inner@Vestibular receptors
+1 c:vertigo; c:meniere; c:vs
+2 c:ap_dizzy@Chronic dizziness ~
+3 c:vertigo@Persistent postural-perceptual dizziness
+4 c:ap_dizzy@Investigations; c:vest@Laboratory tests
+5 c:meniere@Management; c:vertigo@Other causes ~
+6 c:vest@Compensation; c:ap_dizzy@Chronic dizziness
+7 c:vertigo@Benign paroxysmal positional vertigo
+8 c:vertigo@Management; c:meniere@Management
+9 c:ap_dizzy@The history
+10 c:ap_dizzy@Examination; c:vest@Bedside examination
+11 =
+12 c:audio
+13 c:vest@Using the tests
+14 c:ap_dizzy@Investigations
+15 =
+16 c:meniere@Management
+17 =
+18 c:vertigo@Benign paroxysmal positional vertigo
+19 o:129
+20 o:125; c:dr_itgent
+21 o:134
+22 o:146
+23 o:146; c:fistula@Perilymph fistula
+24 c:meniere@Management ~
+25 o:146; c:meniere@Management
+26 o:146 ~
+27 o:147; c:scd@Management
+T44
+0 r:temporal; c:im_skb
+1 r:inner; r:midear; r:extear
+2 r:facial; r:vessels
+3 c:vs@Pathophysiology; c:tumear
+4 c:vs@Diagnosis; c:tumear@Diagnosis
+5 c:vs@Epidemiology; c:vascneck@Paragangliomas
+6 c:vs@Clinical features; c:tumear
+7 c:vs@Management; c:tumear@Paraganglioma; o:148
+8 o:140; o:141
+9 =
+10 =
+11 =
+12 c:audio@Site-of-lesion tests
+13 c:vest@Using the tests
+14 c:im_iac; c:im_mri
+15 =
+16 c:vs@Management
+17 c:vs@Management ~
+18 o:140; o:141; o:142
+19 o:142
+20 o:142; c:tumear@Paraganglioma
+21 c:vs@Complications; o:140
+T45
+0 r:nose
+1 c:epistaxis@Etiology
+2 r:nose@Blood supply; c:epistaxis@Pathophysiology
+3 c:epistaxis@Diagnosis
+4 c:epistaxis@Management
+5 c:epistaxis@Complications
+6 c:epistaxis@Management
+7 =
+8 c:epistaxis@Diagnosis
+9 c:epistaxis@Diagnosis
+10 c:epistaxis@Management
+11 c:anaes@Common scenarios ~
+12 c:sinussurg@Diagnostic nasal endoscopy
+13 c:epistaxis@Management
+14 c:epistaxis@Management
+15 c:epistaxis@Management
+16 o:99
+17 o:98
+18 c:epistaxis@Management; c:sinussurg@Old and external operations
+19 c:fona@Arterial ligation for bleeding
+20 o:98 ~
+T46
+0 r:nose; r:skullbones
+1 c:facefx@Diagnosis and management
+2 c:ap_block@Examination ~
+3 c:facefx@Diagnosis and management; c:im_trauma@The face
+4 c:facefx@Complications; c:septum@Septal haematoma
+5 c:facefx@Nasal fractures
+6 c:extnose@Deformities; o:155
+7 c:tbfx@Diagnosis ~
+8 c:facefx@Diagnosis and management
+9 c:ap_block@Examination ~
+10 c:anaes@Common scenarios ~
+11 c:facefx@Nasal fractures
+12 c:septum@Septal perforation
+13 c:epistaxis@Management
+14 c:epistaxis@Management
+15 o:95
+16 o:155
+17 o:96
+T47
+0 r:sinus; c:nphys
+1 c:abs@Etiology; c:crs@Etiology; c:crs@Diagnosis
+2 c:abs@Management; c:crs@Management
+3 c:sinussurg@Endoscopic sinus surgery; o:108
+4 c:abs@Complications; c:crs@Complications
+5 c:sinussurg@Diagnostic nasal endoscopy
+6 c:im_sin; c:im_ct
+7 c:crs@Diagnosis
+8 c:dr_cophen; c:dr_cocaine
+9 c:sinussurg@Diagnostic nasal endoscopy
+10 o:103
+11 o:103; o:104
+12 o:103
+13 o:108; c:crs@Management
+14 o:108 ~
+15 o:108
+16 o:108
+17 o:104
+18 o:109
+19 o:108
+20 o:110
+21 o:112
+22 o:102
+23 o:153; c:sinussurg@Endoscopic sinus surgery
+24 o:113
+25 o:114
+26 o:106
+27 o:112; o:113
+T48
+0 r:sinus; r:nose; c:nphys
+1 c:ap_pnd@Causes; c:ap_crust@Causes; c:rhinitis
+2 c:rhinitis@Pathophysiology
+3 c:rhinitis@Allergic rhinitis; c:afs@Allergic fungal rhinosinusitis
+4 c:rhinitis@Allergic rhinitis
+5 c:im_sin; c:im_ct
+6 c:rhinitis@Management; c:crs@Management
+7 c:sinussurg@Endoscopic sinus surgery; o:97
+8 c:gpa
+9 c:rhinitis@Allergic rhinitis; c:dr_immuno
+10 c:ap_pnd@Examination; c:sinussurg@Diagnostic nasal endoscopy
+11 c:rhinitis@Allergic rhinitis
+12 c:ap_crust@Assessment; c:gpa@Diagnosis
+13 c:dr_cophen
+14 c:sinussurg@Diagnostic nasal endoscopy
+15 o:103
+16 o:103; o:104
+17 o:103
+18 o:108
+19 o:97
+20 o:108
+21 o:108
+22 o:104
+23 o:109
+24 o:108
+25 o:110
+26 o:112
+27 o:102
+28 o:153
+T49
+0 r:nose; r:sinus
+1 c:congnose@Embryology of the midline masses; r:embryo@Development of the nose
+2 c:congnose; c:syndr
+3 c:congnose@Choanal atresia; c:congnose@Nasal dermoid
+4 c:congnose@Differential diagnosis; c:im_paeds@The newborn nose
+5 c:syndr ~
+6 =
+7 =
+8 =
+9 =
+10 o:189
+11 o:190
+T50
+0 r:trigeminal; c:tmj
+1 c:ap_pain@The causes
+2 c:ap_pain@Pathway ~
+3 c:dr_neuro; c:dr_migr
+4 c:ap_pain@Pathway ~
+5 c:ap_pain@The pain history
+6 c:ap_pain@Examination and tests
+7 c:ap_pain@Examination and tests
+8 c:ap_pain@Pathway
+9 =
+10 =
+11 c:extnose@Skin tumours ~
+12 c:sinus_ca ~
+T51
+0 r:sinus@Sphenoid bone and sinus; c:pituitary@Applied anatomy
+1 c:pituitary@Applied anatomy; c:pituitary@Pituitary adenoma
+2 c:pituitary@Management
+3 c:pituitary@Management; o:117
+4 c:pituitary@Complications
+5 c:pituitary@Diagnosis
+6 c:pituitary@Diagnosis
+7 o:117
+T52
+0 r:nose@Smell: olfactory anatomy and testing; c:ap_smell@Terms and anatomy
+1 c:nphys@Applied physiology
+2 c:ap_smell@Terms and anatomy
+3 c:ap_smell@Causes; c:nphys@Etiology
+4 c:nphys@Diagnosis
+5 c:ap_smell@History and examination
+6 r:oral@Nerves, taste and lymphatics of the tongue ~
+7 -
+8 c:ap_smell@History and examination
+9 c:ap_smell@History and examination
+10 c:ap_smell@History and examination ~
+11 =
+12 =
+13 =
+T53
+0 r:nose; r:sinus
+1 r:neck@Lymph node levels
+2 c:hncprinc@Tumour biology; c:sinus_ca@Pathophysiology
+3 c:sinus_ca
+4 c:sinus_ca@Clinical approach
+5 c:sinus_ca@Clinical approach; o:107
+6 c:sinus_ca@Clinical approach; c:skullbase@Management ~
+7 c:sinus_ca@Clinical approach
+8 c:sinus_ca@Clinical approach
+9 c:hncprinc@Treatment ~
+10 =
+11 c:extnose@Skin tumours ~
+12 c:sinus_ca@Clinical approach
+13 o:118
+14 o:106
+15 o:106; c:sinus_ca@Inverted papilloma
+16 c:sinus_ca@Inverted papilloma; c:sinussurg@Endoscopic skull base surgery
+17 o:107
+18 o:118; c:juv@Management
+19 o:118
+20 o:116
+21 o:114
+22 o:118
+T54
+0 r:nose; r:sinus
+1 c:csf@Etiology; c:congnose@Encephalocele
+2 c:csf@Pathophysiology; c:csf@Complications
+3 c:csf@Management; o:116
+4 c:csf@Diagnosis; c:csf@Management
+5 c:csf@Diagnosis
+6 c:im_skb@CSF leaks and encephaloceles; c:csf@Diagnosis
+7 c:csf@Management
+8 c:csf@Management ~
+9 o:116
+10 o:124; r:sinus@Nasoseptal flap
+11 o:124; r:sinus@Nasoseptal flap
+T55
+0 r:skullbones; r:sinus; c:im_skb
+1 c:skullbase; r:itf
+2 c:skullbase@Management; o:118
+3 o:117; o:119 ~
+4 c:skullbase@Complications and outcome
+5 c:skullbase@Management ~
+6 c:skullbase@Diagnosis
+7 c:im_skb; c:juv@Diagnosis
+8 c:csf@Management
+9 c:skullbase@Management ~
+10 =
+11 c:extnose@Skin tumours ~
+12 c:sinus_ca@Clinical approach
+13 o:98; r:sinus@Pterygopalatine fossa
+14 c:ap_rhin@Bilateral rhinorrhoea ~
+15 o:118
+16 o:106
+17 o:106
+18 o:119; o:118
+19 o:118
+20 o:116; o:124
+21 o:116
+22 o:118
+23 o:118 ~
+T56
+0 r:orbit; c:orbit@Applied anatomy
+1 c:orbit@Diagnosis
+2 c:orbit@Thyroid eye disease
+3 c:orbit; o:150
+4 o:151; o:150; c:orbit@Management
+5 c:orbit@Diagnosis
+6 c:orbit@Diagnosis
+7 c:im_orb; c:orbit@Diagnosis
+8 c:orbit@Management ~
+9 c:sinussurg@Diagnostic nasal endoscopy
+10 o:153
+11 o:151
+12 o:151
+13 o:150
+T57
+0 r:orbit@Lacrimal drainage
+1 r:nose@Nasal cavity
+2 c:ap_epiph@Oversupply or poor drainage ~
+3 c:ap_epiph@Causes of obstruction
+4 c:ap_epiph@Assessment
+5 c:ap_epiph@Assessment
+6 c:ap_epiph@Assessment
+7 c:ap_epiph@Assessment
+8 c:ap_epiph@Assessment
+9 c:ap_epiph@Assessment
+10 c:ap_epiph@Management ~
+11 c:sinussurg@Diagnostic nasal endoscopy
+12 =
+13 o:149
+T58
+0 r:nose; r:skullbones
+1 r:embryo@Development of the nose
+2 c:facefx@Diagnosis and management
+3 c:facplast@Facial analysis; c:im_trauma@The face
+4 o:155; c:facplast@Rhinoplasty
+5 o:155; o:95
+6 c:extnose; c:ap_block@Examination
+7 c:facplast@Facial analysis
+8 o:95
+9 o:155
+10 b:drains; c:epistaxis@Management
+T59
+0 r:embryo@Development of the face; c:cleft@Applied anatomy
+1 r:embryo@Development of the face; c:syndr@First and second arch syndromes
+2 c:cleft@Management; c:syndr@Approach
+3 c:syndr; c:cleft@Etiology ~
+4 c:cleft@Diagnosis
+5 =
+6 =
+7 o:161; c:hnrecon@Local flaps
+8 c:cleft@Management; o:155 ~
+T60
+0 c:facplast@Facial analysis
+1 b:incisions; c:hnrecon@Principles
+2 r:vessels@Facial artery; r:trigeminal; r:facial@Muscles of facial expression
+3 c:facplast@The ageing face; b:dissect ~
+4 c:facplast@Facial analysis
+5 c:facplast
+6 c:facplast ~
+7 =
+8 c:facplast@Facial analysis
+9 =
+10 c:extnose@Skin tumours; o:163
+11 c:hnrecon@Local flaps; o:171
+12 c:hnrecon@Regional flaps; o:165
+13 c:skinca@Management; o:161
+14 o:173
+15 c:facplast@The ageing face
+16 c:hnrecon@Other options
+17 c:facplast@Skin and injectables; c:dr_botox
+T61
+0 c:skinca ~
+1 c:facplast@Facial analysis; b:incisions
+2 b:wounds ~
+3 c:hncprinc@Tumour biology; c:skinca@Etiology
+4 c:skinca
+5 c:skinca@Diagnosis
+6 c:skinca@Etiology
+7 c:skinca@Diagnosis
+8 c:skinca@Management
+9 c:skinca@Etiology ~
+10 c:skinca@Diagnosis
+11 c:skinca@Management ~
+12 c:skinca@Management
+13 c:skinca@Diagnosis
+14 c:skinca@Diagnosis; o:161
+15 o:161
+16 o:171; o:173; c:hnrecon@Local flaps
+17 o:173
+18 o:165; o:162
+T62
+0 c:hnrecon@Principles
+1 c:hnrecon@Principles; c:hnrecon@Free flaps
+2 c:hnrecon
+3 c:hnrecon@Other options
+4 =
+5 c:hnrecon@Principles
+6 c:extnose@Skin tumours; o:163
+7 o:163
+8 o:27
+9 o:161
+10 b:knots
+11 c:hnrecon@Local flaps; o:171
+12 o:173
+13 c:hnrecon@Other options
+14 c:facplast@Skin and injectables
