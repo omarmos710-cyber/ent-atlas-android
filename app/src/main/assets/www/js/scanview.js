@@ -54,7 +54,8 @@ function enhance(id){const c=CMAP2[id];if(!c)return;const v=V(),car=v.querySelec
   function draw(){const vw=V_();
     if(!vw){panel.innerHTML="";return}
     const a=vw.a;
-    const tool=`<div class="svtools"><button class="svtool${mode==="quiz"?" on":""}" data-scq="quiz"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg>${mode==="quiz"?"Back to the answers":"Find it yourself"}</button></div>`;
+    const X=globalThis.RCX,k=vw.key,cmp=mode!=="quiz"&&X&&X.canCmp(k,c),rd=mode!=="quiz"&&X&&X.canRead(k,c);
+    const tool=`<div class="svtools${cmp||rd?" three":""}"><button class="svtool${mode==="quiz"?" on":""}" data-scq="quiz"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg>${mode==="quiz"?"Back to the answers":"Find it yourself"}</button>${cmp?`<button class="svtool" data-scx="cmp"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="7.5" height="16" rx="2"/><rect x="13.5" y="4" width="7.5" height="16" rx="2"/></svg>Compare normal</button>`:""}${rd?`<button class="svtool" data-scx="read"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6h.01M4 12h.01M4 18h.01" stroke-width="3"/></svg>Step by step</button>`:""}</div>`;
     let rows;
     if(mode==="quiz"){const t=target!=null?a.f[target]:null;
       rows=`<div class="svq"><span>${t?`Tap the <b>${h(lc(t[1]))}</b>`:queue.length?"Right":`Done: ${right} of ${asked} at the first try`}</span><span class="svsc">${right}/${asked}</span></div>`+
@@ -65,7 +66,8 @@ function enhance(id){const c=CMAP2[id];if(!c)return;const v=V(),car=v.querySelec
   function selF(i,tone){const vw=V_();if(!vw)return;vw.sel(i==null?[]:vw.a.f[i][2],tone)}
   function setSlide(i){if(i===cur)return;const old=V_();if(old){old.sel([]);old.clean(false)}cur=i;open=null;mode="learn";target=null;hint="";draw()}
   function next(){target=queue.length?queue.shift():null;miss=0;selF(null);hint="";draw()}
-  panel.addEventListener("click",e=>{const b=e.target.closest("[data-scq],[data-svi]");if(!b)return;const vw=V_();if(!vw)return;
+  panel.addEventListener("click",e=>{const b=e.target.closest("[data-scq],[data-svi],[data-scx]");if(!b)return;const vw=V_();if(!vw)return;
+    if(b.dataset.scx){vw.sel([]);open=null;draw();globalThis.RCX[b.dataset.scx==="cmp"?"compare":"read"](vw.key,c);return}
     if(b.dataset.scq==="quiz"){if(mode==="quiz"){mode="learn";vw.clean(false);selF(null);hint="";draw();return}
       mode="quiz";vw.clean(true);queue=vw.a.f.map((_,i)=>i);right=0;asked=0;open=null;next();return}
     const i=+b.dataset.svi;open=open===i?null:i;selF(open);hint="";draw();
@@ -82,6 +84,7 @@ function enhance(id){const c=CMAP2[id];if(!c)return;const v=V(),car=v.querySelec
   v.querySelectorAll(".cdots [data-cjump]").forEach(b=>b.addEventListener("click",()=>setSlide(+b.dataset.cjump)));
   draw()}
 
+globalThis.SVX={scan,badge,h,lc,GL};
 const prev=EXTRA.cond;
 EXTRA.cond=function(id,opt){prev.apply(this,arguments);try{enhance(id)}catch(e){globalThis.logErr?.(e)}};
 })();
