@@ -907,7 +907,7 @@ const SIDE=[["home","Today"],["search","Search"],["atlas","Anatomy"],["cl:home",
 $("#tabs").innerHTML=TABS5.map(([v,l])=>v==="search"?`<button class="tab tabq" data-go="search" aria-label="Search"><span class="tabqi">${ic("search")}</span></button>`:`<button class="tab" data-go="${v}">${ic(v)}${l}</button>`).join("");
 document.querySelectorAll("#side .tab").forEach(b=>b.remove());
 $("#side").insertAdjacentHTML("beforeend",SIDE.map(([v,l])=>`<button class="tab" data-go="${v}">${ic(v)}${l}</button>`).join(""));
-const TABOF={home:"home",atlas:"atlas",region:"atlas",tracer:"atlas",study:"study",cards:"study",drill:"study",order:"study",mistakes:"study",quiz:"study",figures:"atlas",cl:"cl:home",imaging:"imaging",series:"imaging",cond:"imaging",spot:"imaging",howto:"imaging",more:"home",tables:"atlas",saved:"home",search:"search"};
+const TABOF={home:"home",atlas:"atlas",region:"atlas",tracer:"atlas",study:"study",cards:"study",drill:"study",order:"study",mistakes:"study",quiz:"study",figures:"atlas",cl:"cl:home",imaging:"imaging",iarea:"imaging",series:"imaging",cond:"imaging",spot:"imaging",howto:"imaging",more:"home",tables:"atlas",saved:"home",search:"search"};
 function markTabs(base){const t=TABOF[base]||"home";
   document.querySelectorAll("#tabs .tab").forEach(b=>b.setAttribute("aria-current",String(b.dataset.go===t)));
   document.querySelectorAll("#side .tab").forEach(b=>b.setAttribute("aria-current",String(b.dataset.go===base||(base==="region"&&b.dataset.go==="atlas")||(["cards","drill","order","mistakes"].includes(base)&&b.dataset.go==="study")||(base==="saved"&&b.dataset.go==="more"))))}
@@ -1293,11 +1293,17 @@ document.addEventListener("click",e=>{
   const sp=e.target.closest("[data-spot]");if(sp){startSpot(sp.dataset.spot||"all",sp.dataset.mode||"mix");go("spot")}});
 document.addEventListener("input",e=>{if(e.target.id!=="iq")return;RIMGQ=e.target.value;const r=cur.startsWith("region:")?cur.split(":")[1]:null;const h=$("#clist");if(h)h.innerHTML=condListHTML(r?regConds(r):CONDS,RIMGCAT,RIMGQ)});
 
+/* back from a scan page goes where the user came from: an imaging area, a condition, or an anatomy region's imaging tab */
+const ORIGIN={};
+document.addEventListener("click",e=>{const g=e.target.closest("[data-go]");if(!g||g.classList.contains("back"))return;const t=g.dataset.go;
+  if(/^(series|cond|iarea|howto):/.test(t)&&t!==cur)ORIGIN[t]=cur},true);
+function backBtn(route,r){const a=areaOfReg(r),to=ORIGIN[route]||(a?"iarea:"+a:"imaging");
+  return `<button class="back" data-go="${to}"${to.startsWith("region:")?' data-rtab-go="imaging"':""} aria-label="Back">${ic("back",20)}</button>`}
 /* ---------- slice viewer ---------- */
 let SV={id:null,i:0,hide:false,shown:{}};
 function vSeries(id){const s=SMAP[id];if(!s)return go("imaging");if(SV.id!==id)SV={id,i:0,hide:false,shown:{}};
   const x=s.slices[SV.i],n=s.slices.length,leg=x.leg||[];
-  V().innerHTML=`<div class="rhead"><button class="back" data-go="${RMAP[s.r]?"region:"+s.r:"imaging"}" data-rtab-go="imaging" aria-label="Back">${ic("back",20)}</button>
+  V().innerHTML=`<div class="rhead">${backBtn("series:"+id,s.r)}
    <div class="rt"><span class="eyebrow">${esc(RMAP[s.r]?RMAP[s.r].name:"Imaging")} · normal anatomy</span><h1 class="h1s">${esc(s.t)}</h1></div></div>
    <div class="svgrid"><div class="svmain">
     <div class="svimg"><button class="svpic" data-scan data-set="${s.slices.map(z=>z.k).join(",")}" data-i="${SV.i}" aria-label="Open full screen"><img src="${imSrc(x.k)}" alt="${esc(x.t)}"></button>
@@ -1337,28 +1343,32 @@ function anatomyLinks(c){const out=[];const secs=(RMAP[c.r]?RMAP[c.r].sections:[
   return out.sort((a,b)=>b[0]-a[0]).slice(0,4).map(x=>x[1])}
 function condLes(c){const L=c.les&&ILES.find(x=>x[0]===c.les);if(!L)return "";const done=(ST.clr||{})[L[0]];
   return `<button class="prow lesbtn${done?" done":""}" data-go="cl:t-${L[0]}"><span class="pn c2">${done?ic("check",18):L[1]}</span><span class="pt"><small>${c.core?"Learn the region first":"Master the region before the rare cases"}</small><strong>Lesson ${L[1]} · ${esc(L[3])}</strong></span>${ic("chev",18)}</button>`}
+/* differential: the Koch key-facts list first (it carries the telling sign), then any other names from the notes */
+function ddxHTML(c,dd){const nm=x=>x.toLowerCase().replace(/\([^)]*\)/g,"").replace(/[^a-z0-9 ]+/g," ").replace(/\s+/g," ").trim();
+  if(!c.kf)return dd?`<div class="ddx">${dd.map(x=>`<span>${esc(x)}</span>`).join("")}</div>`:`<p>${esc(c.ddx)}</p>`;
+  const k=c.kf.dd.map(nm),more=(dd||[]).filter(x=>{const n=nm(x);return n&&!k.some(y=>y.includes(n)||n.includes(y))});
+  return `<div class="ddx">${c.kf.dd.map(x=>`<span>${esc(x)}</span>`).join("")}</div>${more.length?`<h3>Also consider</h3><div class="ddx">${more.map(x=>`<span>${esc(x)}</span>`).join("")}</div>`:!dd&&c.ddx?`<h3>Also consider</h3><p>${esc(c.ddx)}</p>`:""}`}
 function vCond(id){const c=CMAP2[id];if(!c)return go("imaging");
-  const keys=c.imgs,R=RMAP[c.r];const dd=splitDdx(c.ddx);const links=anatomyLinks(c);const ser=regSeries(c.r).filter(s=>s.src==="B").slice(0,2);
+  const keys=c.imgs,R=RMAP[c.r];const dd=splitDdx(c.ddx);const links=anatomyLinks(c);
   const capOf=k=>IMG[k][3]||"";
-  V().innerHTML=`<div class="rhead"><button class="back" data-go="${R?"region:"+c.r:"imaging"}" data-rtab-go="imaging" aria-label="Back">${ic("back",20)}</button>
+  V().innerHTML=`<div class="rhead">${backBtn("cond:"+id,c.r)}
    <div class="rt"><span class="eyebrow">${esc(R?R.name:"Imaging")} · ${esc(c.cat)} · ${c.core?"Core":"Advanced"}</span><h1 class="h1s">${esc(c.t)}</h1></div>${starBtn("cond:"+c.id,"Save condition")}</div>
    <div class="cgridpage"><div class="cmainc">
    ${keys.length?`<div class="ccar" tabindex="0" aria-label="${keys.length} images">${keys.map((k,i)=>`<figure class="cslide"><button class="cpic" data-scan data-set="${keys.join(",")}" data-i="${i}" aria-label="Open image ${i+1} full screen"><img src="${imSrc(k)}" alt="${esc(capOf(k).slice(0,120))}" loading="${i<2?"eager":"lazy"}"></button>
       <figcaption><span class="cfig">${esc(IMG[k][5])} ${modChip(IMG[k][2])} <span class="mono">${i+1} / ${keys.length}</span></span>${esc(capOf(k))}</figcaption></figure>`).join("")}</div>
      ${keys.length>1?`<div class="cthumbs">${keys.map((k,i)=>`<button data-cjump="${i}" aria-label="Image ${i+1}"><img src="${imSrc(k)}" alt="" loading="lazy"></button>`).join("")}</div>`:""}`:""}
    </div><div class="cside">
-   ${c.kf?`<section class="card csec kfcard"><h2>Key facts</h2><h3>Imaging findings</h3><ul>${c.kf.see.map(p=>`<li>${esc(p)}</li>`).join("")}</ul><h3>Top differentials</h3><div class="ddx">${c.kf.dd.map(x=>`<span>${esc(x)}</span>`).join("")}</div><h3>Checklist</h3><ul class="chk">${c.kf.chk.map(p=>`<li>${esc(p)}</li>`).join("")}</ul>${c.kf.pg?`<p class="mono csrc">After Koch, Hamilton, Hudgins and Harnsberger, Diagnostic Imaging: Head and Neck, 3rd ed., p. ${c.kf.pg}</p>`:""}</section>`:""}
+   ${c.kf?`<section class="card csec kfcard"><h2>Key facts</h2><h3>Imaging findings</h3><ul>${c.kf.see.map(p=>`<li>${esc(p)}</li>`).join("")}</ul><h3>Checklist</h3><ul class="chk">${c.kf.chk.map(p=>`<li>${esc(p)}</li>`).join("")}</ul></section>`:""}
    ${condLes(c)}
    ${c.pts&&c.pts.length?`<section class="card csec"><h2>${c.kf?"More to look for":"Look for"}</h2><ul>${c.pts.map(p=>`<li>${esc(p)}</li>`).join("")}</ul></section>`:""}
-   ${c.ddx?`<section class="card csec"><h2>Differential diagnosis</h2>${dd?`<div class="ddx">${dd.map(x=>`<span>${esc(x)}</span>`).join("")}</div>`:`<p>${esc(c.ddx)}</p>`}</section>`:""}
+   ${c.ddx||c.kf?`<section class="card csec"><h2>Differential diagnosis</h2>${ddxHTML(c,dd)}</section>`:""}
    ${c.paras&&c.paras.length?`<details class="card csec" ${!c.pts.length?"open":""}><summary><h2>Background</h2></summary>${c.paras.map(p=>`<p>${esc(p)}</p>`).join("")}</details>`:""}
    ${c.esr&&c.esr.paras.length?`<details class="card csec" ${!c.pts.length&&!c.paras.length?"open":""}><summary><h2>From the ESR atlas</h2></summary>${c.esr.paras.map(p=>`<p>${esc(p)}</p>`).join("")}</details>`:""}
    <section class="csec plain"><span class="eyebrow">Anatomy behind it</span><div class="trchips">
      ${links.map(s=>`<button class="chip big anat" data-go="region:${s.r}" data-sec="${s.id}">${esc(s.t)}</button>`).join("")}
-     ${ser.map(s=>`<button class="chip big norm" data-go="series:${s.id}">Normal: ${esc(s.t)}</button>`).join("")}
      ${R?`<button class="chip big" data-go="region:${c.r}">${esc(R.name)} notes</button>`:""}</div></section>
    <button class="btn primary wide" data-spot="${c.r}">Test me on ${esc(R?R.name:"these")} scans</button>
-   <p class="mono csrc">Source: ${c.src.map(s=>esc(SRC[s])).join("; ")}${c.figs&&c.figs.length?" · "+c.figs.map(f=>esc(f.fig)).join(", "):""}</p>
+   <p class="mono csrc">Source: ${c.src.map(s=>esc(SRC[s])).join("; ")}${c.figs&&c.figs.length?" · "+c.figs.map(f=>esc(f.fig)).join(", "):""}${c.kf&&c.kf.pg?` · Key facts after Koch, 3rd ed., p. ${c.kf.pg}`:""}</p>
    </div></div>`;
   const car=$(".ccar");if(car){const th=document.querySelectorAll(".cthumbs button");const upd=()=>{const i=Math.round(car.scrollLeft/Math.max(1,car.clientWidth));th.forEach((b,j)=>b.classList.toggle("on",j===i))};car.addEventListener("scroll",upd,{passive:true});upd()}}
 document.addEventListener("click",e=>{const j=e.target.closest("[data-cjump]");if(j){const car=$(".ccar");car.scrollTo({left:car.clientWidth*+j.dataset.cjump,behavior:"smooth"})}});
@@ -1394,40 +1404,78 @@ function courseHTML(){const L=lessons();if(!L.length)return "";const rd=ST.clr||
    return fold("ip-"+k,esc(IPARTS[k][0]),d?`${d}/${ls.length}`:`${ls.length} lessons`,`<div class="mrows">${ls.map(t=>`<button class="mrow${rd[t.id]?" done":""}" data-go="cl:t-${t.id}"><span class="mn">${rd[t.id]?ic("check",15):t.les}</span><span class="mt">${esc(t.t)}</span></button>`).join("")}</div>`,{open:nx&&nx.part===k})}).join("")}</section>`}
 /* ---------- imaging hub ---------- */
 let HUBQ="",HUBMOD="all";
+/* the three areas of the imaging course; each has one page with its lessons, normal scans, conditions and PDFs */
+const IAREAS={a_ear:{t:"Ear and skull base",part:"ear",regs:["temporal","extear","midear","et","inner","facial","trigeminal","itf"],pdf:[["ear","Ear"],["face","Face, jaw and skull base"]],one:"Temporal bone CT, inner ear and IAC MRI, skull base"},
+ a_nose:{t:"Nose, sinuses and orbit",part:"nose",regs:["nose","sinus","orbit"],pdf:[["nose","Nose, sinuses and orbit"]],one:"Sinus CT before surgery, the orbit"},
+ a_neck:{t:"Neck and throat",part:"neck",regs:["oral","salivary","pharynx","larynx","neck","vessels","thyroid"],pdf:[["mouth","Mouth, throat and salivary glands"],["neck","Larynx and neck"]],one:"Neck spaces, larynx, mouth, nodes and glands"}};
+const areaOfReg=r=>Object.keys(IAREAS).find(a=>IAREAS[a].regs.includes(r));
+const areaConds=a=>CONDS.filter(c=>IAREAS[a].regs.includes(c.r));
+const areaSeries=a=>SERIES.filter(s=>IAREAS[a].regs.includes(s.r)).sort((x,y)=>(x.src==="B"?0:1)-(y.src==="B"?0:1));
+const lesRow=t=>{const rd=(ST.clr||{})[t.id];return `<button class="mrow${rd?" done":""}" data-go="cl:t-${t.id}"><span class="mn">${rd?ic("check",15):t.les}</span><span class="mt">${esc(t.t)}</span></button>`};
 function vImaging(){const acc=ST.spot&&ST.spot.n?Math.round(100*ST.spot.r/ST.spot.n):null;
-  const areas=GROUPS.map(([g,ids])=>[g,ids.filter(id=>RMAP[id]&&regionHasImaging(id))]).filter(x=>x[1].length);
+  const L=lessons(),rd=ST.clr||{},n=L.filter(t=>rd[t.id]).length,nx=L.find(t=>!rd[t.id]);
   const mods=["CT","MRI","X-ray","Barium swallow","Ultrasound","PET-CT"];
+  const part=k=>L.filter(t=>t.part===k);
   V().innerHTML=`<div class="mhead"><span class="eyebrow">Imaging</span><h1>Read the scan</h1></div>
-  ${courseHTML()}
+  ${nx?`<button class="mhero" data-go="cl:t-${nx.id}"><span class="eyebrow">${n?"Continue":"Start here"} · Lesson ${nx.les} of ${L.length}</span><strong>${esc(nx.t)}</strong><span class="mhs">${esc(nx.one)}</span><span class="mhbar"><i style="width:${100*n/L.length}%"></i></span></button>`:`<p class="mnote">All ${L.length} lessons read.</p>`}
+  <h2 class="msec">1 · The basics <small>${part("found").filter(t=>rd[t.id]).length}/${part("found").length} read</small></h2>
+  <div class="mrows">${part("found").map(lesRow).join("")}</div>
+  <h2 class="msec">2 · By area <small>Lessons, normal scans, conditions</small></h2>
+  <div class="iacards">${Object.entries(IAREAS).map(([a,A])=>{const ls=part(A.part),d=ls.filter(t=>rd[t.id]).length,cs=areaConds(a),ss=areaSeries(a);
+    return `<button class="iacard" data-go="iarea:${a}"><strong>${esc(A.t)}</strong><span>${esc(A.one)}</span><small>${ls.length} lessons · ${ss.reduce((x,s)=>x+s.slices.length,0)} normal images · ${cs.length} conditions</small><i class="iabar"><b style="width:${ls.length?100*d/ls.length:0}%"></b></i></button>`}).join("")}</div>
+  <h2 class="msec">3 · Putting it together <small>${part("pat").filter(t=>rd[t.id]).length}/${part("pat").length} read</small></h2>
+  <div class="mrows">${part("pat").map(lesRow).join("")}</div>
   <h2 class="msec">Practise</h2>
   <div class="mrows">
    <button class="mrow" data-spot="all" data-mode="dx"><span class="mn">${ic("quiz",16)}</span><span class="mt">Spot diagnosis<small>${acc!=null?`${acc}% of ${ST.spot.n} so far`:"Ten scans, four choices each"}</small></span></button>
    <button class="mrow" data-spot="all" data-mode="anat"><span class="mn">${ic("drill",16)}</span><span class="mt">Name the structure<small>Numbered normal CT and MRI</small></span></button>
    <button class="mrow" data-go="howto:mri"><span class="mn">${ic("tables",16)}</span><span class="mt">MRI signal table<small>What is bright, what is dark</small></span></button>
   </div>
-  <h2 class="msec">Conditions <small>${CONDS.filter(c=>c.core).length} core · ${CONDS.length} in all</small></h2>
-  <label class="vh" for="hq">Search conditions</label><input type="search" id="hq" class="iq" placeholder="Search conditions" value="${esc(HUBQ)}">
+  <h2 class="msec">Find a condition <small>${CONDS.length} in all</small></h2>
+  <label class="vh" for="hq">Search conditions</label><input type="search" id="hq" class="iq" placeholder="Search all conditions" value="${esc(HUBQ)}">
   <div class="gchips" role="group" aria-label="Modality">${["all"].concat(mods).map(m=>`<button class="chip" data-hubmod="${m}" aria-pressed="${HUBMOD===m}">${m==="all"?"All":m}</button>`).join("")}</div>
   <div id="hublist">${hubList()}</div>
-  <h2 class="msec">Offline PDFs <small>Each lesson also has its own PDF</small></h2>
-  ${fold("ipdf","Imaging conditions by area","5 PDFs",`<div class="mrows">${[["ear","Ear"],["nose","Nose, sinuses and orbit"],["mouth","Mouth, throat and salivary glands"],["neck","Larynx and neck"],["face","Face, jaw and skull base"]].map(([k,t])=>`<button class="mrow" data-pdf="imc_${k}" data-pdfname="The ENT Companion - Imaging conditions - ${t}"><span class="mn">${ic("pdf",14)}</span><span class="mt">${t}</span></button>`).join("")}</div>`)}
-  <h2 class="msec">Normal anatomy by area</h2>
-  ${areas.map(([g,ids])=>fold("ia-"+g,esc(g),`${ids.length} areas`,`<div class="mrows">${ids.map(id=>{const cs=regConds(id),ss=regSeries(id);
-    return `<button class="mrow" data-go="region:${id}" data-rtab-go="imaging"><span class="mt">${esc(RMAP[id].name)}<small>${ss.reduce((a,s)=>a+s.slices.length,0)} normal images · ${cs.length} conditions</small></span></button>`}).join("")}</div>`,{dot:GCOL[g]})).join("")}
-  <p class="mono csrc">Sources: Koch, Hamilton, Hudgins and Harnsberger, Diagnostic Imaging: Head and Neck, 3rd ed.; Chapman and Koontz, Imaging Anatomy: Head and Neck; Dunnebier, Beek and Pameijer, Imaging for Otolaryngologists (Thieme, 2011); ESR Modern Radiology eBook, Head and Neck Imaging (2025), CC BY-NC-ND 4.0. For personal study.</p>`}
+  <p class="mono csrc">Sources: Koch et al., Diagnostic Imaging: Head and Neck, 3rd and 4th ed.; Chapman and Koontz, Imaging Anatomy: Head and Neck; Dunnebier, Beek and Pameijer, Imaging for Otolaryngologists (Thieme, 2011); ESR Modern Radiology eBook, Head and Neck Imaging (2025), CC BY-NC-ND 4.0. For personal study.</p>`}
+let AQ="";
+function vArea(a){const A=IAREAS[a];if(!A)return go("imaging");const L=lessons().filter(t=>t.part===A.part),ss=areaSeries(a);
+  const rd=ST.clr||{};
+  V().innerHTML=`<div class="rhead"><button class="back" data-go="imaging" aria-label="Back">${ic("back",20)}</button>
+   <div class="rt"><span class="eyebrow">Imaging · by area</span><h1 class="h1s">${esc(A.t)}</h1></div></div>
+  <nav class="iajump" aria-label="On this page"><a href="#ia-les">Lessons</a><a href="#ia-norm">Normal scans</a><a href="#ia-cond">Conditions</a><a href="#ia-prac">Practise</a></nav>
+  <h2 class="msec" id="ia-les">Lessons <small>${L.filter(t=>rd[t.id]).length}/${L.length} read</small></h2>
+  <div class="mrows">${L.map(lesRow).join("")}</div>
+  <h2 class="msec" id="ia-norm">Normal scans <small>Learn these before the disease</small></h2>
+  <div class="iaser">${ss.map(s=>`<button class="iasr" data-go="series:${s.id}"><span class="iath">${s.slices.slice(0,3).map(x=>`<img src="${imSrc(x.k)}" alt="" loading="lazy">`).join("")}</span><span class="mt">${esc(s.t)}<small>${s.slices.length} ${s.src==="B"?(s.slices.length>1?"slices":"image"):(s.slices.length>1?"images":"image")} · ${s.src==="B"?"Dunnebier":"ESR atlas"}</small></span></button>`).join("")}</div>
+  <h2 class="msec" id="ia-cond">Conditions <small>${areaConds(a).length}</small></h2>
+  <label class="vh" for="aq">Search conditions in this area</label><input type="search" id="aq" class="iq" placeholder="Search in ${esc(A.t.toLowerCase())}" value="${esc(AQ)}" data-area="${a}">
+  <div id="alist">${areaList(a)}</div>
+  <h2 class="msec" id="ia-prac">Practise</h2>
+  <div class="mrows">
+   <button class="mrow" data-spot="${a}" data-mode="dx"><span class="mn">${ic("quiz",16)}</span><span class="mt">Spot diagnosis<small>Scans from this area only</small></span></button>
+   <button class="mrow" data-spot="${a}" data-mode="anat"><span class="mn">${ic("drill",16)}</span><span class="mt">Name the structure<small>Normal scans from this area</small></span></button>
+  </div>
+  <h2 class="msec">Offline PDF</h2>
+  <div class="mrows">${A.pdf.map(([k,t])=>`<button class="mrow" data-pdf="imc_${k}" data-pdfname="The ENT Companion - Imaging conditions - ${t}"><span class="mn">${ic("pdf",14)}</span><span class="mt">Imaging conditions: ${esc(t)}<small>Each lesson has its own PDF inside it</small></span></button>`).join("")}</div>`}
+function areaList(a){const q=AQ.toLowerCase(),A=IAREAS[a];const l=areaConds(a).filter(c=>!q||(c.t+" "+c.ddx).toLowerCase().includes(q));
+  if(!l.length)return `<p class="empty">No conditions match.</p>`;
+  const row=c=>`<button class="mrow" data-go="cond:${c.id}"><span class="mt">${esc(c.t)}<small>${esc(c.cat)}${c.core?"":" · less common"}</small></span>${c.core?`<span class="iacore">Core</span>`:""}</button>`;
+  const by=c=>(x,y)=>(x.core===y.core?0:x.core?-1:1)||x.t.localeCompare(y.t);
+  return A.regs.filter(r=>RMAP[r]).map(r=>{const cs=l.filter(c=>c.r===r).sort(by());if(!cs.length)return "";
+    return q?`<div class="mrows">${cs.map(row).join("")}</div>`:fold("iar-"+r,esc(RMAP[r].name),`${cs.filter(c=>c.core).length} core · ${cs.length}`,`<div class="mrows">${cs.map(row).join("")}</div>`)}).join("")}
+document.addEventListener("input",e=>{if(e.target.id==="aq"){AQ=e.target.value;$("#alist").innerHTML=areaList(e.target.dataset.area)}});
 function hubList(){const q=HUBQ.toLowerCase();const l=CONDS.filter(c=>(!q||(c.t+" "+c.ddx).toLowerCase().includes(q))&&(HUBMOD==="all"||condMods(c).some(m=>m.startsWith(HUBMOD)))).sort((a,b)=>a.t.localeCompare(b.t));
   if(!l.length)return `<p class="empty">No conditions match.</p>`;const co=l.filter(c=>c.core),ad=l.filter(c=>!c.core);
   const rows=cs=>`<div class="mrows">${cs.map(c=>`<button class="mrow" data-go="cond:${c.id}"><span class="mt">${esc(c.t)}<small>${esc((RMAP[c.r]||{}).name||"")}</small></span></button>`).join("")}</div>`;
   if(q||HUBMOD!=="all")return rows(l);
-  return fold("ic-core","Core",`${co.length} · master first`,rows(co))+fold("ic-adv","Advanced and rare",`${ad.length}`,rows(ad))}
+  return `<p class="mnote">Type a name or pick a modality. Each condition is also listed on its area's page.</p>`}
 document.addEventListener("input",e=>{if(e.target.id==="hq"){HUBQ=e.target.value;$("#hublist").innerHTML=hubList()}});
 document.addEventListener("click",e=>{const m=e.target.closest("[data-hubmod]");if(m){HUBMOD=m.dataset.hubmod;document.querySelectorAll("[data-hubmod]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.hubmod===HUBMOD)));$("#hublist").innerHTML=hubList()}});
 
 /* ---------- spot quiz ---------- */
 let SPOT=null;
 function shuffle7(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
-function startSpot(r,mode){const qs=[];const cs=CONDS.filter(c=>c.imgs.length&&(r==="all"||inReg(c,r)));
-  const sl=[];SERIES.forEach(s=>{if(r!=="all"&&!inReg(s,r))return;s.slices.forEach(x=>{if(x.leg&&x.leg.length>=4)sl.push([s,x])})});
+function startSpot(r,mode){const qs=[];const inR=o=>r==="all"||(IAREAS[r]?IAREAS[r].regs.some(x=>inReg(o,x)):inReg(o,r));const cs=CONDS.filter(c=>c.imgs.length&&inR(c));
+  const sl=[];SERIES.forEach(s=>{if(!inR(s))return;s.slices.forEach(x=>{if(x.leg&&x.leg.length>=4)sl.push([s,x])})});
   const nDx=mode==="anat"?0:mode==="dx"?10:Math.min(7,cs.length),nAn=mode==="dx"?0:10-nDx;
   const pickC=n=>{const co=shuffle7(cs.filter(c=>c.core)),ad=shuffle7(cs.filter(c=>!c.core)),nc=Math.min(co.length,Math.round(n*.7));return shuffle7(co.slice(0,nc).concat(ad.slice(0,n-nc)).concat(co.slice(nc)).slice(0,n))};
   pickC(nDx).forEach(c=>{const k=c.imgs[Math.floor(Math.random()*c.imgs.length)];
@@ -1442,7 +1490,7 @@ function vSpot(){if(!SPOT||!SPOT.qs.length){startSpot("all","mix")}
     <div class="prows">${S.qs.map((x,i)=>`<button class="prow" ${x.type==="dx"?`data-go="cond:${x.c}"`:`data-go="series:${x.s}"`}><span class="pn ${x.ok?"c3":"c1"}">${x.ok?"✓":"✕"}</span><span class="pt"><strong>${esc(x.ans)}</strong><small>${x.type==="dx"?"Diagnosis":"Number "+x.num+" · "+esc(x.fig)}</small></span>${ic("chev",18)}</button>`).join("")}</div>
     <div class="actions"><button class="btn primary" data-spot="${S.r}" data-mode="${S.mode}">Ten more</button><button class="btn" data-go="imaging">Imaging</button></div>`;return}
   const c=q.type==="dx"?CMAP2[q.c]:null;
-  V().innerHTML=`<div class="spothead"><span class="eyebrow">${q.type==="dx"?"Spot diagnosis":"Name the structure"} · ${S.i+1} of ${S.qs.length}${S.r!=="all"&&RMAP[S.r]?" · "+esc(RMAP[S.r].name):""}</span><button class="linkbtn" data-go="imaging">End</button></div>
+  V().innerHTML=`<div class="spothead"><span class="eyebrow">${q.type==="dx"?"Spot diagnosis":"Name the structure"} · ${S.i+1} of ${S.qs.length}${S.r!=="all"&&RMAP[S.r]?" · "+esc(RMAP[S.r].name):IAREAS[S.r]?" · "+esc(IAREAS[S.r].t):""}</span><button class="linkbtn" data-go="imaging">End</button></div>
    <div class="qbar"><i style="width:${100*S.i/S.qs.length}%"></i></div>
    <div class="spotgrid2"><div class="spotimg"><button data-scan data-set="${q.k}" aria-label="Open full screen"><img src="${imSrc(q.k)}" alt="Scan for question ${S.i+1}"></button>${IMG[q.k][2]&&IMG[q.k][2]!=="Diagram"?`<span class="svtag">${esc(IMG[q.k][2])}</span>`:""}</div>
    <div><p class="spotq">${q.type==="dx"?"Which diagnosis fits this image best?":`What is structure <b>number ${q.num}</b>?`}</p>
@@ -1458,7 +1506,7 @@ document.addEventListener("click",e=>{
   if(e.target.closest("[data-snext]")&&SPOT){SPOT.i++;SPOT.a=null;vSpot();window.scrollTo(0,0)}});
 
 /* ---------- routes ---------- */
-EXTRA.imaging=vImaging;EXTRA.series=vSeries;EXTRA.cond=vCond;EXTRA.howto=vHowto;EXTRA.spot=vSpot;
+EXTRA.imaging=vImaging;EXTRA.iarea=vArea;EXTRA.series=vSeries;EXTRA.cond=vCond;EXTRA.howto=vHowto;EXTRA.spot=vSpot;
 /* region back buttons land on the Imaging tab */
 document.addEventListener("click",e=>{const b=e.target.closest("[data-rtab-go]");if(b&&b.dataset.go&&b.dataset.go.startsWith("region:")){RTABREG=b.dataset.go.split(":")[1];RTAB="imaging"}},true);
 
@@ -1897,7 +1945,7 @@ vCond=function(id){_vCond13.apply(this,arguments);const c=CMAP2[id];if(!c)return
     if(th)th.replaceWith(dots);else car.after(dots)}
   const side=v.querySelector(".cside");if(!side)return;
   const tabs=[];const cap=k=>IMG[k]&&IMG[k][3]||"";
-  if(keys.length)tabs.push(["Findings",`<p class="cfind">${esc(cap(keys[0]))}</p>`]);
+  if(keys.length)tabs.push(["Caption",`<p class="cfind">${esc(cap(keys[0]))}</p>`]);
   const secs=[...side.querySelectorAll(".csec:not(.plain)")];
   secs.forEach(s=>{const h=s.querySelector("h2");const t=h?h.textContent:"";h&&h.closest("summary")?h.closest("summary").remove():h&&h.remove();
     let label=t==="Differential diagnosis"?"Differential":t==="From the ESR atlas"?"ESR atlas":t;
@@ -1906,7 +1954,7 @@ vCond=function(id){_vCond13.apply(this,arguments);const c=CMAP2[id];if(!c)return
     else tabs.push([label,s.innerHTML]);s.remove()});
   if(!tabs.length)return;
   {const k=tabs.findIndex(x=>x[0]==="Key facts");if(k>0)tabs.unshift(tabs.splice(k,1)[0])}
-  const chips=`<div class="cchips">${(typeof condMods==="function"?condMods(c).slice(0,2):[]).map(modChip).join("")}<span class="mod cat">${esc(c.cat)}</span></div>`;
+  const chips=`<div class="cchips">${(typeof condMods==="function"?condMods(c).filter(m=>m!=="Diagram").slice(0,3):[]).map(modChip).join("")}</div>`;
   const box=document.createElement("div");box.className="ctabbox";
   box.innerHTML=`${chips}<div class="seg3 ctabs" role="group" aria-label="Condition details">${tabs.map(([l],i)=>`<button aria-pressed="${i===0}" data-ctab="${i}">${esc(l)}</button>`).join("")}</div>
    <div class="cpanes">${tabs.map(([l,h],i)=>`<div class="cpane" ${i?"hidden":""}>${h}</div>`).join("")}</div>`;
