@@ -1233,8 +1233,8 @@ const _vRegion6=vRegion;
 vRegion=function(id,opt){_vRegion6.apply(this,arguments);linkTerms(V(),id)};
 
 /* ================= v11 IMAGING: region tab, slice viewer, conditions, hub, spot quiz ================= */
-SRC.B="Dunnebier, Imaging for Otolaryngologists";SRC.E="ESR Modern Radiology, Head and Neck Imaging";SRC.K="Koch et al., Diagnostic Imaging: Head and Neck, 3rd ed.";
-if(typeof SRCS!=="undefined"){SRCS.B="Dunnebier";SRCS.E="ESR"}
+SRC.B="Dunnebier, Imaging for Otolaryngologists";SRC.E="ESR Modern Radiology, Head and Neck Imaging";SRC.K="Koch et al., Diagnostic Imaging: Head and Neck, 3rd ed.";SRC.K4="Koch et al., Diagnostic Imaging: Head and Neck, 4th ed.";
+if(typeof SRCS!=="undefined"){SRCS.B="Dunnebier";SRCS.E="ESR";SRCS.K="Koch";SRCS.K4="Koch, 4th ed."}
 if(typeof GURL==="undefined")window.GURL={};
 const IMDATAX={},PACKLOAD={},BLANKIMG="data:image/gif;base64,R0lGODlhAQABAAAAACw=";
 function loadPack(n){if(PACKLOAD[n])return;PACKLOAD[n]=fetch("im/pack"+n+".json").then(r=>r.json()).then(j=>{Object.assign(IMDATAX,j);Object.keys(j).forEach(k=>{GURL[k]=j[k]});
@@ -1251,7 +1251,7 @@ function regionHasImaging(r){return regConds(r).length+regSeries(r).length>0}
 const MODCLS=m=>/^MRI/.test(m)?"mri":m==="CT"||m==="CBCT"?"ct":/Ultra/.test(m)?"us":/X-ray|Barium|Sialo|Angio/.test(m)?"xr":/PET/.test(m)?"pet":"dg";
 const modChip=m=>m?`<span class="mod ${MODCLS(m)}">${esc(m)}</span>`:"";
 const condMods=c=>[...new Set(c.imgs.map(k=>IMG[k][2]).filter(Boolean))];
-const srcTag=c=>c.src.map(s=>s==="B"?"Dunnebier":"ESR").join(" + ");
+const srcTag=c=>[...new Set(c.src.map(s=>s==="B"?"Dunnebier":s==="E"?"ESR":"Koch"))].join(" + ");
 const CATORD=["Infection & inflammation","Tumours","Bone disease","Congenital","Trauma","Variants","After surgery"];
 const plain=s=>String(s).replace(/\s+/g," ").trim();
 
