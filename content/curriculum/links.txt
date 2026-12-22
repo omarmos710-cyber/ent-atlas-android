@@ -8,7 +8,7 @@ T0
 6 =
 7 =
 8 =
-9 c:fb@Diagnosis; c:fbfood@Diagnosis
+9 c:fb@Diagnosis; c:fbfood@Diagnosis; c:im_film; x:foreign-bodies
 10 c:stridor@Assessment; c:fb@Clinical features
 11 c:stridor@Management; c:anaes@Planning together
 12 o:126; c:canal@Foreign bodies
@@ -44,7 +44,7 @@ T2
 1 c:epistaxis@Epidemiology; c:epistaxis@Subtypes
 2 c:epistaxis@Management
 3 c:epistaxis@Etiology; c:juv; c:hht
-4 c:epistaxis@Diagnosis
+4 c:epistaxis@Diagnosis; x:angiofibroma-juvenile
 5 =
 6 =
 7 =
@@ -64,8 +64,8 @@ T3
 5 =
 6 =
 7 =
-8 c:im_orb@Infection; c:im_sind
-9 c:im_orb@Infection; c:im_sind
+8 c:im_orb@Infection; c:im_sind; n:sinuses-coronal-ct
+9 c:im_orb@Infection; c:im_sind; x:orbital-cellulitis; x:subperiosteal-orbital-abscess; x:cavernous-sinus-thrombosis; x:sinusitis-and-its-orbital-and-intracranial-compl; x:intracranial-abscess-from-a-sinonasal-focus
 10 c:abs@Management
 11 =
 12 o:108; c:crs
@@ -85,7 +85,7 @@ T4
 8 =
 9 c:stridor@Assessment
 10 =
-11 c:stridor@Assessment; c:im_paeds
+11 c:stridor@Assessment; c:im_paeds; c:im_film; x:croup-epiglottitis; x:subglottic-haemangioma; x:subglottic-stenosis; n:airway-films-normal
 12 c:croup; c:stridor@Management
 13 c:stridor@Management; c:anaes; c:fona
 14 =
@@ -144,7 +144,7 @@ T7
 6 =
 7 c:syndr@Approach
 8 c:audio; c:osa
-9 c:im_paeds
+9 c:im_paeds; x:malformations-treacher-collins; x:choanal-atresia; x:malformations-of-the-inner-ear
 10 c:syndr@Approach; c:cleft@Management
 11 c:syndr; c:stridor@Management
 12 c:cleft@Management; c:om; c:syndr@Down syndrome
@@ -165,10 +165,10 @@ T8
 9 =
 10 c:neckmass@Assessment
 11 c:stridor@Assessment
-12 c:im_paeds@The neck lump; c:im_test
+12 c:im_paeds@The neck lump; c:im_test; c:im_us
 13 c:neckmass@Assessment ~
-14 c:im_paeds@The neck lump; c:im_spaces
-15 c:im_paeds@The neck lump
+14 c:im_paeds@The neck lump; c:im_spaces; x:branchial-cleft-cyst; x:thyroglossal-duct-cyst; x:cystic-hygroma-lymphangioma; x:reactive-node; x:tb-nodes; n:neck-axial-ct
+15 c:im_paeds@The neck lump; c:im_us
 16 c:paeds_neck; c:neckmass@Children
 17 =
 18 =
@@ -206,7 +206,7 @@ T10
 7 =
 8 =
 9 c:paeds_ca@Management
-10 c:paeds_ca@Diagnosis; c:im_paeds@The neck lump
+10 c:paeds_ca@Diagnosis; c:im_paeds@The neck lump; x:rhabdomyosarcoma; x:lymphoma-non-hodgkin
 11 =
 12 c:paeds_ca@Diagnosis; o:60
 13 c:paeds_ca@Diagnosis
@@ -242,11 +242,11 @@ T12
 2 c:deaf@Genetics
 3 c:deaf@Etiology
 4 c:audio@Testing children; c:deaf@Diagnosis
-5 c:deaf@Diagnosis; c:im_paeds@The deaf child
+5 c:deaf@Diagnosis; c:im_paeds@The deaf child; x:cochlear-nerve-deficiency; x:vestibular-aqueduct-enlargements
 6 c:deaf@Management; c:rehab
 7 c:rehab@Hearing aids
 8 c:rehab@Cochlear implants; o:205
-9 c:im_paeds@The deaf child; c:deaf@Diagnosis
+9 c:im_paeds@The deaf child; c:deaf@Diagnosis; x:malformations-of-the-inner-ear; x:vestibular-aqueduct-enlargements; x:cochlear-nerve-deficiency; n:iac-nerves-t2
 10 =
 11 =
 12 c:audio@Bedside tests
@@ -269,7 +269,7 @@ T13
 9 c:audio@Testing children
 10 c:audio@Impedance audiometry
 11 c:vest@Laboratory tests
-12 c:dizzychild@Assessment; c:im_iac
+12 c:dizzychild@Assessment; c:im_iac; x:vestibular-aqueduct-enlargements; x:labyrinthitis-and-subclinical-meningitis
 13 c:dizzychild@Management
 14 c:dizzychild@Management
 15 c:dizzychild@Management
@@ -279,7 +279,7 @@ T14
 0 r:midear; r:et
 1 c:audio@Overview
 2 c:om; c:csom; c:chole
-3 c:im_tbd; c:chole@Diagnosis
+3 c:im_tbd; c:chole@Diagnosis; c:im_test
 4 c:om@Acute otitis media; c:om@Otitis media with effusion
 5 c:chole@Management; c:icc; c:mastoiditis
 6 c:rehab@Bone-conduction devices; c:rehab@Middle ear implants
@@ -289,7 +289,7 @@ T14
 10 c:audio@Bedside tests
 11 c:audio@Testing children
 12 c:audio@Impedance audiometry
-13 c:im_tbd; c:icc@Diagnosis
+13 c:im_tbd; c:icc@Diagnosis; x:cholesteatoma-of-the-middle-ear; x:congenital-cholesteatoma; x:otomastoiditis-and-its-complications; x:dural-sinus-thrombosis; x:petrositis; n:middle-ear-facial-nerve-ct
 14 c:mastoiditis@Diagnosis; c:icc@Diagnosis
 15 c:om@Acute otitis media; c:csom@Management
 16 c:mastoiditis@Management; c:icc@Management
@@ -324,7 +324,7 @@ T16
 3 c:rhinitis@Pathophysiology
 4 c:rhinitis@Allergic rhinitis
 5 c:rhinitis@Allergic rhinitis
-6 c:im_sind
+6 c:im_sind; c:im_sin; x:maxillary-sinusitis; n:sinuses-coronal-ct
 7 c:rhinitis@Allergic rhinitis; c:dr_immuno
 8 =
 9 =
@@ -341,15 +341,15 @@ T17
 1 c:nphys
 2 c:crs@Etiology; c:crs@Subtypes ~
 3 c:congnose; c:ap_block@Causes; c:juv
-4 c:congnose@Differential diagnosis; c:ap_block@Pathway
+4 c:congnose@Differential diagnosis; c:ap_block@Pathway; x:choanal-atresia; x:adenoid-hypertrophy
 5 c:gpa
 6 =
 7 =
 8 =
 9 =
-10 c:im_sind; c:ap_crust@Assessment
+10 c:im_sind; c:ap_crust@Assessment; x:nasal-polyps; x:unilateral-nasal-polyps; n:sinuses-coronal-ct
 11 c:crs@Management
-12 c:congnose@Differential diagnosis; c:sinus_ca
+12 c:congnose@Differential diagnosis; c:sinus_ca; x:inverted-papilloma; x:angiofibroma-juvenile; x:nasal-dermoid; x:meningoencephalocele
 13 o:108; c:crs@Management
 14 c:sinussurg; o:108
 15 =
@@ -364,7 +364,7 @@ T18
 2 c:osa@Pathophysiology; o:52
 3 c:osa@Summary
 4 c:osa@Complications; c:adenoid@Complications
-5 c:osa@Diagnosis; c:osa@Management
+5 c:osa@Diagnosis; c:osa@Management; x:adenoid-hypertrophy
 6 c:osa@Subtypes; c:syndr@Down syndrome
 7 c:osa@Subtypes; c:adenoid@Management ~
 8 =
@@ -381,7 +381,7 @@ T19
 0 r:pharynx; c:pharanat; c:tonsil@Applied anatomy
 1 c:tonsil; c:pharyngitis
 2 c:tonsil@Peritonsillar abscess; c:deepneck
-3 c:adenoid@Diagnosis; c:osa@Diagnosis
+3 c:adenoid@Diagnosis; c:osa@Diagnosis; x:adenoid-hypertrophy
 4 c:ap_sore@Acute or chronic; c:tonsil_ca
 5 c:ap_sore
 6 o:192; c:tonsil@Management
@@ -398,7 +398,7 @@ T20
 5 c:lxca; c:benign@Recurrent respiratory papillomatosis ~
 6 c:fona; c:anaes@The airway options
 7 c:stridor@Assessment
-8 c:stridor@Assessment
+8 c:stridor@Assessment; c:im_lx; x:subglottic-stenosis
 9 c:anaes; b:anaes
 10 c:stridor@Assessment
 11 o:45; o:18; c:trach@Airway endoscopy
@@ -416,14 +416,14 @@ T21
 3 c:facefx@Mandibular fractures; o:185
 4 c:tbfx; o:145
 5 c:lxtrauma@Penetrating neck injury; o:75
-6 c:im_trauma@The larynx and the neck; c:lxtrauma@Penetrating neck injury
+6 c:im_trauma@The larynx and the neck; c:lxtrauma@Penetrating neck injury; x:laryngeal-trauma
 7 c:tbfx@Diagnosis ~
 8 c:lxtrauma@Management; o:75
 9 c:lxtrauma@Management ~
 10 c:lxtrauma@Intubation, burns and caustics; c:oesoph@Caustic injury
 11 c:lxtrauma@Clinical features
 12 c:lxtrauma@Clinical features; c:facefx@Diagnosis and management
-13 c:im_trauma
+13 c:im_trauma; x:laryngeal-trauma; x:le-fort; x:mandible-fracture; x:carotid-dissection
 14 c:lxtrauma@Management ~
 15 o:19
 16 c:anaes@The airway options ~
@@ -434,7 +434,7 @@ T22
 0 c:pharanat@Swallowing; c:ap_dysph@The normal swallow
 1 c:ap_sore; c:ap_dysph@Causes
 2 c:ap_dysph@Causes
-3 c:ap_dysph@Investigation
+3 c:ap_dysph@Investigation; c:im_film; x:zenker-diverticulum-1; x:esophageal-passage-disorders; x:cervical-oesophageal-carcinoma
 4 c:ap_dysph@Management
 5 c:aspir
 6 c:ap_globus
@@ -444,7 +444,7 @@ T22
 10 =
 11 c:ap_dysph@Management ~
 12 c:ap_dysph@Head and neck cancer
-13 c:ap_dysph@Investigation; c:im_test
+13 c:ap_dysph@Investigation; c:im_test; c:im_film; x:aspiration; n:swallowing-contrast-radiography
 14 =
 15 c:ap_dysph@Investigation; c:aspir
 16 o:45
@@ -452,14 +452,14 @@ T22
 18 c:pouch@Pharyngeal pouch
 19 c:pouch@Pharyngeal pouch
 T23
-0 r:neck@Deep cervical fascia; c:im_spaces
+0 r:neck@Deep cervical fascia; c:im_spaces; n:neck-spaces-normal
 1 c:deepneck@Etiology; c:im_spaces@Spaces as pathways
 2 c:deepneck@Etiology
 3 c:deepneck@Management; o:76
 4 c:deepneck@Complications
 5 c:deepneck@Diagnosis
 6 c:deepneck@Diagnosis
-7 c:deepneck@Diagnosis; c:im_spaces
+7 c:deepneck@Diagnosis; c:im_spaces; x:abscess-of-the-neck; x:parapharyngeal-abscess; x:retropharyngeal-abscess; x:masticator-abscess; x:lemierre
 8 c:deepneck@Management
 9 o:45
 10 c:deepneck@Management; c:stridor@Management
@@ -476,11 +476,11 @@ T24
 7 c:cleft@Management ~
 8 c:lxcong; c:oesoph@Congenital anomalies
 9 c:cleft
-10 c:paeds_neck@Differential diagnosis; c:im_paeds@The neck lump
+10 c:paeds_neck@Differential diagnosis; c:im_paeds@The neck lump; x:first-branchial; x:piriform-sinus-tract
 11 =
 12 =
 13 c:paeds_neck@Differential diagnosis
-14 c:im_paeds@The neck lump
+14 c:im_paeds@The neck lump; x:branchial-cleft-cyst; x:thyroglossal-duct-cyst; x:cystic-hygroma-lymphangioma; x:first-branchial; x:piriform-sinus-tract
 15 c:cleft@Management
 16 o:45
 17 c:pouch@Pharyngeal pouch
@@ -490,11 +490,11 @@ T24
 21 o:201
 T25
 0 c:neckmass@Lymph nodes; c:neckmass@Inflammatory causes
-1 c:neckmass@Assessment
-2 r:neck@Lymph node levels; c:im_nodes@Levels from landmarks
+1 c:neckmass@Assessment; c:im_us; c:im_nodes
+2 r:neck@Lymph node levels; c:im_nodes@Levels from landmarks; n:neck-nodes-normal
 3 c:neckmass@Inflammatory causes; c:neckmass@Neoplastic causes
-4 c:neckmass@Neoplastic causes; c:hncprinc@Tumour biology
-5 c:lymphoma
+4 c:neckmass@Neoplastic causes; c:hncprinc@Tumour biology; x:nodal-metastasis
+5 c:lymphoma; x:lymphoma-non-hodgkin
 6 c:neckmass@Pathway; o:61; c:im_ca@The unknown primary
 7 c:neckmass@Pathway; c:neckmass@Neck dissection
 8 =
@@ -511,7 +511,7 @@ T26
 3 c:hncprinc@Tumour biology
 4 c:hncprinc@Tumour biology; c:im_ca@The nodes and beyond
 5 c:hncprinc@Treatment
-6 c:im_ca@Choosing the scan; c:hncprinc@Work-up
+6 c:im_ca@Choosing the scan; c:hncprinc@Work-up; c:im_nuc; x:glottic-tumor; x:supraglottic-tumor; x:supraglottic-and-pharyngeal-tumors; x:tonsillar-carcinoma; x:squamous-cell-carcinoma-oral-cavity-oropharynx-a; x:nasopharyngeal-carcinoma; x:nodal-metastasis
 7 c:hncprinc@After treatment; c:hnrt@Toxicity
 8 c:hncprinc@Treatment; c:lxca@Management
 9 c:hncprinc@Treatment ~
@@ -538,16 +538,16 @@ T26
 30 b:postop ~
 31 o:25
 T27
-0 r:neck@Lymph node levels; c:im_nodes@Levels from landmarks
+0 r:neck@Lymph node levels; c:im_nodes@Levels from landmarks; n:neck-nodes-normal
 1 c:neckmass@Approach
 2 c:neckmass@Lymph nodes
 3 c:neckmass@Neoplastic causes
-4 c:neckmass@Assessment; o:61
+4 c:neckmass@Assessment; o:61; x:nodal-metastasis
 5 c:lymphoma ~
 6 c:neckmass@Pathway
 7 c:neckmass@Neck dissection ~
 8 c:neckmass@Assessment
-9 c:neckmass@Assessment; c:im_test
+9 c:neckmass@Assessment; c:im_test; c:im_us; x:reactive-node; x:tb-nodes; x:carotid-body-paraganglioma
 10 o:60
 11 o:45
 12 c:neckmass@Assessment ~
@@ -562,7 +562,7 @@ T28
 3 c:saltum
 4 c:saltum
 5 c:saltum@Clinical features
-6 c:saltum@Diagnosis; c:im_glands@The parotid
+6 c:saltum@Diagnosis; c:im_glands@The parotid; x:pleomorphic-adenoma-of-the-parotid-gland; x:warthin; x:malignancies-of-the-parotid-gland; x:adenoid-cystic-carcinoma
 7 c:ap_saliv@Causes; c:saltum@Diagnosis
 8 c:saltum@Management
 9 c:saltum@Complications; o:92
@@ -570,7 +570,7 @@ T28
 11 c:saltum@Management ~
 12 c:ap_saliv@History and examination
 13 c:saltum@Clinical features
-14 c:im_glands@The parotid; c:ap_saliv@Investigation
+14 c:im_glands@The parotid; c:ap_saliv@Investigation; c:im_us; n:parotid-normal
 15 c:saltum@Management ~
 16 o:60
 17 b:never
@@ -587,11 +587,11 @@ T29
 0 r:salivary
 1 c:salivary
 2 c:salivary@Differential diagnosis; c:ap_saliv@Causes
-3 c:ap_saliv@Investigation; c:im_glands
+3 c:ap_saliv@Investigation; c:im_glands; c:im_us; x:sialolith-of-the-submandibular-gland; x:sialadenitis; x:sjogren
 4 c:salivary@Diagnosis
 5 c:salivary; o:91
 6 c:ap_saliv@History and examination
-7 c:ap_saliv@Investigation; c:im_glands
+7 c:ap_saliv@Investigation; c:im_glands; x:sialolith-of-the-submandibular-gland; x:sjogren; x:ranula-of-the-sublingual-gland; n:parotid-normal
 8 o:91; c:salivary@Sialolithiasis ~
 9 c:salivary@Sialolithiasis; o:88
 10 o:91
@@ -614,22 +614,22 @@ T30
 12 =
 13 =
 14 c:thyroid@The thyroid nodule; r:thyroid@Thyroid nodules
-15 c:im_glands@The thyroid
+15 c:im_glands@The thyroid; c:im_nuc; x:thyroid-cancer; x:hypertrophy-of-the-thyroid-gland-thyroid-goiter
 16 c:thyroid@Diagnosis
 17 o:60; r:thyroid@Thyroid nodules
 18 c:im_test ~
-19 c:im_glands@The thyroid
-20 c:im_glands@The thyroid; r:thyroid@On imaging
+19 c:im_glands@The thyroid; c:im_us; x:thyroid-nodule; x:thyroid-cancer; x:hashimoto
+20 c:im_glands@The thyroid; r:thyroid@On imaging; c:im_nuc; x:thyroid-nodule
 21 c:thyroid@Management of differentiated cancer
 22 c:para@Hypoparathyroidism and hypocalcaemia
 23 c:vfp; c:thyroid@Complications
 24 c:para@Primary hyperparathyroidism
-25 c:im_glands@The thyroid
+25 c:im_glands@The thyroid; c:im_nuc; x:parathyroid-adenoma
 26 c:para@Primary hyperparathyroidism
 27 o:60
 28 c:im_test ~
-29 c:im_glands@The thyroid
-30 c:im_glands@The thyroid
+29 c:im_glands@The thyroid; c:im_us; x:parathyroid-adenoma
+30 c:im_glands@The thyroid; c:im_nuc; x:parathyroid-adenoma
 31 c:para@Primary hyperparathyroidism ~
 32 c:para@Hypoparathyroidism and hypocalcaemia
 33 c:vfp
@@ -661,11 +661,11 @@ T31
 10 c:oral_ca@Clinical features
 11 c:oral_ca@Management
 12 c:hnrt@Toxicity
-13 c:im_oral; c:jaw@Diagnosis
+13 c:im_oral; c:jaw@Diagnosis; n:mouth-jaws-tmj; x:squamous-cell-carcinoma-oral-cavity-oropharynx-a
 14 c:ap_ulcer@History and examination
 15 c:ap_ulcer@Key causes; c:oral_ca@Clinical features
 16 c:im_oral; c:im_test
-17 c:jaw@Diagnosis; r:mandible@On imaging
+17 c:jaw@Diagnosis; r:mandible@On imaging; c:im_film; x:jaw-cysts; x:ameloblastoma; x:mandible-fracture; x:mronj
 18 c:oral_ca@Management ~
 19 c:deepneck@Etiology; c:abs@Diagnosis
 20 c:ap_ulcer@Investigation and management
@@ -712,7 +712,7 @@ T33
 21 c:voice ~
 22 c:ap_dysph@Investigation ~
 23 c:neurolx; c:vfp@Diagnosis
-24 c:im_lx
+24 c:im_lx; c:im_film; x:glottic-tumor; x:laryngocele; x:paralysis-of-the-recurrent-laryngeal-nerve; x:subglottic-stenosis; n:larynx-levels-ct
 25 c:ap_hoarse@Examination ~
 26 c:ap_hoarse@Examination
 27 o:2
@@ -767,7 +767,7 @@ T35
 13 =
 14 =
 15 c:audio
-16 c:im_tbd
+16 c:im_tbd; c:im_tb; x:exostoses-of-the-external-auditory-canal; x:stenosis-of-the-external-auditory-canal; x:malignancy-of-the-external-auditory-canal-squamo
 17 o:125; c:oe@Acute diffuse otitis externa
 18 c:extca@Diagnosis
 19 c:extca@Malignant tumours of the pinna; o:161
@@ -789,7 +789,7 @@ T36
 8 =
 9 =
 10 =
-11 c:oe@Necrotising otitis externa; c:im_tbd
+11 c:oe@Necrotising otitis externa; c:im_tbd; x:malignant-external-otitis-or-necrotizing-externa; x:infection-of-the-skull-base-and-gradenigo-syndro
 12 c:oe@Acute diffuse otitis externa
 13 =
 14 o:125
@@ -810,7 +810,7 @@ T37
 11 =
 12 c:audio; c:vest
 13 c:audio; c:vest@Laboratory tests
-14 c:im_tbd; c:im_trauma@The temporal bone
+14 c:im_tbd; c:im_trauma@The temporal bone; x:skull-base-fractures; x:luxation-of-the-ossicular-chain; x:dural-prolapse-and-cerebrospinal-fluid-leakage
 15 c:csf@Diagnosis; c:tbfx@Diagnosis
 16 c:tbfx@Management ~
 17 =
@@ -829,7 +829,7 @@ T38
 0 r:midear; r:temporal
 1 c:om@Acute otitis media; c:om@Etiology
 2 c:mastoiditis; c:icc
-3 c:mastoiditis@Diagnosis; c:icc@Diagnosis
+3 c:mastoiditis@Diagnosis; c:icc@Diagnosis; c:im_test
 4 c:om@Acute otitis media; c:otalgia@Primary otalgia
 5 c:om@Acute otitis media; c:mastoiditis@Management
 6 c:om@Acute otitis media; c:dr_amox
@@ -838,7 +838,7 @@ T38
 9 =
 10 =
 11 c:audio
-12 c:im_tbd; c:icc@Diagnosis
+12 c:im_tbd; c:icc@Diagnosis; x:otomastoiditis-and-its-complications; x:petrositis; x:dural-sinus-thrombosis; x:intracranial-abscess-from-an-otologic-focus
 13 c:icc@Management ~
 14 c:anaes ~
 15 o:125
@@ -852,7 +852,7 @@ T39
 4 c:csom@Complications; c:chole@Complications; c:icc
 5 c:audio@Pure-tone audiometry; c:audio@Impedance audiometry
 6 c:audio@Speech audiometry; c:audio@Objective tests
-7 c:im_tbd; c:chole@Diagnosis
+7 c:im_tbd; c:chole@Diagnosis; c:im_tb
 8 c:csom@Management; c:dr_topear
 9 c:csom@Management; c:chole@Management
 10 =
@@ -861,7 +861,7 @@ T39
 13 =
 14 c:audio
 15 c:audio@Putting the tests together
-16 c:im_tbd
+16 c:im_tbd; c:im_tb; x:cholesteatoma-of-the-middle-ear; x:labyrinthine-fistula-due-to-cholesteatoma; x:fixation-of-the-ossicular-chain; n:middle-ear-facial-nerve-ct
 17 o:125
 18 o:129
 19 c:earsurg@Myringotomy and grommets ~
@@ -897,7 +897,7 @@ T40
 21 =
 22 c:audio
 23 c:audio@Putting the tests together
-24 c:im_iac; c:im_tbd
+24 c:im_iac; c:im_tbd; x:otosclerosis-radiologic-signs-around-the-oval-ni; x:otosclerosis-retrofenestral; x:vestibular-schwannoma; x:superior-canal-dehiscence; n:iac-nerves-t2
 25 c:hl@Assessment; c:ssnhl@Diagnosis
 26 =
 27 c:hl@Pathway ~
@@ -929,7 +929,7 @@ T41
 7 c:tinnitus@Assessment
 8 c:tinnitus@Assessment
 9 =
-10 c:tinnitus@Assessment; c:im_iac
+10 c:tinnitus@Assessment; c:im_iac; x:vestibular-schwannoma; x:glomus-tympanicum-paraganglioma; x:jugular-bulb-variants; x:aberrant-carotid; x:dural-av-fistula
 11 =
 12 c:tinnitus@Management
 13 c:tinnitus@Management ~
@@ -937,7 +937,7 @@ T41
 T42
 0 r:facial; c:facial@Applied anatomy
 1 c:facial@Pathophysiology; c:ap_face@Causes
-2 c:ap_face@Investigation; c:facial@Diagnosis
+2 c:ap_face@Investigation; c:facial@Diagnosis; c:im_iac
 3 r:facial@Grading facial palsy
 4 c:facial@Management; c:ap_face@Management
 5 c:facial@Complications; o:179
@@ -947,7 +947,7 @@ T42
 9 c:ap_face@Examination; r:facial@Testing the facial nerve
 10 =
 11 r:facial@Testing the facial nerve
-12 c:im_iac@The labyrinth and the facial nerve; r:facial@On imaging
+12 c:im_iac@The labyrinth and the facial nerve; r:facial@On imaging; x:bell-palsy; x:ramsay-hunt; x:schwannoma-of-the-facial-nerve; x:hemangioma-of-the-geniculate-ganglion; n:middle-ear-facial-nerve-ct
 13 c:ap_face@Investigation
 14 =
 15 -
@@ -963,7 +963,7 @@ T43
 1 c:vertigo; c:meniere; c:vs
 2 c:ap_dizzy@Chronic dizziness ~
 3 c:vertigo@Persistent postural-perceptual dizziness
-4 c:ap_dizzy@Investigations; c:vest@Laboratory tests
+4 c:ap_dizzy@Investigations; c:vest@Laboratory tests; c:im_iac
 5 c:meniere@Management; c:vertigo@Other causes ~
 6 c:vest@Compensation; c:ap_dizzy@Chronic dizziness
 7 c:vertigo@Benign paroxysmal positional vertigo
@@ -973,7 +973,7 @@ T43
 11 =
 12 c:audio
 13 c:vest@Using the tests
-14 c:ap_dizzy@Investigations
+14 c:ap_dizzy@Investigations; c:im_iac; x:vestibular-schwannoma; x:superior-canal-dehiscence; x:labyrinthitis-and-subclinical-meningitis; x:labyrinthine-fistula-due-to-cholesteatoma
 15 =
 16 c:meniere@Management
 17 =
@@ -988,7 +988,7 @@ T43
 26 o:146 ~
 27 o:147; c:scd@Management
 T44
-0 r:temporal; c:im_skb
+0 r:temporal; c:im_skb; n:skull-base-axial-ct
 1 r:inner; r:midear; r:extear
 2 r:facial; r:vessels
 3 c:vs@Pathophysiology; c:tumear
@@ -1002,7 +1002,7 @@ T44
 11 =
 12 c:audio@Site-of-lesion tests
 13 c:vest@Using the tests
-14 c:im_iac; c:im_mri
+14 c:im_iac; c:im_mri; c:im_skb; x:vestibular-schwannoma; x:meningioma-of-the-cerebellopontine-angle; x:epi-dermoid-cyst; x:glomus-jugulare-tumor-paraganglioma; x:chordoma; x:skull-base-chondrosarcoma
 15 =
 16 c:vs@Management
 17 c:vs@Management ~
@@ -1017,7 +1017,7 @@ T45
 3 c:epistaxis@Diagnosis
 4 c:epistaxis@Management
 5 c:epistaxis@Complications
-6 c:epistaxis@Management
+6 c:epistaxis@Management; x:angiofibroma-juvenile
 7 =
 8 c:epistaxis@Diagnosis
 9 c:epistaxis@Diagnosis
@@ -1036,7 +1036,7 @@ T46
 0 r:nose; r:skullbones
 1 c:facefx@Diagnosis and management
 2 c:ap_block@Examination ~
-3 c:facefx@Diagnosis and management; c:im_trauma@The face
+3 c:facefx@Diagnosis and management; c:im_trauma@The face; c:im_film@The nose; x:fracture-of-the-nasal-bone-and-retention-cysts
 4 c:facefx@Complications; c:septum@Septal haematoma
 5 c:facefx@Nasal fractures
 6 c:extnose@Deformities; o:155
@@ -1058,7 +1058,7 @@ T47
 3 c:sinussurg@Endoscopic sinus surgery; o:108
 4 c:abs@Complications; c:crs@Complications
 5 c:sinussurg@Diagnostic nasal endoscopy
-6 c:im_sin; c:im_sind; c:im_ct
+6 c:im_sin; c:im_sind; c:im_ct; x:maxillary-sinusitis; x:odontogenic-sinusitis; x:noninvasive-fungal-sinusitis; x:fungal-ball; x:mucocele; n:sinus-drainage-ct; n:sinus-mri-normal
 7 c:crs@Diagnosis
 8 c:dr_cophen; c:dr_cocaine
 9 c:sinussurg@Diagnostic nasal endoscopy
@@ -1086,14 +1086,14 @@ T48
 2 c:rhinitis@Pathophysiology
 3 c:rhinitis@Allergic rhinitis; c:afs@Allergic fungal rhinosinusitis
 4 c:rhinitis@Allergic rhinitis
-5 c:im_sin; c:im_sind; c:im_ct
+5 c:im_sin; c:im_sind; c:im_ct; n:sinus-drainage-ct; n:sinonasal-variants
 6 c:rhinitis@Management; c:crs@Management
 7 c:sinussurg@Endoscopic sinus surgery; o:97
 8 c:gpa
 9 c:rhinitis@Allergic rhinitis; c:dr_immuno
 10 c:ap_pnd@Examination; c:sinussurg@Diagnostic nasal endoscopy
 11 c:rhinitis@Allergic rhinitis
-12 c:ap_crust@Assessment; c:gpa@Diagnosis
+12 c:ap_crust@Assessment; c:gpa@Diagnosis; x:wegener-granulomatosis; x:wegener-granulomatosis-orbital-involvement
 13 c:dr_cophen
 14 c:sinussurg@Diagnostic nasal endoscopy
 15 o:103
@@ -1115,7 +1115,7 @@ T49
 1 c:congnose@Embryology of the midline masses; r:embryo@Development of the nose
 2 c:congnose; c:syndr
 3 c:congnose@Choanal atresia; c:congnose@Nasal dermoid
-4 c:congnose@Differential diagnosis; c:im_paeds@The newborn nose
+4 c:congnose@Differential diagnosis; c:im_paeds@The newborn nose; x:choanal-atresia; x:piriform-aperture-malformation; x:nasal-dermoid; x:nasal-glioma; x:meningoencephalocele
 5 c:syndr ~
 6 =
 7 =
@@ -1131,7 +1131,7 @@ T50
 4 c:ap_pain@Pathway ~
 5 c:ap_pain@The pain history
 6 c:ap_pain@Examination and tests
-7 c:ap_pain@Examination and tests
+7 c:ap_pain@Examination and tests; c:im_test; x:trigeminal-neuralgia; x:silent-sinus
 8 c:ap_pain@Pathway
 9 =
 10 =
@@ -1144,7 +1144,7 @@ T51
 3 c:pituitary@Management; o:117
 4 c:pituitary@Complications
 5 c:pituitary@Diagnosis
-6 c:pituitary@Diagnosis
+6 c:pituitary@Diagnosis; x:pituitary-gland-pathology
 7 o:117
 T52
 0 r:nose@Smell: olfactory anatomy and testing; c:ap_smell@Terms and anatomy
@@ -1157,7 +1157,7 @@ T52
 7 -
 8 c:ap_smell@History and examination
 9 c:ap_smell@History and examination
-10 c:ap_smell@History and examination ~
+10 c:ap_smell@History and examination; x:olfactory neuroblastoma; x:nasal-polyps ~
 11 =
 12 =
 13 =
@@ -1170,7 +1170,7 @@ T53
 5 c:sinus_ca@Clinical approach; o:107
 6 c:sinus_ca@Clinical approach; c:skullbase@Management ~
 7 c:sinus_ca@Clinical approach
-8 c:sinus_ca@Clinical approach
+8 c:sinus_ca@Clinical approach; c:im_sind; x:inverted-papilloma; x:sinonasal-tumours; x:olfactory neuroblastoma; x:angiofibroma-juvenile
 9 c:hncprinc@Treatment ~
 10 =
 11 c:extnose@Skin tumours ~
@@ -1192,7 +1192,7 @@ T54
 3 c:csf@Management; o:116
 4 c:csf@Diagnosis; c:csf@Management
 5 c:csf@Diagnosis
-6 c:im_skb@CSF leaks and encephaloceles; c:csf@Diagnosis
+6 c:im_skb@CSF leaks and encephaloceles; c:csf@Diagnosis; x:dural-defect-after-sinonasal-surgery; x:meningoencephalocele
 7 c:csf@Management
 8 c:csf@Management ~
 9 o:116
@@ -1206,7 +1206,7 @@ T55
 4 c:skullbase@Complications and outcome
 5 c:skullbase@Management ~
 6 c:skullbase@Diagnosis
-7 c:im_skb; c:juv@Diagnosis
+7 c:im_skb; c:juv@Diagnosis; x:angiofibroma-juvenile; x:pituitary-gland-pathology; x:chordoma; x:malignancy-of-the-pterygopalatine-and-infratempo
 8 c:csf@Management
 9 c:skullbase@Management ~
 10 =
@@ -1231,7 +1231,7 @@ T56
 4 o:151; o:150; c:orbit@Management
 5 c:orbit@Diagnosis
 6 c:orbit@Diagnosis
-7 c:im_orb; c:orbit@Diagnosis
+7 c:im_orb; c:orbit@Diagnosis; x:orbital-decompression-in-graves-disease; x:orbital-cavernous-malformation; x:orbital-lymphoma; x:orbital-pseudotumour; x:optic-sheath-meningioma; n:orbit-normal
 8 c:orbit@Management ~
 9 c:sinussurg@Diagnostic nasal endoscopy
 10 o:153
@@ -1248,7 +1248,7 @@ T57
 6 c:ap_epiph@Assessment
 7 c:ap_epiph@Assessment
 8 c:ap_epiph@Assessment
-9 c:ap_epiph@Assessment
+9 c:ap_epiph@Assessment; x:nasolacrimal-mucocele
 10 c:ap_epiph@Management ~
 11 c:sinussurg@Diagnostic nasal endoscopy
 12 =
@@ -1257,7 +1257,7 @@ T58
 0 r:nose; r:skullbones
 1 r:embryo@Development of the nose
 2 c:facefx@Diagnosis and management
-3 c:facplast@Facial analysis; c:im_trauma@The face
+3 c:facplast@Facial analysis; c:im_trauma@The face; x:le-fort; x:anterior-skull-fractures
 4 o:155; c:facplast@Rhinoplasty
 5 o:155; o:95
 6 c:extnose; c:ap_block@Examination
@@ -1308,14 +1308,14 @@ T61
 10 c:skinca@Diagnosis
 11 c:skinca@Management ~
 12 c:skinca@Management
-13 c:skinca@Diagnosis
+13 c:skinca@Diagnosis; c:im_nodes; x:malignancies-of-the-parotid-gland
 14 c:skinca@Diagnosis; o:161
 15 o:161
 16 o:171; o:173; c:hnrecon@Local flaps
 17 o:173
 18 o:165; o:162
 T62
-0 c:hnrecon@Principles
+0 c:hnrecon@Principles; c:im_post; x:after-neck-dissection
 1 c:hnrecon@Principles; c:hnrecon@Free flaps
 2 c:hnrecon
 3 c:hnrecon@Other options

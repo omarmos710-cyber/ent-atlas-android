@@ -4,15 +4,16 @@
    Sources: content/curriculum/syllabus.json (the syllabus text, read from the curriculum PDF)
             content/curriculum/links.txt   (for each topic "T<n>", one row per syllabus line: "<i> <links> [~|-|=]")
    A link is c:<article>[@Section], o:<operation number>, b:<basics chapter> or r:<anatomy region>[@Section].
+   Also x:<imaging condition> and n:<normal series> (ids of CONDS and SERIES in js/data.js).
    Marks: ~ covered only in part, - not in the app yet, = a practical skill learnt on the job.
    Run: node tools/build_curriculum.js  (fails on any link that does not resolve) */
 const fs=require("fs"),path=require("path"),vm=require("vm");
 const R=path.join(__dirname,".."),W=path.join(R,"app/src/main/assets/www");
 const SY=JSON.parse(fs.readFileSync(path.join(R,"content/curriculum/syllabus.json"),"utf8"));
 const ctx={window:{},console};vm.createContext(ctx);
-vm.runInContext(fs.readFileSync(path.join(W,"js/data.js"),"utf8")+";window.__R=REGIONS;",ctx);
+vm.runInContext(fs.readFileSync(path.join(W,"js/data.js"),"utf8")+";window.__R=REGIONS;window.__C=CONDS;window.__S=SERIES;",ctx);
 vm.runInContext(fs.readFileSync(path.join(W,"search/full.js"),"utf8"),ctx);
-const X=ctx.window.XFULL,REG=new Map(ctx.window.__R.map(r=>[r.id,r]));
+const X=ctx.window.XFULL,REG=new Map(ctx.window.__R.map(r=>[r.id,r])),CND=new Map(ctx.window.__C.map(c=>[c.id,c])),SER=new Map(ctx.window.__S.map(c=>[c.id,c]));
 /* articles, operations and basics chapters with their main sections, from the search index */
 const ART=new Map();
 for(const [ty,go,,where] of X){if(ty==="ev")continue;const a=go.split("~")[0];const [name,...rest]=where.split(" · ");const main=rest.join(" · ");
@@ -23,7 +24,9 @@ const SYL=grab("SYL"),OPN=grab("OPN");
 const APPT=SYL.flatMap(c=>c[1].map(t=>t[0]));
 if(APPT.length!==SY.length){console.error(`curriculum map has ${APPT.length} topics, syllabus ${SY.length}`);process.exit(1)}
 const errs=[];
-function link(ref,where){const m=ref.match(/^([cobr]):([A-Za-z0-9_-]+)(?:@(.+))?$/);if(!m){errs.push(where+": bad link "+ref);return null}
+function link(ref,where){const sc=ref.match(/^([xn]):(.+)$/);
+ if(sc){const o=(sc[1]==="x"?CND:SER).get(sc[2]);if(!o){errs.push(where+": no scan page "+ref);return null}return {k:sc[1]==="x"?"Scans":"Normal scans",t:o.t,go:(sc[1]==="x"?"cond:":"series:")+sc[2]}}
+ const m=ref.match(/^([cobr]):([A-Za-z0-9_-]+)(?:@(.+))?$/);if(!m){errs.push(where+": bad link "+ref);return null}
  const [,k,id,sec]=m;
  if(k==="r"){const r=REG.get(id);if(!r){errs.push(where+": no anatomy region "+id);return null}
   if(!sec)return {k:"Anatomy",t:r.name,go:"region:"+id};
