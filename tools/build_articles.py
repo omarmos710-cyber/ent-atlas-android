@@ -422,10 +422,10 @@ def compile_one(tid, text):
             for k in keys:
                 if k not in IMGM: raise KeyError('%s: imaging image %s missing' % (tid, k))
             src = sorted({IMGM[k][4] for k in keys}); fign += 1
-            cite = '; '.join({'B': 'Dunnebier, Imaging for Otolaryngologists', 'E': 'ESR Modern Radiology, Head and Neck Imaging', 'K': 'Koch, Diagnostic Imaging: Head and Neck, 3rd ed.', 'K4': 'Koch, Diagnostic Imaging: Head and Neck, 4th ed.', 'CK': 'Chapman and Koontz, Imaging Anatomy: Head and Neck'}.get(x, x) for x in src)
+            cite = '; '.join({'B': 'Dunnebier, Imaging for Otolaryngologists', 'E': 'ESR Modern Radiology, Head and Neck Imaging', 'K': 'Koch, Diagnostic Imaging: Head and Neck, 3rd ed.', 'K4': 'Koch, Diagnostic Imaging: Head and Neck, 4th ed.', 'DH': 'Dhingra, Diseases of Ear, Nose and Throat', 'CK': 'Chapman and Koontz, Imaging Anatomy: Head and Neck'}.get(x, x) for x in src)
             meta['fx'].append({'n': fign, 'd': keys, 't': plain(cap.strip()), 'w': where(), 'c': cite})
             out.append('<figure class="arfig" id="a-f%d"><div class="%s">%s</div><figcaption><b>Figure %d</b>%s<cite>%s</cite></figcaption></figure>' % (
-                fign, 'pair' if len(keys) > 1 else 'one', ''.join('<button type="button" data-scan data-set="%s" data-i="%d"><img src="im/%s.webp" alt="" loading="lazy" decoding="async"></button>' % (','.join(keys), i, k) for i, k in enumerate(keys)), fign, inline(cap.strip(), refs), cite))
+                fign, 'pair' if len(keys) > 1 else 'one', ''.join('<button type="button" class="arimg" data-scan data-set="%s" data-i="%d" aria-label="Open the scan full screen"><img src="im/%s.webp" alt="" loading="lazy" decoding="async"></button>' % (','.join(keys), i, k) for i, k in enumerate(keys)), fign, inline(cap.strip(), refs), cite))
             words += len(cap.split())
             continue
         if ln.startswith('!draw '):
