@@ -93,7 +93,7 @@ function enhance(id){const c=CMAP2[id];if(!c)return;const v=V(),car=v.querySelec
   v.querySelectorAll(".cdots [data-cjump]").forEach(b=>b.addEventListener("click",()=>setSlide(+b.dataset.cjump)));
   draw()}
 
-globalThis.SVX={scan,badge,h,lc,GL};
+globalThis.SVX={scan,badge,arrows,h,lc,GL};
 const prev=EXTRA.cond;
 EXTRA.cond=function(id,opt){prev.apply(this,arguments);try{enhance(id)}catch(e){globalThis.logErr?.(e)}};
 })();

@@ -162,8 +162,8 @@ document.addEventListener("keydown",ev=>{
   document.querySelector("#view .amtool-toggle").focus({preventScroll:true});
  }else if(ev.target.closest?.(".amfind"))amTool("fx");
 });
-function caseCards(list){const C=typeof CONDS!=="undefined"?CONDS:[];const cs=list.map(i=>C.find(c=>c.id===i||c.id.replace(/\s+/g,"-")===i)).filter(Boolean);if(!cs.length)return "";
- return `<div class="climgs">${cs.map(c=>`<button class="climc" data-go="cond:${c.id}">${c.imgs&&c.imgs[0]?`<img src="${imgOf(c.imgs[0])}" alt="" loading="lazy" decoding="async">`:`<i></i>`}<span><b>${e(c.t)}</b><small>${e(c.cat||"")}${c.imgs&&c.imgs.length?` · ${c.imgs.length} image${c.imgs.length>1?"s":""}`:""}</small></span></button>`).join("")}</div>`}
+function caseCards(list){const C=typeof CONDS!=="undefined"?CONDS:[];const cs=list.map(i=>C.find(c=>c.id===i||c.id.replace(/\s+/g,"-")===i)).filter(Boolean),ss=typeof SERIES!=="undefined"?list.map(i=>SERIES.find(x=>x.id===i)).filter(Boolean):[];if(!cs.length&&!ss.length)return "";
+ return `<div class="climgs">${ss.map(x=>`<button class="climc" data-go="series:${x.id}"><img src="${imgOf(x.slices[0].k)}" alt="" loading="lazy" decoding="async"><span><b>${e(x.t)}</b><small>Normal scans</small></span></button>`).join("")}${cs.map(c=>`<button class="climc" data-go="cond:${c.id}">${c.imgs&&c.imgs[0]?`<img src="${imgOf(c.imgs[0])}" alt="" loading="lazy" decoding="async">`:`<i></i>`}<span><b>${e(c.t)}</b><small>${e(c.cat||"")}${c.imgs&&c.imgs.length?` · ${c.imgs.length} image${c.imgs.length>1?"s":""}`:""}</small></span></button>`).join("")}</div>`}
 function notesOnly(id){const S=typeof SECTIONS!=="undefined"?SECTIONS:[],rs=LK(id).rd.map(i=>S.find(s=>s.id===i)).filter(Boolean);
  return rs.length?`<div class="clh3 clim">Read in the anatomy notes</div><div class="cllist">${rs.map(x=>row(`data-go="region:${x.r}" data-sec="${x.id}"`,x.t,(RMAP[x.r]||{}).name||"","an")).join("")}</div>`:""}
 function fillArticle(v,id){
@@ -269,4 +269,41 @@ document.addEventListener("click",ev=>{const T=x=>ev.target.closest(x);let b;
  if(b=T("[data-cltq]")){const id=b.dataset.cltq,pool=QUIZ.filter(q=>q.tp===id);QZ={r:"cl-"+BY[id].g,qs:shuffle(pool).map(q=>({...q,order:shuffle(q.o.map((_,i)=>i))})),i:0,ans:[]};go("quiz");return}
  if(b=T("[data-clop]")){window.CL_FROM=window.CL_LAST?{id:window.CL_LAST.id,t:window.CL_LAST.t}:null;go("th:op-"+b.dataset.clop);return}
 });
+
+/* ---------- pictures of an article ----------
+   The icon beside a line, or a thumbnail at the end of its section, opens the picture with its explanation.
+   The arrows walk through the pictures of that section. */
+let PIC=null;
+const APN=()=>APN.m||(APN.m=(()=>{const m={};if(typeof SERIES!=="undefined")SERIES.forEach(x=>x.slices.forEach((y,i)=>m[y.k]=m[y.k]||{t:x.t,sub:y.t,go:"series:"+x.id+"~"+i,b:"Open the normal scans"}));
+ if(typeof CONDS!=="undefined")CONDS.forEach(c=>c.imgs.forEach(k=>m[k]=m[k]||{t:c.t,go:"cond:"+c.id,b:"Open "+c.t}));return m})());
+function apItems(strip){return [...strip.querySelectorAll(".arimg")].map(b=>{const f=b.closest("figure"),n=+f.id.slice(3);
+ if(b.hasAttribute("data-scan"))return {n,k:b.dataset.set.split(",")[+b.dataset.i]};
+ const c=f.querySelector("figcaption"),cl=c.cloneNode(true);cl.querySelectorAll("b:first-child,cite,.arpi").forEach(x=>x.remove());
+ return {n,src:b.dataset.fig&&typeof figSrc==="function"?figSrc(b.dataset.fig):b.querySelector("img").getAttribute("src"),fig:b.dataset.fig,cap:cl.innerHTML.trim(),cite:(c.querySelector("cite")||{}).textContent||""}})}
+function apOpen(strip,at){PIC={it:apItems(strip),i:at};if(PIC.i<0)PIC.i=0;sheet(`<div class="apv" id="apv"></div>`,"Picture");apDraw()}
+function apDraw(){const h=document.querySelector("#sheet #apv");if(!h||!PIC)return;const x=PIC.it[PIC.i],n=PIC.it.length,q=x.k&&IMG[x.k],a=x.k&&typeof ANNO!=="undefined"&&ANNO[x.k],m=x.k&&APN()[x.k]||{};
+ const cap=q?(q[3]||m.sub||""):"";
+ h.innerHTML=`<div class="aph"><span class="eyebrow">Picture ${PIC.i+1} of ${n}</span>${n>1?`<span class="apnv"><button type="button" data-ap="-1" aria-label="Previous picture"${PIC.i?"":" disabled"}>${ic("back",18)}</button><button type="button" data-ap="1" aria-label="Next picture"${PIC.i<n-1?"":" disabled"}>${ic("chev",18)}</button></span>`:""}</div>
+ ${q?`<div class="apim scan"${a?"":` data-scan data-set="${x.k}" data-i="0"`}>${a?`<div class="svbox" id="apb"></div>`:`<img src="${imSrc(x.k)}" alt="">`}<button type="button" class="svfull" data-scan data-set="${x.k}" data-i="0" aria-label="Open full screen">${APFULL}</button></div>
+  <h3 class="apt">${e(m.t||"Scan")}</h3>${q[6]?`<p class="cinfo">${e(q[6])}</p>`:""}
+  ${a?`<div class="svrows">${a.f.map((f,i)=>`<button type="button" class="svrow" data-apf="${i}">${SVX.badge(a,f)}<span class="svnm">${e(f[1])}</span></button>`).join("")}</div><p class="lede small">Tap a name to see it on the scan.</p>`:""}
+  ${cap?`<p class="apcap">${typeof SVX!=="undefined"?SVX.arrows(cap):e(cap)}</p>`:""}
+  ${m.go?`<button type="button" class="btn wide" data-apgo="${m.go}">${e(m.b)}</button>`:""}
+  <p class="apcite">${e((SRCNAME[q[4]]||"")+(q[5]?", "+q[5]:""))}</p>`
+ :`<button type="button" class="apim" data-apz aria-label="Enlarge the picture"><img src="${x.src}" alt=""></button><p class="apcap">${x.cap}</p><p class="apcite">${e(x.cite)}</p>`}`;
+ PIC.vw=a?SVX.scan(x.k,h.querySelector("#apb"),"ap"):null;
+ if(PIC.vw)PIC.vw.svg.addEventListener("click",ev=>{const j=PIC.vw.near(PIC.vw.at(ev));apPick(j)});
+ const s=h.closest(".sheet");if(s)s.scrollTop=0}
+function apPick(j){const a=ANNO[PIC.it[PIC.i].k];PIC.vw.sel(j==null?[]:a.f[j][2]);document.querySelectorAll("#sheet #apv [data-apf]").forEach(b=>b.classList.toggle("on",+b.dataset.apf===j))}
+const SRCNAME={B:"Dunnebier, Imaging for Otolaryngologists",E:"ESR Modern Radiology, Head and Neck Imaging",K:"Koch, Diagnostic Imaging: Head and Neck, 3rd ed.",K4:"Koch, Diagnostic Imaging: Head and Neck, 4th ed.",DH:"Dhingra, Diseases of Ear, Nose and Throat",CK:"Chapman and Koontz, Imaging Anatomy: Head and Neck"};
+const APFULL='<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg>';
+document.addEventListener("click",ev=>{const T=q=>ev.target.closest&&ev.target.closest(q);let b;const stop=()=>{ev.preventDefault();ev.stopImmediatePropagation()};
+ if(b=T(".arpi")){stop();const n=b.dataset.arpi.split(",")[0],f=document.getElementById("a-f"+n);if(!f)return;const st=f.closest(".arpics");
+  if(!st){artGo("a-f"+n);return}apOpen(st,apItems(st).findIndex(x=>x.n===+n));return}
+ if(b=T(".arpics .arimg")){stop();const st=b.closest(".arpics");apOpen(st,[...st.querySelectorAll(".arimg")].indexOf(b));return}
+ if(!PIC||!document.querySelector("#sheet #apv"))return;
+ if(b=T("[data-ap]")){stop();PIC.i+=+b.dataset.ap;apDraw();return}
+ if(b=T("[data-apf]")){stop();apPick(b.classList.contains("on")?null:+b.dataset.apf);return}
+ if(b=T("[data-apgo]")){stop();const g=b.dataset.apgo;closeSheet();go(g);return}
+ if(b=T("[data-apz]")){stop();const x=PIC.it[PIC.i];if(x.fig&&typeof openFig==="function"){openFig(x.fig,[x.fig])}else arLB(x.src,b.parentNode.querySelector(".apcap").textContent);return}},true);
 })();

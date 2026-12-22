@@ -54,7 +54,9 @@ def load(path, var):
     """Read one generated article file: (window.X=window.X||{})["id"]={"h": "..."}"""
     s = open(path, encoding='utf-8').read()
     i = s.index('={') + 1
-    return json.loads(s[i:].rstrip().rstrip(';'))['h']
+    h = json.loads(s[i:].rstrip().rstrip(';'))['h']
+    h = re.sub(r'<figure class="arfig arscan".*?</figure>', '', h, flags=re.S)  # scans have their own entries
+    return re.sub(r'\u00a0?<button type="button" class="arpi".*?</button> ?', '', h, flags=re.S)  # picture icons are not text
 
 
 def entries_for(h, article, route, kind):

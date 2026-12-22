@@ -83,6 +83,7 @@ def cells_of(r, maxsplit=-1):
 
 def inline(s, refs):
     s = html.escape(s, quote=False)
+    s = re.sub(r'\s*(?:\u27e6[\d,]+\u27e7\s*)+', lambda m: '\u00a0' + pic_icon(re.findall(r'\d+', m.group(0))) + ' ', s).rstrip()
     s = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', s)
     s = re.sub(r'(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])', r'<em class="term">\1</em>', s)
     def xr(m):
@@ -138,6 +139,7 @@ def scan_link(m):
 
 
 def plain(s):
+    s = re.sub(r'\s*\u27e6[\d,]+\u27e7', '', s)
     s = re.sub(r'\[\[[sc]:[^\]|]+\|([^\]]+)\]\]', r'\1', s)
     s = re.sub(r'\[\[t:([a-z0-9_]+)(?:\|([^\]]+))?\]\]', lambda m: m.group(2) or topic_titles().get(m.group(1), ''), s)
     s = re.sub(r'\[\[[\d.]+\]\]|\s*\{(?:day|junior|senior|spec)\}', '', s)
@@ -154,6 +156,9 @@ def img_meta():
     return _IMG
 
 
+SRCN = {'B': 'Dunnebier, Imaging for Otolaryngologists', 'E': 'ESR Modern Radiology, Head and Neck Imaging', 'K': 'Koch, Diagnostic Imaging: Head and Neck, 3rd ed.', 'K4': 'Koch, Diagnostic Imaging: Head and Neck, 4th ed.', 'DH': 'Dhingra, Diseases of Ear, Nose and Throat', 'CK': 'Chapman and Koontz, Imaging Anatomy: Head and Neck'}
+
+
 def fig_cite(name):
     m = re.match(r'(ia|di)(\d+)-(\d+)', name)
     if m:
@@ -164,7 +169,16 @@ def fig_cite(name):
     return '%s, fig. %s.%s' % (BOOK[m.group(1)], m.group(2), m.group(3)) if m else ''
 
 
-def compile_one(tid, text):
+PIC = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="15" rx="2.5"/><circle cx="8.6" cy="9.8" r="1.6"/><path d="M4 17l5-4.4 3.2 2.7 4-4.3L21 15.6"/></svg>'
+
+
+def pic_icon(ns):
+    """The picture icon beside a line; ns = figure numbers. In the PDF it prints as (Fig. 3)."""
+    return '<button type="button" class="arpi" data-arpi="%s" aria-label="Show the picture%s for this line">%s<i>Fig. %s</i></button>' % (
+        ','.join(map(str, ns)), 's' if len(ns) > 1 else '', PIC, ', '.join(map(str, ns)))
+
+
+def compile_one(tid, text, pics=False):
     lines = text.split('\n')
     # pass 1: numbering and cross-reference table
     refs, c, s, b = {}, 0, 0, 0
@@ -193,6 +207,16 @@ def compile_one(tid, text):
     words = 0
     meta['st'] = []
     stage = [None]
+    # pictures tied to lines (Clinical articles only): numbers first, so that a line can point to a figure further down
+    scans, pnum, pmark, strip = {}, {}, {}, []
+    if pics:
+        import article_pics
+        scans, marks, _ = article_pics.plan(tid, lines); k = 0
+        for i, l in enumerate(lines):
+            for j in range(len(scans.get(i, []))): k += 1; pnum['scan', i, j] = k
+            if re.match(r'!(fig|anat|draw|im|ph|dr|mf) ', l): k += 1; pnum['fig', i, 0] = k
+        for i, ms in marks.items():
+            for w, kind, at, j in ms: pmark.setdefault(i, []).append((w, pnum[kind, at, j]))
 
     def flush():
         nonlocal para, lst, olst, words
@@ -226,9 +250,15 @@ def compile_one(tid, text):
         flush()
         if open_br: out.append('</div>'); open_br = False
 
+    def pic(h):
+        # a figure: in place, or in the strip at the end of the section
+        (strip if pics else out).append(h)
+
     def close_sec():
         nonlocal open_sec
         close_br()
+        if strip:
+            out.append('<div class="arpics">%s</div>' % ''.join(strip)); strip.clear()
         if open_sec: out.append('</div></details>'); open_sec = False
 
     def render_box(kind, title, rows):
@@ -306,8 +336,28 @@ def compile_one(tid, text):
         words += len(' '.join(rows).split())
         return '<div class="arbox k-%s"><h5>%s</h5>%s</div>' % (kind, html.escape(title or BOXES.get(kind, '')), ''.join(body))
 
-    for raw in lines + ['']:
+    for li_no, raw in enumerate(lines + ['']):
         ln = raw.rstrip()
+        for keys in [ks for _, ks in scans.get(li_no, [])]:
+            IMGM, NAME, _ = article_pics.data(); fign += 1
+            ti = list(dict.fromkeys(NAME[k][2] if k in NAME else '' for k in keys)); pl = list(dict.fromkeys(IMGM[k][6] for k in keys))
+            cap = '. '.join(x for x in ('; '.join(x for x in ti if x), '; '.join(x if i == 0 else x[0].lower() + x[1:] for i, x in enumerate(pl) if x)) if x)
+            det = [(i + 1, NAME[k][3]) for i, k in enumerate(keys) if k in NAME and len(NAME[k]) > 3 and NAME[k][3]]
+            if det: cap += '. ' + ' '.join(('Picture %d: ' % i if len(keys) > 1 else '') + x + '.' for i, x in det)  # read in the PDF; the app shows them as rows
+            cite = '; '.join(SRCN.get(x, x) for x in sorted({IMGM[k][4] for k in keys}))
+            strip.append('<figure class="arfig arscan" id="a-f%d"><div class="%s">%s</div><figcaption><b>Figure %d</b>%s<cite>%s</cite></figcaption></figure>' % (
+                fign, 'pair' if len(keys) > 1 else 'one', ''.join('<button type="button" class="arimg" data-scan data-set="%s" data-i="%d" aria-label="Open scan %d of figure %d"><img src="im/%s.webp" alt="" loading="lazy" decoding="async"></button>' % (','.join(keys), i, i + 1, fign, k) for i, k in enumerate(keys)), fign, html.escape(cap, quote=False), cite))
+            meta['figs'] += keys
+        hpic = ''
+        if li_no in pmark:
+            whole = [n for w, n in pmark[li_no] if w is None]; cells = [(w, n) for w, n in pmark[li_no] if w is not None]
+            if ln.startswith('#'): hpic = pic_icon(whole)
+            elif box is not None and '|' in ln:
+                parts = cells_of(ln)
+                for w, n in cells:
+                    j = next((j for j, x in enumerate(parts) if w in article_pics.bare(x)), 0); parts[j] = parts[j].rstrip() + ' \u27e6%d\u27e7' % n
+                ln = ' | '.join(x.strip() for x in parts)
+            else: ln += ' \u27e6%s\u27e7' % ','.join(str(n) for n in dict.fromkeys(whole + [n for _, n in cells]))
         if box is not None:
             if ln.strip() == '!!':
                 flush(); out.append(render_box(*box))
@@ -347,11 +397,11 @@ def compile_one(tid, text):
             if OPN[0] and here['c'].lower().startswith('the operation'):
                 stage[0] = {'c': re.sub(r'^the operation[:,]?\s*', '', here['c'], flags=re.I), 't': here['s'], 'd': '', 'f': [], 'see': '', 'risk': '', 'pearl': '', 'id': 'a-s%d-%d' % (c, s)}; meta['st'].append(stage[0])
             out.append('<details class="arsub" id="a-s%d-%d" open><summary><span class="arsn">%d.%d</span><h3>%s</h3>%s</summary><div class="arbody">' % (
-                c, s, c, s, inline(ln[3:].strip(), refs), CHEV))
+                c, s, c, s, inline(ln[3:].strip(), refs), hpic + CHEV))
             open_sec = True; continue
         if ln.startswith('### '):
             close_br(); b += 1
-            out.append('<div class="arbr" id="a-b%d-%d-%d"><h4><i>%d.%d.%d</i>%s</h4>' % (c, s, b, c, s, b, inline(ln[4:].strip(), refs)))
+            out.append('<div class="arbr" id="a-b%d-%d-%d"><h4><i>%d.%d.%d</i>%s%s</h4>' % (c, s, b, c, s, b, inline(ln[4:].strip(), refs), '\u00a0' + hpic if hpic else ''))
             open_br = True; continue
         if ln.strip() == '!/':  # end the current branch, continue in the section body
             close_br(); continue
@@ -373,7 +423,7 @@ def compile_one(tid, text):
             meta['figs'] += names
             imgs = ''.join('<button type="button" class="arimg" data-arfig="%s" aria-label="Enlarge figure %d"><img src="clinic/fig/%s.webp" alt="" loading="lazy" decoding="async"></button>' % (n, fign, n) for n in names)
             meta['fx'].append({'n': fign, 'f': names, 't': plain(cap.strip()), 'w': where(), 'c': cite})
-            out.append('<figure class="arfig" id="a-f%d"><div class="%s">%s</div><figcaption><b>Figure %d</b>%s<cite>%s</cite></figcaption></figure>' % (
+            pic('<figure class="arfig" id="a-f%d"><div class="%s">%s</div><figcaption><b>Figure %d</b>%s<cite>%s</cite></figcaption></figure>' % (
                 fign, 'pair' if len(names) > 1 else 'one', imgs, fign, inline(cap.strip(), refs), html.escape(cite)))
             words += len(cap.split())
             continue
@@ -422,7 +472,7 @@ def compile_one(tid, text):
             for k in keys:
                 if k not in IMGM: raise KeyError('%s: imaging image %s missing' % (tid, k))
             src = sorted({IMGM[k][4] for k in keys}); fign += 1
-            cite = '; '.join({'B': 'Dunnebier, Imaging for Otolaryngologists', 'E': 'ESR Modern Radiology, Head and Neck Imaging', 'K': 'Koch, Diagnostic Imaging: Head and Neck, 3rd ed.', 'K4': 'Koch, Diagnostic Imaging: Head and Neck, 4th ed.', 'DH': 'Dhingra, Diseases of Ear, Nose and Throat', 'CK': 'Chapman and Koontz, Imaging Anatomy: Head and Neck'}.get(x, x) for x in src)
+            cite = '; '.join(SRCN.get(x, x) for x in src)
             meta['fx'].append({'n': fign, 'd': keys, 't': plain(cap.strip()), 'w': where(), 'c': cite})
             out.append('<figure class="arfig" id="a-f%d"><div class="%s">%s</div><figcaption><b>Figure %d</b>%s<cite>%s</cite></figcaption></figure>' % (
                 fign, 'pair' if len(keys) > 1 else 'one', ''.join('<button type="button" class="arimg" data-scan data-set="%s" data-i="%d" aria-label="Open the scan full screen"><img src="im/%s.webp" alt="" loading="lazy" decoding="async"></button>' % (','.join(keys), i, k) for i, k in enumerate(keys)), fign, inline(cap.strip(), refs), cite))
@@ -453,7 +503,7 @@ def compile_one(tid, text):
             fign += 1
             imgs = ''.join('<button type="button" class="arimg" data-fig="%s" data-set="%s" aria-label="Enlarge figure %d"><img src="fig2/t/%s.webp" alt="" loading="lazy" decoding="async"></button>' % (k, ','.join(keys), fign, k) for k in keys)
             meta['fx'].append({'n': fign, 'k': keys, 't': plain(cap.strip()), 'w': where(), 'c': 'Anatomy atlas'})
-            out.append('<figure class="arfig arapp" id="a-f%d"><div class="%s">%s</div><figcaption><b>Figure %d</b>%s<cite data-figcite="%s">From the anatomy atlas</cite></figcaption></figure>' % (
+            pic('<figure class="arfig arapp" id="a-f%d"><div class="%s">%s</div><figcaption><b>Figure %d</b>%s<cite data-figcite="%s">From the anatomy atlas</cite></figcaption></figure>' % (
                 fign, 'pair' if len(keys) > 1 else 'one', imgs, fign, inline(cap.strip(), refs), ','.join(keys)))
             words += len(cap.split())
             continue
@@ -498,7 +548,7 @@ def main():
     for f in sorted(os.listdir(SRC)):
         if not f.endswith('.txt'): continue
         tid = f[:-4]
-        h, meta = compile_one(tid, open(os.path.join(SRC, f), encoding='utf-8').read())
+        h, meta = compile_one(tid, open(os.path.join(SRC, f), encoding='utf-8').read(), pics=not tid.startswith('im_'))
         rec = {'h': h, 'stand': meta['stand'], 'ch': meta['ch'], 'w': meta['w'], 'n': meta['n']}
         if meta.get('lay'): rec['lay'] = meta['lay']
         with open(os.path.join(OUT, tid + '.js'), 'w', encoding='utf-8') as o:
@@ -515,6 +565,8 @@ def main():
         o.write('window.CLART_FIGS=%s;\n' % json.dumps(figs, ensure_ascii=False, separators=(',', ':')))
     print(len(figs), 'figures indexed for search')
     print(len(ids), 'articles')
+    import article_pics
+    print('conditions linked back to articles: %d of %d' % article_pics.back_links())
     ops = build_ops()
     bas = build_basics()
     build_hub()

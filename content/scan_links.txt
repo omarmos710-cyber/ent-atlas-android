@@ -1,0 +1,329 @@
+# Scans beside the lines of the Clinical articles (read by tools/build_articles.py).
+# article | words from the line (must be found in exactly one line; a table cell counts) | scan keys from IMG in js/data.js
+# The line gets a picture icon and its section ends with the thumbnails.
+oe | shows erosion only after about 30% | dk1037_1 bk3_4b dk1037_3
+oe | - Contrast MRI with fat suppression and diffusion | dk1037_4 dk4_987_4 dk4_987_2
+canal | Broad-based (sessile) | dk4_1053_3 dk4_1053_2
+canal | Pedunculated | dk4_1051_1 dk4_1051_3
+canal | Fibrous narrowing after chronic otitis externa | dk4_1048_3 bk3_3b dk4_1048_6
+ko | CT shows the extent of the erosion | dk4_1043_3
+atresia | - CT at 4 to 5 years for every stenosis | dk4_1040_6 bk3_1c
+atresia | when canal surgery is being considered | bk3_1b dk4_1040_4
+atresia | predicts hearing results | dk4_1037_2 dk4_1040_3
+extca | CT and MRI for deep or canal tumours | dk4_1055_2 dk4_1055_3 dk4_1055_4
+tumear | resists radial spread | bk3_5a dk4_1055_2
+tumear | leads to the temporomandibular joint and parotid | bk3_5b dk4_1055_3
+csom | High-resolution CT shows focal calcification | dk4_1079_3 dk4_1079_2 dk4_1079_4
+chole | erosion of the scutum on coronal views | dk1077_2 dk1080_4 dk4_1089_3
+chole | Usually the incus first | bk3_18b dk1053_4
+chole | 90% of them in the lateral canal | dk1080_1 bk3_19b
+chole | #1 Facial canal dehiscence and tegmen dehiscence often accompany | bk3_19a dk1080_2
+chole | allows meningocele, encephalocele or CSF leak | dk4_1217_2 dk4_1111_2
+chole | Request CT, and MRI if intracranial spread | bk5_10a bk5_10d
+chole | cholesteatoma is 2% to 5% of all cholesteatomas | dk1053_3 dk1053_4
+fistula | High-resolution CT predicts most fistulas | dk1080_1 bk3_19b bk3_19c
+fistula | HRCT shows bone; heavily T2-weighted MRI is preferred | bk3_35a bk3_35c dk1146_4
+fistula | Labyrinthitis, meningitis, deafness after meningitis | dk4_1147_1 bk5_17c
+fistula | Syphilis suspected | dk4_1149_1 bk5_18c
+mastoiditis | Shows coalescence (loss of the septa) | dk1069_2 dk1072_4
+mastoiditis | Better than CT for sigmoid sinus thrombosis | dk1072_2 bk5_30b
+mastoiditis | CT or ultrasound shows gas, or an abscess with a capsule | dk1069_1 dk1069_4
+mastoiditis | opacified cells, loss of the septa, and erosion | dk1069_2 es58
+petrous | breakdown of the cell septa, erosion of the bone | dk4_1191_2 dk4_1191_3
+petrous | Separates marrow from fluid or pus | dk4_1194_1 dk4_1191_4
+petrous | a non-pneumatised apex full of fat | bk5_1c bk5_2
+petrous | bright on both T1 and T2, expanding slowly | dk1182_3 dk1179_2
+icc | Give iodinated contrast whenever a complication is suspected | bk5_31 es58
+icc | Meningeal enhancement shows on MRI | dk1069_3 dk1072_1 dk1072_2
+icc | as fluid between bone and enhancing dura | dk1072_3 dk1072_2
+icc | CT or MRI shows the abscess | bk5_31 dk1072_2
+icc | contrast CT (the empty delta sign) or MR venography | bk5_30b bk5_30a dk1072_2
+otosc | a ring of lucency around the cochlea (the halo) | dk1150_2 bk3_37a dk1147_4
+otosc | at the fissula ante fenestram, the site of predilection | dk1150_1 dk1147_2 bk3_10b
+otosc | Get a CT first to look for a widened cochlear aqueduct | dk4_687_2 dk4_687_3
+otosc | Suspect it in children and in X-linked deafness | dk4_687_2 bk3_12a
+otosc | entering the vestibule by about 0.25 mm | bk3_9a dk4_1116_2
+hl | conductive loss with a normal drum, trauma or malformation | dk1150_1 dk998_4
+hl | CT helps with trauma (subluxed ossicles) | bk3_7a bk3_8a dk4_1116_4
+hl | asymmetric or retrocochlear loss | dk1252_1 es74
+tbfx | Goes away from it with a capsule-violating | dk995_1
+tbfx | Many fractures that look transverse on CT miss the capsule | dk998_1 dk995_1 dk995_4
+tbfx | CT angiography whenever the carotid canal is involved | dk998_3
+tbfx | HRCT shows the bony defect in about 70% | dk4_1217_1 dk4_1217_4
+tbfx | From haemotympanum (the commonest early cause) | bk3_7a dk998_4
+facial | palsies enhance smoothly and linearly | dk4_1201_3 dk4_1204_1 dk4_1253_2
+facial | High-resolution CT shows the fracture line | dk995_4 dk995_2
+facial | CT and contrast MRI of the whole course | dk4_1209_2 dk4_1209_3 bk3_29c dk4_1205_3
+tumear | erodes the lateral pars vascularis | dk919_4 bk5_20a
+tumear | CT also excludes an aberrant carotid artery | dk4_1070_2 dk4_1070_1 dk4_921_4
+tumear | appearance from flow voids | dk919_1 dk922_2 dk919_2
+tumear | Arises on the promontory and fills the middle ear | dk1091_4 dk1094_1 dk1091_2
+tumear | Arises in the jugular bulb, eroding upwards | dk919_4 bk5_20c
+tumear | Arises on the vagus below the skull base | dk4_174_1 dk4_171_4
+tumear | A locally aggressive papillary tumour of the sac | dk4_1165_2 bk3_30c bk5_19a
+tumear | CT shows an enlarged fallopian canal | dk4_1209_2 dk4_1209_4 bk3_29c
+tumear | are denser on CT, because of calcification | dk4_1205_3 dk4_1208_2
+tumear | CT shows bone destruction; MRI shows low T1 | dk4_907_2 dk4_910_5 dk4_910_2
+tumear | CT shows "popcorn" calcification | dk4_981_4 dk4_981_2 dk4_981_3
+tumear | a white mass behind an intact drum | dk1053_3 dk1053_4 dk1053_2
+tumear | diffusion restriction separates epidermoid | dk1229_4 dk1232_2
+tumear | (unique); expansile on CT | dk1182_3 dk1179_2
+tumear | coronal CT along the tegmen | dk4_1217_1 dk4_1217_2 dk4_1111_2
+tinnitus | aberrant internal carotid artery, persistent stapedial artery | dk4_1070_1 dk4_1070_5 dk4_1071_4
+tinnitus | High or dehiscent jugular bulb | dk4_921_4 dk4_919_1
+tinnitus | Glomus tympanicum or jugulare | dk1091_4 dk919_2
+tinnitus | a meningeal artery shunting into a dural sinus | dk4_945_2 dk4_945_3 dk4_948_2
+tinnitus | carotid dissection (2.9 per 100,000 | dk4_151_2
+tinnitus | One-sided tinnitus or asymmetric hearing | es74 dk1252_1
+scd | reformatted in the plane of the superior canal | dk4_1169_4 dk4_1169_2 dk4_1169_3
+ssnhl | MRI of the internal auditory canals and cerebellopontine angles with gadolinium | es74 dk1252_1 dk4_1161_2
+ssnhl | CT is for suspected labyrinthine anomalies | dk1134_4 dk4_1133_2
+meniere | (documented low- to mid-frequency loss) | es74 dk1252_1
+vs | match contrast studies for screening | dk1249_2 dk1252_2
+vs | Every asymmetric sensorineural loss: MRI with gadolinium | es74 dk1252_1
+vs | compress the brainstem and cause hydrocephalus | bk5_7a bk5_7b
+vs | loose, cysti | bk5_11d dk1249_4
+vs | Bilateral tumours or young patient | bk5_13a dk4_671_2
+vs | Enhances homogeneously; flow voids | dk1255_3 dk1258_1
+vs | No enhancement; bright on diffusion | dk1229_4 dk1232_1
+vs | follows CSF on every sequence, smooth | dk4_1244_1 bk5_8d
+vs | mangioma at the geniculate causes palsy while tiny | dk4_1205_3 bk3_28a
+deaf | One ovoid cyst (about 7 by 10 mm) | dk4_1127_3
+deaf | normal basal turn with a cystic apex | dk4_1133_3 dk4_1133_2 dk1131_3
+deaf | with a bulbous internal auditory canal | dk4_687_2 dk4_687_4
+deaf | suggests the nerve is absent or hypoplastic | dk4_1139_1
+deaf | MRI (T2, parasagittal through the canal) is the test | dk4_1139_4 dk4_1139_3
+deaf | shows the enlarged sac, sometimes 2 cm across | dk1134_4 dk1131_4
+rehab | MRI (T2) for cochlear patency and the nerve | dk4_1139_4 bk3_35c
+rehab | only an absent cochlea or ossification that prevents insertion | dk1146_4 bk3_36c
+rehab | fibrosis can start within a month | bk3_36a bk3_36b
+rehab | Image for migration or tip fold-over | dk4_1174_1 dk4_1174_3 dk4_1174_5 bk3_41
+vertigo | aqueduct wider than 1.5 mm at its midpoint | dk1134_4 bk3_33a
+syndr | (mandibulofacial dysostosis): about 1 in 50,000 | dk4_685_3 bk3_22a
+syndr | coloboma, heart defects, choanal atresia, retarded growth | dk697_4 dk700_1
+gpa | destruction with new bone (osteoneogenesis) | dk4_757_3 dk4_757_2 bk7_10b
+gpa | what were called orbital pseudotumour | dk4_852_3 dk4_849_2
+hivent | multiple thin-walled cysts | dk4_111_3 dk4_111_2
+facefx | Where it breaks: the nasal bones are thick above | bk7_3a dh34_3
+facefx | when other facial fractures are suspected | bk7_3b dk4_1013_6
+facefx | CT in axial and coronal planes, or 3D reconstruction | dk4_1015_1 dk4_1015_2 bk7_26a
+facefx | CT in coronal planes. A | dk1007_2 bk7_27 dk1007_4
+facefx | Orthopantomogram and CT. | dk4_1021_1 dk4_1021_2 dk4_1021_4
+facefx | CT to map the injury; open reduction | dk4_1019_1 dk4_1019_3
+facefx | if the posterior wall is displaced and there is soft tissue in the sinus | dk4_1003_2 dk4_1003_3
+congnose | is the definitive test: it shows the atretic plate | dk697_1 bk7_14a dk697_3
+congnose | 8 mm or less, against more than 11 mm | dk4_719_1 dk4_719_3
+congnose | it links the condition to the holoprosencephaly spectrum | dk4_719_2 dk4_719_4
+congnose | a dermoid does not enhance | dk4_714_4 dk4_714_3 dk4_714_6
+congnose | CT shows the bony defect; MRI the contents | dk947_1 bk5_27c
+congnose | Isolated glial tissue | dk4_710_1 dk4_710_5
+crs | (a pneumatised middle turbinate) | bk6_23 bk7_4b
+crs | shows the extent of disease (scored by the Lund-Mackay system) | dk735_1 dk715_3 dk4_699_6
+crs | an opaque antrum, with the mass passing through the ostium | dk4_748_3 dk4_745_2 dk4_745_4
+crs | arising from something else: odontogenic sinusitis | dk4_475_4 dk4_724_4
+crs | Unilateral disease, bone erosion or orbital or intracranial signs | dk743_2 dk4_755_1
+crs | polyps in 7 to 50%; mucoceles even in infants | dk4_744_1 dk4_728_6
+afs | with heterogeneous high-density material | dk727_2 dk4_733_3 dk727_3
+afs | A single opacified sinus with a hyperdense centre | dk4_735_1 dk4_735_3 bk7_9c
+afs | Contrast CT and MRI show the extent of soft tissue | dk731_2 dk731_4
+afs | loss of enhancement in devitalised mucosa | dk731_2 dk731_1
+abs | suggests an odontogenic source | dk4_475_4 dk4_724_4
+abs | Not needed for uncomplicated acute disease | dk715_1 bk7_1b
+abs | Lid oedema; vision and eye movements normal | dk841_1 bk7_19a
+abs | Pus between bone and periosteum | dk837_2 dk840_2
+abs | Spread to the cavernous sinus; signs in both eyes | dk4_943_1 dk4_943_3
+abs | pus under the pericranium forms a soft, doughy | dk726_1 dk726_3
+abs | crescent-shaped collection on CT | dk4_732_4
+abs | Most often caused by sinusitis; fever, headache | bk5_32a dk723_3
+abs | Contrast MRI (better than CT for brain | dk726_4 dk726_1
+sinus_ca | the bony strut, focal hyperostosis or osteitis | dk771_2
+sinus_ca | columnar pattern and separates tumour from secretions | dk771_3 dk771_4
+sinus_ca | (density from cortical to ground glass) | dk4_765_2 dk4_765_1 bk7_13b
+sinus_ca | (APC mutation, colonic polyposis) | dk4_768_1 dk4_768_5
+sinus_ca | from lytic to the typical ground glass to sclerotic | bk7_12a dk4_763_1 bk7_11a
+sinus_ca | in three planes shows bone (expansile, remodelled | es66 dk781_2 dk784_1
+sinus_ca | most tumours are intermediate on T2 | dk784_2 es67
+sinus_ca | Through the ethmoids, cribriform plate or foramen lacerum | dk4_794_2 dk4_791_3
+sinus_ca | perineural spread along V2 or V3 to Meckel | dk4_569_2 dk4_572_2 dk4_569_3
+sinussurg | the CLOSE checklist | dk4_699_2 dk4_700_2 ia285_2
+sinussurg | bone destruction and soft tissue swelling, often with an extradural abscess | dk726_1 dk726_3
+sinussurg | Imaging: CT and MRI define it | dk743_2 bk7_23b bk5_26c
+sinussurg | they block the outflow (symptoms worse after colds | bk7_13b dk4_765_1
+sinussurg | needs beta-2 transferrin or beta-trace protein, endoscopy and imaging | bk5_35a dk4_953_2
+sinussurg | The sagittal CT separates the cells in front | dk4_699_3 dk4_700_1
+sinussurg | Onodi (sphenoethmoidal) cells | es33
+sinussurg | Hyperostosis on CT predicts the site of attachment | dk771_2 bk7_29a
+juv | The investigation of choice. It shows the enhancing mass | dk767_4 dk767_2
+juv | flow voids on T1 and T2 | bk7_30a
+juv | Intense enhancement. | dk767_3 bk7_30b
+juv | shows the feeders: | bk7_30c bk7_30d
+epistaxis | for juvenile angiofibroma, contrast imaging replaces biopsy | dk767_4 bk7_30c
+csf | the first test, showing bony defects | bk5_35a dk4_953_1 dk4_953_3
+csf | shows fluid tracking through the defect | dk947_3 dk947_1
+csf | intrathecal contrast with CT, when the leak is active | dk947_2 dk4_953_2
+csf | an empty sella in up to 90% | bk5_29c
+npc | the best study for soft tissue extent, the parapharyngeal | dk511_4 dk511_2 dk511_3
+npc | bone erosion of the skull base, clivus and pterygoid plates | dk511_1 bk7_31a
+npc | The commonest site of origin is the fossa | dk4_48_1 bk7_31b
+pituitary | is the key test. A microadenoma | bk5_29a dk4_905_2 dk4_905_4
+pituitary | shows the sphenoid anatomy, septa and bony dehiscence | dk4_905_1 dk4_700_6
+pituitary | The sella is filled with CSF and the gland is flattened | bk5_29c
+orbit | the bellies swell two to eight times with tendons spared | dk4_855_2 dk4_858_1 dk4_855_3
+orbit | Removal of the medial wall (lamina papyracea) and the medial part | bk7_28a dk4_858_5
+orbit | suggests a lesion inside the muscle cone | dk4_840_4 dk4_840_1 dk4_873_3
+orbit | Venous varix, cavernous haemangioma | dk4_837_2 dk4_840_5
+orbit | (haemorrhage, cellulitis), weeks | dk841_2 dk841_4
+orbit | bone, sinus disease, fractures, muscle size | ia236_2 ia235_3
+orbit | for soft tissue, the optic nerve, apex and intracranial extension | ia230_2 dk4_876_3
+orbit | blood tests for vasculitis and lymphoma | dk4_887_1 dk4_887_2 dk4_757_4
+orbit | Mucoceles of the frontal and ethmoid sinuses | dk743_2 bk7_23a
+adenoid | - Lateral soft tissue radiograph of the nasopharynx | bk7_2
+adenoid | Asymptomatic Thornwaldt cysts found on MRI | dk4_49_2 dk4_49_1
+osa | a lateral neck radiograph for adenoids | bk7_2
+tonsil | Contrast-enhanced CT when the diagnosis is uncertain | dk55_1 dk55_3 dk55_4
+deepneck | contrast CT maps the spaces for drainage | dk4_376_3 bk9_6
+deepneck | which spaces are involved, abscess against phlegmon | dk4_448_4 dk4_448_3 dk4_346_5
+deepneck | prevertebral swelling (over about 7 mm | dk4_198_1 dk4_198_5
+deepneck | Around the masseter, pterygoids and temporalis | dk4_79_3 dk4_82_5 dk4_82_6
+deepneck | Chest CT: fluid, gas or fat stranding | dk4_195_3
+deepneck | shows a filling defect in the vein | dk4_165_2 dk4_165_4 dk4_164_4
+deepneck | shows widening of the prevertebral shadow | dk4_198_1 dk4_195_2 dk4_193_1
+tonsil_ca | (MRI for cranial nerve or marrow involvement | dk522_1 dk522_2 dk518_3
+tonsil_ca | tumours; loosening of teeth | bk9_3c dk515_3
+tonsil_ca | ultrasound guidance improves biopsy of cystic nodes | dk4_576_6 dk4_577_1
+oral_ca | soft tissue extent, depth, marrow invasion and perineural | dk531_2 dk531_3 dk534_1
+oralbenign | In about 70% it is the only thyroid tissue | dk4_435_4 dk4_435_3 dk4_435_2
+oralbenign | lies above the mylohyoid, in or beside the midline | dk4_429_2 dk4_429_1 dk4_429_3
+oralbenign | A cystic, translucent, bluish swelling in the floor | dk427_3 dk430_2 dk427_2
+salivary | first line for stones, ductal dilatation | es53 dk4_107_2
+salivary | detects stones reliably; contrast CT for abscess | dk433_2 bk9_24 dk4_103_3
+salivary | ducts, strictures, sialectasis and radiolucent stones | es54 dk4_107_1
+salivary | (a plunging one passes through or around mylohyoid) | bk9_26b dk427_2 dk427_3
+salivary | Ultrasound or CT if it does not settle | dk4_103_3
+salivary | is very accurate; contrast hides stones among vessels | dk433_4 bk9_24
+salivary | classify primary Sjögren syndrome by weighted points | dk4_107_1 dk4_107_2 dk4_110_1
+salivary | nodes with central lucency and thick rims | dk4_347_1
+saltum | the best study for extent, deep lobe and parapharyngeal extension | dk115_4 bk9_29c dk4_129_4
+saltum | with cystic areas and minimal enhancement: Warthin | dk4_119_2 dk4_122_3 dk4_122_1
+saltum | bright on T2, smooth margins: pleomorphic adenoma | es82 dk115_2
+saltum | high-grade cancers tend to be low on T1 and T2 | dk125_4 dk125_2 dk125_3
+saltum | Fat density: lipoma | dk4_382_1 bk9_27a
+saltum | Submandibular gland: 8% | dk4_449_1 dk4_449_4
+saltum | incidental focal parotid uptake | dk4_122_6
+ap_saliv | infection and obstruction (with contrast for abscess | dk433_2 dk4_103_3
+ap_saliv | defines the extent of a tumour, deep lobe involvement | dk115_4 dk4_129_4
+ap_saliv | ducts and strictures; MR sialography needs no cannulation | es54 dk4_107_1
+neckmass | is the first test for most adult masses | dk4_342_1 dk4_342_2 dk4_347_3
+neckmass | the most cost-effective in adults (nodes, vessels, airway, bone) | dk4_577_3 dk629_3
+neckmass | Supported by a chest radiograph, a tuberculin test | dk4_347_1 dk4_347_2 es56
+neckmass | (PET-CT finds the primary in up to about 40% | dk4_577_2 dk4_577_1
+neckmass | A node fixed to deep structures or to the skin | dk4_577_3 dk4_577_5
+neckmass | most cystic level II or III masses in adults | dk4_576_6 dk4_577_1
+neckmass | schwannomas and paragangliomas look alike | dk4_175_2 es79 dk4_178_1
+neckmass | cystic hygroma, lipoma | dk4_379_2 dk4_379_1
+hncprinc | MRI is better for the tongue, nasopharynx | dk4_577_4 dk557_3
+hncprinc | or encases the internal carotid | dk4_577_5
+hncprinc | therapeutic neck dissection (modified radical or comprehensive) | dk4_581_3 dk4_584_3
+lymphoma | The commonest non-Hodgkin lymphoma, presenting with | dk363_1 es68
+lymphoma | nodes are regional; the gut is involved | bk9_9a dk363_2
+lymphoma | of chest, abdomen and pelvis is the staging test | bk9_9b
+vascneck | an intensely enhancing mass splaying | dk167_2 bk9_10d bk9_10a
+vascneck | (haemorrhage the salt, flow voids the pepper) | es80 dk167_3
+vascneck | push the internal carotid forward | dk4_174_1 dk4_174_3
+vascneck | often cystic change | dk4_175_2 es79 es78
+vascneck | Doppler ultrasound shows a highly vascular mass | dk4_651_3 dk4_651_1
+vascneck | separates macrocystic (2 cm or more) | dk607_2 bk9_12 dk607_3
+vascneck | arteriography shows early venous filling | dk4_945_2 dk4_948_2
+paeds_neck | every midline craniofacial dermoid | dk4_714_4 dk4_714_3
+paeds_neck | an anechoic or mixed cyst that rises | es89 dk620_1
+paeds_neck | It can lie anywhere along the tract | bk9_19 dk617_2
+paeds_neck | ultrasound and MRI define the tract | dk4_612_4 dk629_3 dk629_2
+paeds_neck | are duplications of the external ear canal | dk4_634_4 dk4_631_4 dk4_634_1
+paeds_neck | direct laryngoscopy to see the pyriform opening | dk4_643_4 dk4_643_3
+paeds_neck | when antenatal ultrasound detects a large lesion an EXIT | dk607_2 bk9_13a bk9_13b
+paeds_neck | with the head tilted towards the lesion | dk4_655_1 dk4_655_2 dk4_655_3
+paeds_ca | the orbit is a quarter of head and neck cases | dk4_657_2 dk4_657_1 dk4_657_3
+thyroid | is the essential imaging study | dk4_260_4 dk4_260_1 dk253_2
+thyroid | almost all Hashimoto disease and most Graves | dk4_251_4
+thyroid | a scintiscan and neck ultrasound establish | dk4_435_4 dk4_435_2
+thyroid | hot on the scan with the rest suppressed | dk4_260_2
+thyroid | and CT for retrosternal extension and tracheal compression | dk253_2 dk253_1 bk9_20b
+thyroid | retrosternal extension, invasion or bulky nodal disease | es70 dk268_2 dk268_1
+thyroid | the pattern sets the risk | es69 dk265_4 dk4_289_2
+thyroid | seek the fistula with barium swallow | dk4_643_4
+thyroid | PET-CT for thyroglobulin-positive | dk268_3 dk268_4
+para | cheap but operator-dependent | dk4_261_1
+para | it after the thyroid has wash | dk4_261_2
+para | (arterial enhancement and early washout) | dk4_261_3 dk4_261_4 dk4_264_3
+lxanat | epiglottis, aryepiglottic folds, arytenoids, false folds and ventricles | dk4_299_2 dk4_299_4
+lxanat | between the thyroid lamina laterally and the ventricle | dk4_299_4 dk4_299_6
+lxca | pre-epiglottic and paraglottic space invasion, cartilage destruction | dk553_3 dk553_2 dk557_3
+lxca | Axial CT sclerosis suggests arytenoid involvement | dk557_1 es64
+lxca | (coronal T1) and pre-epiglottic space (sagittal) | dk556_2
+lxca | a route into | dk557_2 bk9_17
+lxca | (usually the cricoid) and lymphoma | dk4_313_3 dk4_313_2
+lxca | Recurrence shows as new oedema, pain, worse voice | dk4_606_4
+lxca | PET distinguishes recurrence from chondronecrosis | dk4_593_3
+hypoca | the primary, cartilage and prevertebral invasion | dk4_551_2 dk4_554_1 dk4_555_4
+hypoca | invade the cricoid and posterior cricoarytenoid | dk4_555_3 dk4_555_4
+hypoca | squamous in over 80% (adenocarcinoma 9% | dk4_285_3 dk4_285_4
+benign | Diagnosed by laryngoscopy, radiographs with Valsalva and CT | dk319_2 dk322_2 dk319_4
+benign | a ventricular carcinoma obstructing the saccule | dk556_3
+benign | CT shows a calcified cartilaginous mass | dk4_313_1 dk4_313_3
+lxtrauma | cartilage fractures, joint dislocation, displacement | dk305_1 es86 dk308_1
+lxtrauma | CT angiography has replaced catheter angiography | dk305_3 dk305_4
+lxtrauma | Fracture of the cricoid, the ring that holds | dk308_1 bk9_21
+airwaysten | length of stenosis and of healthy trachea | dk4_329_1 dk4_329_2 dk4_329_3
+lxcong | MRI or CT shows the extent. | dk4_311_1 dk4_311_2 dk4_311_4
+croup | with ballooned hypopharynx | dk4_305_3 dk4_306_3 dk4_306_1
+croup | An AP radiograph of the neck shows | dk4_304_2 dk4_304_6 dk4_301_1
+stridor | (steeple sign of croup, thumb sign of epiglottitis | dk4_304_2 dk4_305_3 dk4_198_1
+stridor | CT or MRI for subglottic stenosis, haemangioma | dk4_329_1 dk4_311_2
+vfp | a dilated piriform sinus and ventricle | dk323_2 dk323_1 dk326_1
+vfp | from the skull base to the aortic arch (aortopulmonary window) | dk323_3
+ap_hoarse | to include the aortopulmonary window | dk323_3 dk323_2
+pouch | shows the size and position of the sac, best in the lateral | dk285_2 bk9_36b bk9_38
+pouch | the oral and pharyngeal phases, penetration and aspiration | bk8_19a bk9_33c
+pouch | pouches, webs, rings, strictures, motility | bk9_34 bk9_37
+ap_dysph | a barium swallow confirms it | dk285_2 bk9_37
+aspir | small amounts of barium in different consistencies | bk9_33c bk9_33a
+oesoph | pouches, strictures, webs, rings, achalasia | bk9_34 dk285_2 dk4_291_2
+oesoph | demonstrates aspiration | bk9_33c
+oesoph | a proximal web may be ruptured unseen | bk9_34
+fb | A coin in th | bk9_43
+jaw | at the root apex of the non-vital tooth | dk4_475_1 dk4_475_2
+jaw | an odontogenic keratocyst. | dk4_501_1 dk4_499_2
+jaw | a dentigerous or radicular cyst | dk4_477_3 dk4_477_2
+jaw | Radiolucent, multilocular ("soap bubble") | dk4_495_2 dk4_498_1 dk4_495_4
+hnrt | oedema, chondronecrosis and a fixed cord | dk4_589_4 dk4_592_1 dk4_593_3
+hnrt | sensorineural hearing loss that is worse with cisplatin | dk4_1229_2 dk4_1229_1
+hnrecon | carry skin on perforators through muscle (pectoralis major | dk4_584_4 dk4_585_1
+hnrecon | Up to about 25 cm of straight bone | dk4_585_3
+skullbase | from the tuberculum, planum and olfactory groove | dk4_972_1 dk4_969_4 dk4_972_3
+skullbase | from notochordal remnants at the spheno | dk4_907_2 dk4_910_5
+skullbase | which suggest perineural spread | dk4_569_2 dk4_572_2
+skullbase | the crossroads by which juvenile angiofibroma | dk4_569_3 dk4_569_4 dk4_700_4
+skullbase | and MRI settles the question | bk5_1c bk5_2
+skullbase | (vagus, sympathetic chain) | dk4_178_1 es79
+ap_pain | trigeminal neuralgia (a compressing vessel or demyelination) | dk4_1273_1 dk4_1273_2 dk4_1273_3
+ap_rhin | High-resolution CT: the bony defect | bk5_35a dk4_953_1
+ap_rhin | any encephalocele or herniated meninges | dk947_3 bk5_27c
+ap_rhin | small or intermittent leaks | dk947_2 dk4_953_2
+ap_epiph | dacryocystography shows anatomy | dk4_701_1 dk4_701_2 bk7_16b
+ap_block | CT for suspected sinus disease or before surgery | dk735_1 dk4_748_3
+ap_crust | bony destruction and sinus disease | dk4_757_3 dk4_757_1
+ap_smell | when chronic rhinosinusitis or a sinonasal mass is suspected | dk4_794_5 dk4_791_2
+ap_full | for suspected dehiscence; VEMPs | dk4_1169_4
+ap_face | Gadolinium-enhanced MRI covers the nerve | dk4_1201_3 dk4_1209_2
+ap_otorr | then looks for the defect in the middle fossa floor | dk4_1217_1 dk4_1217_2
+ap_dizzy | CT temporal bones: suspected dehiscence or fistula | dk4_1169_2 dk1080_1
+otosc | osteogenesis imperfecta, blue sclerae, deafness | bk3_38a dk4_1159_1 dk4_1159_3
+otosc | created a new window in the lateral semicircular canal | bk3_24a bk3_24b
+jaw | bone replaced by fibrous tissue and woven bone | dk4_763_1 bk7_12a dk4_955_3
+jaw | MRONJ is exposed bone for more than eight weeks | dk4_505_4 dk4_505_2 dk4_505_1
+trach | Pneumothorax is seen on 4% of radiographs | bk9_41
+neckmass | caused by Staphylococcus aureus and group A streptococcus | dk344_3 dk344_1 dk344_4
+neckmass | ectatic, tortuous carotid in an elderly | dk4_149_1 dk4_149_2
+tonsil_ca | tortuous or kinked in 5% to 6% | dk4_149_1
+chole | a blue drum with dark fluid behind it suggests cholesterol | dk4_1091_2 dk4_1091_4 dk4_1094_1
+fbfood | coins are typically held at the sphincter itself | bk9_43

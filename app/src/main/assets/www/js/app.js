@@ -1377,6 +1377,7 @@ function vCond(id){const c=CMAP2[id];if(!c)return go("imaging");
    ${c.ddx||c.kf?`<section class="card csec"><h2>Differential diagnosis</h2>${ddxHTML(c,dd)}</section>`:""}
    ${c.paras&&c.paras.length?`<details class="card csec" ${!c.pts.length?"open":""}><summary><h2>Background</h2></summary>${c.paras.map(p=>`<p>${esc(p)}</p>`).join("")}</details>`:""}
    ${c.esr&&c.esr.paras.length?`<details class="card csec" ${!c.pts.length&&!c.paras.length?"open":""}><summary><h2>From the ESR atlas</h2></summary>${c.esr.paras.map(p=>`<p>${esc(p)}</p>`).join("")}</details>`:""}
+   ${typeof CONDART!=="undefined"&&(CONDART[c.id]||[]).length?`<section class="csec plain"><span class="eyebrow">In the clinical articles</span><div class="trchips">${CONDART[c.id].map(x=>`<button class="chip big anat" data-go="cl:t-${x[0]}">${esc(x[1])}</button>`).join("")}</div></section>`:""}
    <section class="csec plain"><span class="eyebrow">Anatomy behind it</span><div class="trchips">
      ${links.map(s=>`<button class="chip big anat" data-go="region:${s.r}" data-sec="${s.id}">${esc(s.t)}</button>`).join("")}
      ${R?`<button class="chip big" data-go="region:${c.r}">${esc(R.name)} notes</button>`:""}</div></section>
@@ -2133,6 +2134,8 @@ function collapsible(blocks,headOf,opts){
     b.classList.add("coll");h.classList.add("chead");h.setAttribute("role","button");h.setAttribute("tabindex","0");
     if(!h.querySelector(".pm2")){const pm=document.createElement("span");pm.className="pm2";pm.setAttribute("aria-hidden","true");h.appendChild(pm)}
     if(opts.meta){const m=opts.meta(b);if(m&&!h.querySelector(".cmeta")){const s=document.createElement("small");s.className="cmeta";s.textContent=m;h.insertBefore(s,h.querySelector(".star,.pm2"))}}
+    /* a closed table that holds picture icons shows one icon on its header */
+    const ai=[...body.querySelectorAll("td .arpi,th .arpi")];if(ai.length&&!h.querySelector(".arpi")){const c=ai[0].cloneNode(true);c.dataset.arpi=ai.map(x=>x.dataset.arpi).join(",");c.setAttribute("aria-label","Show the pictures of this table");h.insertBefore(c,h.querySelector(".cmeta,.star,.pm2"))}
     const on=OPENB[key]!=null?OPENB[key]:(opts.target&&b.id===opts.target)||(opts.openFirst&&i===0);
     set(b,on,false);b._key=key})}
 function set(b,on,anim){const body=b.querySelector(":scope>.cbody"),h=b.querySelector(":scope>.chead");if(!body)return;

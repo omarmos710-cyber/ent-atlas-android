@@ -80,6 +80,15 @@ body.pbody #view,body.pbody main{all:unset}
 .part .artb th,.part .artb td{overflow-wrap:break-word;min-width:0;white-space:normal!important}
 .part .arfig .pair{display:grid!important;grid-template-columns:1fr 1fr!important;gap:3mm}
 .part a{color:inherit;text-decoration:none}
+.part .arpi{display:inline!important;background:none!important;color:#6b7280!important}.part .arpi::after,.part .arpi svg{display:none!important}
+.part .arpi i{display:inline!important;font:400 8pt var(--f-body)!important;font-style:normal!important}.part .arpi i::before{content:"("}.part .arpi i::after{content:")"}
+.part .arpics{display:block!important;overflow:visible!important}
+.part .arpics .arfig{border:1px solid var(--line)!important;border-radius:16px!important;margin:4mm 0!important;overflow:hidden!important}
+.part .arpics figcaption{display:block!important}
+.part .arpics .arimg{width:auto!important;height:auto!important;border:0!important;border-radius:0!important;padding:2mm!important;overflow:visible!important}
+.part .arpics .arimg img{width:auto!important;height:auto!important;max-height:95mm!important;object-fit:contain!important;margin:0 auto}
+.part .arpics .arscan .pair{grid-template-columns:repeat(3,1fr)!important}.part .arpics .arscan .arimg{background:none!important}
+.part .arpics .arscan .arimg img{max-height:58mm!important}
 .pimgch{break-before:page}
 .pchead{margin:0 0 6mm;padding-bottom:4mm;border-bottom:.6pt solid #b08d57;break-after:avoid}
 .pchead{break-inside:avoid}

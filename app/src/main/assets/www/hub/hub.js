@@ -135,7 +135,7 @@ function vMap(){const M=mapSum(),nt=M.ch.reduce((a,c)=>a+c.tp.length,0);
    Data: hub/curr.js (tools/build_curriculum.js), loaded the first time a topic opens. */
 const CT={tab:0,obj:false};
 const CTOP=()=>SYL.flatMap((c,ci)=>c[1].map(t=>({ch:c[0],t:t[0],cc:t[1],codes:t[2],ci})));
-const CTKIND={Anatomy:"an",Clinical:"cl",Approach:"cl",Imaging:"im",Drug:"dr",Operation:"op","Surgical basics":"op"};
+const CTKIND={Anatomy:"an",Clinical:"cl",Approach:"cl",Imaging:"im",Scans:"im","Normal scans":"im",Drug:"dr",Operation:"op","Surgical basics":"op"};
 function ctLevels(x,cols){if(!x.lv)return "";const C=cols.slice(0,x.lv.length);
  return `<div class="ct-lv" role="list">${x.lv.map((v,i)=>v?`<span role="listitem" class="${i===1?"me":""}"><small>${E(C[i]||"")}</small>${E(v)}</span>`:"").join("")}</div>`}
 /* how well the user knows each syllabus line: ST.cur[topic][part+line] = 1 confident, 2 to revise (synced) */
