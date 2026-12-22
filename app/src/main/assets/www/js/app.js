@@ -316,7 +316,8 @@ function diagramMuscles(){
   <text x="110" y="12" text-anchor="middle" font-size="11" fill="var(--muted)" font-family="Manrope,sans-serif">ANTERIOR COMMISSURE</text>
   <text x="330" y="12" text-anchor="middle" font-size="11" fill="var(--muted)" font-family="Manrope,sans-serif">ANTERIOR COMMISSURE</text></svg></div>`}
 function vRegion(){} /* the version in use is defined further down */
-document.addEventListener("click",e=>{const j=e.target.closest("[data-jump]");if(!j)return;e.preventDefault();const el=document.getElementById(j.dataset.jump);if(el)el.scrollIntoView({block:"start",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})});
+document.addEventListener("click",e=>{/* a plain #link would change the address, and the back logic would take that for a step back to Today */
+  const j=e.target.closest('[data-jump],a[href^="#"]');if(!j)return;e.preventDefault();const el=document.getElementById(j.dataset.jump||j.getAttribute("href").slice(1));if(el)el.scrollIntoView({block:"start",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})});
 
 /* ---------------- FIGURES VIEW ---------------- */
 let FIGF="all";
@@ -1463,7 +1464,7 @@ function vArea(a){const A=IAREAS[a];if(!A)return go("imaging");const L=lessons()
   const rd=ST.clr||{};
   V().innerHTML=`<div class="rhead"><button class="back" data-go="imaging" aria-label="Back">${ic("back",20)}</button>
    <div class="rt"><span class="eyebrow">Imaging · by area</span><h1 class="h1s">${esc(A.t)}</h1></div></div>
-  <nav class="iajump" aria-label="On this page"><a href="#ia-les">Lessons</a><a href="#ia-norm">Normal scans</a><a href="#ia-cond">Conditions</a><a href="#ia-prac">Practise</a></nav>
+  <nav class="iajump" aria-label="On this page"><button type="button" data-jump="ia-les">Lessons</button><button type="button" data-jump="ia-norm">Normal scans</button><button type="button" data-jump="ia-cond">Conditions</button><button type="button" data-jump="ia-prac">Practise</button></nav>
   <h2 class="msec" id="ia-les">Lessons <small>${L.filter(t=>rd[t.id]).length}/${L.length} read</small></h2>
   <div class="mrows">${L.map(lesRow).join("")}</div>
   <h2 class="msec" id="ia-norm">Normal scans <small>Learn these before the disease</small></h2>
