@@ -1417,7 +1417,7 @@ mark.xhl{background:rgba(255,200,0,.55);color:inherit;border-radius:3px;box-shad
 .svclean{opacity:0;transition:opacity .35s}.svclean.on{opacity:1}
 .svdim{fill:#05070A;opacity:0;transition:opacity .35s;pointer-events:none}.svdim.on{opacity:.6}
 .svring{fill:none;stroke:#F3E9D2;opacity:0;pointer-events:none}.svring.good{stroke:#62C493}.svring.bad{stroke:#F08088}
-.svring.show{animation:svring 2.4s ease forwards}.svring.still{opacity:1}
+.svring.show{animation:svring 2.4s ease forwards}.svring.still{opacity:1!important;animation:none!important}
 @keyframes svring{0%,55%{opacity:1}100%{opacity:0}}
 .svtap{fill:none;stroke:#fff;pointer-events:none;animation:svring 1.1s ease forwards}
 .svfull{position:absolute;top:10px;right:10px;width:36px;height:36px;border-radius:50%;border:0;background:rgba(10,12,16,.55);color:#fff;display:grid;place-items:center;cursor:pointer}
@@ -1507,3 +1507,31 @@ mark.xhl{background:rgba(255,200,0,.55);color:inherit;border-radius:3px;box-shad
 .iasr .mt small{display:block}
 .iacore{flex:none;font:700 10px var(--f-body);letter-spacing:.08em;text-transform:uppercase;padding:4px 7px;border-radius:6px;background:var(--brass-soft);color:var(--ink)}
 #ia-les,#ia-norm,#ia-cond,#ia-prac{scroll-margin-top:calc(var(--toph,61px) + 10px)}
+
+/* plane, test and window or sequence under every scan */
+.cinfo{margin:8px 2px 0;font-size:13.5px;font-weight:700;color:var(--ink)}
+.cview+.cinfo{margin:10px 2px 2px}
+.crow img{flex:none;width:44px;height:44px;object-fit:cover;border-radius:9px;background:#0C1216}
+.legend button.on{background:var(--brass-soft)}
+.legend .svb{width:26px;height:26px}
+.svimg .svbox,.spotimg .svbox{cursor:pointer}
+.spotimg .svbox{margin:0 auto}
+/* unknown cases */
+.unkhx{font:400 21px/1.35 var(--f-display);margin:2px 0 14px}
+.unkim{background:#0C1216;border-radius:16px;overflow:hidden}
+.unkim img{display:block;width:100%;max-height:min(58vh,560px);object-fit:contain}
+.unkt{display:flex;gap:8px;margin:10px 0 4px}
+.unkt button{flex:1;min-height:44px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);font:700 13.5px var(--f-body);cursor:pointer}
+.unkt button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.unkl{display:block;font:700 14px var(--f-body);margin:16px 2px 6px}
+#unkr,#unkd{width:100%;box-sizing:border-box;border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--ink);font:400 16px/1.45 var(--f-body);padding:12px 14px}
+#unkd{margin-bottom:14px}
+.unkme{border-color:var(--ink)}.unkme p{white-space:pre-wrap}
+.unkq{font:700 14px var(--f-body);margin:16px 2px 8px}
+.unks{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+.unks button{min-height:48px;border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--ink);font:700 14px var(--f-body);cursor:pointer}
+@media (min-width:760px){.unkg{display:grid;grid-template-columns:1fr 1fr;gap:20px}}
+/* the scans of a lesson */
+.imnow{margin:28px 0 8px}
+.imnow .eyebrow{display:block;margin:14px 2px 6px}
+.arx.arxs::before{content:"";display:inline-block;width:.72em;height:.72em;margin-right:.28em;border-radius:3px;background:currentColor;opacity:.55}
