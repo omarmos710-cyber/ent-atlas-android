@@ -1498,7 +1498,7 @@ mark.xhl{background:rgba(255,200,0,.55);color:inherit;border-radius:3px;box-shad
 .iabar{display:block;height:4px;border-radius:2px;background:var(--line);margin-top:8px;overflow:hidden}
 .iabar b{display:block;height:100%;background:var(--accent)}
 .iajump{display:flex;gap:8px;overflow-x:auto;margin:4px 0 6px;padding-bottom:2px}
-.iajump a{flex:none;padding:8px 12px;border:1px solid var(--line);border-radius:999px;font-size:13px;font-weight:700;color:var(--ink);text-decoration:none;background:var(--surface)}
+.iajump button{flex:none;padding:8px 12px;border:1px solid var(--line);border-radius:999px;font-size:13px;font-weight:700;color:var(--ink);text-decoration:none;background:var(--surface)}
 .iaser{display:grid;gap:8px}
 @media (min-width:760px){.iaser{grid-template-columns:1fr 1fr}}
 .iasr{display:flex;align-items:center;gap:12px;text-align:left;padding:10px;border:1px solid var(--line);border-radius:16px;background:var(--surface);color:var(--ink);font:inherit;cursor:pointer}
@@ -1551,3 +1551,4 @@ mark.xhl{background:rgba(255,200,0,.55);color:inherit;border-radius:3px;box-shad
 .svin{display:inline-block;vertical-align:0;margin:0 1px}.svin .svb{transform:scale(.8);margin:-3px}
 /* a scan without marks keeps its own height, or its lower part is cut off */
 .cview .cpic:not(.svbox) img{height:auto!important;max-height:min(58vh,560px)!important}
+[id^="ia-"]{scroll-margin-top:calc(72px + env(safe-area-inset-top,0px))}
