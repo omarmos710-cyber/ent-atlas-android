@@ -61,7 +61,7 @@ function enhance(id){const c=CMAP2[id];if(!c)return;const v=V(),car=v.querySelec
       rows=`<div class="svq"><span>${t?`Tap the <b>${h(lc(t[1]))}</b>`:queue.length?"Right":`Done: ${right} of ${asked} at the first try`}</span><span class="svsc">${right}/${asked}</span></div>`+
         a.f.map((f,i)=>{const done=!queue.includes(i)&&i!==target;return `<div class="svrow${done?" good":""}${i===target?" tgt":""}">${done||a.s==="k"?badge(a,f):`<span class="svb n q">?</span>`}<span class="svnm">${done?h(f[1]):i===target?"Find this one":"?"}</span></div>`}).join("")}
     else rows=a.f.map((f,i)=>`<button class="svrow${open===i?" on":""}" data-svi="${i}">${badge(a,f)}<span class="svnm">${h(f[1])}</span></button>`).join("");
-    const how=a.s==="k"?"From the book's arrows":a.s==="n"?"From the book's numbers":"From the atlas's marks";
+    const how=a.s==="k"?"From the book's arrows":a.s==="n"?"From the book's numbers":a.s==="h"?"Marked for this app":"From the atlas's marks";
     panel.innerHTML=`${tool}<div class="svlh"><h3>${mode==="quiz"?"Find it":"On this image"}</h3><span>${how}</span></div><div class="svrows">${rows}</div><p class="svhint" aria-live="polite">${h(hint||(mode==="quiz"?(a.c?"The book's arrows are gone: this is the clean scan from the book. Tap where each finding is.":"The names are hidden. Tap where each finding is."):"Tap a finding, or tap the scan."))}</p>`}
   function selF(i,tone){const vw=V_();if(!vw)return;vw.sel(i==null?[]:vw.a.f[i][2],tone)}
   function setSlide(i){if(i===cur)return;const old=V_();if(old){old.sel([]);old.clean(false)}cur=i;open=null;mode="learn";target=null;hint="";draw()}

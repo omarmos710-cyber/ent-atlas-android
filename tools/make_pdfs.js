@@ -181,11 +181,11 @@ const want=process.argv.slice(2),failed=[];
   // imaging key facts
   let conds='';
   if(V.conds||(V.ids&&V.ids.length)){conds=await p.evaluate(([rg,all,les,ids])=>{const L=ids?ids.map(x=>CONDS.find(c=>c.id===x)).filter(Boolean):CONDS.filter(c=>rg.includes(c.r));all=!ids;const core=ids?L:L.filter(c=>c.core),adv=ids?[]:L.filter(c=>!c.core);
-    const img=k=>{const v=IMG[k];return v?`<figure class="pk"><img src="${imSrc(k)}"><figcaption>${esc(v[3]||"")}<cite>${esc(SRC[v[4]]||"")}${v[5]?", "+esc(v[5]):""}</cite></figcaption></figure>`:""};
-    const pick=c=>{const o=c.imgs.filter(k=>!k.startsWith('dk')&&IMG[k]&&IMG[k][2]!=="Diagram").slice(0,1),d=c.imgs.filter(k=>k.startsWith('dk')&&IMG[k][2]!=="Diagram").slice(0,all?3:1);return o.concat(d)};
+    const img=k=>{const v=IMG[k];return v?`<figure class="pk"><img src="${imSrc(k)}"><figcaption>${v[6]?`<b>${esc(v[6])}.</b> `:""}${esc(v[3]||"")}<cite>${esc(SRC[v[4]]||"")}${v[5]?", "+esc(v[5]):""}</cite></figcaption></figure>`:""};
+    const pick=c=>c.imgs.filter(k=>IMG[k]&&!/Diagram|Photograph/.test(IMG[k][2])).slice(0,all?3:2);
     const card=c=>`<section class="pcond"><div class="pck">${esc((RMAP[c.r]||{}).name||"")} · ${esc(c.cat)}</div><h3>${esc(c.t)}</h3>
       ${c.kf?`<div class="pkf"><div><h4>Imaging findings</h4><ul>${c.kf.see.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div><div><h4>Top differentials</h4><ul>${c.kf.dd.map(x=>`<li>${esc(x)}</li>`).join("")}</ul><h4>Checklist</h4><ul>${c.kf.chk.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div></div>`:(c.pts&&c.pts.length?`<ul>${c.pts.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:"")}
-      <div class="pimgs">${pick(c).map(img).join("")}</div>${c.kf&&c.kf.pg?`<p class="psrc">Key facts after Koch, Hamilton, Hudgins and Harnsberger, Diagnostic Imaging: Head and Neck, 3rd ed., p. ${c.kf.pg}.</p>`:""}</section>`;
+      <div class="pimgs">${pick(c).map(img).join("")}</div>${c.kf&&c.kf.pg?`<p class="psrc">Key facts after Koch, Hamilton, Hudgins and Harnsberger, Diagnostic Imaging: Head and Neck, 3rd ed., p. ${c.kf.pg}.</p>`:c.kf&&c.kf.pg4?`<p class="psrc">Key facts after Koch and colleagues, Diagnostic Imaging: Head and Neck, 4th ed., p. ${c.kf.pg4}.</p>`:""}</section>`;
     const lesT=(les||[]).map(id=>ILES.find(x=>x[0]===id)).filter(Boolean);
     return `<section class="pimgch" id="imaging"><div class="pchead"><span>Imaging</span><h2>${all?"Core conditions":"On imaging"}</h2>
       <p>${all?"The common conditions every resident should recognise, each with its key imaging findings, top differentials, a short checklist and representative scans.":"The imaging of this topic: key findings, differentials and representative scans."+(lesT.length?` For the normal anatomy and a search pattern, see ${lesT.map(x=>`Lesson ${x[1]}, <i>${esc(x[3])}</i>`).join("; ")}.`:"")}</p></div>

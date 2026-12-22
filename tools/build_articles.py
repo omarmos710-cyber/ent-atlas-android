@@ -20,6 +20,7 @@ Authoring format (one file per topic, file name = topic id):
   !path Title ... !!    decision pathway: rows "Step or question | branch: outcome ; branch: outcome"
   Inline: **bold**, *term*, [[4.1]] cross-reference to a numbered heading,
           [[t:thyroid]] or [[t:thyroid|label]] link to another Clinical topic (title by default).
+          [[s:iac-nerves-t2~2|label]] link to slice 3 of a normal series, [[c:bell-palsy|label]] to an imaging condition.
 """
 import html, json, os, re, sys
 
@@ -90,6 +91,7 @@ def inline(s, refs):
             raise ValueError('unknown cross-reference [[%s]]' % n)
         return '<button type="button" class="arx" data-artgo="%s">%s</button>' % (refs[n], lab if lab else html.escape(AMB['rt'].get(n, n), quote=False) if AMB['on'] else n)
     s = re.sub(r'\[\[t:([a-z0-9_]+)(?:\|([^\]]+))?\]\]', topic_link, s)
+    s = re.sub(r'\[\[([sc]):([^\]|]+)\|([^\]]+)\]\]', scan_link, s)
     def named(m):
         key, lab = m.group(1).strip().lower(), m.group(2)
         n = AMB['by'].get(key)
@@ -118,7 +120,25 @@ def topic_link(m):
     return '<button type="button" class="arx arxt" data-go="cl:t-%s">%s</button>' % (tid, label or html.escape(topic_titles()[tid], quote=False))
 
 
+_SCANS = None
+def scan_link(m):
+    """[[s:series~slice|label]] and [[c:condition|label]]: links from a lesson to the app's own scans."""
+    global _SCANS
+    if _SCANS is None:
+        h = open(os.path.join(WWW, 'js', 'data.js'), encoding='utf-8').read(); dec = json.JSONDecoder()
+        get = lambda n: dec.raw_decode(h[h.index('const %s=' % n) + len(n) + 7:])[0]
+        _SCANS = ({x['id']: len(x['slices']) for x in get('SERIES')}, {x['id'] for x in get('CONDS')})
+    kind, key, label = m.groups()
+    if kind == 's':
+        sid, _, n = key.partition('~')
+        if sid not in _SCANS[0] or (n and int(n) >= _SCANS[0][sid]): raise ValueError('unknown scan link [[s:%s]]' % key)
+        return '<button type="button" class="arx arxs" data-go="series:%s">%s</button>' % (key, label)
+    if key not in _SCANS[1]: raise ValueError('unknown condition link [[c:%s]]' % key)
+    return '<button type="button" class="arx arxs" data-go="cond:%s">%s</button>' % (key, label)
+
+
 def plain(s):
+    s = re.sub(r'\[\[[sc]:[^\]|]+\|([^\]]+)\]\]', r'\1', s)
     s = re.sub(r'\[\[t:([a-z0-9_]+)(?:\|([^\]]+))?\]\]', lambda m: m.group(2) or topic_titles().get(m.group(1), ''), s)
     s = re.sub(r'\[\[[\d.]+\]\]|\s*\{(?:day|junior|senior|spec)\}', '', s)
     return re.sub(r'\s+', ' ', s.replace('**', '').replace('*', '')).strip()
@@ -402,7 +422,7 @@ def compile_one(tid, text):
             for k in keys:
                 if k not in IMGM: raise KeyError('%s: imaging image %s missing' % (tid, k))
             src = sorted({IMGM[k][4] for k in keys}); fign += 1
-            cite = '; '.join({'B': 'Dunnebier, Imaging for Otolaryngologists', 'E': 'ESR Modern Radiology, Head and Neck Imaging'}.get(x, x) for x in src)
+            cite = '; '.join({'B': 'Dunnebier, Imaging for Otolaryngologists', 'E': 'ESR Modern Radiology, Head and Neck Imaging', 'K': 'Koch, Diagnostic Imaging: Head and Neck, 3rd ed.', 'K4': 'Koch, Diagnostic Imaging: Head and Neck, 4th ed.', 'CK': 'Chapman and Koontz, Imaging Anatomy: Head and Neck'}.get(x, x) for x in src)
             meta['fx'].append({'n': fign, 'd': keys, 't': plain(cap.strip()), 'w': where(), 'c': cite})
             out.append('<figure class="arfig" id="a-f%d"><div class="%s">%s</div><figcaption><b>Figure %d</b>%s<cite>%s</cite></figcaption></figure>' % (
                 fign, 'pair' if len(keys) > 1 else 'one', ''.join('<button type="button" data-scan data-set="%s" data-i="%d"><img src="im/%s.webp" alt="" loading="lazy" decoding="async"></button>' % (','.join(keys), i, k) for i, k in enumerate(keys)), fign, inline(cap.strip(), refs), cite))

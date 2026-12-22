@@ -105,7 +105,7 @@ def main():
     try:
         import safetensors, tokenizers  # noqa: F401
     except ImportError:
-        print('WARNING smart search NOT rebuilt: pip install safetensors tokenizers numpy, then run tools/build_smart.py'
+        print('WARNING smart search NOT rebuilt: pip install safetensors "tokenizers<1" numpy, then run tools/build_smart.py'
               ' (the app switches smart search off until the vectors match search/full.js again)')
         return
     s = open(os.path.join(OUT, 'full.js'), encoding='utf-8').read()
