@@ -2134,6 +2134,8 @@ function collapsible(blocks,headOf,opts){
     b.classList.add("coll");h.classList.add("chead");h.setAttribute("role","button");h.setAttribute("tabindex","0");
     if(!h.querySelector(".pm2")){const pm=document.createElement("span");pm.className="pm2";pm.setAttribute("aria-hidden","true");h.appendChild(pm)}
     if(opts.meta){const m=opts.meta(b);if(m&&!h.querySelector(".cmeta")){const s=document.createElement("small");s.className="cmeta";s.textContent=m;h.insertBefore(s,h.querySelector(".star,.pm2"))}}
+    /* a closed table that holds picture icons shows one icon on its header */
+    const ai=[...body.querySelectorAll("td .arpi,th .arpi")];if(ai.length&&!h.querySelector(".arpi")){const c=ai[0].cloneNode(true);c.dataset.arpi=ai.map(x=>x.dataset.arpi).join(",");c.setAttribute("aria-label","Show the pictures of this table");h.insertBefore(c,h.querySelector(".cmeta,.star,.pm2"))}
     const on=OPENB[key]!=null?OPENB[key]:(opts.target&&b.id===opts.target)||(opts.openFirst&&i===0);
     set(b,on,false);b._key=key})}
 function set(b,on,anim){const body=b.querySelector(":scope>.cbody"),h=b.querySelector(":scope>.chead");if(!body)return;
