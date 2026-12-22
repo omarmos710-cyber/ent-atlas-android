@@ -907,7 +907,7 @@ const SIDE=[["home","Today"],["search","Search"],["atlas","Anatomy"],["cl:home",
 $("#tabs").innerHTML=TABS5.map(([v,l])=>v==="search"?`<button class="tab tabq" data-go="search" aria-label="Search"><span class="tabqi">${ic("search")}</span></button>`:`<button class="tab" data-go="${v}">${ic(v)}${l}</button>`).join("");
 document.querySelectorAll("#side .tab").forEach(b=>b.remove());
 $("#side").insertAdjacentHTML("beforeend",SIDE.map(([v,l])=>`<button class="tab" data-go="${v}">${ic(v)}${l}</button>`).join(""));
-const TABOF={home:"home",atlas:"atlas",region:"atlas",tracer:"atlas",study:"study",cards:"study",drill:"study",order:"study",mistakes:"study",quiz:"study",figures:"atlas",cl:"cl:home",imaging:"imaging",iarea:"imaging",series:"imaging",cond:"imaging",spot:"imaging",howto:"imaging",more:"home",tables:"atlas",saved:"home",search:"search"};
+const TABOF={ipath:"imaging",home:"home",atlas:"atlas",region:"atlas",tracer:"atlas",study:"study",cards:"study",drill:"study",order:"study",mistakes:"study",quiz:"study",figures:"atlas",cl:"cl:home",imaging:"imaging",iarea:"imaging",series:"imaging",cond:"imaging",spot:"imaging",howto:"imaging",more:"home",tables:"atlas",saved:"home",search:"search"};
 function markTabs(base){const t=TABOF[base]||"home";
   document.querySelectorAll("#tabs .tab").forEach(b=>b.setAttribute("aria-current",String(b.dataset.go===t)));
   document.querySelectorAll("#side .tab").forEach(b=>b.setAttribute("aria-current",String(b.dataset.go===base||(base==="region"&&b.dataset.go==="atlas")||(["cards","drill","order","mistakes"].includes(base)&&b.dataset.go==="study")||(base==="saved"&&b.dataset.go==="more"))))}
@@ -1250,6 +1250,9 @@ const regSeries=r=>SERIES.filter(s=>inReg(s,r)).sort((a,b)=>(a.r===r?0:1)-(b.r==
 function regionHasImaging(r){return regConds(r).length+regSeries(r).length>0}
 const MODCLS=m=>/^MRI/.test(m)?"mri":m==="CT"||m==="CBCT"?"ct":/Ultra/.test(m)?"us":/X-ray|Barium|Sialo|Angio/.test(m)?"xr":/PET/.test(m)?"pet":"dg";
 const modChip=m=>m?`<span class="mod ${MODCLS(m)}">${esc(m)}</span>`:"";
+const condHay=c=>c._h||(c._h=[c.t,c.ddx||"",c.hx||"",c.cat||"",(c.kf?c.kf.see.concat(c.kf.dd):[]).join(" ")].join(" ").toLowerCase());
+const condHit=(c,q)=>q.toLowerCase().split(/\s+/).filter(Boolean).every(w=>condHay(c).includes(w));
+const condSort=q=>(a,b)=>(b.t.toLowerCase().includes(q)-a.t.toLowerCase().includes(q))||(b.core||0)-(a.core||0)||a.t.localeCompare(b.t);
 const scanInfo=k=>(IMG[k]&&(IMG[k][6]||IMG[k][2]))||"";
 const condMods=c=>[...new Set(c.imgs.map(k=>IMG[k][2]).filter(Boolean))];
 const srcTag=c=>[...new Set(c.src.map(s=>s==="B"?"Dunnebier":s==="E"?"ESR":"Koch"))].join(" + ");
@@ -1275,7 +1278,7 @@ function seriesCard(s){const n=s.slices.length,th=s.slices.filter((_,i)=>n<=5||i
 function condCard(c){const k=c.imgs[0],mods=condMods(c).slice(0,2);
   return `<button class="ccard" data-go="cond:${c.id}">${k?`<img src="${imSrc(k)}" alt="" loading="lazy">`:`<span class="noimg"></span>`}<span class="cc"><strong>${esc(c.t)}</strong><span class="mods">${c.core?`<span class="mod core">Core</span>`:""}${mods.map(modChip).join("")}</span></span></button>`}
 function condListHTML(list,cat,q){const cats=CATORD.filter(x=>list.some(c=>c.cat===x));
-  const f=list.filter(c=>(cat==="all"||c.cat===cat)&&(!q||(c.t+" "+c.ddx).toLowerCase().includes(q.toLowerCase()))).sort((a,b)=>(b.core||0)-(a.core||0));
+  const f=list.filter(c=>(cat==="all"||c.cat===cat)&&(!q||condHit(c,q))).sort(q?condSort(q.toLowerCase()):(a,b)=>(b.core||0)-(a.core||0));
   const groups=cat==="all"?cats.map(x=>[x,f.filter(c=>c.cat===x)]).filter(g=>g[1].length):[[cat,f]];
   return `<div class="gchips imgcats" role="group" aria-label="Category"><button class="chip" data-icat="all" aria-pressed="${cat==="all"}">All · ${list.length}</button>${cats.map(x=>`<button class="chip" data-icat="${esc(x)}" aria-pressed="${cat===x}">${esc(x)} · ${list.filter(c=>c.cat===x).length}</button>`).join("")}</div>
    ${groups.map(([g,cs])=>`${cat==="all"?`<h3 class="eyebrow cgroup">${esc(g)}</h3>`:""}<div class="cgrid">${cs.map(condCard).join("")}</div>`).join("")||`<p class="empty">No conditions match.</p>`}`}
@@ -1308,7 +1311,7 @@ function vSeries(id){const s=SMAP[id];if(!s)return go("imaging");if(SV.id!==id)S
    <div class="rt"><span class="eyebrow">${esc(RMAP[s.r]?RMAP[s.r].name:"Imaging")} · normal anatomy</span><h1 class="h1s">${esc(s.t)}</h1></div></div>
    <div class="svgrid"><div class="svmain">
     <div class="svimg"><button class="svpic" data-scan data-set="${s.slices.map(z=>z.k).join(",")}" data-i="${SV.i}" aria-label="Open full screen"><img src="${imSrc(x.k)}" alt="${esc(x.t)}"></button>
-     <span class="svtag">${s.src==="B"?"Slice":"Image"} ${SV.i+1} of ${n}</span></div>
+     </div><p class="svtag">${s.src==="B"?"Slice":"Image"} ${SV.i+1} of ${n}</p>
     ${n>1?`<div class="svnav"><button class="svarrow" data-sv="-1" aria-label="Previous" ${SV.i?"":"disabled"}>${s.dir&&/cranial/.test(s.dir)?"↑":"‹"}</button>
      <div class="svticks">${s.slices.map((z,j)=>`<button data-svj="${j}" aria-label="${s.src==="B"?"Slice":"Image"} ${j+1}" class="${j===SV.i?"on":j<SV.i?"past":""}"></button>`).join("")}</div>
      <button class="svarrow" data-sv="1" aria-label="Next" ${SV.i<n-1?"":"disabled"}>${s.dir&&/cranial/.test(s.dir)?"↓":"›"}</button></div>`:""}
@@ -1361,7 +1364,7 @@ function vCond(id){const c=CMAP2[id];if(!c)return go("imaging");
    </div><div class="cside">
    ${c.kf?`<section class="card csec kfcard"><h2>Key facts</h2>${c.hx?`<h3>Typical patient</h3><p>${esc(c.hx)}</p>`:""}<h3>What you see</h3><ul>${c.kf.see.map(p=>`<li>${esc(p)}</li>`).join("")}</ul><h3>Put in the report</h3><ul class="chk">${c.kf.chk.map(p=>`<li>${esc(p)}</li>`).join("")}</ul></section>`:""}
    ${condLes(c)}
-   ${c.pts&&c.pts.length?`<section class="card csec"><h2>${c.kf?"More to look for":"Look for"}</h2><ul>${c.pts.map(p=>`<li>${esc(p)}</li>`).join("")}</ul></section>`:""}
+   ${c.pts&&c.pts.length?`<section class="card csec"><h2>Good to know</h2><ul>${c.pts.map(p=>`<li>${esc(p)}</li>`).join("")}</ul></section>`:""}
    ${c.ddx||c.kf?`<section class="card csec"><h2>Differential diagnosis</h2>${ddxHTML(c,dd)}</section>`:""}
    ${c.paras&&c.paras.length?`<details class="card csec" ${!c.pts.length?"open":""}><summary><h2>Background</h2></summary>${c.paras.map(p=>`<p>${esc(p)}</p>`).join("")}</details>`:""}
    ${c.esr&&c.esr.paras.length?`<details class="card csec" ${!c.pts.length&&!c.paras.length?"open":""}><summary><h2>From the ESR atlas</h2></summary>${c.esr.paras.map(p=>`<p>${esc(p)}</p>`).join("")}</details>`:""}
@@ -1375,7 +1378,7 @@ function vCond(id){const c=CMAP2[id];if(!c)return go("imaging");
 document.addEventListener("click",e=>{const j=e.target.closest("[data-cjump]");if(j){const car=$(".ccar");car.scrollTo({left:car.clientWidth*+j.dataset.cjump,behavior:"smooth"})}});
 
 /* ---------- how to read ---------- */
-const MRISIG=[["Water, CSF","Dark","Very bright","Dark"],["Fat","Bright","Bright","Bright"],["Watery mucus","Dark","Bright","Dark"],["Protein-rich mucus","Bright","Bright","Bright"],["Concentrated (inspissated) mucus","Dark","Dark","Dark"],["Tumour","Intermediate (as muscle)","Bright","Enhances"],["Air and cortical bone","No signal","No signal","No signal"]];
+const MRISIG=[["Water, CSF","Dark","Very bright","Dark"],["Fat","Bright","Bright","Bright"],["Watery mucus","Dark","Bright","Dark"],["Protein-rich mucus","Bright","Bright","Bright"],["Concentrated (inspissated) mucus","Dark","Dark","Dark"],["Tumour","Intermediate (as muscle)","Intermediate (most)","Enhances"],["Air and cortical bone","No signal","No signal","No signal"]];
 const MRIPATH=[["Abscess","Dark","Bright","Rim (capsule)"],["Cholesteatoma","Dark to intermediate","Intermediate to bright","No central enhancement; restricts diffusion"],["Cholesterol granuloma","Bright","Bright (dark rim)","Sometimes capsule"],["Epidermoid cyst","Dark to intermediate","Bright, like CSF","None"],["Arachnoid cyst","Dark","Bright, like CSF","None"],["Schwannoma","Dark to intermediate","Intermediate to bright","Strong"],["Meningioma","Intermediate","Intermediate (to bright)","Strong"],["Paraganglioma","Dark to intermediate","Heterogeneous, flow voids","Strong ('salt and pepper')"],["Juvenile angiofibroma","Intermediate","Bright, flow voids","Strong"],["Pleomorphic adenoma","Dark","Bright (dark capsule)","Moderate"],["Warthin tumour","Dark","Bright","Non-cystic parts"],["Lipoma","Bright, like fat","Bright, like fat (suppresses on fat-sat)","None"],["Mucocele","Dark (watery) or bright (proteinaceous)","Bright (watery) or dark (concentrated)","Rim"],["Fungal sinusitis","Dark","Dark (concretions)","Voids"],["Sinusitis / retention cyst","Dark","Very bright","Mucosal rim"],["Petrositis","Dark to intermediate","Bright","Heterogeneous"],["Labyrinthitis","Dark to slightly bright","Slightly bright","Enhances"],["Thrombosis (subacute)","Bright","Bright","No central enhancement"]];
 function vHowto(id){
   if(id==="mri"){V().innerHTML=`<div class="rhead"><button class="back" data-go="imaging" aria-label="Back">${ic("back",20)}</button><div class="rt"><span class="eyebrow">How to read</span><h1 class="h1s">MRI signal: bright or dark?</h1></div></div>
@@ -1390,7 +1393,7 @@ function tblHTML(title,head,rows){return `<section class="tbl"><header><h3>${esc
 
 /* ---------- imaging course (lessons are clinical-engine articles in group "imgl") ---------- */
 const IPARTS={found:["Foundations","How each test works, and how to describe what you see"],ear:["Ear and skull base","Normal anatomy first, then a fixed search pattern"],nose:["Nose, sinuses and orbit","Normal anatomy first, then a fixed search pattern"],neck:["The neck","Spaces, larynx, mouth, nodes and glands"],pat:["Putting it together","Cancer, the treated neck, trauma and children"]};
-/*ILES*/const ILES=[["im_ct",1,"found","CT for the ENT surgeon","Hounsfield units, windows, bone and soft-tissue reconstructions, contrast, cone-beam CT, dose and artefacts."],["im_mri",2,"found","MRI made simple","T1, T2, fat suppression, gadolinium, diffusion and the heavily T2-weighted sequences, with what is bright and dark on each."],["im_us",3,"found","Ultrasound of the neck","The words, the normal neck, and how to read a node, a thyroid nodule, a salivary lump and a parathyroid adenoma."],["im_film",4,"found","Plain films and swallow studies","The neck film in a child with stridor, swallowed and inhaled foreign bodies, the panoramic dental film, barium swallow and videofluoroscopy."],["im_nuc",5,"found","PET-CT and nuclear scans","What FDG shows, the normal uptake that fools beginners, and how to read thyroid and parathyroid scans."],["im_test",6,"found","Choosing the test","Which test answers which question: ultrasound, CT, MRI, PET-CT, swallow studies, angiography and nuclear medicine."],["im_desc",7,"found","Describing a lesion and reading a report","A vocabulary and an order for every scan: site and space, size, margins, density or signal, enhancement, spread and nodes."],["im_tb",8,"ear","The temporal bone on CT","A slice-by-slice tour of the normal ear in axial and coronal planes, a checklist for every scan, and how cholesteatoma, otosclerosis, dehiscence and fractures change the picture."],["im_iac",9,"ear","The inner ear, IAC and CPA on MRI","The scan for asymmetric hearing loss: the four nerves, the fluid of the labyrinth, a reading checklist, and the lesions behind nearly every positive study."],["im_skb",10,"ear","The skull base and its foramina","The three floors, the foramina that matter, the pterygopalatine fossa and perineural spread, and the lesions of the petrous apex, clivus and jugular foramen."],["im_sin",11,"nose","Sinus CT before surgery","Drainage pathways, the variants that change surgery, the CLOSE checklist, Lund–Mackay scoring, and how to read hyperdense, unilateral and invasive disease."],["im_orb",12,"nose","The orbit","The compartments of the orbit, the imaging of sinusitis complications and cavernous sinus thrombosis, blowout fractures, thyroid eye disease and the masses an ENT surgeon meets."],["im_spaces",13,"neck","The neck by spaces","The fascial spaces of the suprahyoid and infrahyoid neck, what each contains, the parapharyngeal displacement rule, and how infection spreads."],["im_lx",14,"neck","The larynx and hypopharynx","Finding the level of each slice, the normal wall thickness, the pre-epiglottic and paraglottic spaces, cartilage invasion, staging by site, and vocal cord paralysis, laryngocele and trauma."],["im_oral",15,"neck","The oral cavity and oropharynx","The four areas of the oral cavity, what to report for tongue, floor of mouth and gum cancers, the HPV cystic node, dental infection and the mylohyoid, ranula and the denervated tongue."],["im_nodes",16,"neck","Lymph nodes","The imaging levels from their landmarks, the features of a malignant node, reading the nodes back to the primary, the cystic node, and the reactive, suppurative, tuberculous and lymphomatous mimics."],["im_glands",17,"neck","Thyroid and salivary glands","Ultrasound grading of thyroid nodules, when to add CT, parathyroid localisation, the facial nerve plane in the parotid, benign and malignant salivary tumours, and gland versus node."],["im_ca",18,"pat","Reading a head and neck cancer scan","One routine for every staging scan: choosing the modality, the primary and its T4 structures, perineural spread, nodes and extranodal extension, the chest and second primaries, and the unknown primary."],["im_post",19,"pat","The treated neck","Baseline timing, the appearance of neck dissections and flaps, expected changes after radiotherapy, the signs of recurrence, NI-RADS, and osteoradionecrosis and other complications."],["im_trauma",20,"pat","Trauma","Facial buttresses and fracture patterns (Le Fort, zygomaticomaxillary, nasoorbitoethmoid, frontal sinus, mandible), temporal bone fractures, laryngeal trauma and penetrating neck injury."],["im_paeds",21,"pat","The child's head and neck","Choosing tests for children, neck lumps by position, vascular anomalies, the newborn nose, midline nasal masses, and imaging the deaf child."]];/*/ILES*/
+/*ILES*/const ILES=[["im_start",1,"found","Which way round is the picture?","Right and left, the three planes, one ear or the other, and how to know which level you are on. Ten minutes."],["im_ct",2,"found","CT for the ENT surgeon","Hounsfield units, windows, bone and soft-tissue reconstructions, contrast, cone-beam CT, dose and artefacts."],["im_mri",3,"found","MRI made simple","T1, T2, fat suppression, gadolinium, diffusion and the heavily T2-weighted sequences, with what is bright and dark on each."],["im_us",4,"found","Ultrasound of the neck","The words, the normal neck, and how to read a node, a thyroid nodule, a salivary lump and a parathyroid adenoma."],["im_film",5,"found","Plain films and swallow studies","The neck film in a child with stridor, swallowed and inhaled foreign bodies, the panoramic dental film, barium swallow and videofluoroscopy."],["im_nuc",6,"found","PET-CT and nuclear scans","What FDG shows, the normal uptake that fools beginners, and how to read thyroid and parathyroid scans."],["im_test",7,"found","Choosing the test","Which test answers which question: ultrasound, CT, MRI, PET-CT, swallow studies, angiography and nuclear medicine."],["im_desc",8,"found","Describing a lesion and reading a report","A vocabulary and an order for every scan: site and space, size, margins, density or signal, enhancement, spread and nodes."],["im_tb",9,"ear","The normal temporal bone on CT","A slice-by-slice tour of the normal ear in axial and coronal planes, a checklist for every scan, and the normal variants not to call disease."],["im_tbd",10,"ear","Temporal bone CT: the common diseases","Fluid or cholesteatoma, the five cholesteatoma questions, otosclerosis, dehiscence, infection, pulsatile tinnitus, fractures and the congenital ear."],["im_iac",11,"ear","The inner ear, IAC and CPA on MRI","The scan for asymmetric hearing loss: the four nerves, the fluid of the labyrinth, a reading checklist, and the lesions behind nearly every positive study."],["im_skb",12,"ear","The skull base and its foramina","The three floors, the foramina that matter, the pterygopalatine fossa and perineural spread, and the lesions of the petrous apex, clivus and jugular foramen."],["im_sin",13,"nose","Sinus CT before surgery","Drainage pathways, the variants that change surgery, and the CLOSE checklist."],["im_sind",14,"nose","Sinus CT: reading the disease","Lund–Mackay scoring, polyps, dense contents and fungus, disease on one side, harmless findings, and the emergencies."],["im_orb",15,"nose","The orbit","The compartments of the orbit, the imaging of sinusitis complications and cavernous sinus thrombosis, blowout fractures, thyroid eye disease and the masses an ENT surgeon meets."],["im_spaces",16,"neck","The neck by spaces","The fascial spaces of the suprahyoid and infrahyoid neck, what each contains, the parapharyngeal displacement rule, and how infection spreads."],["im_lx",17,"neck","The larynx and hypopharynx","Finding the level of each slice, the normal wall thickness, the pre-epiglottic and paraglottic spaces, cartilage invasion, staging by site, and vocal cord paralysis, laryngocele and trauma."],["im_oral",18,"neck","The oral cavity and oropharynx","The four areas of the oral cavity, what to report for tongue, floor of mouth and gum cancers, the HPV cystic node, dental infection and the mylohyoid, ranula and the denervated tongue."],["im_nodes",19,"neck","Lymph nodes","The imaging levels from their landmarks, the features of a malignant node, reading the nodes back to the primary, the cystic node, and the reactive, suppurative, tuberculous and lymphomatous mimics."],["im_glands",20,"neck","Thyroid and salivary glands","Ultrasound grading of thyroid nodules, when to add CT, parathyroid localisation, the facial nerve plane in the parotid, benign and malignant salivary tumours, and gland versus node."],["im_ca",21,"pat","Reading a head and neck cancer scan","One routine for every staging scan: choosing the modality, the primary and its T4 structures, perineural spread, nodes and extranodal extension, the chest and second primaries, and the unknown primary."],["im_post",22,"pat","The treated neck","Baseline timing, the appearance of neck dissections and flaps, expected changes after radiotherapy, the signs of recurrence, NI-RADS, and osteoradionecrosis and other complications."],["im_trauma",23,"pat","Trauma","Facial buttresses and fracture patterns (Le Fort, zygomaticomaxillary, nasoorbitoethmoid, frontal sinus, mandible), temporal bone fractures, laryngeal trauma and penetrating neck injury."],["im_paeds",24,"pat","The child's head and neck","Choosing tests for children, neck lumps by position, vascular anomalies, the newborn nose, midline nasal masses, and imaging the deaf child."]];/*/ILES*/
 /* quiet folding groups: remember which are open for the session */
 window.FOLDS=window.FOLDS||{};
 window.fold=function(key,title,meta,inner,opts){opts=opts||{};const open=FOLDS[key]!==undefined?FOLDS[key]:!!opts.open;
@@ -1415,12 +1418,25 @@ const SERMORE=s=>s.src==="E"||["temporal-bone-stenvers","skull-base-other-views"
 const areaSeries=a=>SERIES.filter(s=>IAREAS[a].regs.includes(s.r)).sort((x,y)=>(SERMORE(x)?1:0)-(SERMORE(y)?1:0)||IAREAS[a].regs.indexOf(x.r)-IAREAS[a].regs.indexOf(y.r));
 const serRow=s=>`<button class="iasr" data-go="series:${s.id}"><span class="iath">${s.slices.slice(0,2).map(x=>`<img src="${imSrc(x.k)}" alt="" loading="lazy">`).join("")}</span><span class="mt">${esc(s.t)}<small>${s.slices.length} ${s.slices.length>1?"scans":"scan"}</small></span></button>`;
 const lesRow=t=>{const rd=(ST.clr||{})[t.id];return `<button class="mrow${rd?" done":""}" data-go="cl:t-${t.id}"><span class="mn">${rd?ic("check",15):t.les}</span><span class="mt">${esc(t.t)}</span></button>`};
+/* a short path for someone with a radiology meeting soon */
+const IPATH=[["Day 1","How to hold a scan",["im_start","im_ct"],["neck-axial-ct"],[]],
+ ["Day 2","The ear",["im_tb"],["temporal-bone-axial-ct"],["cholesteatoma-of-the-middle-ear","vestibular-schwannoma","otomastoiditis-and-its-complications"]],
+ ["Day 3","The sinuses",["im_sin"],["sinuses-coronal-ct"],["maxillary-sinusitis","unilateral-nasal-polyps","subperiosteal-orbital-abscess"]],
+ ["Day 4","The neck",["im_spaces"],["neck-spaces-normal"],["abscess-of-the-neck","parapharyngeal-abscess","branchial-cleft-cyst"]],
+ ["Day 5","Larynx and nodes",["im_nodes"],["larynx-levels-ct"],["glottic-tumor","supraglottic-tumor","nodal-metastasis"]],
+ ["Day 6","Say it aloud",["im_desc"],["neck-nodes-normal"],["blow-out-fracture","croup-epiglottitis","foreign-bodies"]]];
+function vIpath(){const rd=ST.clr||{},L=lessons();
+  V().innerHTML=`<div class="rhead"><button class="back" data-go="imaging" aria-label="Back">${ic("back",20)}</button><div class="rt"><span class="eyebrow">Imaging · short path</span><h1 class="h1s">Meeting next week</h1></div></div>
+  <p class="lede">Six evenings: one or two lessons, one normal series, three conditions. Enough to follow the discussion and describe a scan in order.</p>
+  ${IPATH.map(([d,t,ls,ss,cs])=>`<h2 class="msec">${d} · ${esc(t)}</h2><div class="mrows">${ls.map(i=>L.find(x=>x.id===i)).filter(Boolean).map(lesRow).join("")}${ss.map(i=>SMAP[i]).filter(Boolean).map(s=>`<button class="mrow crow" data-go="series:${s.id}"><img src="${imSrc(s.slices[0].k)}" alt="" loading="lazy"><span class="mt">${esc(s.t)}<small>Normal · hide the names and test yourself</small></span></button>`).join("")}${cs.map(i=>CMAP2[i]).filter(Boolean).map(c=>condRow(c)).join("")}</div>`).join("")}
+  <h2 class="msec">The day before</h2><div class="mrows"><button class="mrow" data-go="unk"><span class="mn">${ic("test",16)}</span><span class="mt">Three unknown cases<small>Write the report first, then compare</small></span></button><button class="mrow" data-spot="all" data-mode="mix"><span class="mn">${ic("quiz",16)}</span><span class="mt">Ten mixed questions<small>Diagnoses and structures</small></span></button></div>`}
 function vImaging(){const acc=ST.spot&&ST.spot.n?Math.round(100*ST.spot.r/ST.spot.n):null;
   const L=lessons(),rd=ST.clr||{},n=L.filter(t=>rd[t.id]).length,nx=L.find(t=>!rd[t.id]);
   const mods=["CT","MRI","X-ray","Barium swallow","Ultrasound","PET-CT"];
   const part=k=>L.filter(t=>t.part===k);
   V().innerHTML=`<div class="mhead"><span class="eyebrow">Imaging</span><h1>Read the scan</h1></div>
   ${nx?`<button class="mhero" data-go="cl:t-${nx.id}"><span class="eyebrow">${n?"Continue":"Start here"} · Lesson ${nx.les} of ${L.length}</span><strong>${esc(nx.t)}</strong><span class="mhs">${esc(nx.one)}</span><span class="mhbar"><i style="width:${100*n/L.length}%"></i></span></button>`:`<p class="mnote">All ${L.length} lessons read.</p>`}
+  <button class="mrow ipathrow" data-go="ipath"><span class="mn">${ic("test",16)}</span><span class="mt">Meeting next week?<small>The short path: six evenings</small></span></button>
   <h2 class="msec">1 · The basics <small>${part("found").filter(t=>rd[t.id]).length}/${part("found").length} read</small></h2>
   <div class="mrows">${part("found").map(lesRow).join("")}
    <button class="mrow" data-go="howto:mri"><span class="mn">${ic("tables",16)}</span><span class="mt">MRI signal table<small>What is bright, what is dark</small></span></button></div>
@@ -1431,7 +1447,7 @@ function vImaging(){const acc=ST.spot&&ST.spot.n?Math.round(100*ST.spot.r/ST.spo
   <div class="mrows">${part("pat").map(lesRow).join("")}</div>
   <h2 class="msec">Practise</h2>
   <div class="mrows">
-   <button class="mrow" data-spot="all" data-mode="dx"><span class="mn">${ic("quiz",16)}</span><span class="mt">Spot diagnosis<small>${acc!=null?`${acc}% of ${ST.spot.n} so far`:"Ten scans without arrows, four choices each"}</small></span></button>
+   <button class="mrow" data-spot="all" data-mode="dx"><span class="mn">${ic("quiz",16)}</span><span class="mt">Spot diagnosis<small>${acc!=null?`${acc}% of ${ST.spot.n} so far`:"Ten scans of common conditions, four choices each"}</small></span></button>
    <button class="mrow" data-spot="all" data-mode="anat"><span class="mn">${ic("drill",16)}</span><span class="mt">Name the structure<small>A ring marks it on a normal CT or MRI</small></span></button>
    <button class="mrow" data-go="unk"><span class="mn">${ic("test",16)}</span><span class="mt">Unknown cases<small>A patient and a clean scan. Write your report, then compare</small></span></button>
   </div>
@@ -1464,12 +1480,12 @@ function vArea(a){const A=IAREAS[a];if(!A)return go("imaging");const L=lessons()
   <div class="mrows">${A.pdf.map(([k,t])=>`<button class="mrow" data-pdf="imc_${k}" data-pdfname="The ENT Companion - Imaging conditions - ${t}"><span class="mn">${ic("pdf",14)}</span><span class="mt">Imaging conditions: ${esc(t)}<small>Each lesson has its own PDF inside it</small></span></button>`).join("")}</div>`}
 const condRow=(c,sub)=>`<button class="mrow crow" data-go="cond:${c.id}">${c.imgs[0]?`<img src="${imSrc(c.imgs[0])}" alt="" loading="lazy">`:""}<span class="mt">${esc(c.t)}<small>${esc(sub||c.cat)}</small></span></button>`;
 function areaList(a){const q=AQ.toLowerCase(),A=IAREAS[a];const all=areaConds(a);
-  if(q){const l=all.filter(c=>(c.t+" "+c.ddx).toLowerCase().includes(q)).sort((x,y)=>(y.core||0)-(x.core||0)||x.t.localeCompare(y.t));return l.length?`<div class="mrows">${l.map(c=>condRow(c)).join("")}</div>`:`<p class="empty">No conditions match.</p>`}
+  if(q){const l=all.filter(c=>condHit(c,q)).sort(condSort(q));return l.length?`<div class="mrows">${l.map(c=>condRow(c)).join("")}</div>`:`<p class="empty">No conditions match.</p>`}
   return A.regs.filter(r=>RMAP[r]).map(r=>{const cs=all.filter(c=>c.r===r&&c.core).sort((x,y)=>x.t.localeCompare(y.t));if(!cs.length)return "";
     return fold("iar-"+r,esc(RMAP[r].name),`${cs.length}`,`<div class="mrows">${cs.map(c=>condRow(c)).join("")}</div>`)}).join("")}
 function rareList(a){const cs=areaConds(a).filter(c=>!c.core).sort((x,y)=>x.t.localeCompare(y.t));return cs.length?`<h2 class="msec">Library</h2>`+fold("iarare-"+a,"Less common conditions",`${cs.length}`,`<div class="mrows">${cs.map(c=>condRow(c,(RMAP[c.r]||{}).name)).join("")}</div>`):""}
 document.addEventListener("input",e=>{if(e.target.id==="aq"){AQ=e.target.value;$("#alist").innerHTML=areaList(e.target.dataset.area)}});
-function hubList(){const q=HUBQ.toLowerCase();const l=CONDS.filter(c=>(!q||(c.t+" "+c.ddx).toLowerCase().includes(q))&&(HUBMOD==="all"||condMods(c).some(m=>m.startsWith(HUBMOD)))).sort((a,b)=>a.t.localeCompare(b.t));
+function hubList(){const q=HUBQ.toLowerCase();const l=CONDS.filter(c=>(!q||condHit(c,q))&&(HUBMOD==="all"||condMods(c).some(m=>m.startsWith(HUBMOD)))).sort(q?condSort(q):(a,b)=>a.t.localeCompare(b.t));
   if(!l.length)return `<p class="empty">No conditions match.</p>`;const co=l.filter(c=>c.core),ad=l.filter(c=>!c.core);
   const rows=cs=>`<div class="mrows">${cs.map(c=>`<button class="mrow" data-go="cond:${c.id}"><span class="mt">${esc(c.t)}<small>${esc((RMAP[c.r]||{}).name||"")}</small></span></button>`).join("")}</div>`;
   if(q||HUBMOD!=="all")return rows(l);
@@ -1501,37 +1517,43 @@ const SPOTFAM=[["cholesteatoma-of-the-middle-ear","congenital-cholesteatoma","la
 const spotKin=(a,b)=>SPOTFAM.some(f=>f.includes(a)&&f.includes(b));
 const spotImgs=c=>c.imgs.filter(k=>IMG[k]&&!/Diagram|Photograph/.test(IMG[k][2]));
 /* lesson id -> its normal series; its conditions are the ones filed under the lesson (c.les) */
-const LESSER={im_ct:["temporal-bone-axial-ct","sinuses-coronal-ct","neck-axial-ct"],im_mri:["iac-nerves-t2","inner-ear-iac-axial-t1c","neck-spaces-normal"],im_test:["neck-nodes-normal","swallowing-contrast-radiography"],im_desc:["neck-axial-ct","neck-spaces-normal"],im_us:["neck-nodes-normal"],im_film:["airway-films-normal","swallowing-contrast-radiography","sinuses-plain-radiographs"],im_nuc:[],
+const LESSER={im_start:["neck-axial-ct","temporal-bone-axial-ct","sinuses-coronal-ct"],im_tbd:["middle-ear-facial-nerve-ct"],im_sind:["sinuses-coronal-ct"],im_ct:["temporal-bone-axial-ct","sinuses-coronal-ct","neck-axial-ct"],im_mri:["iac-nerves-t2","inner-ear-iac-axial-t1c","neck-spaces-normal"],im_test:["neck-nodes-normal","swallowing-contrast-radiography"],im_desc:["neck-axial-ct","neck-spaces-normal"],im_us:["neck-nodes-normal"],im_film:["airway-films-normal","swallowing-contrast-radiography","sinuses-plain-radiographs"],im_nuc:["pet-normal"],
  im_tb:["temporal-bone-axial-ct","temporal-bone-coronal-ct","middle-ear-facial-nerve-ct","temporal-bone-stenvers"],im_iac:["iac-nerves-t2","inner-ear-iac-axial-t2","inner-ear-iac-axial-t1","inner-ear-iac-axial-t1c"],im_skb:["skull-base-axial-ct","skull-base-coronal-ct","skull-base-other-views"],
  im_sin:["sinus-drainage-ct","sinuses-coronal-ct","sinuses-axial-ct","sinuses-sagittal-ct","sinonasal-variants"],im_orb:["orbit-normal","sinuses-coronal-ct"],im_spaces:["neck-spaces-normal","neck-axial-ct","neck-coronal-ct"],im_lx:["larynx-levels-ct","neck-axial-ct"],im_oral:["mouth-jaws-tmj"],im_nodes:["neck-nodes-normal"],
- im_glands:["parotid-normal","esr-thyroid"],im_ca:["larynx-levels-ct","neck-nodes-normal"],im_post:["neck-axial-ct"],im_trauma:["mouth-jaws-tmj","sinuses-coronal-ct"],im_paeds:["airway-films-normal","iac-nerves-t2"]};
+ im_glands:["parotid-normal","esr-thyroid"],im_ca:["larynx-levels-ct","neck-nodes-normal"],im_post:["neck-axial-ct","pet-normal"],im_trauma:["mouth-jaws-tmj","sinuses-coronal-ct"],im_paeds:["airway-films-normal","iac-nerves-t2"]};
 /* basics lessons have no conditions of their own: which conditions to ask about, and which kind of scan */
-const LESCOND={im_ct:[null,/^CT/],im_mri:[null,/^MRI/],im_test:[null,/./],im_desc:[null,/./],im_us:[["reactive-node","tb-nodes","warthin","parathyroid-adenoma","thyroid-nodule","thyroid-cancer","fibromatosis-colli","lemierre","infantile-haemangioma","lingual-thyroid","lymphadenitis-colli"],/Ultrasound/],
+const LESCOND={im_start:[[],/^$/],im_ct:[null,/^CT/],im_mri:[null,/^MRI/],im_test:[null,/./],im_desc:[null,/./],im_us:[["reactive-node","tb-nodes","warthin","parathyroid-adenoma","thyroid-nodule","thyroid-cancer","fibromatosis-colli","lemierre","infantile-haemangioma","lingual-thyroid","lymphadenitis-colli"],/Ultrasound/],
  im_film:[["croup-epiglottitis","subglottic-haemangioma","retropharyngeal-abscess","foreign-bodies","adenoid-hypertrophy","aspiration","zenker-diverticulum-1","jaw-cysts","esophageal-passage-disorders"],/X-ray|Barium/],im_nuc:[["parathyroid-adenoma","thyroid-nodule","thyroid-cancer","warthin","nodal-metastasis"],/PET|Nuclear/]};
 const isLes=r=>typeof r==="string"&&r.startsWith("im_");
 const lesCond=(c,id)=>LESCOND[id]?(LESCOND[id][0]?LESCOND[id][0].includes(c.id):!!c.core)&&c.imgs.some(k=>LESCOND[id][1].test(IMG[k][2])):c.les===id;
+const scanKind=k=>{const m=IMG[k][2]||"";return /Barium/.test(m)?"B":/X-ray/.test(m)?"X":/Ultra/.test(m)?"U":/PET|Nuclear/.test(m)?"P":"C"};
+const unmarked=l=>{const a=l.filter(k=>typeof ANNO!=="undefined"&&ANNO[k]&&(ANNO[k].c||ANNO[k].s==="h"&&!/^dk/.test(k)));return a.length?a:l};
 const lesImgs=(c,r)=>{const l=spotImgs(c);return isLes(r)&&LESCOND[r]?l.filter(k=>LESCOND[r][1].test(IMG[k][2])):l.slice(0,4)};
-function startSpot(r,mode){const qs=[];const inR=o=>r==="all"||(isLes(r)?(o.slices?(LESSER[r]||[]).includes(o.id):lesCond(o,r)):IAREAS[r]?IAREAS[r].regs.some(x=>inReg(o,x)):inReg(o,r));const cs=CONDS.filter(c=>spotImgs(c).length&&inR(c));
+function startSpot(r,mode){const qs=[];const inR=o=>r==="all"||(isLes(r)?(o.slices?(LESSER[r]||[]).includes(o.id):lesCond(o,r)):IAREAS[r]?IAREAS[r].regs.some(x=>inReg(o,x)):inReg(o,r));const cs=CONDS.filter(c=>spotImgs(c).length&&inR(c)&&(mode==="rare"?!c.core:c.core));
   const NOANAT=/^bk4_15/;   /* sagittal brain slices */
   const sl=[];SERIES.forEach(s=>{if(!inR(s)||s.id==="skull-base-other-views")return;const all=[...new Set(s.slices.flatMap(x=>(x.leg||[]).map(l=>l[1])))];s.slices.forEach(x=>{if(!NOANAT.test(x.k)&&x.leg&&x.leg.length>=2&&all.length>=4)sl.push([s,x,all])})});
-  const nDx=mode==="anat"?0:mode==="dx"?10:sl.length?Math.min(7,cs.length):Math.min(10,cs.length),nAn=mode==="dx"?0:10-nDx;
+  const nDx=mode==="anat"?0:mode==="dx"||mode==="rare"?10:sl.length?Math.min(7,cs.length):Math.min(10,cs.length),nAn=mode==="dx"||mode==="rare"?0:10-nDx;
   const pickC=n=>{const co=shuffle7(cs.filter(c=>c.core)),ad=shuffle7(cs.filter(c=>!c.core)),nc=Math.min(co.length,Math.round(n*.8));return shuffle7(co.slice(0,nc).concat(ad.slice(0,n-nc)).concat(co.slice(nc)).slice(0,n))};
-  pickC(nDx).forEach(c=>{const im=lesImgs(c,r),k=im[Math.floor(Math.random()*im.length)];
-    const ok=o=>o.id!==c.id&&o.t!==c.t&&!spotKin(o.id,c.id);
-    let pool=CONDS.filter(o=>ok(o)&&(o.r===c.r||(c.also||[]).includes(o.r)));if(pool.length<3)pool=pool.concat(CONDS.filter(o=>ok(o)&&o.cat===c.cat&&!pool.includes(o)));
-    const cp=pool.filter(o=>o.core);if(cp.length>=3)pool=cp;
+  pickC(nDx).forEach(c=>{const im=unmarked(lesImgs(c,r)),k=im[Math.floor(Math.random()*im.length)];
+    const kd=scanKind(k),ok=o=>o.id!==c.id&&o.t!==c.t&&!spotKin(o.id,c.id)&&spotImgs(o).some(z=>scanKind(z)===kd);
+    let pool=CONDS.filter(o=>ok(o)&&(o.r===c.r||(c.also||[]).includes(o.r)));if(new Set(pool.map(o=>o.t)).size<3)pool=pool.concat(CONDS.filter(o=>ok(o)&&(kd!=="C"||o.cat===c.cat)&&!pool.includes(o)));if(new Set(pool.map(o=>o.t)).size<3)pool=pool.concat(CONDS.filter(o=>o.id!==c.id&&o.t!==c.t&&!spotKin(o.id,c.id)&&o.core&&!pool.includes(o)));
+    if(mode!=="rare"){const cp=pool.filter(o=>o.core);if(new Set(cp.map(o=>o.t)).size>=3)pool=cp}
     const pk=[];shuffle7(pool).forEach(o=>{if(pk.length<3&&!pk.some(p=>p.t===o.t))pk.push(o)});
     qs.push({type:"dx",c:c.id,k,opts:shuffle7([c.t].concat(pk.map(o=>o.t))),ans:c.t})});
   shuffle7(sl).slice(0,nAn).forEach(([s,x,all])=>{const j=Math.floor(Math.random()*x.leg.length),[num,t]=x.leg[j];
-    const near=shuffle7(x.leg.filter((_,i)=>i!==j).map(l=>l[1])),far=shuffle7(all.filter(y=>y!==t&&!near.includes(y)));
-    const others=[...new Set(near.concat(far))].filter(y=>y!==t).slice(0,3);qs.push({type:"anat",s:s.id,k:x.k,num,opts:shuffle7([t].concat(others)),ans:t,fig:x.fig})});
+    const an=typeof ANNO!=="undefined"&&ANNO[x.k],me=an&&an.f.find(f=>f[1]===t),lim=IMG[x.k][0]*.16,close=n=>{const o=me&&an.f.find(f=>f[1]===n);return !!o&&o[2].some(p=>Math.hypot(p[0]-me[2][0][0],p[1]-me[2][0][1])<lim)};
+    const here=x.leg.map(l=>l[1]),near=shuffle7(here.filter((n,i)=>i!==j&&!close(n))),far=shuffle7(all.filter(y=>y!==t&&!here.includes(y)&&!spotSame(y,t)));
+    const others=[...new Set(near.concat(far))].filter(y=>y!==t&&!spotSame(y,t)).slice(0,3);if(others.length<3)return;qs.push({type:"anat",s:s.id,k:x.k,num,opts:shuffle7([t].concat(others)),ans:t,fig:x.fig})});
   SPOT={r,mode,qs:shuffle7(qs),i:0,right:0,a:null};if(!SPOT.qs.length)toast("No scans for that yet")}
+/* two names for one structure ("Internal carotid artery" and "Internal carotid arteries") never face each other */
+const spotCore=s=>s.toLowerCase().replace(/\([^)]*\)/g,"").replace(/\b(right|left|the|of|and|a|part|region|area|muscle|normal|large)\b/g," ").replace(/ies\b/g,"y").replace(/es\b|s\b/g,"").replace(/[^a-z ]+/g," ").replace(/\s+/g," ").trim();
+function spotSame(a,b){const x=spotCore(a),y=spotCore(b);return !x||!y||x===y||x.includes(y)||y.includes(x)}
 const legIndex=(k,num,t)=>{const a=typeof ANNO!=="undefined"&&ANNO[k];if(!a)return -1;let i=a.f.findIndex(f=>f[1]===t);if(i<0&&a.s!=="k")i=a.f.findIndex(f=>String(f[0])===String(num));return i};
 function vSpot(){if(!SPOT||!SPOT.qs.length){startSpot("all","mix")}
   const S=SPOT,q=S.qs[S.i];
   if(!q){const pct=Math.round(100*S.right/S.qs.length);V().innerHTML=`<div class="hero"><span class="eyebrow">Spot diagnosis · done</span><h1>${S.right} of ${S.qs.length}</h1><p class="lede">${pct>=80?"Excellent reading.":pct>=50?"Good. Review the ones you missed below.":"Keep at it: open the condition pages for the misses."}</p></div>
     <div class="prows">${S.qs.map((x,i)=>`<button class="prow" ${x.type==="dx"?`data-go="cond:${x.c}"`:`data-go="series:${x.s}"`}><span class="pn ${x.ok?"c3":"c1"}">${x.ok?"✓":"✕"}</span><span class="pt"><strong>${esc(x.ans)}</strong><small>${x.type==="dx"?"Diagnosis":"Normal scan · "+esc(SMAP[x.s].t)}</small></span>${ic("chev",18)}</button>`).join("")}</div>
-    <div class="actions"><button class="btn primary" data-spot="${S.r}" data-mode="${S.mode}">Ten more</button>${isLes(S.r)?`<button class="btn" data-go="cl:t-${S.r}">Back to the lesson</button>`:`<button class="btn" data-go="imaging">Imaging</button>`}</div>`;return}
+    <div class="actions"><button class="btn primary" data-spot="${S.r}" data-mode="${S.mode}">Ten more</button>${S.mode!=="anat"&&!isLes(S.r)&&(S.mode==="rare"||CONDS.some(c=>!c.core&&spotImgs(c).length&&(S.r==="all"||(IAREAS[S.r]?IAREAS[S.r].regs.some(x=>inReg(c,x)):inReg(c,S.r)))))?`<button class="btn" data-spot="${S.r}" data-mode="${S.mode==="rare"?"dx":"rare"}">${S.mode==="rare"?"Common conditions":"Harder: less common conditions"}</button>`:""}${isLes(S.r)?`<button class="btn" data-go="cl:t-${S.r}">Back to the lesson</button>`:`<button class="btn" data-go="imaging">Imaging</button>`}</div>`;return}
   const c=q.type==="dx"?CMAP2[q.c]:null;
   V().innerHTML=`<div class="spothead"><span class="eyebrow">${q.type==="dx"?"Spot diagnosis":"Name the structure"} · ${S.i+1} of ${S.qs.length}${S.r!=="all"&&RMAP[S.r]?" · "+esc(RMAP[S.r].name):IAREAS[S.r]?" · "+esc(IAREAS[S.r].t):isLes(S.r)?" · "+esc((ILES.find(x=>x[0]===S.r)||[])[3]||""):""}</span><button class="linkbtn" data-go="imaging">End</button></div>
    <div class="qbar"><i style="width:${100*S.i/S.qs.length}%"></i></div>
@@ -1540,19 +1562,19 @@ function vSpot(){if(!SPOT||!SPOT.qs.length){startSpot("all","mix")}
    <div><p class="spotq">${q.type==="dx"?"Which diagnosis fits this image best?":legIndex(q.k,q.num,q.ans)>=0?"What is inside the ring?":`What is structure <b>number ${q.num}</b>?`}</p>
    <div class="opts">${q.opts.map((o,i)=>{let cls="";if(S.a!=null){if(o===q.ans)cls="ok";else if(i===S.a)cls="bad"}return `<button class="opt ${cls}" data-sopt="${i}" ${S.a!=null?"disabled":""}>${esc(o)}</button>`}).join("")}</div>
    ${S.a!=null?`<div class="card csec explain"><strong class="${q.ok?"okt":"badt"}">${q.ok?"Correct.":"Not quite: "+esc(q.ans)+"."}</strong>
-     ${q.type==="dx"?`<p>${esc(IMG[q.k][3]||"")}</p>${c&&c.pts&&c.pts[0]?`<p class="lede small">${esc(c.pts[0])}</p>`:""}<div class="trchips"><button class="chip big anat" data-go="cond:${q.c}">Open ${esc(q.ans)}</button></div>`
+     ${q.type==="dx"?`${c&&c.kf?`<p><b>Why ${esc(q.ans)}:</b> ${c.kf.see.slice(0,2).map(esc).join(". ")}.</p>`:""}${!q.ok?(()=>{const w=CONDS.find(z=>z.t===q.opts[S.a]);return w&&w.kf?`<p><b>${esc(w.t)} would show:</b> ${esc(w.kf.see[0])}.</p>`:""})():""}<p class="lede small">${esc(IMG[q.k][3]||"")}</p><div class="trchips"><button class="chip big anat" data-go="cond:${q.c}">Open ${esc(q.ans)}</button></div>`
        :`<p class="lede small">${esc(SMAP[q.s].t)} · ${esc(q.fig)}</p><div class="trchips"><button class="chip big norm" data-go="series:${q.s}">Open the series</button></div>`}</div>
      <button class="btn primary wide" data-snext>${S.i+1<S.qs.length?"Next scan":"See results"}</button>`:""}
    </div></div>`;
   const X=globalThis.SVX,box=V().querySelector(".spotimg");if(X&&ANNO[q.k]&&box){const old=box.querySelector("button");const h=document.createElement("div");h.className="svbox spotsv";old.replaceWith(h);const vw=X.scan(q.k,h,"sq");
-    if(q.type==="anat"){vw.clean(true);const j=legIndex(q.k,q.num,q.ans);if(j>=0){vw.sel(vw.a.f[j][2].slice(0,1));vw.svg.querySelectorAll(".svring").forEach(c=>c.classList.add("still"))}}else if(S.a==null)vw.clean(true)}}
+    if(q.type==="anat"){vw.clean(true);const j=legIndex(q.k,q.num,q.ans);if(j>=0){vw.sel(vw.a.f[j][2].slice(0,1),"",.62);vw.svg.querySelectorAll(".svring").forEach(c=>c.classList.add("still"))}}else if(S.a==null)vw.clean(true)}}
 document.addEventListener("click",e=>{
   const o=e.target.closest("[data-sopt]");if(o&&SPOT&&SPOT.a==null){const q=SPOT.qs[SPOT.i];SPOT.a=+o.dataset.sopt;q.ok=q.opts[SPOT.a]===q.ans;if(q.ok)SPOT.right++;
     ST.spot=ST.spot||{n:0,r:0,by:{}};ST.spot.n++;if(q.ok)ST.spot.r++;const rr=q.type==="dx"?CMAP2[q.c].r:SMAP[q.s].r;const b=ST.spot.by[rr]=ST.spot.by[rr]||[0,0];b[1]++;if(q.ok)b[0]++;save();vSpot();return}
   if(e.target.closest("[data-snext]")&&SPOT){SPOT.i++;SPOT.a=null;vSpot();window.scrollTo(0,0)}});
 
 /* ---------- routes ---------- */
-EXTRA.imaging=vImaging;EXTRA.iarea=vArea;EXTRA.series=vSeries;EXTRA.cond=vCond;EXTRA.howto=vHowto;EXTRA.spot=vSpot;
+EXTRA.imaging=vImaging;EXTRA.ipath=vIpath;EXTRA.iarea=vArea;EXTRA.series=vSeries;EXTRA.cond=vCond;EXTRA.howto=vHowto;EXTRA.spot=vSpot;
 /* region back buttons land on the Imaging tab */
 document.addEventListener("click",e=>{const b=e.target.closest("[data-rtab-go]");if(b&&b.dataset.go&&b.dataset.go.startsWith("region:")){RTABREG=b.dataset.go.split(":")[1];RTAB="imaging"}},true);
 
@@ -1982,6 +2004,7 @@ vQuiz=function(){
   if(a!=null)requestAnimationFrame(()=>{const ex=document.querySelector(".qexp");if(ex)ex.scrollIntoView({block:"nearest",behavior:"smooth"})})};
 
 /* condition page: dark viewer, slide dots, then tabs */
+let CFIT=null;window.addEventListener("resize",()=>CFIT&&CFIT());
 const _vCond13=vCond;
 vCond=function(id){_vCond13.apply(this,arguments);const c=CMAP2[id];if(!c)return;const v=V();
   const car=v.querySelector(".ccar"),keys=c.imgs;
@@ -1989,14 +2012,16 @@ vCond=function(id){_vCond13.apply(this,arguments);const c=CMAP2[id];if(!c)return
     const th=v.querySelector(".cthumbs");const dots=document.createElement("div");dots.className="cdots";
     dots.innerHTML=keys.length>1?keys.map((k,i)=>`<button data-cjump="${i}" aria-label="Image ${i+1}" class="${i?"":"on"}"><i></i></button>`).join("")+`<span class="cnum">1 / ${keys.length}</span>`:"";
     if(th)th.replaceWith(dots);else car.after(dots)}
+  /* the viewer is as tall as the scan on show, not as the tallest one */
+  const fit=i=>{const s=car&&car.children[i],k=keys[i];if(!s||!k)return;const cap=Math.min(innerHeight*.58,560),h=Math.min(cap,car.clientWidth*IMG[k][1]/IMG[k][0]);if(h>40)car.style.height=h+"px"};
+  if(car){[...car.querySelectorAll(".cpic img")].forEach((m,i)=>{m.width=IMG[keys[i]][0];m.height=IMG[keys[i]][1]});fit(0);CFIT=()=>{if(car.isConnected)fit(Math.round(car.scrollLeft/Math.max(1,car.clientWidth)))}}
   const side=v.querySelector(".cside");if(!side)return;
   const tabs=[];const cap=k=>IMG[k]&&IMG[k][3]||"";
   if(keys.length)tabs.push(["Caption",`<p class="cfind">${esc(cap(keys[0]))}</p>`]);
   const secs=[...side.querySelectorAll(".csec:not(.plain)")];
   secs.forEach(s=>{const h=s.querySelector("h2");const t=h?h.textContent:"";h&&h.closest("summary")?h.closest("summary").remove():h&&h.remove();
     let label=t==="Differential diagnosis"?"Differential":t==="From the ESR atlas"?"ESR atlas":t;
-    if(t==="More to look for")label="Look for";
-    if(t==="Look for"||t==="More to look for"){const items=[...s.querySelectorAll("li")].map(li=>li.textContent);tabs.push([label,`<ol class="clook">${items.map((x,i)=>`<li><span>${i+1}</span><div>${esc(x)}</div></li>`).join("")}</ol>`])}
+    if(t==="Good to know"){const items=[...s.querySelectorAll("li")].map(li=>li.textContent);tabs.push([label,`<ol class="clook">${items.map((x,i)=>`<li><span>${i+1}</span><div>${esc(x)}</div></li>`).join("")}</ol>`])}
     else tabs.push([label,s.innerHTML]);s.remove()});
   if(!tabs.length)return;
   {const k=tabs.findIndex(x=>x[0]==="Key facts");if(k>0)tabs.unshift(tabs.splice(k,1)[0])}
@@ -2007,7 +2032,7 @@ vCond=function(id){_vCond13.apply(this,arguments);const c=CMAP2[id];if(!c)return
    <div class="cpanes">${tabs.map(([l,h],i)=>`<div class="cpane" ${i?"hidden":""}>${h}</div>`).join("")}</div>`;
   side.prepend(box);
   if(car){let ci=0;car.addEventListener("scroll",()=>{const i=Math.round(car.scrollLeft/Math.max(1,car.clientWidth));if(i===ci)return;ci=i;
-    v.querySelectorAll(".cdots button").forEach((b,j)=>b.classList.toggle("on",j===i));const cn=v.querySelector(".cnum");if(cn)cn.textContent=`${i+1} / ${keys.length}`;const ln=v.querySelector(".cinfo");if(ln&&keys[i])ln.textContent=scanInfo(keys[i]);
+    fit(i);v.querySelectorAll(".cdots button").forEach((b,j)=>b.classList.toggle("on",j===i));const cn=v.querySelector(".cnum");if(cn)cn.textContent=`${i+1} / ${keys.length}`;const ln=v.querySelector(".cinfo");if(ln&&keys[i])ln.textContent=scanInfo(keys[i]);
     const f=v.querySelector(".cfind");if(f&&keys[i]){f.animate([{opacity:1},{opacity:0}],{duration:110}).onfinish=()=>{f.textContent=cap(keys[i]);f.animate([{opacity:0,transform:"translateY(4px)"},{opacity:1,transform:"none"}],{duration:260,easing:"cubic-bezier(.22,1,.36,1)"})}}},{passive:true})}};
 EXTRA.cond=vCond;
 document.addEventListener("click",e=>{const b=e.target.closest("[data-ctab]");if(!b)return;const box=b.closest(".ctabbox"),i=+b.dataset.ctab,panes=box.querySelectorAll(".cpane"),btns=box.querySelectorAll("[data-ctab]");

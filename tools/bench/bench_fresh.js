@@ -55,7 +55,7 @@ module.exports=[
 ["anatomy","lymphatic drainage of the larynx","an:larynx|lxanat",/supraglottis|glottis|subglottis|deep cervical/i],
 ["anatomy","development of the thyroid","an:thyroid|an:embryo",/foramen caecum|thyroglossal/i],
 ["anatomy","course of the facial nerve","an:facial|facial",/labyrinthine|geniculate|tympanic|mastoid/i],
-["imaging","ct before endoscopic sinus surgery","im_sin",/Keros|ostiomeatal|lamina|Onodi|anterior ethmoid/i],
+["imaging","ct before endoscopic sinus surgery","im_sin|im_sind",/Keros|ostiomeatal|lamina|Onodi|anterior ethmoid/i],
 ["imaging","mri for vestibular schwannoma","im_iac|vs",/gadolinium|enhanc|ice.?cream/i],
 ["imaging","imaging of deep neck abscess","im_spaces|deepneck",/contrast CT|rim|enhanc/i],
 ["imaging","ultrasound of thyroid nodule","im_glands|thyroid",/TI-?RADS|microcalcification|hypoechoic/i],

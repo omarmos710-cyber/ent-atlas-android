@@ -10,7 +10,7 @@ const GL={A:["\u279D","w","white arrow"],B:["\u279D","b","black arrow"],O:["\u21
 const SPOT=24;   /* spotlight radius on screen, in CSS pixels */
 const el=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e};
 const h=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const badge=(a,f)=>a.s==="k"?`<span class="svb ar ${GL[f[0]]?GL[f[0]][1]:"w"}" aria-label="${GL[f[0]]?GL[f[0]][2]:"arrow"}">${GL[f[0]]?GL[f[0]][0]:"\u279D"}</span>`
+const badge=(a,f)=>f[0]==="m"?`<span class="svb n e" aria-label="marked for this app">◎</span>`:a.s==="k"?`<span class="svb ar ${GL[f[0]]?GL[f[0]][1]:"w"}" aria-label="${GL[f[0]]?GL[f[0]][2]:"arrow"}">${GL[f[0]]?GL[f[0]][0]:"\u279D"}</span>`
   :`<span class="svb n${a.s==="e"?" e":""}">${h(f[0])}</span>`;
 const lc=s=>s&&s[0]===s[0].toUpperCase()&&s[1]&&s[1]!==s[1].toUpperCase()?s[0].toLowerCase()+s.slice(1):s;
 
@@ -29,14 +29,14 @@ function scan(key,host,uid){const a=ANNO[key],im=IMG[key],w=im[0],H=im[1];
   const unit=()=>{const r=svg.getBoundingClientRect();return r.width?Math.max(w/r.width,H/r.height):1};
   return {svg,a,key,
     clean(on){if(clean)clean.classList.toggle("on",!!on)},
-    sel(pts,tone){holes.innerHTML="";rings.innerHTML="";const u=unit(),r=SPOT*u;blur.setAttribute("stdDeviation",r*.16);
+    sel(pts,tone,z){holes.innerHTML="";rings.innerHTML="";const u=unit(),r=SPOT*u*(z||1);blur.setAttribute("stdDeviation",r*.16);
       dim.classList.toggle("on",pts.length>0);
       pts.forEach(p=>{el("circle",{cx:p[0],cy:p[1],r:r+3*u,fill:"#000"},holes);
         const c=el("circle",{cx:p[0],cy:p[1],r:r,class:"svring"+(tone?" "+tone:""),"stroke-width":1.4*u},rings);
         if(RM)c.classList.add("still");else requestAnimationFrame(()=>c.classList.add("show"))})},
     tap(pt,ev){const u=unit(),c=el("circle",{cx:pt[0],cy:pt[1],r:7*u,class:"svtap","stroke-width":1.4*u},rings);setTimeout(()=>c.remove(),1100)},
     at(ev){const p=svg.createSVGPoint();p.x=ev.clientX;p.y=ev.clientY;const q=p.matrixTransform(svg.getScreenCTM().inverse());return [q.x,q.y]},
-    near(pt){const lim=SPOT*unit()*1.6;let best=null,bd=1e9;
+    near(pt,z){const lim=SPOT*unit()*(z||1.6);let best=null,bd=1e9;
       a.f.forEach((f,i)=>f[2].forEach(p=>{const d=Math.hypot(p[0]-pt[0],p[1]-pt[1]);if(d<bd){bd=d;best=i}}));return bd<=lim?best:null}}}
 
 function enhance(id){const c=CMAP2[id];if(!c)return;const v=V(),car=v.querySelector(".ccar");if(!car)return;
@@ -62,17 +62,22 @@ function enhance(id){const c=CMAP2[id];if(!c)return;const v=V(),car=v.querySelec
         a.f.map((f,i)=>{const done=!queue.includes(i)&&i!==target;return `<div class="svrow${done?" good":""}${i===target?" tgt":""}">${done||a.s==="k"?badge(a,f):`<span class="svb n q">?</span>`}<span class="svnm">${done?h(f[1]):i===target?"Find this one":"?"}</span></div>`}).join("")}
     else rows=a.f.map((f,i)=>`<button class="svrow${open===i?" on":""}" data-svi="${i}">${badge(a,f)}<span class="svnm">${h(f[1])}</span></button>`).join("");
     const how=a.s==="k"?"From the book's arrows":a.s==="n"?"From the book's numbers":a.s==="h"?"Marked for this app":"From the atlas's marks";
-    panel.innerHTML=`${tool}<div class="svlh"><h3>${mode==="quiz"?"Find it":"On this image"}</h3><span>${how}</span></div><div class="svrows">${rows}</div><p class="svhint" aria-live="polite">${h(hint||(mode==="quiz"?(a.c?"The book's arrows are gone: this is the clean scan from the book. Tap where each finding is.":"The names are hidden. Tap where each finding is."):"Tap a finding, or tap the scan."))}</p>`}
+    panel.innerHTML=`${tool}<div class="svlh"><h3>${mode==="quiz"?"Find it":"On this image"}</h3><span>${how}</span></div><div class="svrows">${rows}</div><p class="svhint" aria-live="polite">${h(hint||(mode==="quiz"?(a.c?"The arrows are gone. Tap where each finding is.":a.s==="h"&&!/^dk/.test(vw.key)?"Tap where each finding is.":"The book has no copy of this scan without its marks, so work out which mark is which."):"Tap a finding, or tap the scan."))}</p>`}
   function selF(i,tone){const vw=V_();if(!vw)return;vw.sel(i==null?[]:vw.a.f[i][2],tone)}
+  /* the nearest scan of this condition that has a copy without marks; otherwise the numbers or marks stay and only the names are hidden */
+  const okQ=i=>views[i]&&(views[i].a.c||views[i].a.s==="h"&&!/^dk/.test(keys[i]));
+  const findOn=()=>{if(okQ(cur))return cur;let b=-1;views.forEach((_,i)=>{if(okQ(i)&&(b<0||Math.abs(i-cur)<Math.abs(b-cur)))b=i});return b<0?cur:b};
+  function startQ(){const vw=V_();mode="quiz";vw.clean(true);queue=vw.a.f.map((_,i)=>i);right=0;asked=0;open=null;next()}
   function setSlide(i){if(i===cur)return;const old=V_();if(old){old.sel([]);old.clean(false)}cur=i;open=null;mode="learn";target=null;hint="";draw()}
   function next(){target=queue.length?queue.shift():null;miss=0;selF(null);hint="";draw()}
   panel.addEventListener("click",e=>{const b=e.target.closest("[data-scq],[data-svi],[data-scx]");if(!b)return;const vw=V_();if(!vw)return;
     if(b.dataset.scx){vw.sel([]);open=null;draw();globalThis.RCX[b.dataset.scx==="cmp"?"compare":"read"](vw.key,c);return}
+    if(b.dataset.scq==="quiz"&&mode!=="quiz"&&findOn()!==cur){const t=findOn();setSlide(t);car.scrollTo({left:car.children[t].offsetLeft-car.children[0].offsetLeft,behavior:"instant"});startQ();return}
     if(b.dataset.scq==="quiz"){if(mode==="quiz"){mode="learn";vw.clean(false);selF(null);hint="";draw();return}
-      mode="quiz";vw.clean(true);queue=vw.a.f.map((_,i)=>i);right=0;asked=0;open=null;next();return}
+      startQ();return}
     const i=+b.dataset.svi;open=open===i?null:i;selF(open);hint="";draw();
     if(open!=null){const r=vw.svg.getBoundingClientRect();if(r.top<60||r.bottom>innerHeight)vw.svg.scrollIntoView({behavior:RM?"auto":"smooth",block:"center"})}});
-  views.forEach((vw,i)=>{if(!vw)return;vw.svg.addEventListener("click",ev=>{if(i!==cur)setSlide(i);const pt=vw.at(ev),j=vw.near(pt);vw.tap(pt);
+  views.forEach((vw,i)=>{if(!vw)return;vw.svg.addEventListener("click",ev=>{if(i!==cur)setSlide(i);const pt=vw.at(ev),j=vw.near(pt,mode==="quiz"?1.15:0);vw.tap(pt);
     if(mode==="learn"){open=j;selF(j);hint=j==null?"Nothing marked there. Tap a finding in the list to see where it is.":"";draw();
       if(j!=null){const r=panel.querySelector(`[data-svi="${j}"]`);if(r)r.scrollIntoView({block:"nearest",behavior:RM?"auto":"smooth"})}return}
     if(target==null)return;const t=vw.a.f[target];

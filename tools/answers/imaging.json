@@ -394,12 +394,9 @@
     "*": "dx"
    },
    "s": {
-    "Scoring: Lund–Mackay": "lundmackay",
     "The skull base: Keros": "keros",
     "The ostiomeatal unit": "omu",
     "Cells and turbinates": "agger",
-    "Hyperdensity: think fungus or inspissated secretions": "hyperdense",
-    "Unilateral disease: exclude a tumour": "unisinus",
     "The anterior ethmoid artery": "aea",
     "The lamina papyracea": "lamina"
    }
@@ -437,6 +434,29 @@
    }
   },
   "cl:t-im_trauma": {
+   "e": "-",
+   "a": {
+    "*": "dx"
+   }
+  },
+  "cl:t-im_sind": {
+   "e": "-",
+   "a": {
+    "*": "dx"
+   },
+   "s": {
+    "Scoring: Lund–Mackay": "lundmackay",
+    "Hyperdensity: think fungus or inspissated secretions": "hyperdense",
+    "Unilateral disease: exclude a tumour": "unisinus"
+   }
+  },
+  "cl:t-im_tbd": {
+   "e": "-",
+   "a": {
+    "*": "dx"
+   }
+  },
+  "cl:t-im_start": {
    "e": "-",
    "a": {
     "*": "dx"

@@ -1,4 +1,4 @@
-@stand MRI does not measure density. It shows how hydrogen nuclei, mostly in water and fat, behave in a magnetic field, and each *sequence* weights the picture towards a different property. The result is a family of images of the same slice, each telling a different part of the story. Learning MRI is mostly learning which sequence answers which question, and the handful of tissues whose brightness gives the diagnosis away: fat, fluid, blood, pus, cholesteatoma and enhancing tumour.
+@stand MRI does not measure density. It shows how hydrogen nuclei, mostly in water and fat, behave in a magnetic field, and each **sequence** weights the picture towards a different property. The result is a family of images of the same slice, each telling a different part of the story. Learning MRI is mostly learning which sequence answers which question, and the handful of tissues whose brightness gives the diagnosis away: fat, fluid, blood, pus, cholesteatoma and enhancing tumour.
 
 # The basic sequences | What is bright, what is dark.
 ## T1 and T2
@@ -7,10 +7,13 @@
   - Shows fat planes clearly, so tumour infiltrating fat stands out as grey replacing white.
   - Shows marrow.
   - The baseline against which enhancement is judged.
-- **Bright on T1 before contrast** has a short list: fat, subacute blood (methaemoglobin), proteinaceous fluid, melanin and gadolinium.
+- **Bright on T1 before contrast** has a short list: fat, subacute blood (methaemoglobin), proteinaceous fluid and melanin. After an injection, gadolinium is bright too.
 
 On a **T2-weighted** image, **fluid is bright**. CSF, oedema, cysts, retained secretions and most inflammation are bright; most tumours are intermediate; fibrous tissue, calcification and air are dark. The quickest way to tell which is which: find the CSF. If it is white, the image is T2; if it is dark, it is T1.
 !draw mri-signal | Schematic brightness of common tissues on T1, T2, post-gadolinium T1 with fat suppression, and diffusion. Abscess and cholesteatoma are the two classic "bright on diffusion" lesions in ENT.
+## FLAIR: fluid turned dark
+- **FLAIR** is a T2 picture in which **free fluid (CSF) is made dark**, so oedema and disease beside the CSF stand out bright.
+- **In ENT:** the brain around an abscess, meningitis, an epidermoid (not fully dark, unlike an arachnoid cyst), and special delayed FLAIR for the inner ear.
 ## Fat suppression
 - **The problem:** fat is bright on T1 and fairly bright on T2, so it can hide oedema and enhancing tumour lying in fat (in the orbit, neck, skull base marrow).
 - **Fat suppression** removes its signal:
@@ -18,7 +21,7 @@ On a **T2-weighted** image, **fluid is bright**. CSF, oedema, cysts, retained se
   - **Fat-saturated T2** and **fat-saturated post-contrast T1:** standard in head and neck protocols, because enhancing tumour and perineural spread show as bright against dark fat.
 - **Methods:** STIR nulls fat reliably over large areas and is good for the orbit but cannot be used after gadolinium (enhancing tissue is nulled too); frequency-selective fat saturation (SPIR, chemical fat-sat) is used with post-contrast T1 but can fail near air and metal; Dixon water-fat separation is robust in the neck.
 ## Gadolinium
-Gadolinium agents are graded by their risk of nephrogenic systemic fibrosis in renal failure (linear ionic agents highest, macrocyclic lowest); most cases followed the high-risk group in patients with severe kidney disease.
+Gadolinium agents are graded by their risk of nephrogenic systemic fibrosis in renal failure (older linear agents such as gadodiamide highest, macrocyclic agents lowest); most cases followed the high-risk group in patients with severe kidney disease.
 - **How it works:** intravenous gadolinium shortens T1, so tissues with a blood supply or a broken blood–brain barrier become bright on T1.
 - **Post-gadolinium T1 with fat suppression** is the workhorse for tumours, inflammation, meningeal and **perineural spread**, and schwannomas in the IAC ([[t:vs]]).
 - **Always compare with the pre-contrast T1:** something bright *before* contrast is not enhancing.
