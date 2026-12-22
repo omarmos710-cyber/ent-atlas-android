@@ -39,8 +39,12 @@ function scan(key,host,uid){const a=ANNO[key],im=IMG[key],w=im[0],H=im[1];
     near(pt,z){const lim=SPOT*unit()*(z||1.6);let best=null,bd=1e9;
       a.f.forEach((f,i)=>f[2].forEach(p=>{const d=Math.hypot(p[0]-pt[0],p[1]-pt[1]);if(d<bd){bd=d;best=i}}));return bd<=lim?best:null}}}
 
+/* scans whose arrows are only printed: the caption, with the arrow drawn beside the thing it points to */
+const AR={"white arrow":"A","black arrow":"B","open arrow":"O","black open arrow":"X","curved arrow":"C","black curved arrow":"9"};
+const arrows=t=>h(t).replace(/\((white arrow|black arrow|open arrow|black open arrow|curved arrow|black curved arrow)\)/g,(m,n)=>`<span class="svin" role="img" aria-label="${n}">${badge({s:"k"},[AR[n]])}</span>`);
+
 function enhance(id){const c=CMAP2[id];if(!c)return;const v=V(),car=v.querySelector(".ccar");if(!car)return;
-  const keys=c.imgs,slides=[...car.querySelectorAll("figure.cslide")];if(!keys.some(k=>ANNO[k]))return;
+  const keys=c.imgs,slides=[...car.querySelectorAll("figure.cslide")];
   const views=[];
   slides.forEach((s,i)=>{const k=keys[i],btn=s.querySelector(".cpic");if(!ANNO[k]||!btn)return;
     const box=document.createElement("div");box.className="cpic svbox";btn.replaceWith(box);
@@ -52,7 +56,7 @@ function enhance(id){const c=CMAP2[id];if(!c)return;const v=V(),car=v.querySelec
   let cur=0,open=null,mode="learn",queue=[],target=null,miss=0,right=0,asked=0,hint="";
   const V_=()=>views[cur],A_=()=>V_()&&V_().a;
   function draw(){const vw=V_();
-    if(!vw){panel.innerHTML="";return}
+    if(!vw){const t=IMG[keys[cur]]&&IMG[keys[cur]][3];panel.innerHTML=t?`<div class="svlh"><h3>On this image</h3><span>${/arrow\)/.test(t)?"What each arrow shows":"From the book"}</span></div><p class="svtext">${arrows(t)}</p>`:"";return}
     const a=vw.a;
     const X=globalThis.RCX,k=vw.key,cmp=mode!=="quiz"&&X&&X.canCmp(k,c),rd=mode!=="quiz"&&X&&X.canRead(k,c);
     const tool=`<div class="svtools${cmp||rd?" three":""}"><button class="svtool${mode==="quiz"?" on":""}" data-scq="quiz"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg>${mode==="quiz"?"Back to the answers":"Find it yourself"}</button>${cmp?`<button class="svtool" data-scx="cmp"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="7.5" height="16" rx="2"/><rect x="13.5" y="4" width="7.5" height="16" rx="2"/></svg>Compare normal</button>`:""}${rd?`<button class="svtool" data-scx="read"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6h.01M4 12h.01M4 18h.01" stroke-width="3"/></svg>Step by step</button>`:""}</div>`;
@@ -72,7 +76,7 @@ function enhance(id){const c=CMAP2[id];if(!c)return;const v=V(),car=v.querySelec
   function next(){target=queue.length?queue.shift():null;miss=0;selF(null);hint="";draw()}
   panel.addEventListener("click",e=>{const b=e.target.closest("[data-scq],[data-svi],[data-scx]");if(!b)return;const vw=V_();if(!vw)return;
     if(b.dataset.scx){vw.sel([]);open=null;draw();globalThis.RCX[b.dataset.scx==="cmp"?"compare":"read"](vw.key,c);return}
-    if(b.dataset.scq==="quiz"&&mode!=="quiz"&&findOn()!==cur){const t=findOn();setSlide(t);car.scrollTo({left:car.children[t].offsetLeft-car.children[0].offsetLeft,behavior:"instant"});startQ();return}
+    if(b.dataset.scq==="quiz"&&mode!=="quiz"&&findOn()!==cur){const t=findOn();setSlide(t);car.scrollTo({left:car.children[t].offsetLeft-car.children[0].offsetLeft,behavior:"instant"});startQ();toast(`Moved to scan ${t+1}, which has no printed marks`);return}
     if(b.dataset.scq==="quiz"){if(mode==="quiz"){mode="learn";vw.clean(false);selF(null);hint="";draw();return}
       startQ();return}
     const i=+b.dataset.svi;open=open===i?null:i;selF(open);hint="";draw();
