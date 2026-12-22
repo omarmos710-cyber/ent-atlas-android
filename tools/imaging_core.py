@@ -7,8 +7,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 IDX = os.path.join(ROOT, 'app/src/main/assets/www/js/data.js')
 DI_OFF = 27
 # region -> default course lesson
-RLES = {'extear': 'im_tb', 'midear': 'im_tb', 'temporal': 'im_skb', 'inner': 'im_iac', 'facial': 'im_iac', 'trigeminal': 'im_skb',
-        'itf': 'im_skb', 'sinus': 'im_sin', 'nose': 'im_sin', 'orbit': 'im_orb', 'pharynx': 'im_oral', 'oral': 'im_oral',
+RLES = {'extear': 'im_tbd', 'midear': 'im_tbd', 'temporal': 'im_skb', 'inner': 'im_iac', 'facial': 'im_iac', 'trigeminal': 'im_skb',
+        'itf': 'im_skb', 'sinus': 'im_sind', 'nose': 'im_sind', 'orbit': 'im_orb', 'pharynx': 'im_oral', 'oral': 'im_oral',
         'neck': 'im_spaces', 'vessels': 'im_spaces', 'larynx': 'im_lx', 'salivary': 'im_glands', 'thyroid': 'im_glands'}
 LES_OVR = {'skull-base-fractures': 'im_trauma', 'luxation-of-the-ossicular-chain': 'im_trauma', 'anterior-skull-fractures': 'im_trauma',
            'blow-out-fracture': 'im_orb', 'laryngeal-trauma': 'im_trauma', 'fracture-of-the-nasal-bone-and-retention-cysts': 'im_trauma',
@@ -19,9 +19,9 @@ LES_OVR = {'skull-base-fractures': 'im_trauma', 'luxation-of-the-ossicular-chain
            'nasopharyngeal-carcinoma': 'im_ca', 'tonsillar-carcinoma': 'im_ca', 'oropharyngeal-tumor-base-of-tongue': 'im_ca',
            'squamous-cell-carcinoma-oral-cavity-oropharynx-a': 'im_ca', 'multiple-synchronous-malignancies': 'im_ca',
            'osteoradionecrosis': 'im_post', 'glomus-jugulare-tumor-paraganglioma': 'im_skb', 'pseudotumors-in-the-apex-of-the-petrous-bone': 'im_skb',
-           'otomastoiditis-and-its-complications': 'im_tb', 'dural-sinus-thrombosis': 'im_tb', 'labyrinthitis-ossificans': 'im_iac',
+           'otomastoiditis-and-its-complications': 'im_tbd', 'dural-sinus-thrombosis': 'im_tbd', 'labyrinthitis-ossificans': 'im_iac',
            'sinusitis-and-its-orbital-and-intracranial-compl': 'im_orb', 'orbital-cellulitis': 'im_orb', 'subperiosteal-orbital-abscess': 'im_orb',
-           'invasive-fungal-sinusitis': 'im_sin', 'abscess-of-the-neck': 'im_spaces', 'parapharyngeal-abscess': 'im_spaces',
+           'invasive-fungal-sinusitis': 'im_sind', 'abscess-of-the-neck': 'im_spaces', 'parapharyngeal-abscess': 'im_spaces',
            'carotid-body-paraganglioma': 'im_spaces', 'meningoencephalocele': 'im_skb', 'dural-defect-after-sinonasal-surgery': 'im_skb',
            'zenker-diverticulum-1': 'im_test', 'aspiration': 'im_test', 'esophageal-passage-disorders': 'im_test', 'foreign-bodies': 'im_test',
            'paralysis-of-the-recurrent-laryngeal-nerve': 'im_lx', 'tonsillar-abscess': 'im_spaces', 'adenoid-hypertrophy': 'im_paeds'}

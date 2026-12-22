@@ -64,8 +64,8 @@ T3
 5 =
 6 =
 7 =
-8 c:im_orb@Infection; c:im_sin
-9 c:im_orb@Infection; c:im_sin
+8 c:im_orb@Infection; c:im_sind
+9 c:im_orb@Infection; c:im_sind
 10 c:abs@Management
 11 =
 12 o:108; c:crs
@@ -279,7 +279,7 @@ T14
 0 r:midear; r:et
 1 c:audio@Overview
 2 c:om; c:csom; c:chole
-3 c:im_tb; c:chole@Diagnosis
+3 c:im_tbd; c:chole@Diagnosis
 4 c:om@Acute otitis media; c:om@Otitis media with effusion
 5 c:chole@Management; c:icc; c:mastoiditis
 6 c:rehab@Bone-conduction devices; c:rehab@Middle ear implants
@@ -289,7 +289,7 @@ T14
 10 c:audio@Bedside tests
 11 c:audio@Testing children
 12 c:audio@Impedance audiometry
-13 c:im_tb; c:icc@Diagnosis
+13 c:im_tbd; c:icc@Diagnosis
 14 c:mastoiditis@Diagnosis; c:icc@Diagnosis
 15 c:om@Acute otitis media; c:csom@Management
 16 c:mastoiditis@Management; c:icc@Management
@@ -324,7 +324,7 @@ T16
 3 c:rhinitis@Pathophysiology
 4 c:rhinitis@Allergic rhinitis
 5 c:rhinitis@Allergic rhinitis
-6 c:im_sin
+6 c:im_sind
 7 c:rhinitis@Allergic rhinitis; c:dr_immuno
 8 =
 9 =
@@ -347,7 +347,7 @@ T17
 7 =
 8 =
 9 =
-10 c:im_sin; c:ap_crust@Assessment
+10 c:im_sind; c:ap_crust@Assessment
 11 c:crs@Management
 12 c:congnose@Differential diagnosis; c:sinus_ca
 13 o:108; c:crs@Management
@@ -767,7 +767,7 @@ T35
 13 =
 14 =
 15 c:audio
-16 c:im_tb
+16 c:im_tbd
 17 o:125; c:oe@Acute diffuse otitis externa
 18 c:extca@Diagnosis
 19 c:extca@Malignant tumours of the pinna; o:161
@@ -789,7 +789,7 @@ T36
 8 =
 9 =
 10 =
-11 c:oe@Necrotising otitis externa; c:im_tb
+11 c:oe@Necrotising otitis externa; c:im_tbd
 12 c:oe@Acute diffuse otitis externa
 13 =
 14 o:125
@@ -810,7 +810,7 @@ T37
 11 =
 12 c:audio; c:vest
 13 c:audio; c:vest@Laboratory tests
-14 c:im_tb; c:im_trauma@The temporal bone
+14 c:im_tbd; c:im_trauma@The temporal bone
 15 c:csf@Diagnosis; c:tbfx@Diagnosis
 16 c:tbfx@Management ~
 17 =
@@ -838,7 +838,7 @@ T38
 9 =
 10 =
 11 c:audio
-12 c:im_tb; c:icc@Diagnosis
+12 c:im_tbd; c:icc@Diagnosis
 13 c:icc@Management ~
 14 c:anaes ~
 15 o:125
@@ -852,7 +852,7 @@ T39
 4 c:csom@Complications; c:chole@Complications; c:icc
 5 c:audio@Pure-tone audiometry; c:audio@Impedance audiometry
 6 c:audio@Speech audiometry; c:audio@Objective tests
-7 c:im_tb; c:chole@Diagnosis
+7 c:im_tbd; c:chole@Diagnosis
 8 c:csom@Management; c:dr_topear
 9 c:csom@Management; c:chole@Management
 10 =
@@ -861,7 +861,7 @@ T39
 13 =
 14 c:audio
 15 c:audio@Putting the tests together
-16 c:im_tb
+16 c:im_tbd
 17 o:125
 18 o:129
 19 c:earsurg@Myringotomy and grommets ~
@@ -897,7 +897,7 @@ T40
 21 =
 22 c:audio
 23 c:audio@Putting the tests together
-24 c:im_iac; c:im_tb
+24 c:im_iac; c:im_tbd
 25 c:hl@Assessment; c:ssnhl@Diagnosis
 26 =
 27 c:hl@Pathway ~
@@ -1058,7 +1058,7 @@ T47
 3 c:sinussurg@Endoscopic sinus surgery; o:108
 4 c:abs@Complications; c:crs@Complications
 5 c:sinussurg@Diagnostic nasal endoscopy
-6 c:im_sin; c:im_ct
+6 c:im_sin; c:im_sind; c:im_ct
 7 c:crs@Diagnosis
 8 c:dr_cophen; c:dr_cocaine
 9 c:sinussurg@Diagnostic nasal endoscopy
@@ -1086,7 +1086,7 @@ T48
 2 c:rhinitis@Pathophysiology
 3 c:rhinitis@Allergic rhinitis; c:afs@Allergic fungal rhinosinusitis
 4 c:rhinitis@Allergic rhinitis
-5 c:im_sin; c:im_ct
+5 c:im_sin; c:im_sind; c:im_ct
 6 c:rhinitis@Management; c:crs@Management
 7 c:sinussurg@Endoscopic sinus surgery; o:97
 8 c:gpa

@@ -27,7 +27,7 @@ vSeries=function(arg){let [id,n]=String(arg).split("~");
   if(a&&pic){const box=document.createElement("div");box.className="svbox";pic.replaceWith(box);VW=scan(k,box,"sn");box.insertAdjacentHTML("beforeend",fullBtn(s.slices.map(z=>z.k).join(","),SV.i));
     VW.svg.addEventListener("click",ev=>{if(SV.hide)return;const pt=VW.at(ev),j=VW.near(pt);VW.tap(pt);if(j==null){HL=-1;show();return}const f=a.f[j];HL=legOf().findIndex(l=>l[1]===f[1]||(a.s!=="k"&&String(l[0])===String(f[0])));show()});
     if(a.s==="k")v.querySelectorAll(".legend [data-svshow]").forEach(b=>{const l=legOf()[+b.dataset.svshow],i=l?legIndex(k,l[0],l[1]):-1,c=b.querySelector(".lnum");if(i>=0&&c)c.outerHTML=badge(a,a.f[i])})}
-  if(s.src==="CK"||!a&&/^ia/.test(k)){const c=v.querySelector(".svcap");if(c)c.insertAdjacentHTML("beforeend",'<p class="lede small">The names are printed beside the scan. Tap it to open full screen and zoom.</p>')}
+  if(!a&&/^ia/.test(k)){const c=v.querySelector(".svcap");if(c)c.insertAdjacentHTML("beforeend",'<p class="lede small">Tap the scan to open it full screen and zoom.</p>')}
   if(HL>=0)show()};
 EXTRA.series=vSeries;
 
@@ -77,7 +77,7 @@ function lessonScans(id){const ss=(LESSER[id]||[]).map(x=>SMAP[x]).filter(Boolea
   return `<div class="imnow"><h2 class="msec">Now do it on the scans</h2>
    ${ss.length?`<h3 class="eyebrow">Normal first</h3><div class="mrows">${ss.map(s=>`<button class="mrow crow" data-go="series:${s.id}"><img src="${imSrc(s.slices[0].k)}" alt="" loading="lazy"><span class="mt">${esc(s.t)}<small>${s.slices.length} ${s.slices.length>1?"scans":"scan"}</small></span></button>`).join("")}</div>`:""}
    ${cs.length?`<h3 class="eyebrow">Then the conditions</h3><div class="mrows">${cs.slice(0,6).map(c=>condRow(c)).join("")}</div>${cs.length>6?fold("imn-"+id,"More conditions from this lesson",`${cs.length-6}`,`<div class="mrows">${cs.slice(6).map(c=>condRow(c)).join("")}</div>`):""}`:""}
-   <div class="mrows"><button class="mrow" data-spot="${id}" data-mode="mix"><span class="mn">${ic("quiz",16)}</span><span class="mt">Image questions<small>Clean scans from this lesson</small></span></button>
+   <div class="mrows"><button class="mrow" data-spot="${id}" data-mode="mix"><span class="mn">${ic("quiz",16)}</span><span class="mt">Image questions<small>Scans from this lesson, four choices each</small></span></button>
    ${nU?`<button class="mrow" data-go="unk:${id}"><span class="mn">${ic("test",16)}</span><span class="mt">Unknown cases<small>Write your own report, then compare</small></span></button>`:""}</div></div>`}
 new MutationObserver(()=>{const d=document.querySelector('[data-clend^="im_"]');if(!d||document.querySelector(".imnow"))return;const h=lessonScans(d.dataset.clend);const end=d.closest("#a-end");if(h&&end)end.insertAdjacentHTML("beforebegin",h)}).observe(V(),{childList:true,subtree:true});
 /* lesson links use the same history as buttons elsewhere: Back returns to the lesson */

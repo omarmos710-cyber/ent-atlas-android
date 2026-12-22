@@ -600,7 +600,7 @@ b.lnk:hover{color:var(--accent)}
 .svimg{position:relative;background:#0C1216;border-radius:16px;overflow:hidden}
 .svpic{display:block;width:100%;border:0;padding:0;background:none;cursor:zoom-in}
 .svpic img{display:block;width:100%;max-height:min(70vh,640px);object-fit:contain}
-.svtag{position:absolute;top:10px;left:10px;background:rgba(12,18,22,.78);color:#fff;font:500 11px var(--f-mono);padding:5px 8px;border-radius:8px;pointer-events:none}.svtag.r{left:auto;right:10px}
+.svtag{margin:8px 2px 0;font:600 12px var(--f-body);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}.svtag.r{left:auto;right:10px}
 .svnav{display:flex;align-items:center;gap:10px;margin-top:10px}
 .svarrow{width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--surface);font-size:20px;flex-shrink:0}
 .svarrow:disabled{opacity:.35}
@@ -874,7 +874,7 @@ b.lnk{text-decoration-color:color-mix(in srgb,var(--accent) 45%,transparent)!imp
 
 /* imaging */
 .mod{font:700 9.5px/1 var(--f-body)!important;letter-spacing:.12em;text-transform:uppercase;border-radius:4px;padding:4px 6px}
-.svtag{font:700 10px var(--f-body)!important;letter-spacing:.1em;text-transform:uppercase;border-radius:6px}
+.svtag{margin:8px 2px 0;font:600 12px var(--f-body);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .legend li{font-family:var(--f-display);font-size:16px}
 .csec summary{font:500 18px var(--f-display)}
 .ddx{font-family:var(--f-display)}
@@ -1535,3 +1535,9 @@ mark.xhl{background:rgba(255,200,0,.55);color:inherit;border-radius:3px;box-shad
 .imnow{margin:28px 0 8px}
 .imnow .eyebrow{display:block;margin:14px 2px 6px}
 .arx.arxs::before{content:"";display:inline-block;width:.72em;height:.72em;margin-right:.28em;border-radius:3px;background:currentColor;opacity:.55}
+
+/* imaging: second review */
+.cnum{white-space:nowrap;flex:none}
+.cdots{gap:clamp(3px,1.4vw,8px)}.cdots button{flex:0 1 auto;min-width:0}.cdots i{width:clamp(7px,2.6vw,16px)}.cdots button.on i{width:clamp(16px,6vw,32px)}
+.ccar.cview{align-items:flex-start;transition:height .28s ease;overflow-y:hidden}
+@media (prefers-reduced-motion:reduce){.ccar.cview{transition:none}}

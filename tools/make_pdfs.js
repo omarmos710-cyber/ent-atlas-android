@@ -6,7 +6,7 @@ const WWW=path.join(__dirname,'../app/src/main/assets/www'),OUT=path.join(WWW,'p
 const APL="hl ap_otorr otalgia ap_full tinnitus ap_dizzy ap_face ap_block ap_rhin epistaxis ap_pnd ap_pain ap_smell ap_crust ap_epiph ap_sore ap_ulcer osa ap_hoarse ap_dysph ap_globus stridor neckmass ap_saliv".split(" ");
 const D=JSON.parse(fs.readFileSync(path.join(WWW,'clinic/data.js'),'utf8').replace(/^window.CLINIC_DATA=/,'').trim().replace(/;$/,''));
 const RG={ear:['extear','midear','inner','temporal','facial','et'],nose:['nose','sinus','orbit','itf','trigeminal'],mouth:['oral','pharynx'],larynx:['larynx'],neck:['neck','vessels','thyroid','salivary']};
-const LESS={ear:['im_tb','im_iac','im_skb'],nose:['im_sin','im_orb'],mouth:['im_oral'],larynx:['im_lx'],neck:['im_spaces','im_nodes','im_glands']};
+const LESS={ear:['im_tb','im_tbd','im_iac','im_skb'],nose:['im_sin','im_sind','im_orb'],mouth:['im_oral'],larynx:['im_lx'],neck:['im_spaces','im_nodes','im_glands']};
 const LINKS=JSON.parse(fs.readFileSync(path.join(WWW,'clinic/links.js'),'utf8').replace(/^[\s\S]*?window.CLINIC_LINKS=/,'').trim().replace(/;$/,''));
 const IDX=fs.readFileSync(path.join(WWW,'js/data.js'),'utf8');const ci=IDX.indexOf('const CONDS=');
 const CONDS=JSON.parse(IDX.slice(ci+12,IDX.indexOf('\n',ci)).trim().replace(/;$/,''));
@@ -49,7 +49,7 @@ body.pbody #view,body.pbody main{all:unset}
 .part .arw{max-width:none!important;padding:0!important;margin:0!important}
 .part h1{font:500 26pt/1.08 var(--f-display)!important;margin:2mm 0 4mm!important}
 .part .cle{font:600 8pt var(--f-body);letter-spacing:.2em;text-transform:uppercase;color:#b08d57}
-.part .armeta{display:none!important}
+.part .armeta,.part .imnow{display:none!important}
 .part details>summary,.part summary{list-style:none;pointer-events:none}
 :where(.part) summary{display:block}
 .part details>summary::-webkit-details-marker{display:none}
@@ -209,6 +209,12 @@ const want=process.argv.slice(2),failed=[];
   await p.evaluate(()=>document.fonts.ready);
   await p.evaluate(()=>Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>{i.onload=i.onerror=r}))));
   await p.waitForTimeout(500);
+  // Step-by-step boxes: keep each step whole, and the whole box on one page when it fits (a box cut into three pages is unreadable)
+  await p.setViewportSize({width:680,height:1100});await p.emulateMedia({media:'print'});
+  await p.evaluate(()=>{for(const b of document.querySelectorAll('.arpath')){b.querySelectorAll('ol>li').forEach(l=>l.style.breakInside='avoid');if(b.getBoundingClientRect().height<820)b.style.breakInside='avoid'}
+   // a table a little wider than the page would lose its right edge: smaller type until it fits
+   const R=document.body.getBoundingClientRect().right+1;for(const t of document.querySelectorAll('.part table'))for(let f=.96;f>.7&&t.getBoundingClientRect().right>R;f-=.04)t.querySelectorAll('th,td').forEach(c=>{c.style.setProperty('font-size',(parseFloat(c.dataset.fs||(c.dataset.fs=getComputedStyle(c).fontSize))*f)+'px','important')});});
+  await p.setViewportSize({width:820,height:1100});await p.emulateMedia({media:'screen'});
   // layout check at the printed width (A4 minus 15 mm margins = 180 mm): report anything wider than the page or clipped
   await p.setViewportSize({width:680,height:1100});await p.emulateMedia({media:'print'});await p.waitForTimeout(150);
   const wide=await p.evaluate(()=>{const W=document.body.getBoundingClientRect().right+2,o=[];

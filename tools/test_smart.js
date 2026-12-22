@@ -28,7 +28,7 @@ const T=[
  ["how to diagnose otosclerosis",["Otosclerosis · Investigations","Otosclerosis · Diagnosis"]],
  ["treatment of allergic rhinitis",["Allergic rhinitis › Treatment","Allergic rhinitis › Management"]],
  ["management of post tonsillectomy bleeding",["onsillar haemorrhage","Post-tonsillectomy haemorrhage"]],
- ["cholesteatoma on CT",["The temporal bone on CT"]],
+ ["cholesteatoma on CT",["Temporal bone CT: the common diseases"]],
  ["treatment of graves disease",["Graves disease"]],
  ["how to treat necrotising otitis externa",["Necrotising otitis externa"]],
  ["signs of laryngomalacia",["Laryngomalacia › Features","Laryngomalacia › Clinical features"]],
