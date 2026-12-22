@@ -49,7 +49,7 @@ body.pbody #view,body.pbody main{all:unset}
 .part .arw{max-width:none!important;padding:0!important;margin:0!important}
 .part h1{font:500 26pt/1.08 var(--f-display)!important;margin:2mm 0 4mm!important}
 .part .cle{font:600 8pt var(--f-body);letter-spacing:.2em;text-transform:uppercase;color:#b08d57}
-.part .armeta,.part .imnow{display:none!important}
+.part .armeta,.part .imnow{display:none!important}.part .gl{text-decoration:none!important}
 .part details>summary,.part summary{list-style:none;pointer-events:none}
 :where(.part) summary{display:block}
 .part details>summary::-webkit-details-marker{display:none}

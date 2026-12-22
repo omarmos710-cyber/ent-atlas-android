@@ -110,10 +110,14 @@ function read(k,c){const p=pat(k,c),steps=p[1],a=ANNO[k];let s=0;const seen=a.f.
   sheet(`<h3>Read it step by step</h3><p class="rcsub">${h(p[0])}${a.c?" · the book's clean scan, without arrows":""}</p>
    <div class="svbox rcbox" id="rcR"></div><div id="rcS"></div>`,"Read it step by step");
   const S=tall();if(!S)return;const R=scan(k,S.querySelector("#rcR"),"rcr");if(a.c)R.clean(true);
+  /* findings of this scan that belong to the step on show, matched by the words they share */
+  const GEN=/^(right|left|both|sides?|normal|abnormal|tissues?|width|walls?|size|shape|signal|density|which|where|there|their|after|before|above|below|behind|front|inside|outside|between|through|without|spread|small|large|centre|lesion|level|levels|enhancement|enhancing|extension|segment|contrast|surface|beyond|involved|invasion|lateral|medial|anterior|posterior|superior|inferior|external|internal|space|spaces|sinus|canal|gland|muscle|muscles|nerve|nerves|artery|bright|thick|thickening|displaced|swollen|eroded|erosion|widened|filled|structure|structures|position|pattern)$/;
+  const wd=t=>(t.toLowerCase().match(/[a-zö]{4,}/g)||[]).filter(w=>!GEN.test(w)).map(w=>w.replace(/(ies|es|s|ed|ing|al|ar|oid)$/,"").slice(0,7)).filter(w=>w.length>3);
+  const hits=steps.map(st=>{const v=new Set(st.flatMap(wd));return a.f.map((f,j)=>wd(f[1]).some(w=>v.has(w))?j:-1).filter(j=>j>=0)});
   function draw(){const box=S.querySelector("#rcS");
     if(s<steps.length){const st=steps[s];
       box.innerHTML=`<div class="rcdots">${steps.map((_,j)=>`<span class="${j<s?"past":j===s?"on":""}"></span>`).join("")}<span class="rcdone"></span></div>
-       <div class="rccard"><div class="rck">Step ${s+1} of ${steps.length}</div><h4>${h(st[0])}</h4><ul>${st.slice(1).map(x=>`<li>${h(x)}</li>`).join("")}</ul></div>
+       <div class="rccard"><div class="rck">Step ${s+1} of ${steps.length}</div><h4>${h(st[0])}</h4><ul>${st.slice(1).map(x=>`<li>${h(x)}</li>`).join("")}</ul>${hits[s].length?`<button class="svtool rchint" data-rh aria-pressed="false">Show me on the scan</button><p class="rchn" aria-live="polite"></p>`:""}</div>
        <div class="rcnav"><button class="svtool" data-rs="-1"${s?"":" disabled"}>Back</button><button class="svtool on" data-rs="1">${s===steps.length-1?"Done, show the book's findings":"Next"}</button></div>`;return}
     const n=seen.filter(x=>x===true).length,m=seen.filter(x=>x!==null).length;
     box.innerHTML=`<div class="rcdots">${steps.map(()=>`<span class="past"></span>`).join("")}<span class="rcdone on"></span></div>
@@ -122,7 +126,8 @@ function read(k,c){const p=pat(k,c),steps=p[1],a=ANNO[k];let s=0;const seen=a.f.
      <p class="rccap">${h(IMG[k][3]||"")}</p>
      <div class="rcnav"><button class="svtool" data-rs="-1">Back to the steps</button><button class="svtool" data-rr>Start again</button></div>`}
   draw();
-  S.addEventListener("click",e=>{const b=e.target.closest("[data-rs],[data-ro],[data-ry],[data-rn],[data-rr]");if(!b)return;
+  S.addEventListener("click",e=>{const hb=e.target.closest("[data-rh]");if(hb){const on=hb.getAttribute("aria-pressed")!=="true",l=hits[s];hb.setAttribute("aria-pressed",on);hb.textContent=on?"Hide it":"Show me on the scan";R.sel(on?l.flatMap(j=>a.f[j][2]):[]);S.querySelector(".rchn").textContent=on?l.map(j=>a.f[j][1]).join(". ")+".":"";return}
+    const b=e.target.closest("[data-rs],[data-ro],[data-ry],[data-rn],[data-rr]");if(!b)return;
     if(b.dataset.rs){s=Math.max(0,s+ +b.dataset.rs);if(s===steps.length){R.clean(false)}else if(a.c)R.clean(true);open=-1;R.sel([]);draw();
       S.scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});return}
     if(b.dataset.rr!==undefined){s=0;seen.fill(null);open=-1;R.sel([]);if(a.c)R.clean(true);draw();S.scrollTo({top:0});return}
