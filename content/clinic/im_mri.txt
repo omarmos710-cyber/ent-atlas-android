@@ -20,6 +20,9 @@ On a **T2-weighted** image, **fluid is bright**. CSF, oedema, cysts, retained se
   - **STIR** (short tau inversion recovery): a robust fat-suppressed T2, for oedema and inflammation.
   - **Fat-saturated T2** and **fat-saturated post-contrast T1:** standard in head and neck protocols, because enhancing tumour and perineural spread show as bright against dark fat.
 - **Methods:** STIR nulls fat reliably over large areas and is good for the orbit but cannot be used after gadolinium (enhancing tissue is nulled too); frequency-selective fat saturation (SPIR, chemical fat-sat) is used with post-contrast T1 but can fail near air and metal; Dixon water-fat separation is robust in the neck.
+## One slice, three sequences
+The same patient at the same level. Look at the **fluid** round the brainstem and in the inner ear.
+!im bk4_10a bk4_10c bk4_10b | First: T1, fluid is dark and fat is bright. Second: T2, fluid is white and the nerves are dark lines in it. Third: T1 after gadolinium, fluid is still dark but vessels and the lining of the nose are bright.
 ## Gadolinium
 Gadolinium agents are graded by their risk of nephrogenic systemic fibrosis in renal failure (older linear agents such as gadodiamide highest, macrocyclic agents lowest); most cases followed the high-risk group in patients with severe kidney disease.
 - **How it works:** intravenous gadolinium shortens T1, so tissues with a blood supply or a broken blood–brain barrier become bright on T1.
@@ -80,7 +83,8 @@ A head and neck MRI takes 30 to 45 minutes of lying still, which sick, breathles
 - **Shows cortical bone poorly:** fine bony detail (ossicles, the otic capsule, sinus walls, fractures) belongs to CT; the two are complementary in the skull base and in cancer.
 - **Safety checks:** pacemakers, some cochlear implants and other implants, metal foreign bodies in the orbit, claustrophobia.
   - Cochlear implant magnets ([[t:rehab]]) cause large artefacts, and may need removal or a special protocol.
-- **Gadolinium** is avoided in pregnancy and in severe renal impairment.
+- **Gadolinium and pregnancy:** only if it is essential.
+- **Gadolinium and the kidneys:** with an eGFR under 30, ask the radiologist. A low-risk (macrocyclic) agent can be given when the scan matters; the risk of fibrosis with it is very low.
 !flag Do not miss
 - Calling a bright-on-T1 lesion "enhancing" without looking at the pre-contrast T1.
 - Calling high DWI signal "restricted" without checking the ADC map.
