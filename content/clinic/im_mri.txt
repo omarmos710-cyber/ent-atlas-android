@@ -1,4 +1,5 @@
 @stand MRI does not measure density. It shows how hydrogen nuclei, mostly in water and fat, behave in a magnetic field, and each **sequence** weights the picture towards a different property. The result is a family of images of the same slice, each telling a different part of the story. Learning MRI is mostly learning which sequence answers which question, and the handful of tissues whose brightness gives the diagnosis away: fat, fluid, blood, pus, cholesteatoma and enhancing tumour.
+@ask Which sequence is this, and what is bright on it?|tell T1 from T2 by finding the fluid ; know what lights up after contrast ; know what diffusion is for
 
 # The basic sequences | What is bright, what is dark.
 ## T1 and T2
@@ -11,7 +12,7 @@
 
 On a **T2-weighted** image, **fluid is bright**. CSF, oedema, cysts, retained secretions and most inflammation are bright; most tumours are intermediate; fibrous tissue, calcification and air are dark. The quickest way to tell which is which: find the CSF. If it is white, the image is T2; if it is dark, it is T1.
 !draw mri-signal | Schematic brightness of common tissues on T1, T2, post-gadolinium T1 with fat suppression, and diffusion. Abscess and cholesteatoma are the two classic "bright on diffusion" lesions in ENT.
-## FLAIR: fluid turned dark
+## FLAIR: fluid turned dark {more}
 - **FLAIR** is a T2 picture in which **free fluid (CSF) is made dark**, so oedema and disease beside the CSF stand out bright.
 - **In ENT:** the brain around an abscess, meningitis, an epidermoid (not fully dark, unlike an arachnoid cyst), and special delayed FLAIR for the inner ear.
 ## Fat suppression
@@ -19,16 +20,16 @@ On a **T2-weighted** image, **fluid is bright**. CSF, oedema, cysts, retained se
 - **Fat suppression** removes its signal:
   - **STIR** (short tau inversion recovery): a robust fat-suppressed T2, for oedema and inflammation.
   - **Fat-saturated T2** and **fat-saturated post-contrast T1:** standard in head and neck protocols, because enhancing tumour and perineural spread show as bright against dark fat.
-- **Methods:** STIR nulls fat reliably over large areas and is good for the orbit but cannot be used after gadolinium (enhancing tissue is nulled too); frequency-selective fat saturation (SPIR, chemical fat-sat) is used with post-contrast T1 but can fail near air and metal; Dixon water-fat separation is robust in the neck.
+## Fat suppression methods {more}
+- STIR nulls fat reliably over large areas and is good for the orbit but cannot be used after gadolinium (enhancing tissue is nulled too); frequency-selective fat saturation (SPIR, chemical fat-sat) is used with post-contrast T1 but can fail near air and metal; Dixon water-fat separation is robust in the neck.
 ## One slice, three sequences
 The same patient at the same level. Look at the **fluid** round the brainstem and in the inner ear.
 !im bk4_10a bk4_10c bk4_10b | First: T1, fluid is dark and fat is bright. Second: T2, fluid is white and the nerves are dark lines in it. Third: T1 after gadolinium, fluid is still dark but vessels and the lining of the nose are bright.
 ## Gadolinium
-Gadolinium agents are graded by their risk of nephrogenic systemic fibrosis in renal failure (older linear agents such as gadodiamide highest, macrocyclic agents lowest); most cases followed the high-risk group in patients with severe kidney disease.
 - **How it works:** intravenous gadolinium shortens T1, so tissues with a blood supply or a broken blood–brain barrier become bright on T1.
 - **Post-gadolinium T1 with fat suppression** is the workhorse for tumours, inflammation, meningeal and **perineural spread**, and schwannomas in the IAC ([[t:vs]]).
 - **Always compare with the pre-contrast T1:** something bright *before* contrast is not enhancing.
-!fig di1252-1 | A small vestibular schwannoma in the internal auditory canal. Left: post-gadolinium T1 with fat suppression, the tumour enhances, with a cap of CSF lateral to it at the fundus. Right: CISS, the tumour is a dark filling defect in bright CSF; the screening sequence for asymmetric hearing loss.
+!im dk1252_1 dk1252_2 | One small tumour, two tests. First: after contrast it is bright. Second: on thin T2 it is a dark lump in white fluid. The second is the screening test for one-sided hearing loss.
 
 # Special sequences for ENT | The ones you will meet.
 ## Heavily T2-weighted thin-section images
@@ -39,16 +40,15 @@ Gadolinium agents are graded by their risk of nephrogenic systemic fibrosis in r
   - The fluid-filled cochlea and canals (absent in labyrinthitis ossificans, abnormal in malformations).
   - Small schwannomas.
 - **Screening:** many centres screen asymmetric hearing loss with a non-contrast high-resolution T2 study, adding gadolinium when it is abnormal.
-!fig ia122-1 | Oblique sagittal high-resolution T2 across the internal auditory canal. The four nerves sit in bright CSF: facial anterosuperior, cochlear anteroinferior, and the superior and inferior vestibular nerves posteriorly ("seven up, Coke down").
+!im dk4_1236_6 | The internal auditory canal cut across: four dark nerves in white fluid.
 ## Diffusion-weighted imaging
 **DWI** shows how freely water molecules move. Water that cannot move (in thick pus, keratin, or densely packed tumour cells) is **bright on DWI** and **dark on the ADC map**; checking the ADC map confirms true *restricted diffusion* rather than "T2 shine-through". In ENT, restricted diffusion means:
 - **Abscess**, including orbital, intracranial, neck and periauricular collections.
 - **[[t:chole|Cholesteatoma]]**: **non-echo-planar (non-EPI) DWI** has few artefacts at the skull base and detects residual or recurrent cholesteatoma down to about 3 mm.
 - **Highly cellular tumours**, especially **lymphoma** and undifferentiated carcinoma, and epidermoid cysts.
-!fig di1069-2 | Coalescent otomastoiditis with a periauricular abscess. Left: post-gadolinium T1 with fat suppression, an enhancing mastoid with thickened enhancing meninges and a dehiscent outer cortex. Right: DWI, the abscess is bright (restricted diffusion).
-!fig di1057-1 | A congenital cholesteatoma read across modalities, part 1. Left: CT, a smooth expansile lesion of the mastoid and lateral clivus. Right: T2, bright and sharply marginated.
-!fig di1057-2 | Part 2, the same lesion. Left: post-gadolinium T1, no enhancement. Right: DWI, bright. Expansion, no enhancement and restricted diffusion together mean cholesteatoma.
-## Vessels and blood
+!im dk1069_3 dk1069_4 | An abscess behind the ear. First: after contrast, the rim and the lining of the brain are bright. Second: diffusion, the pus itself is bright.
+!im dk4_1084_1 dk4_1084_2 | Cholesteatoma. First: CT shows soft tissue in the attic, but not what it is. Second: on non-EPI diffusion it is bright, so it is cholesteatoma.
+## Vessels and blood {more}
 - **MR angiography** (time-of-flight or contrast-enhanced) and **MR venography:** show arteries and venous sinuses without radiation.
   - For pulsatile tinnitus ([[t:tinnitus]]), paragangliomas ([[t:vascneck]]) and sinus thrombosis ([[t:icc]]).
 - **Susceptibility sequences** (T2* gradient echo or SWI): show old blood as dark blooming, as in superficial siderosis or microhaemorrhage in a schwannoma.
@@ -77,14 +77,14 @@ Lipoma or dermoid fat | Bright | Bright, suppresses with fat-sat | None | No res
 !!
 
 # Practicalities | Safety and limitations.
-## When MRI is not the answer
+## When MRI is not the answer {more}
 A head and neck MRI takes 30 to 45 minutes of lying still, which sick, breathless or claustrophobic patients and children may not manage; swallowing and breathing degrade images of the larynx and hypopharynx.
 - **Slow:** motion degrades it, and children often need sedation.
 - **Shows cortical bone poorly:** fine bony detail (ossicles, the otic capsule, sinus walls, fractures) belongs to CT; the two are complementary in the skull base and in cancer.
 - **Safety checks:** pacemakers, some cochlear implants and other implants, metal foreign bodies in the orbit, claustrophobia.
   - Cochlear implant magnets ([[t:rehab]]) cause large artefacts, and may need removal or a special protocol.
 - **Gadolinium and pregnancy:** only if it is essential.
-- **Gadolinium and the kidneys:** with an eGFR under 30, ask the radiologist. A low-risk (macrocyclic) agent can be given when the scan matters; the risk of fibrosis with it is very low.
+- **Gadolinium and the kidneys:** with an eGFR under 30, ask the radiologist. A low-risk (macrocyclic) agent can be given when the scan matters; the risk of fibrosis (nephrogenic systemic fibrosis) with it is very low. The older linear agents, such as gadodiamide, carried the high risk.
 !flag Do not miss
 - Calling a bright-on-T1 lesion "enhancing" without looking at the pre-contrast T1.
 - Calling high DWI signal "restricted" without checking the ADC map.
@@ -95,7 +95,7 @@ A head and neck MRI takes 30 to 45 minutes of lying still, which sick, breathles
 !!
 
 # For the examination | What the examiner wants to hear.
-## Viva essentials
+## Viva essentials {more}
 !exam What the examiner is looking for
 - **T1 versus T2:** how to tell them apart, and what is bright on each.
 - **Fat suppression** and why it matters in the head and neck.
@@ -112,5 +112,5 @@ A head and neck MRI takes 30 to 45 minutes of lying still, which sick, breathles
 !!
 
 # Sources | Where this topic comes from.
-## Books
+## Books {more}
 - *Cummings Otolaryngology: Head and Neck Surgery*, 8th edition, chapter 8.

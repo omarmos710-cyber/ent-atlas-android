@@ -1,4 +1,5 @@
 @stand Ultrasound is the first test for a lump in the neck, the thyroid or a salivary gland, and the test an ENT clinic can do on the same day. It looks confusing at first because it shows one thin slice at a time and has its own words. This lesson teaches the words, the normal neck, and the few patterns that decide what happens next.
+@ask What is this lump in the neck?|know the words ; tell a normal node from a bad one ; describe a thyroid nodule
 
 # How the picture is made | Echoes, not X-rays.
 ## The words
@@ -23,6 +24,7 @@ Bone and air stop the sound. The deep lobe of the parotid, the retropharyngeal n
 - **Find the trachea first:** a dark ring with bright air and a shadow behind it.
 - **The thyroid** wraps the front of it: even, and **brighter than the strap muscles** in front.
 - **At its side** the common carotid is round and pulses; the jugular vein is outside it and flattens when you press.
+!im es20 | The normal thyroid: brighter than the strap muscles in front of it, with the carotid and the jugular vein beside it.
 - **Behind the left lobe** the oesophagus can look like a nodule: ask the patient to swallow.
 ## A normal node
 - **Oval or kidney-shaped**, with a dark cortex and a **bright fatty hilum**.
@@ -31,6 +33,17 @@ Bone and air stop the sound. The deep lobe of the parotid, the retropharyngeal n
 !im dk4_342_1 dk4_342_2 | A reactive node keeps the normal pattern. First: kidney shape, dark cortex, bright hilum. Second: the vessels enter at the hilum.
 ## The salivary glands
 Both glands are even and brighter than muscle. In the parotid, look for the **retromandibular vein**: the facial nerve runs just outside it. In the submandibular gland, the facial artery and vein cross its edge.
+
+# The routine | Read every scan in the same order.
+## The checklist
+!path Reading a neck ultrasound
+Where is it? | thyroid ; salivary gland ; node and its level ; vessel ; muscle
+Solid or cystic? | black with a bright band behind: cyst ; dark with flow: solid
+Its shape and edge | oval or round ; taller than wide ; smooth or ragged
+What is inside? | hilum ; microcalcification ; necrosis ; stone with a shadow
+Where is the flow? | hilum ; edge ; none
+Next step | reassure ; FNA or core ; CT or MRI for the deep part
+!!
 
 # The lump | Four questions.
 ## A node: normal or not?
@@ -68,21 +81,19 @@ Edge | Sharp | Ragged, spreading into fat
 ## Behind the thyroid
 A [[c:parathyroid-adenoma|parathyroid adenoma]] is a dark oval **behind** the thyroid, separated from it by a thin bright line, with one feeding vessel at its end. A normal gland is too small to see.
 !im dk4_261_1 | Parathyroid adenoma: dark, behind the thyroid, with vessels around it.
-## FNA and core biopsy
+## FNA and core biopsy {more}
 - **Ultrasound guidance** puts the needle in the solid or most suspicious part, and away from vessels.
 - **Cystic node:** sample the wall as well as the fluid, and send washout for thyroglobulin if thyroid cancer is possible.
 - **Core biopsy** is added when FNA is not enough, above all for suspected lymphoma.
-!path Reading a neck ultrasound
-Where is it? | thyroid ; salivary gland ; node and its level ; vessel ; muscle
-Solid or cystic? | black with a bright band behind: cyst ; dark with flow: solid
-Its shape and edge | oval or round ; taller than wide ; smooth or ragged
-What is inside? | hilum ; microcalcification ; necrosis ; stone with a shadow
-Where is the flow? | hilum ; edge ; none
-Next step | reassure ; FNA or core ; CT or MRI for the deep part
-!!
+
+# Look-alikes | Two scans that are easy to confuse.
+## What is the difference?
+!im dk4_342_1 dk4_369_2 | First: a reactive node. Second: a node with papillary thyroid cancer.
+- **Reactive:** flat and oval, with a bright centre.
+- **Cancer:** thick and round, no bright centre, and here a black cystic part.
 
 # For the examination | What the examiner wants to hear.
-## Viva essentials
+## Viva essentials {more}
 !exam What the examiner is looking for
 - **Ultrasound first** for thyroid, salivary glands, neck nodes and children's lumps, with FNA at the same visit.
 - **Normal against malignant node:** shape, hilum, vessels, necrosis, calcification.
@@ -98,7 +109,7 @@ Next step | reassure ; FNA or core ; CT or MRI for the deep part
 !!
 
 # Sources | Where this topic comes from.
-## Books
+## Books {more}
 - Koch and colleagues, *Diagnostic Imaging: Head and Neck*, 4th edition.
 - Chapman and Koontz, *Imaging Anatomy: Head and Neck*.
 - *ESR Modern Radiology*, Head and Neck Imaging.

@@ -75,7 +75,8 @@ const XP={
  sialogram:["Sialogram",[["Main duct","Normal width","Narrow part, wide part or a stone"],["Branches","Taper smoothly, or are cut off"],["Gland","Small pools of contrast through it","A filling defect or branches pushed round a mass"],["After emptying","Contrast that stays behind"]]],
  tract:["Contrast in a neck tract",[["Lower opening","Where on the neck it starts"],["Course","Straight up, in front of the sternomastoid","How far it goes"],["Upper opening","Tonsil region: second branchial","Piriform sinus: third or fourth"],["Leak or side branch","Contrast outside the tract"]]]};
 globalThis.RCPAT=(k,c)=>pat(k,c);const xrPat=k=>{const i=(IMG[k][6]||"")+" "+IMG[k][2];return /nasal bone/i.test(i)?XP.nose:/Caldwell|Waters|Frontal skull/i.test(i)?XP.sinus:/Lateral skull/i.test(i)?(/^bk3/.test(k)?XP.implant:XP.adenoid):/Stenvers/i.test(i)?XP.implant:/chest/i.test(i)?XP.chest:/abdom/i.test(i)?XP.abdomen:/barium/i.test(i)?XP.swallow:/panoramic|OPG/i.test(i)?XP.opg:/sialogram/i.test(i)?XP.sialogram:/contrast in the tract/i.test(i)?XP.tract:/neck/i.test(i)?LP.im_film:null};
-LP.im_tbd=LP.im_tb;LP.im_sind=LP.im_sin;
+LP.im_tbd=LP.im_tb;
+LP.im_sind=["Grey sinus",[["Sides","One side or both","Which sinuses"],["Size of the sinus","Normal, small or blown up"],["What is inside","Even, or with a dense centre or white specks","On MRI: very dark T2 can be fungus or dried mucus"],["Bone","Thick: long-standing inflammation","Pushed and thin: slow pressure","Destroyed: cancer or invasive infection"],["Outflow and teeth","What blocks the drainage","A dark area round a root under the sinus"],["Neighbours","Orbit","Skull base","Fat behind and in front of the maxilla"],["Next step","Endoscopy","MRI if one side only","Biopsy now if immunity is poor"]]];
 const EARR=["extear","midear","et"],SWAP=(les,m,c)=>/^im_tbd?$/.test(les)&&m==="MR"?"im_iac":les==="im_iac"&&m==="CT"?"im_tb":les==="im_paeds"||/^im_sind?$/.test(les)&&m==="MR"?null:les;
 function pat(k,c){const g=grp(c),m=modc(k);if(!m)return null;if(m==="US")return LP.im_us;if(m==="XR")return xrPat(k);
   const l=SWAP(c.les,m,c);if(l&&LP[l])return LP[l];return g?P[g+"|"+m]||P[g+"|*"]||null:null}
@@ -105,8 +106,8 @@ function compare(k,c){const [si,def,exact]=normOf(k,c),set=NORM.sets[si];let i=d
   function drawB(){const nk=set[i],box=S.querySelector("#rcB");openN=-1;const m=box.classList.contains("mir");
     if(ANNO[nk]){box.className="svbox rcbox rcb1";B=scan(nk,box,"rcb");tapOn(B,"b");box.classList.toggle("mir",m)}else{B=null;box.className="rcbox2 rcb1";box.innerHTML=`<img src="${imSrc(nk)}" alt="Normal slice">`;box.classList.toggle("mir",m)}
     S.querySelector("#rcNt").innerHTML=`${tagOf(nk)}`;
-    S.querySelector("#rcNi").textContent=`${i+1} / ${set.length}${i===def&&exact?" · same level":""}`;
-    const cap=IMG[nk][3]||"";S.querySelector("#rcNn").textContent=`${exact?"":"Step with the arrows to the same level. "}${src(nk)}${cap?": "+cap.slice(0,160)+(cap.length>160?"…":""):"."}`;
+    S.querySelector("#rcNi").textContent=`${i+1} / ${set.length}${i===def&&exact?" · closest level":""}`;
+    const cap=IMG[nk][3]||"";S.querySelector("#rcNn").textContent=`${exact?"":"Step with the arrows to find the closest level. "}${src(nk)}${cap?": "+cap.slice(0,160)+(cap.length>160?"…":""):"."}`;
     S.querySelector("#rcBr").innerHTML=B?rows(B.a,"rcb",-1):"";
     S.querySelectorAll("[data-rcn]").forEach(b=>b.disabled=(+b.dataset.rcn<0?i<=0:i>=set.length-1))}
   drawA();drawB();
@@ -119,7 +120,7 @@ function compare(k,c){const [si,def,exact]=normOf(k,c),set=NORM.sets[si];let i=d
   tapOn(A,"a")}
 
 /* ---------- Step by step ---------- */
-function read(k,c){const p=pat(k,c),steps=p[1],a=ANNO[k];let s=0;const seen=a.f.map(()=>null);let open=-1;
+function read(k,c){const p=pat(k,c),steps=p[1],a=ANNO[k];let s=0;const seen=a.f.map(()=>null);let open=-1;const off=new Set();
   sheet(`<h3>Read it step by step</h3><p class="rcsub">${h(p[0])}${a.c?" · the book's clean scan, without arrows":""}</p>
    <div class="svbox rcbox" id="rcR"></div><div id="rcS"></div>`,"Read it step by step");
   const S=tall();if(!S)return;const R=scan(k,S.querySelector("#rcR"),"rcr");if(a.c)R.clean(true);
@@ -130,20 +131,21 @@ function read(k,c){const p=pat(k,c),steps=p[1],a=ANNO[k];let s=0;const seen=a.f.
   function draw(){const box=S.querySelector("#rcS");
     if(s<steps.length){const st=steps[s];
       box.innerHTML=`<div class="rcdots">${steps.map((_,j)=>`<span class="${j<s?"past":j===s?"on":""}"></span>`).join("")}<span class="rcdone"></span></div>
-       <div class="rccard"><div class="rck">Step ${s+1} of ${steps.length}</div><h4>${h(st[0])}</h4><ul>${st.slice(1).map(x=>`<li>${h(x)}</li>`).join("")}</ul>${hits[s].length?`<button class="svtool rchint" data-rh aria-pressed="false">Show me on the scan</button><p class="rchn" aria-live="polite"></p>`:""}</div>
+       <div class="rccard"><div class="rck">Step ${s+1} of ${steps.length}</div><h4>${h(st[0])}</h4><ul>${st.slice(1).map(x=>`<li>${h(x)}</li>`).join("")}</ul>${hits[s].length?`<button class="svtool rchint" data-rh aria-pressed="false">Show me on the scan</button><p class="rchn" aria-live="polite"></p>`:/^(next step|what next|sides|which|identify|modality)/i.test(st[0])?"":`<p class="rcoff">One picture cannot show everything. If you cannot see this part here, say so and go on. On a real scan, scroll to it.</p><button class="svtool rchint" data-rx>Not on this slice</button>`}</div>
        <div class="rcnav"><button class="svtool" data-rs="-1"${s?"":" disabled"}>Back</button><button class="svtool on" data-rs="1">${s===steps.length-1?"Done, show the book's findings":"Next"}</button></div>`;return}
     const n=seen.filter(x=>x===true).length,m=seen.filter(x=>x!==null).length;
     box.innerHTML=`<div class="rcdots">${steps.map(()=>`<span class="past"></span>`).join("")}<span class="rcdone on"></span></div>
      <div class="svlh"><h3>The book's findings</h3><span>${m?`You saw ${n} of ${a.f.length}`:"Did you see each one?"}</span></div>
      <div class="svrows">${a.f.map((f,j)=>`<div class="svrow rcrow${open===j?" on":""}"><button class="rcname" data-ro="${j}">${badge(a,f)}<span class="svnm">${h(f[1])}</span></button><span class="rcyn"><button class="${seen[j]===true?"y on":"y"}" data-ry="${j}" aria-label="I saw it">✓</button><button class="${seen[j]===false?"n on":"n"}" data-rn="${j}" aria-label="I missed it">✗</button></span></div>`).join("")}</div>
-     <p class="rccap">${h(IMG[k][3]||"")}</p>
+     <p class="rccap">${h(IMG[k][3]||"")}</p>${off.size?`<p class="rcoff"><b>Not on this slice:</b> ${[...off].sort((x,y)=>x-y).map(j=>h(steps[j][0].toLowerCase())).join(", ")}. On a real scan, scroll to each of them before you report.</p>`:""}
      <div class="rcnav"><button class="svtool" data-rs="-1">Back to the steps</button><button class="svtool" data-rr>Start again</button></div>`}
   draw();
   S.addEventListener("click",e=>{const hb=e.target.closest("[data-rh]");if(hb){const on=hb.getAttribute("aria-pressed")!=="true",l=hits[s];hb.setAttribute("aria-pressed",on);hb.textContent=on?"Hide it":"Show me on the scan";R.sel(on?l.flatMap(j=>a.f[j][2]):[]);S.querySelector(".rchn").textContent=on?l.map(j=>a.f[j][1]).join(". ")+".":"";return}
+    if(e.target.closest("[data-rx]")){off.add(s);S.querySelector('[data-rs="1"]').click();off.add(s-1);return}
     const b=e.target.closest("[data-rs],[data-ro],[data-ry],[data-rn],[data-rr]");if(!b)return;
-    if(b.dataset.rs){s=Math.max(0,s+ +b.dataset.rs);if(s===steps.length){R.clean(false)}else if(a.c)R.clean(true);open=-1;R.sel([]);draw();
+    if(b.dataset.rs){if(+b.dataset.rs>0&&e.isTrusted)off.delete(s);s=Math.max(0,s+ +b.dataset.rs);if(s===steps.length){R.clean(false)}else if(a.c)R.clean(true);open=-1;R.sel([]);draw();
       S.scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});return}
-    if(b.dataset.rr!==undefined){s=0;seen.fill(null);open=-1;R.sel([]);if(a.c)R.clean(true);draw();S.scrollTo({top:0});return}
+    if(b.dataset.rr!==undefined){s=0;seen.fill(null);off.clear();open=-1;R.sel([]);if(a.c)R.clean(true);draw();S.scrollTo({top:0});return}
     if(b.dataset.ro){const j=+b.dataset.ro;open=open===j?-1:j;R.sel(open<0?[]:a.f[open][2]);draw();return}
     if(b.dataset.ry)seen[+b.dataset.ry]=true;if(b.dataset.rn)seen[+b.dataset.rn]=false;draw()});
   R.svg.addEventListener("click",ev=>{const pt=R.at(ev);R.tap(pt);if(s<steps.length)return;const j=R.near(pt);open=j==null?-1:j;R.sel(j==null?[]:a.f[j][2]);draw()})}

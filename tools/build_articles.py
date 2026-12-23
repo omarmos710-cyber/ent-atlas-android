@@ -5,6 +5,8 @@ app/src/main/assets/www/clinic/art/<id>.js  (+ art/index.js).
 Authoring format (one file per topic, file name = topic id):
 
   @stand Opening paragraph shown under the title.
+  @ask Question|aim ; aim ; aim   (imaging lessons: the question and the aims at the top)
+  ## Heading {more}               a section that starts folded, with the tag 'More detail'
   # Chapter title | one-line chapter intro (optional)
   ## Section title                      -> numbered 1.1, 1.2 (collapsible)
   ### Branch title                      -> numbered 1.1.1
@@ -183,7 +185,7 @@ def compile_one(tid, text, pics=False):
     # pass 1: numbering and cross-reference table
     refs, c, s, b = {}, 0, 0, 0
     AMB['on'] = any(ln.strip() == '@layout amboss' for ln in lines); AMB['rt'] = rt = {}
-    T = lambda x: re.sub(r'\[\[t:[a-z0-9_]+\|([^\]]+)\]\]', r'\1', x.partition('|')[0].replace('{dz}', '').strip()).replace('*', '')
+    T = lambda x: re.sub(r'\[\[t:[a-z0-9_]+\|([^\]]+)\]\]', r'\1', x.partition('|')[0].replace('{dz}', '').replace('{more}', '').strip()).replace('*', '')
     for ln in lines:
         if ln.startswith('### '):
             b += 1; refs['%d.%d.%d' % (c, s, b)] = 'a-b%d-%d-%d' % (c, s, b); rt['%d.%d.%d' % (c, s, b)] = T(ln[4:])
@@ -375,6 +377,8 @@ def compile_one(tid, text, pics=False):
             meta['lay'] = 'amboss'; continue
         if ln.startswith('@src '):
             meta['src'] = ln[5:].strip(); continue
+        if ln.startswith('@ask '):
+            q, _, aims = ln[5:].partition('|'); meta['ask'] = [q.strip()] + [x.strip() for x in aims.split(' ; ')]; words += len(ln.split()); continue
         if ln.startswith('# '):
             close_sec()
             if c: out.append('</div></details></section>' if AMB['on'] else '</section>')
@@ -392,12 +396,13 @@ def compile_one(tid, text, pics=False):
                 '<p class="arintro">%s</p>' % inline(intro.strip(), refs) if intro.strip() else ''))
             continue
         if ln.startswith('## '):
+            more = ln.endswith(' {more}'); ln = ln[:-7].rstrip() if more else ln
             close_sec(); s += 1; b = 0; here['s'] = plain(ln[3:].strip())
             stage[0] = None
             if OPN[0] and here['c'].lower().startswith('the operation'):
                 stage[0] = {'c': re.sub(r'^the operation[:,]?\s*', '', here['c'], flags=re.I), 't': here['s'], 'd': '', 'f': [], 'see': '', 'risk': '', 'pearl': '', 'id': 'a-s%d-%d' % (c, s)}; meta['st'].append(stage[0])
-            out.append('<details class="arsub" id="a-s%d-%d" open><summary><span class="arsn">%d.%d</span><h3>%s</h3>%s</summary><div class="arbody">' % (
-                c, s, c, s, inline(ln[3:].strip(), refs), hpic + CHEV))
+            out.append('<details class="arsub%s" id="a-s%d-%d"%s><summary><span class="arsn">%d.%d</span><h3>%s</h3>%s</summary><div class="arbody">' % (
+                ' more' if more else '', c, s, '' if more else ' open', c, s, inline(ln[3:].strip(), refs), hpic + CHEV))
             open_sec = True; continue
         if ln.startswith('### '):
             close_br(); b += 1
@@ -551,6 +556,7 @@ def main():
         h, meta = compile_one(tid, open(os.path.join(SRC, f), encoding='utf-8').read(), pics=not tid.startswith('im_'))
         rec = {'h': h, 'stand': meta['stand'], 'ch': meta['ch'], 'w': meta['w'], 'n': meta['n']}
         if meta.get('lay'): rec['lay'] = meta['lay']
+        if meta.get('ask'): rec['ask'] = meta['ask']
         with open(os.path.join(OUT, tid + '.js'), 'w', encoding='utf-8') as o:
             o.write('(window.CLART=window.CLART||{})[%s]=%s;\n' % (json.dumps(tid), json.dumps(rec, ensure_ascii=False)))
         idx[tid] = {'w': meta['w'], 'n': meta['n'], 'c': len(meta['ch']), 'f': len(meta['figs'])}

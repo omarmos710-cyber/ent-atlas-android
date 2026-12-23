@@ -15,6 +15,7 @@ const used=AREAS.flatMap(a=>a[2]);AREAS.push(['face','Face, jaw and skull base',
 const VOL=[...D.t.map(t=>({id:'cl_'+t.id,kind:t.g==='imgl'?'Imaging':t.g==='drug'?'Drugs':'Clinical',title:t.t,single:true,arts:[t.id],ids:t.g==='imgl'?null:((LINKS[t.id]||{}).im||[]).filter(x=>CONDS.some(c=>c.id===x))})),
  ...AREAS.map(a=>({id:'imc_'+a[0],kind:'Imaging',title:'Imaging conditions: '+a[1],sub:'Key facts and case images for the core conditions, then the advanced and rare',conds:a[2]}))];
 const PCSS=`
+.iml .lfpr{display:block;width:100%;height:270px}.iml .arfig .one .arimg img{max-height:290px!important}.iml .arfig .pair .arimg img{max-height:255px!important}
 @font-face{font-family:"Newsreader";font-weight:400;font-style:normal;src:local("NewsreaderPDF Regular")}
 @font-face{font-family:"Newsreader";font-weight:500;font-style:normal;src:local("NewsreaderPDF Medium")}
 @font-face{font-family:"Newsreader";font-weight:600;font-style:normal;src:local("NewsreaderPDF SemiBold")}
@@ -155,7 +156,7 @@ async function stranded(buf,cands){const doc=await PDFJS.getDocument({data:new U
   if(top){fix.push({k:top.k,t:top.t});break}}            // one at a time: everything after it moves, so look again
  return [...new Map(fix.map(x=>[x.k,x])).values()]}
 const want=process.argv.slice(2),failed=[];
-(async()=>{await loadPdfjs();const b=await chromium.launch();const p=await b.newPage({viewport:{width:820,height:1100}});
+(async()=>{await loadPdfjs();const b=await chromium.launch();const p=await b.newPage({viewport:{width:820,height:1100}});await p.addInitScript(()=>{window.PRINTING=1});
  p.on('pageerror',e=>console.log('pageerror',e.message));
  // No server on :8765? Serve the app straight from disk through the browser's request routing.
  const up=await new Promise(r=>require('http').get('http://localhost:8765/',x=>{x.resume();r(true)}).on('error',()=>r(false)));
@@ -174,7 +175,7 @@ const want=process.argv.slice(2),failed=[];
    if(!ok){console.log('ERROR: article did not open, PDF not written:',id);failed.push(id);continue}
    await p.waitForTimeout(250);
    arts.push(await p.evaluate(id=>{const w=document.querySelector('#view .arw').cloneNode(true);
-     w.querySelectorAll('.artoc,.arcont,.clprac,.h-prac,.arbar,.arnav,.arprog,[data-arall],.arsubtools,.starbtn,.arstar').forEach(x=>x.remove());
+     w.querySelectorAll('.artoc,.arcont,.moretag,.clprac,.h-prac,.arbar,.arnav,.arprog,[data-arall],.arsubtools,.starbtn,.arstar').forEach(x=>x.remove());
      // AMBOSS-layout articles (Nov 2026): floating tools, find bar, outline sheet and the board/map buttons are app controls, not content
      w.querySelectorAll('.amtool,.amfind,.amout,.amsheet,.arboardbtn,.armapbtn,[data-amt]').forEach(x=>x.remove());
      const end=w.querySelector('.arend')||w.querySelector('#a-end');if(end){const src=end.querySelector('.clsrc');end.replaceWith(...(src?[src]:[]))}

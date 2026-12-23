@@ -1,12 +1,23 @@
 @stand Radiology is a language. A good description lets a colleague picture the lesion without seeing the scan, and the act of describing it in a fixed order is what stops you missing things. One idea matters above all others: **find the space or structure the lesion comes from, and the differential diagnosis follows**. This lesson gives you the order and the words, and a way of reading a radiology report critically.
+@ask How do I say what I see?|start with the place ; describe the edge, the inside and the bone ; finish with two or three diagnoses
+
+# The routine | Five steps, always in this order.
+## The checklist
+!path Describing any lesion
+Where | side ; space, structure or organ of origin ; size in three planes ; extent and borders crossed
+What | margins and shape ; density or signal ; fat, fluid, calcification, air ; enhancement pattern ; diffusion
+What it does | bone remodelled or destroyed ; nerves and foramina ; carotid and jugular ; airway ; orbit and dura
+Nodes | levels, size, necrosis, extranodal extension
+Differential | two to four diagnoses by likelihood ; what would separate them
+!!
 
 # Where is it? | Site comes first.
 ## Space or structure of origin
 - **First, where it arises:** a mucosal surface (pharynx, larynx, sinus lining), a deep space of the neck, a gland, a bone, a nerve, a vessel or a node.
 - **The neck's deep spaces** are separated by layers of deep cervical fascia; each contains a limited set of structures, so each has a short list of possible lesions.
 - **The principle:** a mass is assumed to arise from the space it is centred in, and the way it displaces the surrounding fat and muscle confirms the space.
-- The neck-by-spaces lesson ([[t:im_spaces]]) teaches the map.
-!fig di70-1 | A masticator space tumour. Left: T1 MRI, the mass replaces the fat planes of the muscles of mastication and pushes the parapharyngeal fat posteromedially. Right: the same pattern drawn: knowing which way the fat moves tells you where the mass began.
+- For now, name the place in plain words: "in the left neck, in front of the sternomastoid". The names of the deep spaces come later ([[t:im_spaces]]).
+!im dk4_82_5 | Site first. This abscess sits on the lower jaw, under the chewing muscle, so a tooth is the likely source.
 ## Laterality, size and extent
 Give the side, the maximum size in three planes, and the borders the lesion reaches or crosses: the midline, the skull base, the orbit, the larynx's framework, the carotid. Size matters for staging, and extent for surgery.
 
@@ -32,9 +43,9 @@ Describe whether the lesion enhances, how much and in what pattern: **none** (si
 - **Destruction:** the bone is eroded and missing, with irregular, permeative or moth-eaten margins.
   - Implies aggressive disease: carcinoma, aggressive infection such as invasive fungal sinusitis ([[t:afs]]) or necrotising otitis externa ([[t:oe]]), metastasis.
 - **Foramina:** smooth enlargement suggests a nerve sheath tumour; irregular erosion suggests malignancy.
-!fig di743-1 | Remodelling. A large ethmoid mucocele expands the sinus and thins and bows its walls, including the lamina papyracea, without aggressive destruction.
-!fig di781-1 | Destruction. Squamous cell carcinoma of the maxillary antrum breaks through the sinus walls into the cheek and the infratemporal fossa.
-!fig di83-2 | Smooth enlargement of the foramen ovale by a trigeminal (V3) schwannoma, with an enhancing tubular tumour following the nerve. A benign nerve sheath tumour widens a foramen; carcinoma erodes it irregularly.
+!im dk743_2 | Remodelling. A mucocele has pushed the thin walls of the ethmoid outwards. The edge is smooth.
+!im dk781_2 | Destruction. A cancer of the maxillary sinus has broken through the walls into the cheek and backwards.
+!im dk4_914_3 | Smooth widening. A schwannoma grows slowly through a hole in the skull base and widens it, with a waist in the middle. A cancer would leave a ragged edge.
 ## Nerves, vessels and airway
 - **Perineural spread:**
   - Enlargement and enhancement of a nerve.
@@ -42,12 +53,12 @@ Describe whether the lesion enhances, how much and in what pattern: **none** (si
   - Denervation changes in the muscles it supplies (atrophy and fatty change, or acute oedema and enhancement).
 - **The carotid:** displaced, abutted or encased (more than 270° of contact suggests encasement, and usually unresectability).
 - **The airway:** note any narrowing.
-!fig di70-2 | Perineural spread along the mandibular nerve. Left: post-gadolinium fat-suppressed T1, the nerve is thickened and enhancing and the foramen ovale widened. Right: the pattern drawn, tumour passing through the skull base along the nerve.
+!im dk4_572_2 | Perineural spread. The nerve on one side is thick and bright; the other side is normal.
 ## Nodes
 Every head and neck study includes the nodes ([[t:im_nodes]]). Name the level, size (short axis), shape, and features of malignancy: **necrosis** (the most reliable sign), round shape, loss of the fatty hilum, extranodal extension (irregular margins, fat stranding, invasion of muscle), and, in thyroid cancer, cystic change and calcification.
 
 # Building the differential | From description to diagnosis.
-## The radiologist's sequence
+## The radiologist's sequence {more}
 1. **Gather the clinical facts:** age, sex, symptoms, endoscopy, previous surgery or biopsy.
 2. **Survey every image** and list all findings.
 3. **Place the lesion in its space and describe it:** centre, size, margins, spread, invasion of neighbours and neurovascular structures, enhancement, cysts, calcification, density or signal, haemorrhage, nodes.
@@ -62,18 +73,19 @@ Every head and neck study includes the nodes ([[t:im_nodes]]). Name the level, s
 - **Give two to four diagnoses** in order of likelihood, and say what would separate them: a further sequence, a biopsy, a blood test.
 !table A description in order
 Step | Example
-Site and space | Left parapharyngeal space, centred in the prestyloid compartment
-Size and extent | 3.4 × 2.8 × 4.1 cm, abutting the skull base, no intracranial extension
-Margins and shape | Smooth, lobulated, well defined
-Content | Low density on CT; bright on T2; no fat or calcification
-Enhancement | Heterogeneous moderate
-Effect on neighbours | Displaces the parapharyngeal fat medially; widens the stylomandibular gap; carotid displaced posteriorly, not encased; no bone erosion
+Site | Left side of the neck, in front of the sternomastoid, behind the submandibular gland
+Size and extent | Give three measurements; it does not cross the midline
+Margins and shape | Round, smooth, well defined
+Content | Even, close to the density of water; no fat, gas or calcium
+Enhancement | None inside; a thin wall
+Effect on neighbours | Pushes the submandibular gland forwards and the sternomastoid outwards; the carotid is not surrounded
 Nodes | None enlarged
-Differential | Deep lobe pleomorphic adenoma most likely; minor salivary tumour; schwannoma less likely as the carotid is displaced posteriorly
+Differential | Second branchial cleft cyst; in an adult, a cystic metastasis must be excluded with a needle
 !!
+!im dk629_3 | The scan described in the table.
 
 # Reading a report | Critically, not passively.
-## The structure of a report
+## The structure of a report {more}
 - **Contents:** the clinical details and question; the technique (modality, contrast, sequences); the comparison studies; the findings (usually organised by structure or space).
 - **The impression:** should answer the clinical question, and give the most important findings first.
 - **Standardised systems help:**
@@ -81,21 +93,14 @@ Differential | Deep lobe pleomorphic adenoma most likely; minor salivary tumour;
   - **NI-RADS** for the treated neck.
   - **Lund–Mackay** scoring for sinus CT.
   - **TNM** stage for cancer.
-## Reading it as a surgeon
+## Reading it as a surgeon {more}
 Read the images yourself before or alongside the report; you know the patient and the operation. Check that the question was answered, that the whole region was covered, and that the findings fit the clinical picture. Discrepancies should be discussed with the radiologist, ideally in a multidisciplinary meeting.
-!path Describing any lesion
-Where | side ; space, structure or organ of origin ; size in three planes ; extent and borders crossed
-What | margins and shape ; density or signal ; fat, fluid, calcification, air ; enhancement pattern ; diffusion
-What it does | bone remodelled or destroyed ; nerves and foramina ; carotid and jugular ; airway ; orbit and dura
-Nodes | levels, size, necrosis, extranodal extension
-Differential | two to four diagnoses by likelihood ; what would separate them
-!!
 !update Current evidence
 **Structured reporting.** Structured templates and lexicons improve completeness and reduce ambiguity; the ACR Neck Imaging Reporting and Data System (NI-RADS) scores post-treatment scans from 1 (no evidence of recurrence) to 4 (definite recurrence), each linked to a management step (Aiken et al., *J Am Coll Radiol* 2018). Thyroid nodules (TI-RADS, U grading) and salivary cytology (Milan system) have similar systems.
 !!
 
 # For the examination | What the examiner wants to hear.
-## Viva essentials
+## Viva essentials {more}
 !exam What the examiner is looking for
 - **Describe in order:** site, size, margins, content, enhancement, effect, nodes, differential.
 - **Space of origin** as the key to the differential.
@@ -113,5 +118,5 @@ Differential | two to four diagnoses by likelihood ; what would separate them
 !!
 
 # Sources | Where this topic comes from.
-## Books
+## Books {more}
 - *Cummings Otolaryngology: Head and Neck Surgery*, 8th edition, chapter 8.

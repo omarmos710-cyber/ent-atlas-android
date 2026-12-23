@@ -1,10 +1,11 @@
 @stand The commonest MRI an ENT surgeon requests is the scan for asymmetric sensorineural loss or unilateral tinnitus. Most are normal, and the radiologist's report says so, but you will be asked to look at the images yourself in clinic and in the multidisciplinary meeting, and you should be able to find the four nerves in the internal auditory canal, the fluid of the labyrinth and the cerebellopontine angle cistern, and to recognise the handful of lesions that account for nearly every positive scan.
+@ask Why is this patient deaf on one side?|find the four nerves ; tell a schwannoma from a meningioma ; know what the inner ear fluid should look like
 
 # The study | Two sequences do most of the work.
 Who to scan is covered in [[t:hl]] and [[t:tinnitus]].
 ## Heavily T2-weighted thin sections
 A **high-resolution heavily T2-weighted** sequence (CISS, FIESTA, SPACE or DRIVE, depending on the manufacturer) in submillimetre slices makes CSF and labyrinthine fluid white and the nerves, vessels and tumours dark. It is the screening sequence for asymmetric hearing loss in many centres, and it shows the inner ear's anatomy in children before cochlear implantation.
-## Post-gadolinium T1 with fat suppression
+## Post-gadolinium T1 with fat suppression {more}
 - **What a thin post-gadolinium T1 shows:** enhancing lesions; schwannomas, meningiomas, labyrinthitis, facial neuritis, perineural tumour and metastases.
 - **When:**
   - Added when the T2 screen is abnormal or equivocal.
@@ -24,8 +25,8 @@ For unilateral sensorineural loss in an otherwise healthy adult, a lesion is fou
   - The horizontal [[s:iac-nerves-t2~1|crista falciformis]] separates the facial and superior vestibular nerves above from the cochlear and inferior vestibular nerves below.
   - The vertical crest (**Bill's bar**) separates the facial nerve from the superior vestibular nerve.
 - **Closer to the porus,** the cochlear and vestibular nerves merge into the vestibulocochlear nerve, which wraps around the facial nerve like a **catcher's mitt around a ball**.
-!fig ia79-2 | Oblique sagittal high-resolution T2 in the mid internal auditory canal: four nerves in bright CSF. The cochlear nerve, anteroinferior, is normally slightly larger than the facial nerve above it.
-!fig ia79-3 | At the porus: the vestibulocochlear nerve curves around the facial nerve, the "catcher's mitt and ball".
+!im dk4_1236_6 | The four nerves cut across in the middle of the canal: seven up, Coke down.
+!im dk4_1034_1 | Near the fundus: the crista falciformis is the dark line across the canal.
 ## The labyrinth
 - **Axial T2** shows the inner ear as white fluid within dark bone:
   - The **cochlea**, with its basal, middle and apical turns, divided by the osseous spiral lamina into scala tympani and scala vestibuli.
@@ -33,8 +34,8 @@ For unilateral sensorineural loss in an otherwise healthy adult, a lesion is fou
   - The [[s:iac-nerves-t2~6|vestibule and semicircular canals]].
 - **The cochlear nerve** can be followed ([[s:iac-nerves-t2~4|see it]]) from the anteroinferior IAC through the cochlear nerve canal into the modiolus.
 - **What you check:** normal fluid signal in every part of the labyrinth; a dark filling defect means tumour, fibrosis or bone.
-!fig ia106-2 | Axial high-resolution T2 through the mid cochlea: scala tympani and scala vestibuli, the modiolus, the cochlear nerve entering through the cochlear nerve canal, the vestibule and the canals.
-!fig ia124-2 | Coronal T2 through the IAC fundus: the crista falciformis divides the canal into an upper compartment (facial and superior vestibular nerves) and a lower one (cochlear and inferior vestibular nerves).
+!im dk4_1034_5 dk4_1034_6 | The labyrinth. First: the cochlear nerve entering the modiolus. Second: the vestibule and the canals, all white with fluid.
+!im dk4_1236_2 dk4_1236_4 | Two levels of the canal. First: high, with the facial and superior vestibular nerves. Second: low, with the cochlear and inferior vestibular nerves.
 ## The cerebellopontine angle cistern
 - **Contents:**
   - The facial and vestibulocochlear nerves, running from the brainstem to the porus.
@@ -65,16 +66,16 @@ The rest | brainstem and cerebellum ; venous sinuses ; superficial siderosis ; m
   - The size (intracanalicular and extracanalicular) and the fundal cap.
   - Brainstem compression and the fourth ventricle (the basis of the Koos grade).
   - Whether the cochlear nerve canal is involved, which matters for hearing preservation.
-!fig di1249-1 | A small intracanalicular vestibular schwannoma. Left: drawing of the tumour on the superior vestibular nerve. Right: axial T2, a dark mass in bright CSF, with a fluid cap at the fundus and a free cochlear nerve canal.
-!fig di1249-2 | A large vestibular schwannoma. Left: drawing of the ice-cream-on-cone shape compressing the middle cerebellar peduncle. Right: post-gadolinium T1, enhancing tumour in the canal and cistern, with a large intramural cyst.
+!im bk5_6a | Vestibular schwannoma on T2: a dark lump in white fluid, with some fluid left at the fundus.
+!im dk1249_4 | A large vestibular schwannoma after contrast: ice cream on a cone, with a cyst inside.
 - **Surveillance:** heavily T2-weighted fast spin-echo images without contrast screen for and follow vestibular schwannomas cheaply with submillimetre resolution, but miss enhancing pathology in the brain and temporal bone; after removal of a schwannoma, use fat-suppressed post-contrast images so that fat packing is not mistaken for residual tumour.
 ## Meningioma
 The [[c:meningioma-of-the-cerebellopontine-angle|CPA meningioma]] is the second commonest CPA mass. It has a **broad dural base** on the petrous bone, meets it at an **obtuse angle**, is usually **eccentric to the porus**, and seldom enters the canal far. A **dural tail**, calcification, and hyperostosis of the adjacent bone favour it. It enhances avidly and uniformly.
-!fig di1255-2 | A CPA meningioma. Left: post-gadolinium T1, a mass over the porus with a dural tail along the posterior temporal bone and a dot of enhancement in the fundus. Right: T2, a dural artery feeder as a flow void, and dark tumour inside the canal.
+!im dk1255_3 dk1255_4 | CPA meningioma. First: a broad base on the bone and a dural tail. Second: T2, with tumour in the canal.
 ## Epidermoid and arachnoid cysts
 An [[c:epi-dermoid-cyst|epidermoid cyst]] follows CSF on T1 and T2, does not enhance, and insinuates around nerves and vessels rather than displacing them. It does not suppress fully on FLAIR and is **bright on diffusion**. An **arachnoid cyst** follows CSF on every sequence including FLAIR and diffusion, and displaces structures. Diffusion separates the two at a glance.
-!fig di1229-2 | A CPA epidermoid. Left: FLAIR, incomplete suppression of the lesion. Right: DWI, bright restricted diffusion, which distinguishes it from an arachnoid cyst.
-## Lipoma and others
+!im dk1229_3 dk1229_4 | CPA epidermoid. First: FLAIR, not quite as dark as the fluid. Second: diffusion, bright. An arachnoid cyst would be dark.
+## Lipoma and others {more}
 A **lipoma** is bright on T1 before contrast and disappears with fat suppression; it can be mistaken for an enhancing tumour if the pre-contrast T1 is not checked. **Facial nerve schwannoma** may mimic a vestibular one but extends along the labyrinthine segment to the geniculate ganglion. **Aneurysm**, metastasis and sarcoidosis are rare.
 
 # The labyrinth and the facial nerve | Inflammation and small tumours.
@@ -82,33 +83,49 @@ A **lipoma** is bright on T1 before contrast and disappears with fat suppression
 - [[c:labyrinthitis-and-subclinical-meningitis|Labyrinthitis]] (viral, bacterial or after meningitis): the fluid on T2 is normal or slightly reduced, but the labyrinth **enhances** after gadolinium.
 - [[c:labyrinthitis-ossificans|Labyrinthitis ossificans]]: after bacterial meningitis, fibrous tissue and then bone replace the fluid; the T2 signal in the cochlea is lost before CT shows bone.
 - **A child deafened by meningitis** needs early MRI and urgent cochlear implantation ([[t:rehab]]), before the cochlea ossifies.
-!fig di1139-1 | Labyrinthitis. Left: post-gadolinium T1 after meningitis, abnormal enhancement of both basal turns. Right: T2 in labyrinthitis, the cochlear fluid is still normal; enhancement, not loss of fluid, is the sign.
-## Intralabyrinthine schwannoma
+!im dk4_1147_1 | Labyrinthitis: after contrast the cochlea and the canals light up.
+## Intralabyrinthine schwannoma {more}
 A small schwannoma inside the cochlea or vestibule appears as a **dark filling defect** on T2 and **focal enhancement** after gadolinium. Haemorrhage (bright before contrast) and labyrinthitis (enhancement without a filling defect) are the mimics.
-!fig di1153-1 | Intralabyrinthine schwannoma. Left: T2, a dark filling defect in the bright cochlear fluid. Right: post-gadolinium T1, focal enhancement in the cochlea.
-## Facial nerve enhancement
+!im dk4_1161_1 dk4_1161_2 | A schwannoma inside the inner ear, in two patients. First: T2, dark spots in the white fluid. Second: after contrast, a bright spot in the cochlea.
+## Facial nerve enhancement {more}
 - **Normal enhancement:** the facial nerve has a venous plexus around its **geniculate, tympanic and upper mastoid segments**, so mild enhancement there can be normal.
 - **Always abnormal:** enhancement in the **IAC and labyrinthine segments**.
 - [[c:bell-palsy|Bell's palsy]] ([[t:facial]]): smooth, linear enhancement, typically with a "fundal tuft" at the lateral IAC and along the labyrinthine segment, without enlargement.
 - **Tumour or perineural spread from the parotid:** suggested by nodular or thickened enhancement, extension beyond the temporal bone, or a palsy that does not recover.
-!fig di1193-1 | Bell's palsy. Left and right: post-gadolinium T1 with fat suppression, a tuft of enhancement at the IAC fundus and enhancement of the labyrinthine and tympanic segments, smooth and not enlarged.
+!im dk4_1201_3 | Bell's palsy: a bright tuft at the fundus and a bright, smooth nerve that is not swollen.
 - **Facial nerve tumours:** a schwannoma is a smooth, enhancing, tubular expansion along the nerve (bright on T2), often with conductive loss and slow palsy; a geniculate haemangioma (a vascular malformation) gives palsy out of proportion to its size, poorly defined margins and a honeycomb of bone on CT, mixed T1 signal and bright enhancement.
-## Trigeminal neuralgia and the dizzy patient
+## Trigeminal neuralgia and the dizzy patient {more}
 - [[c:trigeminal-neuralgia|Trigeminal neuralgia]]: thin T2 through the pons shows a vessel, usually the superior cerebellar artery, touching and bending the nerve near the brainstem. A vessel near the nerve is also common without pain, so match it to the side.
 - **Facial pain with a normal examination:** MRI is asked for to exclude a CPA mass, multiple sclerosis and perineural tumour. A normal sinus CT argues against a sinus cause.
 - **Sudden vertigo with a new headache, double vision, unsteady gait or slurred speech** is a posterior circulation stroke until proven otherwise: urgent brain MRI with diffusion. CT misses most early posterior fossa strokes, and diffusion can be normal in the first day or two.
-## The child before cochlear implantation
+## The child before cochlear implantation {more}
 - **Before implantation,** MRI (with CT in malformations) confirms:
   - That the **cochlear nerve** is present, on oblique sagittal T2 ([[c:cochlear-nerve-deficiency|when it is missing]]).
   - That the **cochlea is patent** and fluid-filled (ossification after meningitis).
   - Any **malformation** (common cavity, incomplete partition, large vestibular aqueduct; [[t:deaf]]).
 - **A small IAC with only one nerve** usually means an absent cochlear nerve; that nerve is usually the facial.
+## The malformations of the inner ear {more}
+- **The Sennaroglu classification** describes how far development went:
+  - Complete labyrinthine aplasia (Michel), cochlear aplasia, **common cavity**, **cochlear hypoplasia**, and the **incomplete partitions** ([[c:malformations-of-the-inner-ear|scans]]).
+- **Incomplete partitions:**
+  - **IP-I:** a cystic cochlea without a modiolus.
+  - **IP-II** (the Mondini deformity): a normal basal turn, but a cystic apex where the middle and apical turns fuse, with a dilated vestibule and a [[c:vestibular-aqueduct-enlargements|large vestibular aqueduct]].
+  - **IP-III** (X-linked): lacks the modiolus; risk of a CSF **gusher** at surgery.
+- **Cochlear nerve:** a **narrow or absent cochlear nerve canal**, or an absent cochlear nerve, may make a cochlear implant ([[t:rehab]]) pointless.
+!im dk1131_3 | IP-II (Mondini): the upper turns of the cochlea are one smooth bulb, and the vestibular aqueduct is large.
+!im dk4_1139_3 dk4_1139_4 | Absent cochlear nerve. First: present on one side, missing on the other. Second: the canal cut across, with one nerve missing.
 !update Current evidence
 **Protocol.** High-resolution T2-weighted MRI (CISS or FIESTA) without contrast detects vestibular schwannomas almost as well as gadolinium-enhanced imaging and is widely used for screening asymmetric hearing loss and unilateral tinnitus; contrast is added when an abnormality is seen. **Gadolinium.** The US FDA (2017) warned that gadolinium is retained in the brain after repeated doses, of uncertain significance, and recommended macrocyclic agents and avoiding unnecessary contrast. **Who needs a scan.** NICE (NG98): **offer** MRI when hearing loss comes with localising signs, such as facial numbness or weakness; **consider** it when the two ears differ by 15 dB or more at any two neighbouring frequencies.
 !!
 
+# Look-alikes | Two scans that are easy to confuse.
+## What is the difference?
+!im es74 dk1255_3 | First: a vestibular schwannoma. Second: a meningioma.
+- **Schwannoma:** centred on the canal, and it widens it. Ice cream on a cone.
+- **Meningioma:** sits on the bone with a wide base, off centre, with a tail along the dura.
+
 # For the examination | What the examiner wants to hear.
-## Viva essentials
+## Viva essentials {more}
 !exam What the examiner is looking for
 - **Sequences:** high-resolution T2 and post-gadolinium fat-suppressed T1, and when each is needed.
 - **"Seven up, Coke down"** in the IAC; crista falciformis and Bill's bar.
@@ -127,5 +144,5 @@ A small schwannoma inside the cochlea or vestibule appears as a **dark filling d
 !!
 
 # Sources | Where this topic comes from.
-## Books
+## Books {more}
 - *Cummings Otolaryngology: Head and Neck Surgery*, 8th edition, chapter 134.

@@ -1,7 +1,8 @@
 @stand The skull base is where ENT, neurosurgery and head and neck oncology meet, and its scans frighten trainees because of the number of holes. In practice a small set of foramina carries the disease that matters to an otolaryngologist: the cribriform plate and ethmoid roof for CSF leaks and sinonasal tumours, the pterygopalatine fossa and foramina rotundum and ovale for perineural spread, the jugular foramen and hypoglossal canal for the lower cranial nerves, and the petrous apex and clivus for a handful of characteristic lesions. Learn those, and the rest falls into place.
+@ask Which hole, and what travels through it?|find the foramina that matter ; check the fat of the pterygopalatine fossa ; sort the petrous apex by its signal
 
 # The study | CT for bone, MRI for everything else.
-## Partners, not rivals
+## Partners, not rivals {more}
 - **Thin-section bone CT** (1 mm or less, with multiplanar reformats): the foramina, the fine bony walls, erosion, remodelling, and the matrix of a lesion (chondroid rings, ground glass, calcification).
 - **MRI:** the soft-tissue extent and the marrow.
   - *Pre-contrast T1* is the key sequence: normal adult skull base marrow is fatty and bright, so tumour replacing marrow shows as grey against white.
@@ -13,14 +14,14 @@ Normal marrow in the clivus, petrous apex, sphenoid and crista galli is fatty an
 !!
 
 # The three floors | Anterior, central and posterior.
-## Anterior skull base
+## Anterior skull base {more}
 - **The floor of the anterior cranial fossa:** the orbital plates of the frontal bone, the **cribriform plate** and ethmoid roof, and the planum sphenoidale.
 - **The weak point:** the cribriform plate sits lower than the **fovea ethmoidalis** (the ethmoid roof); the two are joined by the thin **lateral lamella**, the weakest point and a common site of iatrogenic and spontaneous CSF leaks.
 - **Below it** lie the nose, sinuses and orbits, so most anterior skull base lesions start there: sinonasal carcinoma, olfactory neuroblastoma, mucocele, osteoma and meningioma.
 ## Central skull base
 The central skull base is the sphenoid bone and the temporal bone in front of the petrous ridge: the **sella**, the clivus above the synchondrosis, and the greater wings with their foramina. Below it lie the masticator, parotid and pharyngeal mucosal spaces, which is why [[t:npc|nasopharyngeal carcinoma]] and masticator space tumours reach the middle cranial fossa through it.
-!fig ia53-3 | Coronal bone CT through the sphenoid: the foramen rotundum (maxillary nerve) above and lateral to the vidian canal (nerve of the pterygoid canal), with the pterygoid plates below. Two round holes in the sphenoid on each side.
-!fig ia52-2 | Axial bone CT: the foramen ovale in the greater wing of the sphenoid, the route of the mandibular nerve and of perineural spread from the masticator space.
+!im dk4_700_6 | Two round holes on each side of the sphenoid: rotundum (V2) above and outside, vidian canal below and inside.
+!im bk4_6 | Foramen ovale (V3), with the small foramen spinosum behind and outside it.
 ## Posterior skull base
 - **The bowl of the posterior fossa:** the clivus below the synchondrosis, the occipital condyles and the posterior surface of the petrous bone.
 - **It contains:**
@@ -29,8 +30,8 @@ The central skull base is the sphenoid bone and the temporal bone in front of th
   - The [[s:middle-ear-facial-nerve-ct~8|hypoglossal canal]], below and medial to it.
   - The foramen magnum.
 - **Eagle's head:** on coronal CT, the jugular tubercle between the jugular foramen and the hypoglossal canal forms the "beak".
-!fig ia63-3 | Coronal bone CT: the "eagle" of the posterior skull base. The jugular tubercle (the beak) separates the jugular foramen above from the hypoglossal canal below.
-!fig ia60-3 | Axial bone CT at the mid jugular foramen: the smaller anteromedial pars nervosa and the larger posterolateral pars vascularis.
+!im bk4_8c | The jugular foramen above and outside, the hypoglossal canal below and inside.
+!im bk4_7 | The jugular foramen on an axial slice.
 
 # The foramina that matter | Holes, contents and the disease that uses them.
 !table The ENT foramina
@@ -57,9 +58,9 @@ Hypoglossal canal | Hypoglossal nerve | Schwannoma, metastasis, clival tumours
   - *Backwards:* the middle cranial fossa through the **foramen rotundum**, and the foramen lacerum through the **vidian canal**.
   - *Downwards:* the palate, through the palatine canals.
 - **Loss of its fat** on either side is a key sign of perineural tumour, [[t:juv|juvenile angiofibroma]], invasive fungal disease or lymphoma.
-!fig ia27-3 | Axial bone CT: the pterygopalatine fossa behind the maxillary antrum, opening medially through the sphenopalatine foramen and laterally through the pterygomaxillary fissure.
-!fig di767-2 | Juvenile angiofibroma. Left: post-gadolinium T1, an enhancing mass in the nasal cavity and nasopharynx arising near the sphenopalatine foramen. Right: the same tumour with flow voids, widening the pterygopalatine fossa, destroying the pterygoid base and entering the masticator space.
-## Perineural spread
+!im dk4_700_4 dk4_569_3 | The pterygopalatine fossa. First: normal, opening into the nose. Second: one side has lost its fat, because tumour is spreading along V2.
+!im dk767_3 dk767_4 | Juvenile angiofibroma. First: a bright mass filling the nose. Second: it widens the pterygopalatine fossa.
+## Perineural spread {more}
 - **Tumour can travel along nerves** through the skull base, often silently ([[c:malignancy-of-the-pterygopalatine-and-infratempo|scans]]).
 - **Look for:**
   - An enlarged, enhancing nerve.
@@ -68,14 +69,23 @@ Hypoglossal canal | Hypoglossal nerve | Schwannoma, metastasis, clival tumours
   - Denervation of the muscles supplied (atrophy of the muscles of mastication with V3, of the tongue with XII).
 - **Common culprits:** adenoid cystic carcinoma ([[t:saltum]]), squamous carcinoma of the skin and lip ([[t:skinca]]), and lymphoma.
 
+# The routine | Read every scan in the same order.
+## The checklist
+!path Reading a skull base study
+Marrow | pre-contrast T1: clivus, petrous apex, sphenoid ; dark or asymmetric marrow ; compare sides
+Foramina | rotundum, ovale, vidian, stylomastoid, jugular, hypoglossal ; widened, eroded or filled ; fat at their openings
+Pterygopalatine fossa | fat present on both sides ; connections ; widening
+Bone | remodelled or destroyed ; matrix (chondroid, ground glass, sclerosis)
+Lesion by site | anterior: sinonasal, olfactory, meningioma ; clivus midline: chordoma ; petrooccipital fissure: chondrosarcoma ; jugular foramen: paraganglioma, schwannoma, meningioma
+Intracranial | dura, cavernous sinus, Meckel's cave, brain ; carotid and venous sinuses
+!!
+
 # The petrous apex | A short list, sorted by signal.
 ## Normal variation first
 - **Normal contents:** **pneumatised in about a third** of people, often asymmetrically; otherwise **fatty marrow**.
 - **Asymmetric marrow:** bright on T1, and can be mistaken for a lesion; it suppresses with fat saturation, and the bone is not expanded on CT.
 - **Trapped fluid** in apical air cells after otitis: bright on T2, without expansion or bone loss.
 - Neither needs treatment.
-!fig ia114-3 | Axial CT: asymmetric pneumatisation of the petrous apices, aerated on one side and marrow-filled on the other. Variation, not disease.
-!fig di1167-1 | Asymmetric marrow. Left: T1, a bright fatty focus in one petrous apex and dark air in the other. Right: CT, the bright side is simply marrow, with no expansion.
 ## The lesions
 !table Petrous apex lesions on MRI and CT
 Lesion | T1 | T2 | Gadolinium | DWI | CT
@@ -86,17 +96,16 @@ Cholesteatoma or epidermoid | Dark | Bright | None | **Restricted** | Smooth exp
 Apicitis | Dark | Bright | Enhancing marrow and dura | Abscess restricts | Destruction of trabeculae and cortex
 Mucocele | Variable | Bright | Rim | No restriction | Expanded air cell
 !!
-!fig di1179-1 | Cholesterol granuloma of the petrous apex. Left: drawing of an expansile cystic lesion. Right: axial CT, smooth expansion of the left apex with thinned, partly dehiscent cortex; the other apex is well pneumatised.
 - [[c:pseudotumors-in-the-apex-of-the-petrous-bone|Cholesterol granuloma]] is the commonest true lesion of the apex.
 - [[c:skull-base-chondrosarcoma|Chondrosarcoma]] (the commonest primary apex tumour): arises in the petro-occipital fissure; chondroid calcification on CT; destroys bone in over half, threatening nerves III to VIII and the petrous carotid.
-## Apicitis
+## Apicitis {more}
 Infection spreading from the middle ear into a pneumatised apex causes **[[t:petrous|petrous apicitis]]** ([[c:petrositis|scans]]), classically with Gradenigo's triad of otorrhoea, deep facial pain (V) and a sixth nerve palsy. CT shows destruction of the apical trabeculae, and MRI shows enhancing marrow and dura and any abscess.
 
 # The clivus and the jugular foramen | Signature lesions.
 ## Chordoma and chondrosarcoma
 [[c:chordoma|Chordoma]] ([[t:skullbase]]) arises in the **midline clivus**, destroys bone, contains fragments of bone, is **very bright on T2** and often "thumbs" the pons. [[c:skull-base-chondrosarcoma|Chondrosarcoma]] arises **off the midline**, at the **petrooccipital fissure**, contains **chondroid rings and arcs** of calcification on CT, and is also very bright on T2. Position, more than signal, separates them.
-!fig di901-1 | Clival chordoma. Left: drawing of an expansile destructive midline mass indenting the pons. Right: sagittal T1, low-signal tumour replacing the clivus, with the classic "thumb" against the pons.
-!fig di979-1 | Chondrosarcoma. Left: drawing of the lesion centred on the petrooccipital fissure with chondroid calcification. Right: T2, a very bright off-midline mass compressing the petrous carotid.
+!im dk4_907_2 | Chordoma: a midline mass in the clivus with a thumb pushed into the pons.
+!im dk4_981_2 dk4_981_4 | Chondrosarcoma. First: a bright mass off the midline. Second: specks and arcs of calcium.
 ## The jugular foramen
 - **Three tumours make up nearly all jugular foramen masses,** and the **bone margin** on CT separates them:
   - [[c:glomus-jugulare-tumor-paraganglioma|Paraganglioma]] (glomus jugulare; [[t:tumear]], [[t:vascneck]]): **permeative, moth-eaten** erosion; spreads superolaterally into the middle ear; on MRI, **"salt and pepper"** (flow voids and slow flow) with intense enhancement. CT shows whether the jugular plate is eroded; MRI shows the reach into the neck and skull.
@@ -104,11 +113,11 @@ Infection spreading from the middle ear into a pneumatised apex causes **[[t:pet
   - **Meningioma:** **sclerotic, permeative** change or hyperostosis; often calcified; spreads along the dura with a dural tail, without flow voids.
 - **CT angiography** helps when a paraganglioma and a schwannoma look alike.
 - **Normal variants:** a high or dehiscent jugular bulb, and asymmetric foramina.
-!fig di919-1 | Glomus jugulare paraganglioma on MRI. Left: T1, a jugular foramen mass with salt-and-pepper flow voids. Right: post-gadolinium T1, intense enhancement with intracranial extension against the medulla.
-!fig di919-2 | The same tumour on CT. Left: drawing of its spread from the jugular foramen into the middle ear. Right: coronal CT, permeative-destructive margins and extension up into the middle ear.
+!im dk919_1 dk919_2 | Glomus jugulare. First: salt and pepper on T1. Second: very bright after contrast.
+!im dk919_4 | The same tumour on CT: moth-eaten bone, growing up into the middle ear.
 
 # CSF leaks and encephaloceles | Finding the hole.
-## Imaging a leak
+## Imaging a leak {more}
 - The clinical side is in [[t:csf]].
 - **Thin-section bone CT** of the anterior and middle skull base finds most defects:
   - The cribriform plate and lateral lamella; the ethmoid roof.
@@ -117,36 +126,34 @@ Infection spreading from the middle ear into a pneumatised apex causes **[[t:pet
 - **MRI** (heavily T2-weighted): shows whether the defect contains CSF, meninges or brain (meningocele or **meningoencephalocele**), and separates fluid from retained mucus in an opacified sinus.
 - **CT cisternography** is kept for difficult cases.
 - **Spontaneous leaks:** look for signs of raised intracranial pressure; an empty sella, multiple defects and arachnoid pits.
-!fig di947-1 | CSF leak. Left: coronal CT, a bony defect in the ethmoid roof lateral to the middle turbinate attachment with ethmoid opacification; MRI showed a meningoencephalocele. Right: CT after intrathecal contrast, contrast passing through a sphenoid defect.
+!im dk947_1 | A hole in the roof of the ethmoid, with a leak behind it.
 
 # The sella and the sense of smell | Two MRI questions.
-## The pituitary
+## The pituitary {more}
 - **The test:** thin T1 MRI of the sella in the coronal and sagittal planes, before and after gadolinium.
 - **Normal:** a small grey gland with a **bright spot** at the back (the posterior lobe), and a stalk in the midline.
 - **Microadenoma** (under 10 mm): a spot that enhances **later** than the gland around it.
 - [[c:pituitary-gland-pathology|Macroadenoma]] (10 mm or more): rises out of a wide sella. Report the **optic chiasm**, the **cavernous sinus** and the carotids.
 - **For the surgeon going through the nose:** CT of the sphenoid shows its pneumatisation, its septa and bare carotids.
-## Loss of smell
+## Loss of smell {more}
 - **CT first** when the nose is the likely cause: polyps, a blocked olfactory cleft.
 - **MRI** (thin coronal T2 of the anterior fossa) when the nose is clear: look at the **olfactory bulbs** above the cribriform plate and the **olfactory sulcus** beside the gyrus rectus.
   - *Absent or tiny bulbs from birth:* **Kallmann syndrome** if puberty is also late.
   - *After a head injury:* scarred bulbs or damaged frontal lobes.
   - *A mass:* [[c:meningioma-with-skull-base-destruction|meningioma]] of the olfactory groove, or [[c:olfactory neuroblastoma|olfactory neuroblastoma]].
 
-!path Reading a skull base study
-Marrow | pre-contrast T1: clivus, petrous apex, sphenoid ; dark or asymmetric marrow ; compare sides
-Foramina | rotundum, ovale, vidian, stylomastoid, jugular, hypoglossal ; widened, eroded or filled ; fat at their openings
-Pterygopalatine fossa | fat present on both sides ; connections ; widening
-Bone | remodelled or destroyed ; matrix (chondroid, ground glass, sclerosis)
-Lesion by site | anterior: sinonasal, olfactory, meningioma ; clivus midline: chordoma ; petrooccipital fissure: chondrosarcoma ; jugular foramen: paraganglioma, schwannoma, meningioma
-Intracranial | dura, cavernous sinus, Meckel's cave, brain ; carotid and venous sinuses
-!!
 !update Current evidence
 **Perineural spread** along V2, V3 and the facial nerve is easily missed and changes treatment; contrast MRI with fat suppression is the test.
 !!
 
+# Look-alikes | Two scans that are easy to confuse.
+## What is the difference?
+!im dk1179_2 bk5_1c | First: a cholesterol granuloma. Second: a normal person.
+- **Disease:** the bone is blown out and its edge is thin or gone.
+- **Normal:** one side has air and the other has marrow, but both keep the same shape. Leave it alone.
+
 # For the examination | What the examiner wants to hear.
-## Viva essentials
+## Viva essentials {more}
 !exam What the examiner is looking for
 - **CT versus MRI** for the skull base, and why the pre-contrast T1 matters.
 - **Foramina and contents**, especially rotundum, ovale, vidian, stylomastoid and jugular.
@@ -165,5 +172,5 @@ Intracranial | dura, cavernous sinus, Meckel's cave, brain ; carotid and venous 
 !!
 
 # Sources | Where this topic comes from.
-## Books
+## Books {more}
 - *Cummings Otolaryngology: Head and Neck Surgery*, 8th edition, chapters 8 and 134.

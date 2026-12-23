@@ -1,7 +1,8 @@
 @stand A staging scan for head and neck cancer is read to answer a fixed list of questions, and the multidisciplinary meeting expects those answers in order: what is the primary and how far has it gone, is there perineural spread, which nodes are involved and how, has it spread to the chest or bone, and is there a second primary. This lesson puts the regional lessons together into one routine you can use on any cancer scan, at any site.
+@ask What does the cancer meeting want to know?|report the primary and what it touches ; follow the nerves ; finish with nodes, chest and stage
 
 # Choosing the scan | Match the modality to the site.
-## CT, MRI and PET-CT
+## CT, MRI and PET-CT {more}
 - **Contrast CT** of the neck and chest: quick, reproducible, tolerated by patients with secretions or pain; the usual first staging study for the larynx, hypopharynx and most of the neck.
 - **MRI** is preferred for:
   - The **nasopharynx:** skull base and intracranial spread.
@@ -10,7 +11,19 @@
   - **Perineural spread.**
   - In the larynx, it is kept for equivocal cartilage invasion.
 - **PET-CT:** advanced disease (distant metastases and second primaries), the **unknown primary** before panendoscopy, and after treatment.
-- **A CT of the chest** is part of every staging work-up for squamous carcinoma.
+- **Chest CT:** ask for it in every squamous carcinoma. UK and Scottish pathways do; the American guideline (NCCN) leaves it to the risk of spread.
+
+# The routine | Read every scan in the same order.
+## The checklist
+!path Reading a head and neck cancer staging scan
+Primary | subsite ; size in three planes ; depth (oral cavity) ; crossing the midline
+Local extent | site-specific T4 structures ; cartilage, bone, skull base, orbit, dura ; parapharyngeal space and pterygoids
+Perineural | nerves at risk for the site ; foramina and fat pads ; denervation
+Vessels | carotid contact in degrees ; jugular vein
+Nodes | every level both sides and retropharyngeal ; size, necrosis, extranodal extension
+Beyond the neck | lung apices and chest CT ; bones ; mediastinum ; second primary
+Summary | TNM stage ; resectability ; what would change the plan (biopsy, PET-CT, MRI)
+!!
 
 # The primary | Where it is, how big, what it touches.
 ## The core questions
@@ -30,6 +43,7 @@ Larynx | Pre-epiglottic and paraglottic fat, commissures, subglottis, cartilage,
 Hypopharynx | Pyriform apex, postcricoid, oesophagus, thyroid and cricoid cartilage, prevertebral fascia
 Sinonasal | Orbit (periorbita), anterior skull base and dura, pterygopalatine fossa, infratemporal fossa, skin
 !!
+## T stage in one look {more}
 !table T stage in one look (UICC and AJCC)
 Site | T1 | T2 | T3
 Oral cavity | 2 cm or less, depth 5 mm or less | 2 cm or less with depth over 5 mm, or over 2 to 4 cm with depth 10 mm or less | Over 2 to 4 cm with depth over 10 mm, or over 4 cm with depth 10 mm or less
@@ -40,10 +54,11 @@ Hypopharynx | One subsite and 2 cm or less | More than one subsite, or over 2 to
   - [[t:oral_ca|Oral cavity]]
   - [[t:lxca|Larynx]]
   - [[t:hypoca|Hypopharynx]]
-!fig di511-1 | Nasopharyngeal carcinoma. Left: coronal CT, an asymmetric bulky nasopharyngeal mass. Right: sagittal T1, the tumour extends up into the sphenoid and sella and replaces the bright fatty marrow of the clivus, the sign of skull base invasion.
-!fig di511-2 | The same tumour after gadolinium. Left: coronal, enhancing tumour infiltrating the sphenoid. Right: axial, infiltration of the parapharyngeal fat and the basisphenoid marrow. MRI is the staging study for the nasopharynx.
+!im dk511_1 dk511_2 | Nasopharyngeal carcinoma. First: a bulky mass on CT. Second: sagittal T1; the tumour has replaced the bright marrow of the clivus, the sign of skull base invasion.
+!im dk514_1 dk511_4 | Early and late. First: a small, one-sided thickening, easy to miss. Second: a large tumour with the bone behind it involved. MRI is the staging test here.
 - **See the scans:** [[c:nasopharyngeal-carcinoma|nasopharynx]], [[c:squamous-cell-carcinoma-oral-cavity-oropharynx-a|oral cavity]], [[c:tonsillar-carcinoma|tonsil]], [[c:oropharyngeal-tumor-base-of-tongue|tongue base]], [[c:supraglottic-tumor|supraglottis]], [[c:glottic-tumor|glottis]], [[c:supraglottic-and-pharyngeal-tumors|hypopharynx]], [[c:sinonasal-tumours|sinuses]].
-- **What PET adds:** FDG-PET finds the primary slightly more often than CT or MRI, and about as often as panendoscopy; it can reveal a hidden primary behind a neck node (with frequent false positives).
+## What PET adds {more}
+- FDG-PET finds the primary slightly more often than CT or MRI, and about as often as panendoscopy; it can reveal a hidden primary behind a neck node (with frequent false positives).
 - **What it cannot do:** it misses superficial mucosal disease, and lacks the resolution to show submucosal extent or invasion of neighbouring structures, for which CT and MRI remain the tests.
 - **Its main strengths:** distant metastases, second primaries, and recurrence after treatment.
 ## Perineural spread
@@ -54,8 +69,8 @@ Hypopharynx | One subsite and 2 cm or less | More than one subsite, or over 2 to
   - The **facial nerve** (parotid, skin of the face): through the stylomastoid foramen.
   - The **hypoglossal** nerve: tongue base, skull base.
 - **Look for:** nerve enlargement and enhancement, lost fat at a foramen, widened foramina, and denervation of muscle.
-!fig di563-1 | Perineural spread. Left: drawing of tumour following a nerve through the skull base. Right: coronal post-gadolinium MRI in maxillary carcinoma, a grossly enlarged, enhancing V2 in the foramen rotundum compared with the normal side.
-!fig di563-2 | The same pattern on CT. Left: loss of the fat in the right pterygopalatine fossa compared with the left. Right: bone CT, smooth widening of the right foramen rotundum and pterygopalatine fossa.
+!im dk4_569_2 dk4_572_2 | Perineural spread, seen from the front. First: a thick, bright V2 in the foramen rotundum. Second: a thick, bright V3 in the foramen ovale. Compare each with the other side.
+!im dk4_569_3 | The same thing on CT: the fat of one pterygopalatine fossa is gone. Check this fossa on every scan.
 
 # The nodes and beyond | N and M.
 ## Nodes
@@ -67,8 +82,8 @@ Hypopharynx | One subsite and 2 cm or less | More than one subsite, or over 2 to
   - *Nasopharyngeal carcinoma:* advanced radiological ENE (into muscle, skin or the neurovascular bundle) is now N3.
   - *HPV-associated oropharyngeal cancer:* in the ninth edition, unequivocal ENE on imaging or examination moves N1 to N2 and N2 to N3; it is staged with its own, more favourable system.
 - **Report carotid contact** in degrees: 270° or more suggests encasement.
-!fig di571-2 | Extranodal extension. Left: pathological left neck nodes from a tongue base primary, the level IIB node with ill-defined contours. Right: a large level II nodal mass from a tongue cancer infiltrating the surrounding soft tissues.
-!fig di571-3 | Advanced extranodal disease. Left: tumour surrounding the left common carotid and thickening the skin. Right: CT angiography showing outpouchings of a weakened carotid wall, a warning of carotid blowout.
+!im dk4_577_3 | Extranodal extension: the edge of the node is ragged and spreads into the fat.
+!im dk4_577_5 | Advanced nodal disease: tumour all round the common carotid artery and into the skin.
 ## Distant disease and second primaries
 At staging, look at the **lung apices**, the **bones** (including the mandible and spine) and the **mediastinal nodes** on every neck scan, and review the chest CT. Patients with smoking-related cancers carry a high risk of a **second primary** in the upper aerodigestive tract, lung or oesophagus, most often with hypopharyngeal cancer; PET-CT helps to find them.
 
@@ -79,23 +94,14 @@ At staging, look at the **lung apices**, the **bones** (including the mandible a
 - **PET-CT** finds a further proportion.
 - **HPV and EBV status** of the node points to the oropharynx or the nasopharynx.
 - **The search ends** with panendoscopy, directed biopsies, and often tonsillectomy and tongue base mucosectomy.
-!fig di570-3 | Unknown primary. Left: a unilateral necrotic level IIA node; panendoscopy was negative but directed biopsy of the glossotonsillar sulcus found the primary. Right: a cystic, rim-enhancing level II node from an occult lingual tonsil carcinoma.
+!im dk4_577_1 dk4_577_2 | An unknown primary, solved. First: a cystic level IIA node, and a small tongue base cancer that is easy to miss. Second: PET-CT shows the primary, while the cystic node is almost dark.
 
-!path Reading a head and neck cancer staging scan
-Primary | subsite ; size in three planes ; depth (oral cavity) ; crossing the midline
-Local extent | site-specific T4 structures ; cartilage, bone, skull base, orbit, dura ; parapharyngeal space and pterygoids
-Perineural | nerves at risk for the site ; foramina and fat pads ; denervation
-Vessels | carotid contact in degrees ; jugular vein
-Nodes | every level both sides and retropharyngeal ; size, necrosis, extranodal extension
-Beyond the neck | lung apices and chest CT ; bones ; mediastinum ; second primary
-Summary | TNM stage ; resectability ; what would change the plan (biopsy, PET-CT, MRI)
-!!
 !update Current evidence
-**Staging.** NCCN and UK multidisciplinary guidance recommend contrast CT or MRI of the primary and neck, chest CT for advanced disease, and FDG PET-CT for stage III to IV disease, unknown primaries and suspected recurrence. **Unknown primary.** PET-CT before panendoscopy finds the primary in about a third of patients whose examination is negative. **After treatment.** The 12-week PET-CT is covered in the post-treatment lesson ([[t:im_post]]).
+**Staging.** NCCN and UK multidisciplinary guidance recommend contrast CT or MRI of the primary and neck, chest CT, and FDG PET-CT for stage III to IV disease, unknown primaries and suspected recurrence. **Unknown primary.** PET-CT before panendoscopy finds the primary in about a third of patients whose examination is negative. **After treatment.** The 12-week PET-CT is covered in the post-treatment lesson ([[t:im_post]]).
 !!
 
 # For the examination | What the examiner wants to hear.
-## Viva essentials
+## Viva essentials {more}
 !exam What the examiner is looking for
 - **Which scan for which site:** CT for larynx and neck, MRI for nasopharynx, oral cavity, oropharynx and sinonasal, PET-CT for advanced and unknown primary.
 - **A routine:** primary, local extent, perineural, vessels, nodes, chest and second primary.
@@ -113,5 +119,5 @@ Summary | TNM stage ; resectability ; what would change the plan (biopsy, PET-CT
 !!
 
 # Sources | Where this topic comes from.
-## Books
+## Books {more}
 - *Cummings Otolaryngology: Head and Neck Surgery*, 8th edition, chapter 8.

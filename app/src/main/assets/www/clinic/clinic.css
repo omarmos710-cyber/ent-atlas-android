@@ -190,7 +190,7 @@ html[data-fsz="s"] .arw{--arfs:15px}html[data-fsz="l"] .arw{--arfs:18px}
 .clt.rd .clst{border-color:var(--ok);background:var(--ok)}
 .clt.rd b{color:color-mix(in srgb,var(--ink) 78%,var(--muted))}
 .clnew{font:700 9.5px/1 var(--f-body);font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);padding:5px 7px;border-radius:99px}
-.clprac .h-prac{margin:4px 0}
+.clprac .h-prac{margin:4px 0;grid-column:1/-1}
 /* decision pathway (approach articles) */
 .arpath{margin:20px 0 22px;padding:16px 16px 6px;border-radius:16px;background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--accent)}
 .arpath h5{margin:0 0 14px;font:800 11px/1.2 var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
@@ -405,3 +405,46 @@ mark.amhit.on{background:var(--accent);color:var(--on-accent,#fff)}
 .apim .svbox{max-height:56vh;margin:0 auto}
 .apt{font:600 20px/1.25 var(--f-display);margin:0 0 4px}.apcap{font-size:15.5px;line-height:1.55;margin:10px 0}.apcite{font-size:12.5px;color:var(--muted);margin:10px 0 0}
 .chead .arpi{flex:none;width:32px;height:27px}.coll.open>.chead .arpi{display:none}
+/* ---------- imaging lessons: question and aims, large tappable scans, folded detail ---------- */
+.arask{margin:0 0 18px;padding:16px 18px;border-radius:18px;background:var(--dock);color:#F3F3EF}
+.arask b{display:block;font:500 25px/1.18 var(--f-display);text-wrap:balance}
+.arask p{margin:10px 0 4px;font-size:13.5px;opacity:.8}
+.arask ol{margin:0;padding-left:20px;display:grid;gap:4px;font-size:15.5px;line-height:1.4}
+.iml details.arcont{padding:0}.iml .arcont>summary{display:grid;grid-template-columns:1fr auto 22px;gap:10px;align-items:center;list-style:none;cursor:pointer;min-height:52px;padding:0 16px}
+.iml .arcont>summary::-webkit-details-marker{display:none}.iml .arcont[open]>summary .arch{transform:rotate(180deg)}
+.iml .arcont h4{margin:0;font:700 15px var(--f-body)}.iml .arcont>summary span{font-size:13px;color:var(--muted)}
+.iml .arcont .artree0{padding:4px 16px 0}.iml .arcont .arconth{padding:0 16px 14px;margin:0}.iml .arcont .arconth button{min-height:40px;padding:0 14px}
+.iml .artree0>li>button{min-height:32px;align-items:baseline}
+.iml .arglance{margin-top:34px}
+.arsub.more>summary h3{color:var(--muted)}
+.moretag{display:block;margin-top:3px;font:600 13px/1.3 var(--f-body);color:var(--muted)}
+.arsub.more[open] .moretag{display:none}
+.iml .arfig.lf{background:none;border:0;border-radius:0;overflow:visible}
+.lfw .svbox{max-height:none;border-radius:16px;overflow:hidden;background:#0C1216}
+.lfw .svbox img{display:block;width:100%;height:100%;object-fit:contain}
+.lft{display:flex;gap:4px;padding:4px;margin:0 0 8px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+.lft button{flex:1;min-height:42px;border:0;border-radius:10px;background:none;font:700 14px var(--f-body);color:var(--muted);cursor:pointer}
+.lft button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.lfi{margin:8px 2px 0!important;font:700 13px/1.4 var(--f-body);color:var(--muted)}
+.lfn{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}
+.lfc{display:inline-flex;align-items:center;gap:7px;min-height:40px;max-width:100%;padding:5px 12px 5px 6px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);font:500 14px/1.25 var(--f-body);text-align:left;cursor:pointer}
+.lfc[hidden]{display:none}.lfc[aria-pressed="true"]{background:var(--brass-soft);border-color:var(--ink)}
+.lfc .svb{width:24px;height:24px;font-size:12px}.lfc .svb.ar{font-size:13px}
+.lfb{margin:0!important;font-size:14px;line-height:1.5}
+.lfmore{padding-left:12px;color:var(--accent);font-weight:700}
+.iml .arfig.lf figcaption{padding:10px 2px 0;border-top:0;font-size:15px;color:var(--ink)}
+.iml .arfig.lf figcaption cite{color:var(--muted)}
+@media (min-width:760px){.lfw{max-width:620px}}
+/* shorter pages: small chapter heads, checklist items on one line */
+.iml .arch-c{padding-top:30px}.iml .arkick{display:none}.iml .archd{gap:0 12px;align-items:baseline;padding-bottom:8px;margin-bottom:8px}.iml .arnum{font-size:32px;line-height:1;grid-row:auto}.iml .archd h2{font-size:27px}
+.iml .arintro{font-size:16.5px;color:var(--muted)}.iml .arsub>summary{grid-template-columns:1fr 22px;padding:12px 0 9px}.iml .arsn{display:none}.iml .arbody{padding-left:0}
+.iml .arpath ul{flex-direction:row;flex-wrap:wrap;gap:0 6px;margin-top:2px}.iml .arpath ul li{display:block;padding:0;background:none;font-size:15px}
+.iml .arpath ul li::before{content:none}.iml .arpath ul li:not(:last-child)::after{content:"\00a0\00b7";color:var(--accent);font-weight:700}
+.iml .arpath ul em::after{content:": "}.iml .arpath>ol>li{padding-bottom:11px}
+.lfkey{display:block;margin-top:5px;font-size:11.5px;line-height:1.7;color:var(--ink)}.lfkey b{font:700 11.5px var(--f-body)!important;letter-spacing:0!important;text-transform:none!important}.lfkey .svb{display:inline-grid;width:15px;height:15px;font-size:9px;border-width:1px;border-radius:4px;vertical-align:-3px}.lfkey .svb.n{border-radius:50%}
+/* wide tables become one card for each row on a phone */
+@media (max-width:640px){.iml .artw.cards{overflow:visible;border:0;background:none}.iml .artw.cards table,.iml .artw.cards tbody,.iml .artw.cards tr,.iml .artw.cards td,.iml .artw.cards th,.iml .artw.cards caption{display:block;width:auto;min-width:0}
+.iml .artw.cards thead,.iml .artw.cards tr.hd{display:none}.iml .artw.cards tr{margin:0 0 8px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+.iml .artw.cards td{border:0;padding:0;background:none;font-size:15px;line-height:1.45}.iml .artw.cards caption{padding:0 0 10px}.iml .artw.cards tbody th{border:0;padding:0;font:600 17px/1.3 var(--f-display);margin:0 0 4px;color:var(--ink)}
+.iml .artw.cards td::before{content:attr(data-l) ": ";font-weight:700}.iml .artw.cards tr>:first-child::before{content:none}.iml .artw.cards tr>:first-child{font:600 17px/1.3 var(--f-display);margin:0 0 4px;color:var(--ink)}
+.iml .artw.cards .arx{text-align:left}}
