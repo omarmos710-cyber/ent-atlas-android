@@ -91,7 +91,7 @@ function lessonScans(id){const ss=(LESSER[id]||[]).map(x=>SMAP[x]).filter(Boolea
 /* one tap from the end of a lesson to the next one */
 function nextLes(id){const L=lessons(),i=L.findIndex(t=>t.id===id);if(i<0)return `<button class="btn primary wide nextles" data-go="imaging">Back to Imaging</button>`;const n=L[i+1];
   return n?`<button class="nextles" data-go="cl:t-${n.id}"><span class="pt"><small>Next lesson</small><strong>${n.les} · ${esc(n.t)}</strong></span>${ic("chev",18)}</button>`:`<button class="btn primary wide nextles" data-go="imaging">That was the last lesson. Back to Imaging</button>`}
-new MutationObserver(()=>{const v=V(),d=v.querySelector('[data-clend^="im_"]');if(!d||v.querySelector(".imnow,.nextles"))return;const h=lessonScans(d.dataset.clend);const end=d.closest("#a-end");if(h&&end)end.insertAdjacentHTML("beforebegin",h);
+new MutationObserver(()=>{const v=V(),d=v&&v.querySelector('[data-clend^="im_"]');if(!d||v.querySelector(".imnow,.nextles"))return;const h=lessonScans(d.dataset.clend);const end=d.closest("#a-end");if(h&&end)end.insertAdjacentHTML("beforebegin",h);
   const N=nextLes(d.dataset.clend);if(N&&end&&!end.querySelector(".nextles"))d.insertAdjacentHTML("afterend",N)}).observe(V(),{childList:true,subtree:true});
 /* lesson links use the same history as buttons elsewhere: Back returns to the lesson */
 globalThis.IMGPLUS={pool,lessonScans};

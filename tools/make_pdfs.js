@@ -15,6 +15,7 @@ const used=AREAS.flatMap(a=>a[2]);AREAS.push(['face','Face, jaw and skull base',
 const VOL=[...D.t.map(t=>({id:'cl_'+t.id,kind:t.g==='imgl'?'Imaging':t.g==='drug'?'Drugs':'Clinical',title:t.t,single:true,arts:[t.id],ids:t.g==='imgl'?null:((LINKS[t.id]||{}).im||[]).filter(x=>CONDS.some(c=>c.id===x))})),
  ...AREAS.map(a=>({id:'imc_'+a[0],kind:'Imaging',title:'Imaging conditions: '+a[1],sub:'Key facts and case images for the core conditions, then the advanced and rare',conds:a[2]}))];
 const PCSS=`
+.iml .lfpr{display:block;width:100%;height:270px}.iml .arfig .one .arimg img{max-height:290px!important}.iml .arfig .pair .arimg img{max-height:255px!important}
 @font-face{font-family:"Newsreader";font-weight:400;font-style:normal;src:local("NewsreaderPDF Regular")}
 @font-face{font-family:"Newsreader";font-weight:500;font-style:normal;src:local("NewsreaderPDF Medium")}
 @font-face{font-family:"Newsreader";font-weight:600;font-style:normal;src:local("NewsreaderPDF SemiBold")}
