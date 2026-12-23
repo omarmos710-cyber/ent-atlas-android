@@ -1568,3 +1568,5 @@ mark.xhl{background:rgba(255,200,0,.55);color:inherit;border-radius:3px;box-shad
 .nextles{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;margin:14px 0 4px;padding:16px 18px;border:0;border-radius:18px;background:var(--dock);color:#F3F3EF;text-align:left;font:inherit;cursor:pointer}
 .nextles .pt{display:grid;gap:3px}.nextles small{font-size:13px;color:#C9CDD4}.nextles strong{font:500 21px/1.2 var(--f-display)}
 .nextles.btn{display:block;text-align:center}
+.urep dl{margin:10px 0 0;display:grid;gap:2px}.urep dt{margin-top:8px;font:700 13px/1.3 var(--f-body);color:var(--muted)}.urep dd{margin:0;font-size:16px;line-height:1.45}.urep dd b{font:500 20px/1.25 var(--f-display)}
+.rcoff{margin:10px 0 0;font-size:14px;line-height:1.45;color:var(--muted)}

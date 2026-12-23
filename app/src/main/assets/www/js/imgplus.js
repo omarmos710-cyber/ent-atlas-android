@@ -36,7 +36,7 @@ let U=null;
 const pool=a=>CONDS.filter(c=>c.core&&c.hx&&c.kf&&spotImgs(c).length&&(a==="all"||(a==="read"?readLes().some(l=>lesCond(c,l)):isLes(a)?lesCond(c,a):IAREAS[a].regs.includes(c.r))));
 function pick(a,not){const S=ST.unk||{},l=pool(a).filter(c=>c.id!==not);if(!l.length)return null;const w=c=>{const s=S[c.id];return !s?0:s[1]===0?1:s[1]===1?2:3};
   const m=Math.min(...l.map(w)),b=l.filter(c=>w(c)===m);return b[Math.floor(Math.random()*b.length)]}
-function deal(a,not){const c=pick(a,not);if(!c)return null;const im=isLes(a)&&LESCOND[a]?lesImgs(c,a):spotImgs(c),cl=im.filter(cleanScan);const keys=(cl.length?cl:im.filter(k=>ANNO[k]).concat(im.filter(k=>!ANNO[k]))).slice(0,3);
+function deal(a,not){const c=pick(a,not);if(!c)return null;const im=isLes(a)&&LESCOND[a]?lesImgs(c,a):spotImgs(c),cl=im.filter(cleanScan);const rp=(globalThis.REPORTS||{})[c.id];let keys=cl.length?cl:im.filter(k=>ANNO[k]).concat(im.filter(k=>!ANNO[k]));if(rp&&im.includes(rp[0]))keys=[rp[0]].concat(keys.filter(k=>k!==rp[0]));keys=keys.slice(0,3);
   return {a,id:c.id,keys,i:0,done:false,open:null,txt:"",dx:""}}
 const nm=a=>a==="all"?"":a==="read"?"lessons read":isLes(a)?(ILES.find(x=>x[0]===a)||[])[3]||"":IAREAS[a].t;
 function vUnk(arg){const a=arg||"all";if(!U||U.a!==a)U=deal(a);if(!U){V().innerHTML=`<p class="empty">No cases for this area yet.</p>`;return}draw()}
@@ -47,7 +47,7 @@ function draw(){const c=CMAP2[U.id],k=U.keys[U.i],an=ANNO[k],S=ST.unk||{},l=pool
    <div class="unkg"><div><div class="unkim"><div class="svbox" id="unkb"></div></div><p class="cinfo">${esc(scanInfo(k))}${!U.done&&!cleanScan(k)?" · the book's own marks are printed on it":""}</p>
    ${U.keys.length>1?`<div class="unkt" role="group" aria-label="Scans">${U.keys.map((z,i)=>`<button data-ui="${i}" aria-pressed="${i===U.i}">Scan ${i+1}</button>`).join("")}</div>`:""}
    ${U.done&&an?`<div class="svlh"><h3>On this image</h3></div><div class="svrows">${an.f.map((f,i)=>`<button class="svrow${U.open===i?" on":""}" data-uf="${i}">${badge(an,f)}<span class="svnm">${esc(f[1])}</span></button>`).join("")}</div>`:""}</div>
-   <div>${U.done?answer(c):`<label class="unkl" for="unkr">What do you see?</label><textarea id="unkr" rows="5" placeholder="Side and site, size, density or signal, enhancement, bone, what is next to it">${esc(U.txt)}</textarea>
+   <div>${U.done?answer(c):`<label class="unkl" for="unkr">What do you see?</label><textarea id="unkr" rows="5" placeholder="Site and side. Extent and edge. What it is made of. What it does to its neighbours.">${esc(U.txt)}</textarea>
      <label class="unkl" for="unkd">Your diagnosis</label><input id="unkd" type="text" value="${esc(U.dx)}" autocomplete="off" placeholder="One diagnosis, or two">
      <button class="btn primary wide" data-ushow>Show the answer</button>`}</div></div>`;
   const box=V().querySelector("#unkb");
@@ -59,9 +59,16 @@ function draw(){const c=CMAP2[U.id],k=U.keys[U.i],an=ANNO[k],S=ST.unk||{},l=pool
 const fullOk=()=>U.done;
 /* one report for each scan: the scans of a condition often come from different patients */
 const sameP=(k,i)=>i>0&&/\bsame (patient|child|boy|girl|man|woman|infant|case|lesion)\b/i.test(IMG[k][3]||"");
-function answer(c){const ul=(x,cl)=>`<ul${cl?` class="${cl}"`:""}>${x.map(y=>`<li>${esc(y)}</li>`).join("")}</ul>`;
+/* the written report for the first scan (js/reports.js), in the order of the lesson on describing */
+const RL=["Site and side","Extent and edge","What it is made of","Neighbours"];
+const repOf=c=>{const r=(globalThis.REPORTS||{})[c.id];return r&&r[0]===U.keys[0]?r:null};
+function model(c,r,ul){const more=U.keys.slice(1);return `<section class="card csec urep"><h2>Model report</h2><p class="cinfo">${U.keys.length>1?"Scan 1: ":""}${esc(scanInfo(r[0]))}</p>
+   <dl>${RL.map((l,i)=>`<dt>${l}</dt><dd>${esc(r[i+1])}</dd>`).join("")}<dt>Conclusion</dt><dd><b>${esc(r[5])}</b></dd><dt>Next step</dt><dd>${esc(r[6])}</dd></dl></section>
+   ${more.length?`<section class="card csec"><h2>${more.length>1?"The other scans":"The other scan"}</h2>${more.every((k,i)=>sameP(k,i+1))?"":`<p class="lede small">The same disease, but not always the same person.</p>`}${more.map((k,i)=>`<h3>Scan ${i+2}: ${esc(scanInfo(k))}</h3>${ANNO[k]?ul(ANNO[k].f.map(x=>x[1])):`<p>${esc(IMG[k][3]||"")}</p>`}`).join("")}</section>`:""}
+   <section class="card csec"><h2>${esc(c.t)}: what to know</h2><h3>It usually looks like this</h3>${ul(c.kf.see)}<h3>Not to be missed</h3>${ul(c.kf.chk,"chk")}</section>`}
+function answer(c){const rp=repOf(c);const ul=(x,cl)=>`<ul${cl?` class="${cl}"`:""}>${x.map(y=>`<li>${esc(y)}</li>`).join("")}</ul>`;
   return `${U.txt||U.dx?`<section class="card csec unkme"><h2>Your report</h2>${U.txt?`<p>${esc(U.txt)}</p>`:""}${U.dx?`<p><b>${esc(U.dx)}</b></p>`:""}</section>`:""}
-   <section class="card csec"><h2>Model report</h2>${U.keys.length>1&&!U.keys.every((k,i)=>!i||sameP(k,i))?`<p class="lede small">These scans show the same disease, not always the same person, so each one has its own findings.</p>`:""}${U.keys.map((k,i)=>`<h3>${U.keys.length>1?`Scan ${i+1}: `:"Scan: "}${esc(scanInfo(k))}</h3>${ANNO[k]?ul(ANNO[k].f.map(x=>x[1])):`<p>${esc(IMG[k][3]||"")}</p>`}`).join("")}<h3>Conclusion</h3><p><b>${esc(c.t)}.</b></p><h3>What this disease usually looks like</h3>${ul(c.kf.see)}<h3>Not to be missed</h3>${ul(c.kf.chk,"chk")}</section>
+   ${rp?model(c,rp,ul):`<section class="card csec"><h2>Model report</h2>${U.keys.length>1&&!U.keys.every((k,i)=>!i||sameP(k,i))?`<p class="lede small">These scans show the same disease, not always the same person, so each one has its own findings.</p>`:""}${U.keys.map((k,i)=>`<h3>${U.keys.length>1?`Scan ${i+1}: `:"Scan: "}${esc(scanInfo(k))}</h3>${ANNO[k]?ul(ANNO[k].f.map(x=>x[1])):`<p>${esc(IMG[k][3]||"")}</p>`}`).join("")}<h3>Conclusion</h3><p><b>${esc(c.t)}.</b></p><h3>What this disease usually looks like</h3>${ul(c.kf.see)}<h3>Not to be missed</h3>${ul(c.kf.chk,"chk")}</section>`}
    <section class="card csec"><h2>Could it be something else?</h2>${ul(c.kf.dd)}</section>
    <p class="unkq">How did you do?</p><div class="unks"><button data-um="2">Got it</button><button data-um="1">Partly</button><button data-um="0">Missed it</button></div>
    <button class="btn wide" data-go="cond:${c.id}">Open the condition page</button>`}

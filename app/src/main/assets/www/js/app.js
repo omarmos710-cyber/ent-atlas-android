@@ -1545,7 +1545,7 @@ const SPOTFAM=[["cholesteatoma-of-the-middle-ear","congenital-cholesteatoma","la
  ["after-neck-dissection","after-radiotherapy","after-laryngectomy"],["hypertrophy-of-the-thyroid-gland-thyroid-goiter","thyroid-nodule","thyroid-cancer","hashimoto"],["mronj","osteoradionecrosis"],["sinonasal-tumours","olfactory neuroblastoma","inverted-papilloma","malignancy-of-the-pterygopalatine-and-infratempo"],
  ["epi-dermoid-cyst","arachnoid-cysts"],["infantile-haemangioma","subglottic-haemangioma"],["chordoma","skull-base-chondrosarcoma"],["floor-of-mouth-dermoid","ranula-of-the-sublingual-gland"],["orbital-lymphoma","orbital-pseudotumour"]];
 const spotKin=(a,b)=>SPOTFAM.some(f=>f.includes(a)&&f.includes(b));
-const spotImgs=c=>c.imgs.filter(k=>IMG[k]&&!/Diagram|Photograph/.test(IMG[k][2]));
+const spotImgs=c=>c.imgs.filter(k=>IMG[k]&&k!=="dk4_304_6"&&!/Diagram|Photograph/.test(IMG[k][2]));   /* dk4_304_6 is a normal film, shown beside croup */
 /* lesson id -> its normal series; its conditions are the ones filed under the lesson (c.les) */
 const LESSER={im_start:["neck-axial-ct","temporal-bone-axial-ct","sinuses-coronal-ct"],im_ct:["temporal-bone-axial-ct","sinuses-coronal-ct","neck-axial-ct"],im_mri:["sinus-mri-normal","neck-spaces-normal","iac-nerves-t2"],im_test:[],im_desc:["neck-axial-ct"],
  im_tb:["temporal-bone-axial-ct","temporal-bone-coronal-ct","middle-ear-facial-nerve-ct","temporal-bone-stenvers"],im_tbd:["middle-ear-facial-nerve-ct","temporal-bone-coronal-ct"],im_iac:["iac-nerves-t2","inner-ear-iac-axial-t2","inner-ear-iac-axial-t1","inner-ear-iac-axial-t1c"],
@@ -1575,7 +1575,8 @@ function startSpot(r,mode){const qs=[];const RL=r==="read"?readLes():[],inR=o=>r
     const kd=scanKind(k),ok=o=>o.id!==c.id&&o.t!==c.t&&!spotKin(o.id,c.id)&&spotImgs(o).some(z=>scanKind(z)===kd);
     const gr=spotGroup(c.r),near=o=>o.r===c.r||(c.also||[]).includes(o.r)||(o.also||[]).includes(c.r),same=o=>spotGroup(o.r)===gr,oth=o=>o.id!==c.id&&o.t!==c.t&&!spotKin(o.id,c.id);
     const tiers=[o=>ok(o)&&same(o)&&ddOf(c,o),o=>ok(o)&&o.r===c.r&&o.cat===c.cat,o=>ok(o)&&near(o)&&same(o),o=>ok(o)&&same(o),o=>oth(o)&&near(o)&&same(o),o=>oth(o)&&same(o)];
-    const pk=[],put=(l,m)=>shuffle7(l).forEach(o=>{if(pk.length<m&&!pk.some(p=>p.t===o.t))pk.push(o)});
+    const pm=z=>(IMG[z][6]||IMG[z][2]).replace(/,.*$/,""),like=o=>spotImgs(o).some(z=>pm(z)===pm(k))?0:1;   /* the wrong answers that have a scan of the same kind in the same plane come first */
+    const pk=[],put=(l,m)=>shuffle7(l).sort((x,y)=>like(x)-like(y)).forEach(o=>{if(pk.length<m&&!pk.some(p=>p.t===o.t))pk.push(o)});
     tiers.forEach((t,i)=>{const l=CONDS.filter(o=>t(o)&&(mode==="rare"||o.core||kd!=="C"&&i<4));put(l,i<2?2:3)});
     qs.push({type:"dx",c:c.id,k,opts:shuffle7([c.t].concat(pk.map(o=>o.t))),ans:c.t})});
   shuffle7(sl).slice(0,nAn).forEach(([s,x,all])=>{const j=Math.floor(Math.random()*x.leg.length),[num,t]=x.leg[j];
