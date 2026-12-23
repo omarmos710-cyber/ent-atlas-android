@@ -1,78 +1,37 @@
-@stand The best scan is the one that answers the clinical question with the least harm, delay and cost. Requests such as "CT head and neck please" waste radiation and time; requests such as "unilateral conductive loss with an attic retraction: is there cholesteatoma, and are the ossicles, tegmen and lateral canal intact?" get the right protocol and a useful report. This lesson matches the common ENT questions to the test that answers them.
+@stand The best scan is the one that answers the clinical question with the least harm, delay and cost. Requests such as "CT head and neck please" waste radiation and time; requests such as "unilateral conductive loss with an attic retraction: is there cholesteatoma, and are the ossicles, tegmen and lateral canal intact?" get the right protocol and a useful report. Find your question in the table.
+@ask What do I want to know, and which test shows it?|find the question in the table ; check whether it is urgent ; write a request that gets an answer
 
-# Start from the question | What do you need to know?
-## Bone, soft tissue, vessel or function?
-- Most ENT imaging questions fall into four kinds:
-- **Bone and air → CT:** sinus anatomy before surgery, ossicles, otic capsule, fractures, erosion by cholesteatoma.
-- **Soft tissue → MRI:** the extent of a tumour, perineural or intracranial spread, the IAC, the labyrinth's fluid, cholesteatoma recurrence.
-- **Superficial lumps and glands → ultrasound,** with fine-needle aspiration in the same sitting: thyroid, salivary glands, neck nodes, a lump in a child.
-- **Function → contrast swallow, videofluoroscopy, nuclear medicine or PET-CT:** the swallow, aspiration, a pouch, metabolic activity of a tumour.
+# The table | Start from the question, not from the machine.
+## Find your question
 !table Common ENT questions and the test that answers them
 Question | First test | Why
 Chronic rhinosinusitis, planning sinus surgery | Non-contrast CT sinuses (or cone-beam CT) | Bony anatomy, variants, skull base and orbit
 Unilateral sinus opacification or suspected tumour | CT and contrast MRI | CT for bone; MRI separates tumour from secretions and shows orbit and dura
 Orbital or intracranial complication of sinusitis | Contrast-enhanced CT; MRI if intracranial | Abscess, cavernous sinus, empyema
 Chronic otitis media, cholesteatoma, conductive loss | Non-contrast thin-section CT temporal bones | Ossicles, scutum, tegmen, lateral canal, facial canal
-Residual or recurrent cholesteatoma ([[t:chole]]) | Non-EPI diffusion MRI | Detects keratin down to about 3 mm
-Asymmetric sensorineural loss or tinnitus ([[t:vs]]) | MRI of the internal auditory meatus (high-resolution T2 ± gadolinium) | Vestibular schwannoma and other CPA lesions
+[[t:chole|Residual or recurrent cholesteatoma]] | Non-EPI diffusion MRI | Detects keratin down to about 3 mm
+[[t:vs|Asymmetric sensorineural loss or tinnitus]] | MRI of the internal auditory meatus (high-resolution T2 ± gadolinium) | Vestibular schwannoma and other CPA lesions
 Pulsatile tinnitus | CT temporal bone with CT angiography and venography, or MRI with MRA and MRV | Paraganglioma, dehiscent jugular bulb, sinus stenosis, dural fistula
-Facial palsy, atypical or not recovering ([[t:ap_face]]) | Contrast MRI from brainstem to parotid; CT for the canal | Tumour, perineural spread, fracture
-Neck lump in an adult ([[t:neckmass]]) | Ultrasound with FNA, then contrast CT or MRI if malignant | Characterise, sample, stage
+Facial palsy, [[t:ap_face|atypical or not recovering]] | Contrast MRI from brainstem to parotid; CT for the canal | Tumour, perineural spread, fracture
+[[t:neckmass|Neck lump in an adult]] | Ultrasound with FNA, then contrast CT or MRI if malignant | Characterise, sample, stage
 Neck lump in a child | Ultrasound | No radiation; most are nodes or congenital cysts
-Thyroid nodule ([[t:thyroid]]) | Ultrasound (U or TI-RADS grading) with FNA | Risk grading and sampling
-Salivary lump ([[t:saltum]]) | Ultrasound with FNA or core; MRI for deep lobe or malignancy | Site, extent, facial nerve relation
+[[t:thyroid|Thyroid nodule]] | Ultrasound (U or TI-RADS grading) with FNA | Risk grading and sampling
+[[t:saltum|Salivary lump]] | Ultrasound with FNA or core; MRI for deep lobe or malignancy | Site, extent, facial nerve relation
 Head and neck cancer staging | Contrast CT or MRI of primary and neck, chest CT; PET-CT for advanced disease | Local extent, nodes, distant spread
-Unknown primary ([[t:hncprinc]]) | PET-CT before panendoscopy | Finds the primary in a proportion
+[[t:hncprinc|Unknown primary]] | PET-CT before panendoscopy | Finds the primary in a proportion
 Response after chemoradiotherapy | PET-CT at about 12 weeks | Avoids unnecessary neck dissection (PET-NECK)
-Dysphagia or suspected pouch ([[t:ap_dysph]]) | Barium swallow; videofluoroscopy for aspiration | Structure and function
+[[t:ap_dysph|Dysphagia or suspected pouch]] | Barium swallow; videofluoroscopy for aspiration | Structure and function
 Deep neck infection | Contrast-enhanced CT | Abscess versus phlegmon, airway, mediastinum
 Facial or laryngeal fracture | Non-contrast thin CT | Fracture lines and displacement
 !!
-
-# The tests one by one | Strengths and limits.
-## Ultrasound
-- **How to read it:** see the [[t:im_us|ultrasound lesson]].
-- **Strengths:** quick, cheap, free of radiation and dynamic; in skilled hands the most accurate way to characterise thyroid nodules, salivary lumps and neck nodes, and to guide FNA or core biopsy.
-- **Nodes:**
-  - *Normal:* oval, with a bright fatty hilum.
-  - *Abnormal:* round, loses its hilum; may show necrosis, microcalcification or peripheral vascularity.
-- **Limits:** cannot see behind bone or air, so it does not show the deep lobe of the parotid well, the retropharyngeal space, the larynx or the skull base; operator-dependent.
-!im es45 es44 | Abnormal neck nodes on ultrasound. First: round, without a fatty hilum and with microcalcifications, typical of papillary thyroid cancer metastasis. Second: cystic change and loss of the hilum; fine-needle aspiration confirmed metastasis.
-## Plain films
-Plain radiographs have a small, specific role: a lateral soft-tissue neck film for a radio-opaque foreign body or for the thumb sign of supraglottitis (only if the airway is safe and it will not delay care), an orthopantomogram for dental disease, osteoradionecrosis and mandibular fractures, and a chest film. Sinus X-rays are no longer used to diagnose sinusitis.
-!im es35 es36 | Plain films that still help. First: lateral neck in acute supraglottitis, the swollen epiglottis narrowing the airway. Second: orthopantomogram showing osteoradionecrosis of the mandible.
-## CT and MRI
-- CT and MRI are covered in their own lessons ([[t:im_ct]], [[t:im_mri]]).
-- **CT:** fast, widely available; best for bone and air, acute infection and trauma.
-- **MRI:** best for soft-tissue extent, nerves, the labyrinth, the skull base and recurrence; but slow, sensitive to motion, and contraindicated with some implants.
-- **In cancer of the skull base, sinuses and nasopharynx,** the two are complementary.
-- **Staging:** nasopharyngeal cancer is staged best with MRI plus PET-CT; advanced oropharyngeal and hypopharyngeal cancer with endoscopy plus PET-CT.
-## PET-CT
-- **What it is:** a CT combined with fluorodeoxyglucose (FDG) uptake.
-  - High in most cancers, but also in inflammation, infection, recent surgery, brown fat and normal lymphoid tissue (tonsils, adenoids).
-- **Uses:** advanced-stage cancer and distant metastases; the unknown primary; suspected recurrence.
-- **Response at about 12 weeks** after chemoradiotherapy: the PET-NECK trial showed that surveillance by PET-CT, operating only on residual uptake, was as safe as planned neck dissection, and spared most patients the operation.
-  - Too early a scan gives false positives from radiation inflammation.
-!im es46 | PET shows widespread disease in a child with lymphoma: the metabolic picture that CT alone would miss.
-## Swallow studies
-The images are taught in the lesson on [[t:im_film|plain films and swallow studies]].
-!im bk8_19a bk8_19b bk8_19c | Contrast swallow images of the pharynx and oesophagus: a dynamic study shows both structure and transit.
-- **Terms:**
-  - *Oesophagogram* (barium swallow): the mucosa, leaks and calibre of the pharynx and oesophagus.
-  - *Videofluoroscopic swallow study* (modified barium swallow): how the patient swallows and whether they aspirate, usually with a speech therapist.
-  - Fluoroscopy still beats endoscopy for disorders of peristalsis, fistulas and diverticula, and suits patients with trismus, a strong gag or bulky tumour.
-- **Contrast choice:** suspected perforation or leak starts with a water-soluble agent, then barium if no leak is seen (water-soluble agents miss small leaks); ionic water-soluble contrast causes pulmonary oedema if aspirated, so use non-ionic agents or barium when aspiration is likely.
-- **What to look for:**
-  - *Cricopharyngeal bar:* a smooth posterior indentation at C6, no taller than about 1 cm (strokes and other neurological disease are the commonest causes).
-  - Webs; Zenker and Killian–Jamieson diverticula.
-  - The normal aortic, left bronchial and left atrial indentations.
-  - *Caustic strictures:* appear 1 to 3 months after ingestion (the stomach is injured in about a quarter after lye).
-  - *Oesophagitis* of various causes shows only non-specific mucosal irregularity; the diagnosis is made at biopsy.
-## Angiography and nuclear medicine
-How to read these is in the [[t:im_nuc|PET-CT and nuclear scans]] lesson. Catheter angiography is now used mainly for treatment: embolisation of juvenile angiofibroma, paraganglioma and epistaxis, and balloon occlusion testing before carotid sacrifice. **Nuclear medicine** offers sestamibi and SPECT-CT for parathyroid adenoma ([[t:para]]), iodine and technetium scans for the thyroid, and salivary scintigraphy for function.
+## Four kinds of question
+- **Bone and air → CT:** sinus anatomy before surgery, ossicles, otic capsule, fractures, erosion by cholesteatoma.
+- **Soft tissue → MRI:** the extent of a tumour, perineural or intracranial spread, the IAC, the labyrinth's fluid, cholesteatoma recurrence.
+- **Superficial lumps and glands → ultrasound,** with fine-needle aspiration in the same sitting: thyroid, salivary glands, neck nodes, a lump in a child.
+- **Function → contrast swallow, videofluoroscopy, nuclear medicine or PET-CT:** the swallow, aspiration, a pouch, metabolic activity of a tumour.
 
 # Safety and stewardship | Fewer, better scans.
-## Radiation, contrast and children
+## Radiation, contrast and children {more}
 - **Radiation:** each CT adds it; most important in children, and for the lens of the eye.
 - **Children:** ultrasound and MRI are preferred where they can answer the question; MRI in young children may need sedation, or a "feed and wrap" approach in infants.
 - **Contrast checks:**
@@ -90,8 +49,50 @@ Is it cancer? | primary and neck by CT or MRI ; chest CT ; PET-CT for advanced, 
 **Choosing the test.** The ACR Appropriateness Criteria and the Royal College of Radiologists' iRefer guidance rate imaging for common clinical problems; in the UK, the Ionising Radiation (Medical Exposure) Regulations 2017 require every exposure to be justified. **Incidental findings** are common (thyroid nodules, sinus mucosal thickening, small vestibular-region lesions) and should be managed by agreed pathways rather than repeated scanning.
 !!
 
+# The tests one by one | Strengths and limits.
+## Ultrasound {more}
+- **How to read it:** see the [[t:im_us|ultrasound lesson]].
+- **Strengths:** quick, cheap, free of radiation and dynamic; in skilled hands the most accurate way to characterise thyroid nodules, salivary lumps and neck nodes, and to guide FNA or core biopsy.
+- **Nodes:**
+  - *Normal:* oval, with a bright fatty hilum.
+  - *Abnormal:* round, loses its hilum; may show necrosis, microcalcification or peripheral vascularity.
+- **Limits:** cannot see behind bone or air, so it does not show the deep lobe of the parotid well, the retropharyngeal space, the larynx or the skull base; operator-dependent.
+!im es45 es44 | Abnormal neck nodes on ultrasound. First: round, without a fatty hilum and with microcalcifications, typical of papillary thyroid cancer metastasis. Second: cystic change and loss of the hilum; fine-needle aspiration confirmed metastasis.
+## Plain films {more}
+Plain radiographs have a small, specific role: a lateral soft-tissue neck film for a radio-opaque foreign body or for the thumb sign of supraglottitis (only if the airway is safe and it will not delay care), an orthopantomogram for dental disease, osteoradionecrosis and mandibular fractures, and a chest film. Sinus X-rays are no longer used to diagnose sinusitis.
+!im es35 es36 | Plain films that still help. First: lateral neck in acute supraglottitis, the swollen epiglottis narrowing the airway. Second: orthopantomogram showing osteoradionecrosis of the mandible.
+## CT and MRI {more}
+- CT and MRI are covered in their own lessons ([[t:im_ct]], [[t:im_mri]]).
+- **CT:** fast, widely available; best for bone and air, acute infection and trauma.
+- **MRI:** best for soft-tissue extent, nerves, the labyrinth, the skull base and recurrence; but slow, sensitive to motion, and contraindicated with some implants.
+- **In cancer of the skull base, sinuses and nasopharynx,** the two are complementary.
+- **Staging:** nasopharyngeal cancer is staged best with MRI plus PET-CT; advanced oropharyngeal and hypopharyngeal cancer with endoscopy plus PET-CT.
+## PET-CT {more}
+- **What it is:** a CT combined with fluorodeoxyglucose (FDG) uptake.
+  - High in most cancers, but also in inflammation, infection, recent surgery, brown fat and normal lymphoid tissue (tonsils, adenoids).
+- **Uses:** advanced-stage cancer and distant metastases; the unknown primary; suspected recurrence.
+- **Response at about 12 weeks** after chemoradiotherapy: the PET-NECK trial showed that surveillance by PET-CT, operating only on residual uptake, was as safe as planned neck dissection, and spared most patients the operation.
+  - Too early a scan gives false positives from radiation inflammation.
+!im es46 | PET shows widespread disease in a child with lymphoma: the metabolic picture that CT alone would miss.
+## Swallow studies {more}
+The images are taught in the lesson on [[t:im_film|plain films and swallow studies]].
+!im bk8_19a bk8_19b bk8_19c | Contrast swallow images of the pharynx and oesophagus: a dynamic study shows both structure and transit.
+- **Terms:**
+  - *Oesophagogram* (barium swallow): the mucosa, leaks and calibre of the pharynx and oesophagus.
+  - *Videofluoroscopic swallow study* (modified barium swallow): how the patient swallows and whether they aspirate, usually with a speech therapist.
+  - Fluoroscopy still beats endoscopy for disorders of peristalsis, fistulas and diverticula, and suits patients with trismus, a strong gag or bulky tumour.
+- **Contrast choice:** suspected perforation or leak starts with a water-soluble agent, then barium if no leak is seen (water-soluble agents miss small leaks); ionic water-soluble contrast causes pulmonary oedema if aspirated, so use non-ionic agents or barium when aspiration is likely.
+- **What to look for:**
+  - *Cricopharyngeal bar:* a smooth posterior indentation at C6, no taller than about 1 cm (strokes and other neurological disease are the commonest causes).
+  - Webs; Zenker and Killian–Jamieson diverticula.
+  - The normal aortic, left bronchial and left atrial indentations.
+  - *Caustic strictures:* appear 1 to 3 months after ingestion (the stomach is injured in about a quarter after lye).
+  - *Oesophagitis* of various causes shows only non-specific mucosal irregularity; the diagnosis is made at biopsy.
+## Angiography and nuclear medicine {more}
+How to read these is in the [[t:im_nuc|PET-CT and nuclear scans]] lesson. Catheter angiography is now used mainly for treatment: embolisation of juvenile angiofibroma, paraganglioma and epistaxis, and balloon occlusion testing before carotid sacrifice. **Nuclear medicine** offers sestamibi and SPECT-CT for parathyroid adenoma ([[t:para]]), iodine and technetium scans for the thyroid, and salivary scintigraphy for function.
+
 # For the examination | What the examiner wants to hear.
-## Viva essentials
+## Viva essentials {more}
 !exam What the examiner is looking for
 - **Match the test to the question:** bone, soft tissue, superficial gland or function.
 - **Ultrasound** features of an abnormal node.
@@ -108,5 +109,5 @@ Is it cancer? | primary and neck by CT or MRI ; chest CT ; PET-CT for advanced, 
 !!
 
 # Sources | Where this topic comes from.
-## Books
+## Books {more}
 - *Cummings Otolaryngology: Head and Neck Surgery*, 8th edition, chapters 8 and 99.

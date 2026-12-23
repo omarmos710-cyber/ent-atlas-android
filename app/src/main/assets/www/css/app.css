@@ -1557,3 +1557,14 @@ mark.xhl{background:rgba(255,200,0,.55);color:inherit;border-radius:3px;box-shad
 .nqsum{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}.nqsum div{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px;text-align:center}
 .nqsum b{display:block;font:500 24px/1.1 var(--f-display)}.nqsum span{display:block;font-size:12.5px;color:var(--muted);margin-top:4px;line-height:1.3}
 .explain.nqcard{padding:14px 16px!important}
+/* imaging course (Dec 2026, second pass): stages, scope switch, next lesson, lesson page */
+.istages{display:grid;gap:10px}
+.istn{display:inline-grid;place-items:center;width:26px;height:26px;margin-right:8px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font:700 13px/1 var(--f-body)}
+.mhskip{margin:6px 2px 0}
+.seg2{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;margin:0 0 12px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+.seg2 button{border:0;border-radius:10px;background:none;min-height:44px;font:700 14px/1.2 var(--f-body);color:var(--muted);cursor:pointer}
+.seg2 button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.iachips{display:flex;flex-wrap:wrap;gap:8px}
+.nextles{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;margin:14px 0 4px;padding:16px 18px;border:0;border-radius:18px;background:var(--dock);color:#F3F3EF;text-align:left;font:inherit;cursor:pointer}
+.nextles .pt{display:grid;gap:3px}.nextles small{font-size:13px;color:#C9CDD4}.nextles strong{font:500 21px/1.2 var(--f-display)}
+.nextles.btn{display:block;text-align:center}

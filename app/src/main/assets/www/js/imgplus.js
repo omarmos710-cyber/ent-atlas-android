@@ -21,7 +21,7 @@ vSeries=function(arg){let [id,n]=String(arg).split("~");
   if(n!=null){if(ORIGIN["series:"+arg])ORIGIN["series:"+id]=ORIGIN["series:"+arg];SV={id,i:+n||0,hide:false,shown:{}};cur="series:"+id}
   _vs(id);const s=SMAP[id];if(!s)return;const x=s.slices[SV.i],k=x.k,v=V();if(k!==HK){HL=-1;HK=k}VW=null;
   const im=v.querySelector(".svimg");if(!im)return;
-  const p=document.createElement("p");p.className="cinfo";p.textContent=scanInfo(k)+(s.src!=="B"&&x.t&&x.t.length<90?" · "+x.t:"");im.after(p);
+  const p=document.createElement("p");p.className="cinfo";p.innerHTML=(x.t&&x.t.length<90&&!/slice/.test(x.t)?`<b>${esc(x.t)}</b> · `:"")+esc(scanInfo(k));im.after(p);
   const h=v.querySelector(".svh h2");if(h)h.textContent="On this scan";
   const a=ANNO[k],pic=im.querySelector(".svpic");
   if(a&&pic){const box=document.createElement("div");box.className="svbox";pic.replaceWith(box);VW=scan(k,box,"sn");box.insertAdjacentHTML("beforeend",fullBtn(s.slices.map(z=>z.k).join(","),SV.i));
@@ -33,15 +33,15 @@ EXTRA.series=vSeries;
 
 /* ---------- 2. unknown cases ---------- */
 let U=null;
-const pool=a=>CONDS.filter(c=>c.core&&c.hx&&c.kf&&spotImgs(c).length&&(a==="all"||(isLes(a)?lesCond(c,a):IAREAS[a].regs.includes(c.r))));
+const pool=a=>CONDS.filter(c=>c.core&&c.hx&&c.kf&&spotImgs(c).length&&(a==="all"||(a==="read"?readLes().some(l=>lesCond(c,l)):isLes(a)?lesCond(c,a):IAREAS[a].regs.includes(c.r))));
 function pick(a,not){const S=ST.unk||{},l=pool(a).filter(c=>c.id!==not);if(!l.length)return null;const w=c=>{const s=S[c.id];return !s?0:s[1]===0?1:s[1]===1?2:3};
   const m=Math.min(...l.map(w)),b=l.filter(c=>w(c)===m);return b[Math.floor(Math.random()*b.length)]}
 function deal(a,not){const c=pick(a,not);if(!c)return null;const im=isLes(a)&&LESCOND[a]?lesImgs(c,a):spotImgs(c),cl=im.filter(cleanScan);const keys=(cl.length?cl:im.filter(k=>ANNO[k]).concat(im.filter(k=>!ANNO[k]))).slice(0,3);
   return {a,id:c.id,keys,i:0,done:false,open:null,txt:"",dx:""}}
-const nm=a=>a==="all"?"":isLes(a)?(ILES.find(x=>x[0]===a)||[])[3]||"":IAREAS[a].t;
+const nm=a=>a==="all"?"":a==="read"?"lessons read":isLes(a)?(ILES.find(x=>x[0]===a)||[])[3]||"":IAREAS[a].t;
 function vUnk(arg){const a=arg||"all";if(!U||U.a!==a)U=deal(a);if(!U){V().innerHTML=`<p class="empty">No cases for this area yet.</p>`;return}draw()}
 function draw(){const c=CMAP2[U.id],k=U.keys[U.i],an=ANNO[k],S=ST.unk||{},l=pool(U.a),seen=l.filter(x=>S[x.id]).length;
-  const back=isLes(U.a)?"cl:t-"+U.a:U.a==="all"?"imaging":"iarea:"+U.a;
+  const back=isLes(U.a)?"cl:t-"+U.a:/^(all|read)$/.test(U.a)?"imaging":"iarea:"+U.a;
   V().innerHTML=`<div class="rhead"><button class="back" data-go="${back}" aria-label="Back">${ic("back",20)}</button><div class="rt"><span class="eyebrow">Unknown case${nm(U.a)?" · "+esc(nm(U.a)):""} · ${seen} of ${l.length} read</span><h1 class="h1s">${U.done?esc(c.t):"What is this?"}</h1></div></div>
    <p class="unkhx">${esc(c.hx)}</p>
    <div class="unkg"><div><div class="unkim"><div class="svbox" id="unkb"></div></div><p class="cinfo">${esc(scanInfo(k))}${!U.done&&!cleanScan(k)?" · the book's own marks are printed on it":""}</p>
@@ -75,13 +75,17 @@ document.addEventListener("click",e=>{if(!U||!(cur||"").startsWith("unk"))return
 EXTRA.unk=vUnk;
 
 /* ---------- 3. the scans of a lesson, at its end ---------- */
-function lessonScans(id){const ss=(LESSER[id]||[]).map(x=>SMAP[x]).filter(Boolean),cs=CONDS.filter(c=>c.core&&(LESCOND[id]?LESCOND[id][0]&&lesCond(c,id):c.les===id)).sort((a,b)=>a.t.localeCompare(b.t)),nU=pool(id).length;if(!ss.length&&!cs.length)return "";
+function lessonScans(id){const ss=(LESSER[id]||[]).map(x=>SMAP[x]).filter(Boolean),cs=CONDS.filter(c=>c.core&&(LESCOND[id]?LESCOND[id][0]&&lesCond(c,id):lesCond(c,id))).sort(byCommon),nU=pool(id).length;if(!ss.length&&!cs.length)return "";const own=globalThis.LESQ&&LESQ.bank[id];let st=0;
   return `<div class="imnow"><h2 class="msec">Now do it on the scans</h2>
-   ${ss.length?`<h3 class="eyebrow">Normal first</h3><div class="mrows">${ss.map(s=>`<button class="mrow crow" data-go="series:${s.id}"><img src="${imSrc(s.slices[0].k)}" alt="" loading="lazy"><span class="mt">${esc(s.t)}<small>${s.slices.length} ${s.slices.length>1?"scans":"scan"}</small></span></button>`).join("")}</div>`:""}
-   ${cs.length?`<h3 class="eyebrow">Then the conditions</h3><div class="mrows">${cs.slice(0,6).map(c=>condRow(c)).join("")}</div>${cs.length>6?fold("imn-"+id,"More conditions from this lesson",`${cs.length-6}`,`<div class="mrows">${cs.slice(6).map(c=>condRow(c)).join("")}</div>`):""}`:""}
-   <div class="mrows"><button class="mrow" data-spot="${id}" data-mode="mix"><span class="mn">${ic("quiz",16)}</span><span class="mt">Image questions<small>Scans from this lesson, four choices each</small></span></button>
+   ${ss.length?`<h3 class="eyebrow">${++st} · Normal first</h3><div class="mrows">${ss.map(s=>`<button class="mrow crow" data-go="series:${s.id}"><img src="${imSrc(s.slices[0].k)}" alt="" loading="lazy"><span class="mt">${esc(s.t)}<small>${s.slices.length} ${s.slices.length>1?"scans":"scan"}</small></span></button>`).join("")}</div>`:""}
+   ${cs.length?`<h3 class="eyebrow">${++st} · Then the conditions</h3><div class="mrows">${cs.slice(0,6).map(c=>condRow(c)).join("")}</div>${cs.length>6?fold("imn-"+id,"More conditions from this lesson",`${cs.length-6}`,`<div class="mrows">${cs.slice(6).map(c=>condRow(c)).join("")}</div>`):""}`:""}
+   <h3 class="eyebrow">${++st} · Then test yourself</h3><div class="mrows"><button class="mrow" data-spot="${id}" data-mode="mix"><span class="mn">${ic("quiz",16)}</span><span class="mt">Image questions<small>${own?"Ten scans, only on what this lesson taught":"Scans from this lesson, four choices each"}</small></span></button>
    ${nU?`<button class="mrow" data-go="unk:${id}"><span class="mn">${ic("test",16)}</span><span class="mt">Unknown cases<small>Write your own report, then compare</small></span></button>`:""}</div></div>`}
-new MutationObserver(()=>{const d=document.querySelector('[data-clend^="im_"]');if(!d||document.querySelector(".imnow"))return;const h=lessonScans(d.dataset.clend);const end=d.closest("#a-end");if(h&&end)end.insertAdjacentHTML("beforebegin",h)}).observe(V(),{childList:true,subtree:true});
+/* one tap from the end of a lesson to the next one */
+function nextLes(id){const L=lessons(),i=L.findIndex(t=>t.id===id);if(i<0)return `<button class="btn primary wide nextles" data-go="imaging">Back to Imaging</button>`;const n=L[i+1];
+  return n?`<button class="nextles" data-go="cl:t-${n.id}"><span class="pt"><small>Next lesson</small><strong>${n.les} · ${esc(n.t)}</strong></span>${ic("chev",18)}</button>`:`<button class="btn primary wide nextles" data-go="imaging">That was the last lesson. Back to Imaging</button>`}
+new MutationObserver(()=>{const v=V(),d=v.querySelector('[data-clend^="im_"]');if(!d||v.querySelector(".imnow,.nextles"))return;const h=lessonScans(d.dataset.clend);const end=d.closest("#a-end");if(h&&end)end.insertAdjacentHTML("beforebegin",h);
+  const N=nextLes(d.dataset.clend);if(N&&end&&!end.querySelector(".nextles"))d.insertAdjacentHTML("afterend",N)}).observe(V(),{childList:true,subtree:true});
 /* lesson links use the same history as buttons elsewhere: Back returns to the lesson */
 globalThis.IMGPLUS={pool,lessonScans};
 })();

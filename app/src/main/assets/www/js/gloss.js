@@ -36,7 +36,7 @@ function mark(root){for(const [forms,t] of G.map(g=>[g[0],g])){const re=new RegE
   while((n=w.nextNode())){const m=re.exec(n.nodeValue);if(!m)continue;const i=m.index+m[1].length,r=n.splitText(i);r.splitText(m[2].length);const b=document.createElement("button");b.type="button";b.className="gl";b.dataset.gl=G.indexOf(t);b.textContent=m[2];r.replaceWith(b);break}}}
 let last=null;
 const run=()=>{const d=document.querySelector('[data-clend^="im_"]');if(!d)return;const root=document.querySelector("#view .arart");if(!root||root===last||root.querySelector(".gl"))return;last=root;
-  root.querySelectorAll("details.arsub").forEach(x=>{const h=x.querySelector("summary h3");if(h&&/^(Viva essentials|Books)/.test(h.textContent.trim()))x.open=false});mark(root)};
+  root.querySelectorAll("details.arsub").forEach(x=>{const h=x.querySelector("summary h3");if(h&&/^(Viva essentials|Books)/.test(h.textContent.trim()))x.open=false;if(h&&x.classList.contains("more")&&!h.querySelector(".moretag")&&!/^(Viva essentials|Books)/.test(h.textContent.trim()))h.insertAdjacentHTML("beforeend","<small class=\"moretag\">More detail</small>")});mark(root)};
 new MutationObserver(run).observe(document.querySelector("#view")||document.body,{childList:true,subtree:true});
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-gl]");if(!b)return;const g=G[+b.dataset.gl];
   sheet(`<h3>${g[1]}</h3><p class="glt">${g[2]}</p>`,g[1])});

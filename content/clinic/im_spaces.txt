@@ -1,7 +1,8 @@
 @stand The neck looks like a crowded jumble on CT until you see it as a set of tubes and compartments wrapped by the three layers of the deep cervical fascia. Each compartment, or **space**, contains a limited set of normal structures, and nearly every lesion in it comes from one of them. The key insight is that if you can name the space a mass arises in, the differential diagnosis shrinks to a few lines. This lesson teaches the map and the one trick that tells you where a deep mass began.
+@ask Which space did it start in?|find the parapharyngeal fat ; see which way it is pushed ; list what lives in that space
 
 # The fascia and the spaces | A map of the neck.
-## Three layers, many spaces
+## Three layers, many spaces {more}
 - **Superficial layer** of the deep cervical fascia: invests the neck.
   - Above the hyoid: surrounds the masticator and parotid spaces.
   - Below: the sternocleidomastoid, trapezius and strap muscles.
@@ -17,16 +18,17 @@
 ## The suprahyoid neck
 Above the hyoid, a pair of fat-filled [[s:neck-spaces-normal~0|parapharyngeal spaces]] sits at the centre, surrounded by four key spaces: the **pharyngeal mucosal space** medially, the **masticator space** in front, the **parotid space** laterally and the **carotid space** behind. In the midline behind the pharynx are the **retropharyngeal space** and the **perivertebral space**.
 !fig di33-1 | The spaces of the suprahyoid neck at the level of the nasopharynx, colour-coded: pharyngeal mucosal space (blue), masticator spaces (purple), parotid spaces (green), carotid spaces with the artery and vein (red), the fat of the parapharyngeal spaces (yellow-orange) in the middle of them, and the perivertebral space (magenta) behind. The fascial layers are drawn as coloured lines.
-!fig ia301-1 | The same spaces on axial T2 MRI: the pharyngeal mucosal space, masticator space, parotid space (outlined) and carotid space arranged around the parapharyngeal fat, with the prevertebral muscles behind.
+!im ia301_1 | The four spaces round the parapharyngeal fat, on MRI.
 ## The infrahyoid neck
 - [[s:neck-spaces-normal~7|Visceral space]] (centre): the larynx and hypopharynx, the trachea and oesophagus, the thyroid and parathyroid glands, and the recurrent laryngeal nerves.
 - **Carotid spaces:** on either side.
 - **Posterior cervical spaces:** behind them; fat, the accessory nerve and level V nodes.
 - **Retropharyngeal and perivertebral spaces:** in the midline behind.
 - **Anterior cervical space:** the fat between the carotid space and the visceral space.
-!fig ia296-3 | Axial contrast CT at the glottis: the visceral space with the larynx and strap muscles, the carotid spaces behind it on either side, the posterior cervical spaces and the perivertebral space.
+!im ia296_3 | Below the hyoid: the visceral space in the middle, the carotid spaces beside it.
 
 # What each space contains | And therefore what arises there.
+## The full table {more}
 !table The spaces, their contents and their common lesions
 Space | Normal contents | Common lesions
 Pharyngeal mucosal | Mucosa, lymphoid tissue (adenoids, tonsils), minor salivary glands, constrictor muscles | Squamous cell carcinoma, lymphoma, tonsillar abscess, minor salivary tumour
@@ -40,6 +42,17 @@ Visceral | Larynx, hypopharynx, trachea, oesophagus, thyroid, parathyroids | Car
 Posterior cervical | Fat, accessory nerve, level V nodes | Nodes, lymphatic malformation, lipoma, schwannoma
 !!
 
+# The routine | Read every scan in the same order.
+## The checklist
+!path Placing a deep neck mass
+Above or below the hyoid | suprahyoid: find the parapharyngeal fat ; infrahyoid: visceral, carotid, posterior cervical
+Which way is the fat pushed | laterally: mucosal ; posteriorly: masticator ; medially: deep parotid ; anteriorly: carotid or retropharyngeal ; surrounded: parapharyngeal itself
+What normally lives there | match to the contents table
+Look at the vessels | splayed: carotid body ; ICA pushed forwards: vagal ; stylomandibular gap widened: deep parotid
+Character | cyst, fat, enhancement, flow voids, bone
+Differential | two to four diagnoses by space and character
+!!
+
 # Where did it start? | The parapharyngeal fat tells you.
 ## The displacement rule
 The parapharyngeal space is mostly fat and rarely the origin of disease, so it acts as a marker. A mass growing in one of the four surrounding spaces pushes the fat away from itself:
@@ -50,16 +63,17 @@ The parapharyngeal space is mostly fat and rarely the origin of disease, so it a
 - a lateral **retropharyngeal** mass pushes it anteriorly without displacing the styloid.
 
 A mass completely surrounded by fat arises in the parapharyngeal space itself, usually from salivary rests.
-!fig ia294-3 | Axial contrast CT at the level of the maxillary ridge: the pharyngeal mucosal space outlined between the paired parapharyngeal fat pads, with the masticator spaces in front and the carotid spaces behind.
-!fig di41-1 | A true parapharyngeal space pleomorphic adenoma. Left: CT, a well-defined mass completely surrounded by parapharyngeal fat. Right: T1 MRI, the mass separate from the deep lobe of the parotid, with a rim of fat all round.
-!fig di115-2 | A deep lobe parotid pleomorphic adenoma. Left: drawing of a pear-shaped tumour pushing the parapharyngeal fat medially. Right: T2, the bright tumour passing through a widened stylomandibular notch and displacing the fat and the tonsil medially.
+!im ia294_3 | The same four spaces on CT.
+!im dk4_174_1 | A carotid space mass: the internal carotid is pushed forwards and inwards.
+!im bk9_29c | A deep lobe parotid tumour in the parapharyngeal space. Compare the fat on the other side.
 ## The carotid space and the vessels
 - **The position of the vessels refines the diagnosis:**
   - [[c:carotid-body-paraganglioma|Carotid body paraganglioma]] ([[t:vascneck]]): sits in the bifurcation and **splays** the internal and external carotid arteries apart.
   - [[c:vagal-paraganglioma|Vagal paraganglioma]] or [[c:schwannomas-of-the-oral-cavity-and-neck|schwannoma]], higher up: pushes the internal carotid **anteriorly** (and medially).
-  - **Sympathetic** schwannoma, medial to the vessels: separates neither.
+  - **Vagal schwannoma**, between the vessels: pushes the carotid and the jugular **apart**.
+  - **Sympathetic schwannoma**, behind them: moves both together and separates neither.
 - **Enhancement:** paragangliomas enhance intensely and show flow voids ("salt and pepper"); schwannomas enhance less and may be cystic.
-!fig di167-1 | Carotid body paraganglioma. Left: drawing of the tumour in the bifurcation, splaying the internal and external carotids. Right: contrast CT, an avidly enhancing mass sitting in the notch between the two arteries.
+!im dk167_2 | Carotid body tumour: bright, and sitting in the fork of the carotid.
 
 # Spaces as pathways | How disease spreads.
 ## Infection
@@ -72,9 +86,9 @@ A mass completely surrounded by fat arises in the parapharyngeal space itself, u
 - **In a child,** separate two things ([[c:retropharyngeal-abscess|scans]]):
   - *A suppurative retropharyngeal node:* a rim-enhancing node, often lateral.
   - *A true retropharyngeal abscess:* fluid distending the space from side to side, often with mass effect on the airway.
-!fig di55-2 | Tonsillar abscess complications. Left: a tonsillar abscess extending through the capsule into the buccal space and the medial pterygoid. Right: a large abscess that has ruptured into the carotid space and the submandibular space.
-!fig di195-1 | Retropharyngeal abscess. Left: drawing of the collection behind the pharynx. Right: contrast CT in an infant, a low-density collection distending the retropharyngeal space and pushing the pharynx forwards.
-## Abscess, phlegmon or cellulitis?
+!im dk55_3 dk55_4 | First: quinsy. Second: the pus has gone through into the spaces beside the throat.
+!im dk4_195_2 dk4_195_3 | Retropharyngeal abscess. First: across. Second: from the side; the pus runs down towards the chest.
+## Abscess, phlegmon or cellulitis? {more}
 - **On contrast CT:**
   - **Cellulitis:** stranding of the fat.
   - **Phlegmon:** ill-defined, enhancing soft tissue without a fluid centre.
@@ -82,20 +96,18 @@ A mass completely surrounded by fat arises in the parapharyngeal space itself, u
 - **Only a mature abscess is drained.** A small one in a stable patient, or one that is hard to reach, can be aspirated with a needle under ultrasound or CT guidance; an open operation is needed for a large or multiloculated one, a threatened airway or a spreading infection.
 - **Also look at:** the airway, the internal jugular vein (thrombosis, [[c:lemierre|Lemierre syndrome]]; [[t:ap_sore]]), the carotid, the mediastinum, and the cause (tooth, stone, tonsil, foreign body).
 
-!path Placing a deep neck mass
-Above or below the hyoid | suprahyoid: find the parapharyngeal fat ; infrahyoid: visceral, carotid, posterior cervical
-Which way is the fat pushed | laterally: mucosal ; posteriorly: masticator ; medially: deep parotid ; anteriorly: carotid or retropharyngeal ; surrounded: parapharyngeal itself
-What normally lives there | match to the contents table
-Look at the vessels | splayed: carotid body ; ICA pushed forwards: vagal ; stylomandibular gap widened: deep parotid
-Character | cyst, fat, enhancement, flow voids, bone
-Differential | two to four diagnoses by space and character
-!!
 !update Current evidence
 **Deep neck infection.** Contrast CT is the standard test for suspected deep neck abscess, but it overcalls abscess: a rim-enhancing low-density collection is pus in only about four out of five cases, so clinical response matters. Ultrasound helps in children and for superficial collections and can guide aspiration. **Mediastinitis.** Extension below the level of the carina on CT needs thoracic surgical involvement.
 !!
 
+# Look-alikes | Two scans that are easy to confuse.
+## What is the difference?
+!im bk9_29c dk4_174_1 | First: a pleomorphic adenoma beside the throat. Second: a vagal paraganglioma.
+- **In front of the carotid:** a salivary tumour. The carotid goes backwards.
+- **In the carotid space:** a paraganglioma or a schwannoma. The carotid comes forwards.
+
 # For the examination | What the examiner wants to hear.
-## Viva essentials
+## Viva essentials {more}
 !exam What the examiner is looking for
 - **The three layers** of deep cervical fascia and what they wrap.
 - **The suprahyoid spaces** around the parapharyngeal fat, and the **infrahyoid spaces**.
@@ -113,5 +125,5 @@ Differential | two to four diagnoses by space and character
 !!
 
 # Sources | Where this topic comes from.
-## Books
+## Books {more}
 - *Cummings Otolaryngology: Head and Neck Surgery*, 8th edition, chapter 8.

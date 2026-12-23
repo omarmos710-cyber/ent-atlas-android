@@ -105,8 +105,8 @@ function compare(k,c){const [si,def,exact]=normOf(k,c),set=NORM.sets[si];let i=d
   function drawB(){const nk=set[i],box=S.querySelector("#rcB");openN=-1;const m=box.classList.contains("mir");
     if(ANNO[nk]){box.className="svbox rcbox rcb1";B=scan(nk,box,"rcb");tapOn(B,"b");box.classList.toggle("mir",m)}else{B=null;box.className="rcbox2 rcb1";box.innerHTML=`<img src="${imSrc(nk)}" alt="Normal slice">`;box.classList.toggle("mir",m)}
     S.querySelector("#rcNt").innerHTML=`${tagOf(nk)}`;
-    S.querySelector("#rcNi").textContent=`${i+1} / ${set.length}${i===def&&exact?" · same level":""}`;
-    const cap=IMG[nk][3]||"";S.querySelector("#rcNn").textContent=`${exact?"":"Step with the arrows to the same level. "}${src(nk)}${cap?": "+cap.slice(0,160)+(cap.length>160?"…":""):"."}`;
+    S.querySelector("#rcNi").textContent=`${i+1} / ${set.length}${i===def&&exact?" · closest level":""}`;
+    const cap=IMG[nk][3]||"";S.querySelector("#rcNn").textContent=`${exact?"":"Step with the arrows to find the closest level. "}${src(nk)}${cap?": "+cap.slice(0,160)+(cap.length>160?"…":""):"."}`;
     S.querySelector("#rcBr").innerHTML=B?rows(B.a,"rcb",-1):"";
     S.querySelectorAll("[data-rcn]").forEach(b=>b.disabled=(+b.dataset.rcn<0?i<=0:i>=set.length-1))}
   drawA();drawB();

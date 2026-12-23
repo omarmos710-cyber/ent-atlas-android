@@ -24,7 +24,7 @@ function loadArt(id){return ALOAD[id]=ALOAD[id]||new Promise((ok,no)=>{if(window
 function vArticle(id){const t=BY[id],A=(window.CLART||{})[id];
  if(!A)return `<div class="clw arw"><span class="cle">${e(kick(t))}</span><h1>${e(t.t)}</h1><p class="armeta">Opening the article…</p></div>`;
  const mins=Math.max(3,Math.round(A.w/220));const nq=QUIZ.filter(q=>q.tp===id).length,nc=CARDS.filter(c=>c.tp===id).length,L=LK(id);
- const subs=c=>{const m=[...A.h.matchAll(new RegExp('<details class="arsub" id="a-s'+c+'-(\\d+)"[^>]*><summary><span class="arsn">([\\d.]+)</span><h3>(.*?)</h3>','g'))];return m.map(x=>({id:"a-s"+c+"-"+x[1],n:x[2],t:x[3]}))};
+ const subs=c=>{const m=[...A.h.matchAll(new RegExp('<details class="arsub(?: more)?" id="a-s'+c+'-(\\d+)"[^>]*><summary><span class="arsn">([\\d.]+)</span><h3>(.*?)</h3>','g'))];return m.map(x=>({id:"a-s"+c+"-"+x[1],n:x[2],t:x[3]}))};
  const ch=A.ch.map((x,i)=>({id:"a-c"+(i+1),n:i+1,t:x,s:subs(i+1)}));
  const endBody=`<div class="clprac" data-clend="${id}">${window.hubPrac?hubPrac(id):`${nq?`<button class="btn primary wide" data-cltq="${id}">Quiz this topic (${nq})</button>`:""}${nc?`<button class="btn wide" data-deck="cl-${t.g}" data-mode="smart">${e(GN[t.g])} flashcards</button>`:""}`}</div>
   ${t.ops.length&&!A.h.includes("data-arops")?`<div class="clh3" style="color:#1F5B4A">Operations in Theatre</div><div class="cllist">${t.ops.map(([n,w])=>row(`data-clop="${n}"`,D.ops[n]||("Myers ch. "+n),w,"op")).join("")}</div>`:""}
@@ -35,6 +35,7 @@ function vArticle(id){const t=BY[id],A=(window.CLART||{})[id];
  const more=`<section class="arend arch-c" id="a-end" data-t="Continue"><div class="archd"><span class="arnum">${ch.length+1}</span><div class="arkick">In the atlas</div><h2>Continue from here</h2></div>
   ${endBody}</section>`;
  if(A.lay==="amboss")return vAmb(id,t,A,ch,mins,endBody);
+ if(A.ask)return vLesson(id,t,A,ch,mins,more);
  return `<div class="clw arw"><span class="cle">${e(kick(t))}</span><h1>${e(t.t)}</h1>
  ${A.stand?`<p class="arstand">${md(A.stand)}</p>`:`<p class="arstand">${md(t.one)}</p>`}
  <div class="armeta"><span><b>Reading</b> about ${mins} min</span><span><b>Outline</b> ${ch.length} chapters · ${A.n} sections</span><span><b>Sources</b> ${e(t.srcs)}</span></div>  ${(window.BOARDS||{})[id]?`<button type="button" class="arboardbtn" data-arboard="${id}" data-title="${e(t.t)}"><span class="bdi" aria-hidden="true"></span><span><b>Summary board</b><small>The whole topic on one whiteboard</small></span></button>`:""}${(window.MAPS||{})[id]?`<button type="button" class="armapbtn" data-armap="${id}"><span class="mmi" aria-hidden="true"></span><span><b>Mind map</b><small>This topic on its route map</small></span></button>`:""}
@@ -43,6 +44,17 @@ function vArticle(id){const t=BY[id],A=(window.CLART||{})[id];
  <div class="arcont"><div class="arconth"><h4>Contents</h4><div><button type="button" data-arall="1">Expand all</button><button type="button" data-arall="0">Collapse all</button></div></div>
  <ol class="artree0">${ch.map(c=>`<li><button type="button" data-artgo="${c.id}"><i>${c.n}</i>${e(c.t)}</button><ul>${c.s.map(x=>`<li><button type="button" data-artgo="${x.id}">${x.n}&ensp;${x.t}</button></li>`).join("")}</ul></li>`).join("")}</ol></div>
  <div class="arart">${A.h}</div>${more}</div>`}
+/* Imaging lessons ("@ask"): the question and the aims first, the contents folded, the summary after the last section */
+function vLesson(id,t,A,ch,mins,more){const [q,...aims]=A.ask,strip=x=>x.replace(/<[^>]+>/g,"");
+ return `<div class="clw arw iml"><span class="cle">${e(kick(t))}</span><h1>${e(t.t)}</h1>
+ <div class="arask"><b>${md(q)}</b><p>After this ${t.les?"lesson":"page"} you can:</p><ol>${aims.map(x=>`<li>${md(x)}</li>`).join("")}</ol></div>
+ ${A.stand?`<p class="arstand">${md(A.stand)}</p>`:""}
+ <details class="arcont"><summary><h4>Contents</h4><span>about ${mins} minutes</span><svg class="arch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+ <ol class="artree0">${ch.map(c=>`<li><button type="button" data-artgo="${c.id}"><i>${c.n}</i>${e(c.t)}</button>${c.s.length>1?`<ul>${c.s.map(x=>`<li><button type="button" data-artgo="${x.id}">${strip(x.t)}</button></li>`).join("")}</ul>`:""}</li>`).join("")}</ol>
+ <div class="arconth"><div><button type="button" data-arall="1">Open every section</button><button type="button" data-arall="0">Close every section</button></div></div></details>
+ <nav class="artoc" aria-label="Chapters"><ol>${ch.map(c=>`<li data-c="${c.id}"><button type="button" data-artgo="${c.id}"><i>${c.n}</i>${e(c.t)}</button></li>`).join("")}<li data-c="a-end"><button type="button" data-artgo="a-end"><i>${ch.length+1}</i>Continue</button></li></ol></nav>
+ <div class="arart">${A.h}</div>
+ ${t.sum&&t.sum.length?`<div class="arglance"><h4>What to remember</h4><ul>${t.sum.map(x=>`<li>${md(x)}</li>`).join("")}</ul></div>`:""}${more}</div>`}
 /* AMBOSS-style layout ("@layout amboss" articles): a list of chapter titles that open in place,
    a circular reading menu and an outline sheet */
 const AMI=d=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
@@ -198,7 +210,7 @@ function nextUp(){const r=RD(),o=OP(),l=ST.cll;if(l&&BY[l]&&!r[l])return [BY[l],
 const APL="hl ap_otorr otalgia ap_full tinnitus ap_dizzy ap_face ap_block ap_rhin epistaxis ap_pnd ap_pain ap_smell ap_crust ap_epiph ap_sore ap_ulcer osa ap_hoarse ap_dysph ap_globus stridor neckmass ap_saliv".split(" "),APO=id=>{const i=APL.indexOf(id);return i<0?99:i};
 const LMODE=()=>ST.clmode==="ap"?"ap":ST.clmode==="dr"?"dr":"dz",AP="appr",DRG="drug",SYS={ear:"Ear",nose:"Nose & sinuses",mouth:"Mouth & throat",larynx:"Larynx & airway",neck:"Neck"};
 const IMGL="imgl",inMode=t=>t.g!==IMGL&&(LMODE()==="dr"?t.g===DRG:t.g!==DRG&&(LMODE()==="ap"?(t.g===AP||!!t.xap):t.g!==AP));
-const DCL=()=>(D.dc||{}),kick=t=>t.g===IMGL?"Imaging course"+(t.les?" · Lesson "+t.les:""):t.g===DRG?"Drugs · "+(DCL()[t.dc]||""):"Clinical · "+GN[t.g];
+const DCL=()=>(D.dc||{}),kick=t=>t.g===IMGL?"Imaging course"+(t.les?" · Lesson "+t.les:" · Tool"):t.g===DRG?"Drugs · "+(DCL()[t.dc]||""):"Clinical · "+GN[t.g];
 function vHome(){const r=RD(),M=LMODE(),T=D.t.filter(inMode),n=T.filter(t=>r[t.id]).length,N=T.length,nx=nextUp(),ap=M==="ap",dr=M==="dr";
  return `<div class="clw"><span class="cle">${ap?"By presenting symptom":dr?"Pharmacology for ENT":"Diseases"}</span><h1>Clinical</h1>
  <div class="clseg" role="group" aria-label="Library"><button data-clmode="dz" aria-pressed="${M==="dz"}">Diseases</button><button data-clmode="ap" aria-pressed="${ap}">Approach to…</button><button data-clmode="dr" aria-pressed="${dr}">Drugs</button></div>

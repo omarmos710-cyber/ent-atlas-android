@@ -1,7 +1,8 @@
 @stand The sinus CT is the scan an ENT surgeon reads more often than any radiologist does, and it is read differently: not only "is there disease?" but "where does it drain, what is in my way, and where are the dangers?". A surgeon who reads the CT systematically before every endoscopic sinus operation knows the uncinate, the frontal recess, the height of the skull base, the lamina papyracea, the carotid and optic nerves, and the anterior ethmoid artery before the endoscope goes in. This lesson builds that habit.
+@ask Is it safe to operate on this sinus?|trace the drainage of each sinus ; find the variants ; run through CLOSE
 
 # The study | Thin, non-contrast, three planes.
-## Protocol
+## Protocol {more}
 - **The study** for [[t:crs|chronic rhinosinusitis]]: **non-contrast**, low-dose, thin-section (about 1 mm or less), reconstructed in a bone algorithm, viewed in a bone window, and reformatted in **coronal, axial and sagittal** planes.
 - **What each plane shows:**
   - **Coronal:** mirrors the endoscopic view; the ostiomeatal unit.
@@ -23,7 +24,7 @@ A CT done during a cold or an acute exacerbation shows transient mucosal thicken
   - The **ethmoid bulla:** above it; the largest anterior ethmoid cell.
   - The **hiatus semilunaris:** the gap between the free edge of the uncinate and the bulla, opening into the middle meatus.
 - **A small obstruction here** blocks three sinuses at once.
-!fig ia267-1 | Coronal CT through the ostiomeatal unit: the uncinate process, the maxillary infundibulum and ostium, the ethmoid bulla, the hiatus semilunaris and the middle meatus beneath the middle turbinate.
+!im dk4_699_6 bk6_7 | The ostiomeatal unit. First: uncinate, bulla and middle turbinate. Second: the infundibulum beside the uncinate.
 ## The frontal recess
 - **The frontal recess:** the frontal sinus drains through its ostium into this hourglass-shaped space, bounded by the cells around it rather than by a true duct.
   - The **agger nasi** cell in front.
@@ -31,10 +32,10 @@ A CT done during a cold or an acute exacerbation shows transient mucosal thicken
   - The lamina papyracea laterally.
 - **Uncinate attachment:** where the uncinate attaches superiorly (to the lamina papyracea, the skull base or the middle turbinate) decides whether the frontal recess drains medial or lateral to it.
 - The [[s:sinus-drainage-ct~5|sagittal view]] is the best way to understand it.
-!fig ia283-1 | Sagittal CT of the frontal sinus drainage pathway: frontal sinus, ostium and infundibulum above, the frontal recess below, bounded by the agger nasi in front and the ethmoid bulla and a frontal bullar cell behind.
+!im dk4_699_3 | The frontal recess from the side: agger nasi in front, bulla behind.
 ## The sphenoethmoidal recess
 The posterior ethmoid and sphenoid sinuses drain into the [[s:sinus-drainage-ct~8|sphenoethmoidal recess]], medial to the superior turbinate, behind the ostiomeatal unit. Disease confined to the posterior ethmoid and sphenoid means the obstruction is here, not at the middle meatus.
-!fig ia259-1 | Axial CT: the sphenoethmoidal recess, a narrow vertical slit in the posterior nose into which the posterior ethmoid and sphenoid sinuses drain.
+!im dk4_700_3 | The sphenoethmoidal recess from the side, between the last ethmoid cell and the sphenoid.
 !table Patterns of obstruction
 Pattern | Sinuses involved | Site of the block
 Infundibular | Maxillary alone | Maxillary ostium or infundibulum
@@ -52,8 +53,7 @@ Sporadic | Scattered, no drainage logic | Retention cysts, mucosal thickening
 - **Haller cell** (infraorbital ethmoid cell) along the orbital floor: narrows the maxillary infundibulum.
 - **A large agger nasi or other frontal cells:** narrow the frontal recess.
   - Now named by the International Frontal Sinus Anatomy Classification (agger nasi, supra agger, supra agger frontal, supra bulla, supra bulla frontal, supraorbital ethmoid and frontal septal cells), which has largely replaced the Kuhn types used in older texts.
-!fig ia267-2 | Coronal CT: bilateral aerated middle turbinates (concha bullosa), each narrowing its middle meatus.
-!fig ia267-3 | Coronal CT: a Haller (infraorbital ethmoid) cell along the orbital floor, at the roof of the maxillary infundibulum.
+!im bk6_23 | Two variants on one scan: air inside the middle turbinates (concha bullosa), and Haller cells under the floor of the orbit.
 ## The skull base: Keros
 - **Anatomy** ([[s:sinus-drainage-ct~1|see it]]): the **cribriform plate** sits lower than the **fovea ethmoidalis** (ethmoid roof), joined by the thin **lateral lamella**.
 - **Keros grading** of the depth of the olfactory fossa:
@@ -62,17 +62,20 @@ Sporadic | Scattered, no drainage logic | Retention cysts, mucosal thickening
   - *Type III:* 8 to 16 mm.
 - **Risk:** the deeper the fossa, the longer the lateral lamella. It is the thinnest bone of the skull base and the commonest place to cause a CSF leak in sinus surgery ([[t:csf]]).
 - **Asymmetry** between the two sides is common and should be noted.
-!fig ia40-1 | Coronal CT: the fovea ethmoidalis forming the ethmoid roof, stepping down to the lower cribriform plates either side of the perpendicular plate.
-## The anterior ethmoid artery
+!im dk4_699_2 bk6_8 | The skull base. First: the thin lateral lamella, the weakest point. Second: the fovea above and the cribriform plate below it.
+## The anterior ethmoid artery {more}
 The **anterior ethmoid artery** crosses the ethmoid roof from the orbit to the olfactory fossa, marked on coronal CT by a small notch in the medial orbital wall ([[s:sinus-drainage-ct~11|see the notch]]). When a **supraorbital ethmoid cell** is present, the artery may hang below the skull base in a bony mesentery and is at greater risk.
-!fig ia285-2 | Supraorbital ethmoid cells. Left: coronal CT, cells above the anterior ethmoidal notch, with the lateral lamella and fovea ethmoidalis. Right: axial CT, the cells lying behind the frontal sinus.
+!im ia285_2 | The notch marks the anterior ethmoid artery. With a cell above it, the artery hangs free.
 ## The sphenoid and the posterior ethmoid
 - **Onodi (sphenoethmoidal) cell:** a posterior ethmoid cell extending lateral and above the sphenoid, carrying the optic nerve in its wall; the surgeon who mistakes it for the sphenoid may injure the nerve.
+!im es33a es33b | An Onodi cell. First: from the front, the last ethmoid cells sit above and beside the sphenoid. Second: from the side.
 - **Dehiscence:** look on axial and coronal images for dehiscent bone over the **optic nerve** and the **internal carotid artery** ([[s:sinus-drainage-ct~10|axial]], [[s:sinus-drainage-ct~4|coronal]]) in the lateral wall of the sphenoid.
 - **Intersinus septum** inserting onto the carotid canal: twisting it can tear the artery.
 ## The lamina papyracea
 The lamina papyracea is the thin lateral wall of the ethmoid. A **dehiscence** (congenital or after old trauma) lets orbital fat bulge medially and puts the orbit at risk. Disease that is pushing it outwards (mucocele, allergic fungal sinusitis) is also noted.
 
+# The routine | Read every scan in the same order.
+## The checklist
 !path The pre-operative sinus CT checklist (CLOSE)
 C, cribriform plate | Keros depth ; asymmetry ; lateral lamella ; any defect
 L, lamina papyracea | intact or dehiscent ; orbital fat herniation
@@ -84,7 +87,7 @@ Disease | pattern of opacification ; polyps ; osteitis ; hyperdensity ; bone ero
 !!
 
 # For the examination | What the examiner wants to hear.
-## Viva essentials
+## Viva essentials {more}
 !exam What the examiner is looking for
 - **Protocol:** thin non-contrast CT in three planes, after medical treatment.
 - **The ostiomeatal unit** and the three drainage pathways.
@@ -100,5 +103,5 @@ Disease | pattern of opacification ; polyps ; osteitis ; hyperdensity ; bone ero
 !!
 
 # Sources | Where this topic comes from.
-## Books
+## Books {more}
 - *Cummings Otolaryngology: Head and Neck Surgery*, 8th edition, chapter 37.

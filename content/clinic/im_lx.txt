@@ -1,7 +1,8 @@
 @stand The endoscope shows the surface of the larynx and hypopharynx; imaging shows what lies beneath it. The two are complementary, and for laryngeal and hypopharyngeal cancer the stage depends on things only a scan can see: the fat of the pre-epiglottic and paraglottic spaces, the cartilages, the tissues outside the larynx and the nodes. This lesson teaches you to find the level of each slice, to know the normal thickness of each wall, and to read the scan as a surgeon planning between voice-preserving treatment and laryngectomy.
+@ask Which level of the larynx is this, and how far has the tumour gone?|find the hyoid, the cords and the cricoid ; check the two fat spaces ; look for the cause of a cord palsy
 
 # The study | Fast, thin and contrast-enhanced.
-## Protocol
+## Protocol {more}
 - **Contrast-enhanced CT is the standard:**
   - Thin slices (about 2.5 to 3 mm or thinner) from the skull base or mandible to the clavicles.
   - During **quiet breathing**, so the cords are abducted and the anterior commissure is open.
@@ -9,12 +10,6 @@
 - **A second pass** during a **breath hold, phonation or modified Valsalva:** adducts the cords and opens the pyriform sinuses, showing whether a cord moves, and whether a pyriform tumour is real or just collapsed mucosa.
 - **MRI:** slower and degraded by swallowing, but more sensitive for **cartilage invasion**; helps when CT is equivocal.
 - **PET-CT:** nodal disease, second primaries, and recurrence after treatment.
-
-## Techniques that help
-- Quiet breathing for the vocal folds; phonating "eee" opens the ventricle and shows the aryepiglottic folds; a modified Valsalva distends the piriform sinuses and postcricoid region.
-- **Dual-energy CT** reconstructions at low energy make the tumour edge more conspicuous and help judge cartilage invasion.
-- **Ultrasound** can show the paraglottic and pre-epiglottic spaces, the anterior commissure and Delphian nodes; a preserved bright line of paraglottic fat between tumour and thyroid lamina argues against cartilage invasion.
-- **PET-CT** (with contrast-enhanced CT) is the best tool for staging advanced disease and for assessing response and surveillance after treatment.
 
 # Finding your level | Which slice am I on?
 ## The landmarks
@@ -24,13 +19,25 @@ Read a laryngeal CT from the hyoid down, naming each level from its landmarks.
 - **False cords:** just below that. Look for **fat** beside the airway, and no vocal process yet. This is the level most often confused with the true cords. The books used here have no normal axial slice of it, so learn it on the [[s:larynx-levels-ct~6|coronal scan]], where the false cord, the ventricle and the true cord sit one above the other.
 - [[s:larynx-levels-ct~4|Glottis]] (true cords): the **arytenoid cartilages** with their vocal processes, the top of the **cricoid lamina**, and **muscle** (thyroarytenoid) rather than fat beneath the cords. The anterior commissure, where the cords meet, should be thin.
 - [[s:larynx-levels-ct~5|Subglottis]]: the complete **cricoid ring** with no arytenoids, and a thin rim of mucosa inside it.
-!fig ia396-2 | Axial contrast CT of the high supraglottis: the C-shaped pre-epiglottic space filled with fat, a common place for tumour to hide.
-!fig ia397-3 | The glottic level in quiet breathing: the true cords abducted, the vocal processes of the arytenoids, the thin anterior and posterior commissures, and the cricoid lamina behind.
-## Normal thickness
+!im ia396_2 | High supraglottis: the C-shaped fat in front of the epiglottis, where tumour hides.
+!im ia397_3 | Glottis in quiet breathing: open cords, thin front corner, arytenoids behind.
+## Normal thickness {more}
 - **1 mm or less normally:** the mucosa of the **anterior commissure**, the **posterior commissure** and the **subglottis**.
   - Any visible soft tissue there, in a patient with a laryngeal tumour, suggests spread.
 - **No more than about 1 cm normally:** the soft tissue between the cricoid and the spine in the **postcricoid** region (postcricoid hypopharynx and posterior hypopharyngeal wall together).
-!fig ia417-3 | Axial contrast CT at the upper cricoid: the inferior margin of the true cords in front, and the postcricoid hypopharyngeal mucosa against the posterior pharyngeal wall behind. The tissue between cricoid and spine is normally 1 cm or less.
+!im ia417_3 | Upper cricoid: the tissue between the cricoid and the spine is normally 1 cm or less.
+
+# The routine | Read every scan in the same order.
+## The checklist
+!path Reading a laryngeal and hypopharyngeal CT
+Level each slice | hyoid and pre-epiglottic fat ; false cords and paraglottic fat ; true cords and arytenoids ; cricoid ring
+Mucosal surfaces | epiglottis, aryepiglottic folds, false and true cords ; commissures ≤1 mm ; subglottis ≤1 mm
+Deep spaces | pre-epiglottic and paraglottic fat ; transglottic spread
+Cartilage | sclerosis, erosion, lysis ; tumour outside the larynx
+Hypopharynx | pyriform sinuses to the apex ; posterior wall ; postcricoid ≤1 cm ; oesophagus below
+Movement | cords on the breath-hold images ; signs of paralysis
+Beyond | thyroid gland, strap muscles, prevertebral fascia, carotid ; nodes both sides
+!!
 
 # The deep spaces and the cartilages | The clinical blind spots.
 ## Pre-epiglottic and paraglottic spaces
@@ -38,7 +45,7 @@ Read a laryngeal CT from the hyoid down, naming each level from its landmarks.
 - **Spread beneath intact mucosa:** from the epiglottis to the false cord and down to the glottis, crossing the ventricle (**transglottic** spread).
 - **Staging:** invasion of either space makes a supraglottic or glottic cancer at least **T3**.
 - **Signs:** on CT, tumour replacing the fat; on MRI, intermediate signal replacing bright T1 fat.
-!fig ia401-2 | Coronal CT: the laryngeal ventricle, the air space between the false and true cords. A tumour that crosses it is transglottic.
+!im ia401_2 | From the front: false cord, ventricle and true cord, one above the other. A tumour that crosses the ventricle is transglottic.
 ## Cartilage
 - **Why it is hard:** the thyroid, cricoid and arytenoid cartilages ossify irregularly with age, and unossified cartilage looks like soft tissue.
 - **CT signs:**
@@ -50,7 +57,7 @@ Read a laryngeal CT from the hyoid down, naming each level from its landmarks.
   - Erosion of the inner cortex makes a tumour T3.
   - Extension through the outer cortex makes it T4a.
   - Full-thickness invasion usually means laryngectomy rather than voice-preserving treatment.
-!fig di557-2 | Glottic carcinoma and cartilage. Left: a bulky anterior tumour across both cords and the anterior commissure, with erosion of the inner cortex of the thyroid cartilage. Right: post-gadolinium MRI of recurrent tumour invading the cricoid and penetrating the thyroid cartilage.
+!im dk557_3 | Glottic carcinoma: both cords and the front corner are involved, and the inner edge of the thyroid cartilage is eroded.
 
 # Cancer by site | What to report.
 ## Supraglottic, glottic and subglottic
@@ -60,7 +67,7 @@ The disease and its staging are in [[t:lxca]].
 - [[c:glottic-tumor|Glottic]]: seldom spread to nodes early.
   - *Report:* the anterior commissure (and spread across it to the other cord), the posterior commissure, subglottic extension, the paraglottic space, cord movement on the breath-hold images, and the cartilage.
 - **Subglottic:** rare; spread to paratracheal nodes; often advanced at presentation.
-!fig di553-2 | Supraglottic carcinoma. Left: a small epiglottic tumour staged T3 because it invades the pre-epiglottic fat; the epiglottis should never be this thick. Right: a small aryepiglottic fold tumour with a collapsed pyriform sinus but no hypopharyngeal tumour.
+!im dk553_3 | Supraglottic carcinoma: a small tumour, but T3, because the fat in front of the epiglottis is involved.
 ## Hypopharynx
 - **Three subsites** of the hypopharynx ([[t:hypoca]]; [[c:supraglottic-and-pharyngeal-tumors|scans]]): the **pyriform sinuses**, the **posterior pharyngeal wall** and the **postcricoid** region.
 - **The pyriform apex** reaches down to the level of the cricoid; a clinical blind spot, and a common hiding place for the primary when a patient presents with a neck node.
@@ -68,9 +75,14 @@ The disease and its staging are in [[t:lxca]].
 - **Report:**
   - The lowest extent of tumour (oesophageal involvement changes the operation).
   - The relation to the prevertebral fascia (invasion makes it unresectable).
-!fig di545-1 | Pyriform sinus carcinoma. Left: drawing of the tumour in the pyriform sinus. Right: contrast CT, a mass filling the right pyriform sinus and spreading along all its walls.
+!im dk4_551_2 dk4_551_3 | Piriform sinus carcinoma. First: the sinus is full. Second: tumour in its walls, with the normal side to compare.
 
-## Reporting rules
+## Techniques that help {more}
+- Quiet breathing for the vocal folds; phonating "eee" opens the ventricle and shows the aryepiglottic folds; a modified Valsalva distends the piriform sinuses and postcricoid region.
+- **Dual-energy CT** reconstructions at low energy make the tumour edge more conspicuous and help judge cartilage invasion.
+- **Ultrasound** can show the paraglottic and pre-epiglottic spaces, the anterior commissure and Delphian nodes; a preserved bright line of paraglottic fat between tumour and thyroid lamina argues against cartilage invasion.
+- **PET-CT** (with contrast-enhanced CT) is the best tool for staging advanced disease and for assessing response and surveillance after treatment.
+## Reporting rules {more}
 - The anterior commissure is normally 1 mm or less; anything thicker in a patient with a laryngeal tumour is taken as spread.
 - The most reliable signs of cartilage invasion are tumour on both sides of the cartilage or cartilage destruction beside a mass, and tumour within the medullary space; sclerosis alone is not specific.
 - Coronal MRI shows ventricular and transglottic spread, sagittal MRI spread into the tongue base; piriform sinus cancers often invade the thyroid cartilage and can escape between thyroid and cricoid.
@@ -89,31 +101,27 @@ The disease and its staging are in [[t:lxca]].
   - The posterior cricoarytenoid muscle atrophies.
 - **The search for the cause follows the nerve:** from the **skull base** (jugular foramen), down the carotid space, through the thyroid bed, to the **aortopulmonary window** on the left and the subclavian on the right.
   - A scan that stops at the clavicles misses a left-sided cause in the chest.
-!fig ia406-1 | Axial CT in left vocal cord paralysis: the left arytenoid is rotated medially; the left pyriform sinus and ventricle are widened.
-!fig di323-1 | Left vocal cord paralysis. Left: a medially rotated left arytenoid with a dilated ventricle. Right: an enlarged left pyriform sinus and a thickened, medially placed aryepiglottic fold.
-## Laryngocele
+!im dk323_1 dk323_2 | Left vocal cord palsy. First: the arytenoid is turned in and the ventricle is wide. Second: a wide piriform sinus and a thick fold on the same side.
+## Laryngocele {more}
 A **laryngocele** ([[t:benign]]) is a dilated saccule of the ventricle, filled with air or fluid. An **internal** one stays within the paraglottic space; an **external** or mixed one passes through the thyrohyoid membrane into the neck. Because a carcinoma at the ventricle can block the saccule, every [[c:laryngocele|laryngocele]] in an adult needs the ventricle examined for tumour. A wall that enhances means it is infected (laryngopyocele).
-!fig di319-1 | Laryngocele. Left: drawing of a laryngocele squeezing through the thyrohyoid membrane into the neck. Right: coronal CT of a mixed laryngocele with internal and external components.
-## Trauma and stenosis
+!im dk319_2 | A mixed laryngocele from the front: air inside the larynx and a sac outside it.
+## Trauma and stenosis {more}
 - **[[t:lxtrauma|Laryngeal trauma]]:** thin non-contrast CT shows fractures of the thyroid and cricoid cartilages, arytenoid dislocation, haematoma and air.
   - A displaced fracture, or one involving the cricoid, usually needs repair.
 - [[c:subglottic-stenosis|Subglottic and tracheal stenosis]] after intubation or tracheostomy: measured on CT with sagittal and coronal reformats; its level below the cords, its length and its narrowest diameter.
 
-!path Reading a laryngeal and hypopharyngeal CT
-Level each slice | hyoid and pre-epiglottic fat ; false cords and paraglottic fat ; true cords and arytenoids ; cricoid ring
-Mucosal surfaces | epiglottis, aryepiglottic folds, false and true cords ; commissures ≤1 mm ; subglottis ≤1 mm
-Deep spaces | pre-epiglottic and paraglottic fat ; transglottic spread
-Cartilage | sclerosis, erosion, lysis ; tumour outside the larynx
-Hypopharynx | pyriform sinuses to the apex ; posterior wall ; postcricoid ≤1 cm ; oesophagus below
-Movement | cords on the breath-hold images ; signs of paralysis
-Beyond | thyroid gland, strap muscles, prevertebral fascia, carotid ; nodes both sides
-!!
 !update Current evidence
 **CT or MRI.** MRI can overcall cartilage invasion because of reactive inflammation; combining both with endoscopy gives the most accurate T stage for larynx preservation decisions. **PET-CT** response assessment after chemoradiation rests on the PET-NECK trial (Mehanna et al., *NEJM* 2016).
 !!
 
+# Look-alikes | Two scans that are easy to confuse.
+## What is the difference?
+!im dk323_1 dk557_3 | First: a left vocal cord palsy. Second: a glottic cancer.
+- **Palsy:** the airway on that side gets bigger, because the cord is thin and the ventricle is wide.
+- **Cancer:** the airway gets smaller, because the cord is thick, and the front corner is thick too.
+
 # For the examination | What the examiner wants to hear.
-## Viva essentials
+## Viva essentials {more}
 !exam What the examiner is looking for
 - **Protocol:** contrast CT in quiet breathing plus a breath-hold or phonation pass; MRI for cartilage.
 - **Levels:** how to tell false cord from true cord on axial CT.
@@ -133,5 +141,5 @@ Beyond | thyroid gland, strap muscles, prevertebral fascia, carotid ; nodes both
 !!
 
 # Sources | Where this topic comes from.
-## Books
+## Books {more}
 - *Cummings Otolaryngology: Head and Neck Surgery*, 8th edition, chapter 102.

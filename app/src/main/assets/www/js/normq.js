@@ -6,9 +6,11 @@ if(typeof EXTRA==="undefined"||!globalThis.SVX)return;const {scan,badge}=SVX;TAB
 const NOT=new Set(["dk4_699_6","dk4_700_3","dk4_470_5","dk4_1034_1","dk4_1236_6","dk4_102_2","dk4_148_2","dk4_470_6"]);
 const plane=k=>((IMG[k][6]||"").split(" ")[0]),kind=k=>/^MRI/.test(IMG[k][2])?"MR":IMG[k][2],win=k=>/bone window/.test(IMG[k][6]||"")?"b":"s";
 const clean=k=>!!(ANNO[k]&&ANNO[k].c),grp=r=>spotGroup(r);
-const areaOf=(a,r)=>a==="all"||IAREAS[a].regs.includes(r);
-const normals=a=>SERIES.filter(s=>s.id!=="pet-normal"&&areaOf(a,s.r)).flatMap(s=>s.slices.filter(x=>clean(x.k)&&!NOT.has(x.k)).map(x=>({k:x.k,s:s.id,r:s.r})));
-const bads=a=>CONDS.filter(c=>c.core&&!SKIP.has(c.id)&&!/After surgery|Variants/.test(c.cat)&&areaOf(a,c.r)).flatMap(c=>c.imgs.slice(0,6).filter(k=>clean(k)&&!SKIPK.has(k)&&!SERIES.some(s=>s.slices.some(x=>x.k===k))).map(k=>({k,c:c.id,r:c.r})));
+const areaOf=(a,r)=>a==="all"||a==="read"||IAREAS[a].regs.includes(r);
+/* "read": only the series and diseases of the lessons already read */
+const rdS=(a,s)=>a!=="read"||readLes().some(l=>(LESSER[l]||[]).includes(s.id)),rdC=(a,c)=>a!=="read"||readLes().some(l=>lesCond(c,l));
+const normals=a=>SERIES.filter(s=>!s.hide&&s.id!=="pet-normal"&&areaOf(a,s.r)&&rdS(a,s)).flatMap(s=>s.slices.filter(x=>clean(x.k)&&!NOT.has(x.k)).map(x=>({k:x.k,s:s.id,r:s.r})));
+const bads=a=>CONDS.filter(c=>c.core&&!SKIP.has(c.id)&&!/After surgery|Variants/.test(c.cat)&&areaOf(a,c.r)&&rdC(a,c)).flatMap(c=>c.imgs.slice(0,6).filter(k=>clean(k)&&!SKIPK.has(k)&&!SERIES.some(s=>s.slices.some(x=>x.k===k))).map(k=>({k,c:c.id,r:c.r})));
 /* what proves each normal scan is normal, by series */
 const CHECK={"middle-ear-facial-nerve-ct":["The middle ear holds black air, with no soft tissue in it","The ossicles are whole and in line","The bone round the inner ear is dense, with no dark halo or break"],
  "iac-nerves-t2":["Fluid in the inner ear and its canals is evenly white","The nerves cross as thin dark lines, with no lump on them","The space round them holds only fluid"],
@@ -33,8 +35,10 @@ function start(a){const N=shuffle7(normals(a)),B=shuffle7(pool(a)),n=Math.min(4+
   const kinds=shuffle7(pickN.map(x=>im(x.k)).concat(shuffle7(N.slice(n)).map(x=>im(x.k))));let i=0;
   while(qs.length<10&&i<400){const t=kinds.length?kinds[i%kinds.length]:null,strict=i<120;i++;
     const x=B.find(b=>!seen.has(b.c)&&!seen.has(b.k)&&(strict?im(b.k)===t:im(b.k).split(",").slice(0,3).join()===(t||"").split(",").slice(0,3).join()||i>260));if(x){seen.add(x.c);seen.add(x.k);qs.push({k:x.k,c:x.c,r:x.r,n:0})}}
+  /* too few lessons read to make a fair round */
+  if(a==="read"&&(qs.length<6||!qs.some(q=>q.n)||!qs.some(q=>!q.n))){toast("Too few scans from your lessons yet, so this round uses every region");return start("all")}
   Q={a,qs:shuffle7(qs),i:0,st:"ask",ok:0,over:0,miss:0,hit:0,bad:0,tries:0};go("normq"+(a==="all"?"":":"+a))}
-const back=()=>Q.a==="all"?"imaging":"iarea:"+Q.a;
+const back=()=>/^(all|read)$/.test(Q.a)?"imaging":"iarea:"+Q.a;
 function view(arg){if(!Q||!Q.qs.length){start(arg||"all");return}draw()}
 function finish(){const m=Q.qs.filter(q=>q.n).length,p=Q.qs.length-m;
   V().innerHTML=`<div class="hero"><span class="eyebrow">Normal or not? · done</span><h1>${Q.ok} of ${Q.qs.length}</h1>
@@ -43,7 +47,7 @@ function finish(){const m=Q.qs.filter(q=>q.n).length,p=Q.qs.length-m;
    <div class="prows">${Q.qs.map(q=>`<button class="prow" data-go="${q.n?"series:"+q.s:"cond:"+q.c}"><span class="pn ${q.ok?"c3":"c1"}">${q.ok?"✓":"✕"}</span><span class="pt"><strong>${q.n?"Normal":esc(CMAP2[q.c].t)}</strong><small>${esc(scanInfo(q.k))}</small></span>${ic("chev",18)}</button>`).join("")}</div>
    <div class="actions"><button class="btn primary" data-normq="${Q.a}">Ten more</button><button class="btn" data-go="${back()}">Imaging</button></div>`}
 function draw(){const q=Q.qs[Q.i];if(!q)return finish();const an=ANNO[q.k],done=Q.st==="done";
-  const tap=Q.st==="tap",where=Q.a==="all"?"":" · "+esc(IAREAS[Q.a].t);
+  const tap=Q.st==="tap",where=Q.a==="all"?"":Q.a==="read"?" · lessons read":" · "+esc(IAREAS[Q.a].t);
   V().innerHTML=`<div class="spothead"><span class="eyebrow">Normal or not? · ${Q.i+1} of ${Q.qs.length}${where}</span><button class="linkbtn" data-go="${back()}">End</button></div><div class="qbar"><i style="width:${100*Q.i/Q.qs.length}%"></i></div>
    <div class="spotgrid2"><div class="spotimg"><div class="svbox spotsv" id="nqb"></div></div><p class="cinfo">${esc(scanInfo(q.k))}</p><div>
    ${Q.st==="ask"?`<p class="spotq">Is this scan normal?</p><div class="nqbt"><button class="btn" data-nq="1">Normal</button><button class="btn" data-nq="0">Not normal</button></div>`:""}

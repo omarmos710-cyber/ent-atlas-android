@@ -1,7 +1,8 @@
 @stand You can see and feel most of the oral cavity and oropharynx, so the scan is rarely needed to find a lesion. It is needed to measure what you cannot feel: how deep a tongue cancer goes, whether it crosses the midline or reaches the mandible, whether a floor of mouth infection has spread below the mylohyoid, and where a cystic neck node in a young adult has come from. This lesson covers the four areas of the oral cavity, the oropharynx, and the questions each scan should answer.
+@ask How deep is it, and does it reach the bone?|use the mylohyoid as the map ; report a tongue cancer ; suspect a cystic node
 
 # The study | MRI for tumour, CT for infection.
-## Choosing the test
+## Choosing the test {more}
 - **MRI** (fat-suppressed post-gadolinium T1 and T2): the best study for oral and oropharyngeal cancer.
   - Far less affected by **dental amalgam** than CT.
   - Shows the depth of a tongue tumour and the marrow of the mandible; detects perineural spread.
@@ -17,12 +18,23 @@ The oral cavity is divided by the [[s:mouth-jaws-tmj~0|mylohyoid muscle]], a sli
 - The **sublingual space**, above and medial to the mylohyoid and lateral to the genioglossus: the sublingual gland, the deep part of the submandibular gland and its duct, the lingual nerve, artery and vein, and the hypoglossal nerve. The two sides connect anteriorly beneath the frenulum.
 - The **submandibular space**, below the mylohyoid: the submandibular gland, level I nodes, the facial vein and the anterior belly of the digastric. It opens posteriorly into the sublingual space at the back edge of the mylohyoid and upwards into the parapharyngeal space.
 - The **root of the tongue**: the genioglossus and geniohyoid muscles and the **lingual septum** in the midline, the landmark for midline crossing.
-!fig ia500-2 | Coronal T1 through the oral cavity: the mylohyoid sling separating the sublingual space above from the submandibular space below, with the genioglossus, hyoglossus and intrinsic tongue muscles and the midline lingual septum.
-!fig ia483-2 | Axial T2 fat-suppressed: the sublingual space between the mylohyoid laterally and the hyoglossus and genioglossus medially, with the sublingual gland and lingual artery inside it.
+!im ia500_2 | The mylohyoid is a sling across the floor of the mouth: sublingual space above it, submandibular space below it.
+!im ia483_2 | The same floor of mouth, cut across.
 ## The oropharynx
 - **Boundaries:** behind the circumvallate papillae and the anterior tonsillar pillars.
 - **Contents:** the **base of tongue** with the lingual tonsil, the **palatine tonsils** in the lateral walls, the **soft palate** and the posterior pharyngeal wall.
 - **Pitfall:** the lymphoid tissue of the tonsils and tongue base is normally bulky and asymmetric, so a small tumour may be invisible on the scan; asymmetry, enhancement and restricted diffusion help.
+
+# The routine | Read every scan in the same order.
+## The checklist
+!path Reading an oral cavity or oropharynx scan
+Site | which mucosal subsite ; sublingual, submandibular or root of tongue ; oropharyngeal subsite
+Tongue tumour | depth of invasion ; lingual septum ; neurovascular bundles ; floor of mouth ; tongue base
+Bone | mandible cortex on CT ; marrow on MRI ; inferior alveolar canal ; maxilla and palate
+Deep spread | parapharyngeal space ; pterygoids ; pterygomandibular raphe ; skull base ; carotid
+Infection | collection ; above or below the mylohyoid ; airway ; source tooth or stone ; mediastinum
+Nodes | levels I to III both sides ; cystic or necrotic nodes
+!!
 
 # Oral cancer | What the surgeon needs.
 ## Oral tongue
@@ -33,7 +45,7 @@ The oral cavity is divided by the [[s:mouth-jaws-tmj~0|mylohyoid muscle]], a sli
   - Its relation to the **neurovascular bundle** (lingual artery and hypoglossal nerve) on each side: involvement of both bundles rules out tongue preservation.
   - Extension to the floor of mouth, tongue base and mandible.
   - The nodes: tongue tumours often spread to level II and III, and may skip levels.
-!fig di531-2 | Oral tongue carcinoma. Left: post-gadolinium MRI, a wedge-shaped enhancing ulcer at the lateral tongue, well seen despite the amalgam. Right: the clinical lesion. Imaging measured its depth and showed no nodes.
+!im dk531_3 | Cancer at the side of the tongue. The fillings spoil a CT, but this MRI still shows how deep it goes.
 ## Floor of mouth and gum
 - **Floor of mouth cancers:** involve the sublingual gland and the submandibular duct (obstructing the gland), cross the midline easily, and reach the inner cortex of the mandible early.
 - **Alveolar and retromolar trigone cancers** lie on the bone: is the **mandible** invaded, and how far?
@@ -41,8 +53,8 @@ The oral cavity is divided by the [[s:mouth-jaws-tmj~0|mylohyoid muscle]], a sli
   - *Marrow replacement* (loss of bright fat on T1): on MRI, which is sensitive but can overcall.
   - *Spread along the inferior alveolar canal:* perineural spread to the skull base.
 - **The retromolar trigone** also leads along the pterygomandibular raphe up to the masticator space and skull base.
-!fig di535-2 | Floor of mouth carcinoma. Left: post-gadolinium MRI, a subtle anterior lesion involving the sublingual gland, with loss of the dark cortex of the mandible beside it. Right: the tumour at operation.
-!fig di539-2 | Retromolar trigone carcinoma. Left: bone CT, a lytic defect in the mandible close to the inferior alveolar canal. Right: the mucosal tumour behind the last molar.
+!im es62 | Gum cancer. The dark marrow under it means the jaw is involved.
+!im es61 | Retromolar trigone cancer reaching the angle of the jaw.
 
 # Oropharyngeal cancer | Small primaries, cystic nodes.
 ## HPV and the cystic node
@@ -51,7 +63,7 @@ The oral cavity is divided by the [[s:mouth-jaws-tmj~0|mylohyoid muscle]], a sli
   - Large, often **cystic** level II nodes.
 - **A cystic level II mass in an adult** should be treated as a metastasis until proven otherwise, not as a branchial cyst.
 - **Finding the primary:** look carefully at both tonsils and the tongue base for asymmetry; use PET-CT before panendoscopy when the primary is not seen.
-!fig di525-2 | HPV-related tonsillar carcinoma. Left: a small enhancing mass in the right palatine tonsil, easily called normal. Right: a large necrotic level IIA node on the same side, the reason the patient presented.
+!im dk522_5 dk522_6 | A cystic or large level II node, and a small tonsil cancer that CT missed. First: from the front. Second: across; the right tonsil is brighter than the left.
 ## What to report
 - [[c:tonsillar-carcinoma|Tonsillar tumours]]: report spread to the soft palate, tongue base, **parapharyngeal space**, medial pterygoid and mandible, and the relation to the internal carotid.
 - [[c:oropharyngeal-tumor-base-of-tongue|Tongue base tumours]]: report extension to the vallecula, pre-epiglottic space and larynx, and midline crossing.
@@ -62,14 +74,14 @@ The oral cavity is divided by the [[s:mouth-jaws-tmj~0|mylohyoid muscle]], a sli
 - **Most oral cavity infections start in a tooth.**
   - *First molar and the teeth in front:* roots **above** the mylohyoid line, so infections enter the **sublingual** space.
   - *Second and third molars:* roots **below** it, so infections enter the **submandibular** space.
-- [[c:abscess-of-the-neck|Ludwig's angina]] ([[t:deepneck]]): a spreading cellulitis of both sublingual and submandibular spaces on both sides; elevates the tongue and threatens the airway.
+- **Ludwig's angina** ([[t:deepneck]]; [[c:abscess-of-the-neck|abscesses of this area]]): a spreading cellulitis of both sublingual and submandibular spaces on both sides; elevates the tongue and threatens the airway.
 - **Contrast CT** shows the extent, any drainable collection, the airway, the source tooth, and spread to the parapharyngeal space and mediastinum.
-!fig di435-1 | Sublingual space abscess. Left: drawing of a horseshoe-shaped collection in both sublingual spaces joined beneath the frenulum. Right: contrast CT, the rim-enhancing collection above the mylohyoid on both sides.
+!im dk4_448_3 dk4_445_3 | Floor of mouth abscess. First: pus in the sublingual space. Second: pus above and below the mylohyoid.
 ## Ranula
 A [[c:ranula-of-the-sublingual-gland|simple ranula]] ([[t:oralbenign]]) is a mucus retention cyst of the sublingual gland confined to the sublingual space. A **diving (plunging) ranula** passes behind the free edge of the mylohyoid, or through a gap in it, into the submandibular space, leaving a characteristic **tail** in the sublingual space that shows its origin.
-!fig di427-1 | Diving ranula. Left: drawing of a ranula herniating backwards from the sublingual space. Right: contrast CT, a cystic mass in the submandibular space against the back of the mylohyoid, displacing the submandibular gland.
+!im dk427_2 | Diving ranula: a cyst below the jaw, with a tail that leads back to the sublingual space.
 A [[c:floor-of-mouth-dermoid|dermoid cyst]] sits in the **midline** and may hold fat globules, which a ranula never does. A midline lump at the back of the tongue that is dense on CT may be a [[c:lingual-thyroid|lingual thyroid]].
-## The jaw on CT
+## The jaw on CT {more}
 - **Contrast CT** with bone and soft-tissue reconstructions shows:
   - [[c:mronj|Osteonecrosis of the jaw]] (drug or radiation related): mixed lysis and sclerosis, sequestra, fistula, fracture, spread beyond bone.
   - Bone and perineural invasion by oral cancer.
@@ -81,25 +93,23 @@ A [[c:floor-of-mouth-dermoid|dermoid cyst]] sits in the **midline** and may hold
 - **Many chambers with a swollen jaw:** [[c:ameloblastoma|ameloblastoma]].
 - **Solid lesions:** odontoma, myxoma and ossifying fibroma, with squamous carcinoma and osteosarcoma as the aggressive end.
 - **Diagnosis:** most need tissue; CT localises them and shows aggressive features.
-## The denervated tongue
+## The denervated tongue {more}
 After hypoglossal nerve injury, one half of the tongue changes: at first it is **swollen, bright on T2 and enhancing**; later it becomes **fatty and atrophic**, and the normal side can then look like a mass. The sharp midline border gives it away. Always follow the hypoglossal nerve back to the skull base to find the cause.
-!fig di415-1 | Acute and subacute denervation. Left: T2, a swollen, bright left half of the tongue, sharply limited at the midline. Right: post-gadolinium T1, enhancement of the denervated muscle.
-!fig di415-2 | Chronic denervation. Left: T1, fatty replacement of the left half of the tongue. Right: CT, fatty atrophy; the normal right side could be mistaken for a tumour.
+!im dk4_593_1 | Early denervation: half the tongue is swollen and active. It stops exactly at the midline. That is a muscle, not a tumour.
+!im dk4_425_3 | The right half of this tongue is healthy. The left half has lost its nerve. Do not biopsy the good side.
 
-!path Reading an oral cavity or oropharynx scan
-Site | which mucosal subsite ; sublingual, submandibular or root of tongue ; oropharyngeal subsite
-Tongue tumour | depth of invasion ; lingual septum ; neurovascular bundles ; floor of mouth ; tongue base
-Bone | mandible cortex on CT ; marrow on MRI ; inferior alveolar canal ; maxilla and palate
-Deep spread | parapharyngeal space ; pterygoids ; pterygomandibular raphe ; skull base ; carotid
-Infection | collection ; above or below the mylohyoid ; airway ; source tooth or stone ; mediastinum
-Nodes | levels I to III both sides ; cystic or necrotic nodes
-!!
 !update Current evidence
 **Depth of invasion.** The AJCC eighth edition added depth of invasion to T staging of oral cancer (kept in UICC TNM 9), and MRI (or intraoral ultrasound) estimates it before surgery, helping decide on elective neck dissection; in a randomised trial, elective neck dissection improved survival over watchful waiting in early oral cancer (D'Cruz et al., *NEJM* 2015).
 !!
 
+# Look-alikes | Two scans that are easy to confuse.
+## What is the difference?
+!im dk430_1 dk4_429_1 | First: a ranula. Second: a dermoid.
+- **Ranula:** water only, thin wall, to one side.
+- **Dermoid:** near the midline, with small balls of fat, like marbles in a bag.
+
 # For the examination | What the examiner wants to hear.
-## Viva essentials
+## Viva essentials {more}
 !exam What the examiner is looking for
 - **MRI for oral cancer** (amalgam, depth, marrow, nerves); **CT for infection**.
 - **The mylohyoid** and the sublingual and submandibular spaces.
@@ -118,5 +128,5 @@ Nodes | levels I to III both sides ; cystic or necrotic nodes
 !!
 
 # Sources | Where this topic comes from.
-## Books
+## Books {more}
 - *Cummings Otolaryngology: Head and Neck Surgery*, 8th edition, chapter 8.

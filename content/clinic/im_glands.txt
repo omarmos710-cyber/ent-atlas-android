@@ -1,4 +1,5 @@
 @stand The thyroid, parotid and submandibular glands lie close to the skin, so **ultrasound** is the first test for almost every lump in them, ideally with a needle in the same sitting. CT and MRI come next, for what ultrasound cannot see: the deep lobe of the parotid, the retrosternal goitre, invasion of the airway, perineural spread and the nodes behind the pharynx. This lesson covers the normal glands, the ultrasound features that grade risk, and the cross-sectional signs that change an operation.
+@ask Is this gland lump safe?|grade a thyroid nodule ; find the plane of the facial nerve ; tell a gland from a node
 
 # The thyroid | Ultrasound first.
 ## The normal gland and its relations
@@ -8,7 +9,7 @@
   - The **carotid** and **jugular vein** laterally.
   - The **oesophagus** behind the left lobe.
   - The **tracheoesophageal grooves:** the recurrent laryngeal nerves, the paratracheal (level VI) nodes and the parathyroid glands.
-!fig ia386-2 | Coronal contrast CT: the chevron-shaped thyroid in the visceral space, wrapping the trachea below the larynx.
+!im bk8_16 bk8_9 | The normal thyroid. First: from the front, on each side of the trachea. Second: across, with the isthmus in front.
 ## Grading a nodule
 The clinical pathway is in [[t:thyroid]]. Ultrasound grades a nodule's risk by its features. The UK **U grading** (U1 normal, U2 benign, U3 indeterminate, U4 suspicious, U5 malignant) and the American **TI-RADS** (TR1 to TR5, scored by points) use nearly the same features. They differ on a complete eggshell rim: TI-RADS gives any rim calcification 2 points.
 !table Ultrasound features of thyroid nodules
@@ -21,7 +22,7 @@ Echogenic foci | Comet-tail artefact (colloid) | **Microcalcifications** (3 poin
 Nodes | Normal | Round, cystic or calcified nodes in levels III, IV, VI
 !!
 Under the British Thyroid Association guidance, U3 to U5 nodules are sampled by FNA; under ACR TI-RADS the size threshold for FNA falls as the score rises (1 cm for TR5, 1.5 cm for TR4 and 2.5 cm for TR3). Cytology is reported in the Thy (UK) or Bethesda categories.
-!fig di265-2 | Differentiated thyroid carcinoma on ultrasound: a well-defined nodule with many tiny hyperechoic microcalcifications. FNA showed papillary carcinoma.
+!im dk265_4 | Papillary carcinoma on ultrasound: a nodule full of tiny bright dots of calcium.
 - **Patterns:**
   - *Colloid nodule:* spongiform, with comet-tail artefact. *Simple cyst:* anechoic.
   - *Papillary carcinoma:* hypoechoic and irregular, with microcalcifications.
@@ -31,28 +32,28 @@ Under the British Thyroid Association guidance, U3 to U5 nodules are sampled by 
   - Ultrasound detects about 80% of cancers in experienced hands.
 - **Always scan the central and lateral nodes:** malignant nodes are round, lose their fatty hilum, and may contain microcalcification or cysts.
 - **Ultrasound-guided FNA** lowers non-diagnostic rates compared with palpation.
-## When to add CT or MRI
+## When to add CT or MRI {more}
 - **Ultrasound cannot see** behind the sternum or the trachea.
 - **CT (or MRI) is added for:**
   - A [[c:hypertrophy-of-the-thyroid-gland-thyroid-goiter|retrosternal goitre]]: its lowest extent, tracheal narrowing and deviation, and whether it can be delivered through the neck.
   - A cancer that may invade the **trachea, larynx, oesophagus or recurrent nerve**.
   - Nodes in the mediastinum or behind the pharynx.
 - **Contrast caution:** in differentiated thyroid cancer, iodinated contrast delays radioactive iodine treatment by weeks, so the need for contrast is discussed with the team; MRI avoids the problem.
-!fig di253-1 | Multinodular goitre. Left: a chest film, the trachea displaced by a mass in the neck and upper mediastinum. Right: coronal contrast CT, heterogeneous enlargement of both lobes, the left extending into the mediastinum.
-!fig di265-1 | Differentiated thyroid carcinoma on CT. Left: drawing of a tumour in the left lobe. Right: non-contrast CT, a well-defined mass in the left lobe with fine, speckled microcalcifications.
-## The incidental nodule
+!im dk253_1 dk253_2 | Goitre. First: a chest film, the trachea pushed to one side. Second: CT, both lobes are large and the left one goes down into the chest.
+!im dk265_2 | Thyroid carcinoma on CT without contrast: a mass in one lobe with fine specks of calcium.
+## The incidental nodule {more}
 - **Incidental thyroid nodules** are often found on CT, MRI or PET.
   - *FDG uptake in a focal nodule* carries a significant risk of cancer and needs ultrasound.
   - *A small, non-avid nodule on CT in an older patient* usually does not.
 
-## The parathyroids
+## The parathyroids {more}
 - **Finding the adenoma** in [[t:para|primary hyperparathyroidism]]: ultrasound and **sestamibi** (often with SPECT-CT) find most; **four-dimensional CT** helps when they disagree, or after failed surgery. All three are in [[c:parathyroid-adenoma|these scans]].
 - **Normal glands** (under about 40 mg) are usually invisible.
 - **Technique:** slow transverse sweeps from the upper mediastinum (probe tilted down) to above the upper thyroid pole, one side at a time.
 - **An adenoma:** a homogeneous, well-defined, hypoechoic oval, usually with peripheral vascularity and a polar feeding artery.
   - Sometimes cystic; occasionally iso-echoic from fibrosis.
   - Irregularity or calcification suggests carcinoma.
-!fig di261-1 | Parathyroid adenoma. Left: delayed sestamibi scan, persistent uptake below the left lobe. Right: ultrasound, a hypoechoic oval nodule behind the lower left lobe.
+!im dk4_261_2 dk4_261_1 | Parathyroid adenoma. First: the late sestamibi picture, one spot stays bright. Second: ultrasound, a dark oval behind the thyroid.
 - **Position:**
   - *Inferior glands:* below or behind the lower pole, anterior to the plane of the recurrent laryngeal nerve.
   - *Superior glands:* deeper, behind the mid-thyroid, posterior to it.
@@ -65,8 +66,8 @@ Under the British Thyroid Association guidance, U3 to U5 nodules are sampled by 
   - A tumour lateral to the vein is in the superficial lobe; one medial to it, in the deep lobe.
 - **Deep lobe tumour:** passes through the **stylomandibular gap** (between the mandibular ramus and the styloid process and its ligament), and pushes the parapharyngeal fat medially.
 - **Ultrasound** shows the superficial lobe well, but not the deep lobe, which is shadowed by the mandible.
-!fig ia343-1 | Axial contrast CT at the mid oropharynx: the parotid space outlined, with the retromandibular vein lateral to the external carotid artery. The facial nerve runs just lateral to the vein.
-!fig ia342-2 | The deep lobe of the parotid projecting through the stylomandibular gap to touch the parapharyngeal space.
+!im ia343_1 | The normal parotid. Find the retromandibular vein: the facial nerve runs just outside it.
+!im dk4_102_1 dk118_1 | Superficial and deep. First: the line of the facial nerve in a normal gland. Second: a deep lobe tumour squeezed past the styloid process.
 ## Benign tumours
 - The tumours are described in [[t:saltum]].
 - [[c:pleomorphic-adenoma-of-the-parotid-gland|Pleomorphic adenoma]]: the commonest salivary tumour; can arise anywhere in the gland or its deep lobe.
@@ -75,8 +76,8 @@ Under the British Thyroid Association guidance, U3 to U5 nodules are sampled by 
 - [[c:warthin|Warthin tumour]]: older men who smoke; in the **tail** of the parotid.
   - May be **multiple** (up to a fifth) **or bilateral** (about 5 to 10%); may be partly cystic; avid on PET, which does not mean cancer.
 - [[c:lymphadenopathy-hiv|HIV-related cysts]]: smooth-walled, many, in both glands.
-!fig di115-1 | Pleomorphic adenoma. Left: drawing of a small superficial lobe tumour. Right: fat-suppressed T2, a sharply marginated, very bright mass in the superficial lobe, close to the plane of the facial nerve.
-!fig di119-1 | Warthin tumours. Left: drawing of bilateral tumours in the parotid tails. Right: contrast CT, a tumour in each parotid.
+!im es82 | Pleomorphic adenoma: sharp, lobulated and very bright on T2.
+!im dk4_119_2 | Warthin tumours in both parotid tails.
 ## Features of malignancy
 - **Choosing a modality:** MRI for a palpable or suspected neoplasm; CT for infection and stones; ultrasound for superficial lumps, children, Sjögren syndrome and guided biopsy.
 - **Signs of [[c:malignancies-of-the-parotid-gland|malignancy]]:** ill-defined or infiltrative margins, **low or intermediate T2 signal**, low ADC on diffusion, invasion of the masseter, skin or deep lobe, and abnormal nodes.
@@ -84,8 +85,8 @@ Under the British Thyroid Association guidance, U3 to U5 nodules are sampled by 
 - **Perineural spread:** suggested by facial nerve weakness or pain with a parotid mass.
   - Follow the nerve up through the stylomastoid foramen and the mastoid segment of the facial canal on post-gadolinium MRI.
   - Look for loss of the fat in the stylomastoid foramen.
-!fig di125-2 | Mucoepidermoid carcinoma. Left: contrast CT, a large heterogeneous mass with cystic parts and ill-defined borders invading the masseter. Right: T2, irregular mixed signal with a low-signal solid part.
-## Infection, stones and Sjögren's
+!im dk125_3 dk125_4 | A salivary cancer. First: CT. Second: T2. The edge is not clean and the signal is mixed.
+## Infection, stones and Sjögren's {more}
 - [[c:sialolith-of-the-submandibular-gland|Stones]] ([[t:salivary]]): shown by non-contrast CT or ultrasound; most stones are in the submandibular duct.
 - [[c:sialadenitis|Acute parotitis]]: enlarges and enhances the gland; contrast CT shows an abscess.
 - [[c:sjogren|Sjögren's syndrome]]: enlarged glands with many small cysts, or a speckled "honeycomb" pattern on ultrasound and MRI.
@@ -98,6 +99,12 @@ Under the British Thyroid Association guidance, U3 to U5 nodules are sampled by 
   - *A node:* lies outside the gland, usually **in front of the facial vein**.
 - **Sample a solid mass in the gland:** submandibular gland tumours are more often malignant than parotid tumours.
 
+!update Current evidence
+**Thyroid nodules.** Ultrasound risk systems guide which nodules need fine-needle aspiration: the ACR TI-RADS (Tessler et al., *J Am Coll Radiol* 2017), the European EU-TIRADS (2017) and the British U1 to U5 grading; all reduce unnecessary biopsies of benign nodules. **Salivary cytology** is reported with the Milan system, which gives a risk of malignancy for each category.
+!!
+
+# The routine | Read every scan in the same order.
+## The checklist
 !path Reading a gland ultrasound or scan
 Which gland and where | thyroid lobe and pole ; parotid superficial or deep to the retromandibular vein ; submandibular gland or node
 Lesion | composition ; echogenicity or T2 signal ; shape (taller than wide) ; margins ; calcification ; vascularity
@@ -106,12 +113,16 @@ Beyond the gland | extrathyroidal extension ; trachea, larynx, oesophagus, recur
 Nodes | levels III, IV, VI for thyroid ; intraparotid and level II for parotid
 Next step | FNA or core biopsy ; CT or MRI for retrosternal, deep or invasive disease
 !!
-!update Current evidence
-**Thyroid nodules.** Ultrasound risk systems guide which nodules need fine-needle aspiration: the ACR TI-RADS (Tessler et al., *J Am Coll Radiol* 2017), the European EU-TIRADS (2017) and the British U1 to U5 grading; all reduce unnecessary biopsies of benign nodules. **Salivary cytology** is reported with the Milan system, which gives a risk of malignancy for each category.
-!!
+
+# Look-alikes | Two scans that are easy to confuse.
+## What is the difference?
+!im es82 dk125_4 | First: a pleomorphic adenoma. Second: a mucoepidermoid carcinoma. Both are T2.
+- **Benign:** a sharp edge, and bright all through.
+- **Suspicious:** an edge you cannot draw, and a dark solid part.
+- **T2 is only a hint.** Every parotid lump still needs a needle.
 
 # For the examination | What the examiner wants to hear.
-## Viva essentials
+## Viva essentials {more}
 !exam What the examiner is looking for
 - **Ultrasound first** for thyroid, salivary and superficial lumps, with FNA.
 - **Suspicious thyroid features:** solid, hypoechoic, taller than wide, irregular, microcalcification.
@@ -131,5 +142,5 @@ Next step | FNA or core biopsy ; CT or MRI for retrosternal, deep or invasive di
 !!
 
 # Sources | Where this topic comes from.
-## Books
+## Books {more}
 - *Cummings Otolaryngology: Head and Neck Surgery*, 8th edition, chapters 83 and 112.

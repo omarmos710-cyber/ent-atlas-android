@@ -1,4 +1,5 @@
 @stand Imaging a child is different in three ways. The diseases are different: most neck lumps are reactive nodes or congenital cysts, nasal obstruction in a newborn may be bony, and deafness is often due to a malformation. The tests are different: ultrasound and MRI come first because of radiation, and MRI may need sedation. And the anatomy is still developing, so normal growth can mimic disease. This lesson gathers the paediatric imaging an ENT surgeon meets most often.
+@ask Which test, and where is the lump?|choose ultrasound or MRI first ; use the position of the lump ; image a midline nasal mass before any biopsy
 
 # Principles | The least harmful test that answers the question.
 ## Choosing the test
@@ -9,12 +10,22 @@
   - Older infants and young children may need sedation or anaesthesia, which can be combined with another procedure.
 - **CT:** when the question is about bone (choanal atresia, the temporal bone, fractures), or in an emergency (deep neck infection with airway concern), with a low-dose paediatric protocol.
 
-## Plain films still matter
+## Plain films still matter {more}
 - **Lateral soft-tissue neck film:** the adenoids, supraglottis and retropharyngeal space.
   - Take it in inspiration with the neck extended, or the retropharyngeal tissue looks falsely thick.
 - **AP film:** the subglottis (steeple sign in [[c:croup-epiglottitis|croup]]). How to read both is in the [[t:im_film|plain film lesson]].
 - **Pitfalls:** only the hyoid is calcified in young children; adenoids and tonsils enlarge after 6 months, which can mimic a mass.
 - **Radiation dose** matters most in children: prefer ultrasound and MRI where they answer the question.
+
+# The routine | Read every scan in the same order.
+## The checklist
+!path Imaging a child
+Choose the test | ultrasound for lumps and glands ; MRI for soft tissue, inner ear and intracranial ; low-dose CT for bone and emergencies
+Neck lump | midline: thyroglossal or dermoid ; lateral: branchial cleft (which one) ; transspatial and cystic: lymphatic malformation ; solid and high-flow in infancy: haemangioma ; solid and growing: exclude malignancy
+Newborn nose | front (pyriform aperture) or back (choanae) ; bone or membrane ; CHARGE ; central incisor
+Midline nasal mass | foramen caecum, crista galli, tract to dura before any biopsy
+Deaf child | MRI for cochlear nerve and labyrinth ; CT for bony anatomy ; classify any malformation
+!!
 
 # The neck lump | Position is the key.
 The clinical side is in [[t:paeds_neck]] and [[t:paeds_ca]].
@@ -24,7 +35,7 @@ The clinical side is in [[t:paeds_neck]] and [[t:paeds_ca]].
   - *Ultrasound* confirms a cyst and, importantly, a **normal thyroid gland** in the lower neck.
   - *A solid component in an adult* raises the question of carcinoma.
 - **Dermoid cyst** of the floor of mouth or neck: may contain fat globules ("a sack of marbles"); position relative to the mylohyoid decides the surgical approach.
-!fig di617-1 | Thyroglossal duct cyst. Left: drawing of the course of the thyroglossal duct from the foramen caecum to the thyroid. Right: sagittal contrast CT, a well-defined cyst at the midline base of the tongue.
+!im dk617_2 bk9_19 | Thyroglossal duct cysts. First: at the back of the tongue. Second: at the hyoid.
 ## Lateral lumps
 - [[c:branchial-cleft-cyst|Second branchial cleft cyst]]: the commonest lateral cyst.
   - Sits at the angle of the mandible, **in front of the sternocleidomastoid**, lateral to the carotid sheath and behind the submandibular gland, displacing all three.
@@ -32,22 +43,22 @@ The clinical side is in [[t:paeds_neck]] and [[t:paeds_ca]].
   - *In an adult,* a cystic lump here must be treated as a cystic nodal metastasis until proven otherwise.
 - [[c:first-branchial|First branchial cleft anomaly]]: near the external auditory canal, parotid or angle of the mandible, close to the facial nerve.
 - [[c:piriform-sinus-tract|Third and fourth branchial anomalies]]: usually on the **left**; run from the pyriform sinus; present as recurrent abscesses or **suppurative thyroiditis**. A barium swallow or CT after contrast may show the sinus tract.
-!fig di629-2 | Second branchial cleft cyst. Left: contrast CT in a teenager, a well-defined low-density mass in front of the sternocleidomastoid and lateral to the carotid space. Right: coronal CT, a thicker wall inferiorly.
+!im dk629_3 | Second branchial cleft cyst: in front of the sternomastoid, behind the submandibular gland.
 ## Vascular anomalies
 - Vascular anomalies ([[t:vascneck]]) are divided into **tumours** and **malformations**.
 - [[c:infantile-haemangioma|Infantile haemangioma]]: appears in the first weeks, grows rapidly, then involutes.
   - On imaging, a lobulated, **solid, intensely enhancing** mass with **high-flow vessels**, often in the parotid.
 - [[c:cystic-hygroma-lymphangioma|Lymphatic malformations]]: present from birth; multicystic with thin septa; insinuate between structures across several spaces (**transspatial**); show **fluid–fluid levels** after bleeding.
 - **Venous malformations:** bright on T2, enhance slowly, and contain **phleboliths**, best seen on CT or ultrasound.
-!fig di607-1 | Lymphatic malformation. Left: contrast CT, a low-density lobulated mass in the submandibular space. Right: fat-suppressed T2, high fluid signal with lobular margins.
-!fig di607-2 | Lymphatic malformation on ultrasound. Left: a well-defined multicystic mass with thin septa (macrocystic). Right: a largely anechoic, septated mass in the subcutaneous tissues of a newborn.
-!fig di647-1 | Infantile haemangioma. Left: post-gadolinium MRI, a large lobulated, intensely enhancing mass replacing the parotid gland of a five-month-old, with prominent vessels. Right: a flow-sensitive sequence showing the high-flow vessels.
-## Malignancy and the rest
+!im dk607_1 dk607_2 | Lymphatic malformation. First: CT, dark and lobulated. Second: T2, bright like water.
+!im dk607_3 | The same disease on ultrasound: many cysts with thin walls.
+!im dk4_651_1 dk4_651_3 | Infantile haemangioma. First: a bright mass filling the parotid, with dark vessels in it. Second: full of flow on Doppler.
+## Malignancy and the rest {more}
 - **Most solid neck lumps** in children are **reactive or suppurative nodes**, assessed by ultrasound.
 - **Raising the possibility of malignancy:** a firm, growing mass; a mass in the first months of life outside the usual sites; nodes with systemic symptoms.
   - **Lymphoma**; [[c:rhabdomyosarcoma|rhabdomyosarcoma]] (orbit, nasopharynx, ear, parameningeal sites); **neuroblastoma** (calcification).
 - [[c:fibromatosis-colli|Fibromatosis colli]]: a fusiform enlargement of the sternocleidomastoid in the first weeks of life, with torticollis; diagnosed on ultrasound, and not to be biopsied.
-!fig di651-1 | Orbital rhabdomyosarcoma in an eight-year-old. Left: coronal CT, a non-specific extraconal mass in the lower orbit without bone destruction. Right: post-gadolinium MRI, a heterogeneously enhancing solid mass.
+!im dk4_657_1 dk4_657_2 | Rhabdomyosarcoma of the orbit in a child. First: CT, a mass with no bone destruction. Second: MRI, it surrounds the optic nerve.
 
 # The newborn nose | Bone, membrane or mass?
 ## Choanal atresia and pyriform aperture stenosis
@@ -57,14 +68,14 @@ The clinical side is in [[t:paeds_neck]] and [[t:paeds_ca]].
   - Bilateral atresia presents with cyclical cyanosis, and is associated with **CHARGE** syndrome, so look at the inner ears too.
 - [[c:piriform-aperture-malformation|Congenital pyriform aperture stenosis]]: narrows the **front** of the nose through overgrowth of the maxillae.
   - Associated with a **single central incisor**, which calls for assessment of the pituitary and brain.
-!fig di697-1 | Choanal atresia. Left: axial CT, bony obstruction of the upper choana by an enlarged vomer and a thickened, medially placed posterior maxilla. Right: lower down, membranous atresia bridging the narrowed choana, with retained secretions.
-!fig di713-1 | Congenital pyriform aperture stenosis. Left: axial CT in a newborn, overgrowth of the anterior maxillae narrowing the front of the nose. Right: a single median maxillary central incisor at the palate.
+!im dk697_1 | Bony choanal atresia: thick vomer and thick, bowed side walls.
+!im dk4_719_1 dk4_719_2 | Piriform aperture stenosis. First: the front of the nose is narrow and the back is open. Second: one central front tooth.
 ## Midline nasal masses
 - **Three possibilities** for a midline nasal lump or pit in a child: a [[c:nasal-dermoid|dermoid]] (with a dermal sinus), a [[c:nasal-glioma|glioma]] (heterotopic brain) or an [[c:meningoencephalocele|encephalocele]].
 - **Any of them** may connect with the cranial cavity through the **foramen caecum**.
 - **MRI** (with thin CT of the anterior skull base) is mandatory **before any biopsy or excision**.
   - An enlarged foramen caecum, a bifid crista galli or a tract to the dura means a combined approach.
-!fig di705-1 | Nasal dermal sinus and dermoid. Left: drawing of a sinus tract from a nasal pit with dermoids outside and inside the skull. Right: coronal CT, a midline dermoid remodelling the margins of the foramen caecum.
+!im dk4_714_4 dk4_714_3 | Nasal dermoid. First: a tract runs from the tip of the nose up to the foramen caecum. Second: the crista galli is split, so it reaches the skull.
 
 # The noisy airway | Where is it narrow?
 ## Reading the level
@@ -76,36 +87,27 @@ The clinical side is in [[t:paeds_neck]] and [[t:paeds_ca]].
 - **Tracheomalacia:** the trachea collapses on breathing out, so it needs a film, fluoroscopy or CT in expiration.
 
 # The deaf child | Malformations and the nerve.
-## Which test
+## Which test {more}
 - The clinical side is in [[t:deaf]].
 - **Sensorineural loss:**
   - *MRI* with high-resolution T2: the inner ear fluid, the IAC and, crucially, whether the [[c:cochlear-nerve-deficiency|cochlear nerve]] is present.
   - *CT:* the bony labyrinth, the cochlear nerve canal, the vestibular aqueduct and the middle ear; often added when a malformation is found, or before cochlear implantation.
 - **Conductive loss with a normal drum:** CT looks for ossicular malformation, oval window atresia and congenital cholesteatoma.
 ## The malformations
-- **The Sennaroglu classification** describes how far development went:
-  - Complete labyrinthine aplasia (Michel), cochlear aplasia, **common cavity**, **cochlear hypoplasia**, and the **incomplete partitions** ([[c:malformations-of-the-inner-ear|scans]]).
-- **Incomplete partitions:**
-  - **IP-I:** a cystic cochlea without a modiolus.
-  - **IP-II** (the Mondini deformity): a normal basal turn, but a cystic apex where the middle and apical turns fuse, with a dilated vestibule and a [[c:vestibular-aqueduct-enlargements|large vestibular aqueduct]].
-  - **IP-III** (X-linked): lacks the modiolus; risk of a CSF **gusher** at surgery.
-- **Cochlear nerve:** a **narrow or absent cochlear nerve canal**, or an absent cochlear nerve, may make a cochlear implant ([[t:rehab]]) pointless.
-!fig di1129-1 | IP-II (Mondini) malformation. Left: axial CT, a large vestibular aqueduct. Right: a mild large vestibular aqueduct with plump middle and apical turns that lack the interscalar septum and modiolus.
-!fig di1135-2 | Cochlear nerve deficiency. Left: axial T2 in a one-year-old with profound left loss: normal right cochlear nerve, absent left. Right: oblique sagittal T2, no cochlear nerve in the left IAC, with normal facial and vestibular nerves.
-
-!path Imaging a child
-Choose the test | ultrasound for lumps and glands ; MRI for soft tissue, inner ear and intracranial ; low-dose CT for bone and emergencies
-Neck lump | midline: thyroglossal or dermoid ; lateral: branchial cleft (which one) ; transspatial and cystic: lymphatic malformation ; solid and high-flow in infancy: haemangioma ; solid and growing: exclude malignancy
-Newborn nose | front (pyriform aperture) or back (choanae) ; bone or membrane ; CHARGE ; central incisor
-Midline nasal mass | foramen caecum, crista galli, tract to dura before any biopsy
-Deaf child | MRI for cochlear nerve and labyrinth ; CT for bony anatomy ; classify any malformation
-!!
+The list of malformations, with pictures, is in the [[t:im_iac|inner ear lesson]]. For the child in front of you, two questions decide everything: is there a **cochlear nerve**, and is there a **cochlea** to put an implant in?
 !update Current evidence
 **Image gently.** Children are more sensitive to radiation; cumulative CT dose is linked to a small increase in leukaemia and brain tumours (Pearce et al., *Lancet* 2012). **CT** remains right for acute complications such as mastoiditis. **Cone-beam CT** and low-dose protocols reduce exposure where CT is needed.
 !!
 
+# Look-alikes | Two scans that are easy to confuse.
+## What is the difference?
+!im dk4_651_1 dk607_2 | First: a haemangioma, on T1 after contrast. Second: a lymphatic malformation, on T2.
+- **Both are bright, on different sequences.** Read the sequence first.
+- **Haemangioma:** solid, lights up with contrast, with black vessels inside.
+- **Lymphatic malformation:** full of fluid, so it is bright on T2, and only its walls light up with contrast.
+
 # For the examination | What the examiner wants to hear.
-## Viva essentials
+## Viva essentials {more}
 !exam What the examiner is looking for
 - **Ultrasound and MRI first** in children; when CT is right.
 - **Thyroglossal duct cyst:** relation to the hyoid and a normal thyroid on ultrasound.
@@ -125,5 +127,5 @@ Deaf child | MRI for cochlear nerve and labyrinth ; CT for bony anatomy ; classi
 !!
 
 # Sources | Where this topic comes from.
-## Books
+## Books {more}
 - *Cummings Otolaryngology: Head and Neck Surgery*, 8th edition, chapters 8, 102 and 189.
