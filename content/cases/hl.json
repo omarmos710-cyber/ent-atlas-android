@@ -20,11 +20,11 @@
   "as4": "Non-organic clues: inconsistent repeat audiograms (normal repeats agree within about 5 dB), no shadow curve with claimed one-sided loss, SRT more than 10 dB better than the pure-tone average, positive Stenger, reflexes present despite claimed severe deafness, ABR or ASSR near true threshold",
   "sp1": "Sudden sensorineural loss is an emergency (steroids the same day and MRI); asymmetric loss needs MRI for vestibular schwannoma; treatable causes: syphilis, hypothyroidism, autoimmune inner ear disease, ototoxic drugs, serous labyrinthitis, perilymph fistula",
   "sp2": "Children: newborn screening by automated OAE, then automated ABR for those who do not pass; NICU babies have both; permanent loss 1 to 2 per 1000 births, about half genetic (mostly GJB2), congenital CMV the commonest non-genetic cause, tested within three weeks; work-up: imaging, genetics, CMV, eyes, ECG for Jervell and Lange-Nielsen, renal when indicated; otitis media with effusion is the commonest acquired cause, watched for three months, then aids or tubes for persistent bilateral loss",
-  "sp3": "Presbycusis is a symmetrical high-frequency loss; untreated mid-life hearing loss is the largest single modifiable dementia risk factor (about 7% of cases, Lancet 2024); in ACHIEVE (977 adults aged 70 to 84) a hearing intervention did not slow decline overall but slowed it by about 48% in those at higher risk",
-  "sp4": "Cochlear implants (NICE TA566): 80 dB HL or worse at two or more frequencies between 500 and 4000 Hz in both ears with inadequate benefit from aids (adults 50% or less on Arthur Boothroyd words at 70 dB SPL); bone-conduction, middle ear and single-sided deafness implants extend options",
+  "sp3": "Presbycusis is a symmetrical high-frequency loss; untreated mid-life hearing loss is, with high LDL cholesterol, the joint largest modifiable dementia risk factor (about 7% of cases, Lancet 2024); in ACHIEVE (977 adults aged 70 to 84) a hearing intervention did not slow decline overall but slowed it by about 48% in those at higher risk",
+  "sp4": "Cochlear implants (NICE TA566): 80 dB HL or worse at two or more frequencies between 500 and 4000 Hz in both ears with inadequate benefit from aids (adults: phoneme score under 50% on Arthur Boothroyd words at 70 dB(A)); bone-conduction, middle ear and single-sided deafness implants extend options",
   "sp5": "Single-sided deafness: poor localisation and difficulty in noise; bone-anchored devices, CROS aids or a cochlear implant; protect the only hearing ear",
   "sp6": "NICE NG98: offer aids when loss affects communication, without a threshold; same-day referral for unexplained sudden loss over three days or less within the past 30 days, within two weeks if longer ago; MRI for asymmetric loss; JCIH keeps 1-3-6 and encourages 1-2-3",
-  "pw1": "Pathway: wax, effusion, perforation or cholesteatoma, treat the ear; conductive with a normal drum, audiogram, reflexes, CT if surgery considered; sudden (within 72 hours), pathway today; fluctuating with vertigo, Ménière's pathway; asymmetric, MRI; rehabilitation by aids, bone-conduction device, cochlear implant",
+  "pw1": "Pathway: wax, effusion, perforation or cholesteatoma, treat the ear; conductive with a normal drum, audiogram, reflexes, CT if surgery considered; sudden (developed over 72 hours or less, in the past 30 days), pathway today; fluctuating with vertigo, Ménière's pathway; asymmetric, MRI; rehabilitation by aids, bone-conduction device, cochlear implant",
   "pt1": "Pitfalls: fitting an aid to an asymmetric loss without MRI, missing a sudden loss labelled a blocked ear, forgetting treatable causes"
  },
  "cases": [
@@ -487,13 +487,13 @@
      "q": "What does the evidence say about hearing and memory?",
      "o": [
       "No link exists; aids irrelevant",
-      "Largest modifiable risk; aids help those at risk",
-      "Largest modifiable risk; aids slow decline in everyone",
+      "Major modifiable risk; aids help those at risk",
+      "Major modifiable risk; aids slow decline in everyone",
       "Modest risk; aids should wait until 80 dB",
       "Modest risk; aids help only once dementia exists"
      ],
      "a": 1,
-     "ex": "Presbycusis is a symmetrical high-frequency sensorineural loss. Untreated mid-life hearing loss is the largest single modifiable risk factor for dementia identified by the Lancet Commission (about 7% of cases). In the ACHIEVE trial of 977 adults aged 70 to 84, a hearing intervention did not slow cognitive decline overall over three years, but slowed it by about 48% in those at higher risk. NICE NG98 recommends offering hearing aids when hearing loss affects communication, without a threshold cut-off.",
+     "ex": "Presbycusis is a symmetrical high-frequency sensorineural loss. Untreated mid-life hearing loss is, with high LDL cholesterol, the joint largest modifiable risk factor for dementia in the Lancet Commission report (about 7% of cases). In the ACHIEVE trial of 977 adults aged 70 to 84, a hearing intervention did not slow cognitive decline overall over three years, but slowed it by about 48% in those at higher risk. NICE NG98 recommends offering hearing aids when hearing loss affects communication, without a threshold cut-off.",
      "no": [
       "Hearing loss is a major modifiable dementia risk factor.",
       null,
@@ -518,7 +518,7 @@
       "Never, because of his age and dementia risk"
      ],
      "a": 1,
-     "ex": "NICE TA566 offers cochlear implants to adults and children with thresholds of 80 dB HL or worse at two or more frequencies between 500 and 4000 Hz in both ears and inadequate benefit from hearing aids, defined in adults as 50% or less on the Arthur Boothroyd word test at 70 dB SPL. Bone-conduction, middle ear and single-sided deafness implants extend the options.",
+     "ex": "NICE TA566 offers cochlear implants to adults and children with thresholds of 80 dB HL or worse at two or more frequencies between 500 and 4000 Hz in both ears and inadequate benefit from hearing aids, defined in adults as a phoneme score under 50% on the Arthur Boothroyd word test at 70 dB(A). Bone-conduction, middle ear and single-sided deafness implants extend the options.",
      "no": [
       "The threshold is 80 dB HL or worse, with poor aided benefit.",
       null,
@@ -532,7 +532,7 @@
      "sec": "Special situations"
     }
    ],
-   "take": "Grade by the better-ear average of four frequencies. Treat hearing loss in older people early: it is the largest modifiable dementia risk. Implants need 80 dB HL at two frequencies and a poor aided score."
+   "take": "Grade by the better-ear average of four frequencies. Treat hearing loss in older people early: it is one of the two largest modifiable dementia risks. Implants need 80 dB HL at two frequencies and a poor aided score."
   },
   {
    "id": "hl6",

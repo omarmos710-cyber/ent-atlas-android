@@ -2,7 +2,7 @@
  "topic": "otosc",
  "facts": {
   "d1": "Otosclerosis: dense enchondral otic capsule bone remodelled into spongy bone; at the oval window it fixes the stapes (conductive loss), in the cochlea it adds sensorineural loss; progressive conductive loss behind a normal drum; surgery helps nine in ten but risks a dead ear",
-  "ep1": "Histological foci in about 3 to 4% of temporal bones; clinical disease 0.5 to 2% of adults (3% over 60), less common in Black and Asian populations",
+  "ep1": "Histological foci in about 3 to 4% of temporal bones; clinical disease 0.3 to 2% of adults (3% over 60), less common in Black and Asian populations",
   "ep2": "Onset usually 20 to 30 years (before 10 or after 40 unusual); women about two to one in surgical series",
   "et1": "Family history in 25 to 50%; autosomal dominant with incomplete penetrance",
   "et2": "Loss may begin or accelerate in pregnancy, around the menopause, or after an accident or major operation",
@@ -37,7 +37,7 @@
   "m11": "Historical: stapes mobilisation refixed; Lempert's fenestration of the lateral canal left a cavity and an inherent loss of about 25 dB, now obsolete",
   "cx1": "During surgery: flap tear, chorda tympani injury (metallic taste in 5 to 10% long term), incus dislocation, floating footplate, perilymph gusher (about 1 in 300, wide cochlear aqueduct, X-linked deafness), facial nerve injury",
   "cx2": "Early: vertigo (trauma, serous labyrinthitis, long prosthesis); reparative granuloma with rising sensorineural loss and vertigo at one to two weeks needs urgent re-exploration",
-  "cx3": "Late: returning conductive loss (short, loose or displaced prosthesis; incus erosion the commonest finding at revision, about 5%), perilymph fistula after straining or barotrauma, sensorineural loss in about 2% and a dead ear in 0.5 to 1%",
+  "cx3": "Late: returning conductive loss (short, loose or displaced prosthesis; displacement and incus erosion are the main findings at revision), perilymph fistula after straining or barotrauma, sensorineural loss in about 2% and a dead ear in 0.5 to 1%",
   "pit": "Pitfalls: operating on the only or better ear, missing superior canal dehiscence, reading Carhart's notch as cochlear loss, forgetting occupation, flying and diving"
  },
  "cases": [
@@ -84,7 +84,7 @@
       "In the cochlear nerve"
      ],
      "a": 1,
-     "ex": "Otosclerosis is a primary disease of the otic capsule. Its normally inert, dense, enchondral middle layer is remodelled into vascular, spongy bone. The favourite site is the *fissula ante fenestram*, just in front of the oval window. A focus there fixes the stapes footplate and causes a conductive loss. Onset is usually at 20 to 30 years, and a family history is found in 25 to 50% (autosomal dominant with incomplete penetrance). Histological foci are found in about 3 to 4% of temporal bones, but clinical disease affects only about 0.5 to 2% of adults.",
+     "ex": "Otosclerosis is a primary disease of the otic capsule. Its normally inert, dense, enchondral middle layer is remodelled into vascular, spongy bone. The favourite site is the *fissula ante fenestram*, just in front of the oval window. A focus there fixes the stapes footplate and causes a conductive loss. Onset is usually at 20 to 30 years, and a family history is found in 25 to 50% (autosomal dominant with incomplete penetrance). Histological foci are found in about 3 to 4% of temporal bones, but clinical disease affects only about 0.3 to 2% of adults.",
      "no": [
       "The disease is in bone, not muscle.",
       null,
@@ -495,22 +495,22 @@
       "cap": "CT, axial. This view shows the handle of malleus (1) and posterior to it the long process of the incus (2), and a completely luxated piston (3) from both its position in the footplate (4) and its connection to the incus.",
       "src": "Dunnebier, Imaging for Otolaryngologists · Fig. 3.8 a"
      },
-     "q": "What is the commonest finding at revision for a returning conductive loss?",
+     "q": "What does the CT show as the cause of his returning conductive loss?",
      "o": [
       "Reparative granuloma",
-      "Erosion of the incus",
+      "A displaced prosthesis",
       "A dead ear",
       "Recurrent cholesteatoma",
       "Fixation of the malleus head"
      ],
      "a": 1,
-     "ex": "A returning conductive loss comes from a short, loose or displaced prosthesis, or from erosion of the incus, which is the commonest finding at revision (in about 5%). This CT shows a piston that has come away from both the footplate and the incus. CT is used before revision surgery.",
+     "ex": "A returning conductive loss comes from a short, loose or displaced prosthesis, from erosion of the incus, or from bony regrowth. Displacement and incus erosion are the two main findings at revision. This CT shows a piston that has come away from both the footplate and the incus. CT is used before revision surgery.",
      "no": [
       "A granuloma appears at one to two weeks, with sensorineural loss.",
       null,
       "His loss is conductive.",
       "Nothing suggests cholesteatoma.",
-      "Malleus fixation is a cause, but not the commonest finding."
+      "Malleus fixation is a known cause, but this CT shows a luxated piston."
      ],
      "f": [
       "cx3",
@@ -543,7 +543,7 @@
      "sec": "Complications"
     }
    ],
-   "take": "A conductive loss that returns years after stapedotomy usually means the incus has eroded and the piston has loosened. Fluctuating hearing after a dive suggests a perilymph fistula."
+   "take": "A conductive loss that returns years after stapedotomy usually means the piston has slipped, the incus has eroded, or both. Fluctuating hearing after a dive suggests a perilymph fistula."
   },
   {
    "id": "ot6",

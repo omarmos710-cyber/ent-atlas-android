@@ -110,7 +110,7 @@ In a sound-treated room, the softest tone the patient hears at each frequency fr
 - **Colours:** right ear red, left ear blue.
 - **Symbols:**
   - Air conduction: a circle (right) or a cross (left), joined by a line.
-  - Bone conduction: an angle bracket pointing away from the ear tested, < for right and > for left; a square bracket, [ or ], when the other ear was masked.
+  - Bone conduction: an angle bracket pointing away from the ear tested, < for right and > for left; a square bracket, [ or ], when the other ear was masked. British charts use a triangle for unmasked bone conduction.
   - An arrow below a symbol: no response at the machine's maximum output (about 120 dB for air, but only about 60 to 70 dB for bone).
 !draw aud-key aud-normal | The symbols, and a normal audiogram: every threshold sits in the shaded band of 20 dB HL or better, and air and bone conduction coincide.
 ## Reading it, step by step
@@ -183,7 +183,7 @@ Dead ear | Labyrinthitis, meningitis, fracture, surgery | Shadow curve without m
 - **Non-organic (functional) hearing loss:** commoner in adults (often for compensation) than in children (attention, avoidance); many have a true loss underneath.
 - **Clues:**
   - A normal voice and articulation despite a "severe" bilateral loss; the patient converses easily.
-  - A pure-tone average (500, 1000, 2000 Hz) that disagrees with the speech reception threshold by more than 5 dB, or an SRT much better than the pure-tone average.
+  - A pure-tone average (500, 1000, 2000 Hz) that disagrees with the speech reception threshold by more than 10 dB, or an SRT much better than the pure-tone average.
   - Thresholds that vary between tests.
   - A unilateral "dead ear" with no shadow curve.
   - Acoustic reflexes present at levels near or below the claimed threshold.
@@ -233,7 +233,7 @@ C | Peak below −100 mm H2O | Retraction, tube dysfunction
 !fig d4-6 | Types of tympanogram.
 !draw tymp-types | Reading a tympanogram: the peak height (compliance), the peak position (middle ear pressure) and the ear canal volume (ECV). The shaded box is the normal range, roughly −100 to +50 daPa and 0.3 to 1.5 ml.
 ## Ear canal volume and wideband tests
-- **Ear canal volume:** normally 0.5 to 1.0 ml in children and 0.6 to 2.0 ml in adults; above 2.0 ml in a child or 2.5 ml in an adult means a perforation or a patent grommet.
+- **Ear canal volume:** normally 0.5 to 1.0 ml in children and 0.6 to 2.0 ml in adults; a flat trace with more than about 1 ml in a child or 2 ml in an adult means a perforation or a patent grommet.
 - **Type D** (notched, double-peaked) tympanogram: a scarred or hypermobile drum.
 - **Wideband absorbance:** clicks of 0.2 to 8 or 10 kHz; measures how much energy the middle ear absorbs (0 none, 1 all).
   - Normal ears absorb best between 1 and 4 kHz.
@@ -382,7 +382,7 @@ Non-organic loss | Inconsistent | Variable, no shadow curve | A | Present near c
 - From about thirty months: play audiometry.
 - Older children: conventional audiometry. Normal thresholds in children are 15 dB or better.
 
-- **Visual reinforcement audiometry** (about six to eighteen months): conditions the child to turn towards a sound, rewarded by a light or puppet.
+- **Visual reinforcement audiometry** (about six to thirty months): conditions the child to turn towards a sound, rewarded by a light or puppet.
   - Insert earphones or free field; free-field results reflect the better ear only.
   - Has largely replaced the older distraction test.
 - **Play audiometry:** the test becomes a game, such as putting a peg in a board each time a sound is heard.

@@ -11,7 +11,7 @@
   "m2": "SCC: ulcer usually on the helix with raised everted edges, spreads to preauricular, postauricular, parotid and upper cervical nodes; BCC: pearly rolled beaded edge with crusting, behind the ear or helix, rarely nodes, invades locally, commonest (about 45%); melanoma pigmented irregular, early parotid and neck spread",
   "m3": "SCC excision with at least 6 mm (10 mm very high risk); larger, within 1 cm of the canal or with nodes: partial or total amputation, parotidectomy, neck dissection; adjuvant radiotherapy for perineural invasion, close margins, nodes",
   "m4": "BCC: low-risk at least 4 mm; ear is high-risk, so Mohs or 5 mm or more; radiotherapy for superficial lesions not on cartilage or if surgery unsuitable; hedgehog inhibitors if inoperable",
-  "m5": "Melanoma: excision biopsy then wide local excision 1 cm stage I, 2 cm stage II; wedge excision on the helix if small; sentinel node from stage IB (over 0.8 mm); parotid and neck surgery as staged; systemic therapy if advanced",
+  "m5": "Melanoma: excision biopsy then wide local excision 1 cm stage I, 2 cm stage II; wedge excision on the helix if small; sentinel node considered over 1.0 mm (0.8 to 1.0 mm with ulceration, lymphovascular invasion or mitotic index 2 or more); whole-body and brain CT from stage IIC; parotid and neck surgery as staged; systemic therapy if advanced",
   "o1": "Osteoma single, one side, pedunculated, outer canal at a suture line, true tumour; exostoses multiple, both sides, sessile, deep near the drum, cold water; none if small; osteoma by fracturing the pedicle or drilling, exostoses drilled (never a gouge, facial nerve near the posterior wall)",
   "cg1": "Ceruminous gland tumours: firm skin-covered outer canal mass; malignant (adenoid cystic, ceruminous adenocarcinoma) outnumber benign about two to one; wide excision, radiotherapy if malignant",
   "sc1": "Canal SCC: after chronic discharge; bloody discharge, pain, non-healing granulation; facial palsy means advanced",
@@ -154,12 +154,12 @@
       "Topical imiquimod cream"
      ],
      "a": 1,
-     "ex": "Melanoma is excised first as an excision biopsy, giving the Breslow thickness. Wide local excision follows: 1 cm for stage I (as here) and 2 cm for stage II, or a wedge excision if small on the helix. Sentinel lymph node biopsy is offered from stage IB (tumours over 0.8 mm thick), with CT or PET-CT for stage III. Parotid and neck surgery follow as staged, with systemic therapy for advanced disease.",
+     "ex": "Melanoma is excised first as an excision biopsy, giving the Breslow thickness. Wide local excision follows: 1 cm for stage I (as here) and 2 cm for stage II, or a wedge excision if small on the helix. Sentinel lymph node biopsy is considered over 1.0 mm (as here), or at 0.8 to 1.0 mm with ulceration, lymphovascular invasion or a mitotic index of 2 or more. Whole-body and brain CT is for stage IIC and above. Parotid and neck surgery follow as staged, with systemic therapy for advanced disease.",
      "no": [
       "Wide excision and staging are needed.",
       null,
       "Surgery is the treatment.",
-      "Stage IB needs a 1 cm margin, and sentinel node biopsy is offered.",
+      "Stage IB needs a 1 cm margin, and at 1.2 mm a sentinel node biopsy is discussed.",
       "This is a melanoma."
      ],
      "f": [
@@ -169,7 +169,7 @@
      "sec": "Malignant tumours of the pinna"
     }
    ],
-   "take": "A pearly nodule behind the ear is a BCC, which needs Mohs or wide margins. Melanoma from stage IB (over 0.8 mm) is offered a sentinel node biopsy."
+   "take": "A pearly nodule behind the ear is a BCC, which needs Mohs or wide margins. In melanoma over 1.0 mm, discuss a sentinel node biopsy."
   },
   {
    "id": "xc3",

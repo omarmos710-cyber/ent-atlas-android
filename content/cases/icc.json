@@ -2,7 +2,7 @@
  "topic": "icc",
  "facts": {
   "s1": "Six intracranial complications: extradural abscess, subdural empyema, meningitis, brain abscess, lateral sinus thrombophlebitis, otitic hydrocephalus; perforation, ossicular erosion, tympanosclerosis and atelectasis are sequelae, not complications",
-  "ep1": "Rare where care is good, most now from cholesteatoma or untreated chronic disease; half of adult and a quarter of childhood brain abscesses are otogenic; temporal abscess about twice as common as cerebellar; meningitis commonest, abscess next",
+  "ep1": "Rare where care is good, most now from cholesteatoma or untreated chronic disease; classically half of adult and a quarter of childhood brain abscesses are otogenic (about 27% overall in modern series); temporal abscess about twice as common as cerebellar; meningitis commonest, abscess next",
   "ep2": "More than one complication: Dhingra about one-third, Lee about half; look for a second in every patient",
   "et1": "Infants with acute otitis media develop meningitis by blood-borne spread; adults with chronic disease or cholesteatoma develop abscesses and sinus thrombosis by bone erosion",
   "et2": "Routes: bone erosion of tegmen or sinus plate; thrombophlebitis of small veins across intact bone (abscess without erosion); preformed pathways (dehiscences, petrosquamous suture or Hyrtl's fissure, malformations, fractures, surgery, windows via the labyrinth)",
@@ -105,7 +105,7 @@
       "Antibiotics after the culture result"
      ],
      "a": 0,
-     "ex": "Under 60, give ceftriaxone 2 g IV twice a day (10 to 14 days for pneumococcus, adjusted to culture), and dexamethasone 10 mg IV every 6 hours, with or just before the first antibiotic dose. The dexamethasone continues for 4 days if the organism is pneumococcal or no other cause is found. Here the source is cholesteatoma, so metronidazole is added for anaerobes. Add amoxicillin 2 g every 4 hours for Listeria at 60 and over, or in the immunocompromised. In severe penicillin or cephalosporin anaphylaxis, give chloramphenicol 25 mg/kg every 6 hours.",
+     "ex": "Under 60, give ceftriaxone 2 g IV twice a day (10 to 14 days for pneumococcus, adjusted to culture), and dexamethasone 10 mg IV every 6 hours, with or just before the first antibiotic dose. The dexamethasone continues for 4 days if the organism is pneumococcus or *Haemophilus influenzae* type b, and stops for others. If none is found, ask microbiology. Here the source is cholesteatoma, so metronidazole is added for anaerobes. Add amoxicillin 2 g every 4 hours for Listeria at 60 and over, or in the immunocompromised. In severe penicillin or cephalosporin anaphylaxis, give chloramphenicol 25 mg/kg every 6 hours.",
      "no": [
       null,
       "Amoxicillin alone is not the empirical choice.",
@@ -175,7 +175,7 @@
      "sec": "Meningitis"
     }
    ],
-   "take": "Image before the lumbar puncture, give ceftriaxone with dexamethasone, look for a second complication, deal with the ear once he is stable, and test his hearing early."
+   "take": "Give ceftriaxone, metronidazole and dexamethasone at once, image before the lumbar puncture, look for a second complication, deal with the ear once he is stable, and test his hearing early."
   },
   {
    "id": "ic2",
@@ -341,7 +341,7 @@
       "Otogenic abscesses are sterile"
      ],
      "a": 1,
-     "ex": "Half of brain abscesses in adults and a quarter in children are otogenic, and a temporal lobe abscess is about twice as common as a cerebellar one. Meningitis is the commonest complication and brain abscess the next. Antibiotics have made these complications rare where care is good, but they remain important where chronic ears go untreated, and most now arise from cholesteatoma or untreated chronic disease.",
+     "ex": "Classically half of brain abscesses in adults and a quarter in children are otogenic (about 27% overall in modern series), and a temporal lobe abscess is about twice as common as a cerebellar one. Meningitis is the commonest complication and brain abscess the next. Antibiotics have made these complications rare where care is good, but they remain important where chronic ears go untreated, and most now arise from cholesteatoma or untreated chronic disease.",
      "no": [
       "Temporal abscesses are about twice as common as cerebellar ones.",
       null,
@@ -518,7 +518,7 @@
      "sec": "Lateral sinus thrombophlebitis"
     }
    ],
-   "take": "Picket-fence fever with a discharging ear means lateral sinus thrombosis, not malaria. Take blood cultures in a rigor, look for the empty delta sign, and open the sinus at mastoidectomy."
+   "take": "Picket-fence fever with a discharging ear means lateral sinus thrombosis, not malaria. Take blood cultures in a rigor, look for the empty delta sign, and expose the sinus at mastoidectomy."
   },
   {
    "id": "ic5",

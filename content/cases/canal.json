@@ -12,10 +12,10 @@
   "w6": "Do not irrigate with a perforation, grommet, history of discharge or ear surgery, a previous perforation, a previous irrigation complication, an only hearing ear, vegetable matter or a button battery",
   "w7": "Complications of removal: perforation, canal laceration and bleeding, otitis externa, vertigo if water not at body temperature",
   "f1": "Non-living: beads, stones, paper, cotton, seeds, peas, beans, pencil tips, button batteries; vegetable matter swells and infects; living: insects (discomfort and noise) and maggots in a foul-discharging ear",
-  "f2": "Principles: direct vision, microscope, right instrument, cooperative patient; general anaesthetic for children, impacted objects, failed first attempt; most can wait for the right setting",
+  "f2": "Principles: direct vision, microscope, right instrument, cooperative patient; general anaesthetic for an uncooperative child, impacted objects, failed first attempt; most can wait for the right setting",
   "f3": "Graspable soft objects with crocodile forceps; smooth round objects never with forceps (pushed past the isthmus): hook or curette beyond and roll out, or suction; irrigation not recommended in the ENT clinic",
   "f4": "Insects: kill first with mineral oil, spirit or 2% lidocaine, then forceps or suction; maggots: chloroform water or turpentine, removal over several sittings, no irrigation, treat the ear disease",
-  "f5": "Button battery: remove urgently the same day (alkali, liquefactive necrosis), no drops or water, inspect for burns; deep objects medial to the isthmus may need a postaural approach",
+  "f5": "Button battery: remove at once, within hours (alkali, liquefactive necrosis), no drops or water, inspect for burns; deep objects medial to the isthmus may need a postaural approach",
   "f6": "After removal inspect the drum, the other ear and a child's nostrils; antibiotic-steroid drops for 7 days for laceration or otitis externa",
   "st1": "Acquired stenosis: fibrous narrowing after chronic otitis externa, trauma, burns, surgery or radiation; meatoplasty with skin flaps or grafts and a stent",
   "ex1": "Exostoses: multiple, both ears, sessile, deep near the drum from anterior and posterior walls, cold water and wind (surfer's ear); osteoma: single, one ear, pedunculated, outer bony canal at a suture line, a true benign tumour",
@@ -130,7 +130,7 @@
       "Postaural approach first"
      ],
      "a": 1,
-     "ex": "The canal is about 24 mm long, and narrows at the isthmus about 6 mm from the drum, where objects pushed past it become impacted. Never grasp a bead, pea or stone with forceps: it slips and is pushed past the isthmus. Pass an angled hook or curette beyond the object and roll it out from behind, or use suction. Remove under direct vision, with good light, the microscope and the right instrument, in a cooperative patient. Use a general anaesthetic for children, for impacted objects and after a failed first attempt. Most foreign bodies can wait for the right setting, because a bad first attempt makes the second harder. An object pushed medial to the isthmus may need a postaural approach. Grasping a bead with forceps is a named pitfall.",
+     "ex": "The canal is about 24 mm long, and narrows at the isthmus about 6 mm from the drum, where objects pushed past it become impacted. Never grasp a bead, pea or stone with forceps: it slips and is pushed past the isthmus. Pass an angled hook or curette beyond the object and roll it out from behind, or use suction. Remove under direct vision, with good light, the microscope and the right instrument, in a cooperative patient. Use a general anaesthetic for children who cannot keep still, for impacted objects and after a failed first attempt. Most foreign bodies can wait for the right setting, because a bad first attempt makes the second harder. An object pushed medial to the isthmus may need a postaural approach. Grasping a bead with forceps is a named pitfall.",
      "no": [
       "Forceps push it deeper.",
       null,
@@ -152,19 +152,19 @@
      "q": "What is the management?",
      "o": [
       "Softening drops; review next week",
-      "Remove it today, with no water",
+      "Remove it now, with no water",
       "Irrigate it out",
       "Kill it with oil first",
       "Remove on a routine list"
      ],
      "a": 1,
-     "ex": "Remove a button battery urgently: it leaks alkali and causes rapid liquefactive necrosis. Do not instil drops or water. Inspect for burns afterwards. Delaying removal of a button battery is a named pitfall.",
+     "ex": "Remove a button battery at once: its current makes alkali in moist skin, and liquefactive necrosis starts within hours. Do not instil drops or water. Inspect for burns afterwards. Delaying removal of a button battery is a named pitfall.",
      "no": [
       "Drops and delay worsen the necrosis.",
       null,
       "Water must not be used.",
       "Oil is for insects.",
-      "It needs removal the same day."
+      "It needs removal within hours."
      ],
      "f": [
       "f5",
@@ -232,7 +232,7 @@
      "sec": "Foreign bodies"
     }
    ],
-   "take": "Hook a bead out from behind and never grasp it with forceps. A button battery comes out the same day, with no water. Kill an insect first, and never irrigate vegetable matter."
+   "take": "Hook a bead out from behind and never grasp it with forceps. A button battery comes out at once, with no water. Kill an insect first, and never irrigate vegetable matter."
   },
   {
    "id": "cn3",

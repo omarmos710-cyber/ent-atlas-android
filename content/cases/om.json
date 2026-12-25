@@ -26,8 +26,8 @@
   "m2": "Most settle in three days to a week; antibiotics help about 1 in 20 at two to three days, harm about 1 in 14, do not reduce pain at 24 hours (Cochrane, 13 trials) and do not meaningfully prevent mastoiditis",
   "m3": "Default: analgesia, safety-netting, and no antibiotic or a back-up prescription (if not better in three days or worse at any time)",
   "n1": "NICE immediate antibiotic: very unwell or complication (admit if complication suspected); high risk (immunocompromised, cochlear implant, significant heart, lung, kidney or neuromuscular disease); under 3 months with fever: urgent paediatric assessment",
-  "n2": "NICE: under 2 with both ears, or any age with otorrhoea: consider immediate antibiotic or a back-up prescription",
-  "aap": "AAP 2013: antibiotics for severe disease (fever 39 or more, or moderate to severe pain over 48 hours) and non-severe bilateral disease under two; observation for non-severe unilateral from six months and non-severe disease from two years",
+  "n2": "NICE: under 2 with both ears, or any age with otorrhoea: more likely to benefit: consider an immediate antibiotic, a back-up prescription, or none with advice",
+  "aap": "AAP 2013: antibiotics for severe disease (fever 39 or more, moderate to severe pain, or any pain for 48 hours or more) and non-severe bilateral disease under two; observation for non-severe unilateral from six months and non-severe disease from two years",
   "ab1": "First line amoxicillin 5 to 7 days; UK standard doses, US high dose 80 to 90 mg/kg/day for resistant pneumococci",
   "ab2": "Penicillin allergy: clarithromycin (or erythromycin); in pregnancy erythromycin",
   "ab3": "Not improving after 2 to 3 days of amoxicillin: co-amoxiclav",
@@ -35,7 +35,7 @@
   "ab5": "Books differ on amoxicillin: Dhingra 40 mg/kg/day for at least 10 days; Lee 90 mg/kg/day; NICE 5 to 7 days at standard doses",
   "ab6": "UK amoxicillin: 1 to 11 months 125 mg, 1 to 4 years 250 mg, 5 to 17 years 500 mg, three times a day",
   "ab7": "Phenazone with lidocaine drops when no immediate antibiotic and the drum is intact; up to 7 days; not with a perforation or discharge",
-  "ab8": "Ceftriaxone 50 mg/kg (maximum 2 g) IM or IV once daily for 1 to 3 days: vomiting, cannot take oral drugs, or second-line failure",
+  "ab8": "Ceftriaxone 50 mg/kg (maximum 2 g) IM or IV once daily for 1 to 3 days: vomiting, cannot take oral drugs, or second-line failure; not after penicillin anaphylaxis",
   "ab9": "Clarithromycin by weight (12 to 19 kg 125 mg twice a day); US uses cephalosporins (cefdinir, cefuroxime, cefpodoxime) in non-severe allergy; US amoxicillin 10 days under 2 or severe",
   "my1": "Myringotomy: bulging drum with severe pain, incomplete resolution with persisting hearing loss, effusion beyond 12 weeks, failure of second-line treatment (fluid for culture)",
   "r1": "Recurrent: 3 or more episodes in 6 months or 4 or more in a year, well between; reduce risk factors, encourage breastfeeding, check pneumococcal and Hib vaccination",
@@ -43,7 +43,7 @@
   "r3": "Prophylaxis roughly halves episodes only while taken, resistance is a concern, rarely used in the UK; Dhingra grommets for 4 in 6 months or 6 in a year; Lee does not recommend prophylaxis",
   "v1": "Acute necrotising otitis media: beta-haemolytic streptococcus after measles or scarlet fever, rapidly destroys drum, annulus and ossicles",
   "v2": "Masked disease: inadequate antibiotic courses leave a smouldering ear, persistent effusion or masked mastoiditis",
-  "c1": "Complications follow 0.05 to 0.25% of episodes: perforation about 5% (90% heal), mastoiditis under 0.4% mostly under two (IV antibiotics alone succeed in about three-quarters), facial palsy, labyrinthitis, meningitis, persistent effusion",
+  "c1": "Perforation in about 5% (90% heal); serious complications follow 0.05 to 0.25% of episodes: mastoiditis in about 2 to 4 per 10,000 (IV antibiotics alone succeed in about three-quarters), facial palsy, labyrinthitis, meningitis; persistent effusion is commoner",
   "o1": "Effusion follows most acute attacks, is the commonest cause of childhood hearing loss, peaks around two and five years, and affects 60 to 85% with Down syndrome or cleft palate",
   "o2": "Effusion pathophysiology: more goblet cells and glands make thick glue; adenoid infection, allergy and unresolved acute otitis media contribute",
   "o3": "Effusion symptoms: often none; inattention, poor speech, television turned up; older children and adults describe fullness and muffled hearing",
@@ -54,13 +54,13 @@
   "o8": "Course: screen-detected effusions clear in 63% by three months and 88% by a year; about 90% after treated acute otitis media; bilateral effusion of three months: only a quarter clear by six months",
   "o9": "No hearing loss: reassurance; hearing loss (worse than 20 dB HL): reassess after three months for bilateral, consider for unilateral; shared decisions (NICE NG233)",
   "o10": "No medicines for effusion: antibiotics, steroids, antihistamines, decongestants, anti-reflux drugs, mucolytics, leukotriene antagonists",
-  "o11": "Autoinflation with a nasal balloon: the only non-surgical measure NICE supports",
+  "o11": "Autoinflation with a nasal balloon: the only non-surgical treatment of the fluid itself that NICE supports",
   "o12": "Air-conduction aids are an equal alternative when the loss is stable; bone-conduction on a soft band when hearing fluctuates or air-conduction aids are unsuitable; preferred in many with Down syndrome",
   "o13": "Grommets for persistent effusion with hearing loss affecting speech, learning, behaviour or quality of life, or children at risk; thick glue may need two incisions",
   "o14": "NICE: consider adenoidectomy alongside grommets, unless a palatal abnormality (velopharyngeal insufficiency risk); fewer repeat grommets; US: tubes alone under four",
   "o15": "Cleft palate: earlier tubes and follow-up after repair; craniofacial or learning disability: planned follow-up; prop infants up during feeds",
   "o16": "Cochrane: grommets improve hearing by about 10 dB in the first months, fading by a year",
-  "o17": "Grommet otorrhoea: non-ototoxic antibiotic drops such as ciprofloxacin for 5 to 7 days, not oral antibiotics; most children need no water precautions",
+  "o17": "Grommet otorrhoea: non-ototoxic antibiotic drops such as ciprofloxacin for 5 to 7 days, not oral antibiotics; keep dry for 2 weeks after surgery and during discharge, then most children need no water precautions",
   "o18": "Chronic effusion: atrophic retracted drum and atelectasis, necrosis of the long process of incus, tympanosclerosis, retraction pockets and cholesteatoma, cholesterol granuloma",
   "o19": "After grommets: otorrhoea 16% early and 26% later, blockage up to 7%, granulation 5%, tympanosclerosis 32%, focal atrophy 25%, persistent perforation 2% (17% with long-stay tubes)",
   "pit": "Pitfalls: a red drum in a crying child, withholding analgesia, decongestants for effusion, missing nasopharyngeal carcinoma in an adult"
@@ -248,16 +248,16 @@
      "info": "The second is an 18-month-old with bulging drums on both sides, a temperature of 38.0 °C, and no other illness.",
      "q": "Which plan matches NICE?",
      "o": [
-      "No antibiotic, because he is not systemically unwell",
+      "Antibiotics are ruled out, because he is not systemically unwell",
       "Consider an immediate antibiotic, or give a back-up prescription",
       "Admit for intravenous antibiotics",
       "Myringotomy on both sides",
       "Antibiotics only if the temperature is 39 °C or more"
      ],
      "a": 1,
-     "ex": "NICE advises considering an immediate antibiotic, or a back-up prescription, for a child under 2 with infection in both ears. The same applies to a child of any age with otorrhoea. Analgesia is given to every child.",
+     "ex": "NICE advises considering an immediate antibiotic, or a back-up prescription, for a child under 2 with infection in both ears, because these children are more likely to benefit; no antibiotic, with advice, is also allowed. The same applies to a child of any age with otorrhoea. Analgesia is given to every child.",
      "no": [
-      "Under 2 with both ears infected is one of the groups for which NICE advises considering an antibiotic.",
+      "Under 2 with both ears infected is a group more likely to benefit, so an antibiotic is considered, not ruled out.",
       null,
       "Admission is for suspected complications or a very unwell child.",
       "Myringotomy is not routine care.",
@@ -280,7 +280,7 @@
       "Tympanometry before deciding"
      ],
      "a": 1,
-     "ex": "A child with a cochlear implant is high risk, and is treated rather than observed. The NICE high-risk group also includes immunocompromised children and those with significant heart, lung, kidney or neuromuscular disease.",
+     "ex": "A child with a cochlear implant is high risk, and is treated rather than observed. NICE offers an immediate antibiotic to any child at high risk of complications; others in this group are immunocompromised children and those with significant heart, lung, kidney or neuromuscular disease.",
      "no": [
       "The implant overrides the usual age and side rules.",
       null,
@@ -305,7 +305,7 @@
       "Admit for intravenous ceftriaxone"
      ],
      "a": 1,
-     "ex": "This is the stage of resolution. The drum has ruptured, usually with a small anteroinferior perforation and discharge, and the pain and fever settle. Most of these perforations heal. NICE advises considering an immediate antibiotic, or a back-up prescription, for a child of any age with otorrhoea. A swab is for recurrent or persistent discharge, or failed treatment.",
+     "ex": "This is the stage of resolution. The drum has ruptured, usually with a small anteroinferior perforation and discharge, and the pain and fever settle. Most of these perforations heal. NICE advises considering an immediate antibiotic, or a back-up prescription, for a child of any age with otorrhoea; no antibiotic, with advice, is also allowed. A swab is for recurrent or persistent discharge, or failed treatment.",
      "no": [
       "Phenazone with lidocaine drops are only for an intact drum without discharge, and never with a perforation.",
       null,
@@ -333,7 +333,7 @@
       "Observation is never an option for unilateral disease"
      ],
      "a": 1,
-     "ex": "The American guideline gives antibiotics for severe disease (fever of 39 °C or more, or moderate to severe pain for over 48 hours) and for non-severe *bilateral* disease under two. Observation is an option for non-severe unilateral disease from six months, and for non-severe disease of either kind from two years.",
+     "ex": "The American guideline gives antibiotics for severe disease (fever of 39 °C or more, moderate to severe pain, or any pain for 48 hours or more) and for non-severe *bilateral* disease under two. Observation is an option for non-severe unilateral disease from six months, and for non-severe disease of either kind from two years.",
      "no": [
       "There is no such age rule.",
       null,
@@ -391,7 +391,7 @@
       "Oral co-amoxiclav"
      ],
      "a": 1,
-     "ex": "Ceftriaxone 50 mg/kg (maximum 2 g), given IM or IV once daily for 1 to 3 days, is for a child who is vomiting or cannot take oral drugs, and for second-line failure.",
+     "ex": "Ceftriaxone 50 mg/kg (maximum 2 g), given IM or IV once daily for 1 to 3 days, is for a child who is vomiting or cannot take oral drugs, and for second-line failure. Her past reaction was urticaria, so take the history first: ceftriaxone is contraindicated after anaphylaxis or another severe penicillin reaction. If it was a mild rash only, give it with caution, watching her afterwards; if in doubt, ask microbiology.",
      "no": [
       "She cannot keep oral drugs down.",
       null,
@@ -433,7 +433,7 @@
      "sec": "Acute otitis media"
     }
    ],
-   "take": "Allergy means clarithromycin, dosed by weight. Vomiting means ceftriaxone. Second-line failure in an unwell child means culture the middle ear fluid and treat intravenously."
+   "take": "Allergy means clarithromycin, dosed by weight. Vomiting means ceftriaxone, unless the penicillin reaction was severe. Second-line failure in an unwell child means culture the middle ear fluid and treat intravenously."
   },
   {
    "id": "om4",
@@ -485,7 +485,7 @@
       "Acute necrotising otitis media"
      ],
      "a": 0,
-     "ex": "Acute mastoiditis follows fewer than 0.4% of episodes, mostly in children under two, and can form a subperiosteal abscess. Intravenous antibiotics alone succeed in about three-quarters of children. The report also describes a sigmoid sinus thrombosis. That and the other intracranial complications are covered in the mastoiditis and intracranial complications articles.",
+     "ex": "Acute mastoiditis follows only about 2 to 4 in 10,000 episodes, half of them in children of four or younger, and can form a subperiosteal abscess. Intravenous antibiotics alone succeed in about three-quarters of children. The report also describes a sigmoid sinus thrombosis. That and the other intracranial complications are covered in the mastoiditis and intracranial complications articles.",
      "no": [
       null,
       "A perforation is seen at otoscopy and does not show as mastoid disease on CT.",
@@ -510,13 +510,13 @@
       "Yes, but only at high doses"
      ],
      "a": 1,
-     "ex": "Complications now follow only 0.05 to 0.25% of episodes. Antibiotics do not meaningfully prevent mastoiditis, because thousands of children would need treating to prevent one case. This is why the default is analgesia and safety-netting, with clear advice to return if the child gets worse. Inadequate antibiotic courses carry their own risk: they can leave a smouldering ear, with *masked* mastoiditis.",
+     "ex": "Serious complications now follow only 0.05 to 0.25% of episodes. Antibiotics do not meaningfully prevent mastoiditis, because thousands of children would need treating to prevent one case. This is why the default is analgesia and safety-netting, with clear advice to return if the child gets worse. Inadequate antibiotic courses carry their own risk: they can leave a smouldering ear, with *masked* mastoiditis.",
      "no": [
       "Treating thousands of children to prevent one case is not reliable prevention.",
       null,
       "NICE does not treat every child under two: it only considers an immediate or back-up antibiotic under two when both ears are infected, or at any age with otorrhoea. She is six anyway.",
       "Antibiotics make a small difference to pain at two to three days.",
-      "No dose of antibiotic is claimed to prevent mastoiditis."
+      "Ordinary doses halve a risk that is already tiny; a high dose is not what matters."
      ],
      "f": [
       "m2",
@@ -768,7 +768,7 @@
       "A nasal steroid spray; grommets if no better"
      ],
      "a": 2,
-     "ex": "Most effusions clear by themselves: screen-detected effusions clear in about 63% of children by three months, and 88% by a year. With hearing loss (thresholds worse than 20 dB HL) in both ears, reassess his hearing after three months, and share the decisions with the family (NICE NG233). Autoinflation with a nasal balloon can speed clearance, and it is the only non-surgical measure NICE supports. Antibiotics, steroids, antihistamines, decongestants and anti-reflux drugs have no lasting benefit and are not recommended.",
+     "ex": "Most effusions clear by themselves: screen-detected effusions clear in about 63% of children by three months, and 88% by a year. With hearing loss (thresholds worse than 20 dB HL) in both ears, reassess his hearing after three months, and share the decisions with the family (NICE NG233). Autoinflation with a nasal balloon can speed clearance, and it is the only non-surgical treatment of the fluid itself that NICE supports. Antibiotics, steroids, antihistamines, decongestants and anti-reflux drugs have no lasting benefit and are not recommended.",
      "no": [
       "Treating effusion with decongestants and antihistamines is a named pitfall; the guidelines find no role for them.",
       "Antibiotics have no lasting benefit, and their harms outweigh it.",
@@ -875,15 +875,15 @@
       "Yes, never while the grommets are in",
       "Most children need no water precautions",
       "Only with ear plugs and a swimming cap",
-      "Only after a six-week healing period",
+      "Only after three months of healing",
       "Only once the grommets have fallen out"
      ],
      "a": 1,
-     "ex": "Most children with grommets need no water precautions. During an episode of discharge, water precautions are advised alongside the drops.",
+     "ex": "NICE advises keeping the ear dry for 2 weeks after surgery, and during any discharge alongside the drops. After that, most children need no water precautions; plugs or a headband help if discharge keeps recurring.",
      "no": [
       "This is not the advice.",
       null,
-      "Plugs and caps are not needed for most children.",
+      "Plugs and headbands are for children with recurrent discharge, not for most.",
       "That is not part of the advice.",
       "That is not part of the advice."
      ],

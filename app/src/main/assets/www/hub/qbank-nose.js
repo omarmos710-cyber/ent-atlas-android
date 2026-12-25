@@ -37,7 +37,7 @@ k:[{t:"Sneezing",s:"A 25-year-old has sneezing, watery rhinorrhoea and itching e
 
 QB_("abs",{
 v:[["Classify the orbital complications of sinusitis.",["Chandler I: preseptal cellulitis","II: orbital cellulitis","III: subperiosteal abscess","IV: orbital abscess","V: cavernous sinus thrombosis"]],
- ["How do you manage acute bacterial rhinosinusitis?",["Most viral, resolve in 10 days","Bacterial if worse after 5 days or severe","Saline and steroids","Antibiotics for severe or prolonged","Watch for complications"]]],
+ ["How do you manage acute bacterial rhinosinusitis?",["Most viral, resolve in 10 days","Bacterial if 3 or more EPOS criteria: discoloured discharge, severe pain, fever, raised CRP, double sickening","Saline and steroids","Antibiotics for severe or prolonged","Watch for complications"]]],
 e:[["Discuss the complications of acute sinusitis.",["Orbital","Intracranial","Bony: osteomyelitis, Pott's puffy tumour","Investigations","Management","Surgery"]]],
 k:[{t:"Swollen eye",s:"A 7-year-old has a swollen red left eye after a cold. Vision is normal but eye movements are painful and slightly restricted.",q:[
  ["Chandler stage at least?",["II: orbital cellulitis","I","IV","V"],0,"Restricted movement."],
@@ -106,8 +106,8 @@ k:[{t:"Bad smell",s:"A young woman has foul nasal smell that she cannot detect. 
  ["Surgery?",["Young's operation","Septoplasty","FESS","Turbinectomy"],0,"Closure."]]}]});
 
 QB_("nphys",{
-m:[["Nasal cycle alternates every?",["2 to 7 hours","5 minutes","Daily","Weekly"],0,"Alternating congestion."],
- ["Most common cause of anosmia?",["Post-viral","Tumours","Trauma","Congenital"],0,"Also CRS."],
+m:[["Nasal cycle alternates every?",["2 to 6 hours","5 minutes","Daily","Weekly"],0,"Alternating congestion."],
+ ["Most common sensorineural cause of smell loss?",["Post-viral","Tumours","Trauma","Congenital"],0,"Sinonasal disease is commonest overall."],
  ["Kallmann syndrome combines anosmia with?",["Hypogonadotropic hypogonadism","Deafness","Blindness","Diabetes"],0,"Absent olfactory bulbs."],
  ["Olfactory training uses?",["Four scents twice daily","Steroid spray","Surgery","Nothing"],0,"Rose, lemon, eucalyptus, clove."],
  ["Phantosmia is?",["Smelling odours that are not there","Loss of smell","Distorted smell","Normal smell"],0,"Parosmia is distortion."],
@@ -138,7 +138,7 @@ k:[{t:"Swollen nose",s:"A man squeezed a pimple in his nostril. Now has swelling
  ["Treatment?",["Systemic antibiotics","Squeeze","Ice only","Steroid"],0,"Staph cover."]]}]});
 
 QB_("congnose",{
-m:[["Bilateral choanal atresia presents with?",["Cyclical cyanosis relieved by crying","Stridor","Unilateral discharge","Epistaxis"],0,"Obligate nasal breathers."],
+m:[["Bilateral choanal atresia presents with?",["Cyclical cyanosis relieved by crying","Stridor","Unilateral discharge","Epistaxis"],0,"Newborns breathe preferentially through the nose."],
  ["Choanal atresia is associated with?",["CHARGE syndrome","Down","Marfan","Turner"],0,"Coloboma, heart, atresia, retarded growth, genital, ear."],
  ["Emergency for bilateral atresia?",["Oral airway (McGovern nipple)","Tracheostomy always","Surgery at once","Nothing"],0,"Then repair."],
  ["Glioma vs encephalocele?",["Encephalocele has CSF connection and Furstenberg sign","Glioma pulsates","Both connect","Neither"],0,"Encephalocele expands with crying."],
