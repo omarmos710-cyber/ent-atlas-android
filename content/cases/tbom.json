@@ -15,7 +15,7 @@
   "t11": "Surgery only for biopsy, sequestra, abscesses or complications; reconstruction delayed until treatment is complete (slow healing, fistulae); aural toilet and quinolone drops",
   "t12": "Complications: facial palsy (usually recovers with medical treatment), sequestrum, postauricular fistula, Bezold abscess, labyrinthitis",
   "sy1": "Syphilitic otitis: osteitis of the temporal bone with necrosis, and labyrinthitis with profound fluctuating sensorineural loss and vertigo",
-  "sy2": "Tests: treponemal EIA, RPR or VDRL titre for activity, TPPA to confirm, lumbar puncture and HIV test with otological signs, audiogram and CT",
+  "sy2": "Tests: treponemal EIA, RPR or VDRL titre for activity, a second treponemal test (TPPA) to confirm, HIV test, audiogram and CT; lumbar puncture for neurological signs, rarely useful in isolated ear disease (BASHH 2024)",
   "sy3": "Treat as neurosyphilis: procaine penicillin with probenecid for 14 days (or IV benzylpenicillin 14 days, or doxycycline 200 mg twice a day for 28 days), with prednisolone 40 to 60 mg for 3 days starting 24 hours before",
   "pit": "Pitfalls: operating without sending tissue for tuberculosis, reassurance from a negative smear, reconstructing during active treatment"
  },
@@ -205,17 +205,17 @@
      "q": "Which tests complete the work-up?",
      "o": [
       "None; the EIA is enough",
-      "RPR titre, TPPA, lumbar puncture, HIV",
+      "RPR titre, second treponemal test, HIV test",
       "Temporal bone biopsy only",
       "MRI of the brain only",
       "A repeat treponemal EIA only"
      ],
      "a": 1,
-     "ex": "Syphilitic otitis, congenital or acquired, can cause osteitis of the temporal bone with necrosis, and labyrinthitis with profound, often fluctuating sensorineural loss and vertigo. Screen with a treponemal enzyme immunoassay. Measure activity and response with an RPR or VDRL titre, and confirm with a second treponemal test (TPPA). With otological or neurological signs, do a lumbar puncture (with genitourinary medicine) and an HIV test. An audiogram and CT temporal bone show the hearing and bone erosion.",
+     "ex": "Syphilitic otitis, congenital or acquired, can cause osteitis of the temporal bone with necrosis, and labyrinthitis with profound, often fluctuating sensorineural loss and vertigo. Screen with a treponemal enzyme immunoassay. Measure activity and response with an RPR or VDRL titre, and confirm with a second treponemal test (TPPA). Do an HIV test and involve genitourinary medicine. Lumbar puncture is for neurological signs; in isolated ear disease it is rarely useful (BASHH 2024), and he is treated as neurosyphilis anyway. An audiogram and CT temporal bone show the hearing and bone erosion.",
      "no": [
-      "Activity and neurosyphilis must be assessed.",
+      "The EIA does not show activity, and it needs confirming.",
       null,
-      "Serology and lumbar puncture are needed.",
+      "Serology makes the diagnosis, not biopsy alone.",
       "CT shows the bone, and serology is needed.",
       "The EIA only shows past or present infection."
      ],

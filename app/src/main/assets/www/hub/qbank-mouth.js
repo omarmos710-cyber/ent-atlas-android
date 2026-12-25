@@ -86,7 +86,7 @@ k:[{t:"Limited mouth opening",s:"A young man who chews betel quid has burning mo
  ["Treatment?",["Stop habit, intralesional steroids","Antibiotics","Surgery always","Nothing"],0,"First line."]]}]});
 
 QB_("oralbenign",{
-m:[["Ranula is?",["Mucous retention or extravasation from the sublingual gland","Tumour","Abscess","Thyroid"],0,"Frog belly."],
+m:[["Ranula is?",["Mucous extravasation from the sublingual gland","Tumour","Abscess","Thyroid"],0,"Frog belly."],
  ["Treatment of ranula?",["Excision of the sublingual gland","Aspiration only","Antibiotics","Radiotherapy"],0,"Recurrence otherwise."],
  ["Mucocele commonest site?",["Lower lip","Tongue","Palate","Gum"],0,"Minor gland."],
  ["Torus palatinus is?",["Bony exostosis of the midline palate","Tumour","Cyst","Infection"],0,"Benign."],

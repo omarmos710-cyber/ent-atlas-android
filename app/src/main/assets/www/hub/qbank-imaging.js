@@ -76,7 +76,7 @@ c:[["Connections of the pterygopalatine fossa?","Nose (sphenopalatine foramen), 
  ["Why read the pre-contrast T1 of the skull base first?","Normal adult marrow is fatty and bright; tumour replacing it shows as grey."]],
 v:[["Signs of perineural spread on imaging?",["Enlarged, enhancing nerve","Loss of fat at a foramen","Widened foramen","Filling of Meckel's cave","Denervation of the muscles supplied"]]]});
 QB_("im_sin",{
-m:[["The ostiomeatal unit drains which sinuses?",["Maxillary, anterior ethmoid and frontal","Sphenoid and posterior ethmoid","All sinuses","Frontal only"],0,"Posterior ethmoid and sphenoid drain to the sphenoethmoidal recess."],
+m:[["The ostiomeatal unit drains which sinuses?",["Maxillary, anterior ethmoid and frontal","Sphenoid and posterior ethmoid","All sinuses","Frontal only"],0,"Posterior ethmoid drains to the superior meatus, sphenoid to the sphenoethmoidal recess."],
  ["A Keros type III olfactory fossa measures:",["8–16 mm","1–3 mm","4–7 mm","Over 20 mm"],0,"Deeper fossa, longer lateral lamella, higher CSF leak risk."],
  ["A posterior ethmoid cell lateral and superior to the sphenoid carrying the optic nerve is:",["An Onodi cell","A Haller cell","An agger nasi cell","A concha bullosa"],0,"Mistaking it for the sphenoid risks the optic nerve."],
  null,
@@ -87,7 +87,7 @@ m:[["The ostiomeatal unit drains which sinuses?",["Maxillary, anterior ethmoid a
  ["The notch in the medial wall of the orbit on a coronal CT marks the:",["Anterior ethmoid artery","Optic nerve","Sphenopalatine artery","Infraorbital nerve"],0,"If there is a cell above it, the artery hangs free below the skull base and is easy to cut."]],
 c:[["CLOSE?","Cribriform plate, Lamina papyracea, Onodi cell, Sphenoid (optic nerve, carotid), Ethmoid artery."],
  null,
- ["Where does each sinus drain?","Frontal, maxillary and anterior ethmoid: the middle meatus. Posterior ethmoid and sphenoid: the sphenoethmoidal recess."]],
+ ["Where does each sinus drain?","Frontal, maxillary and anterior ethmoid: the middle meatus. Posterior ethmoid: the superior meatus. Sphenoid: the sphenoethmoidal recess."]],
 v:[["Review a sinus CT before FESS.",["Planes and protocol","Drainage pathways and uncinate attachment","Frontal recess cells","Keros and asymmetry","Lamina papyracea","Onodi cell; optic nerve and carotid","Anterior ethmoid artery","Disease pattern; unilateral or bony change needs MRI"]]]});
 QB_("im_orb",{
 m:[["A lentiform rim-enhancing collection along the lamina papyracea displacing the medial rectus is:",["Subperiosteal abscess (Chandler III)","Orbital cellulitis (II)","Orbital abscess (IV)","Preseptal cellulitis (I)"],0,"Lies between bone and periorbita."],
