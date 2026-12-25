@@ -20,7 +20,7 @@
   "sf4": "Fire drill: stop laser, remove tube and at the same time stop gases and disconnect oxygen, remove cottonoids and flammable material, saline into airway, mask ventilate with air, reintubate, bronchoscopy, IV steroids, keep intubated with daily bronchoscopy until stable, antibiotics, follow for stenosis",
   "pd1": "PDT: photosensitiser systemic (porphyrins, temoporfin) or topical (aminolaevulinic acid) concentrates in tumour; light about 630 to 652 nm generates free radicals; superficial skin, oral and laryngeal cancers, field cancerisation, palliation; avoid sunlight for weeks after systemic agents (about 48 hours after topical ALA)",
   "rf1": "Radiofrequency ablation: probe within tissue, about 350 kHz to 4 MHz (commonly 460 kHz), 70 to 85 C coagulation without charring, fibrosis shrinks over three to six weeks; turbinates, palate, tongue base in OSA, tonsils, lingual thyroid, thyroid nodules, microcystic lymphatic malformations; hypoglossal bundle about 2.7 cm deep and 1.6 cm lateral to the foramen caecum; outpatient, little pain, repeatable",
-  "cb1": "Coblation: radiofrequency through conductive saline creates a plasma of sodium ions breaking molecular bonds at 40 to 70 C against 400 to 600 C for diathermy; little charring; wand ablates, suctions, irrigates, coagulates; tonsillectomy and intracapsular tonsillotomy, tongue base, palate, turbinates, polyps, papillomas, cysts, cordotomy, subglottic lesions, angiofibroma; pain and haemorrhage similar or slightly better than hot techniques, intracapsular less",
+  "cb1": "Coblation: radiofrequency through conductive saline creates a plasma of sodium ions breaking molecular bonds at 40 to 70 C against 400 to 600 C for diathermy; little charring; wand ablates, suctions, irrigates, coagulates; tonsillectomy and intracapsular tonsillotomy, tongue base, palate, turbinates, polyps, papillomas, cysts, cordotomy, subglottic lesions, angiofibroma; early pain perhaps slightly less, secondary haemorrhage not lower and perhaps slightly higher, intracapsular less of both",
   "cr1": "Cryosurgery: liquid nitrogen down to -196 C; nitrous oxide and CO2 probes by Joule-Thomson to about -70 C; freeze rapidly to -20 to -30 C or colder, thaw slowly, repeat, margin, thermocouple; death by ice crystals and dehydration, lipoprotein denaturation, thermal shock, vascular stasis with microthrombosis, possible cryoimmunisation; slough separates in three to six weeks",
   "cr2": "Cryo uses: vascular malformations, selected haemangiomas (propranolol first-line for infantile), leukoplakia, actinic keratosis, Bowen's, small superficial low-risk BCC over 90% cure including over cartilage; palliation, turbinates; advantages outpatient, safe in bleeding disorders, little pain, no keloid, cheap; limits no histology or margins, imprecise depth, hypopigmentation, hair loss, unsuitable for recurrent or ill-defined cancers",
   "hb1": "Hyperbaric oxygen: 100% oxygen at 2.0 to 2.5 ATA for 90 to 120 minutes over 10 to 40 sessions raises dissolved oxygen, angiogenesis, fibroblasts, leucocyte killing, less oedema, shrinks bubbles; ORN adjunct with mixed evidence (Marx before extraction, HOPON no reduction; pentoxifylline-tocopherol alternative); necrotising otitis externa, skull base osteomyelitis, flaps, sudden SNHL with steroids within two weeks or as salvage within one month; decompression sickness, air embolism, CO poisoning, necrotising fasciitis",
@@ -100,7 +100,7 @@
     {
      "q": "The surgeon wants a deeper cut and turns up the power. What is better, and why?",
      "o": [
-      "Reduce the spot: irradiance rises with its square",
+      "Reduce the spot: halving it quadruples irradiance",
       "Double the spot size and keep power",
       "Work slightly out of focus",
       "Switch to continuous mode",
@@ -409,7 +409,7 @@
       "Both are purely thermal"
      ],
      "a": 0,
-     "ex": "Coblation passes radiofrequency energy through conductive saline to create a thin plasma of energised sodium ions that break molecular bonds and dissolve tissue at only 40 to 70 C, against 400 to 600 C for electrocautery, with little charring; a single wand ablates, suctions, irrigates and coagulates. Uses: tonsillectomy and intracapsular tonsillotomy, tongue base and palate, turbinates and polyps, laryngeal papillomas and cysts, cordotomy, subglottic and tracheal lesions, juvenile angiofibroma. After coblation tonsillectomy pain and haemorrhage are similar to or slightly better than other hot techniques; intracapsular coblation causes less.",
+     "ex": "Coblation passes radiofrequency energy through conductive saline to create a thin plasma of energised sodium ions that break molecular bonds and dissolve tissue at only 40 to 70 C, against 400 to 600 C for electrocautery, with little charring; a single wand ablates, suctions, irrigates and coagulates. Uses: tonsillectomy and intracapsular tonsillotomy, tongue base and palate, turbinates and polyps, laryngeal papillomas and cysts, cordotomy, subglottic and tracheal lesions, juvenile angiofibroma. After coblation tonsillectomy early pain may be slightly less than with other techniques, but secondary haemorrhage is not lower and may be slightly higher; intracapsular coblation causes less of both.",
      "no": [
       null,
       "Coblation runs at 40 to 70 C.",

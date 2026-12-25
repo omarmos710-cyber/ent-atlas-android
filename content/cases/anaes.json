@@ -26,7 +26,7 @@
   "bt1": "Bleeding tonsil: hypovolaemic (more than they look, especially children), stomach full of blood, airway filling; resuscitate first (cannulas, fluids, blood, clotting); senior anaesthetist, RSI head-down, lateral or sitting, two suctions, smaller tube, surgeon scrubbed; empty the stomach with a wide-bore tube; extubate awake on the side",
   "ns1": "Nasal and sinus: topical cocaine 4% (200 mg limit has no firm basis), Moffett's, adrenaline pledgets with co-phenylcaine; TIVA with propofol and remifentanil, slight head-up, avoid tachycardia; second-generation LMA with spontaneous breathing",
   "tp1": "Throat packs: a retained pack is a never event; the DAS, ENT UK and maxillofacial review found little evidence for routine packs; if used, part of the swab count; extubation planned like intubation (patent but hard to reintubate after intraoral, pharyngeal or airway surgery): awake, suction, airway exchange catheter, or tracheostomy when swelling expected; desflurane and nitrous are potent greenhouse gases, TIVA and low flow preferred",
-  "wk1": "Waking: awake extubation in full stomach, difficult airway, infants at risk; deep extubation reduces coughing and was as safe after tonsillectomy; laryngospasm 1 to 25% of children (cold, asthma, smoke, light anaesthesia, blood, airway surgery): remove stimulus, 100% oxygen, CPAP with firm jaw thrust, then propofol and suxamethonium (IV or 3 to 4 mg/kg IM); bronchospasm: exclude tube problems, foreign body, plugging, aspiration, may be anaphylaxis (relaxants commonest, then antibiotics), deepen, salbutamol, steroid, ipratropium, magnesium; atopic children fewer events with IV induction",
+  "wk1": "Waking: awake extubation in full stomach, difficult airway, infants at risk; deep extubation reduces coughing and was as safe after tonsillectomy; laryngospasm 1 to 25% of children (cold, asthma, smoke, light anaesthesia, blood, airway surgery): remove stimulus, 100% oxygen, CPAP with firm jaw thrust, then propofol and suxamethonium (IV or 3 to 4 mg/kg IM); bronchospasm: exclude tube problems, foreign body, plugging, aspiration, may be anaphylaxis (in the UK antibiotics commonest, then relaxants), which needs adrenaline at once; otherwise deepen, salbutamol, steroid, ipratropium, magnesium; atopic children fewer events with IV induction",
   "wk2": "PONV risk age 3 or more, over 30 minutes, tonsillectomy, history: two or three antiemetics, dexamethasone 0.1 to 0.15 mg/kg (max about 6 to 8 mg) with ondansetron 0.1 to 0.15 mg/kg (max 4 mg), propofol, avoid nitrous and neostigmine, fluids, fewer opioids, droperidol prolongs QT; emergence delirium 10 to 20%, highest 2 to 7 years after ENT and eye surgery, no eye contact suggests delirium not pain, propofol and dexmedetomidine reduce it; post-intubation stridor (age 1 to 4, over an hour, tight tube) nebulised adrenaline with 4 hours' observation, heliox, steroids reasonable",
   "wk3": "Analgesia: paracetamol and ibuprofen for all, ibuprofen does not increase bleeding after tonsillectomy, ketorolac not recommended, NSAIDs about 5 days, gabapentin adjunct, careful opioids; codeine boxed warning after adenotonsillectomy (ultrarapid CYP2D6 metabolisers died), contraindicated under 12 and under 18 for OSA surgery, hydrocodone and oxycodone also CYP2D6; modified Aldrete score for discharge",
   "tl1": "Pitfalls: inducing with an obstructing tumour before the surgeon is scrubbed and the plan agreed; jet ventilation without an expiratory route; high oxygen during laser; underestimating blood loss in a child with a bleeding tonsil"
@@ -443,7 +443,7 @@
       "Suxamethonium before oxygen and CPAP"
      ],
      "a": 0,
-     "ex": "Laryngospasm occurs in 1 to 25% of children (recent cold, asthma, smoke exposure, light anaesthesia, blood or secretions, airway surgery, especially adenotonsillectomy): remove the stimulus, give 100% oxygen and CPAP with a firm jaw thrust; if not relieved, deepen anaesthesia (propofol) and give suxamethonium (IV, or 3 to 4 mg/kg IM without a cannula). Bronchospasm: exclude a blocked or endobronchial tube, foreign body, plugging, aspiration; it may be anaphylaxis (relaxants commonest, then antibiotics); deepen, oxygen, salbutamol, steroid, ipratropium, magnesium; atopic children have fewer events with IV than gas induction. Deep extubation reduces coughing and was as safe as awake extubation after tonsillectomy in trials.",
+     "ex": "Laryngospasm occurs in 1 to 25% of children (recent cold, asthma, smoke exposure, light anaesthesia, blood or secretions, airway surgery, especially adenotonsillectomy): remove the stimulus, give 100% oxygen and CPAP with a firm jaw thrust; if not relieved, deepen anaesthesia (propofol) and give suxamethonium (IV, or 3 to 4 mg/kg IM without a cannula). Bronchospasm: exclude a blocked or endobronchial tube, foreign body, plugging, aspiration; it may be anaphylaxis (in the UK antibiotics commonest, then relaxants), which needs adrenaline at once; otherwise deepen, oxygen, salbutamol, steroid, ipratropium, magnesium; atopic children have fewer events with IV than gas induction. Deep extubation reduces coughing and was as safe as awake extubation after tonsillectomy in trials.",
      "no": [
       null,
       "Treat laryngospasm stepwise first.",
@@ -526,7 +526,7 @@
      "ex": "Children with congenital or acquired heart disease have twice the rate of perioperative arrest; grommets, bronchoscopy and tracheostomy feature among those with more complications. High risk means a specialist centre: single ventricle, aortic stenosis, Eisenmenger, cardiomyopathy, failure, pulmonary hypertension, arrhythmia, cyanosis, age under 2, major or emergency surgery, over 10 days in hospital, ASA IV or V; most deaths from pulmonary hypertension come after surgery. American Heart Association endocarditis prophylaxis (amoxicillin, or cefazolin IV; cefalexin, azithromycin, clarithromycin or doxycycline if allergic; clindamycin no longer recommended) for procedures that incise respiratory mucosa, such as adenoidectomy, in prosthetic valves, previous endocarditis, unrepaired cyanotic disease, prosthetic repairs within 6 months and residual defects; NICE does not recommend routine prophylaxis for ENT procedures, so follow local cardiology advice.",
      "no": [
       null,
-      "High-risk heart disease means a specialist centre and prophylaxis.",
+      "High-risk heart disease means a specialist centre, and cardiology decides on prophylaxis.",
       "AHA also covers procedures incising respiratory mucosa, such as adenoidectomy; NICE advises against routine ENT prophylaxis, so follow local cardiology advice.",
       "Amoxicillin (or cefazolin IV) first line; cefalexin, azithromycin, clarithromycin or doxycycline if allergic; clindamycin no longer recommended.",
       "Arrest rates double."
@@ -561,7 +561,7 @@
      "sec": "Planning together"
     }
    ],
-   "take": "Former premature infants under about 60 weeks are admitted for apnoea monitoring. Down syndrome brings obstruction, heart disease and neck instability, and cyanotic heart disease needs a specialist centre and endocarditis prophylaxis."
+   "take": "Former premature infants under about 60 weeks are admitted for apnoea monitoring. Down syndrome brings obstruction, heart disease and neck instability, and cyanotic heart disease needs a specialist centre and cardiology advice on endocarditis prophylaxis."
   },
   {
    "id": "an7",
@@ -750,17 +750,17 @@
     {
      "q": "Near the end of the operation he develops wheeze, high airway pressures, a rash and hypotension. What is happening, and what is done?",
      "o": [
-      "Anaphylaxis with bronchospasm",
+      "Anaphylaxis; adrenaline at once, IV fluid",
       "Simple asthma; salbutamol only",
       "Laryngospasm; CPAP and jaw thrust",
       "Post-intubation stridor; heliox",
       "Emergence delirium on waking"
      ],
      "a": 0,
-     "ex": "Bronchospasm: exclude a blocked or endobronchial tube, foreign body, plugging and aspiration; it may be the first sign of anaphylaxis (relaxants are the commonest cause, then antibiotics). Deepen anaesthesia, oxygen, salbutamol, steroid, ipratropium, magnesium. Post-intubation stridor (age 1 to 4, over an hour, repeated instrumentation, a tight tube, coughing on the tube) is treated with nebulised adrenaline and 4 hours' observation for rebound, heliox, and steroids (reasonable, weak evidence). Emergence delirium (10 to 20%) is told from pain by lack of eye contact or awareness.",
+     "ex": "Bronchospasm: exclude a blocked or endobronchial tube, foreign body, plugging and aspiration; with rash and hypotension it is anaphylaxis (antibiotics are the commonest cause in the UK, then relaxants): stop the trigger, call for help, give adrenaline at once (small IV doses by the anaesthetist, or IM), 100% oxygen and rapid IV fluid. For bronchospasm alone: deepen anaesthesia, oxygen, salbutamol, steroid, ipratropium, magnesium. Post-intubation stridor (age 1 to 4, over an hour, repeated instrumentation, a tight tube, coughing on the tube) is treated with nebulised adrenaline and 4 hours' observation for rebound, heliox, and steroids (reasonable, weak evidence). Emergence delirium (10 to 20%) is told from pain by lack of eye contact or awareness.",
      "no": [
       null,
-      "Rash and hypotension suggest anaphylaxis; relaxants are the commonest cause.",
+      "Rash and hypotension suggest anaphylaxis; salbutamol alone is not enough, give adrenaline.",
       "Wheeze with high pressures is bronchospasm.",
       "That is upper airway noise after extubation.",
       "He is wheezy and hypotensive."
@@ -772,7 +772,7 @@
      "sec": "Common scenarios"
     }
    ],
-   "take": "A dry sinus field comes from TIVA, a head-up position and topical vasoconstriction, not from nitroprusside. Local anaesthetic doses add up across routes, routine throat packs are unnecessary, and GLP-1 agonists must be held before surgery."
+   "take": "A dry sinus field comes from TIVA, a head-up position and topical vasoconstriction, not from nitroprusside. Local anaesthetic doses add up across routes, routine throat packs are unnecessary, and GLP-1 agonists are usually continued, with precautions for a possible full stomach."
   }
  ]
 }

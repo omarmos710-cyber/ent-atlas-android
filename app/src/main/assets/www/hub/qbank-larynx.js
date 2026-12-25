@@ -170,7 +170,7 @@ m:[["The commonest cause of hoarseness in children is:",["Vocal fold nodules","R
  ["Recurrent respiratory papillomatosis is caused mainly by HPV types:",["6 and 11","16 and 18","31 and 33","1 and 2"],0,"Low-risk types."],
  ["A type I laryngeal cleft is diagnosed by:",["Palpating the interarytenoid area at microlaryngoscopy","Barium swallow","Chest X-ray","Flexible nasendoscopy alone"],0,"Easily missed on inspection."],
  ["Material seen below the vocal folds on FEES is:",["Aspiration","Penetration","Residue","Regurgitation"],0,"Penetration stops at the folds."],
- ["A common cause of left vocal fold paralysis in infants is:",["Aortic arch or cardiac surgery","Thyroidectomy","Intubation granuloma","Croup"],0,"About 5% of arch operations."]],
+ ["A common cause of left vocal fold paralysis in infants is:",["Aortic arch or cardiac surgery","Thyroidectomy","Intubation granuloma","Croup"],0,"Found in about half after arch repair when every child is scoped."]],
 c:[["Adjuvants for aggressive RRP?","Intralesional cidofovir, systemic bevacizumab; HPV vaccination."],
  ["Benjamin–Inglis types?","I interarytenoid; II into cricoid; III through cricoid into cervical trachea; IV into thoracic trachea."]],
 v:[["How do you assess a hoarse child?",["History: voice use, cardiac surgery, intubation","Listen to the voice","Flexible endoscopy or ultrasound","Stroboscopy in older children","Imaging for paralysis","Microlaryngoscopy if needed"]]],

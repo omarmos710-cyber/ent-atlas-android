@@ -3,7 +3,7 @@
  "facts": {
   "sm1": "Lymphoma 5% to 15% of head and neck malignancies (second after carcinoma); neck nodes at presentation in about 70%; head and neck second commonest extranodal site; commonest primary head and neck malignancy in children; surgery cures none: adequate biopsy, fast staging, quick referral",
   "ep1": "NHL rising, men, rises with age; risks pesticides, obesity, EBV, HIV, HTLV-1, H. pylori, hepatitis C, HHV-8, Sjogren, rheumatoid, immunosuppressants",
-  "ep2": "Hodgkin two peaks (young adults, over 50); little early infection, infectious mononucleosis threefold, HIV about twentyfold, family and twin, HLA, smoking; breastfeeding protective",
+  "ep2": "Hodgkin two peaks (young adults, over 50); little early infection, infectious mononucleosis threefold, HIV about 5- to 15-fold, family and twin, HLA, smoking; breastfeeding protective",
   "cf1": "Hodgkin: painless cervical and supraclavicular nodes, bulky, contiguous spread, seldom preauricular, occipital, tonsil or sinus; mediastinum over 85%; B symptoms (fever over 38, sweats, weight loss over 10% in 6 months) about a quarter; itch about a quarter; alcohol pain under 1%; lymphocyte-predominant solitary node, spares mediastinum",
   "cf2": "Indolent NHL: multiple soft bilateral 1 to 2 cm nodes in well patients over 50, waxing and waning (up to 20% follicular regress), long history does not exclude biopsy; SLL tonsil, lymphocytosis, blood flow cytometry; MALT a third in head and neck (thyroid, parotid, orbit), with Hashimoto and Sjogren; DLBCL painless nodes, 15% to 20% extranodal; asymmetric tonsil and preauricular nodes",
   "cf3": "Lymphoblastic young men large mediastinal mass, airway compression, SVC obstruction, effusions; Burkitt fulminant",
@@ -18,10 +18,10 @@
   "dl1": "DLBCL commonest NHL; R-IPI age over 60, PS 2 or more, stage III-IV, over one extranodal site, raised LDH (0 factors about 94%, three or more about 55%); ABC type and double hit worse; limited R-CHOP three to six cycles with or without IFRT (interim PET can omit RT, sparing dry mouth); radiotherapy alone not recommended; advanced six R-CHOP, pola-R-CHP, R-miniCHOP over 80, intensive for double hit",
   "dl2": "DLBCL relapse: 55% to 60% cured first time, most relapse within 2 years; CAR-T anti-CD19 durable about 30% (cytokine release, neurotoxicity, tocilizumab); transplant; pola-BR, tafasitamab-lenalidomide, loncastuximab",
   "in1": "Indolent transformation suspected with B symptoms, high LDH or calcium, necrotic or fast-growing node: biopsy it; FLIPI age 60 or over, III-IV, over four areas, LDH, Hb under 12; localised RT or rituximab or observe; advanced asymptomatic watch and wait (no survival gain from early treatment); symptomatic bendamustine-rituximab, obinutuzumab, 2 years maintenance; progression within 2 years poor",
-  "mc1": "Mantle cell older men, nodes, tonsils, extranodal, sometimes leukaemic; young intensive cytarabine chemoimmunotherapy, autologous transplant, rituximab maintenance; older bendamustine-rituximab; relapse BTK inhibitors, brexucabtagene",
+  "mc1": "Mantle cell older men, nodes, tonsils, extranodal, sometimes leukaemic; young intensive cytarabine chemoimmunotherapy with ibrutinib, rituximab maintenance, autologous transplant if no BTK inhibitor; older bendamustine-rituximab; relapse BTK inhibitors, brexucabtagene",
   "bk1": "Burkitt and lymphoblastic: urgent oncology opinion; children and young adults; lymphoblastic males, mediastinal mass, airway, effusions (pleural tap quickest); leukaemia-like intensive chemotherapy with CNS prophylaxis, rituximab for Burkitt; tumour lysis (inpatient, hydration, allopurinol or rasburicase); Burkitt cured about 85% of adults, over 90% children",
-  "th1": "Thyroid lymphoma under 5% of thyroid cancers, older women with lymphocytic thyroiditis (Hashimoto in up to 90%, risk seventy- to eightyfold); DLBCL 60% to 70%, MALT 10% to 20%, up to a third both; compression in a third; open biopsy preferred (needle struggles with MALT); PET best for DLBCL not MALT; DLBCL R-CHOP with RT, no surgery, 10-year about 60%; MALT IE-IIE 24 Gy, recurrence-free about 95%; check thyroid function after RT",
-  "sa1": "Salivary lymphoma under 2% of salivary malignancies, parotid most; MALT 60% to 70% (several glands, Sjogren, hepatitis C cryoglobulinaemia, upper GI endoscopy), DLBCL 20% to 30%; MALT IE-IIE 24 Gy, 10-year DSS about 71%, a third relapse late elsewhere, lifelong follow-up; advanced rituximab or with bendamustine or CVP",
+  "th1": "Thyroid lymphoma under 5% of thyroid cancers, older women with lymphocytic thyroiditis (Hashimoto in up to 90%, risk seventy- to eightyfold); DLBCL 60% to 70%, MALT 10% to 20%, up to a third both; compression in a third; core biopsy first (sensitivity about 94%, FNA about half), open biopsy if non-diagnostic; PET best for DLBCL not MALT; DLBCL R-CHOP with RT, no surgery, 10-year about 60%; MALT IE-IIE 24 Gy, recurrence-free about 95%; check thyroid function after RT",
+  "sa1": "Salivary lymphoma under 2% of salivary malignancies, parotid most; MALT 60% to 70% (several glands, Sjogren, hepatitis C cryoglobulinaemia, upper GI endoscopy), DLBCL 20% to 30%; MALT IE-IIE 24 Gy, DSS about 95% at 5 to 8 years, a third relapse late elsewhere, lifelong follow-up; advanced rituximab or with bendamustine or CVP",
   "sn1": "Sinonasal DLBCL in older men, maxillary, orbit, two-thirds IE-IIE; R-CHOP with or without RT, CNS prophylaxis only for high CNS-IPI; NK/T-cell nasal type (lethal midline granuloma) Asia and South America, young men, obstruction, epistaxis, palatal destruction, necrosis (several deep biopsies), EBV (EBER, plasma EBV DNA) and CD56 positive, over 80% IE-IIE",
   "sn2": "NK/T-cell treatment: localised radiotherapy with or after non-anthracycline chemotherapy (cisplatin then VIPD, DeVIC, SMILE) since RT alone half relapse; advanced asparaginase-based (SMILE, AspaMetDex), pembrolizumab for relapse, transplant; PINK and PINK-E; 5-year DFS 40% to 50%",
   "wr1": "Waldeyer's ring over half of head and neck extranodal lymphomas; tonsil about 70% of oropharyngeal lymphomas, then nasopharynx; DLBCL 65% to 85%; gut 20% to 30% mostly at relapse; outcome similar to nodal, R-CHOP with modest RT 40 Gy or less; mycosis fungoides and Sezary; peripheral T-cell about 10%, ALK-positive better, brentuximab-CHP (ECHELON-2)",
@@ -141,7 +141,7 @@
    "title": "Treating Hodgkin",
    "kind": "Clinic",
    "level": "Hard",
-   "stem": "She has stage IIA disease with a bulky mediastinal mass (mediastinal mass ratio over a third).",
+   "stem": "A 24-year-old woman without B symptoms has stage IIA classic Hodgkin lymphoma with a bulky mediastinal mass (mediastinal mass ratio over a third).",
    "steps": [
     {
      "q": "Which statement about treatment is correct?",
@@ -295,7 +295,7 @@
       "Mantle cell"
      ],
      "a": 0,
-     "ex": "Follicular and small lymphocytic lymphoma can transform to large cell lymphoma: suspect it with B symptoms, high LDH or calcium, a necrotic node or one growing faster than the rest, and biopsy that node. Mantle cell lymphoma affects older men (nodes, tonsils, extranodal sites, sometimes leukaemic): young patients intensive cytarabine-containing chemoimmunotherapy, transplant, rituximab maintenance; older bendamustine-rituximab; relapse BTK inhibitors or brexucabtagene CAR-T.",
+     "ex": "Follicular and small lymphocytic lymphoma can transform to large cell lymphoma: suspect it with B symptoms, high LDH or calcium, a necrotic node or one growing faster than the rest, and biopsy that node. Mantle cell lymphoma affects older men (nodes, tonsils, extranodal sites, sometimes leukaemic): young patients intensive cytarabine-containing chemoimmunotherapy with ibrutinib, rituximab maintenance, and transplant if no BTK inhibitor is given; older bendamustine-rituximab; relapse BTK inhibitors or brexucabtagene CAR-T.",
      "no": [
       null,
       "B symptoms, LDH and one fast node suggest transformation.",
@@ -382,19 +382,19 @@
     {
      "q": "What is likely, and how is it diagnosed?",
      "o": [
-      "Thyroid DLBCL; open biopsy preferred",
+      "Thyroid DLBCL; urgent core biopsy",
       "Anaplastic carcinoma; palliate",
       "MALT lymphoma; FNA is reliable",
-      "Anaplastic; core biopsy is enough",
+      "Anaplastic; FNA is enough",
       "Riedel thyroiditis; steroids"
      ],
      "a": 0,
-     "ex": "Thyroid lymphoma is under 5% of thyroid cancers, mostly in middle-aged and older women with lymphocytic thyroiditis (Hashimoto in up to 90%; risk seventy- to eightyfold). DLBCL 60% to 70% (fast growing), MALT 10% to 20% (slow), up to a third both; compression in a third (dyspnoea, dysphagia, stridor, hoarseness). Needle biopsy struggles with MALT and mixed tumours, so open biopsy is preferred; MALT shows lymphoepithelial lesions and Dutcher bodies (CD20 positive, CD5 and CD10 negative). PET is best for DLBCL but unhelpful for MALT.",
+     "ex": "Thyroid lymphoma is under 5% of thyroid cancers, mostly in middle-aged and older women with lymphocytic thyroiditis (Hashimoto in up to 90%; risk seventy- to eightyfold). DLBCL 60% to 70% (fast growing), MALT 10% to 20% (slow), up to a third both; compression in a third (dyspnoea, dysphagia, stridor, hoarseness). FNA misses about half, so take an urgent ultrasound-guided core biopsy (sensitivity about 94%), with open biopsy if it is non-diagnostic; MALT shows lymphoepithelial lesions and Dutcher bodies (CD20 positive, CD5 and CD10 negative). PET is best for DLBCL but unhelpful for MALT.",
      "no": [
       null,
       "Lymphoma in Hashimoto is curable; biopsy to separate.",
-      "Needle biopsy struggles with MALT and mixed tumours.",
-      "Needle biopsy struggles with MALT; open biopsy preferred, and lymphoma is likelier in Hashimoto.",
+      "MALT grows slowly, and FNA struggles with MALT and mixed tumours.",
+      "FNA misses many of both; take a core biopsy, and lymphoma is likelier in Hashimoto.",
       "Rapid growth in Hashimoto needs biopsy for lymphoma."
      ],
      "f": [
@@ -426,7 +426,7 @@
      "sec": "Thyroid lymphoma"
     }
    ],
-   "take": "A rapidly growing goitre in Hashimoto thyroiditis suggests lymphoma, and an open biopsy is preferred. DLBCL gets R-CHOP with radiotherapy, and localised MALT gets 24 Gy radiotherapy."
+   "take": "A rapidly growing goitre in Hashimoto thyroiditis suggests lymphoma, and needs an urgent core biopsy, with open biopsy if that fails. DLBCL gets R-CHOP with radiotherapy, and localised MALT gets 24 Gy radiotherapy."
   },
   {
    "id": "ly7",
@@ -445,7 +445,7 @@
       "Bendamustine-rituximab for all stages; discharge at five years"
      ],
      "a": 0,
-     "ex": "Salivary lymphoma is under 2% of salivary malignancies and about 12% of head and neck extranodal lymphomas; parotid most. MALT 60% to 70% (often several glands, rarely nodes; linked with Sjögren and hepatitis C with cryoglobulinaemia; some advise upper GI endoscopy), DLBCL 20% to 30% (treated as nodal). Stage IE-IIE MALT: radiotherapy 24 Gy, 10-year disease-specific survival about 71%; at least a third relapse, usually elsewhere and late, so follow up for life and irradiate new sites; advanced: rituximab alone or with bendamustine or CVP. MALT lymphoma: about a third occur in the head and neck, linked with Hashimoto and Sjögren, which it may precede. NHL risks include infections (EBV, H. pylori, hepatitis C) and autoimmune disease.",
+     "ex": "Salivary lymphoma is under 2% of salivary malignancies and about 12% of head and neck extranodal lymphomas; parotid most. MALT 60% to 70% (often several glands, rarely nodes; linked with Sjögren and hepatitis C with cryoglobulinaemia; some advise upper GI endoscopy), DLBCL 20% to 30% (treated as nodal). Stage IE-IIE MALT: radiotherapy 24 Gy, disease-specific survival about 95% at 5 to 8 years; at least a third relapse, usually elsewhere and late, so follow up for life and irradiate new sites; advanced: rituximab alone or with bendamustine or CVP. MALT lymphoma: about a third occur in the head and neck, linked with Hashimoto and Sjögren, which it may precede. NHL risks include infections (EBV, H. pylori, hepatitis C) and autoimmune disease.",
      "no": [
       null,
       "Localised MALT gets 24 Gy radiotherapy, and late relapse means lifelong follow-up.",
@@ -562,7 +562,7 @@
       "Pesticides protect"
      ],
      "a": 0,
-     "ex": "Lymphoma is 5% to 15% of head and neck malignancies, second after carcinoma; neck nodes are involved at presentation in about 70%; the head and neck is the second commonest extranodal site; the commonest primary head and neck malignancy in children. NHL has risen since the 1970s, slightly commoner in men; risks pesticides (most consistent), obesity, infections and autoimmune disease. Hodgkin risks: infectious mononucleosis at least threefold, HIV about twentyfold; breastfeeding appears protective.",
+     "ex": "Lymphoma is 5% to 15% of head and neck malignancies, second after carcinoma; neck nodes are involved at presentation in about 70%; the head and neck is the second commonest extranodal site; the commonest primary head and neck malignancy in children. NHL has risen since the 1970s, slightly commoner in men; risks pesticides (most consistent), obesity, infections and autoimmune disease. Hodgkin risks: infectious mononucleosis at least threefold, HIV about 5- to 15-fold; breastfeeding appears protective.",
      "no": [
       null,
       "Infectious mononucleosis raises risk threefold.",

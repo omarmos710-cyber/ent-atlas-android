@@ -3,7 +3,7 @@
  "facts": {
   "ep1": "Seventh or eighth commonest cancer; India oral cancer from smokeless tobacco and betel quid; over 90% squamous; over 70% present stage III or IV in low-resource settings",
   "ep2": "Tobacco principal cause (bidis, hookah, gutka, betel quid with areca, snuff); reverse smoking palate; alcohol synergistic multiplicative; HPV-16 oropharynx (oral sex, partners, rising); EBV nasopharynx (salted fish, southern China); other: dental trauma, submucous fibrosis, Plummer-Vinson postcricoid, wood dust, leather, nickel sinonasal, Fanconi, dyskeratosis congenita",
-  "ep3": "Field cancerisation; second primaries 3 to 5% a year in head and neck, lung, oesophagus, leading cause of death after early cancer; panendoscopy, smoking cessation, lifelong follow-up",
+  "ep3": "Field cancerisation; second primaries 3 to 5% a year in head and neck, lung, oesophagus, leading cause of death after early cancer; search for a synchronous primary (imaging, endoscopy), smoking cessation, lifelong follow-up",
   "ep4": "Premalignant: leukoplakia, erythroplakia (highest risk), submucous fibrosis, erosive lichen planus, laryngeal dysplasia; grade of dysplasia predicts invasion",
   "tb1": "HPV-negative: TP53 mutated about 80%, CDKN2A lost (9p21), FAT1, NOTCH1, CASP8; cyclin D1 11q13, PIK3CA 3q26, EGFR overexpressed 90%; Califano 9p21 then 3p then 17p",
   "tb2": "HPV-positive: E6 degrades p53, E7 inactivates Rb, p16 overexpressed (surrogate marker); p53 wild type, lower mutational burden, PIK3CA, TRAF3 and CYLD; younger non-smokers, small primaries, cystic nodes; RTOG 0129 three-year survival 82% vs 57%; over 10 pack-years worsens",
@@ -27,9 +27,9 @@
   "nk2": "Nodal spread: mainly ipsilateral, bilateral soft palate, tongue base, posterior wall, nasopharynx; cords, sinuses few lymphatics; hypopharynx highest nodal rate apart from NPC, about 70%; level V under 1% oral, 15% hypopharynx; nasopharynx bilateral, level V a third; retropharyngeal 16 to 40% N0 NPC; MSKCC elective 33% positive; HPV-positive N+ 88.3% vs 54%; tongue base one side 22% contralateral recurrence, tonsil 3.5%",
   "nk3": "Levels: N0 oral I to III (IV for tongue skip over 10%), pharynx and larynx II to IVa, retropharyngeal for posterior wall, level VI for subglottic and hypopharynx; N2b I to V; nasopharynx both necks II to V and retropharyngeal; ipsilateral only for lateralised N0-N1 tonsil, gum, tongue; postoperative pN0 side spared 97%",
   "nk4": "Neck RT doses elective 50 Gy, therapeutic 70 Gy, postoperative 60 to 66; control over 92% N0; positive neck control falls with N stage and size; MARCH little; concurrent chemo 69% to 81%; ARTSCAN cetuximab relapse 23% vs 9%; HPV 60% of oropharynx, de-escalation cetuximab failed",
-  "nk5": "Postoperative risk: intermediate close margin under 5 mm, oral primary, PNI, two or more nodes, node over 3 cm, delay over 6 weeks; high risk ECS or two intermediate, 63 Gy; accelerated 5 weeks better; cisplatin only for positive margin or ENE; HPV major ENE over 4 mm DSS 48%",
-  "nk6": "After CRT: residual mass dissect; planned dissection for N2-N3 not justified; CT NPV high but specificity 28%; PET-CT at 12 weeks NPV 94.5%, Hopkins criteria; PET-NECK non-inferior 84.9% vs 81.5%, 54 vs 221 operations; HPV slow resolution (equivocal watched), HPV-negative equivocal 72% residual; selective or superselective dissection",
-  "nk7": "Late effects: fibrosis 3% (10% CRT, less IMRT); hypothyroidism up to 33% in 1 to 2 years, TSH yearly; carotid stenosis 30 to 50%, 5.6-fold stroke; IMRT may double second cancers",
+  "nk5": "Postoperative risk: intermediate close margin under 5 mm, oral primary, PNI, two or more nodes, node over 3 cm, delay over 6 weeks; high risk ECS or two intermediate, 63 Gy; accelerated 5 weeks a trend to benefit, short total time matters; cisplatin only for positive margin or ENE; HPV major ENE over 4 mm DSS 48%",
+  "nk6": "After CRT: PET-CT decides on a residual mass, dissect if positive; planned dissection for N2-N3 not justified; CT NPV high but specificity 28%; PET-CT at 12 weeks NPV 94.5%, Hopkins criteria; PET-NECK non-inferior 84.9% vs 81.5%, 54 vs 221 operations; HPV slow resolution (equivocal watched), HPV-negative equivocal 72% residual; selective or superselective dissection",
+  "nk7": "Late effects: fibrosis 3% (10% CRT, less IMRT); hypothyroidism in a third to a half, often in 1 to 2 years, TSH every 6 to 12 months; carotid stenosis 30 to 50%, 5.6-fold stroke; IMRT may double second cancers",
   "nk8": "Neck recurrence dismal; contraindications skull base, both hypoglossals, carotid over 270 degrees, prevertebral; after RT salvage rare (9%), after CRT limited 79% control; scores 96.2% vs 28.6%; re-irradiation RTOG 8 to 9% deaths, SBRT, protons; pembrolizumab CPS 1 or more, EXTREME, nivolumab second line",
   "sg1": "Surgery margins 5 mm or more, under 5 close, frozen sections; TLM, TORS, mandibulotomy, laryngectomy; reconstruction same operation; tracheostomy",
   "fu1": "Follow-up: most recurrences within two years; every 1 to 3 months year one, 2 to 4 months year two, 3 to 6 months years three to five, then yearly; nasendoscopy; PET-CT 12 weeks after RT; TSH every 6 to 12 months; second primaries",
@@ -90,7 +90,7 @@
       "Follow-up stops at 2 years"
      ],
      "a": 0,
-     "ex": "Field cancerisation: carcinogens bathe the whole mucosa, so genetically altered fields surround a cancer and give rise to new ones. Second primaries occur at about 3 to 5% a year in the head and neck, lung and oesophagus, a leading cause of death after successful treatment of an early cancer. So every patient has a panendoscopy at diagnosis, is helped to stop smoking and is followed for life. Other causes: poor hygiene and dental trauma, Plummer-Vinson (postcricoid), immunosuppression, wood dust, leather and nickel (sinonasal), Fanconi anaemia, dyskeratosis congenita.",
+     "ex": "Field cancerisation: carcinogens bathe the whole mucosa, so genetically altered fields surround a cancer and give rise to new ones. Second primaries occur at about 3 to 5% a year in the head and neck, lung and oesophagus, a leading cause of death after successful treatment of an early cancer. So every patient is checked for a second primary at diagnosis (nasendoscopy and imaging, with panendoscopy when needed), is helped to stop smoking and is followed for life. Other causes: poor hygiene and dental trauma, Plummer-Vinson (postcricoid), immunosuppression, wood dust, leather and nickel (sinonasal), Fanconi anaemia, dyskeratosis congenita.",
      "no": [
       null,
       "Second primaries are the main late threat.",
@@ -366,7 +366,7 @@
    "stem": "In January 2026 a registrar presents a nasopharyngeal cancer with two bone metastases and a lip vermilion carcinoma at the MDT; the old report uses AJCC 8.",
    "steps": [
     {
-     "q": "What changed in TNM 9 for these?",
+     "q": "How does TNM 9 stage these?",
      "o": [
       "NPC M1a; dry lip vermilion staged as skin",
       "No changes from the eighth edition; lip unchanged",
@@ -375,12 +375,12 @@
       "NPC M1 is not subdivided; lip as skin"
      ],
      "a": 0,
-     "ex": "UICC TNM 9 was published in mid-2025 and is used from 1 January 2026 (AJCC version 9 aligned). Nasopharynx: advanced radiological or clinical ENE added to N3; M1 split into M1a (three or fewer lesions) and M1b (more than three); new stage groups. HPV-associated oropharynx: imaging and clinical ENE as a cN modifier; pN1a/pN1b; new pathological groups. HPV-independent sites: unequivocal imaging ENE accepted for cN3b; T unchanged. Oral cavity: dry lip (vermilion) and commissure now staged as head and neck skin. Salivary: major and minor together; N1 one to three nodes, N2 more than three or ENE. Parathyroid carcinoma: TNM for the first time (T only). Thyroid, larynx, mucosal melanoma unchanged. The eighth edition introduced DOI, ENE, p16 staging and unknown primary staging by EBV and HPV. Always state the edition; using older definitions without saying so is a pitfall.",
+     "ex": "UICC TNM 9 was published in mid-2025 and is used from 1 January 2026 (AJCC version 9 aligned). Nasopharynx: advanced radiological or clinical ENE added to N3; M1 split into M1a (three or fewer lesions) and M1b (more than three); new stage groups. HPV-associated oropharynx: imaging and clinical ENE as a cN modifier; pN1a/pN1b; new pathological groups. HPV-independent sites: unequivocal imaging ENE accepted for cN3b; T unchanged except oral T3 and T4a in UICC, which now match the corrected AJCC 8. Oral cavity: dry lip (vermilion) and commissure staged as head and neck skin, as in AJCC 8. Salivary: major and minor together; N1 one to three nodes, N2 more than three or ENE. Parathyroid carcinoma: TNM for the first time (T only). Thyroid, larynx, mucosal melanoma unchanged. The eighth edition introduced DOI, ENE, p16 staging and unknown primary staging by EBV and HPV. Always state the edition; using older definitions without saying so is a pitfall.",
      "no": [
       null,
-      "NPC, HPV oropharynx, salivary and lip changed.",
-      "Thyroid is unchanged; dry lip vermilion is now staged as skin.",
-      "Now staged as head and neck skin.",
+      "NPC, HPV oropharynx and salivary staging changed.",
+      "Thyroid is unchanged; dry lip vermilion is staged as skin.",
+      "The lip is staged as head and neck skin; NPC M1 is now split.",
       "M1a three or fewer, M1b more than three."
      ],
      "f": [
@@ -455,7 +455,7 @@
       "Extract teeth after radiotherapy",
       "Routine early gastrostomy for all",
       "Smoking cessation is irrelevant now",
-      "Panendoscopy is optional"
+      "No search for a second primary"
      ],
      "a": 0,
      "ex": "Panendoscopy (laryngoscopy, pharyngoscopy, oesophagoscopy, sometimes bronchoscopy) maps extent into tongue base, vallecula, postcricoid and subglottis, takes biopsies and searches for synchronous second primaries; for unknown primaries it includes tonsillectomy and tongue base mucosectomy. Before treatment: teeth at risk extracted ahead of radiotherapy; dietitian review and consideration of prophylactic gastrostomy; speech and swallowing baseline and prehabilitation; smoking and alcohol cessation; anaesthetic airway plan (some need tracheostomy under local first); nurse specialist psychosocial support. Neglecting dental assessment and smoking cessation is a pitfall.",
@@ -464,7 +464,7 @@
       "Before RT (ORN).",
       "Considered; keep swallowing.",
       "Supported; a pitfall to neglect.",
-      "Maps extent, finds second primaries."
+      "Imaging and endoscopy look for synchronous primaries."
      ],
      "f": [
       "wu3",
@@ -518,7 +518,7 @@
       "Oral tongue: surgery then RT; NPC: surgery then RT"
      ],
      "a": 0,
-     "ex": "Early disease (stages I and II) is treated with a single modality, surgery or radiotherapy, with similar cure; the choice depends on function, access, morbidity, wishes and keeping options open for second primaries (TLM or RT for T1 glottic; surgery for a small oral tongue cancer). Advanced disease (III and IV) needs combined treatment. Surgery followed by radiotherapy (or chemoradiotherapy for positive margins or ENE) is preferred for oral cavity cancer and cancers destroying cartilage or bone (T4a larynx, mandibular invasion). Primary concurrent chemoradiotherapy with surgical salvage is the organ-preservation approach for larynx, hypopharynx and oropharynx, and the standard for nasopharynx (after induction gemcitabine-cisplatin for stage III-IVA). Unresectable T4b: chemoradiotherapy or palliation. Every patient is discussed at the MDT (surgeons, oncologists, radiologist, pathologist, restorative dentist, SLT, dietitian, nurse, palliative care); the patient's priorities (cure, voice, swallowing, appearance, time) are central.",
+     "ex": "Early disease (stages I and II) is treated with a single modality, surgery or radiotherapy, with similar cure; the choice depends on function, access, morbidity, wishes and keeping options open for second primaries (TLM or RT for T1 glottic; surgery for a small oral tongue cancer). Advanced disease (III and IV) needs combined treatment. Surgery followed by radiotherapy (or chemoradiotherapy for positive margins or ENE) is preferred for oral cavity cancer and cancers destroying cartilage or bone (T4a larynx, mandibular invasion). Primary concurrent chemoradiotherapy with surgical salvage is the organ-preservation approach for larynx, hypopharynx and oropharynx, and the standard for nasopharynx (after induction gemcitabine-cisplatin for TNM 9 stage II-III, III-IVA in the eighth edition). Unresectable T4b: chemoradiotherapy or palliation. Every patient is discussed at the MDT (surgeons, oncologists, radiologist, pathologist, restorative dentist, SLT, dietitian, nurse, palliative care); the patient's priorities (cure, voice, swallowing, appearance, time) are central.",
      "no": [
       null,
       "Single modality: TLM or RT.",
@@ -542,7 +542,7 @@
       "Clear margin is 1 mm"
      ],
      "a": 0,
-     "ex": "Surgery aims at complete resection with clear margins, generally 5 mm or more on histology (under 5 mm is close); frozen sections help. MD Anderson postoperative risk groups: intermediate risk is a close or positive margin, oral cavity primary, perineural invasion, two or more nodes or levels, a node over 3 cm, or more than 6 weeks before radiotherapy; high risk is extracapsular spread or two or more intermediate factors, treated with 63 Gy (one factor 57.6 Gy); accelerated delivery (63 Gy in 5 rather than 7 weeks) improved control and survival. Concurrent cisplatin benefits only positive margins or ENE; only half complete it. HPV-positive: major ENE (over 4 mm) lowered 5-year disease-specific survival to 48%.",
+     "ex": "Surgery aims at complete resection with clear margins, generally 5 mm or more on histology (under 5 mm is close); frozen sections help. MD Anderson postoperative risk groups: intermediate risk is a close or positive margin, oral cavity primary, perineural invasion, two or more nodes or levels, a node over 3 cm, or more than 6 weeks before radiotherapy; high risk is extracapsular spread or two or more intermediate factors, treated with 63 Gy (one factor 57.6 Gy); accelerated delivery (63 Gy in 5 rather than 7 weeks) showed a trend to better control and survival. Concurrent cisplatin benefits only positive margins or ENE; only half complete it. HPV-positive: major ENE (over 4 mm) lowered 5-year disease-specific survival to 48%.",
      "no": [
       null,
       "Under 5 mm is close.",
@@ -713,7 +713,7 @@
       "MRI at 2 months is best; dissect HPV+"
      ],
      "a": 0,
-     "ex": "PET-NECK (562 patients): PET-CT surveillance was non-inferior to planned dissection (2-year survival 84.9% against 81.5%) with far fewer operations (54 against 221), lower cost and slightly better early quality of life. PET-CT is best at 12 weeks or later, read with the Hopkins criteria (meta-analysis: sensitivity 72.7%, specificity 87.6%, NPV 94.5%); CT has high NPV but specificity about 28%; MRI at 2 months PPV only 15%. HPV-positive disease is slow to resolve (PPV at 12 weeks only 30%; two-thirds of equivocal responses complete by 24 weeks), so equivocal nodes are watched; in HPV-negative disease an equivocal scan usually means residual tumour (72%) and is dissected. A residual mass (30% to 60%) is dissected at once because later salvage rarely succeeds; selective or superselective dissection suffices. N3 was barely represented.",
+     "ex": "PET-NECK (564 patients): PET-CT surveillance was non-inferior to planned dissection (2-year survival 84.9% against 81.5%) with far fewer operations (54 against 221), lower cost and slightly better early quality of life. PET-CT is best at 12 weeks or later, read with the Hopkins criteria (meta-analysis: sensitivity 72.7%, specificity 87.6%, NPV 94.5%); CT has high NPV but specificity about 28%; MRI at 2 months PPV only 15%. HPV-positive disease is slow to resolve (PPV at 12 weeks only 30%; two-thirds of equivocal responses complete by 24 weeks), so equivocal nodes are watched; in HPV-negative disease an equivocal scan usually means residual tumour (72%) and is dissected. A residual mass is common (30% to 60%), so PET-CT decides; proven residual disease is dissected without delay because later salvage rarely succeeds; selective or superselective dissection suffices. N3 was barely represented.",
      "no": [
       null,
       "No longer justified.",
@@ -826,10 +826,10 @@
       "Carotid stenosis is rare"
      ],
      "a": 0,
-     "ex": "Hypothyroidism follows neck irradiation in up to 33%, usually within 1 to 2 years (more in women, after thyroid or neck surgery, with higher thyroid dose); TSH every 6 to 12 months. Most recurrences occur within the first two years; follow-up every 1 to 3 months in year one, 2 to 4 months in year two, 3 to 6 months in years three to five, then yearly, with examination and nasendoscopy, PET-CT about 12 weeks after radiotherapy, teeth reviewed, smoking recorded, and the whole tract and chest watched for second primaries. Discharging without thyroid and second primary surveillance is a pitfall. Late effects: severe fibrosis about 3% (10% with CRT; less with IMRT); carotid stenosis 30% to 50% with 5.6-fold stroke risk; IMRT may double radiation-induced second cancers.",
+     "ex": "Hypothyroidism follows neck irradiation in a third to a half, often within 1 to 2 years (more in women, after thyroid or neck surgery, with higher thyroid dose); TSH every 6 to 12 months. Most recurrences occur within the first two years; follow-up every 1 to 3 months in year one, 2 to 4 months in year two, 3 to 6 months in years three to five, then yearly, with examination and nasendoscopy, PET-CT about 12 weeks after radiotherapy, teeth reviewed, smoking recorded, and the whole tract and chest watched for second primaries. Discharging without thyroid and second primary surveillance is a pitfall. Late effects: severe fibrosis about 3% (10% with CRT; less with IMRT); carotid stenosis 30% to 50% with 5.6-fold stroke risk; IMRT may double radiation-induced second cancers.",
      "no": [
       null,
-      "Hypothyroidism up to 33% in 1 to 2 years.",
+      "Hypothyroidism affects a third to a half.",
       "TSH every 6 to 12 months.",
       "Yearly after year five, for life.",
       "Significant in 30% to 50%."
@@ -867,7 +867,7 @@
      "sec": "After treatment"
     }
    ],
-   "take": "Hypothyroidism affects up to a third within 1 to 2 years of neck radiotherapy, so check TSH every 6 to 12 months. Follow up most closely in the first two years, screen mood and keep patients swallowing."
+   "take": "Hypothyroidism affects a third to a half after neck radiotherapy, often within 1 to 2 years, so check TSH every 6 to 12 months. Follow up most closely in the first two years, screen mood and keep patients swallowing."
   },
   {
    "id": "hp14",
