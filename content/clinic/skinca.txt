@@ -63,7 +63,7 @@ Diagnosis (gold standard) | Biopsy: shave for superficial lesions, punch or inci
 Every patient | Whole skin examination; parotid and neck nodes; dermoscopy | Other lesions, nodes
 Palpable node or high-risk tumour | Ultrasound with FNA | Nodal spread
 Large, recurrent, bone or nerve involvement | CT (bone) and MRI (perineural spread along V and VII) | Extent
-Melanoma over 1.0 mm, or 0.8 to 1.0 mm with ulceration, lymphovascular invasion or mitoses of 2/mm² or more | Sentinel lymph node biopsy (NICE NG14: consider); CT or PET-CT for stage IIC and above; BRAF mutation testing for stage III–IV | Staging; eligibility for targeted therapy
+Melanoma over 1.0 mm, or 0.8 to 1.0 mm with ulceration, lymphovascular invasion or mitoses of 2/mm² or more | Sentinel lymph node biopsy (NICE NG14: consider); CT or PET-CT for stage IIC and above; BRAF mutation testing for stage IIB–IV | Staging; eligibility for targeted therapy
 Merkel cell carcinoma | Sentinel node biopsy; PET-CT | Staging
 !!
 
@@ -182,7 +182,7 @@ BCC grows slowly but invades along the embryonic fusion planes of the nasal ala,
   - Side effects of hedgehog inhibitors: muscle cramps, taste loss, alopecia and weight loss.
 - **Follow-up:** new lesions are common, so annual skin checks and sun protection.
 !update Current evidence
-For high-risk facial basal cell carcinoma, Mohs surgery halved recurrence over ten years compared with standard excision (van Loo et al., *Eur J Cancer* 2014).
+For high-risk facial basal cell carcinoma, Mohs surgery gave fewer recurrences at ten years than standard excision: 3.9% against 13.5% for recurrent tumours, and 4.4% against 12.2% for primary tumours, where the difference was not significant (van Loo et al., *Eur J Cancer* 2014).
 !!
 
 # Cutaneous squamous cell carcinoma {dz} | The one that spreads to the parotid.
@@ -202,7 +202,7 @@ For high-risk facial basal cell carcinoma, Mohs surgery halved recurrence over t
 - **Perineural invasion** is the worst single feature (metastasis risk 47.3%); aggressive tumours metastasise or recur in over 10% to 20%.
 - **Biology:** SCC follows a precursor sequence (p53 clones, dysplasia, carcinoma in situ, invasion) with deletions across 3p, 9p, 9q, 13q and 17p and q, more genomic instability and aneuploidy than BCC; p53, *ras*, *CDKN2A* and *PTCH* mutations.
 !differ Depth that makes a cutaneous SCC high risk
-Guideline risk lists (NCCN, British Association of Dermatologists): thickness over 2 mm or invasion beyond the subcutaneous fat.
+Guideline risk lists: thickness over 2 mm (NCCN) or over 4 mm (British Association of Dermatologists 2020), or invasion beyond the subcutaneous fat.
 Cummings Otolaryngology (8th ed.): depth over 4 mm marks aggressive behaviour, and the AJCC eighth edition T3 category uses deep invasion over 6 mm or beyond the subcutaneous fat (replacing the 2 mm of the seventh edition), with perineural invasion of nerves 0.1 mm or larger.
 Current practice: the risk lists keep thickness over 2 mm as a risk factor and over 6 mm as very high risk; staging uses the 6 mm cut-off. Use thickness to plan margins and follow-up, and the TNM definition for staging.
 !!
@@ -383,7 +383,7 @@ Suffix (0) / (1) | LDH normal / raised
 - **N** depends on the number of nodes, whether clinically occult (found by sentinel biopsy) or clinically detected, and on deposits:
   - *In-transit* (over 2 cm from the primary), *satellite* (within 2 cm) or *microsatellite* (microscopic) deposits make a tumour at least N1c, even with no nodes.
   - N1 one node or deposits alone; N2 two or three nodes, or deposits with one node; N3 four or more, matted nodes, or deposits with two or more.
-- **Survival:** stage III 5-year survival ranged from 78% (IIIA) to 40% (IIIC). Untreated stage IV: median survival 6 to 8 months, 5-year survival 6%; M1d was added for the brain.
+- **Survival:** stage III 5-year melanoma-specific survival ranges from 93% (IIIA) to 32% (IIID). Untreated stage IV: median survival 6 to 8 months, 5-year survival 6%; M1d was added for the brain.
 - **Unknown primary:** isolated nodal disease is stage III; other presentations are stage IV.
 Thin melanomas need no imaging; thick or ulcerated tumours and stage III and IV disease are staged with CT or PET-CT and brain MRI, with an LDH.
 ## Management of the primary
@@ -410,7 +410,7 @@ Thin melanomas need no imaging; thick or ulcerated tumours and stage III and IV 
 - **Wide local excision margins by thickness:**
   - Melanoma in situ: 0.5 to 1 cm.
   - Up to 1 mm: 1 cm.
-  - 1 to 2 mm: 1 to 2 cm.
+  - 1 to 2 mm: 1 to 2 cm (NICE goes by stage: 1 cm for stage I, or where 2 cm would disfigure; 2 cm for stage II).
   - Beyond 2 mm: 2 cm.
   - Often modified on the face to preserve function.
 - **Depth by site:**
@@ -422,7 +422,7 @@ Thin melanomas need no imaging; thick or ulcerated tumours and stage III and IV 
 ## Management of the neck
 - **Sentinel lymph node biopsy:**
   - *Offered or considered* for melanomas thicker than 1.0 mm (T2 and above) with a clinically negative neck, and considered for 0.8 to 1.0 mm (T1b) tumours, especially with ulceration, lymphovascular invasion or mitoses of 2/mm² or more (NICE NG14 2022; NCCN: discuss for T1b, offer for T2 and above).
-  - *Considered* for T1a tumours with adverse features (deep margin involvement, ulceration, lymphovascular invasion, age under 42, head and neck site, mitoses of 2/mm² or more) and for resectable satellite or in-transit disease.
+  - *Not offered* for T1a (stage IA) by NICE; United States practice considers it for T1a with adverse features (deep margin involvement, lymphovascular invasion, age under 42, head and neck site, mitoses of 2/mm² or more) and for resectable satellite or in-transit disease.
   - The strongest predictor of survival; guides adjuvant therapy.
 - **Why:** nodal status is the most important prognostic factor; 10% to 20% have occult nodal disease (more with greater depth, younger age, mitoses and angiolymphatic invasion), and elective neck dissection never improved survival, so Morton's sentinel biopsy replaced it.
 - **MSLT-I** (2,001 patients): nodes staged correctly in 96%; fewer positive nodes and better disease-free survival in intermediate and thick melanomas; no overall survival gain.

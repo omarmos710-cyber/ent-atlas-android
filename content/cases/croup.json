@@ -3,7 +3,7 @@
  "facts": {
   "sm1": "Six acute inflammatory conditions of the larynx: acute laryngitis (whole larynx), epiglottitis (supraglottis), croup (subglottis), bacterial tracheitis (trachea), laryngeal diphtheria and laryngeal oedema",
   "la1": "Acute laryngitis: usually viral after a cold with secondary bacterial invasion, also measles, chickenpox, whooping cough, candida with inhaled steroids; non-infective from vocal abuse, allergy, irritants, burns, reflux, intubation; abrupt hoarseness, pain after talking, dry night cough; early red supraglottis with white true folds, later red swollen folds with sticky mucus, submucosal haemorrhage after vocal abuse; breathlessness is not a feature",
-  "la2": "Laryngitis treatment: voice rest (not whispering), no smoking or alcohol, hydration, steam; antibiotics only for secondary bacterial infection; PPI if reflux; steroids not routine (Cochrane: antibiotics give no meaningful benefit), kept for burns and professional voice users who must perform; most settle in one to two weeks; hoarseness beyond three weeks needs laryngoscopy (urgent if over 45, NICE NG12); acute membranous laryngitis must be told from diphtheria by swab and culture",
+  "la2": "Laryngitis treatment: voice rest (not whispering), no smoking or alcohol, hydration, steam; antibiotics only for secondary bacterial infection; PPI if reflux; steroids not routine (Cochrane: antibiotics give no meaningful benefit), kept for burns and professional voice users who must perform; most settle in one to two weeks; hoarseness beyond three weeks needs laryngoscopy (urgent if 45 or over, NICE NG12); acute membranous laryngitis must be told from diphtheria by swab and culture",
   "ep1": "Epiglottitis: classically children two to seven years from H. influenzae type b, now rare in children since Hib vaccination and seen mostly in adults (streptococci, staphylococci); supraglottic swelling acts as a ball valve",
   "ep2": "Epiglottitis features: abrupt onset over hours, high fever, toxicity; children with stridor, tripod posture, drooling, muffled voice, usually no cough; adults with severe sore throat and odynophagia out of proportion to a normal oropharynx, hot-potato voice, hyoid tenderness",
   "ep3": "In a child do not upset: no tongue depressor, examination, cannula, lying down or unaccompanied radiology; keep with parent, oxygen without struggle, theatre with experienced anaesthetist and ENT surgeon ready for tracheostomy, gaseous induction",
@@ -12,7 +12,7 @@
   "ep6": "Adult epiglottitis: about 1 in 9 need an airway intervention; epiglottic abscess, stridor or diabetes predict it (meta-analysis of 30 studies); complications airway obstruction, septicaemia, abscess",
   "cr1": "Croup: commonest acute stridor in children six months to three years, boys, autumn and winter; parainfluenza (type 1 most often, also 2 and 3), also RSV, influenza, adenovirus, metapneumovirus, SARS-CoV-2; subglottic swelling inside the rigid cricoid; cold then hoarseness, barking cough and stridor worse at night, low fever, not toxic; recession and tachypnoea mean more obstruction; restlessness, rising pulse, pallor, cyanosis, exhaustion are late signs; steeple sign on AP film; clinical diagnosis without tests",
   "cr2": "Croup treatment: dexamethasone 0.15 mg/kg orally single dose for every child (up to 0.6 mg/kg in severe), or prednisolone, or nebulised budesonide 2 mg if vomiting; moderate to severe: humidified oxygen, steroid and nebulised adrenaline 1:1000 0.4 ml/kg (maximum 5 ml), acting in minutes and lasting about 2 hours, so observe at least 2 to 3 hours and admit; severe failing croup: intubation with a smaller tube; antibiotics, steam and cough medicines do not help",
-  "cr3": "Evidence: steroids improve croup within two hours, halve return visits and readmissions and shorten stay (Cochrane, 43 trials); nebulised adrenaline helps at 30 minutes but not at two to six hours",
+  "cr3": "Evidence: steroids improve croup within two hours, halve return visits and readmissions and shorten stay (Cochrane, 45 trials); nebulised adrenaline helps at 30 minutes but not at two to six hours",
   "cr4": "Spasmodic croup: sudden nocturnal attacks without fever in a well child, settling by morning, allergic or reflux-related; recurrent croup, croup under six months or croup that will not settle needs microlaryngoscopy and bronchoscopy when well for subglottic stenosis, cyst, haemangioma or cleft; subglottic haemangioma mimics croup in the first six months, improving briefly with each steroid course, with beard-distribution skin haemangioma; prematurity and intubation suggest stenosis or cyst; trisomy 21 has a small subglottis",
   "bt1": "Bacterial tracheitis: rare serious infection (S. aureus, streptococci, pneumococcus) after viral croup; high fever, toxicity, stridor, thick secretions, no response to croup treatment; bronchoscopy shows membranes and slough; repeated bronchoscopic removal, intubation, IV ceftriaxone with flucloxacillin (vancomycin if MRSA) for 10 to 14 days; pneumonia often follows",
   "dp1": "Laryngeal diphtheria: unimmunised children under ten, usually spreading from faucial diphtheria; insidious, low fever but marked toxaemia, hoarseness, croupy cough, stridor, adherent grey-white membrane that bleeds when lifted, bull neck; exotoxin causes myocarditis and palatal, pharyngeal, ocular and diaphragmatic paralysis",
@@ -63,7 +63,7 @@
       "No treatment; it is viral"
      ],
      "a": 0,
-     "ex": "Every child gets a single dose of oral dexamethasone 0.15 mg/kg (up to 0.6 mg/kg in severe croup; the lower dose appears as effective), or prednisolone, or nebulised budesonide 2 mg if vomiting; mild croup is observed and most go home. A Cochrane review of 43 trials found glucocorticoids improved croup within two hours, with the effect lasting at least 24 hours, halved return visits and readmissions and shortened hospital stay. Antibiotics (unless secondary infection), steam and cough medicines are not helpful.",
+     "ex": "Every child gets a single dose of oral dexamethasone 0.15 mg/kg (up to 0.6 mg/kg in severe croup; the lower dose appears as effective), or prednisolone, or nebulised budesonide 2 mg if vomiting; mild croup is observed and most go home. A Cochrane review of 45 trials found glucocorticoids improved croup within two hours, with the effect still seen at 24 hours (very uncertain evidence), halved return visits and readmissions and shortened hospital stay. Antibiotics (unless secondary infection), steam and cough medicines are not helpful.",
      "no": [
       null,
       "He has stridor only when crying, with no recession: mild croup.",
@@ -414,7 +414,7 @@
       "PPI for eight weeks first; reflux"
      ],
      "a": 0,
-     "ex": "Breathlessness is not a feature of simple laryngitis and suggests another diagnosis. Hoarseness persisting beyond three weeks, or in a smoker, needs laryngoscopy, with urgent referral if over 45 with persistent hoarseness (NICE NG12). A pyogenic membrane on the larynx (acute membranous laryngitis) must be distinguished from diphtheria by swab and culture.",
+     "ex": "Breathlessness is not a feature of simple laryngitis and suggests another diagnosis. Hoarseness persisting beyond three weeks, or in a smoker, needs laryngoscopy, with urgent referral if 45 or over with persistent hoarseness (NICE NG12). A pyogenic membrane on the larynx (acute membranous laryngitis) must be distinguished from diphtheria by swab and culture.",
      "no": [
       null,
       "Hoarseness beyond three weeks needs laryngoscopy.",
@@ -472,7 +472,7 @@
       "The same low antitoxin dose for every case"
      ],
      "a": 0,
-     "ex": "Antitoxin as a single IV dose of 20,000 to 100,000 units by severity and duration (laryngeal disease, a bull neck or more than three days of illness at the top end), without routine sensitivity testing and with anaphylaxis treatment ready; a macrolide (azithromycin or erythromycin), or penicillin, for 14 days (WHO 2024); airway by intubation after laryngoscopy and removal of membrane, or tracheostomy; strict bed rest for two to four weeks with cardiac monitoring; isolation and immunisation of contacts.",
+     "ex": "Antitoxin as a single IV dose of 20,000 to 100,000 units by severity and duration (20,000 if under 48 hours and confined to the throat or larynx, 40,000 if nasopharyngeal, 80,000 or more if over 48 hours or with a bull neck, respiratory distress or shock), without routine sensitivity testing and with anaphylaxis treatment ready; a macrolide (azithromycin or erythromycin), or penicillin, for 14 days (WHO 2024); airway by intubation after laryngoscopy and removal of membrane, or tracheostomy; strict bed rest for two to four weeks with cardiac monitoring; isolation and immunisation of contacts.",
      "no": [
       null,
       "Antitoxin is essential.",
@@ -509,7 +509,7 @@
      "sec": "Laryngeal diphtheria"
     }
    ],
-   "take": "A toxaemic, unimmunised child with a grey membrane that bleeds and a bull neck has diphtheria. Give antitoxin on suspicion, with penicillin, airway care and strict bed rest because of myocarditis."
+   "take": "A toxaemic, unimmunised child with a grey membrane that bleeds and a bull neck has diphtheria. Give antitoxin on suspicion, with a macrolide, airway care and strict bed rest because of myocarditis."
   },
   {
    "id": "cr6",

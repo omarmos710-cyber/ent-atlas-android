@@ -95,9 +95,9 @@ const RULES=[
   rule:"1 mg per 100 units of heparin given in the previous 2 to 3 hours, maximum 50 mg, slowly intravenously.",
   fn:(kg,m,x)=>x.hep?{lines:[["Dose",r1(Math.min(x.hep/100,50))+" mg"+(x.hep/100>50?" (capped at 50 mg)":"")],["Rate","slow intravenous injection over about 10 minutes"]]}:{lines:[["Enter heparin units",""]]}},
 
- {id:"propr",g:"Special",d:"Propranolol",art:"dr_propr",ind:"Infantile haemangioma",k:"fn",maxAge:60,
-  rule:"Start 1 mg/kg/day in 3 divided doses, increase over 1 to 2 weeks to 2 mg/kg/day (up to 3 mg/kg/day) in 2 or 3 divided doses, with feeds.",
-  fn:kg=>({lines:[["Starting dose",r1(kg/3)+" mg three times daily (1 mg/kg/day)"],["Target",r1(2*kg/3)+" mg three times daily (2 mg/kg/day)"],["Maximum",r1(3*kg/2)+" mg twice daily (3 mg/kg/day)"],["With","feeds; stop if not feeding or unwell"]]})},
+ {id:"propr",g:"Special",d:"Propranolol",art:"dr_propr",ind:"Infantile haemangioma",k:"fn",minAge:1,maxAge:60,minWt:2,
+  rule:"Start 1 mg/kg/day in 3 divided doses, increase over 1 to 2 weeks to 2 mg/kg/day (up to 3 mg/kg/day) in 2 or 3 divided doses, with feeds. Not in preterm babies before a corrected age of 5 weeks, under 2 kg, or with asthma or previous bronchospasm. Licensed to start from 5 weeks to 5 months of age.",
+  fn:kg=>({lines:[["Starting dose",r1(kg/3)+" mg three times daily (1 mg/kg/day)"],["Target",r1(2*kg/3)+" mg three times daily (2 mg/kg/day)"],["Maximum",r1(3*kg/2)+" mg twice daily (3 mg/kg/day)"],["With","feeds; stop if not feeding, unwell or wheezing"],["Do not use","before a corrected age of 5 weeks, under 2 kg, or with asthma or previous bronchospasm"]]})},
  {id:"la",g:"Local anaesthetic",d:"Local anaesthetic maximum dose",art:"dr_lido",ind:"Lidocaine, bupivacaine, levobupivacaine, prilocaine, cocaine; combined use",k:"la",
   rule:"Lidocaine plain 3 mg/kg (maximum 200 mg), with adrenaline 7 mg/kg (maximum 500 mg); bupivacaine 2 mg/kg (maximum 150 mg); levobupivacaine 2 mg/kg (maximum 150 mg); prilocaine 6 mg/kg (maximum 400 mg); cocaine topical 1.5 mg/kg (maximum 100 mg). Doses of different agents are additive as fractions of each maximum."},
 ];
