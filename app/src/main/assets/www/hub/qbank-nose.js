@@ -176,7 +176,7 @@ m:[["Test for CSF in rhinorrhoea?",["Beta-2 transferrin","Glucose","Protein","So
  ["Repair?",["Endoscopic repair with graft","Open craniotomy always","Packing","Antibiotics"],0,"High success."],
  ["Localisation?",["High-resolution CT and MRI cisternography","X-ray","Ultrasound","None"],0,"Find defect."],
  ["Intrathecal fluorescein?",["Localises leak during surgery","Diagnoses meningitis","Tests smell","Treats"],0,"Off-label."]],
-c:[["Halo sign?","CSF ring on gauze; not specific."],["Commonest site of spontaneous leak?","Lateral lamella of the cribriform plate or sphenoid."],["Meningitis risk?","High; vaccinate."],["Conservative?","Bed rest, head up, avoid straining, lumbar drain."],["Graft materials?","Fascia, fat, mucosa, nasoseptal flap."],["Post-repair?","Avoid nose blowing."]],
+c:[["Halo sign?","CSF ring on gauze; not specific."],["Commonest site of spontaneous leak?","Cribriform plate, ethmoid roof or lateral sphenoid recess."],["Meningitis risk?","High; vaccinate."],["Conservative?","Bed rest, head up, avoid straining, lumbar drain."],["Graft materials?","Fascia, fat, mucosa, nasoseptal flap."],["Post-repair?","Avoid nose blowing."]],
 v:[["How do you manage traumatic CSF rhinorrhoea?",["Confirm","Conservative","Lumbar drain","Repair if persists"]],
  ["How do you confirm CSF?",["Beta-2 transferrin","Beta-trace","Glucose unreliable","Imaging"]]],
 e:[["Discuss CSF rhinorrhoea.",["Causes","Features","Diagnosis","Localisation","Treatment","Complications"]]],
@@ -186,7 +186,7 @@ k:[{t:"Dripping nose",s:"An obese woman has clear watery discharge from the righ
  ["Treatment?",["Endoscopic repair","Antibiotics","Steroids","Observation"],0,"Repair."]]}]});
 
 QB_("facefx",{
-m:[["Le Fort I fracture separates?",["Maxilla from the palate (horizontal)","Pyramid","Zygoma","Mandible"],0,"Floating palate."],
+m:[["Le Fort I fracture separates?",["Palate and upper teeth from the midface","Nasal pyramid","Zygoma","Mandible"],0,"Floating palate."],
  ["Le Fort III is?",["Craniofacial dysjunction","Pyramidal","Horizontal","Mandibular"],0,"Face separated from skull."],
  ["Blow-out fracture of orbit floor causes?",["Diplopia on upward gaze, enophthalmos","Proptosis","Loss of smell","Deafness"],0,"Inferior rectus entrapment."],
  ["Nasal fracture is reduced within?",["About 2 weeks","1 day","2 months","Never"],0,"After swelling subsides."],

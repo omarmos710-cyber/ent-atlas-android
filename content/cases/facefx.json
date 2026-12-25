@@ -15,7 +15,7 @@
   "zy1": "Zygomatic (tripod) fracture, the second commonest: separation at frontal, temporal and maxillary attachments, rotated in and back; flat cheek, infraorbital step, infraorbital numbness, trismus from pressure on the coronoid, slanted palpebral fissure, diplopia from inferior rectus entrapment, lid emphysema after blowing; CT",
   "zy2": "Only displaced zygoma fractures are treated: Gillies temporal or intraoral elevation, or open reduction and plating at frontozygomatic suture, infraorbital rim and zygomaticomaxillary buttress, repairing the floor if needed; an arch fracture breaks in three places, gives a dimple and trismus, and is elevated through a Gillies incision deep to temporalis fascia, usually stable",
   "bo1": "Blow-out fracture: an object larger than the orbit raises pressure and the floor gives way, herniating fat and inferior rectus into the maxillary sinus with the rim intact; bruising, diplopia on upgaze, enophthalmos and lowered eye once swelling settles, cheek and lip numbness",
-  "bo2": "Coronal CT; forced duction test separates entrapment from nerve or muscle injury; ophthalmology for globe injury; a child's white-eyed trapdoor fracture with vagal symptoms (vomiting, nausea, bradycardia) needs release within 24 to 48 hours",
+  "bo2": "Coronal CT; forced duction test separates entrapment from nerve or muscle injury; ophthalmology for globe injury; a child's white-eyed trapdoor fracture with vagal symptoms (vomiting, nausea, bradycardia) needs release within hours if the oculocardiac reflex persists, otherwise within 24 hours",
   "bo3": "Adults: surgery within about two weeks for persistent diplopia with entrapment, enophthalmos over about 2 mm, or a defect over half the floor; lower lid, transconjunctival or endoscopic approach, free tissue, reconstruct with titanium mesh, bone or synthetic plate",
   "lf1": "Le Fort I: transverse above the palate, tooth-bearing segment moves; II: pyramidal through nasal root, lacrimal, orbital floor, nose and maxilla move together; III: craniofacial dysjunction, whole midface moves; all cross the pterygoid plates",
   "lf2": "Maxillary fracture features: anterior open bite, elongated flat dish face, mobile maxilla, CSF rhinorrhoea in Le Fort II and III, bilateral periorbital bruising, numbness, airway compromise as the maxilla slides back; secure airway (tracheostomy may be needed), maxillomandibular fixation, plates along the buttresses",
@@ -32,10 +32,10 @@
   "cu_n3": "Children nasal: greenstick, septal growth peaks, closed reduction safe, defer open; infants under 6 months silicone tubes; septal haematoma kills cartilage within 3 days, abscess 6 to 7 days; complications 10%; follow a year",
   "cu_no": "NOE telescopes into ethmoids; canthal fragment drifts lateral slowly; intercanthal distance about 30 mm, 45 mm clear telecanthus; bowstring test; Markowitz I single fragment plate, II comminuted fixable, III tendon detached; transnasal fixation through posterior lacrimal crest; restore dorsal height",
   "cu_zy": "Lateral orbital rim at globe equator so backward zygoma enlarges orbit, enophthalmos; fixation matches force: single plate at zygomaticomaxillary buttress, add infraorbital rim and lateral orbit (sphenoid alignment), coronal flap for multiple; check floor after reduction",
-  "cu_or": "Blow-out rims intact walls broken; SOF syndrome III IV V1 VI urgent surgery; forced duction; surgery within about two weeks for persistent diplopia with entrapment, enophthalmos over 2 mm, defect over half floor or 1 cm2; rebuild posterior medial bulge, return fat; materials titanium, porous polyethylene, calvarium; overcorrect enophthalmos slightly",
+  "cu_or": "Blow-out rims intact walls broken; SOF syndrome III IV V1 VI urgent CT, decompress if bone or haematoma compresses it; forced duction; surgery within about two weeks for persistent diplopia with entrapment, enophthalmos over 2 mm, defect over half floor or 1 cm2; rebuild posterior medial bulge, return fat; materials titanium, porous polyethylene, calvarium; overcorrect enophthalmos slightly",
   "cu_mx": "Le Fort cross septum and pterygoids, mixed levels; I rebuild four vertical buttresses, two screws each side; impaction: MMF can pull teeth into apparent bite with impacted maxilla, open bite on release, disimpact with Rowe forceps; defects over 5 mm bone graft; palatal splint",
   "cu_md1": "Mandible: condylar neck weak, angle weak with third molar; inferior alveolar nerve dips below mental foramen; edentulous nerve near crest; tension upper border, compression lower; Champy monocortical miniplates vs AO compression plate with arch bar first; load bearing reconstruction plates with three or four bicortical screws for comminution and atrophy",
-  "cu_md2": "By site: symphysis two lag screws or two plates; angle one oblique-line miniplate vs two (infection 3.1% vs 26.3%); subcondylar mostly closed, MMF 7 to 10 days then physiotherapy; Zide and Kent absolute: middle fossa, bite not restorable, lateral extracapsular, foreign body; healthy tooth in line kept; atrophic jaw large load-bearing plate",
+  "cu_md2": "By site: symphysis two lag screws or two plates; angle one oblique-line miniplate or two (one series: complications 26.3% with one, 3.1% with two; meta-analyses: similar infection); subcondylar mostly closed, MMF 7 to 10 days then physiotherapy; Zide and Kent absolute: middle fossa, bite not restorable, lateral extracapsular, foreign body; healthy tooth in line kept; atrophic jaw large load-bearing plate",
   "cu_fs": "Frontal: anterior wall for appearance, posterior for cranial fossa, outflow drain or obliterate; algorithm anterior up to 4 mm observe, 4 to 6 camouflage or repair, over 6 mm repair; patent recess CT 6 weeks and 12 months, obstructed sinusotomy or obliteration; posterior mild observe, leak over 5 to 7 days repair; severe cranialise; Stanley and Becker; leak stopping may hide herniated brain",
   "cu_c1": "Children 15% of fractures; abuse about 2%; cranium to face 8:1 at birth; greenstick; C-spine 1 to 2%; OPG 92% mandible, low-dose CT; repair within about 7 days, mandible 48 hours; MMF by dentition, splints under 2; titanium migrates 12 to 14%, resorbable bulkier, not load-bearing",
   "cu_c2": "Children by site: frontal posterior table more often; roof under 7 years conservative; trapdoor white-eyed blow-out, oculocardiac reflex bradycardia, nausea predicts entrapment, repair within hours, transconjunctival; zygoma commonest midface in teens; NOE 1 to 8%; septal haematoma commoner bilateral, drain urgently; teeth account before anaesthesia; mandible condylar under 12, conservative many"
@@ -223,17 +223,17 @@
      "q": "How urgent is surgery?",
      "o": [
       "Within about two weeks",
-      "Release within 24 to 48 hours",
+      "Urgent release, within hours",
       "Only if diplopia persists at six months",
       "Never in children",
       "Steroids alone"
      ],
      "a": 1,
-     "ex": "A trapdoor fracture with a trapped muscle and vagal symptoms needs release within 24 to 48 hours. Coronal CT shows the fracture, a forced duction (traction) test distinguishes mechanical entrapment from nerve or muscle injury, and ophthalmology reviews the globe.",
+     "ex": "A trapdoor fracture with a trapped muscle and vagal symptoms needs urgent release: within hours if the oculocardiac reflex persists, otherwise within 24 hours. Coronal CT shows the fracture, a forced duction (traction) test distinguishes mechanical entrapment from nerve or muscle injury, and ophthalmology reviews the globe.",
      "no": [
       "That is the adult timing; a trapdoor needs earlier release.",
       null,
-      "A trapped muscle becomes ischaemic; release is needed within 24 to 48 hours.",
+      "A trapped muscle becomes ischaemic; it is released within hours, not months.",
       "Trapdoor fractures need release.",
       "The muscle must be freed."
      ],
@@ -276,7 +276,7 @@
      "sec": "Orbital floor blow-out fracture"
     }
    ],
-   "take": "A child with a quiet eye, vomiting and bradycardia after a blow has a trapdoor blow-out: release within 24 to 48 hours. In adults, repair within two weeks for entrapment, enophthalmos over about 2 mm, or a large floor defect."
+   "take": "A child with a quiet eye, vomiting and bradycardia after a blow has a trapdoor blow-out: release it within hours, and always within 24. In adults, repair within two weeks for entrapment, enophthalmos over about 2 mm, or a large floor defect."
   },
   {
    "id": "ff3",
@@ -917,7 +917,7 @@
      "sec": "Zygomatic (tripod) fracture"
     }
    ],
-   "take": "A zygoma comminuted at the buttress needs the infraorbital rim and lateral orbit as extra references (three-point fixation). A floor defect over 1 cm² or enophthalmos over 2 mm needs repair, and superior orbital fissure syndrome needs urgent surgery."
+   "take": "A zygoma comminuted at the buttress needs the infraorbital rim and lateral orbit as extra references (three-point fixation). A floor defect over 1 cm² or enophthalmos over 2 mm needs repair, and superior orbital fissure syndrome needs urgent CT, with decompression if bone or haematoma compresses it."
   },
   {
    "id": "cu6",

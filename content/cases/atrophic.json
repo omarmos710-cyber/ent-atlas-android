@@ -2,7 +2,7 @@
  "topic": "atrophic",
  "facts": {
   "sm1": "Infective and chronic rhinitis: acute viral (cold, influenza, exanthemas, COVID-19), bacterial and irritative (non-specific, diphtheritic, chemical), chronic simple and hypertrophic (swollen or thickened turbinates), atrophic and crusting (ozaena, sicca, caseosa)",
-  "vr1": "Common cold: droplet spread of rhinovirus, adenovirus, enteroviruses and coronaviruses; incubation one to four days, lasting two to three weeks; burning, stuffiness, sneezing, watery rhinorrhoea, low fever; mucopurulent if bacteria invade",
+  "vr1": "Common cold: droplet spread of rhinovirus, adenovirus, enteroviruses and coronaviruses; incubation one to four days, lasting one to two weeks; burning, stuffiness, sneezing, watery rhinorrhoea, low fever; coloured mucus alone does not mean bacteria",
   "vr2": "Cold management: rest, fluids, non-aspirin analgesics (aspirin increases shedding), antihistamines, short-term decongestants, antibiotics only for complications; complications sinusitis, pharyngitis, tonsillitis, otitis media, bronchitis, pneumonia; Cochrane: antibiotics no benefit, decongestants small benefit, vitamin C after onset little or none",
   "vr3": "Influenza is more severe with more bacterial complications; measles, rubella and chickenpox cause rhinitis two to three days before the rash; COVID-19 may cause sudden smell and taste loss and was followed by rhino-orbito-cerebral mucormycosis in diabetics and steroid-treated patients",
   "br1": "Non-specific bacterial rhinitis in children (pneumococcus, streptococcus, staphylococcus), sometimes with a membrane, or secondary after a cold; diphtheritic rhinitis: greyish tenacious membrane over inferior turbinate and floor that bleeds on removal, with nostril and lip excoriation; isolate, penicillin or erythromycin and antitoxin; irritative rhinitis from dust, smoke, ammonia, formalin, acid or instrumentation settles once the irritant is removed",
@@ -13,7 +13,7 @@
   "ar2": "Pathology: ciliated columnar epithelium turns squamous; glands, sinusoids and nerves atrophy; obliterative endarteritis; turbinate bone resorbed; sinuses small and thick-walled from arrested development",
   "ar3": "Features: young woman from puberty; foul smell the patient cannot detect (merciful anosmia); paradoxical obstruction from damaged sensory nerves; bleeding on crust removal; green or grey-black crusts, roomy cavities, ridge-like turbinates, visible posterior nasopharynx; septal perforation, saddle nose, atrophic pharyngitis and laryngitis, ear effusion; improves in middle age",
   "ar4": "Investigations: endoscopy after crust removal; swab culture for Klebsiella and secondary invaders; syphilis serology, ANCA, ACE and biopsy of granulation, plus history of surgery, radiotherapy or cocaine, to exclude secondary causes; blood count and ferritin; CT if needed",
-  "ar5": "Medical: warm saline or alkaline douche two or three times a day then less often, gentle crust removal; 25% glucose in glycerine to inhibit proteolytic organisms; topical antibiotic or 7 to 10 day systemic course by culture (Klebsiella often sensitive to ciprofloxacin), not long-term; mucolytics; diet with vitamins A and D, iron and protein",
+  "ar5": "Medical: warm saline or alkaline douche two or three times a day then less often, gentle crust removal; 25% glucose in glycerine to inhibit proteolytic organisms; topical antibiotic or 7 to 10 day systemic course by culture (Klebsiella often sensitive to ciprofloxacin, used only if others are unsuitable), not long-term; mucolytics; diet with vitamins A and D, iron and protein",
   "ar6": "Surgical: Young's operation closes both nostrils, reopened after six months or more (modified Young's closes partially); narrowing with implants of fat, cartilage, bone or dermis, or Lautenschlaeger medialisation; all evidence from case series",
   "ar7": "Secondary atrophic rhinitis: syphilis, lupus, leprosy, rhinoscleroma, chronic purulent sinusitis, radiotherapy, excessive turbinate surgery (empty nose syndrome); a deviated septum can cause one-sided atrophy on the wide side",
   "si1": "Rhinitis sicca: anterior septal crusting in hot, dry, dusty work (bakers, ironsmiths, goldsmiths); squamous metaplasia, crusts, ulceration, bleeding, perforation; change environment, ointment, douches, stop picking",
@@ -135,7 +135,7 @@
       "Steroid spray alone"
      ],
      "a": 1,
-     "ex": "Nasal hygiene is lifelong: warm saline or an alkaline douche two or three times a day at first, then every few days, with gentle crust removal. After crusts are removed, 25% glucose in glycerine inhibits the proteolytic organisms that cause the smell. Active infection is treated with a topical antibiotic or a 7 to 10 day systemic course chosen by culture (Klebsiella is often sensitive to ciprofloxacin), not long-term. Mucolytics and a diet rich in vitamins A and D, iron and protein help. Evidence is from case series.",
+     "ex": "Nasal hygiene is lifelong: warm saline or an alkaline douche two or three times a day at first, then every few days, with gentle crust removal. After crusts are removed, 25% glucose in glycerine inhibits the proteolytic organisms that cause the smell. Active infection is treated with a topical antibiotic or a 7 to 10 day systemic course chosen by culture (Klebsiella is often sensitive to ciprofloxacin, used only if others are unsuitable), not long-term. Mucolytics and a diet rich in vitamins A and D, iron and protein help. Evidence is from case series.",
      "no": [
       "Surgery is for failed medical care.",
       null,
@@ -302,7 +302,7 @@
       "Antiviral tablets"
      ],
      "a": 1,
-     "ex": "The common cold spreads by droplets (rhinovirus, adenovirus, enteroviruses and coronaviruses), incubates for one to four days and lasts two to three weeks. Treat with rest, fluids, non-aspirin analgesics (aspirin increases viral shedding), antihistamines and short-term decongestants; antibiotics only for bacterial complications such as sinusitis, otitis media, bronchitis and pneumonia. Cochrane reviews find no benefit from antibiotics, small benefits from decongestants in adults, and little or no benefit from vitamin C taken after onset.",
+     "ex": "The common cold spreads by droplets (rhinovirus, adenovirus, enteroviruses and coronaviruses), incubates for one to four days and usually lasts one to two weeks. Treat with rest, fluids, non-aspirin analgesics (aspirin increases viral shedding), antihistamines and short-term decongestants; antibiotics only for bacterial complications such as sinusitis, otitis media, bronchitis and pneumonia. Cochrane reviews find no benefit from antibiotics, small benefits from decongestants in adults, and little or no benefit from vitamin C taken after onset.",
      "no": [
       "Antibiotics do not help a cold.",
       null,
@@ -331,8 +331,8 @@
       "It precedes the rash by two to three days.",
       null,
       "It is more severe.",
-      "They last two to three weeks.",
-      "It means bacteria have invaded."
+      "They usually last one to two weeks.",
+      "Colour alone cannot tell a virus from bacteria."
      ],
      "f": [
       "vr3",

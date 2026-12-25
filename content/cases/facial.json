@@ -11,7 +11,7 @@
   "dx2": "House-Brackmann: I normal, II slight, III obvious with complete closure on effort, IV disfiguring with incomplete closure, V barely perceptible, VI none",
   "dx3": "Topodiagnosis: lost lacrimation (Schirmer) at or above the geniculate; lost stapedial reflex above the nerve to stapedius; lost taste above the chorda; motor only below the chorda",
   "dx4": "ENoG in complete palsy from about day 3 to 14 to 21: 90% or more degeneration predicts poor recovery; a decompression decision rests on testing within 14 days; Dhingra day 4 to 21, Lee days 3 to 12",
-  "dx5": "EMG: fibrillation at 14 to 21 days means denervation; polyphasic potentials 6 to 12 weeks before recovery; silence means lost end plates",
+  "dx5": "EMG: fibrillation at 10 to 21 days means denervation; polyphasic potentials 6 to 12 weeks before recovery; silence means lost end plates",
   "dx6": "Contrast MRI of the whole course and temporal bone CT for an atypical, slow, recurrent or bilateral palsy, or no recovery by three to four months",
   "m1": "Eye: drops by day, ointment and taping at night, sunglasses; gold or platinum lid weight, lateral tarsal strip or tarsorrhaphy if closure stays poor",
   "m2": "Decompression opens the canal at the compression; for Bell's it is controversial and must include the labyrinthine segment within two weeks",
@@ -35,12 +35,12 @@
   "tr3": "Palsy after ear surgery: remove packing and dressings first; explore a complete palsy unless continuity is certain",
   "tu1": "A slow, recurrent or twitching palsy suggests a tumour; a palsy with a parotid lump is almost always malignant; contrast MRI of the whole course",
   "bi1": "Bilateral palsy: Lyme, Guillain-Barré, sarcoidosis, leukaemia, Möbius, HIV, NF2, bilateral fractures",
-  "bi2": "Recurrent same-side palsy: tumour in about a third; Melkersson-Rosenthal (recurrent palsy, lip swelling, fissured tongue)",
+  "bi2": "Recurrent same-side palsy: tumour in about 20% (older texts a third), so image; Melkersson-Rosenthal (recurrent palsy, lip swelling, fissured tongue)",
   "hs1": "Hemifacial spasm: all facial muscles and platysma contract together, usually from a vascular loop at the brainstem; botulinum toxin or microvascular decompression",
   "pit": "Pitfalls: Bell's palsy without examining the ear and parotid, forgetting eye care, missing a slow or recurrent palsy, not recording timing after trauma",
   "cu_gr": "House-Brackmann designed for chronic dysfunction, agreement 33 to 80%; FNGS 2.0 for acute; Sunnybrook regional, eFACE; Sunderland I to V, mixed",
-  "cu_et": "About 6000 axons; distal nerve conducts 3 to 5 days, no test separates block from degeneration in first 72 hours; tests only in complete palsy; ENoG day 3 to 14 to 21; NET over 3.5 mA; MST absent 86% incomplete; ENoG over 90% within 14 days; EMG voluntary units despite ENoG over 90% mean dyssynchrony good; fibrillations 10 to 14 days; polyphasic before recovery; ENoG test-retest 20%",
-  "cu_dp": "Decompression protocol: complete palsy, ENoG over 90% within 14 days and no voluntary units, middle fossa, HB I or II 91% vs 58% (or 42%) controls; not randomised, few operate, not routinely recommended; transmastoid abandoned; after repair no polyphasics or movement by 15 to 18 months failed",
+  "cu_et": "About 6000 axons; distal nerve conducts 3 to 5 days, no test separates block from degeneration in first 72 hours; tests only in complete palsy; ENoG day 3 to 14 to 21; NET over 3.5 mA; MST absent 86% incomplete; ENoG over 90% within 14 days; EMG voluntary units despite ENoG over 90% mean dyssynchrony good; fibrillations 10 to 21 days; polyphasic before recovery; ENoG test-retest 20%",
+  "cu_dp": "Decompression protocol: complete palsy, ENoG over 90% within 14 days and no voluntary units, middle fossa, HB I or II 91% vs 42% controls (58% did poorly); not randomised, few operate, not routinely recommended; transmastoid abandoned; after repair no polyphasics or movement by 15 to 18 months failed",
   "cu_mr": "MRI with contrast not for typical Bell's; for second same-side palsy, isolated branch, other cranial nerves, slow onset, no recovery by 3 months; Bell's and Hunt linear enhancement geniculate, tumour nodular; block at meatal foramen 94%",
   "cu_ey": "Eye: lubricants, ointment, taping, moisture chamber; tarsorrhaphy for insensate cornea; platinum weight sized with trial kit, not a blink; corneal neurotisation sural graft; lower lid vector, lateral tarsal strip, canthopexy, spacer grafts",
   "cu_mo": "Monitoring standard for CPA tumours, cost-effective in mastoid surgery, unproven in primary parotid; no relaxant; normal nerve 0.03 to 0.1 mA, none at 1.0 mA means not there; distal stimulation works 72 hours so stimulate proximally; brainstem threshold 0.1 mA or less good, 2 to 3 mA poor; A-trains linked to weakness; silence does not guarantee safety; MEP ratio over 50% good",
@@ -181,7 +181,7 @@
       "Only intravenously"
      ],
      "a": 1,
-     "ex": "An antiviral alone does not help. Added to steroids it may slightly reduce incomplete recovery (low-certainty evidence), so it is an option, not a rule, mainly in severe or complete palsy. A Cochrane review found steroids reduce incomplete recovery by about a third.",
+     "ex": "An antiviral alone does not help. Added to steroids it may make little or no difference to recovery (low-certainty evidence) but probably reduces late synkinesis, so it is an option, not a rule, mainly in severe or complete palsy. A Cochrane review found steroids reduce incomplete recovery by about a third.",
      "no": [
       "Never give an antiviral alone.",
       null,
@@ -206,11 +206,11 @@
       "They decide the steroid dose"
      ],
      "a": 1,
-     "ex": "Electroneuronography compares the compound muscle response on the two sides in a complete palsy, between about day 3 and day 14 to 21. Degeneration of 90% or more predicts a poor recovery. The books differ on the window: Dhingra gives day 4 to 21, Lee days 3 to 12 when deciding on decompression. EMG fibrillation potentials at 14 to 21 days mean denervation, and polyphasic potentials appear 6 to 12 weeks before visible recovery. Decompression for Bell's palsy is controversial, and if done, must include the labyrinthine segment within two weeks.",
+     "ex": "Electroneuronography compares the compound muscle response on the two sides in a complete palsy, between about day 3 and day 14 to 21. Degeneration of 90% or more predicts a poor recovery. The books differ on the window: Dhingra gives day 4 to 21, Lee days 3 to 12 when deciding on decompression. EMG fibrillation potentials at 10 to 21 days mean denervation, and polyphasic potentials appear 6 to 12 weeks before visible recovery. Decompression for Bell's palsy is controversial, and if done, must include the labyrinthine segment within two weeks.",
      "no": [
       "They give prognosis in complete palsy.",
       null,
-      "Fibrillation appears at 14 to 21 days.",
+      "Fibrillation appears at 10 to 21 days.",
       "ENoG is for complete palsy.",
       "Steroid dosing is not decided by these tests."
      ],
@@ -628,7 +628,7 @@
       "Lyme disease"
      ],
      "a": 1,
-     "ex": "A palsy that recurs on the same side has a tumour behind it in about a third of cases. Melkersson-Rosenthal syndrome combines recurrent palsy, lip swelling and a fissured tongue.",
+     "ex": "A palsy that recurs on the same side has a tumour behind it in about 20% of cases (older texts say a third), so image it. Melkersson-Rosenthal syndrome combines recurrent palsy, lip swelling and a fissured tongue.",
      "no": [
       "The lip and tongue signs point to a syndrome, and recurrence needs a tumour excluded.",
       null,
@@ -832,7 +832,7 @@
       "None before 72 h; transmastoid decompression is right"
      ],
      "a": 0,
-     "ex": "The facial nerve has about 6000 axons; after injury the distal nerve still conducts for 3 to 5 days until Wallerian degeneration, so no test separates block from degeneration in the first 72 hours. Tests help only in complete palsy, until recovery starts. ENoG (amplitude at the nasolabial fold after supramaximal stimulation) is meaningful from about day 3 to 14 to 21; concern at over 90% degeneration within 14 days. Voluntary EMG units despite ENoG over 90% mean dyssynchrony with a good outlook; fibrillations from 10 to 14 days mean degeneration; polyphasic potentials herald reinnervation. Nerve excitability difference over 3.5 mA; maximal stimulation absent predicts incomplete recovery in 86%. ENoG test-retest error up to 20%. Decompression protocol: complete palsy, ENoG over 90% within 14 days and no voluntary units: middle fossa decompression gave HB I or II in 91% against 58% (42% in another chapter) of controls; not randomised; few surgeons operate; not routinely recommended. Transmastoid decompression cannot reach the meatal foramen (0.68 mm), the site of block (94%). House-Brackmann is for chronic dysfunction; FNGS 2.0 or Sunnybrook for acute.",
+     "ex": "The facial nerve has about 6000 axons; after injury the distal nerve still conducts for 3 to 5 days until Wallerian degeneration, so no test separates block from degeneration in the first 72 hours. Tests help only in complete palsy, until recovery starts. ENoG (amplitude at the nasolabial fold after supramaximal stimulation) is meaningful from about day 3 to 14 to 21; concern at over 90% degeneration within 14 days. Voluntary EMG units despite ENoG over 90% mean dyssynchrony with a good outlook; fibrillations from 10 to 21 days mean degeneration; polyphasic potentials herald reinnervation. Nerve excitability difference over 3.5 mA; maximal stimulation absent predicts incomplete recovery in 86%. ENoG test-retest error up to 20%. Decompression protocol: complete palsy, ENoG over 90% within 14 days and no voluntary units: middle fossa decompression gave HB I or II in 91% against 42% of controls (58% did poorly); not randomised; few surgeons operate; not routinely recommended. Transmastoid decompression cannot reach the meatal foramen (0.68 mm), the site of block (94%). House-Brackmann is for chronic dysfunction; FNGS 2.0 or Sunnybrook for acute.",
      "no": [
       null,
       "Distal nerve conducts 3 to 5 days.",

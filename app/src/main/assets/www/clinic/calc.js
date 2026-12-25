@@ -21,8 +21,8 @@ const RULES=[
   rule:"Up to 10 kg: 10 mg/kg (maximum 30 mg/kg a day). Over 10 and up to 50 kg: 15 mg/kg (maximum 60 mg/kg a day). Over 50 kg: 1 g (maximum 4 g a day, or 3 g a day with risk factors for hepatotoxicity). Interval at least 4 hours."},
  {id:"ibu_po",g:"Analgesia",d:"Ibuprofen",art:"dr_nsaid",ind:"Oral, child or adult",k:"kg",per:10,u:"mg",max:400,freq:"every 6 to 8 hours (three or four times daily)",maxday:{per:30,max:2400},minAge:3,minWt:5,conc:[["100 mg/5 ml",20]],
   rule:"10 mg/kg per dose (maximum 400 mg), three or four times daily, maximum 30 mg/kg a day (maximum 2.4 g). From 3 months and 5 kg."},
- {id:"morph_po",g:"Analgesia",d:"Morphine (oral immediate-release)",art:"dr_opioid",ind:"Child 1 to 12 years, severe pain, monitored",k:"kg",per:0.2,u:"mg",max:10,freq:"every 4 hours if needed",minAge:12,maxAge:144,conc:[["10 mg/5 ml",2]],
-  rule:"200 micrograms/kg per dose (maximum 10 mg), every 4 hours as needed; reduce by about half in obstructive sleep apnoea; monitored setting."},
+ {id:"morph_po",g:"Analgesia",d:"Morphine (oral immediate-release)",art:"dr_opioid",ind:"Child 1 to 12 years, severe pain, monitored",k:"fn",minAge:12,maxAge:144,fn:(kg,m)=>{const c=m>=72?10:5,q=0.2*kg,d=Math.min(q,c);return{lines:[["Dose",r1(d)+" mg"+(q>c?" (capped at the "+c+" mg maximum)":"")+" (0.2 mg/kg)"],["Volume of 10 mg/5 ml",rm(d/2)+" ml"],["Frequency","every 4 hours if needed"]]}},
+  rule:"200 micrograms/kg per dose (maximum 5 mg at 1 to 5 years, 10 mg at 6 to 12 years), every 4 hours as needed; reduce by about half in obstructive sleep apnoea; monitored setting."},
  {id:"ondan",g:"Analgesia",d:"Ondansetron",art:"dr_ponv",ind:"Post-operative nausea, intravenous",k:"kg",per:0.1,u:"mg",max:4,freq:"single dose, may repeat after 8 hours",minAge:1,conc:[["2 mg/ml",2]],
   rule:"100 micrograms/kg (maximum 4 mg) as a single dose."},
 

@@ -4288,7 +4288,7 @@ C("cl-nose","What is Ohngren's line?","Medial canthus to angle of mandible; tumo
 C("cl-mouth","Paradise criteria for tonsillectomy?","7 in 1 year, 5 per year for 2, 3 per year for 3.");_clTag(CARDS,"tonsil");
 C("cl-mouth","What's Lemierre's syndrome?","Jugular thrombophlebitis with septic emboli, usually Fusobacterium.");_clTag(CARDS,"tonsil");
 C("cl-mouth","Why is danger space important?","It runs from skull base to diaphragm.");_clTag(CARDS,"deepneck");
-C("cl-mouth","AHI for severe OSA?","Over 30.");_clTag(CARDS,"osa");
+C("cl-mouth","AHI for severe OSA?","30 or more.");_clTag(CARDS,"osa");
 C("cl-mouth","Where does nasopharyngeal carcinoma most often arise?","Fossa of Rosenmüller.");_clTag(CARDS,"npc");
 C("cl-mouth","Trotter's triad?","Conductive hearing loss, palatal immobility and trigeminal neuralgia.");_clTag(CARDS,"npc");
 C("cl-mouth","Virus for oropharyngeal cancer?","HPV, especially 16.");_clTag(CARDS,"tonsil_ca");
@@ -4428,15 +4428,15 @@ C("cl-ear","Middle ear landmarks?","Cochleariform process, oval window, lateral 
 C("cl-ear","EMG's first sign of recovery?","Polyphasic reinnervation potentials, 6–12 weeks before clinical movement.");_clTag(CARDS,"facial");
 C("cl-ear","What's Melkersson syndrome?","Recurrent facial palsy, lip swelling and fissured tongue.");_clTag(CARDS,"facial");
 C("cl-ear","Cause of crocodile tears?","Faulty regeneration of parasympathetic fibres to the lacrimal gland.");_clTag(CARDS,"facial");
-C("cl-ear","What does recurrent palsy on the same side suggest?","Tumour, in about 30%.");_clTag(CARDS,"facial");
+C("cl-ear","What does recurrent palsy on the same side suggest?","Tumour, in about 20 to 30%: image with contrast MRI.");_clTag(CARDS,"facial");
 C("cl-ear","Which fracture typically has immediate facial palsy?","Transverse.");_clTag(CARDS,"tbfx");
 C("cl-ear","Which nerve is usually the first after VIII in a growing schwannoma?","Trigeminal: reduced corneal reflex.");_clTag(CARDS,"vs");
 C("cl-ear","Significant inter-aural wave V difference?","Over 0.2 ms.");_clTag(CARDS,"vs");
 C("cl-ear","What share of CP angle tumours are schwannomas?","About 80%.");_clTag(CARDS,"vs");
 C("cl-ear","Which bony landmark separates glomus jugulare from tympanicum on CT?","Caroticojugular spine, eroded in jugulare.");_clTag(CARDS,"tumear");
 C("cl-ear","Which nerve does glomus tympanicum relate to?","Jacobson's nerve.");_clTag(CARDS,"tumear");
-C("cl-ear","Rule of tens in paraganglioma?","About 10% familial and 10% multicentric.");_clTag(CARDS,"tumear");
-C("cl-ear","What urine tests check secretion?","VMA and metanephrines.");_clTag(CARDS,"tumear");
+C("cl-ear","Rule of tens in paraganglioma?","Old rule: 10% familial, 10% multicentric. Now about a third are hereditary, so test every patient.");_clTag(CARDS,"tumear");
+C("cl-ear","What urine tests check secretion?","24-hour urinary fractionated metanephrines (or plasma free metanephrines). VMA is less accurate.");_clTag(CARDS,"tumear");
 C("cl-ear","Treatment of temporal bone carcinoma?","Surgery and radiotherapy.");_clTag(CARDS,"tumear");
 C("cl-ear","Commonest inner ear anomaly?","Scheibe dysplasia.");_clTag(CARDS,"deaf");
 C("cl-ear","Which anomaly has no bony or membranous labyrinth?","Michel aplasia.");_clTag(CARDS,"deaf");
@@ -4488,7 +4488,7 @@ C("cl-ear","Which SDH shows multiple tumours with paternal inheritance?","SDHD."
 C("cl-ear","Tumour mimicking Ménière's in VHL?","Endolymphatic sac tumour.");_clTag(CARDS,"tumear");
 C("cl-ear","Which tumour has physaliferous cells?","Chordoma.");_clTag(CARDS,"tumear");
 C("cl-ear","When do you embolise glomus tumours?","24–48 hours before surgery.");_clTag(CARDS,"tumear");
-C("cl-ear","Commonest tumour of the temporal bone in children?","Rhabdomyosarcoma.");_clTag(CARDS,"tumear");
+C("cl-ear","Commonest malignant tumour of the ear in children?","Rhabdomyosarcoma.");_clTag(CARDS,"tumear");
 C("cl-ear","Why use a 512 Hz fork?","Lower is felt as vibration; higher decays too fast.");_clTag(CARDS,"audio");
 C("cl-ear","What does negative Rinne at 256, 512 and 1024 Hz imply?","A gap of about 45–60 dB.");_clTag(CARDS,"audio");
 C("cl-ear","What's a false negative Rinne?","Severe one-sided sensorineural loss heard through the other cochlea.");_clTag(CARDS,"audio");

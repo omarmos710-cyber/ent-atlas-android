@@ -1,7 +1,7 @@
 /* Mouth, pharynx and oesophagus: MCQs and cards for topics without them, plus viva, essay and case items for every topic. */
 QB_("tonsil",{
 v:[["What are the indications for tonsillectomy?",["Recurrent tonsillitis: 7 in 1 year, 5 a year for 2 years, or 3 a year for 3 years (Paradise criteria)","Obstructive sleep apnoea in children","Quinsy, especially recurrent","Suspected malignancy: asymmetric tonsil","Diphtheria carriers","Access: styloid, glossopharyngeal"]],
- ["How do you manage a post-tonsillectomy haemorrhage?",["Primary within 24 hours; secondary 5 to 10 days, often infection","Resuscitate; IV access, bloods","Hydrogen peroxide gargles, adrenaline swabs","Antibiotics for secondary","Return to theatre if persistent","Children: small blood volume, act early"]]],
+ ["How do you manage a post-tonsillectomy haemorrhage?",["Primary within 24 hours (reactionary if after the operation has ended); secondary 5 to 10 days, often infection","Resuscitate; IV access, bloods","Hydrogen peroxide gargles, adrenaline swabs","Antibiotics for secondary","Return to theatre if persistent","Children: small blood volume, act early"]]],
 e:[["Discuss peritonsillar abscess (quinsy).",["Pathology: pus between capsule and superior constrictor","Features: trismus, hot potato voice, uvula deviation","Differential: peritonsillar cellulitis, parapharyngeal abscess","Treatment: aspiration or incision, antibiotics, analgesia","Interval or hot tonsillectomy","Complications: airway, parapharyngeal spread, mediastinitis"]]],
 k:[{t:"Can't open his mouth",s:"A 22-year-old has had a sore throat for five days, now worse on the left with trismus, drooling and a muffled voice. The uvula is pushed to the right.",q:[
  ["Diagnosis?",["Left peritonsillar abscess","Tonsillitis","Epiglottitis","Parapharyngeal abscess"],0,"Uvula deviation and trismus."],
@@ -104,7 +104,7 @@ k:[{t:"Bluish swelling",s:"A child has a bluish swelling in the floor of the mou
 QB_("pharanat",{
 m:[["Killian's dehiscence lies between?",["Thyropharyngeus and cricopharyngeus","Superior and middle constrictors","Middle and inferior","Palatopharyngeus"],0,"Pouch site."],
  ["Fossa of Rosenmüller is?",["Lateral recess of nasopharynx","Pyriform","Vallecula","Tonsil"],0,"NPC site."],
- ["Passavant's ridge is formed by?",["Palatopharyngeus","Constrictor","Tensor","Levator"],0,"VPI."],
+ ["Passavant's ridge is formed by?",["Palatopharyngeus","Stylopharyngeus","Tensor","Levator"],0,"VPI."],
  ["Waldeyer's ring includes?",["Adenoid, tubal, palatine, lingual tonsils","Thyroid","Parotid","Larynx"],0,"Lymphoid."],
  ["Pharyngeal plexus motor nerve?",["Vagus","Glossopharyngeal","Facial","Hypoglossal"],0,"Except stylopharyngeus."],
  ["Stylopharyngeus is supplied by?",["Glossopharyngeal","Vagus","Facial","XII"],0,"Only IX muscle."]],

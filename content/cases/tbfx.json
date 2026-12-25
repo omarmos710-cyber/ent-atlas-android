@@ -8,7 +8,7 @@
   "cf3": "Conductive loss: haemotympanum (commonest early), perforation, ossicular injury (incudostapedial separation about 80%, then incus dislocation, then stapes crura); an ossicular injury gives at least 30 dB",
   "cf4": "Sensorineural loss from fracture through the cochlea or concussion, often permanent; mixed losses are common",
   "cf5": "Severe vertigo with spontaneous nystagmus after a transverse fracture; milder positional vertigo after concussion or BPPV",
-  "cf6": "Facial palsy in about a quarter (half of transverse, 10 to 20% of longitudinal); immediate complete palsy suggests transection or a spicule; about three-quarters are delayed by one to sixteen days, from oedema, with good recovery",
+  "cf6": "Facial palsy in about 7% overall (classic texts a quarter: half of transverse, 10 to 20% of longitudinal); immediate complete palsy suggests transection or a spicule; about three-quarters are delayed by one to sixteen days, from oedema, with good recovery",
   "cf7": "CSF leak in about 17%: otorrhoea through a torn drum, or rhinorrhoea down the Eustachian tube behind an intact drum",
   "dx1": "HRCT of the temporal bones for every patient; CT angiography if the fracture crosses the carotid canal",
   "dx2": "Beta-2 transferrin (or beta-trace protein) confirms CSF",
@@ -19,7 +19,7 @@
   "v3": "Otic capsule sparing (commonest) or violating (about 6%, far more facial palsy, sensorineural loss, CSF leak and meningitis); in 820 fractures capsule-violating ones had far more complications, and later comparisons showed this scheme predicts outcome better; Dhingra teaches the old scheme, Lee the capsule scheme",
   "m1": "On call: trauma protocols, document facial function before sedation, look for haemotympanum, canal step, CSF and nystagmus, do not syringe, probe or pack, HRCT and CTA if needed",
   "m2": "CSF leak: most stop in one to two weeks with head up, bed rest, stool softeners and no nose blowing; no prophylactic antibiotics (Cochrane); lumbar drain or repair if persistent; pneumococcal vaccination (PCV20) for any CSF leak or capsule-violating fracture and advice about fever and headache",
-  "m3": "Immediate complete palsy with nerve injury is explored; delayed palsy gets steroids (prednisolone 1 mg/kg, maximum about 60 mg) and serial ENoG; Sunnybrook records synkinesis better than House-Brackmann",
+  "m3": "Immediate complete palsy with nerve injury is explored; delayed palsy gets steroids (prednisolone 1 mg/kg, maximum about 60 mg; caution if the brain is injured) and serial ENoG; Sunnybrook records synkinesis better than House-Brackmann",
   "m4": "Haemotympanum clears in weeks; a conductive loss persisting at six to eight weeks suggests ossicular injury, explored and reconstructed; sensorineural loss gets aids or a cochlear implant",
   "m5": "Vertigo: short-term sedatives then vestibular rehabilitation; repositioning for post-traumatic BPPV",
   "cx1": "Complications: meningitis early or years later, permanent deafness, facial palsy, late cholesteatoma from trapped skin, chronic vertigo and fistula, carotid injury",
@@ -28,7 +28,7 @@
   "cu_ep": "Temporal bone involved in 30 to 70% of head injuries, true fracture 14 to 22%; intracranial injury the rule; about 60% open; bilateral 9 to 20%; children more intracranial complications (58%), less facial palsy, conductive losses recover in six weeks",
   "cu_cf": "Haemotympanum commonest; never irrigate or pack the canal unless bleeding; uncontrolled bleeding carotid; torn canal stenosis and cholesteatoma risk, stent when narrowing starts; scutum gap traps skin; Weber to fractured side capsule-sparing, away capsule-violating; BPPV commonest vertigo after head injury; no fistula test acutely",
   "cu_fn": "Facial palsy about 7% overall (Cummings), capsule-violating 30 to 50%, sparing 6 to 14%; delayed onset 73%, good prognosis; delayed diagnosis (unknown onset, up to 10%) managed as immediate, test grimace or corneal reflex; perigeniculate 80 to 93%, second lesion possible",
-  "cu_csf": "CSF leak about 17%, 28% start after a week; beta-2 transferrin or beta-trace, not glucose strips; HRCT shows defect in about 70%, cisternography, intrathecal fluorescein low dose; 57 to 85% stop within a week conservatively; no routine prophylactic antibiotics (Cochrane); lumbar drain after 5 days, closure after 7 to 10; meningitis 1% no leak, 5 to 11% under 7 days, 55 to 88% over 7 days",
+  "cu_csf": "CSF leak about 17%, 28% start after a week; beta-2 transferrin or beta-trace, not glucose strips; HRCT shows defect in about 70%, cisternography, intrathecal fluorescein low dose; 57 to 85% stop within a week conservatively; no routine prophylactic antibiotics (Cochrane); lumbar drain after 5 days, closure after 7 to 10; meningitis 1% no leak, 3 to 11% under 7 days, 23% over 7 days in the largest series (55 to 88% in others)",
   "cu_ct": "Temporal bone CT only for facial palsy, CSF leak, vascular injury, disrupted canal roof, planned surgery, not hearing loss alone; pneumolabyrinth profound loss; carotid canal fracture carotid injury 18 to 35%, CTA with any neurological deficit; otic capsule sparing vs violating (2.5 to 6%) predicts outcome better",
   "cu_rp": "Repair: capsule violating dead ear subtotal petrosectomy blind sac, fat; sparing lateral tegmen mastoidectomy fascia fat; medial tegmen or herniation middle fossa; pneumococcal vaccine (PCV20) for any CSF leak or capsule-violating fracture",
   "cu_fm": "Facial path: penetrating immediate complete explore; delayed or incomplete steroids observe; immediate or unknown complete ENoG from day 3, 90 to 95% within 14 days offer exploration and decompression; cut nerve repair or great auricular graft; delayed onset 94% complete recovery; steroids no trial, increased mortality in TBI trial; Sunnybrook",
@@ -139,7 +139,7 @@
       "Steroids alone, no follow-up"
      ],
      "a": 1,
-     "ex": "About a quarter of fractures cause facial palsy: about half of transverse fractures and 10 to 20% of longitudinal ones. In about three-quarters the onset is delayed, by one to sixteen days. A delayed palsy suggests oedema and predicts a good recovery, and is managed with steroids and observation, with serial ENoG. An immediate complete palsy suggests transection or a bone spicule in the nerve. During recovery, the Sunnybrook scale records synkinesis better than House-Brackmann.",
+     "ex": "About 7% of fractures cause facial palsy in the largest series. Classic texts say a quarter: about half of transverse fractures and 10 to 20% of longitudinal ones. In about three-quarters the onset is delayed, by one to sixteen days. A delayed palsy suggests oedema and predicts a good recovery, and is managed with steroids and observation, with serial ENoG. Check first that he has no significant brain injury, because high-dose steroids raised mortality in head injury. An immediate complete palsy suggests transection or a bone spicule in the nerve. During recovery, the Sunnybrook scale records synkinesis better than House-Brackmann.",
      "no": [
       "It was recorded as normal at first, so the palsy is delayed.",
       null,
@@ -360,7 +360,7 @@
       "Only the hearing loss"
      ],
      "a": 1,
-     "ex": "Bone of the otic capsule heals only by fibrous union, so these fractures leave a weak barrier. CSF leaks can recur with coughing or straining, meningitis can occur years later, and meningoceles or encephaloceles may present long after the injury with a conductive loss, an effusion or meningitis. Patients with capsule-violating fractures need pneumococcal vaccination (PPV23, as people with CSF leaks are a risk group) and advice to seek help for fever and headache.",
+     "ex": "Bone of the otic capsule heals only by fibrous union, so these fractures leave a weak barrier. CSF leaks can recur with coughing or straining, meningitis can occur years later, and meningoceles or encephaloceles may present long after the injury with a conductive loss, an effusion or meningitis. Patients with capsule-violating fractures need pneumococcal vaccination (PCV20, as people with CSF leaks are a risk group) and advice to seek help for fever and headache.",
      "no": [
       "It heals by fibrous union only.",
       null,
@@ -425,7 +425,7 @@
       "Beta-2 transferrin; routine antibiotics; tegmen repair now"
      ],
      "a": 0,
-     "ex": "A CSF leak complicates about 17% of fractures; 28% start more than a week later; flow increases on leaning forward. Confirm with beta-2 transferrin or beta-trace protein; glucose strips give false positives. HRCT shows the defect in about 70%; cisternography or low-dose intrathecal fluorescein if not. Conservative care (head up, bed rest, stool softeners, no nose blowing) stops 57 to 85% within a week. Routine prophylactic antibiotics are not recommended (Cochrane, Ratilal 2015; meta-analyses disagree). Lumbar drain if the leak lasts more than 5 days, closure if more than 7 to 10. Meningitis: 1% without a leak, 5 to 11% if under 7 days, 55 to 88% over 7 days; S. pneumoniae and H. influenzae. Never irrigate or pack the canal unless bleeding demands it. Repair: capsule-sparing lateral tegmen by mastoidectomy, fascia and fat; medial tegmen or brain herniation by combined middle fossa approach; capsule-violating with a dead ear by subtotal petrosectomy and blind sac. Pneumococcal vaccination (PCV20) for anyone with a CSF leak, and after any capsule-violating fracture.",
+     "ex": "A CSF leak complicates about 17% of fractures; 28% start more than a week later; flow increases on leaning forward. Confirm with beta-2 transferrin or beta-trace protein; glucose strips give false positives. HRCT shows the defect in about 70%; cisternography or low-dose intrathecal fluorescein if not. Conservative care (head up, bed rest, stool softeners, no nose blowing) stops 57 to 85% within a week. Routine prophylactic antibiotics are not recommended (Cochrane, Ratilal 2015; meta-analyses disagree). Lumbar drain if the leak lasts more than 5 days, closure if more than 7 to 10. Meningitis: 1% without a leak, 3 to 11% if under 7 days, 23% over 7 days in the largest series (55 to 88% in others); S. pneumoniae and H. influenzae. Never irrigate or pack the canal unless bleeding demands it. Repair: capsule-sparing lateral tegmen by mastoidectomy, fascia and fat; medial tegmen or brain herniation by combined middle fossa approach; capsule-violating with a dead ear by subtotal petrosectomy and blind sac. Pneumococcal vaccination (PCV20) for anyone with a CSF leak, and after any capsule-violating fracture.",
      "no": [
       null,
       "Glucose strips give false positives; drain after 5 days.",
