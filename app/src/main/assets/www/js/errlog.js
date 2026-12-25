@@ -9,7 +9,11 @@
   const save = () => { timer = 0; try { localStorage.setItem(KEY, JSON.stringify(L.slice(-MAX))) } catch (e) { /* storage full or blocked */ } };
   const text = e => {
     try {
-      if (e && e.stack) return String(e.stack).split("\n").slice(0, 3).join(" | ");
+      if (e && e.stack) {
+        /* Safari's stack has no message line, so put "Name: message" in front when it is missing */
+        const st = String(e.stack).split("\n").slice(0, 3).join(" | "), head = (e.name ? e.name + ": " : "") + (e.message || "");
+        return e.message && st.indexOf(e.message) < 0 ? head + " | " + st : st;
+      }
       if (e && e.message) return (e.name ? e.name + ": " : "") + e.message;
       return String(e);
     } catch (x) { return "(unreadable error)" }
