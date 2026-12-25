@@ -9,9 +9,9 @@
   "d1": "OAE and ABR from birth including bone-conduction ABR; thin-section CT before surgery at about five or six (middle ear and mastoid aeration, ossicles, windows, inner ear, facial nerve, cholesteatoma); MRI if sensorineural loss",
   "g1": "Microtia grades: I smaller or deformed, II framework with parts missing, III peanut ear remnant, IV anotia; middle ear class I normal pinna with ossicular defect (commonest), II microtia and atresia with aerated middle ear, III poorly aerated",
   "m1": "Bilateral atresia: bone-conduction aid on a headband by six months at the latest; unilateral with a normal other ear: speech usually normal but more educational difficulty, preferential seating, early amplification increasingly offered; bone-anchored implant from about five or six",
-  "m2": "Pinna: staged autologous rib cartilage (most at eight to ten, Nagata; some five to eight, Brent), porous polyethylene, or a prosthesis; pinna before canal",
+  "m2": "Pinna: staged autologous rib cartilage (most at eight to ten, Nagata; some five to eight, Brent), porous polyethylene, or a prosthesis; rib cartilage pinna before canal, but canal first with polyethylene",
   "m3": "Canal surgery for loss over 30 dB, bone conduction better than 20 dB, aerated middle ear and favourable facial nerve; Jahrsdoerfer score 7 or more of 10; only about half keep a gap under 30 dB; facial nerve often more anterior and lateral",
-  "m4": "Preauricular sinus left alone unless infected, then whole tract excised; cholesteatoma behind a stenosis under 4 mm needs surgery",
+  "m4": "Preauricular sinus left alone unless infected, then whole tract excised; cholesteatoma behind a stenosis needs surgery whatever the canal size (risk highest at 2 mm or less)",
   "co1": "Canal surgery complications: facial injury, restenosis, graft lateralisation, sensorineural loss",
   "pit": "Pitfalls: delaying amplification in bilateral atresia, opening a canal before reconstructing the pinna, drilling without a CT map of the facial nerve"
  },
@@ -172,7 +172,7 @@
      "sec": "Management"
     },
     {
-     "q": "In what order are the pinna and canal done, and what do most families choose?",
+     "q": "With rib cartilage, in what order are the pinna and canal done, and what do most families choose?",
      "o": [
       "Canal first, then pinna",
       "Pinna first; most choose bone conduction",
@@ -181,7 +181,7 @@
       "Pinna first; most choose canal surgery"
      ],
      "a": 1,
-     "ex": "The pinna is reconstructed before any canal surgery, so the canal can be placed correctly. Reconstruction uses autologous rib cartilage in stages, once there is enough cartilage, or a porous polyethylene framework, or an osseointegrated prosthesis. Most centres plan rib cartilage at about eight to ten (the Nagata approach), and some start at about five to eight (the Brent approach). Even in good hands only about half reach an air-bone gap under 30 dB long term, and restenosis and facial nerve risk are real, so most families now choose bone-conduction devices. Complications of canal surgery are facial nerve injury, restenosis, lateralisation of the graft and sensorineural loss. Opening a canal before reconstructing the pinna is a named pitfall.",
+     "ex": "A rib cartilage pinna is built before any canal surgery, so the canal can be placed correctly (with porous polyethylene the canal comes first). Reconstruction uses autologous rib cartilage in stages, once there is enough cartilage, or a porous polyethylene framework, or an osseointegrated prosthesis. Most centres plan rib cartilage at about eight to ten (the Nagata approach), and some start at about five to eight (the Brent approach). Even in good hands only about half reach an air-bone gap under 30 dB long term, and restenosis and facial nerve risk are real, so most families now choose bone-conduction devices. Complications of canal surgery are facial nerve injury, restenosis, lateralisation of the graft and sensorineural loss. Opening a canal before a rib cartilage pinna is a named pitfall.",
      "no": [
       "The pinna comes first so the canal is placed correctly.",
       null,
@@ -214,7 +214,7 @@
       "Antibiotic drops; serial CT"
      ],
      "a": 1,
-     "ex": "Cholesteatoma behind a canal stenosis needs surgery, and a stenosis under 4 mm is the risk group. A preauricular sinus is left alone unless it becomes infected; then the whole tract is excised.",
+     "ex": "Cholesteatoma behind a canal stenosis needs surgery, and the risk is highest with a canal of 2 mm or less, though every stenosis is followed. A preauricular sinus is left alone unless it becomes infected; then the whole tract is excised.",
      "no": [
       "Cholesteatoma needs removal, and an uninfected sinus is left alone.",
       null,
@@ -228,7 +228,7 @@
      "sec": "Management"
     }
    ],
-   "take": "Reconstruct the pinna before the canal, and select canal surgery by CT and the Jahrsdoerfer score. Most families choose a bone-conduction device instead."
+   "take": "Build a rib cartilage pinna before the canal, and select canal surgery by CT and the Jahrsdoerfer score. Most families choose a bone-conduction device instead."
   }
  ]
 }

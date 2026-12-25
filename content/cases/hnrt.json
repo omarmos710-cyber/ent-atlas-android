@@ -5,7 +5,7 @@
   "rb2": "History and physics: Röntgen 1895, Coutard fractionation 1922; linac bremsstrahlung, multileaf collimator; Compton effect dominates therapy and is independent of atomic number; energies diagnostic 20 to 50 kV to megavoltage 1 to 25 MV; fast neutrons for unresectable salivary tumours; carbon ions for adenoid cystic; protons cut parotid dose, phase 3 oropharyngeal trial less gastrostomy",
   "rb3": "Radiation kills by DNA double-strand breaks, mostly indirectly via free radicals; mitotic death or apoptosis; oxygen fixes damage so hypoxic cells two to three times resistant: correct haemoglobin to about 12, stop smoking, nimorazole tried",
   "rb4": "Four R's: repair of normal tissue between fractions, reoxygenation, redistribution, repopulation accelerating after about four weeks so gaps harm; linear-quadratic BED = nd(1 + d/(α/β)); late tissues α/β about 3 spared by small fractions, tumour and acute tissues about 10; acute toxicity governed by overall time, late by dose per fraction and total dose; cells most sensitive in M and G1-S",
-  "fr1": "Conventional 1.8 to 2 Gy daily five days a week; 50 Gy microscopic, 60 Gy postoperative, 66 Gy close or positive margins, 70 Gy in 35 fractions gross tumour; hyperfractionation 1.1 to 1.2 Gy twice daily to 74 to 80 Gy; accelerated (six a week, concomitant boost) helps mainly without chemotherapy; hypofractionation 2.5 Gy or more for palliation and frail",
+  "fr1": "Conventional 1.8 to 2 Gy daily five days a week; 50 Gy microscopic, 60 Gy postoperative, 66 Gy close or positive margins, 70 Gy in 35 fractions gross tumour; hyperfractionation 1.1 to 1.2 Gy twice daily to 74 to 80 Gy; accelerated (six a week, concomitant boost) helps mainly without chemotherapy; hypofractionation 2.5 Gy or more for early glottic cancer, palliation and frail",
   "fr2": "Altered fractionation meta-analysis (6,515): 3.4% survival gain (8% hyperfractionation), but does not beat chemoradiotherapy and adds nothing to it; hyperbaric oxygen, carbogen, sensitisers unproven; erythropoietin worsened control; chemotherapy helps by spatial cooperation, non-overlapping toxicity, radiosensitisation (cisplatin inhibits repair)",
   "de1": "Planning: thermoplastic mask, mouth bite, planning CT fused with MRI or PET, GTV, CTV, PTV, organs at risk (cord, brainstem, parotids, optic apparatus, cochlea, larynx, mandible, constrictors), daily verification; simulation to treatment 10 to 14 days",
   "de2": "IMRT standard: inverse planning, multileaf modulation, VMAT arcs 3 to 5 minutes, simultaneous integrated boost (70, 63, 56 Gy); parotid-sparing; one parotid under mean 26 Gy preserves saliva; PARSPORT xerostomia 74% to 38%; DARS constrictors under mean 50 Gy; cord 45, brainstem 54, optic 54, mandible 70 Gy; IGRT cone-beam CT; adaptive replanning not routinely helpful",
@@ -16,16 +16,16 @@
   "ro4": "Re-irradiation: salvage surgery preferred; avoid within 6 months; RTOG 96-10 5-year 3.8%, 7.6% deaths; best candidates second primary years later; preoperative RT rarely used (wounds, fistulae); palliative short courses; neck after chemoradiation PET-CT at 12 weeks (PET-NECK)",
   "ro5": "Site: larynx early RT or laser, advanced cisplatin chemoradiation (RTOG 91-11), laryngectomy for T4a cartilage destruction; nasopharynx RT primary, T1N0 alone, plasma EBV DNA; oropharynx HPV-positive better (RTOG 0129 82% vs 57%); oral cavity surgical; salivary adjuvant, adenoid cystic named nerve to skull base; early glottic T1 55 Gy in 20",
   "ch1": "Chemotherapy alone does not cure squamous carcinoma; concurrent cisplatin 100 mg/m2 days 1, 22, 43 or 40 mg/m2 weekly; three-weekly where tolerated (cumulative 200 mg/m2 or more), weekly 40 accepted (JCOG1008), weekly 30 avoided (Tata); mucositis must not interrupt RT; adjuvant chemotherapy no benefit except nasopharynx; adding chemo to RT for T2N0 glottic increased mortality",
-  "ch2": "Organ preservation: VA larynx, EORTC hypopharynx, GORTEC TPF vs PF (preservation 80% vs 58%), RTOG 91-11 at 10 years larynx preserved 82% with concurrent cisplatin; nasopharynx Intergroup 0099 3-year survival 47% to 78%, gemcitabine-cisplatin for recurrent",
+  "ch2": "Organ preservation: VA larynx, EORTC hypopharynx, GORTEC TPF vs PF (3-year preservation 70% vs 58%), RTOG 91-11 at 10 years larynx preserved 82% with concurrent cisplatin; nasopharynx Intergroup 0099 3-year survival 47% to 78%, gemcitabine-cisplatin for recurrent",
   "ch3": "Cisplatin-unfit: cetuximab, weekly docetaxel 15 mg/m2 improved survival over RT alone; ARTSCAN III weekly cisplatin beat cetuximab; GORTEC 2007-01; induction advantages and TAX 323/324 data; sequential treatment for very fit with bulky or low nodes",
   "ta1": "Targeted and immunotherapy: EGFR overexpressed over 90%, cetuximab rash, infusion reaction, hypomagnesaemia, EXTREME first-line metastatic formerly; PD-1 nivolumab (CheckMate 141), pembrolizumab (KEYNOTE-040), KEYNOTE-048 pembrolizumab alone CPS 1 or more or with platinum and 5-FU first line; combined positive score; immune-related thyroiditis, pneumonitis, colitis, hepatitis, adrenal",
   "ta2": "Biology: TP53 50% to 60%, PI3K pathway altered, HPV-positive few changes; more than 10 pack-years worsen prognosis; tipifarnib in HRAS-mutant; KESTREL and CheckMate 651 negative; avelumab with chemoradiotherapy negative (JAVELIN 100); neoadjuvant checkpoint major responses over 40%",
   "rm1": "Recurrent/metastatic: 30% to 50% of locally advanced die of recurrence; lung then bone; median survival historically 6 to 9 months, 13 to 15 with first-line pembrolizumab; oligometastatic lung resection 5-year 26.5% to 35.5% or SBRT; single agents 10% to 30% response; weekly methotrexate cheap and gentle",
-  "dr1": "Drug toxicities: cisplatin nephrotoxicity, high-frequency hearing loss and tinnitus, neuropathy, nausea; carboplatin thrombocytopenia; 5-FU mucositis, coronary spasm; taxanes neutropenia, neuropathy; bleomycin pulmonary fibrosis; doxorubicin cardiomyopathy; before cisplatin baseline audiogram (ototoxicity cumulative from 4 to 8 kHz), creatinine clearance, magnesium, cardiac fitness; sodium thiosulfate protects children's hearing",
+  "dr1": "Drug toxicities: cisplatin nephrotoxicity, high-frequency hearing loss and tinnitus, neuropathy, nausea; carboplatin thrombocytopenia; 5-FU mucositis, coronary spasm; taxanes neutropenia, neuropathy; bleomycin pulmonary fibrosis; doxorubicin cardiomyopathy; before cisplatin baseline audiogram (ototoxicity cumulative from 4 to 8 kHz), creatinine clearance, magnesium, cardiac fitness; sodium thiosulfate protects children's hearing (localised tumours)",
   "tx1": "Acute effects from second week: dermatitis (worse with 5-FU, gentle skin care), mucositis from 2 to 3 weeks (hygiene, rinses, analgesia, dietitian, tube feeding), taste loss, sticky saliva, laryngeal oedema, fatigue; a 5-day delay costs 3.5% to 8% local control",
   "tx2": "Late effects: xerostomia permanent above mean parotid about 26 Gy (parotid-sparing IMRT, submandibular transfer, substitutes, pilocarpine); radiation caries (fluoride trays, lifelong dental care); trismus; constrictor dysphagia (swallowing exercises throughout); laryngeal chondronecrosis; hypothyroidism up to half, TSH every 6 to 12 months; serous otitis, SNHL worse with cisplatin; myelitis avoided with cord under 45 to 50 Gy, Lhermitte benign; carotid atherosclerosis; second cancers",
   "or1": "ORN: exposed devitalised irradiated bone not healing over three months without tumour; posterior mandibular body; risks over 60 Gy, extraction after RT, poor dentition, surgery, smoking, alcohol; presents pain, exposed bone, trismus, fistula, fracture; biopsy to exclude recurrence; prevention dental assessment before RT and extractions at least two weeks before",
-  "or2": "ORN treatment: conservative irrigation, antibiotics, sequestrectomy; PENTOCLO (pentoxifylline, tocopherol, clodronate); hyperbaric oxygen selected (randomised trial in established mandibular ORN no benefit); advanced resection with fibula free flap; 5% to 10% after conventional RT; persistent ORN suggests recurrence",
+  "or2": "ORN treatment: conservative irrigation, antibiotics, sequestrectomy; PENTOCLO (pentoxifylline, tocopherol, clodronate); hyperbaric oxygen only within a trial (randomised trial in established mandibular ORN no benefit); advanced resection with fibula free flap; 5% to 10% after conventional RT; persistent ORN suggests recurrence",
   "cd1": "Care: before treatment clear unsalvageable teeth, stop smoking, correct anaemia, dietitian, SLT, nurse, prophylactic gastrostomy for high risk; weekly weight, counts, renal function with cisplatin, mucositis, skin, analgesia; admit for dehydration, neutropenic sepsis, aspiration, pain",
   "ot1": "Skull base: olfactory neuroblastoma combined surgery and RT (treat neck), SNUC combined with induction, chordoma 70 Gy or more with protons (chondrosarcoma 94% control), nasopharynx IMRT local control over 90%; benign: vestibular schwannoma SRS 90 to 95%, paraganglioma 90%, angiofibroma residual, NK/T-cell RT central",
   "tl1": "Pitfalls: radiotherapy before teeth assessed; extracting irradiated teeth without precautions; long breaks; postoperative RT more than six weeks after surgery; forgetting TSH and audiometry"
@@ -75,7 +75,7 @@
       "Echocardiogram for doxorubicin"
      ],
      "a": 0,
-     "ex": "Cisplatin causes nephrotoxicity (hydration), cumulative and permanent high-frequency sensorineural hearing loss starting at 4 to 8 kHz with tinnitus, neuropathy, severe nausea and marrow suppression. Before cisplatin: baseline audiogram, creatinine clearance, blood count and electrolytes including magnesium, and fitness for hydration (cardiac function). Children and those with existing hearing loss are monitored during treatment; sodium thiosulfate protects children's hearing. Other drug toxicities: carboplatin thrombocytopenia, 5-FU mucositis and coronary spasm, taxanes neutropenia and neuropathy, bleomycin pulmonary fibrosis, doxorubicin cardiomyopathy, cetuximab acneiform rash, infusion reaction and hypomagnesaemia.",
+     "ex": "Cisplatin causes nephrotoxicity (hydration), cumulative and permanent high-frequency sensorineural hearing loss starting at 4 to 8 kHz with tinnitus, neuropathy, severe nausea and marrow suppression. Before cisplatin: baseline audiogram, creatinine clearance, blood count and electrolytes including magnesium, and fitness for hydration (cardiac function). Children and those with existing hearing loss are monitored during treatment; sodium thiosulfate protects children's hearing in localised tumours. Other drug toxicities: carboplatin thrombocytopenia, 5-FU mucositis and coronary spasm, taxanes neutropenia and neuropathy, bleomycin pulmonary fibrosis, doxorubicin cardiomyopathy, cetuximab acneiform rash, infusion reaction and hypomagnesaemia.",
      "no": [
       null,
       "Ototoxicity and nephrotoxicity need baselines.",
@@ -98,7 +98,7 @@
       "Chemotherapy alone; spares the mucosa"
      ],
      "a": 0,
-     "ex": "Concurrent chemoradiation is the standard for locally advanced disease (MACH-NC: about 6.5% absolute 5-year survival gain, most from concurrent treatment). Cisplatin 100 mg/m2 on days 1, 22 and 43 is the trial standard; three-weekly where tolerated (a cumulative dose of at least 200 mg/m2); weekly 40 mg/m2 is an accepted alternative (JCOG1008 non-inferior postoperatively, with less toxicity); weekly 30 mg/m2 is avoided (Tata Memorial: locoregional control 73.1% against 58.5%). Adding other drugs adds toxicity rather than cure; mucositis must never be allowed to interrupt radiotherapy. Chemotherapy alone does not cure; adjuvant chemotherapy helps only in nasopharyngeal cancer.",
+     "ex": "Concurrent chemoradiation is the standard for locally advanced disease (MACH-NC: about 6.5% absolute 5-year survival gain from concurrent treatment). Cisplatin 100 mg/m2 on days 1, 22 and 43 is the trial standard; three-weekly where tolerated (a cumulative dose of at least 200 mg/m2); weekly 40 mg/m2 is an accepted alternative (JCOG1008 non-inferior postoperatively, with less toxicity); weekly 30 mg/m2 is avoided (Tata Memorial: locoregional control 73.1% against 58.5%). Adding other drugs adds toxicity rather than cure; mucositis must never be allowed to interrupt radiotherapy. Chemotherapy alone does not cure; adjuvant chemotherapy helps only in nasopharyngeal cancer.",
      "no": [
       null,
       "Weekly 30 gave worse locoregional control (Tata).",
@@ -462,12 +462,12 @@
       "Preservation suits T4a cartilage destruction"
      ],
      "a": 0,
-     "ex": "VA larynx study (332): equal 2-year survival (68%), 41% with a functioning larynx at 2 years. EORTC hypopharynx: equal survival, 42% larynx preservation at 3 years. GORTEC TPF against PF induction: preservation 80% against 58%. RTOG 91-11 at 10 years: larynx preserved 82% with concurrent cisplatin, 68% after induction, 64% radiotherapy alone. Total laryngectomy is reserved for T4a with cartilage destruction or a non-functioning larynx. RTOG 91-11 enrolled larynx only; for hypopharynx the EORTC trial applies, and preservation is less often successful. Adding chemotherapy to radiotherapy for T2N0 glottic cancer increased disease-specific mortality in a registry study.",
+     "ex": "VA larynx study (332): equal 2-year survival (68%), 41% with a functioning larynx at 2 years. EORTC hypopharynx: equal survival, 42% larynx preservation at 3 years. GORTEC TPF against PF induction: 3-year preservation 70% against 58%. RTOG 91-11 at 10 years: larynx preserved 82% with concurrent cisplatin, 68% after induction, 64% radiotherapy alone. Total laryngectomy is reserved for T4a with cartilage destruction or a non-functioning larynx. RTOG 91-11 enrolled larynx only; for hypopharynx the EORTC trial applies, and preservation is less often successful. Adding chemotherapy to radiotherapy for T2N0 glottic cancer increased disease-specific mortality in a registry study.",
      "no": [
       null,
       "Concurrent preserved 82% at 10 years against 68%.",
       "VA trial: 2-year survival equal.",
-      "TPF preservation 80% against 58% (GORTEC).",
+      "TPF preservation 70% against 58% at 3 years (GORTEC).",
       "Laryngectomy for T4a with cartilage destruction."
      ],
      "f": [
@@ -621,12 +621,12 @@
       "Temporal lobe necrosis"
      ],
      "a": 0,
-     "ex": "Lhermitte's sign (transient demyelination 2 to 6 months after) is benign. True myelopathy (paresis, numbness, sphincter loss at 6 to 12 months, progressing to Brown-Séquard syndrome or paraplegia) occurs in under 0.5% after 50 Gy; the dose for a 5% risk at 5 years is about 60 Gy at 1.8 to 2 Gy a fraction; radiation myelitis is avoided by keeping the cord under about 45 to 50 Gy. Other neurological effects: optic neuropathy, cataract, retinopathy, brainstem and temporal lobe necrosis.",
+     "ex": "Lhermitte's sign (transient demyelination 2 to 6 months after) is benign. True myelopathy (paresis, numbness, sphincter loss, usually 6 to 24 months after treatment, progressing to Brown-Séquard syndrome or paraplegia) occurs in under 0.5% after 50 Gy; the dose for a 5% risk at 5 years is about 60 Gy at 1.8 to 2 Gy a fraction; radiation myelitis is avoided by keeping the cord under about 45 to 50 Gy. Other neurological effects: optic neuropathy, cataract, retinopathy, brainstem and temporal lobe necrosis.",
      "no": [
       null,
       "Lhermitte's is early and reversible.",
       "Typical of transient demyelination.",
-      "True myelopathy appears at 6 to 12 months; Lhermitte at 2 to 6 months is benign.",
+      "True myelopathy appears after 6 months, often 9 to 18; Lhermitte at 2 to 6 months is benign.",
       "Causes cerebral symptoms, not shocks on neck flexion."
      ],
      "f": [
@@ -686,7 +686,7 @@
       "Observation only; ORN heals on its own"
      ],
      "a": 0,
-     "ex": "Conservative: irrigation, antibiotics and removal of loose sequestra. Medical: pentoxifylline and tocopherol with or without clodronate (PENTOCLO); hyperbaric oxygen in selected cases, though a randomised trial in established mandibular ORN found no benefit (healing 19% against 32% with placebo). Advanced: segmental resection and reconstruction with vascularised bone such as a fibula free flap.",
+     "ex": "Conservative: irrigation, antibiotics and removal of loose sequestra. Medical: pentoxifylline and tocopherol with or without clodronate (PENTOCLO); hyperbaric oxygen only within a clinical trial (NICE NG36), as a randomised trial in established mandibular ORN found no benefit (healing 19% against 32% with placebo). Advanced: segmental resection and reconstruction with vascularised bone such as a fibula free flap.",
      "no": [
       null,
       "A randomised trial found no benefit.",
@@ -811,16 +811,16 @@
      "o": [
       "Hyperfractionation gains survival but not over chemoradiation",
       "Accelerated RT adds to chemoradiotherapy",
-      "Hypofractionation is standard for cure",
+      "Hypofractionation is only for palliation",
       "50 Gy treats gross tumour",
       "Erythropoietin improves control"
      ],
      "a": 0,
-     "ex": "Conventional 1.8 to 2 Gy daily five days a week: about 50 Gy for microscopic disease, 60 Gy after surgery, 66 Gy for close or positive margins, 70 Gy in 35 fractions over seven weeks for gross tumour. Hyperfractionation (1.1 to 1.2 Gy twice daily to 74 to 80 Gy) gives better local control with fewer late but more acute effects; accelerated (six a week or concomitant boost) helps mainly without chemotherapy. Meta-analysis (6,515 patients): 3.4% survival gain (8% with hyperfractionation), but none of this beats chemoradiotherapy, and adding it to chemotherapy does not help. Hypofractionation (2.5 Gy or more) for palliation, frail patients and SBRT. Early glottic T1: 55 Gy in 20 fractions.",
+     "ex": "Conventional 1.8 to 2 Gy daily five days a week: about 50 Gy for microscopic disease, 60 Gy after surgery, 66 Gy for close or positive margins, 70 Gy in 35 fractions over seven weeks for gross tumour. Hyperfractionation (1.1 to 1.2 Gy twice daily to 74 to 80 Gy) gives better local control with fewer late but more acute effects; accelerated (six a week or concomitant boost) helps mainly without chemotherapy. Meta-analysis (6,515 patients): 3.4% survival gain (8% with hyperfractionation), but none of this beats chemoradiotherapy, and adding it to chemotherapy does not help. Hypofractionation (2.5 Gy or more) is for early glottic cancer (T1: 55 Gy in 20 fractions), palliation, frail patients and SBRT.",
      "no": [
       null,
       "Altered fractionation added to chemotherapy does not help.",
-      "For palliation, frail and stereotactic.",
+      "It also cures: 55 Gy in 20 for early glottic cancer.",
       "About 50 Gy sterilises microscopic disease; 70 Gy gross.",
       "Worsened control and survival."
      ],

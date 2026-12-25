@@ -18,7 +18,7 @@
   "un4": "Reinnervation: ansa cervicalis to recurrent nerve restores bulk and tone, not movement (mixed fibres, synkinesis); after 12 months without recovery unless cut, better within 2 years and in the young; voice improves from 3 to 4 months; suits children; contraindicated with glottic airway problems or bilateral paralysis; never on the working side; trial: reinnervation better under 52, thyroplasty over 52; early injection within six months linked to fewer later framework operations",
   "bi1": "Bilateral abductor paralysis: usually after thyroidectomy; folds median or paramedian, good voice, poor airway with stridor worse on exertion and infection; up to half never need tracheostomy; wait 6 to 12 months before anything irreversible; tracheostomy is the safest gold standard; assess the swallow before widening",
   "bi2": "Bilateral options: suture lateralisation (reversible, adjustable), botulinum toxin about 2.5 units per fold to the adductors for 3 to 6 months; posterior transverse cordotomy (Kashima; up to 30% revision) and partial medial arytenoidectomy (about a quarter revised); arytenoid abduction; selective reinnervation with phrenic to PCA and ansa to adductors; neuromuscular pedicle into the PCA (74% success, 40 to 50% with CNS disease); pacing experimental",
-  "sl1": "Superior laryngeal paralysis: cricothyroid paralysis with supraglottic numbness; thyroidectomy (up to 58%), carotid and spine surgery, viral neuritis; weak voice that cannot rise in pitch, no falsetto, fatigue; glottis askew with the anterior commissure rotated to the healthy side, short lax fold; cricothyroid EMG confirms; voice therapy, surgery less certain; bilateral superior palsy causes aspiration (tracheostomy, tube feeding, epiglottopexy)",
+  "sl1": "Superior laryngeal paralysis: cricothyroid paralysis with supraglottic numbness; thyroidectomy (up to 58%), carotid and spine surgery, viral neuritis; weak voice that cannot rise in pitch, no falsetto, fatigue; classic sign a glottis askew with the anterior commissure rotated to the healthy side (unreliable in later studies), short lax fold; cricothyroid EMG confirms; voice therapy, surgery less certain; bilateral superior palsy causes aspiration (tracheostomy, tube feeding, epiglottopexy)",
   "cb1": "Combined paralysis: both nerves on one side (thyroidectomy, nucleus ambiguus or high vagal lesion) leaves the fold cadaveric, hoarse breathy voice, aspiration and weak cough; bilateral combined: aphonia, aspiration, no cough, pneumonia; tracheostomy and gastrostomy, epiglottopexy or plication, laryngotracheal separation, laryngectomy last",
   "cg1": "Congenital paralysis: unilateral from birth trauma, cardiac anomalies and surgery, intubation, weak cry and feeding problems, sometimes the first sign of neuromuscular disease; bilateral (about half of children's paralysis) with stridor needing tracheostomy, from Arnold-Chiari, hydrocephalus and skull base compression; brain MRI; decompression or shunting often restores movement; many recover, surgery delayed; ansa reinnervation suits children",
   "tl1": "Pitfalls: calling a left palsy idiopathic without imaging to the aortic arch; treating a fixed arytenoid as paralysis without palpation or EMG; irreversible widening soon after thyroidectomy; widening without assessing the swallow; imaging a paresis; ansa transfer on the wrong side"
@@ -486,7 +486,7 @@
      "sec": "Bilateral abductor paralysis"
     }
    ],
-   "take": "Bilateral recurrent palsy after thyroidectomy gives a good voice and a poor airway. Do a tracheostomy and wait 6 to 12 months; then assess the swallow before cordotomy or arytenoidectomy."
+   "take": "Bilateral recurrent palsy after thyroidectomy gives a good voice and a poor airway. Reintubate, add a tracheostomy if needed, and wait 6 to 12 months; then assess the swallow before cordotomy or arytenoidectomy."
   },
   {
    "id": "vf6",
@@ -505,13 +505,13 @@
       "Functional dysphonia; reassure"
      ],
      "a": 0,
-     "ex": "Superior laryngeal nerve paralysis paralyses the cricothyroid with numbness of the supraglottis on that side; causes include thyroidectomy (injury reported in up to 58%), carotid endarterectomy, anterior cervical spine surgery, trauma and viral neuritis (a viral illness preceded the sudden dysphonia in over 90% in one large series). The voice is weak and cannot be raised in pitch, which singers notice at once: fatigue, lost range and projection, no falsetto. The glottis looks askew with the anterior commissure rotated to the healthy side; the paralysed fold is shorter, lax and wavy. Electromyography of the cricothyroid confirms it.",
+     "ex": "Superior laryngeal nerve paralysis paralyses the cricothyroid with numbness of the supraglottis on that side; causes include thyroidectomy (injury reported in up to 58%), carotid endarterectomy, anterior cervical spine surgery, trauma and viral neuritis (a viral illness preceded the sudden dysphonia in over 90% in one large series). The voice is weak and cannot be raised in pitch, which singers notice at once: fatigue, lost range and projection, no falsetto. Classically the glottis looks askew with the anterior commissure rotated to the healthy side, but later studies found this sign unreliable; the paralysed fold is shorter, lax and wavy. Electromyography of the cricothyroid confirms it.",
      "no": [
       null,
       "The folds move; pitch is lost.",
-      "The commissure rotates to the healthy side; the right fold is short and lax.",
+      "The right fold is the short, lax one; classically the commissure turns to the healthy side.",
       "She has no stridor.",
-      "The askew glottis and short lax fold are signs of SLN palsy."
+      "Sudden loss of falsetto after a viral illness with a short, lax fold points to SLN palsy."
      ],
      "f": [
       "sl1"
@@ -542,7 +542,7 @@
      "sec": "Superior laryngeal nerve paralysis"
     }
    ],
-   "take": "Lost high notes with an askew glottis rotated to the healthy side mean superior laryngeal nerve palsy. Confirm it with cricothyroid EMG and start with voice therapy."
+   "take": "Lost high notes with a short, lax fold suggest superior laryngeal nerve palsy; the askew glottis is the classic sign but unreliable. Confirm it with cricothyroid EMG and start with voice therapy."
   },
   {
    "id": "vf7",
@@ -678,7 +678,7 @@
       "Cricoarytenoid fixation; palpation"
      ],
      "a": 0,
-     "ex": "In paralysis the symptoms are constant; in paresis the voice worsens with use and recovers a little with rest. Paresis is subtler: asymmetric or reduced movement, atrophy, more ventricle showing, an asymmetric mucosal wave and a short fold, and observers often disagree; stroboscopy is better than plain laryngoscopy for it. Imaging is not useful for paresis, and imaging a paresis is a named pitfall. A minimum voice assessment records stroboscopy, GRBAS, maximum phonation time and the Voice Handicap Index.",
+     "ex": "In paralysis the symptoms are constant; in paresis the voice worsens with use and recovers a little with rest. Paresis is subtler: asymmetric or reduced movement, atrophy, more ventricle showing, an asymmetric mucosal wave and a short fold, and observers often disagree; stroboscopy is better than plain laryngoscopy for it. Imaging is not useful for paresis, and imaging a paresis is a named pitfall. A minimum voice assessment records stroboscopy, a GRB rating (grade, roughness, breathiness), maximum phonation time and the Voice Handicap Index.",
      "no": [
       null,
       "The fold moves, and symptoms vary with use: paresis.",

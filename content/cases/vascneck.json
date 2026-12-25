@@ -25,7 +25,7 @@
   "ih1": "Infantile haemangioma 4 to 5% of infants, girls, premature; appears in first weeks, proliferates mostly in first 3 to 5 months, involutes mostly by about 4 years leaving fibrofatty tissue; superficial strawberry, deep bluish, mixed; focal or segmental (worse); GLUT1-positive; Doppler and MRI, avoid CT; footprint set by about 4 months",
   "ih2": "Congenital haemangiomas fully grown at birth: RICH, PICH, NICH, no drug response; kaposiform haemangioendothelioma and tufted angioma cause Kasabach-Merritt thrombocytopenia (not infantile haemangioma), sirolimus or vincristine with steroids",
   "ih3": "PHACE(S): posterior fossa, haemangioma, arterial, cardiac and coarctation, eye, sternal; work-up of segmental or facial lesion over 5 cm with brain and neck vessel imaging, eye exam, echo; propranolol in hospital if abnormal vessels; beard distribution subglottic haemangioma in about two-thirds (biphasic stridor at two to three months); five or more skin lesions search liver; complications amblyopia, ulceration, heart failure",
-  "ih4": "Treat for airway, vision, ulceration, deforming lip, nose, ear, heart failure; propranolol 1 mg/kg/day week 1, 2 week 2, then 3 mg/kg/day with feeds about 6 months (cleared 60% against 4%), outpatient except airway, very young, PHACE; hypoglycaemia (stop if not feeding), bradycardia, bronchospasm; timolol 0.5% for small; steroids second line; laser for ulceration and telangiectasia; surgery for residue",
+  "ih4": "Treat for airway, vision, ulceration, deforming lip, nose, ear, heart failure; propranolol 1 mg/kg/day week 1, 2 week 2, then 3 mg/kg/day with feeds about 6 months (cleared 60% against 4%), outpatient except airway, very young, PHACE; not in preterm babies before 5 weeks corrected age; hypoglycaemia (stop if not feeding), bradycardia, bronchospasm; timolol 0.5% for small; steroids second line; laser for ulceration and telangiectasia; surgery for residue",
   "ih5": "Airway haemangioma: admit stridor with segmental lesion for laryngoscopy; critical airway small uncuffed tube, avoid tracheostomy; propranolol replaced surgery; failures focal one-sided injected, lasered or excised",
   "cm1": "Capillary malformation (port-wine stain) flat at birth, darkens and thickens with cobblestones; V1 or eyelid needs brain MRI and eye exam for Sturge-Weber (GNAQ, leptomeningeal angiomatosis, seizures, glaucoma); serial pulsed-dye laser, no cure",
   "vm1": "Venous malformation soft bluish compressible swelling with dependency or Valsalva, phleboliths, painful thrombosis, high D-dimer and low fibrinogen (localised intravascular coagulation, check clotting before surgery); TEK; sclerotherapy (tetradecyl, bleomycin; avoid systemic tetracyclines under 12), Nd:YAG, excision, compression, sirolimus; never involutes",
@@ -402,7 +402,7 @@
    "title": "The strawberry on the lip",
    "kind": "Clinic",
    "level": "Medium",
-   "stem": "A 6-week-old girl born at 33 weeks has a rapidly growing bright red raised lesion on the upper lip that was only a faint mark at birth.",
+   "stem": "An 11-week-old girl born at 36 weeks has a rapidly growing bright red raised lesion on the upper lip that was only a faint mark at birth.",
    "steps": [
     {
      "q": "What is it, and how does it behave?",
@@ -439,7 +439,7 @@
       "Yes; excise it now"
      ],
      "a": 0,
-     "ex": "Most are left to involute. Treat when the airway is threatened, vision is at risk (amblyopia), there is ulceration or bleeding, lip, nose or ear lesions will deform, or there is heart failure. Propranolol is first line: 1 mg/kg/day in week 1, 2 mg/kg/day in week 2, then 3 mg/kg/day in two doses with feeds for about 6 months (cleared 60% against 4% with placebo); outpatient with education except airway lesions, infants under 8 weeks corrected age (as with this preterm baby: start with inpatient monitoring), poor feeding and PHACE with abnormal vessels; watch for hypoglycaemia (stop if not feeding), bradycardia and bronchospasm. Topical timolol 0.5% for small superficial lesions; steroids second line; pulsed dye laser for ulceration and telangiectasia; surgery for residue.",
+     "ex": "Most are left to involute. Treat when the airway is threatened, vision is at risk (amblyopia), there is ulceration or bleeding, lip, nose or ear lesions will deform, or there is heart failure. Propranolol is first line: 1 mg/kg/day in week 1, 2 mg/kg/day in week 2, then 3 mg/kg/day in two doses with feeds for about 6 months (cleared 60% against 4% with placebo); outpatient with education except airway lesions, infants under 8 weeks corrected age (as with this preterm baby, corrected age 7 weeks: start with inpatient monitoring; contraindicated before a corrected age of 5 weeks), poor feeding and PHACE with abnormal vessels; watch for hypoglycaemia (stop if not feeding), bradycardia and bronchospasm. Topical timolol 0.5% for small superficial lesions; steroids second line; pulsed dye laser for ulceration and telangiectasia; surgery for residue.",
      "no": [
       null,
       "Lip lesions that will deform are treated.",
@@ -622,7 +622,7 @@
       "Observe"
      ],
      "a": 0,
-     "ex": "Carotid blowout occurs in about 3 to 4% of treated head and neck cancer patients, more after re-irradiation: risks radionecrosis, wound breakdown, recurrence and doses over 70 Gy. Untreated it is often fatal (traditionally about 40% mortality and 60% major neurological morbidity). Deconstruction (sacrificing the vessel) is preferred: external carotid branches freely; the internal carotid needs a passed occlusion test. Reconstruction with covered stents needs dual antiplatelets, risking re-bleeding.",
+     "ex": "Carotid blowout occurs in about 3 to 4% of treated head and neck cancer patients, more after re-irradiation: risks radionecrosis, wound breakdown, recurrence and doses over 70 Gy. It is often fatal (traditionally about 40% mortality and 60% major neurological morbidity). If he bleeds again: direct pressure, protect the airway and start the major haemorrhage protocol while radiology is called. Deconstruction (sacrificing the vessel) is preferred: external carotid branches freely; the internal carotid needs a passed occlusion test. Reconstruction with covered stents needs dual antiplatelets, risking re-bleeding.",
      "no": [
       null,
       "Sentinel bleeding heralds blowout.",

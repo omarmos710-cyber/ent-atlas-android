@@ -7,7 +7,7 @@
   "sc1": "Squamous carcinoma: 50% to 60% of clinical cases, men two to four times, sixth and seventh decades, 90% smokers, synchronous or metachronous respiratory cancer in 30%; exophytic or ulcerating on the lateral wall; on the membranous wall suspect oesophageal invasion; fast, early metastasis, a third unresectable, 35% of resected node-positive",
   "ac1": "Adenoid cystic carcinoma: from bronchial glands, equal sex, fourth and fifth decades, not smoking-related; slow, symptoms over a year; pushes mediastinal structures aside; submucosal and perineural spread beyond the visible tumour so margins often positive; nodes in 23% of resected; late recurrence even after 30 years; silent lung metastases do not forbid resection",
   "oc1": "Carcinoid: mostly main bronchi, trachea least (distal third), smooth cherry-red, bleeds on biopsy so biopsy with a rigid scope in theatre; typical ten times commoner and slow, atypical nodal spread in up to half but still resected with node dissection where possible; syndrome under 2%; mucoepidermoid any age (mean about 40), low grade good, high grade poor; small cell rare, unresectable, very poor",
-  "bn1": "Benign: papillomatosis (HPV 6 and 11; trachea alone 1% to 2%; malignant change about 2%, more with HPV 11, smoking, radiotherapy; CO2 laser, cidofovir, HPV vaccination); granular cell tumour (Schwann cell, women 20 to 50, multiple in 20%, pseudoepitheliomatous hyperplasia mimics SCC, 2% malignant, bronchoscopic excision under about 1 cm, wider above); chondroma (commonest mesenchymal, older men, calcified in 75%, inner posterior cricoid, resect radically); leiomyoma (membranous lower third); infant subglottic haemangioma (stridor first 6 months, skin lesions in over half, propranolol built up to 3 mg/kg/day as 1.5 mg/kg twice daily, at least 6 months, often until about a year)",
+  "bn1": "Benign: papillomatosis (HPV 6 and 11; trachea alone 1% to 2%; malignant change about 2%, more with HPV 11, smoking, radiotherapy; CO2 laser, cidofovir, HPV vaccination); granular cell tumour (Schwann cell, women 20 to 50, multiple in 20%, pseudoepitheliomatous hyperplasia mimics SCC, 2% malignant, bronchoscopic excision under about 1 cm, wider above); chondroma (commonest mesenchymal, older men, calcified in 75%, inner posterior cricoid, resect completely, preserving cricoid); leiomyoma (membranous lower third); infant subglottic haemangioma (stridor first 6 months, skin lesions in over half, propranolol built up to 3 mg/kg/day as 1.5 mg/kg twice daily, at least 6 months, often until about a year)",
   "cf1": "Symptoms appear when about 75% of the lumen is closed: exertional dyspnoea under about 8 mm, at rest under about 5 mm; cough, wheeze, stridor (biphasic if fixed, inspiratory if cervical, expiratory if intrathoracic) often worse lying down, haemoptysis, recurrent pneumonia; hoarseness and dysphagia from nerve or oesophageal invasion (dysphagia in metastatic disease a poor sign); weight loss; examination may be normal",
   "cf2": "Adult-onset asthma trap: spirometry obstructive and may even respond to bronchodilators, so treated for months; when asthma stops responding get CT or bronchoscopy; steroids raise complications after resection",
   "dx1": "Chest radiograph shows the tumour in a quarter to a half if the air column is examined; flow-volume loops: inspiratory flattening extrathoracic, expiratory flattening intrathoracic, both a fixed obstruction (expiratory/inspiratory flow at 50% VC about 1; variable extrathoracic well above 1, variable intrathoracic under about 0.3); a normal test does not exclude a tumour",
@@ -320,7 +320,7 @@
       "He is a heavy smoker with an ulcerating lesion.",
       "Carcinoids are smooth and cherry-red.",
       "Ulceration in a smoker suggests SCC.",
-      "Leiomyomas are smooth and submucosal, not ulcerating; that is hard, submucosal, calcified."
+      "Leiomyomas are smooth and submucosal, not ulcerating."
      ],
      "f": [
       "sc1",
@@ -481,20 +481,20 @@
     {
      "q": "A 70-year-old man has a hard calcified submucosal mass on the inner posterior cricoid. What is it, and how is it treated?",
      "o": [
-      "Chondroma; radical resection",
+      "Chondroma; complete resection",
       "Hamartoma; observe",
       "Leiomyoma; bronchoscopic removal",
       "Papilloma; laser",
       "Chondroma; simple shave"
      ],
      "a": 0,
-     "ex": "Chondroma is the commonest benign mesenchymal tumour: older men, hard and submucosal, calcified in 75%, commonest on the inner posterior cricoid; resect radically because of recurrence and malignant change (chondrosarcoma thickens the wall and extends outside). On CT, benign tumours are intraluminal, smooth, under 2 cm, with calcification (carcinoid, chondroma, chondrosarcoma) or fat (hamartoma); malignant ones extend into the mediastinum, are irregular, over 2 cm, circumferential, with nodes. Leiomyomas arise from the membranous wall of the lower third (pedunculated removed bronchoscopically, broad-based resected).",
+     "ex": "Chondroma is the commonest benign mesenchymal tumour: older men, hard and submucosal, calcified in 75%, commonest on the inner posterior cricoid; resect completely, preserving as much cricoid as possible, because of recurrence and malignant change (chondrosarcoma thickens the wall and extends outside). On CT, benign tumours are intraluminal, smooth, under 2 cm, with calcification (carcinoid, chondroma, chondrosarcoma) or fat (hamartoma); malignant ones extend into the mediastinum, are irregular, over 2 cm, circumferential, with nodes. Leiomyomas arise from the membranous wall of the lower third (pedunculated removed bronchoscopically, broad-based resected).",
      "no": [
       null,
       "Calcified submucosal cricoid mass in an older man is chondroma.",
       "Leiomyomas arise in the membranous lower third.",
       "Papillomas are exophytic.",
-      "Resect radically because of recurrence and malignant change."
+      "Resect completely because of recurrence and malignant change."
      ],
      "f": [
       "bn1",
@@ -558,7 +558,7 @@
      "sec": "Pathology"
     }
    ],
-   "take": "Biopsy a cherry-red carcinoid through a rigid scope. Granular cell tumours mimic SCC, chondromas need radical resection, and infant haemangioma responds to propranolol."
+   "take": "Biopsy a cherry-red carcinoid through a rigid scope. Granular cell tumours mimic SCC, chondromas need complete resection, and infant haemangioma responds to propranolol."
   },
   {
    "id": "tt6",

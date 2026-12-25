@@ -13,7 +13,7 @@
   "dd4": "History: after a cold inflammatory; grows then shrinks unlikely malignant; sudden enlargement of a long-standing lump infection or bleeding; swells with meals salivary; changes with position vascular; violet skin atypical mycobacteria; ask about kittens, ticks, travel, undercooked meat, phenytoin, previous cancer",
   "dd5": "Ultrasound first line (no radiation or sedation, cannot see deep spaces or bone), CT for bone, calcification, abscess, MRI best soft tissue but needs sedation; routine bloods rarely help; PPD positive in only about half of atypical mycobacteria; FNA inadequate for lymphoma, core needs several passes, excisional biopsy when needle fails",
   "dd6": "Viral nodes shrink in 4 to 6 weeks; suppurative node under about 2.2 cm in a stable child IV antibiotics, drain if no improvement after 48 hours; nodes over 4 weeks EBV, HIV, cat scratch (Bartonella serology, azithromycin), mycobacteria",
-  "dd7": "Atypical mycobacteria (level II): firm, violet, suppurates; excision cures (96% against 66% with clarithromycin and rifabutin, small marginal mandibular risk), curettage alternative, incision and drainage leaves a sinus; observation acceptable",
+  "dd7": "Atypical mycobacteria (usually submandibular, also upper cervical or preauricular): firm, violet, suppurates; excision cures (96% against 66% with clarithromycin and rifabutin, small marginal mandibular risk), curettage alternative, incision and drainage leaves a sinus; observation acceptable",
   "dd8": "Antenatal: large dermoids, lymphatic malformations, teratomas obstruct airway and swallowing (polyhydramnios); fetal MRI and EXIT; 35 fetuses 58% survived to birth; teratoma all three germ layers, often calcified, secure airway, excise early, monitor alpha-fetoprotein",
   "dd9": "Dermoid along fusion lines (submental, around hyoid mimicking thyroglossal, occipital; lateral brow commonest), hypoechoic with posterior enhancement, MRI every midline craniofacial dermoid (may be intracranial), excise whole wall; ectopic thyroid commonest tongue, confirm normal gland with ultrasound and technetium scan; foregut duplication cyst; bronchogenic cyst at the suprasternal notch; Delphian node",
   "dd10": "Branchial openings: first at mandible angle to ear canal near facial nerve; second lower third anterior sternomastoid to tonsillar fossa between carotids over XII; third lower sternomastoid to upper pyriform behind internal carotid above internal laryngeal nerve; fourth to pyriform apex below superior laryngeal nerve around subclavian or aorta",
@@ -27,7 +27,7 @@
   "sc4": "New cystic lateral neck mass in an adult over about 40 is more often cystic metastasis (HPV oropharyngeal, papillary thyroid): examine tonsils and tongue base, ultrasound aspiration, p16 and thyroglobulin, image before excision",
   "fc1": "First cleft: duplicated ear canal; Work type I ectodermal parallel canal, type II ectodermal and mesodermal with cartilage; cyst, sinus or fistula near angle of mandible or in parotid, recurrent parotid abscesses or otorrhoea; excision by parotidectomy approach with facial nerve identified first",
   "tp1": "Third and fourth pouch anomalies open into the pyriform sinus almost always left: recurrent left neck abscesses, acute suppurative thyroiditis in children, low lateral cysts; third tract deep to internal carotid and IX, over XII, through thyrohyoid membrane above internal laryngeal nerve; fourth below superior laryngeal nerve looping subclavian or aortic arch; thymopharyngeal duct remnants",
-  "tp2": "Diagnosis barium swallow, CT, direct laryngoscopy for pyriform opening; endoscopic cauterisation first after infection settles (91% after one procedure at one centre, 84-patient review), open excision with partial thyroidectomy if recurs; one review favoured open excision over 8 years, hemithyroidectomy needed only in 14%",
+  "tp2": "Diagnosis barium swallow, CT, direct laryngoscopy for pyriform opening; endoscopic cauterisation first after infection settles (91% after one procedure at one centre, 84-patient review), open excision with partial thyroidectomy if recurs; one review favoured open excision over 8 years (recurrence 15%, 14% with partial thyroidectomy, 18% after cautery)",
   "lm1": "Lymphatic malformation from sequestered jugular lymph sacs: half at birth, 90% by two years; posterior triangle, extending to floor of mouth, tongue, parotid, axilla, mediastinum",
   "lm2": "Macrocystic soft, multilocular, compressible, brilliantly transilluminant; microcystic infiltrates tongue and face with vesicles; sudden swelling with infection or bleeding; large obstruct labour, airway, feeding; MRI extent; antenatal large lesion EXIT",
   "lm3": "Treatment: macrocystic sclerotherapy (bleomycin with lifetime limit, doxycycline, OK-432, ethanol); excision preserving nerves (recurrence low if complete, about half if partial); extensive microcystic sirolimus (0.8 mg/m2 twice daily, trough 10 to 15 ng/ml, phase 2 trial); vesicles laser; airway tracheostomy",
@@ -455,12 +455,12 @@
       "Long-term antibiotics alone"
      ],
      "a": 0,
-     "ex": "The sinus opening can be closed endoscopically by chemical or electrocautery, or the tract excised openly with a partial thyroidectomy. Endoscopic cautery alone prevented recurrence after a single procedure in 91% at one centre (21 of 23), and a review of 84 patients supports endoscopic treatment (cautery, laser or trichloroacetic acid) first; a systematic review of 202 third-arch cases favoured open excision for children over 8 (hemithyroidectomy needed in only 14%). Current practice: endoscopic cauterisation after the infection has settled, open excision with partial thyroidectomy if it recurs.",
+     "ex": "The sinus opening can be closed endoscopically by chemical or electrocautery, or the tract excised openly with a partial thyroidectomy. Endoscopic cautery alone prevented recurrence after a single procedure in 91% at one centre (21 of 23), and a review of 84 patients supports endoscopic treatment (cautery, laser or trichloroacetic acid) first; a systematic review of 202 third-arch cases favoured open excision for children over 8 (recurrence 15%, 14% with partial thyroidectomy added, 18% after cautery). Current practice: endoscopic cauterisation after the infection has settled, open excision with partial thyroidectomy if it recurs.",
      "no": [
       null,
       "Not needed.",
       "The tract persists.",
-      "Hemithyroidectomy needed in only 14% in one review.",
+      "Cautery comes first; partial thyroidectomy is kept for recurrence.",
       "Close the opening."
      ],
      "f": [
@@ -649,7 +649,7 @@
       "Observe until it involutes"
      ],
      "a": 0,
-     "ex": "Infantile haemangioma is the commonest tumour of infancy; it appears after birth, proliferates fastest in the first 3 to 5 months, then slowly involutes. A lesion in a beard distribution means a subglottic haemangioma until proved otherwise, confirmed by airway endoscopy; a large segmental facial lesion suggests PHACES syndrome. Treatment is oral propranolol, 1 mg/kg/day rising to 2 to 3 mg/kg/day with feeds, usually for at least 6 months, watching for hypoglycaemia, bradycardia and bronchospasm. Venous and capillary malformations and AVMs grow with the child and are covered with vascular anomalies.",
+     "ex": "Infantile haemangioma is the commonest tumour of infancy; it appears after birth, proliferates fastest in the first 3 to 5 months, then slowly involutes. A lesion in a beard distribution means a subglottic haemangioma until proved otherwise, confirmed by airway endoscopy; a large segmental facial lesion suggests PHACES syndrome. Treatment is oral propranolol, 1 mg/kg/day rising to 2 to 3 mg/kg/day with feeds, usually for at least 6 months, watching for hypoglycaemia, bradycardia and bronchospasm; it is contraindicated with asthma and in preterm babies before a corrected age of 5 weeks. Venous and capillary malformations and AVMs grow with the child and are covered with vascular anomalies.",
      "no": [
       null,
       "It is raised and proliferating after birth.",
@@ -743,7 +743,7 @@
       "Lymphoma; FNA"
      ],
      "a": 0,
-     "ex": "Atypical mycobacterial infection (typically level II) becomes firm, then violet, then suppurates; violet discoloration of the skin is a clue. The PPD test is positive in only about half, so it should not be used as a screen. Nodes present more than 4 weeks: EBV, HIV, cat scratch (positive Bartonella serology; azithromycin speeds recovery) or mycobacteria. Ultrasound is first line (no radiation or sedation, but cannot see deep spaces or bone); CT for bone, calcification and abscesses; MRI best soft tissue detail but often needs sedation; FNA does not show architecture and is usually inadequate for lymphoma; core biopsy needs several passes; plan excisional biopsy when needle sampling fails.",
+     "ex": "Atypical mycobacterial infection (usually submandibular, also upper cervical or preauricular) becomes firm, then violet, then suppurates; violet discoloration of the skin is a clue. The PPD test is positive in only about half, so it should not be used as a screen. Nodes present more than 4 weeks: EBV, HIV, cat scratch (positive Bartonella serology; azithromycin speeds recovery) or mycobacteria. Ultrasound is first line (no radiation or sedation, but cannot see deep spaces or bone); CT for bone, calcification and abscesses; MRI best soft tissue detail but often needs sedation; FNA does not show architecture and is usually inadequate for lymphoma; core biopsy needs several passes; plan excisional biopsy when needle sampling fails.",
      "no": [
       null,
       "PPD is positive in only about half of atypical infections.",

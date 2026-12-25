@@ -24,13 +24,13 @@
   "ob1": "Other benign: myoepithelioma; basal cell adenoma (membranous type multifocal with CYLD skin cylindromas, mimics adenoid cystic but no nerve invasion); canalicular adenoma upper lip; lipoma; neural tumours; sclerosing polycystic adenoma and others",
   "ch1": "Children under 5% of salivary tumours; vascular lesions commonest: parotid haemangioma in infant girls, bluish, enlarges with crying, involutes largely by about 4 years, propranolol; lymphangioma does not involute; solid tumours up to half malignant; mucoepidermoid commonest childhood cancer, acinic cell second; sialoblastoma; salivary gland anlage tumour",
   "me1": "Mucoepidermoid: commonest malignancy in adults and children, parotid, mucous, epidermoid, intermediate cells; women slightly, mean age about 45; minor gland ones look blue like mucocele; grading systems (intermediate least reproducible); CRTC1-MAML2 better outcome; low-grade submandibular behaves worse than parotid; low grade cystic survival about 90%, high grade solid 30 to 50%; low grade parotidectomy with nerve preservation, high grade total parotidectomy, neck dissection, radiotherapy",
-  "ac1": "Adenoid cystic: about 10% of salivary cancers, commonest in submandibular, sublingual and minor (palate); perineural spread with pain, palsy, skip lesions to skull base, perineural invasion 70% to 75%; late local recurrence, lung metastases often indolent and do not preclude resecting the primary, nodes uncommon; cribriform best, tubular, solid worst (grade 3 over 30% solid); MYB-NFIB; wide excision with nerve margins and radiotherapy, lifelong follow-up",
+  "ac1": "Adenoid cystic: about 10% of salivary cancers, commonest in submandibular, sublingual and minor (palate); perineural spread with pain, palsy, skip lesions to skull base, perineural invasion 70% to 75%; late local recurrence, lung metastases often indolent and do not preclude resecting the primary, nodes uncommon; tubular best, cribriform intermediate, solid worst (grade 3 over 30% solid); MYB-NFIB; wide excision with nerve margins and radiotherapy, lifelong follow-up",
   "aci1": "Acinic cell: over 90% parotid, women, sometimes bilateral, second commonest childhood cancer; small firm mobile like adenoma; DOG1-positive; FNA often misses (looks like normal gland); a third recur, 10% to 15% metastasise late, survival about 80% at 5 and 70% at 10 years; high-grade transformation behaves badly",
   "cx3": "Carcinoma ex pleomorphic adenoma: up to 10% of salivary cancers, a decade older, twice as large, sudden growth, pain or palsy; intracapsular or minimally invasive (1.5 mm or less) behaves as benign once excised; widely invasive high grade 26% to 65% 5-year survival, wide excision, neck dissection, radiotherapy; metastasising pleomorphic adenoma; carcinosarcoma",
   "sd1": "Salivary duct carcinoma: high grade like breast ductal, men 4 to 1, sixth decade, 70% to 90% parotid with palsy, comedo necrosis, androgen receptor positive, often HER2; local recurrence 30% to 40%, half to three-quarters distant and die within 4 years; wide excision, neck dissection, radiotherapy; trastuzumab with docetaxel and androgen deprivation (phase II evidence)",
   "oc2": "Other carcinomas: polymorphous adenocarcinoma minor glands (palate junction, upper lip), women, single-file whorls, perineural, GFAP-negative, conservative excision, neck only for nodes; epithelial-myoepithelial; secretory ETV6-NTRK3 (TRK inhibitors); basal cell adenocarcinoma; myoepithelial carcinoma thirds; adenocarcinoma NOS graded; small cell CK20 dot exclude Merkel and lung; undifferentiated",
   "sq1": "Primary salivary squamous carcinoma rare (under 1%), diagnosis of exclusion, 20% to 50% survival; most parotid squamous is metastatic to intraparotid nodes from scalp, ear, temple and face skin cancer (about 5% of high-risk); radical parotidectomy, neck dissection, radiotherapy",
-  "ly1": "Parotid has 10 to 20 nodes draining scalp, face, ear: 80% to 90% of parotid metastases are skin squamous and melanoma; submandibular and sublingual have no nodes so 85% of metastases from below clavicles; primary lymphoma about 2%, DLBCL, follicular, MALT in Sjogren; FNA with flow cytometry, clonality to separate MALT from sialadenitis",
+  "ly1": "Parotid has 10 to 20 nodes draining scalp, face, ear: 80% to 90% of parotid metastases are skin squamous and melanoma; submandibular and sublingual have no nodes so 85% of metastases from below clavicles; primary lymphoma about 2%, DLBCL, follicular, MALT in Sjogren; core biopsy preferred (FNA with flow cytometry is sensitive), clonality to separate MALT from sialadenitis",
   "tl1": "Pitfalls: enucleating a pleomorphic adenoma; open biopsy of a parotid lump; deep lobe parapharyngeal tumour through the mouth; sacrificing a working facial nerve that could be dissected free"
  },
  "cases": [
@@ -352,7 +352,7 @@
       "Excision with routine neck dissection for all; discharge at 10 years"
      ],
      "a": 0,
-     "ex": "Fat-suppressed gadolinium images show perineural spread (enlarged foramina) and marrow invasion. Wide excision with clear nerve margins (often partial maxillectomy for the palate) and postoperative radiotherapy for almost all; omitting radiotherapy raised local recurrence about sixfold. It recurs decades later and metastasises to the lungs (often indolent, not ruling out resecting the primary) more than nodes; follow-up is lifelong. Cribriform (Swiss cheese) has the best prognosis, solid (over 30% solid, grade 3) the worst; MYB-NFIB fusion; FNA shows bland basaloid cells around hyaline globules. c-KIT inhibitors failed.",
+     "ex": "Fat-suppressed gadolinium images show perineural spread (enlarged foramina) and marrow invasion. Wide excision with clear nerve margins (often partial maxillectomy for the palate) and postoperative radiotherapy for almost all; omitting radiotherapy raised local recurrence about sixfold. It recurs decades later and metastasises to the lungs (often indolent, not ruling out resecting the primary) more than nodes; follow-up is lifelong. Tubular has the best prognosis, cribriform (Swiss cheese) comes between, and solid (over 30% solid, grade 3) is the worst; MYB-NFIB fusion; FNA shows bland basaloid cells around hyaline globules. c-KIT inhibitors failed.",
      "no": [
       null,
       "Omitting radiotherapy raised recurrence about sixfold.",
@@ -708,14 +708,14 @@
     {
      "q": "What is suspected, and how is it diagnosed?",
      "o": [
-      "MALT lymphoma; FNA flow cytometry and clonality",
+      "MALT lymphoma; core biopsy with clonality tests",
       "Pleomorphic adenoma; parotidectomy",
       "Open incisional biopsy",
       "Warthin tumour",
       "Sialadenitis; antibiotics"
      ],
      "a": 0,
-     "ex": "Primary salivary lymphoma is about 2% of salivary tumours: de novo DLBCL (35%), follicular (35%) or MALT lymphoma arising on lymphoepithelial sialadenitis in Sjögren syndrome (waxing and waning swelling of several glands). FNA with flow cytometry is sensitive; clonality on light-chain or PCR testing separates MALT lymphoma from sialadenitis; treat as lymphoma. Melanoma from scalp and face also metastasises to the parotid.",
+     "ex": "Primary salivary lymphoma is about 2% of salivary tumours: de novo DLBCL (35%), follicular (35%) or MALT lymphoma arising on lymphoepithelial sialadenitis in Sjögren syndrome (waxing and waning swelling of several glands). Ultrasound-guided core biopsy is preferred, for architecture and subtyping (FNA with flow cytometry is sensitive but gives no architecture); clonality on light-chain or PCR testing separates MALT lymphoma from sialadenitis; treat as lymphoma. Melanoma from scalp and face also metastasises to the parotid.",
      "no": [
       null,
       "Sjögren with a new firm mass suggests MALT lymphoma.",
@@ -729,7 +729,7 @@
      "sec": "Lymphoma and metastases"
     }
    ],
-   "take": "A new firm parotid mass in Sjögren syndrome suggests MALT lymphoma. FNA with flow cytometry and clonality testing makes the diagnosis."
+   "take": "A new firm parotid mass in Sjögren syndrome suggests MALT lymphoma. Ultrasound-guided core biopsy with clonality testing makes the diagnosis."
   },
   {
    "id": "st15",

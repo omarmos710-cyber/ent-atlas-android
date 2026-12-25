@@ -76,7 +76,7 @@ c:[["Connections of the pterygopalatine fossa?","Nose (sphenopalatine foramen), 
  ["Why read the pre-contrast T1 of the skull base first?","Normal adult marrow is fatty and bright; tumour replacing it shows as grey."]],
 v:[["Signs of perineural spread on imaging?",["Enlarged, enhancing nerve","Loss of fat at a foramen","Widened foramen","Filling of Meckel's cave","Denervation of the muscles supplied"]]]});
 QB_("im_sin",{
-m:[["The ostiomeatal unit drains which sinuses?",["Maxillary, anterior ethmoid and frontal","Sphenoid and posterior ethmoid","All sinuses","Frontal only"],0,"Posterior ethmoid and sphenoid drain to the sphenoethmoidal recess."],
+m:[["The ostiomeatal unit drains which sinuses?",["Maxillary, anterior ethmoid and frontal","Sphenoid and posterior ethmoid","All sinuses","Frontal only"],0,"Posterior ethmoid drains to the superior meatus, sphenoid to the sphenoethmoidal recess."],
  ["A Keros type III olfactory fossa measures:",["8–16 mm","1–3 mm","4–7 mm","Over 20 mm"],0,"Deeper fossa, longer lateral lamella, higher CSF leak risk."],
  ["A posterior ethmoid cell lateral and superior to the sphenoid carrying the optic nerve is:",["An Onodi cell","A Haller cell","An agger nasi cell","A concha bullosa"],0,"Mistaking it for the sphenoid risks the optic nerve."],
  null,
@@ -87,7 +87,7 @@ m:[["The ostiomeatal unit drains which sinuses?",["Maxillary, anterior ethmoid a
  ["The notch in the medial wall of the orbit on a coronal CT marks the:",["Anterior ethmoid artery","Optic nerve","Sphenopalatine artery","Infraorbital nerve"],0,"If there is a cell above it, the artery hangs free below the skull base and is easy to cut."]],
 c:[["CLOSE?","Cribriform plate, Lamina papyracea, Onodi cell, Sphenoid (optic nerve, carotid), Ethmoid artery."],
  null,
- ["Where does each sinus drain?","Frontal, maxillary and anterior ethmoid: the middle meatus. Posterior ethmoid and sphenoid: the sphenoethmoidal recess."]],
+ ["Where does each sinus drain?","Frontal, maxillary and anterior ethmoid: the middle meatus. Posterior ethmoid: the superior meatus. Sphenoid: the sphenoethmoidal recess."]],
 v:[["Review a sinus CT before FESS.",["Planes and protocol","Drainage pathways and uncinate attachment","Frontal recess cells","Keros and asymmetry","Lamina papyracea","Onodi cell; optic nerve and carotid","Anterior ethmoid artery","Disease pattern; unilateral or bony change needs MRI"]]]});
 QB_("im_orb",{
 m:[["A lentiform rim-enhancing collection along the lamina papyracea displacing the medial rectus is:",["Subperiosteal abscess (Chandler III)","Orbital cellulitis (II)","Orbital abscess (IV)","Preseptal cellulitis (I)"],0,"Lies between bone and periorbita."],
@@ -187,7 +187,7 @@ m:[["The earliest bony sign of a pars flaccida cholesteatoma on coronal CT is:",
  ["A red mass behind the drum is a tube that joins the petrous carotid on the next slices. You should:",["Leave it alone: it is an aberrant carotid","Take a biopsy through the drum","Book surgery for a glomus tympanicum","Repeat the CT with bone algorithm in a year"],0,"A lump ends on the next slice. A vessel goes on. A biopsy could be fatal."],
  ["Mastoid clouding, broken bony walls between the cells and a swelling behind the ear mean:",["Coalescent mastoiditis with an abscess","Simple fluid in the mastoid","Chronic mastoiditis without activity","Otosclerosis"],0,"Loss of the septa is what separates coalescent disease from simple fluid."]],
 c:[["Five cholesteatoma questions for the report?","Tegmen, labyrinthine fistula, facial canal, sinus tympani, ossicles."],
- ["Large vestibular aqueduct (Cincinnati criteria)?","More than 1 mm at the midpoint or 2 mm at the operculum."],
+ ["Large vestibular aqueduct (Cincinnati criteria)?","1 mm or more at the midpoint, or 2 mm or more at the operculum."],
  ["Commonest site of facial nerve injury in temporal bone fracture?","Around the geniculate ganglion."],
  ["What does CT show in cholesteatoma, and what does it not?","It shows the damage to bone. It cannot tell keratin from fluid or granulation; diffusion MRI does."]],
 v:[["Report a CT for cholesteatoma.",["Side, and thin bone CT in two planes","Site: attic, middle ear, mastoid","Scutum and ossicles","Tegmen","Lateral canal: fistula or not","Facial canal","Sinus tympani and facial recess","Sigmoid plate and complications","Say if diffusion MRI is needed"]]],

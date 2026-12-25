@@ -17,7 +17,7 @@
   "mg2": "Rigid ventilating bronchoscopy under GA by a prepared team with checked scopes one size either side, optical forceps, baskets, Fogarty balloons, suction; urgent for obstruction and swelling vegetable matter, otherwise next planned list; withdraw small objects through the scope, larger ones held to the tip and removed together, sharp point sheathed; re-look after removal; steroids for oedema; physiotherapy and antibiotics for infection",
   "mg3": "Ventilation: spontaneous ventilation widens airways, avoids pushing the object distally and keeps ventilation if the object slips, but depth is hard to judge; jet ventilation gives steadier depth and oxygenation but may push it deeper; sevoflurane did better than IV agents; mask induction, topical lidocaine (about 3 to 4 mg/kg maximum)",
   "mg4": "If an object cannot be retrieved and obstruction is near complete, or is dropped in the glottis, push it down one main bronchus and ventilate the other; blind finger sweeps, chest physiotherapy and bronchodilators before removal are contraindicated; fluoroscopy for peripheral metallic objects, flexible bronchoscopy in selected adults (91.3% success in one child series but no airway control), thoracotomy and bronchotomy for unreachable objects",
-  "mg5": "Prevention: no nuts, popcorn, hard sweets or whole grapes under four or five; supervise meals and play; toys without small parts; never hold pins in the mouth",
+  "mg5": "Prevention: no whole nuts, popcorn, hard sweets or whole grapes under five; supervise meals and play; toys without small parts; never hold pins in the mouth",
   "cx1": "Retained object: recurrent pneumonia, bronchiectasis, lung abscess, granulation, stenosis, pneumothorax; removal complications 1 to 8% (failure to remove, laryngeal oedema, pneumothorax, pneumomediastinum, emphysema, bleeding, nut fragmentation), rising with time in situ, previous bronchoscopy and organic objects; mortality 0.2 to 1%",
   "tl1": "Pitfalls: excluding a foreign body because the chest film is normal; treating sudden one-sided wheeze in a toddler as asthma; back blows or Heimlich on someone coughing effectively; attempting removal without checked right-sized instruments"
  },
@@ -206,7 +206,7 @@
       "Wait for the ambulance"
      ],
      "a": 0,
-     "ex": "A patient who cannot speak, breathe or cough needs immediate action. Infants under one year get five back blows, prone along the forearm with the head down, then five chest thrusts, repeated; no abdominal thrusts. Children and adults get up to five back blows, then up to five abdominal thrusts (the Heimlich manoeuvre). If unconscious, start CPR, look in the mouth and remove a visible object, with no blind finger sweeps. If these fail and expertise is available: laryngoscopy with Magill forceps, or cricothyroidotomy (needle in small children) or emergency tracheostomy. These steps follow the European Resuscitation Council 2021 guidelines.",
+     "ex": "A patient who cannot speak, breathe or cough needs immediate action. Infants under one year get five back blows, prone along the forearm with the head down, then five chest thrusts, repeated; no abdominal thrusts. Children and adults get up to five back blows, then up to five abdominal thrusts (the Heimlich manoeuvre). If unconscious, start CPR, look in the mouth and remove a visible object, with no blind finger sweeps. If these fail and expertise is available: laryngoscopy with Magill forceps, or cricothyroidotomy (needle in small children) or emergency tracheostomy. These steps follow the Resuscitation Council UK 2025 guidelines.",
      "no": [
       null,
       "Abdominal thrusts are not used under one year.",
@@ -279,20 +279,20 @@
     {
      "q": "The parents ask how to prevent this. What is advised?",
      "o": [
-      "No nuts, popcorn or whole grapes under four",
+      "No whole nuts, popcorn or whole grapes under five",
       "Nuts are safe once teeth erupt",
       "Let children eat while playing to keep them calm",
       "Small-part toys are fine if supervised",
-      "Smooth peanut butter is safe as it is soft"
+      "A spoonful of peanut butter is safe as it is soft"
      ],
      "a": 0,
-     "ex": "No nuts, popcorn, hard sweets or whole grapes for children under four or five; supervise meals and play; age-appropriate toys without small parts; never hold pins or small objects in the mouth.",
+     "ex": "No whole nuts, popcorn, hard sweets or whole grapes for children under five; supervise meals and play; age-appropriate toys without small parts; never hold pins or small objects in the mouth.",
      "no": [
       null,
-      "Children need molars and a mature swallow; avoid until four or five.",
+      "Children need molars and a mature swallow; avoid whole nuts until five.",
       "Supervise meals and do not eat while running.",
       "Use age-appropriate toys without small parts.",
-      "Peanut butter is among the foods most often inhaled under four."
+      "A lump on its own can block the airway; spread thinly on food it is fine from about six months."
      ],
      "f": [
       "mg5"

@@ -3,7 +3,7 @@
  "facts": {
   "sm1": "RRP is the commonest benign laryngeal neoplasm in children and second commonest cause of childhood hoarseness, from HPV 6 and 11; juvenile (aggressive, usually before five) and adult (milder) onset; surgery keeps airway and voice but does not cure",
   "ep1": "From birth to the ninth decade; three-quarters of children diagnosed before five, about a year's delay; roughly 0.2 to 4 per 100,000 children a year; registry children had a mean 19.7 operations (4.4 a year); diagnosis before three is 3.6 times likelier to need more than four operations a year; neonatal onset riskier; new juvenile cases falling sharply with vaccination (Australia)",
-  "et1": "HPV is a small non-enveloped DNA virus; HPV 6 and 11 cause most papillomas and over 90% of genital warts, HPV 11 more aggressive; HPV 16 and 18 high risk, 31 and 33 intermediate",
+  "et1": "HPV is a small non-enveloped DNA virus; HPV 6 and 11 cause most papillomas and over 90% of genital warts, HPV 11 more aggressive; HPV 16, 18, 31, 33, 45, 52 and 58 high risk",
   "et2": "Transmission mainly vertical through the birth canal (over half of mothers have condylomas; first-born, vaginal, young mothers), also in utero (cases after caesarean); risk for a vaginal birth to a mother with condylomas only about 1 in 231 to 400, so caesarean is not recommended; prolonged intubation in bronchopulmonary dysplasia may add risk",
   "pa1": "HPV infects basal cells and stays latent in normal-looking mucosa for years, so surgery cannot cure and recurrence can come at any time; E6 and E7 inactivate tumour suppressors; no HPV-specific antiviral; EGFR activation thickens the basal layer; impaired cell-mediated immunity and PD-L1 expression aid escape; papillomas favour squamociliary junctions, and trauma or reflux creates new ones; fronds with fibrovascular cores",
   "cf1": "Hoarseness first (fold usually first site), then stridor, inspiratory then biphasic, not positional; also cough, pneumonia, failure to thrive, dysphagia, acute events with a cold; low coarse fluttering voice suggests subglottis, aphonia or breathiness the glottis; velvety when small, cauliflower clusters when large; course unpredictable, waxing and waning; often misdiagnosed as asthma, croup, allergy or nodules",
@@ -13,7 +13,7 @@
   "tx3": "Anaesthesia: spontaneous ventilation (clear field, needs expertise); intermittent apnoea (limited time, repeated tube passage may spread virus); laser-safe tube (occupies posterior glottis); jet ventilation (no combustible tube, but barotrauma and pneumothorax with obstructing lesions, may blow virus distally)",
   "tx4": "Tracheostomy is avoided unless unavoidable: children needing it are younger with more widespread disease, and 92.5% with a tracheostomy developed lower airway disease in one series; decannulate as soon as endoscopic control allows",
   "tx5": "Adjuvants for up to 20%: more than four operations a year, rapid regrowth with airway compromise, or distal spread; systemic bevacizumab most promising (5 to 15 mg/kg every 2 to 4 weeks; 95% longer intervals in a review of 64 patients, relapse after stopping); intralesional bevacizumab less effective; intralesional cidofovir weak controlled evidence; interferon (HPV 6 responds better than 11); indole-3-carbinol; reflux treatment in every patient; adjuvant HPV vaccination cut surgery from about 0.35 to 0.06 procedures a month; zopapogene imadenovec licensed for adults (FDA 2025)",
-  "pv1": "Prevention: L1 virus-like particle vaccines prevent but do not clear infection; quadrivalent (6, 11, 16, 18) now replaced by 9-valent; bivalent (16, 18) will not prevent papillomatosis; CDC: boys and girls at 11 to 12, catch-up to 26, up to 45; one, two or three doses all reduce infection; universal vaccination could nearly eradicate juvenile disease",
+  "pv1": "Prevention: L1 virus-like particle vaccines prevent but do not clear infection; quadrivalent (6, 11, 16, 18) now replaced by 9-valent; bivalent (16, 18) will not prevent papillomatosis; UK: boys and girls at 12 to 13, one dose, catch-up to the 25th birthday; CDC: at 11 to 12, catch-up to 26, up to 45; one, two or three doses all reduce infection; universal vaccination could nearly eradicate juvenile disease",
   "cx1": "Extralaryngeal spread in about 30% of children and 16% of adults (oral cavity, trachea, bronchi); pulmonary nodules enlarge, cavitate and cause bronchiectasis and respiratory failure, prognosis grave; malignant change about 2.3% (more with HPV 16 and 18, smoking, irradiation); treatment complications stenosis, webs, voice damage, fire",
   "pr1": "Prognosis variable: remission (latent virus may reactivate) or decades of surgery; younger onset, HPV 11, neonatal presentation, tracheostomy and distal spread predict a worse course; family support, team care and registries",
   "tl1": "Pitfalls: treating a hoarse child for asthma or croup without seeing the larynx; raw areas on both folds at the anterior commissure; avoidable tracheostomy; no biopsy or HPV typing at the first operation; laser without fire precautions"
@@ -69,7 +69,7 @@
       "Papillomatosis has followed caesarean delivery, and in utero spread occurs.",
       "The risk is about 1 in 231 to 400.",
       "Even with active condylomas the risk after vaginal birth is only about 1 in 231 to 400, and in utero transmission occurs, so caesarean is not recommended.",
-      "Prophylactic vaccines are given from 11 to 12 years and prevent infection; they are not a neonatal measure."
+      "Prophylactic vaccines are given at 12 to 13 years (UK; 11 to 12 in the US) and prevent infection; they are not a neonatal measure."
      ],
      "f": [
       "et2"
@@ -353,14 +353,14 @@
     {
      "q": "Which vaccine would prevent papillomatosis, and when should children receive it?",
      "o": [
-      "9-valent vaccine, routinely at 11 to 12 (CDC)",
+      "9-valent vaccine, at 12 to 13 (UK) or 11 to 12 (US)",
       "Bivalent vaccine, at 11 to 12 years",
       "9-valent vaccine, only after sexual debut",
       "No vaccine covers HPV 6 and 11",
       "Revaccinate those given quadrivalent"
      ],
      "a": 0,
-     "ex": "Prophylactic vaccines are L1 virus-like particles with no genetic material: they prevent infection but do not clear established infection. The quadrivalent vaccine (6, 11, 16, 18) was 100% effective against cervical and genital disease in trials and has been replaced by the 9-valent vaccine; the bivalent (16 and 18) does not protect against HPV 6 and 11. The CDC recommends all boys and girls at 11 to 12 years, catch-up through age 26, and adults 27 to 45 by shared decision-making; one, two or three doses all reduced infection. Universal vaccination should remove the parental reservoir and could nearly eradicate juvenile disease, as Hib vaccine did epiglottitis; new juvenile cases have already fallen sharply in Australia and the United States.",
+     "ex": "Prophylactic vaccines are L1 virus-like particles with no genetic material: they prevent infection but do not clear established infection. The quadrivalent vaccine (6, 11, 16, 18) was close to 100% effective against vaccine-type cervical and genital disease in HPV-naive women in trials and has been replaced by the 9-valent vaccine; the bivalent (16 and 18) does not protect against HPV 6 and 11. The UK gives one dose to all boys and girls at 12 to 13 years (school year 8), with catch-up to the 25th birthday. The CDC recommends all boys and girls at 11 to 12 years, catch-up through age 26, and adults 27 to 45 by shared decision-making; one, two or three doses all reduced infection. Universal vaccination should remove the parental reservoir and could nearly eradicate juvenile disease, as Hib vaccine did epiglottitis; new juvenile cases have already fallen sharply in Australia and the United States.",
      "no": [
       null,
       "It covers only HPV 16 and 18, not 6 and 11.",
@@ -375,7 +375,7 @@
      "sec": "Prevention"
     }
    ],
-   "take": "The 9-valent HPV vaccine at 11 to 12 years prevents the HPV 6 and 11 infection behind papillomatosis; the bivalent vaccine does not cover these types."
+   "take": "The 9-valent HPV vaccine at 12 to 13 years (UK; 11 to 12 in the US) prevents the HPV 6 and 11 infection behind papillomatosis; the bivalent vaccine does not cover these types."
   }
  ]
 }

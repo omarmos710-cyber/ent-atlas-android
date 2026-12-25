@@ -9,7 +9,7 @@
   "o1": "Mechanical obstruction: colds, sinusitis, allergy, adenoids, nasopharyngeal tumours (carcinoma in adults), radiotherapy scarring; functional: infants, cleft palate (tensor poorly anchored), Down syndrome",
   "o2": "Fullness, popping, mild pain, muffled hearing, tinnitus, sometimes unsteadiness; retracted drum, amber fluid or a fluid level",
   "o3": "Every adult with one-sided symptoms or effusion needs nasopharyngeal endoscopy (biopsy and MRI if a lesion); tympanometry and audiogram",
-  "o4": "Treat nose, sinuses, allergy, adenoids; autoinflation; mometasone for rhinitis (4 to 6 weeks, little benefit without nasal disease); xylometazoline no more than 7 days; grommet for persistent effusion or retraction",
+  "o4": "Treat nose, sinuses, allergy, adenoids; autoinflation; mometasone for rhinitis (4 to 6 weeks, little benefit without nasal disease); xylometazoline no more than 5 days; grommet for persistent effusion or retraction",
   "o5": "Balloon dilation for selected adults with persistent obstructive dysfunction after failed medical treatment: tympanogram normal in 52% versus 14% at six weeks (Poe 2018), benefit at one year; NICE IPG665; not for patulous tube",
   "o6": "Complications: effusion, atelectasis, retraction pockets, cholesteatoma, ossicular erosion; block at the tube gives total atelectasis, middle ear posterior pocket, isthmi attic pocket, aditus cholesterol granuloma",
   "p1": "Patulous tube: idiopathic, rapid weight loss, last trimester of pregnancy, oral contraceptives, multiple sclerosis or stroke",
@@ -104,9 +104,9 @@
       "Tube plugging"
      ],
      "a": 1,
-     "ex": "Treat the nose, sinuses, allergy and adenoids, and use autoinflation (Valsalva or a nasal balloon) several times a day for weeks. Intranasal steroid (for example mometasone 50 micrograms, 2 sprays each nostril daily) for rhinitis is given for at least 4 to 6 weeks, but has little proven effect without nasal disease. Xylometazoline is for an acute cold or flight, for no more than 7 days. A grommet treats persistent effusion or retraction. In a randomised trial, balloon dilation plus medical treatment normalised the tympanogram in 52% at six weeks, against 14% with medical treatment alone (Poe et al., 2018), and a second trial confirmed benefit at one year. Consensus supports it for carefully selected adults after failed medical treatment, but not for patulous tube, and NICE (IPG665) considers it safe and effective.",
+     "ex": "Treat the nose, sinuses, allergy and adenoids, and use autoinflation (Valsalva or a nasal balloon) several times a day for weeks. Intranasal steroid (for example mometasone 50 micrograms, 2 sprays each nostril daily) for rhinitis is given for at least 4 to 6 weeks, but has little proven effect without nasal disease. Xylometazoline is for an acute cold or flight, for no more than 5 days. A grommet treats persistent effusion or retraction. In a randomised trial, balloon dilation plus medical treatment normalised the tympanogram in 52% at six weeks, against 14% with medical treatment alone (Poe et al., 2018), and a second trial confirmed benefit at one year. Consensus supports it for carefully selected adults after failed medical treatment, but not for patulous tube, and NICE (IPG665) considers it safe and effective.",
      "no": [
-      "Decongestants are for no more than 7 days.",
+      "Decongestants are for no more than 5 days.",
       null,
       "Steroids have little effect without nasal disease.",
       "Adenoid hypertrophy is uncommon in adults, and his nasopharynx is normal.",
@@ -266,7 +266,7 @@
       "Oral steroids; continue the decongestant"
      ],
      "a": 1,
-     "ex": "Reassure, because most acute cases settle on their own. Stop decongestants, regain lost weight, and use sniffing or lying down during attacks. Saline nasal drops with the head tilted help, and oestrogen-containing medicines should be stopped if implicated. Persistent cases may need a grommet (which dampens drum movement), filler injection at the tubal orifice, cautery, or tube plugging. Balloon dilation is not for patulous tube. Treating a patulous tube with decongestants is a named pitfall.",
+     "ex": "Reassure, because most acute cases settle on their own. Stop decongestants, regain lost weight, and lie down or put the head between the knees during attacks. Discourage habitual sniffing, which retracts the drum. Saline nasal drops with the head tilted help, and oestrogen-containing medicines should be stopped if implicated. Persistent cases may need a grommet (which dampens drum movement), filler injection at the tubal orifice, cautery, or tube plugging. Balloon dilation is not for patulous tube. Treating a patulous tube with decongestants is a named pitfall.",
      "no": [
       "Decongestants make it worse.",
       null,
@@ -300,7 +300,7 @@
       "Ménière's attack"
      ],
      "a": 1,
-     "ex": "On descent in an aircraft or when diving, a tube that fails to open can lock shut once the pressure difference reaches about 90 mm Hg, causing pain, effusion, haemorrhage or perforation. Xylometazoline 0.1% (1 spray each nostril up to three times a day, for no more than 7 days) helps for an acute cold or flight.",
+     "ex": "On descent in an aircraft or when diving, a tube that fails to open can lock shut once the pressure difference reaches about 90 mm Hg, causing pain, effusion, haemorrhage or perforation. Xylometazoline 0.1% (1 spray each nostril up to three times a day, for no more than 5 days) helps for an acute cold or flight.",
      "no": [
       "The trigger was descent.",
       null,
@@ -315,7 +315,7 @@
      "sec": "Barotrauma"
     }
    ],
-   "take": "Flying with a cold can lock the tube on descent. Avoid flying with a cold; a decongestant for no more than 7 days helps prevent it."
+   "take": "Flying with a cold can lock the tube on descent. Avoid flying with a cold; a decongestant for no more than 5 days helps prevent it."
   },
   {
    "id": "cu1",

@@ -196,10 +196,10 @@ Patient | Drug and dose | Course and notes
 Adults under 65 without heart disease | Levothyroxine about 1.6 micrograms/kg daily, on an empty stomach | Recheck TSH every 3 months until stable, then yearly
 Over 65 or heart disease | Levothyroxine 25 to 50 micrograms daily, increased by 25 micrograms every 3 to 4 weeks | Slow titration
 Pregnancy | Increase the dose (about 25 to 50 micrograms) as soon as pregnancy is confirmed; trimester-specific TSH targets | Endocrine advice
-Myxoedema coma | IV liothyronine (5 to 20 micrograms, repeated) with hydrocortisone 100 mg IV every 6 to 8 hours, warming and support | Intensive care
+Myxoedema coma | IV levothyroxine 200 to 400 micrograms once (100 to 200 if elderly, small or with heart disease), then a daily IV dose; hydrocortisone 100 mg IV at once, then 50 mg every 6 hours; warming and support | Intensive care; IV liothyronine 2.5 to 10 micrograms every 8 hours only if not improving
 Not recommended routinely | Liothyronine for primary hypothyroidism | NICE NG145
 !!
-Doses from NICE NG145 (Thyroid disease: assessment and management) and the BNF.
+Doses from NICE NG145 (Thyroid disease: assessment and management) and the BNF; myxoedema coma from the joint consensus of the Society for Endocrinology and the British and European Thyroid Associations (Taylor et al., *Eur Thyroid J* 2026).
 
 # Hyperthyroidism {dz} | Overactive.
 ## Clinical features
@@ -274,7 +274,7 @@ Doses from NICE NG145, the American Thyroid Association hyperthyroidism guidelin
 - **Acute suppurative thyroiditis:** rare; a bacterial infection with a tender red swelling and sometimes an abscess.
 - **In children:** usually *left-sided*, from a *pyriform sinus fistula* (a third or fourth branchial remnant; [[t:paeds_neck]]).
   - After antibiotics and drainage, seek the fistula with barium swallow, CT or endoscopy, then excise it or cauterise its opening.
-- Organisms are *S. aureus*, haemolytic streptococci and pneumococci, sometimes anaerobes. Unlike subacute thyroiditis, thyroid hormones and ESR are usually normal and the white count is high. Aspirate for culture; give antistaphylococcal and anaerobic cover; drain an abscess (sometimes with partial thyroidectomy) and continue antibiotics for 2 weeks.
+- Organisms are *S. aureus*, haemolytic streptococci and pneumococci, sometimes anaerobes. Unlike subacute thyroiditis, thyroid hormones are usually normal and the white count is high; ESR and CRP are raised in both. Aspirate for culture; give antistaphylococcal and anaerobic cover; drain an abscess (sometimes with partial thyroidectomy) and continue antibiotics for 2 weeks.
 ## Riedel thyroiditis
 **Riedel thyroiditis** is very rare: fibrosis spreading out of the gland, part of the IgG4-related spectrum, making it woody, fixed and non-tender, compressing the trachea and paralysing the recurrent nerve, and mimicking anaplastic carcinoma or lymphoma. It is biopsied, often by isthmusectomy, which also relieves tracheal compression, and treated with steroids or tamoxifen.
 ## Drugs and doses
@@ -476,7 +476,7 @@ Current practice: follow the current ATA approach (2025 guideline, Ringel et al.
   - Low-risk papillary cancers under 4 cm had the same survival after lobectomy or total thyroidectomy in large series, with fewer complications after lobectomy.
 ## The neck
 - **Involved central nodes:** a **therapeutic central (level VI) dissection**.
-- **Prophylactic central dissection:** debated; considered for T3 and T4 tumours and when lateral nodes are involved, at the cost of more hypoparathyroidism.
+- **Prophylactic central dissection:** debated; not advised for T1 or T2 tumours. ATA 2025 allows it for T3 and T4 tumours; NICE NG230 only alongside a lateral dissection for proven lateral nodes. It causes more hypoparathyroidism.
 - **FNA-proven lateral nodes:** compartmental selective neck dissection of levels II to IV, with V as needed; never "berry picking".
 !ops 67 | Central compartment neck dissection.
 - **Lateral neck:** cytology-proven lateral nodes need a selective dissection of levels II to V (VB taken with IV under sternomastoid; VA and I rarely involved).
@@ -518,9 +518,9 @@ A functioning recurrent nerve with tumour on its surface is shaved and kept, whi
 - **Preparation:** recombinant human TSH (has largely replaced thyroxine withdrawal) and a low-iodine diet; avoid iodinated contrast beforehand.
 - **Side effects:** sialadenitis, xerostomia, taste change, nasolacrimal duct obstruction and second cancers.
 
-- **TSH suppression** with levothyroxine: TSH below 0.1 mU/L in high-risk disease, low-normal in low-risk disease.
+- **TSH suppression** with levothyroxine: TSH below 0.1 mU/L after total thyroidectomy with radioiodine until the review at 9 to 12 months, then by response; no suppression if radioiodine was not needed (NICE NG230).
 - **Dynamic risk stratification** at 9 to 12 months (thyroglobulin, ultrasound and imaging) re-grades risk and guides how hard TSH is suppressed and how closely patients are followed.
-- **Surveillance:** thyroglobulin with its antibodies against the baseline; neck ultrasound; diagnostic radioiodine scans; PET-CT for thyroglobulin-positive, iodine-negative disease.
+- **Surveillance:** thyroglobulin with its antibodies against the baseline (after total thyroidectomy); neck ultrasound; diagnostic radioiodine scans only in selected patients; PET-CT for thyroglobulin-positive, iodine-negative disease.
 - **External beam radiotherapy:** unresectable or gross residual disease, and tracheal invasion in older patients.
 - **Iodine-refractory progressive disease:** kinase inhibitors such as lenvatinib and sorafenib; targeted agents for RET, NTRK and BRAF changes.
 - **Radioiodine practice:**
@@ -529,10 +529,10 @@ A functioning recurrent nerve with tumour on its surface is shaved and kept, whi
   - About 30 mCi suffices for remnant ablation and 100 to 150 mCi for distant metastases; more than 200 mCi adds little.
   - Radioiodine must not replace a completion thyroidectomy.
 - **External beam radiotherapy** improves local control in poorly differentiated or anaplastic cancer and gross laryngotracheal or oesophageal invasion (in one T4a series, disease-free survival 57% versus 43%), but it makes later surgery harder.
-- **Targeted drugs:** sorafenib and lenvatinib for radioiodine-refractory differentiated cancer; selpercatinib and pralsetinib for RET-altered tumours; cabozantinib and vandetanib for medullary cancer; dabrafenib with trametinib for BRAF-mutant anaplastic cancer.
+- **Targeted drugs:** sorafenib and lenvatinib for radioiodine-refractory differentiated cancer; selpercatinib for RET-altered tumours; cabozantinib for medullary cancer (NICE does not recommend vandetanib); dabrafenib with trametinib for BRAF-mutant anaplastic cancer.
 - **Follow-up:** about a quarter of differentiated cancers recur, two-thirds within 10 years.
   - Rising thyroglobulin is highly sensitive and specific.
-  - TSH, thyroglobulin and antibodies at least yearly.
+  - After total thyroidectomy: TSH, thyroglobulin and antibodies at least yearly. After lobectomy: ultrasound and clinical review, not routine thyroglobulin (NICE NG230).
   - Neck ultrasound at 12 months for low-risk, every 6 to 12 months for intermediate and high-risk patients.
   - Routine whole-body iodine scans have been abandoned.
   - Medullary cancer is followed with calcitonin and CEA.
@@ -545,7 +545,7 @@ Setting | Regimen | Notes
 Low risk after total thyroidectomy | No radioiodine (ESTIMABL2, IoN), or low-activity ablation 1.1 GBq | Per MDT
 Intermediate or high risk | Radioiodine 1.1 to 3.7 GBq (higher for known metastases) | After thyroid hormone withdrawal or recombinant TSH (thyrotropin alfa 0.9 mg IM on 2 consecutive days)
 Before radioiodine | Low-iodine diet for 1 to 2 weeks; no iodinated contrast for about 2 months; pregnancy excluded | 
-TSH suppression | Levothyroxine: TSH below 0.1 mU/L for high risk; 0.5 to 2 mU/L for low risk with excellent response | Watch bone and heart in suppressed patients
+TSH suppression | Levothyroxine: TSH below 0.1 mU/L for high risk; 0.3 to 2 mU/L after an excellent response | Watch bone and heart in suppressed patients
 Radioiodine-refractory progressive disease | Lenvatinib 24 mg daily or sorafenib 400 mg twice daily; selpercatinib for RET fusion | NICE TA535, specialist oncology
 !!
 Based on the British Thyroid Association guidelines (Perros et al., *Clin Endocrinol* 2014), the ATA guideline (Haugen et al., *Thyroid* 2016), the HiLo and ESTIMABL2 trials, and NICE NG230 (Thyroid cancer, 2022).
@@ -579,7 +579,7 @@ IVC | M1
 ## Management
 - **Surgery:** total thyroidectomy with central (level VI) neck dissection; add a lateral dissection for nodal disease or according to the calcitonin level.
 - **Radioiodine does not work.**
-- **Progressive metastatic disease:** RET and multikinase inhibitors such as selpercatinib, vandetanib and cabozantinib.
+- **Progressive metastatic disease:** RET and multikinase inhibitors such as selpercatinib and cabozantinib; NICE does not recommend vandetanib (TA550).
 - **Prophylactic thyroidectomy in RET carriers:**
   - Highest risk (MEN 2B): *within the first year*.
   - High-risk MEN 2A mutations: *by about five years*.
@@ -590,7 +590,7 @@ Setting | Regimen | Notes
 Before surgery | Calcitonin, CEA; RET germline test; plasma metanephrines (treat phaeochromocytoma first) | MEN2
 Prophylactic surgery in RET carriers | Total thyroidectomy by age according to the RET risk class | Highest-risk (M918T) in the first year
 Advanced, progressive, RET-mutant | Selpercatinib (160 mg twice daily at 50 kg and over) | Specialist oncology
-Advanced, progressive | Cabozantinib or vandetanib | Specialist
+Advanced, progressive | Cabozantinib (NICE TA516); vandetanib is not recommended by NICE (TA550) | Specialist
 After surgery | Levothyroxine replacement (no TSH suppression needed) | Calcitonin and CEA follow-up
 !!
 Based on the ATA medullary thyroid cancer guideline (Wells et al., *Thyroid* 2015) and product licences.

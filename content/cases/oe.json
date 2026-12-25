@@ -12,7 +12,7 @@
   "ad6": "Expanding wick soaked in drops or an astringent (aluminium acetate 8%, silver nitrate 3%), reviewed or replaced at two to three days; Dhingra daily for two to three days, Lee every three to five days",
   "ad7": "Antibiotic-steroid drops for a week to ten days; vinegar for mild cases and prevention; no oral antibiotics unless spreading cellulitis, diabetes or immunocompromise (guideline and Cochrane); no swimming until healed",
   "ad8": "When drops fail: neomycin contact allergy, fungal superinfection, or necrotising infection",
-  "ad9": "Doses: acetic acid 2% spray (12 and over) for mild; UK neomycin-dexamethasone 3 drops three times a day or gentamicin-hydrocortisone, 7 days (up to 14), caution if the drum may be perforated; ofloxacin 0.3% once daily (10 drops from 13 years) or ciprofloxacin-hydrocortisone, safe with a perforation or grommet",
+  "ad9": "Doses: acetic acid 2% spray (12 and over) for mild; UK neomycin-dexamethasone spray, 1 spray three times a day, or gentamicin-hydrocortisone, 7 days (up to 14), neither licensed if the drum may be perforated; ofloxacin 0.3% once daily (10 drops from 13 years), safe with a perforation or grommet; ciprofloxacin-hydrocortisone only if the drum is intact",
   "ad10": "Flucloxacillin 500 mg four times a day (adults) for spreading cellulitis, diabetes or immunosuppression, with referral to exclude necrotising infection; clarithromycin in allergy; oral ciprofloxacin for Pseudomonas with spread",
   "f1": "Furuncle: staphylococcal infection of a hair follicle, so only in the outer cartilaginous canal",
   "f2": "Furuncle pain is out of proportion and worse on chewing; it can swell the postauricular groove and mimic mastoiditis, but the drum is normal, no otitis media, no mucoid discharge, pinna movement painful",
@@ -38,7 +38,7 @@
   "n12": "Books differ: Dhingra gallium every three weeks and six to eight weeks with aminoglycosides; Lee gallium every four weeks and oral fluoroquinolone for about six weeks",
   "n13": "Surgery only for biopsy, deep sampling, and draining abscesses or sequestra; debridement, nerve decompression and hyperbaric oxygen are unproven",
   "n14": "Systematic review of 70 studies (2,274 patients): 84% diabetic, Pseudomonas 62%, no organism 14%, median treatment 7.2 weeks; cure rates have fallen",
-  "n15": "Complications: cranial neuropathies, sigmoid sinus thrombosis, sepsis; mortality around 5 to 20%",
+  "n15": "Complications: cranial neuropathies, sigmoid sinus thrombosis, sepsis; mortality 5 to 20% in older series, 2% at one year in the 2023 review",
   "pit": "Pitfalls: oral antibiotics instead of cleaning and drops, missing necrotising infection in a diabetic, neomycin allergy mistaken for failure, drops into a canal full of debris",
   "cu_an": "Outer third cartilaginous with hairs and glands, inner two-thirds bony thin skin bound to bone; spread via fissures of Santorini, tympanomastoid suture, foramen of Huschke to parotid; canal about 2.5 cm, isthmus narrowest; wax pH about 6.0 to 6.5, rising pH goes with OE; normal flora gram-positive, Pseudomonas and fungi mean disease; peak 5 to 10 years",
   "cu_dx": "Criteria (Rosenfeld 2014) rapid onset within 48 hours in past 3 weeks, canal symptoms, canal signs; stages preinflammatory to severe to chronic; about 90% bacterial, Pseudomonas commonest; drum moves normally; pinna tenderness vs mastoid tip; Weber to affected ear; examine facial and lower cranial nerves; drum hidden until cleaned",
@@ -96,7 +96,7 @@
       "Swab and wait for the result"
      ],
      "a": 1,
-     "ex": "Clean the canal under vision by suction or dry mopping. Debris collects in the anteroinferior recess, so look there. Then use antibiotic-steroid drops for a week to ten days, for example neomycin with dexamethasone, 3 drops three times a day for 7 days (up to 14 if needed). If the whole drum cannot be seen, a quinolone drop is safer than an aminoglycoside. Give analgesia, and no swimming until the ear has healed. The American guideline and a Cochrane review support topical drops as first-line treatment, and advise against oral antibiotics unless the infection spreads beyond the canal or the patient is at risk.",
+     "ex": "Clean the canal under vision by suction or dry mopping. Debris collects in the anteroinferior recess, so look there. Then use antibiotic-steroid drops for a week to ten days, for example neomycin with dexamethasone, 1 spray three times a day for 7 days (up to 14 if needed). If the whole drum cannot be seen, a quinolone drop is safer than an aminoglycoside. Give analgesia, and no swimming until the ear has healed. The American guideline and a Cochrane review support topical drops as first-line treatment, and advise against oral antibiotics unless the infection spreads beyond the canal or the patient is at risk.",
      "no": [
       "Prescribing oral antibiotics instead of cleaning and drops is a named pitfall.",
       null,
@@ -149,10 +149,10 @@
       "Acetic acid spray"
      ],
      "a": 2,
-     "ex": "With a perforation or grommet, quinolones are safe: ofloxacin 0.3% once daily (5 drops from 6 months to 12 years, and 10 drops from 13 years), or ciprofloxacin with hydrocortisone. Aminoglycoside drops are used with caution if the drum may be perforated.",
+     "ex": "With a perforation or grommet, quinolones are safe: ofloxacin 0.3% once daily (5 drops from 6 months to 12 years, and 10 drops from 13 years), or ciprofloxacin with dexamethasone. Ciprofloxacin with hydrocortisone is not sterile and is only for an intact drum. Aminoglycoside drops are not licensed if the drum may be perforated.",
      "no": [
-      "This is an aminoglycoside, used with caution if the drum may be perforated.",
-      "This is an aminoglycoside, used with caution if the drum may be perforated.",
+      "This aminoglycoside spray is not licensed for use with a perforation or grommet.",
+      "This is also an aminoglycoside, not licensed for use with a perforation.",
       null,
       "This is an antifungal-steroid that stains, and is avoided with a perforation.",
       "This is for mild cases without discharge."
@@ -164,7 +164,7 @@
      "sec": "Acute diffuse otitis externa"
     },
     {
-     "info": "She had used the neomycin-dexamethasone drops for several days before the perforation was seen. A week later her canal is better, but the skin of the concha and canal entrance has become red, itchy and weeping.",
+     "info": "She had used the neomycin-dexamethasone spray for several days before the perforation was seen. A week later her canal is better, but the skin of the concha and canal entrance has become red, itchy and weeping.",
      "q": "What is the most likely explanation?",
      "o": [
       "Treatment failure, needing oral antibiotics",
@@ -317,7 +317,7 @@
       "Surgery should remove all infected bone"
      ],
      "a": 1,
-     "ex": "Cranial nerve palsies mark spread. The facial nerve is affected first, at the stylomastoid foramen, then the ninth, tenth and eleventh at the jugular foramen, and the twelfth. Multiple palsies carry a worse prognosis. Surgery is limited to biopsy, deep sampling (for example at cortical mastoidectomy when there is no tissue in the canal), and drainage of abscesses or sequestra. Debridement and nerve decompression have no proven benefit. Complications also include sigmoid sinus thrombosis and sepsis, and mortality remains around 5 to 20%.",
+     "ex": "Cranial nerve palsies mark spread. The facial nerve is affected first, at the stylomastoid foramen, then the ninth, tenth and eleventh at the jugular foramen, and the twelfth. Multiple palsies carry a worse prognosis. Surgery is limited to biopsy, deep sampling (for example at cortical mastoidectomy when there is no tissue in the canal), and drainage of abscesses or sequestra. Debridement and nerve decompression have no proven benefit. Complications also include sigmoid sinus thrombosis and sepsis, and mortality was 5 to 20% in older series (2% at one year in the 2023 review).",
      "no": [
       "The facial nerve is usually the first affected, and decompression is unproven.",
       null,
@@ -362,13 +362,13 @@
      "q": "How will you decide when to stop treatment?",
      "o": [
       "When the CT returns to normal",
-      "Pain, CRP and PET-CT or gallium response",
+      "Pain, examination, ESR or CRP, and PET-CT",
       "After exactly two weeks",
       "When the granulation has gone",
       "When the technetium scan turns negative"
      ],
      "a": 1,
-     "ex": "There is no agreed regimen. Most units treat for at least six weeks, guided by pain, CRP and MRI or PET-CT. Gallium or indium scans follow response and can be repeated every few weeks. CT and MRI changes persist for up to a year after cure, so they cannot decide on their own when to stop. The books differ: Dhingra repeats gallium every three weeks and treats for six to eight weeks with aminoglycoside combinations, while Lee repeats gallium every four weeks and uses an oral fluoroquinolone for about six weeks. A systematic review of 70 studies (2,274 patients) found 84% diabetic, *Pseudomonas* in 62%, no organism in 14%, a median treatment of 7.2 weeks, and no evidence for the best imaging, regimen or duration.",
+     "ex": "There is no agreed regimen. Most units treat for at least six weeks, guided by pain, CRP and MRI or PET-CT. Gallium or indium scans follow response but lag behind recovery, so do not wait for a negative scan once the examination and ESR are normal. CT and MRI changes persist for up to a year after cure, so they cannot decide on their own when to stop. The books differ: Dhingra repeats gallium every three weeks and treats for six to eight weeks with aminoglycoside combinations, while Lee repeats gallium every four weeks and uses an oral fluoroquinolone for about six weeks. A systematic review of 70 studies (2,274 patients) found 84% diabetic, *Pseudomonas* in 62%, no organism in 14%, a median treatment of 7.2 weeks, and no evidence for the best imaging, regimen or duration.",
      "no": [
       "CT changes persist long after cure.",
       null,
@@ -635,7 +635,7 @@
      "ex": "The outer third of the canal is cartilaginous with hair follicles and glands; the inner two-thirds is bony with thin skin bound directly to bone with no subcutaneous layer, so infection there is painful and reaches bone easily. Infection spreads through the fissures of Santorini and the tympanomastoid suture to the parotid, skull base and TMJ; the foramen of Huschke in the anterior wall leads to the deep parotid. The canal is about 2.5 cm; the isthmus is narrowest. Wax is water-repellent and slightly acidic (pH about 6.0 to 6.5); a rise in pH goes with onset and severity, the rationale for acidifying drops. Normal flora is gram-positive (Staphylococcus auricularis, S. epidermidis); Pseudomonas and fungi mean disease. Peak incidence 5 to 10 years, mostly one-sided.",
      "no": [
       null,
-      "The isthmus is at the bony-cartilaginous junction.",
+      "The isthmus is at the bony-cartilaginous junction, or about 6 mm from the drum in some texts, never at the annulus.",
       "Not via air cells; via fissures and sutures.",
       "Wax is slightly acidic; rising pH goes with OE.",
       "Its growth means disease."
@@ -696,7 +696,7 @@
       "Neomycin covers most Pseudomonas"
      ],
      "a": 0,
-     "ex": "In 18 trials, clinical cure at 10 days was 65 to 80% whatever the drop; quinolones gave about 8% more bacteriological cure. A steroid shortens symptoms by about 0.8 days. Quinolones (ofloxacin, ciprofloxacin with steroid) are safe with a perforation or grommet. Neomycin–polymyxin–hydrocortisone is cheap but fewer than 20% of Pseudomonas are neomycin-sensitive, neomycin is the commonest sensitiser, and it is advised against with a perforation. Resistance is not practical with drops: skin levels about 3000 micrograms/ml. Acidifying agents (alcohol–vinegar, Burow's, acetic acid) never with a perforation; Burow's is most active against MRSA.",
+     "ex": "In 18 trials, clinical cure at 10 days was 65 to 80% whatever the drop; quinolones gave about 8% more bacteriological cure. A steroid shortens symptoms by about 0.8 days. Quinolones (ofloxacin, ciprofloxacin with dexamethasone) are safe with a perforation or grommet; ciprofloxacin with hydrocortisone is only for an intact drum. Neomycin–polymyxin–hydrocortisone is cheap but fewer than 20% of Pseudomonas are neomycin-sensitive, neomycin is the commonest sensitiser, and it is advised against with a perforation. Resistance is not practical with drops: skin levels about 3000 micrograms/ml. Acidifying agents (alcohol–vinegar, Burow's, acetic acid) never with a perforation; Burow's is most active against MRSA.",
      "no": [
       null,
       "Same clinical cure; about 8% more bacteriological.",

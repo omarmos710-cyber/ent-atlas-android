@@ -16,7 +16,7 @@
   "of1": "Office: cryotherapy hypopigments dark skin; PDT aminolevulinic acid for AK, superficial BCC, Bowen; Mohs frozen sections of whole peripheral and deep margin same day for high-risk, recurrent, ill-defined and sensitive sites; slow Mohs for lentigo maligna",
   "bc1": "BCC pearly translucent papule, rolled edges, telangiectasia, central ulcer (rodent ulcer); nodular commonest, superficial red scaly trunk, pigmented mimics melanoma; aggressive morphoeic scar-like, infiltrative, micronodular, basosquamous; invades along embryonic fusion planes (ala, inner canthus, preauricular); metastasis about 1 in 35,000; PTCH and SMO hedgehog; palisading nests",
   "bc2": "High-risk BCC: H zone (nose, eyelids, lips, ear, periauricular, temple), 10 mm or more on cheek, forehead, scalp, neck, ill-defined, aggressive subtype, perineural, recurrent, irradiated skin, immunosuppressed",
-  "bc3": "BCC management: low risk excision with about 4 mm margins, curettage and cautery for small low-risk off face; high-risk, recurrent, H zone Mohs (recurrence halved at ten years); radiotherapy for unfit or positive margins, avoided in Gorlin and connective tissue disease; superficial imiquimod, 5-FU, PDT; advanced vismodegib or sonidegib then cemiplimab (cramps, taste loss, alopecia); annual skin checks",
+  "bc3": "BCC management: low risk excision with about 4 mm margins, curettage and cautery for small low-risk off face; high-risk, recurrent, H zone Mohs (fewer recurrences at ten years); radiotherapy for unfit or positive margins, avoided in Gorlin and connective tissue disease; superficial imiquimod, 5-FU, PDT; advanced vismodegib or sonidegib then cemiplimab (cramps, taste loss, alopecia); annual skin checks",
   "sc1": "cSCC spectrum: actinic keratosis, Bowen, keratoacanthoma, invasive keratotic nodule or ulcer on lip, ear, scalp, temple, cheek; high risk 2 cm or more, over 2 mm deep or beyond fat, poorly differentiated, desmoplastic, perineural (worst, metastasis 47.3%) or lymphovascular invasion, ear or lip, recurrence, scar, immunosuppression",
   "sc2": "TNM 9 skin: T1 2 cm or less, T2 over 2 to 4 cm, T3 over 4 cm or minor bone erosion, perineural invasion (nerve deeper than dermis or 0.1 mm or more) or deep invasion (beyond fat or over 6 mm), T4a gross cortical bone or marrow, T4b skull base or axial skeleton; lip vermilion staged as skin; AJCC 8 T3-T4 17.8% but 70.4% of poor outcomes",
   "sc3": "cSCC primary: in situ cryotherapy, 5-FU, imiquimod, PDT; low risk 4 to 6 mm margins; high risk 6 to 10 mm or Mohs, resect bone, cartilage, parotid as needed; adjuvant RT for perineural invasion, close or positive margins, recurrence, T3-T4",
@@ -90,7 +90,7 @@
       "Vismodegib"
      ],
      "a": 0,
-     "ex": "High-risk, recurrent and H-zone BCC is best treated by Mohs micrographic surgery: horizontal frozen sections examine the whole margin the same day, giving the lowest recurrence with maximum tissue preservation (it halved ten-year recurrence for high-risk facial BCC). Alternative: excision with formal margin assessment before reconstruction. Low-risk BCC: excision with margins of about 4 mm; curettage and cautery for small low-risk lesions off the face. Superficial BCC: imiquimod (5 days a week for 6 weeks), 5-FU, PDT or cryotherapy. Radiotherapy for the unfit or unexcisable positive margins.",
+     "ex": "High-risk, recurrent and H-zone BCC is best treated by Mohs micrographic surgery: horizontal frozen sections examine the whole margin the same day, giving the lowest recurrence with maximum tissue preservation (ten-year recurrence of recurrent facial BCC was 3.9%, against 13.5% after excision). Alternative: excision with formal margin assessment before reconstruction. Low-risk BCC: excision with margins of about 4 mm; curettage and cautery for small low-risk lesions off the face. Superficial BCC: imiquimod (5 days a week for 6 weeks), 5-FU, PDT or cryotherapy. Radiotherapy for the unfit or unexcisable positive margins.",
      "no": [
       null,
       "Low-risk margins are about 4 mm; H zone needs Mohs.",
@@ -446,7 +446,7 @@
       "Chemotherapy with dacarbazine; surveillance"
      ],
      "a": 0,
-     "ex": "Positive sentinel node: usually ultrasound surveillance rather than completion dissection (MSLT-II: 3-year melanoma-specific survival 86% in both arms, better regional control with dissection; DeCOG-SLT the same but excluded head and neck), though completion can still be offered in the neck after discussion. Adjuvant anti-PD-1 therapy (nivolumab, CheckMate 238; pembrolizumab, KEYNOTE-054) or dabrafenib with trametinib for BRAF V600 (COMBI-AD: 3-year relapse-free 58% against 39%) for one year. Stage III 5-year survival 78% (IIIA) to 40% (IIIC).",
+     "ex": "Positive sentinel node: usually ultrasound surveillance rather than completion dissection (MSLT-II: 3-year melanoma-specific survival 86% in both arms, better regional control with dissection; DeCOG-SLT the same but excluded head and neck), though completion can still be offered in the neck after discussion. Adjuvant anti-PD-1 therapy (nivolumab, CheckMate 238; pembrolizumab, KEYNOTE-054) or dabrafenib with trametinib for BRAF V600 (COMBI-AD: 3-year relapse-free 58% against 39%) for one year. Stage III 5-year survival 93% (IIIA) to 32% (IIID).",
      "no": [
       null,
       "MSLT-II: no survival benefit.",
@@ -462,7 +462,7 @@
      "sec": "Melanoma"
     }
    ],
-   "take": "Excise a suspicious mole with narrow margins, never shave it, so that Breslow depth can stage it. Over 0.8 mm means a sentinel node biopsy, and a positive node now usually means surveillance with adjuvant therapy."
+   "take": "Excise a suspicious mole with narrow margins, never shave it, so that Breslow depth can stage it. Over 1.0 mm means considering a sentinel node biopsy, and a positive node now usually means surveillance with adjuvant therapy."
   },
   {
    "id": "sk6",

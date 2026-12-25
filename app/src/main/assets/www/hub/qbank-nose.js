@@ -37,7 +37,7 @@ k:[{t:"Sneezing",s:"A 25-year-old has sneezing, watery rhinorrhoea and itching e
 
 QB_("abs",{
 v:[["Classify the orbital complications of sinusitis.",["Chandler I: preseptal cellulitis","II: orbital cellulitis","III: subperiosteal abscess","IV: orbital abscess","V: cavernous sinus thrombosis"]],
- ["How do you manage acute bacterial rhinosinusitis?",["Most viral, resolve in 10 days","Bacterial if worse after 5 days or severe","Saline and steroids","Antibiotics for severe or prolonged","Watch for complications"]]],
+ ["How do you manage acute bacterial rhinosinusitis?",["Most viral, resolve in 10 days","Bacterial if 3 or more EPOS criteria: discoloured discharge, severe pain, fever, raised CRP, double sickening","Saline and steroids","Antibiotics for severe or prolonged","Watch for complications"]]],
 e:[["Discuss the complications of acute sinusitis.",["Orbital","Intracranial","Bony: osteomyelitis, Pott's puffy tumour","Investigations","Management","Surgery"]]],
 k:[{t:"Swollen eye",s:"A 7-year-old has a swollen red left eye after a cold. Vision is normal but eye movements are painful and slightly restricted.",q:[
  ["Chandler stage at least?",["II: orbital cellulitis","I","IV","V"],0,"Restricted movement."],
@@ -106,8 +106,8 @@ k:[{t:"Bad smell",s:"A young woman has foul nasal smell that she cannot detect. 
  ["Surgery?",["Young's operation","Septoplasty","FESS","Turbinectomy"],0,"Closure."]]}]});
 
 QB_("nphys",{
-m:[["Nasal cycle alternates every?",["2 to 7 hours","5 minutes","Daily","Weekly"],0,"Alternating congestion."],
- ["Most common cause of anosmia?",["Post-viral","Tumours","Trauma","Congenital"],0,"Also CRS."],
+m:[["Nasal cycle alternates every?",["2 to 6 hours","5 minutes","Daily","Weekly"],0,"Alternating congestion."],
+ ["Most common sensorineural cause of smell loss?",["Post-viral","Tumours","Trauma","Congenital"],0,"Sinonasal disease is commonest overall."],
  ["Kallmann syndrome combines anosmia with?",["Hypogonadotropic hypogonadism","Deafness","Blindness","Diabetes"],0,"Absent olfactory bulbs."],
  ["Olfactory training uses?",["Four scents twice daily","Steroid spray","Surgery","Nothing"],0,"Rose, lemon, eucalyptus, clove."],
  ["Phantosmia is?",["Smelling odours that are not there","Loss of smell","Distorted smell","Normal smell"],0,"Parosmia is distortion."],
@@ -138,7 +138,7 @@ k:[{t:"Swollen nose",s:"A man squeezed a pimple in his nostril. Now has swelling
  ["Treatment?",["Systemic antibiotics","Squeeze","Ice only","Steroid"],0,"Staph cover."]]}]});
 
 QB_("congnose",{
-m:[["Bilateral choanal atresia presents with?",["Cyclical cyanosis relieved by crying","Stridor","Unilateral discharge","Epistaxis"],0,"Obligate nasal breathers."],
+m:[["Bilateral choanal atresia presents with?",["Cyclical cyanosis relieved by crying","Stridor","Unilateral discharge","Epistaxis"],0,"Newborns breathe preferentially through the nose."],
  ["Choanal atresia is associated with?",["CHARGE syndrome","Down","Marfan","Turner"],0,"Coloboma, heart, atresia, retarded growth, genital, ear."],
  ["Emergency for bilateral atresia?",["Oral airway (McGovern nipple)","Tracheostomy always","Surgery at once","Nothing"],0,"Then repair."],
  ["Glioma vs encephalocele?",["Encephalocele has CSF connection and Furstenberg sign","Glioma pulsates","Both connect","Neither"],0,"Encephalocele expands with crying."],
@@ -176,7 +176,7 @@ m:[["Test for CSF in rhinorrhoea?",["Beta-2 transferrin","Glucose","Protein","So
  ["Repair?",["Endoscopic repair with graft","Open craniotomy always","Packing","Antibiotics"],0,"High success."],
  ["Localisation?",["High-resolution CT and MRI cisternography","X-ray","Ultrasound","None"],0,"Find defect."],
  ["Intrathecal fluorescein?",["Localises leak during surgery","Diagnoses meningitis","Tests smell","Treats"],0,"Off-label."]],
-c:[["Halo sign?","CSF ring on gauze; not specific."],["Commonest site of spontaneous leak?","Lateral lamella of the cribriform plate or sphenoid."],["Meningitis risk?","High; vaccinate."],["Conservative?","Bed rest, head up, avoid straining, lumbar drain."],["Graft materials?","Fascia, fat, mucosa, nasoseptal flap."],["Post-repair?","Avoid nose blowing."]],
+c:[["Halo sign?","CSF ring on gauze; not specific."],["Commonest site of spontaneous leak?","Cribriform plate, ethmoid roof or lateral sphenoid recess."],["Meningitis risk?","High; vaccinate."],["Conservative?","Bed rest, head up, avoid straining, lumbar drain."],["Graft materials?","Fascia, fat, mucosa, nasoseptal flap."],["Post-repair?","Avoid nose blowing."]],
 v:[["How do you manage traumatic CSF rhinorrhoea?",["Confirm","Conservative","Lumbar drain","Repair if persists"]],
  ["How do you confirm CSF?",["Beta-2 transferrin","Beta-trace","Glucose unreliable","Imaging"]]],
 e:[["Discuss CSF rhinorrhoea.",["Causes","Features","Diagnosis","Localisation","Treatment","Complications"]]],
@@ -186,7 +186,7 @@ k:[{t:"Dripping nose",s:"An obese woman has clear watery discharge from the righ
  ["Treatment?",["Endoscopic repair","Antibiotics","Steroids","Observation"],0,"Repair."]]}]});
 
 QB_("facefx",{
-m:[["Le Fort I fracture separates?",["Maxilla from the palate (horizontal)","Pyramid","Zygoma","Mandible"],0,"Floating palate."],
+m:[["Le Fort I fracture separates?",["Palate and upper teeth from the midface","Nasal pyramid","Zygoma","Mandible"],0,"Floating palate."],
  ["Le Fort III is?",["Craniofacial dysjunction","Pyramidal","Horizontal","Mandibular"],0,"Face separated from skull."],
  ["Blow-out fracture of orbit floor causes?",["Diplopia on upward gaze, enophthalmos","Proptosis","Loss of smell","Deafness"],0,"Inferior rectus entrapment."],
  ["Nasal fracture is reduced within?",["About 2 weeks","1 day","2 months","Never"],0,"After swelling subsides."],

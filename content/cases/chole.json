@@ -1,7 +1,7 @@
 {
  "topic": "chole",
  "facts": {
-  "d1": "Cholesteatoma: a three-dimensional collection of keratinising stratified squamous epithelium in the middle ear cleft with keratin in its centre; no cholesterol, not a tumour",
+  "d1": "Cholesteatoma: a three-dimensional collection of keratinising stratified squamous epithelium in the middle ear cleft with keratin in its centre; no cholesterol crystals, not a tumour",
   "d2": "The unsafe ear: it destroys ossicles, labyrinth, facial canal and the plates over dura and sigmoid sinus, causes most serious complications, and needs follow-up for at least five years",
   "g1": "Theories: cell rests (congenital), invagination or retraction (Wittmaack, primary acquired), basal cell hyperplasia (Ruedi), epithelial invasion through a marginal perforation (Habermann), squamous metaplasia (Sade)",
   "g2": "Pars tensa retraction: stage I not touching incus, II touching incus, III on the promontory but liftable (atelectasis), IV adherent (adhesive otitis)",
@@ -15,7 +15,7 @@
   "cf3": "Complication symptoms: earache, headache, vertigo, facial weakness, fever and vomiting, neck stiffness, double vision, unsteadiness, a listless child",
   "sg1": "Signs: attic or posterosuperior marginal perforation, white keratin flakes or pearly mass, erosion of scutum or posterosuperior canal wall, red fleshy polyp that bleeds, positive fistula test",
   "dx1": "Every patient: microscope examination, fistula test and audiogram with bone conduction in both ears",
-  "dx2": "Fistula test: tragal pressure or Siegle speculum causes vertigo and nystagmus; specific but positive in only 30 to 50% of fistulae; do it every time",
+  "dx2": "Fistula test: tragal pressure or Siegle speculum causes vertigo and nystagmus; specific but positive in only 30 to 70% of fistulae; do it every time",
   "dx3": "High-resolution CT before surgery: extent, scutum, ossicles, tegmen, lateral canal, facial canal, sigmoid plate and surgical anatomy",
   "dx4": "Non-echo-planar diffusion MRI: keratin bright; about 90% sensitive and specific (meta-analysis of 26 studies: 91% and 92%); misses pearls under about 3 mm; can replace a second look when suspicion is low, not when high",
   "dx5": "Retraction pockets are followed with a rigid 0 degree endoscope and photographs",
@@ -29,7 +29,7 @@
   "m2": "Conservative care (regular microscopic cleaning) for small accessible disease, patients over 65 or unfit, or those who refuse surgery",
   "m3": "Canal wall up: normal ear, swimming, easy hearing aids, but more residual disease, so a second look or non-EPI diffusion MRI at about one year; only for patients who can return for follow-up",
   "m4": "Canal wall down: posterior wall removed into one cavity; better exposure, lower recurrence; lifelong cavity cleaning, water precautions, harder aid fitting",
-  "m5": "2023 meta-analysis: adults lower recurrence with canal wall down and obliteration; children no difference in recurrence and better hearing with canal wall up; canal wall up often staged",
+  "m5": "2023 meta-analyses: adults lower recurrence with canal wall down and obliteration; children no difference in recurrence and better hearing with canal wall up; canal wall up often staged",
   "m6": "Second look: most texts 6 to 12 months, Oxford Textbook 3 to 6; in practice about 6 to 12 months",
   "m7": "About 40% of open cavities discharge or cannot tolerate water; obliteration avoids a cavity and lowers recidivism (1,534 patients: recurrent 4.6%, residual 5.4%)",
   "m8": "Endoscopic ear surgery suits limited attic and mesotympanic disease and sees the sinus tympani; antrum or mastoid disease needs a combined approach; one-handed, bleeding and heat; finds residual disease in 17 to 38% after microscopic clearance; lower residual and recurrence in 13 studies",
@@ -153,9 +153,9 @@
       "A blood clot behind the drum; pressure erodes bone"
      ],
      "a": 1,
-     "ex": "A cholesteatoma is a three-dimensional collection of keratinising stratified squamous epithelium in the middle ear cleft, with keratin debris in its centre. It contains no cholesterol and is not a tumour (*keratoma* would be a better name). The living wall is the matrix, resting on an inflamed perimatrix. Collagenases from the matrix and perimatrix, osteoclasts activated by cytokines, and infection all erode bone, and the mastoid is usually sclerotic. The books differ: Dhingra rejects pressure necrosis, while Lee includes pressure. Histology of the removed sac, showing keratinising squamous epithelium, is definitive.",
+     "ex": "A cholesteatoma is a three-dimensional collection of keratinising stratified squamous epithelium in the middle ear cleft, with keratin debris in its centre. It contains no cholesterol crystals and is not a tumour (*keratoma* would be a better name). The living wall is the matrix, resting on an inflamed perimatrix. Collagenases from the matrix and perimatrix, osteoclasts activated by cytokines, and infection all erode bone, and the mastoid is usually sclerotic. The books differ: Dhingra rejects pressure necrosis, while Lee includes pressure. Histology of the removed sac, showing keratinising squamous epithelium, is definitive.",
      "no": [
-      "It contains no cholesterol and is not a tumour.",
+      "It holds keratin, not cholesterol crystals, and is not a tumour.",
       null,
       "It is epithelium, not bone.",
       "Keratin, not pus, fills the sac, though it is often infected.",
@@ -209,13 +209,13 @@
      "q": "Which approach suits him best?",
      "o": [
       "Canal wall up with a planned second look",
-      "Canal wall down, ideally with obliteration",
+      "Canal wall down mastoidectomy",
       "Conservative cleaning only",
       "Grommet insertion",
       "Endoscopic transcanal surgery alone"
      ],
      "a": 1,
-     "ex": "Canal wall up keeps the posterior canal wall, but residual disease is commoner, so it needs a planned second look or diffusion MRI. Choose it only when the patient can return for long-term follow-up. Canal wall down gives better exposure and lower recurrence, but the cavity needs lifelong cleaning, water precautions, and hearing aids are harder to fit. Obliterating the mastoid avoids an open cavity: about 40% of open cavities discharge or cannot tolerate water. Choosing canal wall up for a patient who cannot attend follow-up is a named pitfall.",
+     "ex": "Canal wall up keeps the posterior canal wall, but residual disease is commoner, so it needs a planned second look or diffusion MRI. Choose it only when the patient can return for long-term follow-up. Canal wall down gives better exposure and lower recurrence, but the cavity needs lifelong cleaning, water precautions, and hearing aids are harder to fit. Obliterating the mastoid avoids an open cavity (about 40% discharge or cannot tolerate water), but it can bury residual disease, so he would still need diffusion MRI. Choosing canal wall up for a patient who cannot attend follow-up is a named pitfall.",
      "no": [
       "He cannot attend the follow-up that canal wall up depends on.",
       null,
@@ -353,7 +353,7 @@
       "It shows facial nerve exposure"
      ],
      "a": 1,
-     "ex": "Pressing on the tragus or using a Siegle speculum causes vertigo and nystagmus if the lateral canal is eroded. The test is specific but insensitive, positive in only 30 to 50% of fistulae, so do it in every case. Labyrinthine fistula is present in 7 to 10% of cholesteatomas, 90% of them in the lateral canal.",
+     "ex": "Pressing on the tragus or using a Siegle speculum causes vertigo and nystagmus if the lateral canal is eroded. The test is specific but insensitive, positive in only 30 to 70% of fistulae, so do it in every case. Labyrinthine fistula is present in 7 to 10% of cholesteatomas, 90% of them in the lateral canal.",
      "no": [
       "A negative test does not exclude a fistula.",
       null,

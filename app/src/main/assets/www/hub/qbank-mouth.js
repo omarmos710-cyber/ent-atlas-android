@@ -1,7 +1,7 @@
 /* Mouth, pharynx and oesophagus: MCQs and cards for topics without them, plus viva, essay and case items for every topic. */
 QB_("tonsil",{
 v:[["What are the indications for tonsillectomy?",["Recurrent tonsillitis: 7 in 1 year, 5 a year for 2 years, or 3 a year for 3 years (Paradise criteria)","Obstructive sleep apnoea in children","Quinsy, especially recurrent","Suspected malignancy: asymmetric tonsil","Diphtheria carriers","Access: styloid, glossopharyngeal"]],
- ["How do you manage a post-tonsillectomy haemorrhage?",["Primary within 24 hours; secondary 5 to 10 days, often infection","Resuscitate; IV access, bloods","Hydrogen peroxide gargles, adrenaline swabs","Antibiotics for secondary","Return to theatre if persistent","Children: small blood volume, act early"]]],
+ ["How do you manage a post-tonsillectomy haemorrhage?",["Primary within 24 hours (reactionary if after the operation has ended); secondary 5 to 10 days, often infection","Resuscitate; IV access, bloods","Hydrogen peroxide gargles, adrenaline swabs","Antibiotics for secondary","Return to theatre if persistent","Children: small blood volume, act early"]]],
 e:[["Discuss peritonsillar abscess (quinsy).",["Pathology: pus between capsule and superior constrictor","Features: trismus, hot potato voice, uvula deviation","Differential: peritonsillar cellulitis, parapharyngeal abscess","Treatment: aspiration or incision, antibiotics, analgesia","Interval or hot tonsillectomy","Complications: airway, parapharyngeal spread, mediastinitis"]]],
 k:[{t:"Can't open his mouth",s:"A 22-year-old has had a sore throat for five days, now worse on the left with trismus, drooling and a muffled voice. The uvula is pushed to the right.",q:[
  ["Diagnosis?",["Left peritonsillar abscess","Tonsillitis","Epiglottitis","Parapharyngeal abscess"],0,"Uvula deviation and trismus."],
@@ -86,7 +86,7 @@ k:[{t:"Limited mouth opening",s:"A young man who chews betel quid has burning mo
  ["Treatment?",["Stop habit, intralesional steroids","Antibiotics","Surgery always","Nothing"],0,"First line."]]}]});
 
 QB_("oralbenign",{
-m:[["Ranula is?",["Mucous retention or extravasation from the sublingual gland","Tumour","Abscess","Thyroid"],0,"Frog belly."],
+m:[["Ranula is?",["Mucous extravasation from the sublingual gland","Tumour","Abscess","Thyroid"],0,"Frog belly."],
  ["Treatment of ranula?",["Excision of the sublingual gland","Aspiration only","Antibiotics","Radiotherapy"],0,"Recurrence otherwise."],
  ["Mucocele commonest site?",["Lower lip","Tongue","Palate","Gum"],0,"Minor gland."],
  ["Torus palatinus is?",["Bony exostosis of the midline palate","Tumour","Cyst","Infection"],0,"Benign."],
@@ -104,7 +104,7 @@ k:[{t:"Bluish swelling",s:"A child has a bluish swelling in the floor of the mou
 QB_("pharanat",{
 m:[["Killian's dehiscence lies between?",["Thyropharyngeus and cricopharyngeus","Superior and middle constrictors","Middle and inferior","Palatopharyngeus"],0,"Pouch site."],
  ["Fossa of Rosenmüller is?",["Lateral recess of nasopharynx","Pyriform","Vallecula","Tonsil"],0,"NPC site."],
- ["Passavant's ridge is formed by?",["Palatopharyngeus","Constrictor","Tensor","Levator"],0,"VPI."],
+ ["Passavant's ridge is formed by?",["Palatopharyngeus","Stylopharyngeus","Tensor","Levator"],0,"VPI."],
  ["Waldeyer's ring includes?",["Adenoid, tubal, palatine, lingual tonsils","Thyroid","Parotid","Larynx"],0,"Lymphoid."],
  ["Pharyngeal plexus motor nerve?",["Vagus","Glossopharyngeal","Facial","Hypoglossal"],0,"Except stylopharyngeus."],
  ["Stylopharyngeus is supplied by?",["Glossopharyngeal","Vagus","Facial","XII"],0,"Only IX muscle."]],
@@ -172,7 +172,7 @@ m:[["Oesophageal constrictions from the incisors?",["15, 25 and 40 cm","10, 20, 
  ["Pain after oesophagoscopy suggests?",["Perforation","Normal","Reflux","Spasm"],0,"Emergency."],
  ["Progressive solid dysphagia with weight loss?",["Cancer","Achalasia","Spasm","Globus"],0,"Endoscopy."],
  ["Eosinophilic oesophagitis features?",["Food bolus impaction, rings, atopy","Weight gain","Bleeding","None"],0,"Young men."]],
-c:[["Achalasia treatment?","Pneumatic dilatation, Heller myotomy, POEM."],["Caustic stricture timing?","From week 3."],["Globus?","Lump sensation, no dysphagia; exclude red flags."],["Mackler triad?","Vomiting, chest pain, emphysema: Boerhaave."],["Barrett's oesophagus?","Intestinal metaplasia; adenocarcinoma risk."],["Endoscopy for?","All progressive dysphagia."]],
+c:[["Achalasia treatment?","Pneumatic dilatation, Heller myotomy, POEM."],["Caustic stricture timing?","From week 3."],["Globus?","Lump sensation, no dysphagia; exclude red flags."],["Mackler triad?","Vomiting, chest pain, emphysema: Boerhaave."],["Barrett's oesophagus?","Columnar lining at least 1 cm, biopsy-proven; adenocarcinoma risk."],["Endoscopy for?","All progressive dysphagia."]],
 v:[["How do you assess dysphagia?",["Level","Solids vs liquids","Progression","Weight loss","Endoscopy"]],
  ["How do you manage caustic ingestion?",["Do not induce vomiting","Endoscopy within 24-48 hours","Grade","Support","Stricture prevention"]]],
 e:[["Discuss dysphagia.",["Classification","Causes","History","Investigations","Treatment"]]],
@@ -188,7 +188,7 @@ m:[["Commonest site of oesophageal foreign body?",["Just below cricopharyngeus",
  ["Honey before battery removal?",["Yes, in children over 1 year en route","No","Always","Never"],0,"Reduces injury."],
  ["Two magnets swallowed?",["Urgent removal","Observe","Laxative","Wait"],0,"Perforation."],
  ["Sharp objects?",["Remove","Observe","Laxative","Wait"],0,"Perforation risk."]],
-c:[["Food bolus?","May pass; glucagon; endoscopy if not."],["Fish bone?","Tonsil, base of tongue; inspect."],["Rigid vs flexible?","Rigid for upper, sharp."],["Complications?","Perforation, mediastinitis."],["X-ray?","Neck and chest."],["Never?","Foley catheter or blind push."]],
+c:[["Food bolus?","Swallowing saliva: may pass, endoscopy within 24 hours if not. Drooling: emergency endoscopy."],["Fish bone?","Tonsil, base of tongue; inspect."],["Rigid vs flexible?","Rigid for upper, sharp."],["Complications?","Perforation, mediastinitis."],["X-ray?","Neck and chest."],["Never?","Foley catheter or blind push."]],
 v:[["How do you manage a swallowed button battery?",["Urgent X-ray","Halo sign","Remove within 2 hours","Honey or sucralfate","Watch for fistula"]],
  ["What are the signs of oesophageal perforation?",["Pain","Fever","Emphysema","Tachycardia","CT"]]],
 e:[["Discuss foreign bodies in the food passage.",["Types","Sites","Features","Investigations","Removal","Complications"]]],
@@ -204,7 +204,7 @@ m:[["Only palatal muscle supplied by V3?",["Tensor veli palatini","Levator","Pal
  ["Palate repair?",["6 to 12 months","3 years","Birth","Adult"],0,"Speech."],
  ["Glue ear in cleft?",["Almost all","Rare","None","Half"],0,"ET dysfunction."],
  ["Pharyngeal flap for?",["Central VPI gap","Lateral","None","Lip"],0,"Sphincter for lateral."]],
-c:[["22q11 deletion?","VCFS; check before pharyngoplasty (medial carotids)."],["Pierre Robin?","Micrognathia, glossoptosis, cleft."],["Feeding?","Special bottles."],["VPI assessment?","Nasendoscopy, videofluoroscopy."],["Alveolar bone graft?","About 9 to 11 years."],["Adenoidectomy in cleft?","Avoid or partial."]],
+c:[["22q11 deletion?","VCFS; check before pharyngoplasty (medial carotids)."],["Pierre Robin?","Micrognathia, glossoptosis, cleft."],["Feeding?","Special bottles."],["VPI assessment?","Nasendoscopy, videofluoroscopy."],["Alveolar bone graft?","About 8 to 11 years."],["Adenoidectomy in cleft?","Avoid or partial."]],
 v:[["What is velopharyngeal insufficiency?",["Inadequate closure","Hypernasal speech","Nasal escape","Assessment","Surgery"]],
  ["How do you manage a cleft baby?",["Feeding","Airway","Hearing","Lip repair","Palate repair","MDT"]]],
 e:[["Discuss cleft lip and palate.",["Embryology","Classification","Problems","Timing","Surgery","ENT issues"]]],

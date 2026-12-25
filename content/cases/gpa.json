@@ -16,7 +16,7 @@
   "lp2": "Leprosy treatment (WHO 2018, all types three drugs): rifampicin 600 mg monthly, clofazimine 300 mg monthly plus 50 mg daily, dapsone 100 mg daily; paucibacillary 6 months, multibacillary 12 months; G6PD before dapsone; reconstruction when inactive",
   "sy1": "Acquired syphilis: primary rare vestibular chancre; secondary rhinitis with crusting and fissuring, mucous patches, rash and nodes; tertiary gumma destroys bony and cartilaginous septum with sequestra, foul crusts, palatal perforation and saddle nose",
   "sy2": "Congenital syphilis: early snuffles in the first three months becoming purulent with vestibule and lip excoriation; late around puberty with gummatous destruction, corneal opacities, deafness and Hutchinson's teeth",
-  "sy3": "Syphilis diagnosis by VDRL with treponemal tests and biopsy; benzathine penicillin 2.4 million units weekly for three weeks, alkaline douches, removal of sequestra, reconstruction once inactive",
+  "sy3": "Syphilis diagnosis by VDRL with treponemal tests and biopsy; benzathine penicillin 2.4 million units IM (one dose if primary or secondary, weekly for three weeks if late, once neurosyphilis is excluded), alkaline douches, removal of sequestra, reconstruction once inactive",
   "rp1": "Rhinosporidiosis: Rhinosporidium seeberi, now an aquatic protistan parasite, from ponds shared with animals, common in South India and Sri Lanka; endospores grow into trophocytes then sporangia 200 to 250 µm containing thousands of endospores released through a pore",
   "rp2": "Rhinosporidiosis: leafy, polypoidal, pink to purple strawberry-like vascular mass on septum or lateral wall, bleeding easily, studded with white dots (sporangia); may present with epistaxis alone or hang into the nasopharynx",
   "rp3": "Rhinosporidiosis: biopsy shows sporangia, the organism cannot be cultured; complete excision with a diathermy knife and cautery of the base; recurrence common; dapsone helps some",
@@ -26,8 +26,8 @@
   "gp2": "GPA in the nose: persistent cold or sinusitis, bloodstained then purulent discharge, crusting, granulations, septal perforation, saddle nose, spread to orbit, palate and middle ear, subglottic stenosis in some; systemic: fatigue, night sweats, arthralgia, anaemia, cough and haemoptysis with cavitating nodules, glomerulonephritis with blood, casts and protein, the usual cause of death untreated",
   "gp3": "GPA tests: PR3 c-ANCA positive in most active systemic disease but may be negative in limited ENT disease (MPO p-ANCA also tested); ESR, CRP, blood count; urinalysis and creatinine urgently; chest X-ray then CT for nodules and cavities; biopsy shows necrosis, granulomas and vasculitis, often non-specific in the nose, kidney highest yield; laryngoscopy and audiogram if subglottis or ear involved",
   "gp4": "GPA treatment: steroids with cyclophosphamide or rituximab to induce remission, then rituximab, azathioprine or methotrexate to maintain, with rheumatology and renal teams; nasal douching for crusts, reconstruction only when quiescent",
-  "gp5": "GPA doses: rituximab 375 mg/m² weekly for 4 weeks or 1 g twice 2 weeks apart, or cyclophosphamide IV 15 mg/kg pulses; prednisolone about 1 mg/kg (maximum 60 to 75 mg) tapered, reduced-dose as in PEXIVAS; avacopan 30 mg twice daily can replace much steroid; maintenance rituximab 500 mg every 6 months for 24 to 48 months; limited ENT disease methotrexate (with folic acid) or mycophenolate; co-trimoxazole 480 mg daily or 960 mg three times a week for Pneumocystis; nose saline, emollient, mupirocin for S. aureus carriage",
-  "gp6": "GPA evidence: ACR/EULAR 2022 criteria weight nasal involvement and c-ANCA/PR3; RAVE rituximab as effective as cyclophosphamide and better for relapsing disease; PEXIVAS plasma exchange did not reduce death or ESKD and reduced-dose steroids were as effective with fewer infections; ADVOCATE avacopan allowed steroid taper with better sustained remission at one year; MAINRITSAN rituximab maintenance fewer relapses than azathioprine",
+  "gp5": "GPA doses: rituximab 375 mg/m² weekly for 4 weeks or 1 g twice 2 weeks apart, or cyclophosphamide IV 15 mg/kg pulses; prednisolone about 1 mg/kg (maximum 60 to 75 mg) tapered, reduced-dose as in PEXIVAS; avacopan is no longer started (licence suspended, 2026); maintenance rituximab 500 mg every 6 months for 24 to 48 months; limited ENT disease methotrexate (with folic acid) or mycophenolate; co-trimoxazole 480 mg daily or 960 mg three times a week for Pneumocystis with rituximab, cyclophosphamide or high-dose steroids (with methotrexate only if a specialist agrees, watching blood counts); nose saline, emollient, mupirocin for S. aureus carriage",
+  "gp6": "GPA evidence: ACR/EULAR 2022 criteria weight nasal involvement and c-ANCA/PR3; RAVE rituximab as effective as cyclophosphamide and better for relapsing disease; PEXIVAS plasma exchange did not reduce death or ESKD and reduced-dose steroids were as effective with fewer infections; ADVOCATE (avacopan) data were found unreliable in 2026, so avacopan is no longer started; MAINRITSAN rituximab maintenance fewer relapses than azathioprine",
   "eg1": "EGPA (Churg-Strauss): asthma, nasal polyps, peripheral eosinophilia and vasculitis, often p-ANCA positive",
   "sa1": "Sarcoidosis: systemic non-caseating granulomas; submucosal nodules on septum and inferior turbinate with obstruction, crusting, pain and bleeding; lupus pernio on vestibule and facial skin; hilar adenopathy, raised calcium and serum ACE in active disease",
   "sa2": "Sarcoidosis treatment: saline and intranasal steroid for local disease; prednisolone 20 to 40 mg daily tapered for troublesome or systemic disease with the respiratory team; methotrexate, or hydroxychloroquine for skin and nose, as steroid-sparing",
@@ -129,7 +129,7 @@
       "Long-term co-trimoxazole alone"
      ],
      "a": 1,
-     "ex": "Steroids with cyclophosphamide or rituximab induce remission, with the rheumatology and renal teams. Rituximab is 375 mg/m² weekly for 4 weeks or 1 g twice 2 weeks apart; cyclophosphamide IV 15 mg/kg pulses, reduced for age and renal function. Prednisolone is about 1 mg/kg (maximum 60 to 75 mg), tapered, and the reduced-dose taper of PEXIVAS was as effective as the standard one with fewer infections. RAVE showed rituximab as effective as cyclophosphamide and better for relapsing disease, and in ADVOCATE avacopan (30 mg twice daily) allowed the steroid to be tapered with better sustained remission at one year. The ACR/EULAR 2022 criteria weight nasal involvement and PR3-ANCA heavily.",
+     "ex": "Steroids with cyclophosphamide or rituximab induce remission, with the rheumatology and renal teams. Rituximab is 375 mg/m² weekly for 4 weeks or 1 g twice 2 weeks apart; cyclophosphamide IV 15 mg/kg pulses, reduced for age and renal function. Prednisolone is about 1 mg/kg (maximum 60 to 75 mg), tapered, and the reduced-dose taper of PEXIVAS was as effective as the standard one with fewer infections. RAVE showed rituximab as effective as cyclophosphamide and better for relapsing disease. Avacopan is no longer started: the ADVOCATE data were found unreliable and its licence was suspended in 2026. The ACR/EULAR 2022 criteria weight nasal involvement and PR3-ANCA heavily.",
      "no": [
       "Organ-threatening disease needs rituximab or cyclophosphamide with a full steroid dose.",
       null,
@@ -154,7 +154,7 @@
       "Prophylactic aciclovir"
      ],
      "a": 1,
-     "ex": "Every patient gets co-trimoxazole 480 mg daily or 960 mg three times a week as Pneumocystis prophylaxis during induction. The nose is cared for with saline douches, an emollient and treatment of Staphylococcus aureus carriage with mupirocin.",
+     "ex": "Patients on rituximab, cyclophosphamide or high-dose steroids get co-trimoxazole 480 mg daily or 960 mg three times a week as Pneumocystis prophylaxis during induction. It is not given with methotrexate unless a specialist agrees and blood counts are watched. The nose is cared for with saline douches, an emollient and treatment of Staphylococcus aureus carriage with mupirocin.",
      "no": [
       "The prophylactic dose is 480 mg daily or 960 mg three times a week.",
       null,
@@ -290,7 +290,7 @@
       "Antituberculous drugs"
      ],
      "a": 1,
-     "ex": "Diagnosis is by serology (VDRL with treponemal tests) and biopsy. Treatment is benzathine penicillin 2.4 million units weekly for three weeks, with alkaline douches, removal of sequestra and reconstruction once inactive.",
+     "ex": "Diagnosis is by serology (VDRL with treponemal tests) and biopsy. Treatment of tertiary disease is benzathine penicillin 2.4 million units IM weekly for three weeks, once neurosyphilis is excluded, with alkaline douches, removal of sequestra and reconstruction once inactive.",
      "no": [
       "It is given weekly for three weeks.",
       null,
@@ -328,7 +328,7 @@
      "sec": "Syphilis"
     }
    ],
-   "take": "Ask about cocaine in any destroyed septum. Syphilis destroys the bony septum, whereas tuberculosis, lupus and leprosy perforate the cartilage. Syphilis is treated with benzathine penicillin 2.4 million units weekly for three weeks."
+   "take": "Ask about cocaine in any destroyed septum. Syphilis destroys the bony septum, whereas tuberculosis, lupus and leprosy perforate the cartilage. Tertiary syphilis is treated with benzathine penicillin 2.4 million units IM weekly for three weeks."
   },
   {
    "id": "gp3",

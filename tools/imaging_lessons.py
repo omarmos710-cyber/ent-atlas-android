@@ -85,7 +85,7 @@ L = [  # id, lesson, part, title, one-line, sources, anatomy regions, related cl
  ('im_sin', 8, 'nose', 'Sinus CT before surgery', 'Drainage pathways, the variants that change surgery, and the CLOSE checklist.',
   [IA + ', ostiomeatal unit and frontal recess', DI + ', sinonasal overview and diagnoses', DU], ['sinus', 'nose'], ['crs', 'sinussurg', 'afs', 'abs', 'sinus_ca', 'csf'],
   ['Thin **non-contrast** CT in **coronal, axial and sagittal** planes, ideally after medical treatment.',
-   '**Ostiomeatal unit** drains maxillary, anterior ethmoid and frontal; **sphenoethmoidal recess** drains posterior ethmoid and sphenoid.',
+   '**Ostiomeatal unit** drains maxillary, anterior ethmoid and frontal; the **superior meatus** drains posterior ethmoid and the **sphenoethmoidal recess** the sphenoid.',
    'Before surgery read **CLOSE**: cribriform (Keros), lamina papyracea, Onodi cell, sphenoid (optic nerve and carotid), ethmoid artery.',
    '**Keros**: the deeper the olfactory fossa, the higher the risk of a CSF leak.']),
  ('im_sind', 9, 'nose', 'Sinus CT: reading the disease', 'One side or both? Polyps and inflammation, fungus, a tooth or a tumour, and the emergencies.',

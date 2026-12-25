@@ -16,7 +16,7 @@
   "pm4": "OPMD management: stop tobacco, alcohol and areca nut; excise moderate and severe dysplasia, erythroplakia and accessible high-risk lesions by laser or scalpel; follow all patients long term because of field change",
   "mg1": "Primary: surgery with risk-based adjuvant therapy gives the best control at every stage; 5 mm margin in three dimensions; on the specimen 5 mm or more clear, 1 to 5 mm close, under 1 mm involved, positive margins reduce survival; radiotherapy or brachytherapy for some lip and hard palate cancers",
   "mg2": "Mandible: marginal mandibulectomy (rim removed, continuity kept) when bone is abutted or superficially eroded; segmental when the medulla is invaded or the mandible is thin and edentulous",
-  "mg3": "Neck: elective dissection of levels I to III improved three-year survival in early N0 cancer (D'Cruz, 500 patients, 80.0% vs 67.5%); elective treatment is standard when DOI exceeds about 3 to 4 mm and considered lower at high-risk sites; sentinel node biopsy is an alternative with similar survival and better shoulder function (meta-analysis of three trials, 608 patients); node-positive necks get comprehensive dissection of levels I to V (sometimes I to IV), opposite side for midline tumours or extensive nodes",
+  "mg3": "Neck: elective dissection of levels I to III improved three-year survival in early N0 cancer (D'Cruz, 500 patients, 80.0% vs 67.5%); NICE offers neck treatment to every T1 to T2 N0 patient (many texts: when DOI exceeds about 3 to 4 mm); sentinel node biopsy is offered instead of dissection unless the neck must be opened anyway, with similar survival and better shoulder function (meta-analysis of three trials, 608 patients); node-positive necks get comprehensive dissection of levels I to V (sometimes I to IV), opposite side for midline tumours or extensive nodes",
   "mg4": "Reconstruction replaces like with like: secondary intention, graft or local flap for small defects; radial forearm or anterolateral thigh free flap for tongue and floor; fibula or other vascularised bone for segmental mandible, which can carry implants",
   "mg5": "Adjuvant: radiotherapy (about 60 Gy in 30 fractions, up to 66 Gy for high-risk areas, starting 4 to 6 weeks after surgery, surgery to end of radiotherapy under about 11 weeks) for pT3 to T4, multiple or level IV to V nodes, close margins, perineural and lymphovascular invasion; chemoradiotherapy with cisplatin 100 mg/m² on days 1, 22 and 43 (or 40 mg/m² weekly) for extranodal extension and involved margins (EORTC 22931, RTOG 9501), with audiogram, renal function and hydration",
   "mg6": "Unresectable T4b or unfit patients get chemoradiotherapy or palliation; borderline resectable tumours may be downstaged with induction chemotherapy; cisplatin-unsuitable patients radiotherapy alone or with cetuximab; recurrent or metastatic disease with CPS 1 or more pembrolizumab 200 mg every 3 weeks (or 400 mg every 6 weeks), alone or with platinum and 5-fluorouracil",
@@ -212,7 +212,7 @@
       "T1, as DOI is under 10 mm"
      ],
      "a": 0,
-     "ex": "Depth of invasion is measured from the level of the adjacent normal basement membrane to the deepest point of invasion; it predicts nodal spread better than surface size and is not tumour thickness, which includes exophytic growth (confusing them is a named pitfall). T1 is 2 cm or less with DOI 5 mm or less; T2 2 cm or less with DOI over 5 mm, or over 2 to 4 cm with DOI 10 mm or less; T3 over 2 to 4 cm with DOI over 10 mm, or over 4 cm with DOI 10 mm or less; T4a over 4 cm with DOI over 10 mm, or through cortex into spongiosa, maxillary sinus or facial skin; T4b masticator space, pterygoid plates, skull base or carotid encasement. The AJCC eighth edition printed T3 as over 4 cm or DOI over 10 mm; the UICC tables use the combinations above.",
+     "ex": "Depth of invasion is measured from the level of the adjacent normal basement membrane to the deepest point of invasion; it predicts nodal spread better than surface size and is not tumour thickness, which includes exophytic growth (confusing them is a named pitfall). T1 is 2 cm or less with DOI 5 mm or less; T2 2 cm or less with DOI over 5 mm, or over 2 to 4 cm with DOI 10 mm or less; T3 over 2 to 4 cm with DOI over 10 mm, or over 4 cm with DOI 10 mm or less; T4a over 4 cm with DOI over 10 mm, or through cortex into spongiosa, maxillary sinus or facial skin; T4b masticator space, pterygoid plates, skull base or carotid encasement. The AJCC eighth edition first printed T3 as over 4 cm or DOI over 10 mm, then corrected it; AJCC and UICC now both use the combinations above.",
      "no": [
       null,
       "DOI over 5 mm makes a 2 cm or smaller tumour T2.",
@@ -237,13 +237,13 @@
       "Radiotherapy to the neck only"
      ],
      "a": 0,
-     "ex": "In 500 patients with node-negative early oral cancer, elective neck dissection of levels I to III improved three-year overall survival compared with watchful waiting and therapeutic dissection (80.0% vs 67.5%) (D'Cruz, 2015). Elective treatment is standard when DOI is more than about 3 to 4 mm and is considered at lower depths for high-risk sites; watching the N0 neck in a tongue cancer with significant depth is a named pitfall. Sentinel node biopsy is an alternative in early disease: a meta-analysis of three trials (608 patients) found similar survival and neck control with better shoulder function. Node-positive necks have comprehensive dissection of levels I to V (sometimes I to IV), and the opposite side is treated for midline tumours or extensive nodal disease.",
+     "ex": "In 500 patients with node-negative early oral cancer, elective neck dissection of levels I to III improved three-year overall survival compared with watchful waiting and therapeutic dissection (80.0% vs 67.5%) (D'Cruz, 2015). NICE offers neck treatment to every T1 to T2 N0 patient, while many texts use a DOI of more than about 3 to 4 mm; watching the N0 neck in a tongue cancer with significant depth is a named pitfall. Sentinel node biopsy is an alternative in early disease: a meta-analysis of three trials (608 patients) found similar survival and neck control with better shoulder function. Node-positive necks have comprehensive dissection of levels I to V (sometimes I to IV), and the opposite side is treated for midline tumours or extensive nodal disease.",
      "no": [
       null,
       "D'Cruz showed waiting gives worse survival.",
       "That is for node-positive necks.",
       "The opposite side is for midline tumours or extensive nodes.",
-      "Elective dissection is standard; sentinel node biopsy is an alternative."
+      "The neck is treated by surgery: elective dissection, or sentinel node biopsy."
      ],
      "f": [
       "mg3",
@@ -326,7 +326,7 @@
      "sec": "Complications"
     }
    ],
-   "take": "Oral tongue cancer occurs in young non-smokers too, so biopsy any ulcer that persists beyond three weeks. Stage it by depth of invasion, not thickness, dissect levels I to III when it is deep, and use the pathology to choose radiotherapy (close margins, PNI) or chemoradiotherapy (ENE, involved margins)."
+   "take": "Oral tongue cancer occurs in young non-smokers too, so biopsy any ulcer that persists beyond three weeks. Stage it by depth of invasion, not thickness, treat the N0 neck (levels I to III, or sentinel node biopsy), and use the pathology to choose radiotherapy (close margins, PNI) or chemoradiotherapy (ENE, involved margins)."
   },
   {
    "id": "ox3",

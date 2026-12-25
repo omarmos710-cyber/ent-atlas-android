@@ -13,7 +13,7 @@
   "cf1": "Symptoms: pain persisting after an improving otitis media, fever persisting or returning, discharge profuse and creamy or beyond three weeks; mucoid discharge comes from the middle ear",
   "cf2": "Pain, fever or discharge that continues or comes back during an acute otitis media points to mastoiditis",
   "sg1": "Tenderness most telling over the tip and posterior border, not MacEwen's triangle (tender in plain otitis media); compare sides; later red, boggy, fluctuant",
-  "sg2": "Pinna pushed forwards and downwards with loss of the postauricular sulcus means a subperiosteal abscess",
+  "sg2": "Pinna pushed forwards and downwards with loss of the postauricular sulcus comes from periosteal oedema or a subperiosteal abscess; fluctuation or imaging tells them apart",
   "sg3": "Sagging posterosuperior canal wall, reservoir sign, pars tensa perforation with pulsatile discharge (light-house reflex), conductive loss",
   "sg4": "Examine facial nerve, balance, neck and neurology in every patient",
   "dx1": "Every patient: full blood count, inflammatory markers, blood cultures, pus for culture; normal markers do not exclude it",
@@ -25,7 +25,7 @@
   "v3": "Chronic mastoiditis needs anti-pseudomonal cover",
   "oc1": "On call: admit, blood cultures, IV third-generation cephalosporin, examine nerves, image when indicated, wide myringotomy with grommet and culture, senior for abscess, coalescence or no response at 24 to 48 hours",
   "ab1": "IV until clearly improving, then oral step-down by culture; about two weeks in total with source control, longer with intracranial spread or poor drainage",
-  "ab2": "Ceftriaxone 50 to 75 mg/kg once daily (maximum 2 g; adults 2 g); alternative ampicillin-sulbactam",
+  "ab2": "Ceftriaxone 50 to 75 mg/kg once daily (maximum 2 g; adults 2 g), higher for intracranial spread; alternative ampicillin-sulbactam",
   "ab3": "Severe penicillin allergy: levofloxacin 10 mg/kg (maximum 500 mg) twice daily under 5 years, once daily from 5; discuss with microbiology",
   "ab4": "Chronic ear or Pseudomonas: piperacillin-tazobactam 90 mg/kg (maximum 4.5 g) every 6 to 8 hours; oral step-down co-amoxiclav or high-dose amoxicillin, total about 14 days; regular analgesia",
   "my1": "Wide myringotomy with a grommet drains and gives pus for culture; uncomplicated disease without coalescence often settles with antibiotics and myringotomy",
@@ -69,7 +69,7 @@
       "A Bezold abscess"
      ],
      "a": 2,
-     "ex": "Acute mastoiditis is clinically evident infection of the mastoid, a complication of acute otitis media that mostly affects small children. Half of affected children are four or younger, and only about 30% have a history of recurrent otitis media, so it is often the first severe ear infection. Pain, fever or discharge that continues or comes back during an otitis media points to it. A pinna pushed forwards and downwards, with loss of the postauricular sulcus, means a subperiosteal abscess has formed. This is the commonest of the abscesses, where pus breaks through the cribriform area under the periosteum.",
+     "ex": "Acute mastoiditis is clinically evident infection of the mastoid, a complication of acute otitis media that mostly affects small children. Half of affected children are four or younger, and only about 30% have a history of recurrent otitis media, so it is often the first severe ear infection. Pain, fever or discharge that continues or comes back during an otitis media points to it. A pinna pushed forwards and downwards, with loss of the postauricular sulcus, can come from periosteal oedema alone, but a swelling this large points to a subperiosteal abscess, confirmed by fluctuation or imaging. This is the commonest of the abscesses, where pus breaks through the cribriform area under the periosteum.",
      "no": [
       "A furuncle follows no otitis media, makes the tragus and pinna painful to move, and leaves the drum normal.",
       "A postauricular node comes without an ear history, forms a superficial abscess, and the mastoid is not tender.",
@@ -214,7 +214,7 @@
      "sec": "Epidemiology"
     }
    ],
-   "take": "A pinna pushed forwards and downwards means a subperiosteal abscess. Admit, give IV ceftriaxone, do a wide myringotomy, and in a small child try aspiration before mastoidectomy."
+   "take": "A swelling that pushes the pinna forwards and downwards suggests a subperiosteal abscess. Admit, give IV ceftriaxone, do a wide myringotomy, and in a small child try aspiration before mastoidectomy."
   },
   {
    "id": "ma2",
