@@ -388,7 +388,9 @@ function answerMap(P,opt){if(!AM)return null;CTXK=new Set();HEADK=new Set();CTXF
  const echoRaw=d=>{if(!RT.length)return 0;const ht=new Set(toks(d.title));return .25*RT.filter(t=>ht.has(t)).length/RT.length};
  const echo=d=>{if(!TT.length)return 0;const ht=new Set(toks(d.title)),at=new Set(toks(d.art));const inT=TT.filter(t=>ht.has(t)).length,inA=TT.filter(t=>ht.has(t)||at.has(t)).length;
   return inT===TT.length?.4:inA===TT.length?.3:.2*inA/TT.length};
- const G=[...groups.values()].map(g=>{const ar=g.d.route.split("~")[0];g.ar=ar;g.home=ar===home;const side=/^(cl:t-dr_|th:)/.test(ar)&&!g.home;g.sup=[...g.u.keys()].some(k=>SUPK.has(g.doc+"|"+k));g.echo=echo(g.d)+echoRaw(g.d)+(MODQ&&(g.d.ty==="cond"||/^cl:t-im_/.test(g.d.route))?.3:0);g.fac=P.aspects.some(a=>a.keep&&HS(a).test(fold(g.d.title)))?.25:0;g.score=g.max+(g.home?.35:0)+(g.sup?.3:0)+g.echo+g.fac+Math.min(.1,.02*g.u.size)+(g.d.ty==="ev"?-.2:0)+(side?-.1:0);return g}).sort((a,b)=>b.score-a.score||a.doc-b.doc);
+ /* a drug page's summary table holds each fact whole in one row ("Child dose: 1 to 11 months ..., 1 to 4 years ..."); it leads the short bullets of the chapters */
+ const DRUGROW=/^cl:t-dr_/;
+ const G=[...groups.values()].map(g=>{const ar=g.d.route.split("~")[0];g.ar=ar;g.home=ar===home;const side=/^(cl:t-dr_|th:)/.test(ar)&&!g.home;g.sup=[...g.u.keys()].some(k=>SUPK.has(g.doc+"|"+k));g.echo=echo(g.d)+echoRaw(g.d)+(MODQ&&(g.d.ty==="cond"||/^cl:t-im_/.test(g.d.route))?.3:0);g.fac=P.aspects.some(a=>a.keep&&HS(a).test(fold(g.d.title)))?.25:0;g.score=g.max+(g.home?.35:0)+(g.sup?.3:0)+g.echo+g.fac+Math.min(.1,.02*g.u.size)+(g.d.ty==="ev"?-.2:0)+(side?-.1:0)+(DRUGROW.test(ar)&&P.aspects.length&&/^summary$/i.test(g.d.title)?.6:0);return g}).sort((a,b)=>b.score-a.score||a.doc-b.doc);
  const top=G[0].max;const n=opt.n||6;
  /* sections that answer well; the condition's own article first, in its own order, then the others */
  const Q=G.filter((g,j)=>j===0||g.max>=Math.max(.6,top*.75)).slice(0,5);const lead=Q[0].ar;if(opt.dbg)opt.dbg(G.map(g=>[g.d.title,g.max,+g.score.toFixed(2),g.home,g.u.size]));
