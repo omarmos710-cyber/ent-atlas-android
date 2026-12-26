@@ -366,13 +366,18 @@ def compile_one(tid, text, pics=False):
                 if stage[0] is not None and box[0] in ('see', 'danger', 'senior'):
                     stage[0][{'see': 'see', 'danger': 'risk', 'senior': 'pearl'}[box[0]]] = plain(' '.join(r.lstrip('- ') for r in box[2] if r.strip()))
                 box = None
+            elif re.match(r'#{1,3} |!!|![a-z]|@[a-z]', ln):
+                # the box above was never closed (or "!see" was used as a link): without this check it swallows the rest of the page
+                raise ValueError('%s: line %d is inside the box "!%s %s", which has no closing "!!": %s' % (tid, li_no + 1, box[0], box[1], ln[:60]))
             else:
                 box[2].append(ln.strip())
             continue
+        if ln.strip() == '!!':
+            raise ValueError('%s: line %d closes a box that is not open' % (tid, li_no + 1))
         if ln.startswith('#!'):
             continue  # comment
         if ln.startswith('@stand '):
-            meta['stand'] = ln[7:].strip(); words += len(meta['stand'].split()); continue
+            meta['stand'] = re.sub(r'\[\[t:([a-z0-9_]+)(?:\|([^\]]+))?\]\]', lambda m: m.group(2) or topic_titles()[m.group(1)], ln[7:].strip()); words += len(meta['stand'].split()); continue
         if ln.strip() == '@layout amboss':
             meta['lay'] = 'amboss'; continue
         if ln.startswith('@src '):
@@ -539,6 +544,8 @@ def compile_one(tid, text, pics=False):
             flush(); continue
         if lst or olst: flush()
         para.append(ln.strip())
+    if box is not None:
+        raise ValueError('%s: the box "!%s %s" is never closed with "!!"' % (tid, box[0], box[1]))
     close_sec()
     if c: out.append('</div></details></section>' if AMB['on'] else '</section>')
     out = [re.sub(r'\s*\{(day|junior|senior|spec)\}(</h3>)', lambda m: ' <span class="lv lv-%s">%s</span>%s' % (m.group(1), LEVELS[m.group(1)], m.group(2)), x) for x in out]
