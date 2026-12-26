@@ -110,15 +110,23 @@ const STRONG = [["tx", /\b(is|are) (best )?(treated|managed)\b|\b(treatment|mana
   ["why", /\b(is|are) caused by\b|\bresults? from\b|\bthe commonest cause\b|\bmost common cause\b/i],
   ["cx", /\bcomplications? (include|are)\b/i], ["px", /\b(five|ten|5|10)-year survival\b|\bprognosis is\b|\bmedian survival\b|\bmost lethal\b|\b(poor|good|excellent) (prognosis|outlook)\b|\bthe outlook is\b|\bcured in\b/i]];
 
+/* a drug page gives the same fact twice: whole, in one row of its summary table ("Child dose: 1 to 11 months ..., 1 to 4 years ..."), and as short bullets
+   in the chapters. For a quick answer the whole row comes first, because a single bullet ("1 to 11 months: 125 mg") read alone could mislead. */
+const DROW = new Map();
+for (const [ty, route, , where, body] of X) { if (ty === "q" || ty === "card" || ty === "viva" || !/^cl:t-dr_/.test(route) || !/· At a glance\b/.test(where)) continue;
+  const ar = route.split("~")[0], set = DROW.get(ar) || new Set(); DROW.set(ar, set);
+  S._units(body).forEach(u => { const a = u.row && u.rowLabel && ROWA.find(([re]) => re.test(u.rowLabel)); if (a) set.add(a[1]) }) }
+
 const used = new Set(), L = [];
 let OPDOC = false;
 let TESTROW = false;
-const add = (doc, k, ent, asp, w) => { if (ent < 0 || !asp) return; if (TESTROW && (asp === "tx" || asp === "ind")) return; if (OPDOC && asp === "tx") w *= .5; const key = doc + "|" + k + "|" + ent + "|" + asp; if (used.has(key)) return; used.add(key); L.push(doc, k, ent, AID.indexOf(asp), Math.round(w * 10)) };
+let DR = null, DRE = -1, ISROW = false;
+const add = (doc, k, ent, asp, w) => { if (ent < 0 || !asp) return; if (DR && !ISROW && ent === DRE && DR.has(asp)) w *= .8; if (TESTROW && (asp === "tx" || asp === "ind")) return; if (OPDOC && asp === "tx") w *= .5; const key = doc + "|" + k + "|" + ent + "|" + asp; if (used.has(key)) return; used.add(key); L.push(doc, k, ent, AID.indexOf(asp), Math.round(w * 10)) };
 const stats = { secs: 0, ent: 0 };
 
 X.forEach((x, doc) => {
   const [ty, route, title0, where, body] = x; if (ty === "q" || ty === "card" || ty === "viva") return;
-  const ar = route.split("~")[0]; OPDOC = ar.startsWith("th:op");
+  const ar = route.split("~")[0]; OPDOC = ar.startsWith("th:op"); DR = DROW.get(ar) || null;
   const [art, ...ch] = where.split(" · "); const chap = strip(ch.join(" · ")), title = strip(title0);
   if (/^(for the examination|sources|tips and links)\b/i.test(chap)) return;
   stats.secs++;
@@ -127,6 +135,7 @@ X.forEach((x, doc) => {
   /* the chapter and the article */
   const chapAsp = (A.a && A.a[chap]) || aspOf(chap, true) || aspOf(chap) || (/^using (it|them) in ent/i.test(chap) ? "tx" : /^(safety|ototoxicity)$/i.test(chap) ? "cx" : /^(at a glance|how (it|they) works?)$/i.test(chap) ? "def" : null);
   let artE = map({ e: A.e }, "e"); if (artE === undefined) artE = match(art, .5);
+  DRE = artE;
   /* an operation's chapters ("Operating note", "Consent") are parts of the operation, never other conditions */
   let chapE = map(A.c, chap); if (chapE === undefined) chapE = chapAsp || ar.startsWith("th:") ? -1 : match(chap, .6);
   const upper = chapE >= 0 ? chapE : chapE === -2 ? -1 : artE;
@@ -156,7 +165,7 @@ X.forEach((x, doc) => {
   const U = S._units(body);
   let subj = -1, line = -1, first = true;
   U.forEach(u => {
-    const t = tidy(u.t); if (u.line !== line) { subj = -1; line = u.line }
+    ISROW = !!u.row; const t = tidy(u.t); if (u.line !== line) { subj = -1; line = u.line }
     const ok = t.length >= 25 && t.length <= (u.row ? 1000 : 420) && !/\?$/.test(t) && !XREF.test(t);
     /* a sentence that starts with another condition's name is about that condition ("Hashimoto thyroiditis is treated ...") */
     if (!u.row) { const m = subjectOf(t); if (m >= 0 && m !== secE) subj = m; else if (!S._x.PRON.test(t)) subj = -1 }

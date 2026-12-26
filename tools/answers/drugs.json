@@ -541,7 +541,9 @@
   "dr_rev": [
    "Reversal of anticoagulation",
    "reversal of anticoagulation",
-   "reversal of anticoagulation"
+   "reversal of anticoagulation",
+   "reversal of warfarin",
+   "warfarin reversal"
   ],
   "dr_rhinmed": [
    "Drug-induced rhinitis and smell loss",
@@ -936,7 +938,12 @@
    "e": "dr_rev"
   },
   "cl:t-dr_rhinmed": {
-   "e": "dr_rhinmed"
+   "e": "dr_rhinmed",
+   "s": {
+    "Drugs that block the nose": "dr_rhinmed",
+    "Drugs that damage or inflame the nose": "dr_rhinmed",
+    "Drugs that affect smell and taste": "dr_rhinmed"
+   }
   },
   "cl:t-dr_rhtsh": {
    "e": "dr_rhtsh"
