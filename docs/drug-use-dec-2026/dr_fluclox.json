@@ -1,0 +1,286 @@
+{
+ "id": "dr_fluclox",
+ "admin": [
+  {
+   "t": "**Food:** on an empty stomach, at least 1 hour before a meal or 2 hours after it.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Capsules:** swallow with a full glass of water (250 ml) and do not lie down straight afterwards, to protect the oesophagus.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Intravenous:** dissolve 1 g in 15 to 20 ml of water for injections and give it over 3 to 4 minutes, or add it to an infusion.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "**Do not mix** it with an aminoglycoside, blood products or lipid emulsion.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "**Paracetamol:** give both together with care in sepsis, malnutrition or severe kidney disease, because acidosis can follow.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Before the injection:** the Egyptian national formulary requires a hypersensitivity test.",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "ramadan": [
+  {
+   "name": "",
+   "v": "care",
+   "label": "Four daily doses do not fit",
+   "note": "It is swallowed, so it is taken only between sunset and dawn. Four doses, each on an empty stomach, cannot be fitted into that window. Change the drug or advise against fasting until better.",
+   "src": [
+    0,
+    3,
+    4
+   ]
+  }
+ ],
+ "ramadan_more": [
+  {
+   "t": "**A twice-daily choice for skin infection in adults:** cefalexin 500 mg every 12 hours, or co-amoxiclav 875/125 mg twice daily, are both licensed for this.",
+   "src": [
+    5,
+    6
+   ]
+  },
+  {
+   "t": "**Intravenous treatment:** injections do not break the fast (Dar al-Ifta), but the patient is ill and should not fast. Never delay a dose.",
+   "src": [
+    7,
+    4
+   ]
+  }
+ ],
+ "preg": [
+  {
+   "name": "",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "It can be used: the penicillin group is not known to harm the baby, although flucloxacillin itself is less well studied. Australian category B1.",
+   "src": [
+    8,
+    9,
+    10,
+    16
+   ]
+  }
+ ],
+ "lact": [
+  {
+   "name": "",
+   "v": "ok",
+   "label": "Compatible",
+   "note": "Only traces reach the milk. Watch the baby for loose stools, thrush or a rash.",
+   "src": [
+    11,
+    9
+   ]
+  }
+ ],
+ "cond": [
+  {
+   "name": "G6PD deficiency",
+   "v": "ok",
+   "label": "No warning",
+   "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.",
+   "src": [
+    0,
+    1,
+    12
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "care",
+   "label": "Watch potassium with diuretics",
+   "note": "There is no caution about blood pressure itself. Potassium can fall, more so at high doses and with a diuretic.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information gives no caution.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "care",
+   "label": "Reduce below 10 ml/min",
+   "note": "Usually no change. Below 10 ml/min: at most 1 g every 8 to 12 hours, because of neurotoxicity. With paracetamol in severe kidney disease, watch closely for acidosis.",
+   "src": [
+    0,
+    10
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "care",
+   "label": "Caution",
+   "note": "Never again after jaundice or liver injury from flucloxacillin. Otherwise use with caution and check liver function on long courses, more so over 50 years. Jaundice may start up to two months after stopping.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Porphyria",
+   "v": "care",
+   "label": "Caution",
+   "note": "Acute attacks are listed as possible.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Heart disease",
+   "v": "care",
+   "label": "Low potassium, sodium load",
+   "note": "Check potassium at high doses. A 500 mg capsule holds about 25 mg of sodium.",
+   "src": [
+    0
+   ]
+  }
+ ],
+ "egypt": [],
+ "egypt_note": "No brand of flucloxacillin alone could be confirmed on the Egyptian market. Flumox (EIPICO), Floxamo (Amoun) and Flucamox (Sedico) combine it with amoxicillin. Flumox is half and half: a 500 mg capsule holds only 250 mg of flucloxacillin, so the doses on this page do not apply to it by total weight.",
+ "glance": {
+  "Pregnancy": "Suitable",
+  "Breastfeeding": "Compatible",
+  "Ramadan": "Four doses on an empty stomach do not fit the night; change the drug or advise against fasting"
+ },
+ "fix": [],
+ "absorb": [
+  "- **Pregnancy:** safe."
+ ],
+ "sources": [
+  {
+   "title": "Flucloxacillin 500 mg capsules, SmPC (Flamingo), emc",
+   "url": "https://www.medicines.org.uk/emc/product/14151/smpc",
+   "opened": true
+  },
+  {
+   "title": "Flucloxacillin 1 g powder for injection, SmPC (Wockhardt), emc",
+   "url": "https://www.medicines.org.uk/emc/product/2239/smpc",
+   "opened": true
+  },
+  {
+   "title": "Egyptian National Antimicrobial Formulary 2023, Egyptian Drug Authority",
+   "url": "https://www.edaegypt.gov.eg/media/qzvhzsrl/egyptian-national-antimicrobial-formulary-2023-v1.pdf",
+   "opened": true
+  },
+  {
+   "title": "Aadil et al., BMJ 2004",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001",
+   "opened": true
+  },
+  {
+   "title": "NHS SPS: optimising medicines during fasting",
+   "url": "https://www.sps.nhs.uk/articles/optimising-medicines-during-fasting/",
+   "opened": true
+  },
+  {
+   "title": "Cefalexin 500 mg capsules, SmPC (Milpharm), emc",
+   "url": "https://www.medicines.org.uk/emc/product/554/smpc",
+   "opened": true
+  },
+  {
+   "title": "Co-amoxiclav 875/125 mg tablets, SmPC (Brown & Burk), emc",
+   "url": "https://www.medicines.org.uk/emc/product/10877/smpc",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta al-Misriyyah, fatwa 12661, injections",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/12661",
+   "opened": true
+  },
+  {
+   "title": "UKTIS bumps: flucloxacillin",
+   "url": "https://medicinesinpregnancy.org/leaflets-a-z/flucloxacillin/",
+   "opened": true
+  },
+  {
+   "title": "NHS: flucloxacillin in pregnancy and breastfeeding",
+   "url": "https://www.nhs.uk/medicines/flucloxacillin/pregnancy-breastfeeding-and-fertility-while-taking-flucloxacillin",
+   "opened": true
+  },
+  {
+   "title": "Flucloxacillin data sheet, Medsafe New Zealand (category B1)",
+   "url": "https://www.medsafe.govt.nz/Profs/Datasheet/f/FlucloxacillinAFTcapssoln.pdf",
+   "opened": true
+  },
+  {
+   "title": "LactMed: floxacillin (flucloxacillin)",
+   "url": "https://ncbi.nlm.nih.gov/books/n/lactmed/LM1083/",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "EIPICO product list 2021",
+   "url": "https://www.cphi-online.com/EIPICO%20PRODUCTS%202021%20PDF-file115496.pdf",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Floxamo (amoxicillin with flucloxacillin)",
+   "url": "https://dwaprices.com/med.php?id=4968",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com international: flucloxacillin brands",
+   "url": "https://drugs.com/international/flucloxacillin.html",
+   "opened": true
+  },
+  {
+   "title": "Flopen (flucloxacillin) product information, Australia (category B1)",
+   "url": "https://www.medsinfo.com.au/api/documents/Flopen_Viatris_PI?format=pdf",
+   "opened": true
+  }
+ ],
+ "unsure": [
+  "The Egyptian formulary lists flucloxacillin forms \"mainly in combinations\"; a single-ingredient Egyptian product may exist but none was found."
+ ],
+ "checked": [
+  {
+   "was": "Category B1 in the New Zealand data sheet.",
+   "now": "Australian category B1.",
+   "why": "Confirmed in an Australian product information.",
+   "src": [
+    16
+   ]
+  },
+  {
+   "was": "It is safe to use: the penicillin group",
+   "now": "It can be used: the penicillin group",
+   "why": "\"Safe\" was too strong: UKTIS says it has not been well studied, and the product information keeps it for cases where the benefit outweighs the risk.",
+   "src": [
+    8,
+    0
+   ]
+  }
+ ]
+}

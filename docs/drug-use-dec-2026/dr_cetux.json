@@ -1,0 +1,254 @@
+{
+ "id": "dr_cetux",
+ "admin": [
+  {
+   "t": "**Premedication:** an antihistamine and a steroid at least 1 hour before the first infusion; the product information recommends them before every later one too.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Rate:** first dose slowly over 120 minutes. If well tolerated, weekly doses over 60 minutes, never faster than 10 mg/min.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Line:** a separate infusion line, flushed with 0.9% saline at the end. Mix with nothing else; it may be given undiluted or diluted in saline.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Observation:** watch closely during the infusion and for at least 1 hour after it; with the first dose monitor vital signs for at least 2 hours. A reaction in the first 15 minutes means stop. A severe one means never again.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Order:** chemotherapy starts no sooner than 1 hour after the cetuximab ends.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Skin:** consider an oral tetracycline for the first 6 to 8 weeks, 1% hydrocortisone cream and a moisturiser from the start.",
+   "src": [
+    0
+   ]
+  }
+ ],
+ "ramadan": [
+  {
+   "name": "",
+   "v": "care",
+   "label": "Do not delay for the fast",
+   "note": "An intravenous drug does not itself break the fast, but the patient is ill and excused. Keep to the weekly dates with radiotherapy and make up the days later.",
+   "src": [
+    4,
+    5,
+    6
+   ]
+  }
+ ],
+ "ramadan_more": [
+  {
+   "t": "**No fasting** with diarrhoea, mucositis or poor intake: magnesium and potassium fall on this drug.",
+   "src": [
+    0,
+    6
+   ]
+  }
+ ],
+ "preg": [
+  {
+   "name": "",
+   "v": "no",
+   "label": "Avoid",
+   "note": "No data in pregnant women; more miscarriages in animals. Use only if the benefit to the mother justifies it. The UK product information gives no contraception interval; other authorities advise 2 months after the last dose. Australian category D.",
+   "src": [
+    0,
+    1
+   ]
+  }
+ ],
+ "lact": [
+  {
+   "name": "",
+   "v": "no",
+   "label": "Stop, then wait 2 months",
+   "note": "No milk data. The product information says no breastfeeding during treatment, nor for 2 months after the last dose.",
+   "src": [
+    0,
+    2
+   ]
+  }
+ ],
+ "cond": [
+  {
+   "name": "G6PD deficiency",
+   "v": "ok",
+   "label": "No warning",
+   "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.",
+   "src": [
+    0,
+    3
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information gives no caution.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "care",
+   "label": "Steroid premedication",
+   "note": "No caution for cetuximab. The steroid before each infusion raises glucose, so test more often.",
+   "src": [
+    0,
+    7
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "ok",
+   "label": "No change unless severe",
+   "note": "Mild or moderate impairment needs no dose change. Severe impairment has not been studied.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "care",
+   "label": "Only mild disease studied",
+   "note": "Mild impairment needs no dose change. There are no data in moderate or severe impairment.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Red meat allergy or tick bites",
+   "v": "care",
+   "label": "Risk of anaphylaxis",
+   "note": "Allergy to red meat, tick bites or antibodies to alpha-gal raise the risk of anaphylaxis. Ask before starting.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Heart disease",
+   "v": "care",
+   "label": "Caution",
+   "note": "The cardiovascular warning asks for care at age 65 or over and with poor performance status, above all with 5-FU.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Interstitial lung disease",
+   "v": "care",
+   "label": "Stop if it develops",
+   "note": "Fatal cases are reported. Investigate new breathlessness and stop if confirmed.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Dry eye or keratitis",
+   "v": "care",
+   "label": "Caution",
+   "note": "Keratitis can occur. Take care with severe dry eye, past keratitis or contact lenses; refer a red painful eye at once.",
+   "src": [
+    0
+   ]
+  }
+ ],
+ "egypt": [
+  {
+   "drug": "",
+   "n": "Erbitux",
+   "co": "Merck",
+   "form": "vials 100 mg/20 ml",
+   "src": [
+    0,
+    8
+   ]
+  }
+ ],
+ "egypt_note": "",
+ "glance": {
+  "Pregnancy": "Avoid; contraception until 2 months after the last dose is advised",
+  "Breastfeeding": "Stop; wait 2 months after the last dose",
+  "Ramadan": "Do not delay treatment; the infusion does not break the fast, but the patient is excused"
+ },
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {
+   "title": "Erbitux 5 mg/ml, SmPC (Merck), emc",
+   "url": "https://www.medicines.org.uk/emc/product/317/smpc",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: cetuximab",
+   "url": "https://www.drugs.com/pregnancy/cetuximab.html",
+   "opened": true
+  },
+  {
+   "title": "Lactation summary (Drugs.com): cetuximab",
+   "url": "https://www.drugs.com/breastfeeding/cetuximab.html",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta: injections and fasting (12661)",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/12661",
+   "opened": true
+  },
+  {
+   "title": "International Islamic Fiqh Academy, resolution 93, 1997",
+   "url": "https://iifa-aifi.org/en/32535.html",
+   "opened": true
+  },
+  {
+   "title": "Aadil et al., BMJ 2004",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001",
+   "opened": true
+  },
+  {
+   "title": "Dexamethasone 4 mg tablets, SmPC (Advanz), emc",
+   "url": "https://www.medicines.org.uk/emc/product/10720/smpc",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Erbitux",
+   "url": "https://dwaprices.com/med.php?id=18508",
+   "opened": true
+  }
+ ],
+ "unsure": [
+  "The UK SmPC names no contraception interval; the 2 months comes from the Drugs.com pregnancy page (advice of some authorities).",
+  "Dwaprices lists the company as Boehringer Ingelheim, Serono Scientific Office; the maker in the SmPC is Merck.",
+  "The page says premedicate the first infusions; the SmPC also recommends it before all later ones. Said in the new chapter, no fix proposed."
+ ],
+ "checked": [
+  {
+   "was": "admin, 3. t: **Observation:** watch closely during the infusion and for at least 1 hour after it. A reaction in the first 15 minutes means stop. A severe one means never again.",
+   "now": "t: **Observation:** watch closely during the infusion and for at least 1 hour after it; with the first dose monitor vital signs for at least 2 hours. A reaction in the first 15 minutes means stop. A severe one means never again.",
+   "why": "The product information asks for 2 hours of vital signs with the first dose; 1 hour applies to the later ones.",
+   "src": [
+    0
+   ]
+  }
+ ]
+}

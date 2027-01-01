@@ -1,0 +1,63 @@
+{
+ "id": "dr_cromo",
+ "admin": [
+  {"t": "**Regular use:** it prevents and does not relieve, so give it every day through the whole exposure, even when there are no symptoms.", "src": [0, 1]},
+  {"t": "**Nasal spray:** head forward, opposite hand, nozzle pointing away from the septum, and a gentle breath in. A bad taste is possible.", "src": [2, 0]},
+  {"t": "**First days:** mild irritation of the nose is common early and settles.", "src": [0]},
+  {"t": "**Eye drops:** the tip must not touch the eye. Leave 15 minutes before any other eye drop, and tell the patient not to drive until any blurring clears.", "src": [3]},
+  {"t": "**Contact lenses:** take them out before the drops and wait 15 minutes before putting them back.", "src": [3]}
+ ],
+ "ramadan": [
+  {"name": "", "v": "care", "label": "Several doses, some in daytime", "note": "The usual two to four doses a day may fall in the fasting hours. The spray does not break the fast if nothing reaches the throat.", "src": [0, 4, 5]}
+ ],
+ "ramadan_more": [
+  {"t": "**Nasal spray:** the 4% spray may be given twice daily, which fits Iftar and Suhoor. For daytime doses, Dar al-Ifta rules that the day is void if nasal drops reach the throat.", "src": [0, 4]},
+  {"t": "**Eye drops:** Dar al-Ifta rules that they do not break the fast, even if they reach the throat, so four daily doses can continue.", "src": [6, 3]},
+  {"t": "**If a daytime spray worries the patient:** a once-daily antihistamine at night is simpler.", "src": [7]}
+ ],
+ "preg": [
+  {"name": "", "v": "ok", "label": "Can be used if needed", "note": "Experience to date shows no harm to the fetus, and under 7% of a nasal dose is absorbed. The product information still asks for a clear need. Australian category B1; old US letter B.", "src": [0, 8]}
+ ],
+ "lact": [
+  {"name": "", "v": "ok", "label": "Compatible", "note": "It is unlikely to pass into milk, and a baby would absorb little. No harm to babies has been reported.", "src": [0, 3, 8]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [9, 0, 3]},
+  {"name": "High blood pressure", "v": "ok", "label": "Suitable", "note": "The product information gives no caution. The Egyptian spray Nazocrom also contains oxymetazoline, a decongestant.", "src": [0, 10]},
+  {"name": "Diabetes", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [0, 3]},
+  {"name": "Kidney disease", "v": "ok", "label": "Suitable", "note": "The product information gives no dose change. Under 7% of a nasal dose is absorbed.", "src": [0]},
+  {"name": "Liver disease", "v": "ok", "label": "Suitable", "note": "The product information gives no dose change. The small absorbed part leaves unchanged in bile and urine.", "src": [0]},
+  {"name": "Asthma", "v": "care", "label": "Watch for wheeze", "note": "Wheezing or chest tightness is a rare reaction to the nasal spray.", "src": [0]}
+ ],
+ "egypt": [
+  {"drug": "", "n": "Nasotal", "co": "Amoun", "form": "spray 2% (2 g/100 ml)", "src": [11]},
+  {"drug": "", "n": "Epicrom", "co": "EIPICO", "form": "eye drops 4%, 10 ml", "src": [12]},
+  {"drug": "", "n": "Farcocrom", "co": "Pharco", "form": "eye drops 4%, 10 ml", "src": [13]},
+  {"drug": "", "n": "Opticure", "co": "", "form": "eye drops 2%, 10 ml", "src": [11, 12]}
+ ],
+ "egypt_note": "The spray found is 2%, not 4%: a 2% spray licensed in Ireland is given as one spray into each nostril four times daily. Nazocrom (Sigma) is not cromoglicate alone; it also contains oxymetazoline. Confirm stock and strength with the pharmacy.",
+ "glance": {"Pregnancy": "Can be used if needed; no harm seen to date", "Breastfeeding": "Compatible", "Ramadan": "Eye drops do not break the fast; nasal spray only if nothing reaches the throat"},
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {"title": "Rynacrom 4% nasal spray, SmPC, HPRA Ireland", "url": "https://assets.hpra.ie/products/Human/13232/LicenseSPC_PA0018-003-005_05092006140248.pdf", "opened": true},
+  {"title": "Vividrin 2% nasal spray, SmPC, HPRA Ireland", "url": "https://assets.hpra.ie/products/Human/18291/LicenseSPC_PA0555-005-001_06072012141040.pdf", "opened": true},
+  {"title": "BSACI: how to use a nasal spray", "url": "https://www.bsaci.org/wp-content/uploads/2024/03/How-to-use-a-Nasal-spray-PIL.pdf", "opened": true},
+  {"title": "Opticrom Allergy 2% eye drops, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/1926/smpc", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah: nasal drops in fasting (fatwa 13031)", "url": "https://www.dar-alifta.org/ar/fatwa/details/13031", "opened": true},
+  {"title": "International Islamic Fiqh Academy, resolution 93, 1997", "url": "https://iifa-aifi.org/en/32535.html", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah: eye drops in fasting (fatwa 12483)", "url": "https://www.dar-alifta.org/ar/fatwa/details/12483", "opened": true},
+  {"title": "Aadil et al., BMJ 2004", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001", "opened": true},
+  {"title": "Drugs.com pregnancy: cromolyn nasal (TGA B1, old FDA B)", "url": "https://www.drugs.com/pregnancy/cromolyn-nasal.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Dwaprices: Nazocrom nasal spray", "url": "https://www.dwaprices.com/med.php?id=23331", "opened": true},
+  {"title": "Dwaprices: Nasotal spray and equivalents", "url": "https://dwaprices.com/med.php?id=8591", "opened": true},
+  {"title": "Dwaprices: Epicrom eye drops", "url": "https://dwaprices.com/med.php?id=4251", "opened": true},
+  {"title": "Dwaprices: Farcocrom eye drops", "url": "https://dwaprices.com/med.php?id=18800", "opened": true}
+ ],
+ "unsure": [
+  "LactMed on cromolyn could not be opened (NCBI limit); breastfeeding rests on the two product informations and Drugs.com.",
+  "The Egyptian 4% eye drops are stronger than the 2% on the page; no Egyptian leaflet was found for their dose."
+ ],
+ "checked": []
+}

@@ -1,0 +1,59 @@
+{
+ "id": "dr_dupi",
+ "admin": [
+  {"t": "**Warm it first:** take the 300 mg syringe or pen out of the fridge 45 minutes before the injection. Do not heat or shake it.", "src": [0, 9]},
+  {"t": "**Site:** under the skin of the thigh or abdomen, at least 5 cm from the navel; the upper arm if someone else injects. Rotate the sites and avoid bruised, tender or scarred skin.", "src": [0]},
+  {"t": "**Self-injection:** possible at home once a professional has judged and taught it.", "src": [0]},
+  {"t": "**Missed dose (every 2 weeks):** give it within 7 days and keep the old schedule. If later than that, wait for the next planned dose.", "src": [0]},
+  {"t": "**Keep the steroids going:** continue asthma treatment, and taper systemic steroids slowly under supervision, never abruptly.", "src": [0]},
+  {"t": "**Storage:** in the fridge. It may stay in its pack below 25 °C for up to 14 days, after which it is discarded.", "src": [0]}
+ ],
+ "ramadan": [
+  {"name": "", "v": "ok", "label": "Fast not broken", "note": "An injection under the skin does not break the fast. Keep to the planned day, or inject after Iftar if the patient prefers.", "src": [1, 2, 0]}
+ ],
+ "preg": [
+  {"name": "", "v": "care", "label": "If the benefit outweighs the risk", "note": "Human data are limited; animal studies show no harm. The antibody crosses the placenta. Australian category B1.", "src": [0, 3, 4]}
+ ],
+ "lact": [
+  {"name": "", "v": "care", "label": "Acceptable, with limited data", "note": "Very little reaches the milk and the baby absorbs hardly any. Take more care with a newborn or preterm baby; waiting 2 weeks after birth lowers transfer.", "src": [5, 3]}
+ ],
+ "lact_more": [
+  {"t": "**Product information:** passage into milk is described as unknown, and the choice is left to a weighing of benefits.", "src": [0]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [6, 0]},
+  {"name": "High blood pressure", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [0]},
+  {"name": "Diabetes", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [0]},
+  {"name": "Kidney disease", "v": "ok", "label": "No change if mild or moderate", "note": "Data in severe kidney disease are very limited.", "src": [0]},
+  {"name": "Liver disease", "v": "info", "label": "No data", "note": "It has not been studied in liver impairment.", "src": [0]},
+  {"name": "Asthma", "v": "care", "label": "Do not stop other treatment", "note": "Changes to asthma drugs need the chest physician. Watch for eosinophilic pneumonia and vasculitis (EGPA).", "src": [0]},
+  {"name": "Worm infection", "v": "care", "label": "Treat before starting", "note": "If an infection during treatment does not respond, stop dupilumab until it clears.", "src": [0]},
+  {"name": "Eye disease", "v": "care", "label": "Review new symptoms", "note": "Conjunctivitis or keratitis can appear. Sudden visual change or lasting pain needs an urgent eye review.", "src": [0]}
+ ],
+ "egypt": [
+  {"drug": "", "n": "Dupixent", "co": "Sanofi", "form": "pre-filled syringes 200 and 300 mg, for injection under the skin", "src": [7, 8]}
+ ],
+ "egypt_note": "",
+ "glance": {"Pregnancy": "Limited data; only if the benefit outweighs the risk", "Breastfeeding": "Acceptable, with limited data", "Ramadan": "Injection does not break the fast"},
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {"title": "Dupixent 300 mg pre-filled pen, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/11321/smpc", "opened": true},
+  {"title": "International Islamic Fiqh Academy, resolution 93, 1997", "url": "https://iifa-aifi.org/en/32535.html", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah: injections in fasting (fatwa 12661)", "url": "https://www.dar-alifta.org/ar/fatwa/details/12661", "opened": true},
+  {"title": "Drugs.com pregnancy: dupilumab (TGA B1)", "url": "https://www.drugs.com/pregnancy/dupilumab.html", "opened": true},
+  {"title": "Sitek et al., risks and safety of biologics, World Allergy Organ J 2023", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9853370/", "opened": true},
+  {"title": "LactMed: dupilumab (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/dupilumab.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Dwaprices: Dupixent 300 mg", "url": "https://dwaprices.com/med.php?id=30438", "opened": true},
+  {"title": "Dwaprices: Dupixent 200 mg", "url": "https://dwaprices.com/med.php?id=30437", "opened": true},
+  {"title": "Dupixent, US label, 2023 (instructions for use)", "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/761055s050lbl.pdf", "opened": true}
+ ],
+ "unsure": [
+  "No fatwa names biologic injections; the general rulings on injections are used.",
+  "The licensed Egyptian indication for nasal polyps was not confirmed."
+ ],
+ "checked": [
+  {"was": "take the 300 mg pen out of the fridge 45 minutes before the injection.", "now": "take the 300 mg syringe or pen out of the fridge 45 minutes before the injection.", "why": "The product listed in Egypt is a pre-filled syringe; the 45 minutes apply to both.", "src": [9]}
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "id": "dr_cotrim",
+ "admin": [
+  {"t": "**Food:** take it with some food or drink, which reduces stomach upset.", "src": [0, 1]},
+  {"t": "**Fluids:** keep up drinking and a good urine output, because crystals can form in the urine, more so in malnourished patients.", "src": [0, 1]},
+  {"t": "**Rash:** tell the patient to stop and come back for any spreading rash, blisters, or sores in the mouth or eyes.", "src": [0]},
+  {"t": "**Blood tests:** potassium, creatinine, liver tests and blood count before starting, then regularly. The product information asks for a monthly blood count on long courses, in older patients and in folate deficiency.", "src": [0, 1]},
+  {"t": "**Young infants:** not in the first 6 weeks of life.", "src": [0]}
+ ],
+ "ramadan": [
+  {"name": "", "v": "care", "label": "Iftar and Suhoor", "note": "It is swallowed, so it is taken only between sunset and dawn. Twice-daily treatment goes with Iftar and with Suhoor, and once-daily prophylaxis with Iftar.", "src": [0, 2]}
+ ],
+ "ramadan_more": [
+  {"t": "**Fluids:** drink plenty between the two meals, since a dry day favours crystals in the urine.", "src": [0]},
+  {"t": "**Advise against fasting** with kidney disease, or when it is taken with an ACE inhibitor, an ARB or a diuretic. These patients are at risk from dehydration, and co-trimoxazole can raise their potassium.", "src": [0, 1, 3]}
+ ],
+ "preg": [
+  {"name": "", "v": "no", "label": "Avoid", "note": "Contraindicated in the first trimester: it blocks folate, and several studies link early use with birth defects. Later, only if clearly necessary, with folic acid. Near delivery it may cause neonatal jaundice and kernicterus. Australian category C; old US letter D.", "src": [0, 4]}
+ ],
+ "lact": [
+  {"name": "", "v": "care", "label": "Not for young or ill babies", "note": "Acceptable when the baby is healthy, born at term and past the newborn period. The product information sets the limit at 8 weeks.", "src": [0, 5]}
+ ],
+ "lact_more": [
+  {"t": "**Avoid it if the baby** is premature, jaundiced, ill or G6PD deficient: risk of haemolysis and kernicterus.", "src": [0, 5]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "care", "label": "Sources disagree", "note": "CPIC rates sulfamethoxazole low to no risk. The product information warns that haemolysis may occur. If it is needed, watch for haemolysis.", "src": [0, 1, 6]},
+  {"name": "High blood pressure", "v": "care", "label": "Check potassium", "note": "With an ACE inhibitor, an ARB or spironolactone, potassium can rise dangerously. Thiazides add to the risk of low platelets in older patients.", "src": [0, 1]},
+  {"name": "Diabetes", "v": "care", "label": "Can lower glucose", "note": "It can strengthen sulfonylureas and repaglinide. Check glucose more often.", "src": [0, 1]},
+  {"name": "Kidney disease", "v": "care", "label": "Halve at 15 to 30 ml/min", "note": "Clearance above 30 ml/min: usual dose. From 15 to 30: half the dose. Below 15: not recommended.", "src": [0, 1]},
+  {"name": "Liver disease", "v": "care", "label": "Avoid if severe", "note": "Contraindicated in severe liver impairment. There are no dose data for milder disease, so follow liver tests.", "src": [0, 1]},
+  {"name": "Asthma", "v": "care", "label": "Caution if severe", "note": "Use carefully in bronchial asthma or severe allergy.", "src": [0]},
+  {"name": "Porphyria", "v": "no", "label": "Avoid", "note": "Contraindicated in acute porphyria.", "src": [0]},
+  {"name": "Blood disorders", "v": "care", "label": "Specialist supervision", "note": "Only under close supervision in serious blood disease. Contraindicated after a drug-induced low platelet count from trimethoprim or a sulfonamide.", "src": [0]}
+ ],
+ "egypt": [
+  {"drug": "", "n": "Septrin", "co": "GlaxoSmithKline", "form": "D.S. tablets 800/160 mg; paediatric suspension 200/40 mg/5 ml", "src": [7, 8, 9]},
+  {"drug": "", "n": "Septazole", "co": "Alexandria", "form": "tablets 400/80 mg; Forte tablets 800/160 mg; suspension", "src": [10]},
+  {"drug": "", "n": "Sutrim", "co": "Memphis", "form": "tablets 400/80 mg; Forte tablets 800/160 mg; suspension 200/40 mg/5 ml", "src": [10, 11]},
+  {"drug": "", "n": "Sutaprim D.S.", "co": "SEDICO", "form": "tablets 800/160 mg", "src": [12, 13]}
+ ],
+ "glance": {"Pregnancy": "Avoid; contraindicated in the first trimester and risky near delivery", "Breastfeeding": "Acceptable for a healthy term baby over 8 weeks; not if jaundiced, premature or G6PD deficient", "Ramadan": "Iftar and Suhoor with plenty of water"},
+ "fix": [
+  {"old": "Avoid | Folate deficiency, blood disorders, severe liver or kidney disease, porphyria, first trimester pregnancy, G6PD deficiency (haemolysis)", "new": "Avoid | Folate deficiency, blood disorders, severe liver or kidney disease, porphyria, first trimester pregnancy; caution in G6PD deficiency (haemolysis possible)", "why": "The UK SmPC lists G6PD deficiency as a warning, not a contraindication; NHS Scotland says caution; CPIC 2022 rates sulfamethoxazole low to no risk.", "src": [0, 1, 6]},
+  {"old": "- G6PD deficiency (haemolysis).", "new": "- G6PD deficiency is a caution rather than a contraindication: haemolysis is possible.", "why": "Same reason: warning in the SmPC section 4.4, not in section 4.3.", "src": [0, 1, 6]}
+ ],
+ "egypt_note": "",
+ "absorb": [],
+ "sources": [
+  {"title": "Co-trimoxazole 80/400 mg tablets, SmPC (Aspen), emc", "url": "https://www.medicines.org.uk/emc/product/6999/smpc", "opened": true},
+  {"title": "NHS Scotland: co-trimoxazole, information for prescribers, 2024", "url": "https://rightdecisions.scot.nhs.uk/media/p5mmw0wo/co-trimoxazole-information-for-prescribers-update-nov-24-amc-adtc-approved.pdf", "opened": true},
+  {"title": "Aadil et al., BMJ 2004", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001", "opened": true},
+  {"title": "NHS SPS: optimising medicines during fasting", "url": "https://www.sps.nhs.uk/articles/optimising-medicines-during-fasting/", "opened": true},
+  {"title": "Drugs.com pregnancy: co-trimoxazole (TGA C, old FDA D)", "url": "https://www.drugs.com/pregnancy/sulfamethoxazole-trimethoprim.html", "opened": true},
+  {"title": "LactMed: co-trimoxazole (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/trimethoprim-sulfamethoxazole.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Dwaprices: Septrin D.S., GlaxoSmithKline", "url": "https://dwaprices.com/med.php?id=10334", "opened": true},
+  {"title": "Dwaprices: Septrin paediatric suspension, GlaxoSmithKline", "url": "https://dwaprices.com/med.php?id=10335", "opened": true},
+  {"title": "Tdawi Egypt: Septrin DS 800/160 mg", "url": "https://tdawi.com/en_eg/septrin-ds-10-tablets", "opened": true},
+  {"title": "Dwaprices: Septazole Forte 800/160 mg, Alexandria, and its equivalents", "url": "https://dwaprices.com/med.php?id=10326", "opened": true},
+  {"title": "Tdawi Egypt: Sutrim 400/80 mg, Memphis", "url": "https://tdawi.com/en_eg/sutrim-400-80-mg-200-tablets", "opened": true},
+  {"title": "Sutaprim D.S., SEDICO", "url": "https://www.cphi-online.com/product/sutaprim-d-s-tab-800-160-mg/", "opened": true},
+  {"title": "Dwaprices: Sutaprim D.S., SEDICO", "url": "https://dwaprices.com/med.php?id=11074", "opened": true}
+ ],
+ "unsure": [
+  "Septrin and Sutrim suspensions are listed by Dwaprices only as \"200/40\"; written here as 200/40 mg per 5 ml, the usual concentration."
+ ],
+ "checked": [
+  {"was": "Contraindicated in the first trimester: it blocks folate, and birth defects and miscarriage have been reported.", "now": "Contraindicated in the first trimester: it blocks folate, and several studies link early use with birth defects.", "why": "Miscarriage: the page cited reports fetal loss in rabbits only, not in women. Birth defects: some studies show a link, others do not.", "src": [0, 4]}
+ ]
+}

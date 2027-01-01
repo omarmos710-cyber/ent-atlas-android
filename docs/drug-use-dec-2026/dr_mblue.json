@@ -1,0 +1,425 @@
+{
+ "id": "dr_mblue",
+ "admin": [
+  {
+   "t": "**First question, every patient:** is there G6PD deficiency, favism or a family history of it? If yes or unsure, do not use methylene blue or toluidine blue by any route until it is settled.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "t": "**Second question:** does the patient take any antidepressant, or tramadol, fentanyl or pethidine? Avoid methylene blue. If it cannot be avoided, give the lowest dose and watch for up to 4 hours.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "**Methylene blue by vein:** very slowly, over 5 minutes. Dilute only in 50 ml of 5% glucose, never saline. Never under the skin or into the CSF; it can cause necrosis at the injection site.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "**Indocyanine green:** do not dissolve or mix it with saline or Ringer's, because the dye precipitates. Observe for at least an hour.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "**Blue dyes for lymph nodes:** staff and equipment for anaphylaxis must stay ready for at least an hour. Do not mix isosulfan blue with lidocaine in one syringe, because it precipitates.",
+   "src": [
+    3,
+    4
+   ]
+  },
+  {
+   "t": "**Tell the anaesthetist:** blue dyes give false saturation readings. Check with blood gases or co-oximetry. Skin and urine turn blue or green, which can hide real cyanosis.",
+   "src": [
+    1,
+    4,
+    5
+   ]
+  }
+ ],
+ "ramadan": [
+  {
+   "name": "Dye by mouth",
+   "v": "care",
+   "label": "Breaks the fast",
+   "note": "It is swallowed, so a fistula test by mouth is done after sunset or on a day without fasting. Most of these patients are newly operated and excused.",
+   "src": [
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Dye by injection",
+   "v": "ok",
+   "label": "Fast not broken",
+   "note": "Dar al-Ifta rules that injections into skin or vein do not break the fast. Dyes used at an operation are never delayed for it.",
+   "src": [
+    8
+   ]
+  }
+ ],
+ "preg": [
+  {
+   "name": "Methylene blue",
+   "v": "no",
+   "label": "Avoid",
+   "note": "Injection into the amniotic fluid was linked to bowel atresia and fetal death. Use near birth can cause haemolysis and jaundice in the newborn. Only for life-threatening methaemoglobinaemia. Australian category D; US letter X.",
+   "src": [
+    1,
+    9
+   ]
+  },
+  {
+   "name": "Patent blue V",
+   "v": "no",
+   "label": "Contraindicated",
+   "note": "The product information lists pregnancy as a contraindication.",
+   "src": [
+    5
+   ]
+  },
+  {
+   "name": "Isosulfan blue",
+   "v": "care",
+   "label": "Only if clearly needed",
+   "note": "No studies in animals or women. Old US letter C.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "name": "Indocyanine green",
+   "v": "care",
+   "label": "Use with caution",
+   "note": "In 242 exposed pregnancies there was no harm, and no transfer to the fetus was found. Do not repeat the dose on the same day.",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "lact": [
+  {
+   "name": "Methylene blue",
+   "v": "no",
+   "label": "Stop for up to 8 days",
+   "note": "It is not known whether it reaches the milk. Because serious harm cannot be excluded, stop during treatment and for up to 8 days after.",
+   "src": [
+    1,
+    9
+   ]
+  },
+  {
+   "name": "Patent and isosulfan blue",
+   "v": "care",
+   "label": "No data",
+   "note": "It is not known whether they reach the milk.",
+   "src": [
+    5,
+    4
+   ]
+  },
+  {
+   "name": "Indocyanine green",
+   "v": "care",
+   "label": "No data",
+   "note": "It is not known whether it reaches the milk; use with caution.",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "cond": [
+  {
+   "name": "G6PD deficiency",
+   "v": "no",
+   "label": "Never use methylene blue",
+   "note": "**High risk of acute haemolysis.** CPIC rates both methylene blue and toluidine blue as high risk, and G6PD deficiency is a contraindication in the methylene blue product information. Patent blue and indocyanine green are not in the risk table of the CPIC guideline, and their product information does not mention G6PD.",
+   "src": [
+    0,
+    1,
+    5,
+    2
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "care",
+   "label": "Monitor",
+   "note": "Methylene blue can lower the pressure and disturb the rhythm: monitor ECG and pressure. With patent blue, beta blockers and ACE inhibitors weaken the recovery from anaphylaxis.",
+   "src": [
+    1,
+    5
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "care",
+   "label": "Watch the glucose diluent",
+   "note": "Methylene blue is diluted in 5% glucose, so use caution and check blood glucose.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "care",
+   "label": "Limit methylene blue",
+   "note": "eGFR 30 to 59: no more than 2 mg/kg in total. eGFR 15 to 29: one dose of 1 mg/kg. No data in end-stage disease. Hardly any indocyanine green leaves by the kidney.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "care",
+   "label": "Caution",
+   "note": "Methylene blue has not been studied. Indocyanine green leaves through the bile, so it clears more slowly.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Thyroid disease",
+   "v": "no",
+   "label": "No ICG in hyperthyroidism",
+   "note": "Hyperthyroidism and autonomous thyroid adenoma are contraindications. It also spoils a radioiodine uptake test for at least a week, so plan it with the nuclear medicine team.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "name": "Iodine allergy",
+   "v": "no",
+   "label": "Avoid indocyanine green",
+   "note": "Iodine hypersensitivity is a contraindication in the product information.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "name": "Antidepressants, some opioids",
+   "v": "no",
+   "label": "Avoid methylene blue",
+   "note": "Risk of serotonin syndrome with SSRIs, SNRIs, MAO inhibitors, bupropion, clomipramine and mirtazapine, and with tramadol, fentanyl, pethidine and dextromethorphan.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "name": "Allergy to blue dyes",
+   "v": "no",
+   "label": "Avoid patent blue",
+   "note": "Do not use it after a reaction to any triphenylmethane dye. Serious reactions occur in about 0.1% with patent blue V, and allergic reactions in about 2% with isosulfan blue.",
+   "src": [
+    5,
+    3,
+    4
+   ]
+  }
+ ],
+ "cond_more": [
+  {
+   "t": "**Toluidine blue as a stain for mouth lesions:** the G6PD warning is extrapolated from methylene blue, but the rating is the same. Ask before the patient rinses.",
+   "src": [
+    0
+   ]
+  }
+ ],
+ "egypt": [],
+ "egypt_note": "No brand on the Egyptian market could be confirmed.",
+ "glance": {
+  "Pregnancy": "Avoid methylene blue and patent blue; indocyanine green with caution",
+  "Breastfeeding": "Methylene blue: stop for up to 8 days; no data for the other dyes",
+  "Ramadan": "Swallowed dye breaks the fast, injected dye does not"
+ },
+ "fix": [
+  {
+   "old": "- **Fistulas:** by mouth or topically, it shows pharyngocutaneous, salivary and tracheo-oesophageal puncture leaks, and marks tracts.",
+   "new": "- **Fistulas:** by mouth or topically, it shows pharyngocutaneous, salivary and tracheo-oesophageal puncture leaks, and marks tracts. **Never in G6PD deficiency:** ask first.",
+   "why": "High risk of haemolysis (CPIC 2022) and a contraindication in the product information; the page advised oral use without a warning.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "old": "**Serotonin syndrome** when given intravenously to patients on SSRIs, SNRIs, MAOIs, tricyclics, lithium or linezolid (it is a potent MAO-A inhibitor); confusion and neurotoxicity at high doses; haemolysis in G6PD deficiency; falsely low pulse oximetry readings; blue-green urine and skin.",
+   "new": "**Contraindicated in G6PD deficiency** (acute haemolysis; the same holds for toluidine blue). **Serotonin syndrome** when given intravenously to patients on SSRIs, SNRIs, MAOIs, tricyclics, lithium or linezolid (it is a potent MAO-A inhibitor); confusion and neurotoxicity at high doses; falsely low pulse oximetry readings; blue-green urine and skin.",
+   "why": "The page listed haemolysis as one effect among others; it is a contraindication.",
+   "src": [
+    1,
+    0
+   ]
+  },
+  {
+   "old": "An intravenous dye that fluoresces in near-infrared light. It contains iodide, so take care in iodine allergy.",
+   "new": "An intravenous dye that fluoresces in near-infrared light. It contains iodide: do not use it in iodine allergy, hyperthyroidism or an autonomous thyroid adenoma.",
+   "why": "The product information lists these as contraindications; the thyroid ones matter in thyroid surgery.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "old": "Anaphylaxis to patent and isosulfan blue (around 1%); ICG anaphylaxis rarely, with iodide content.",
+   "new": "Allergic reactions, including anaphylaxis: about 2% with isosulfan blue, and serious ones in about 0.1% with patent blue V; keep resuscitation ready for at least an hour. ICG anaphylaxis rarely.",
+   "why": "The sources give separate and different figures: 2% in the isosulfan blue label, 0.1% serious reactions for patent blue V (MHRA).",
+   "src": [
+    4,
+    3
+   ]
+  },
+  {
+   "old": "**Serotonin syndrome.** The US FDA and UK MHRA warned that methylene blue (methylthioninium chloride), a potent MAO inhibitor, can cause serotonin syndrome in patients on SSRIs, SNRIs and other serotonergic drugs; avoid it or stop these drugs beforehand where possible. **G6PD deficiency.** It can cause haemolysis. **Parathyroid localisation.** Near-infrared autofluorescence and indocyanine green angiography are newer ways to find and assess parathyroid glands without these risks.",
+   "new": "**Serotonin syndrome.** The US FDA and UK MHRA warned that methylene blue (methylthioninium chloride), a potent MAO inhibitor, can cause serotonin syndrome in patients on SSRIs, SNRIs and other serotonergic drugs; avoid it or stop these drugs beforehand where possible. **G6PD deficiency.** The CPIC guideline (2022) rates methylene blue and toluidine blue as high risk: do not use them. **Parathyroid localisation.** Near-infrared autofluorescence and indocyanine green angiography are newer ways to find and assess parathyroid glands without these risks.",
+   "why": "\"Can cause haemolysis\" understates a high-risk rating.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "old": "Methylene blue (methylthioninium chloride) | Historic intravenous parathyroid localisation; oral or topical use to demonstrate fistulas (pharyngocutaneous, salivary, tracheo-oesophageal puncture leaks) and to mark tracts; treatment of methaemoglobinaemia (1 to 2 mg/kg intravenously)",
+   "new": "Methylene blue (methylthioninium chloride) | Historic intravenous parathyroid localisation; oral or topical use to demonstrate fistulas (pharyngocutaneous, salivary, tracheo-oesophageal puncture leaks) and to mark tracts; treatment of methaemoglobinaemia (1 to 2 mg/kg intravenously). **Never in G6PD deficiency**",
+   "why": "High risk of haemolysis; the summary table did not say so.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "old": "Indocyanine green (ICG) | Intravenous near-infrared fluorescent dye: assessing parathyroid perfusion after thyroidectomy, flap and skin perfusion, lymphatic mapping; contains iodide (caution in iodine allergy)",
+   "new": "Indocyanine green (ICG) | Intravenous near-infrared fluorescent dye: assessing parathyroid perfusion after thyroidectomy, flap and skin perfusion, lymphatic mapping; contains iodide (not in iodine allergy or hyperthyroidism)",
+   "why": "Contraindications in the product information; agrees with the text below.",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "absorb": [],
+ "sources": [
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "Methylthioninium chloride Proveblue, SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/6898/smpc",
+   "opened": true
+  },
+  {
+   "title": "Indocyanine green (Zyogreen), SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/102164/smpc",
+   "opened": true
+  },
+  {
+   "title": "MHRA letter on Patent Blue V, August 2026",
+   "url": "https://assets.publishing.service.gov.uk/media/6adf76e8b62d80a107bc5d32/2026_08_20_PBV_DHPCL_for_HCPs.pdf",
+   "opened": true
+  },
+  {
+   "title": "Isosulfan blue, US product information (Drugs.com)",
+   "url": "https://drugs.com/pro/isosulfan-blue-injection.html",
+   "opened": true
+  },
+  {
+   "title": "Patent Blue V, Australian product information",
+   "url": "https://www.safetyandquality.gov.au/medicine-finder/patent-blue-v-injection",
+   "opened": true
+  },
+  {
+   "title": "International Islamic Fiqh Academy, resolution 93, 1997",
+   "url": "https://iifa-aifi.org/en/32535.html",
+   "opened": true
+  },
+  {
+   "title": "Aadil et al., BMJ 2004",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta al-Misriyyah: skin, muscle and vein injections (fatwa 12661)",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/12661",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: methylene blue (TGA D, FDA X)",
+   "url": "https://www.drugs.com/pregnancy/methylene-blue.html",
+   "opened": true
+  }
+ ],
+ "unsure": [
+  "The CPIC text does not separate routes; applying the warning to oral and topical dye is a cautious reading, not a tested one.",
+  "No brand of methylene blue, patent blue, isosulfan blue or indocyanine green was found on an Egyptian listing, only imported laboratory solutions, which are not medicines.",
+  "LactMed pages for these dyes could not be opened.",
+  "Toluidine blue: no product information found; it is covered for G6PD only."
+ ],
+ "checked": [
+  {
+   "was": "**Second question:** does the patient take an SSRI, SNRI, MAO inhibitor, tramadol or fentanyl? Avoid methylene blue. If it cannot be avoided, give the lowest dose and watch for 4 hours.",
+   "now": "**Second question:** does the patient take any antidepressant, or tramadol, fentanyl or pethidine? Avoid methylene blue. If it cannot be avoided, give the lowest dose and watch for 4 hours.",
+   "why": "The product information also names bupropion, clomipramine, mirtazapine and pethidine.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "was": "**Second question:** does the patient take any antidepressant, or tramadol, fentanyl or pethidine? Avoid methylene blue. If it cannot be avoided, give the lowest dose and watch for 4 hours.",
+   "now": "**Second question:** does the patient take any antidepressant, or tramadol, fentanyl or pethidine? Avoid methylene blue. If it cannot be avoided, give the lowest dose and watch for up to 4 hours.",
+   "why": "Exact wording of the product information.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "was": "**Indocyanine green:** do not mix the ready-made solution with saline or Ringer's, because the dye precipitates. Observe for at least an hour.",
+   "now": "**Indocyanine green:** do not dissolve or mix it with saline or Ringer's, because the dye precipitates. Observe for at least an hour.",
+   "why": "\"Ready-made\" could suggest a ready solution; the product is a powder and saline precipitates it at any step.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "was": "Methylene blue [no] Stop for 8 days: It is not known whether it reaches the milk. Because serious harm cannot be excluded, stop during treatment and for up to 8 days after.",
+   "now": "Methylene blue [no] Stop for up to 8 days: It is not known whether it reaches the milk. Because serious harm cannot be excluded, stop during treatment and for up to 8 days after.",
+   "why": "The product information says up to 8 days.",
+   "src": [
+    1,
+    9
+   ]
+  },
+  {
+   "was": "G6PD deficiency [no] Never use methylene blue: **High risk of acute haemolysis.** CPIC rates both methylene blue and toluidine blue as high risk, and G6PD deficiency is a contraindication in the methylene blue product information. Patent blue and indocyanine green are not on the CPIC list, and their product information does not mention G6PD.",
+   "now": "G6PD deficiency [no] Never use methylene blue: **High risk of acute haemolysis.** CPIC rates both methylene blue and toluidine blue as high risk, and G6PD deficiency is a contraindication in the methylene blue product information. Patent blue and indocyanine green are not in the risk table of the CPIC guideline, and their product information does not mention G6PD.",
+   "why": "Agreed wording.",
+   "src": [
+    0,
+    2,
+    5
+   ]
+  },
+  {
+   "was": "High blood pressure [care] Monitor: Methylene blue can raise or lower the pressure and disturb the rhythm: monitor ECG and pressure. With patent blue, beta blockers and ACE inhibitors weaken the recovery from anaphylaxis.",
+   "now": "High blood pressure [care] Monitor: Methylene blue can lower the pressure and disturb the rhythm: monitor ECG and pressure. With patent blue, beta blockers and ACE inhibitors weaken the recovery from anaphylaxis.",
+   "why": "The product information asks for monitoring because of hypotension and arrhythmia; a rise in pressure was not confirmed.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "was": "Antidepressant treatment [no] Avoid methylene blue: SSRIs, SNRIs and MAO inhibitors risk serotonin syndrome.",
+   "now": "Antidepressants, some opioids [no] Avoid methylene blue: Risk of serotonin syndrome with SSRIs, SNRIs, MAO inhibitors, bupropion, clomipramine and mirtazapine, and with tramadol, fentanyl, pethidine and dextromethorphan.",
+   "why": "The list was too short: other antidepressants and some opioids are named in the product information.",
+   "src": [
+    1
+   ]
+  }
+ ]
+}

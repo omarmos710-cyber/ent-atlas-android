@@ -1,0 +1,246 @@
+{
+ "id": "dr_agno",
+ "admin": [
+  {
+   "t": "**Position:** patient upright, head supported, nose level with your eyes, with a bowl to hold.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Anaesthetic first:** leave pledgets of local anaesthetic with a decongestant in the nose for 10 to 15 minutes. Cauterise only once the bleeding has stopped and the point is visible.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Contact:** gentle pressure for 4 to 5 seconds, until the mucosa turns grey. After two failed attempts, pack instead. Do not lay oxidised cellulose (Surgicel) on the treated area: it may then not be absorbed.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "t": "**Excess silver:** wipe or suction it away at once, because it goes on burning what it touches. Protect the skin of the nostril and lip with petroleum jelly.",
+   "src": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "t": "**On a dry surface:** wet the tip with clean water, not saline.",
+   "src": [
+    3,
+    4
+   ]
+  },
+  {
+   "t": "**Storage:** dry and dark. The stick is for one patient only. If the eye is touched, rinse with lukewarm water for at least 15 minutes and refer.",
+   "src": [
+    2,
+    3
+   ]
+  }
+ ],
+ "ramadan": [
+  {
+   "name": "",
+   "v": "care",
+   "label": "Fast valid if throat is clear",
+   "note": "It is a local treatment and nothing is swallowed. The anaesthetic and decongestant used before it can run to the throat, and Dar al-Ifta rules that nasal drops that reach the throat break the fast.",
+   "src": [
+    5,
+    6
+   ]
+  }
+ ],
+ "ramadan_more": [
+  {
+   "t": "**In practice:** use well-squeezed pledgets rather than a spray or drops, keep the head upright and suction as you work.",
+   "src": [
+    0,
+    5
+   ]
+  },
+  {
+   "t": "**Not urgent:** cautery for recurrent nosebleeds can wait until after sunset. Active bleeding is treated at once.",
+   "src": [
+    6
+   ]
+  }
+ ],
+ "preg": [
+  {
+   "name": "",
+   "v": "info",
+   "label": "No data",
+   "note": "The product information gives no pregnancy data. Contact is brief and local; use only what is needed, and check the local anaesthetic and decongestant as well.",
+   "src": [
+    0,
+    3,
+    4
+   ]
+  }
+ ],
+ "lact": [
+  {
+   "name": "",
+   "v": "info",
+   "label": "No data",
+   "note": "The product information gives no breastfeeding data. Contact is brief and local.",
+   "src": [
+    0,
+    3,
+    4
+   ]
+  }
+ ],
+ "cond": [
+  {
+   "name": "G6PD deficiency",
+   "v": "info",
+   "label": "No warning",
+   "note": "Not in the risk table of the CPIC guideline. The product information gives no G6PD warning, but reports methaemoglobinaemia very rarely, mostly after long use of large amounts.",
+   "src": [
+    3,
+    7
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information gives no caution. The decongestant used before cautery may need one.",
+   "src": [
+    0,
+    3
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information gives no caution.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "info",
+   "label": "No warning",
+   "note": "The product information gives no caution or dose change.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "info",
+   "label": "No warning",
+   "note": "The product information gives no caution or dose change.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "name": "Bleeding disorder",
+   "v": "care",
+   "label": "Check the clotting first",
+   "note": "Ask about anticoagulants and antiplatelets, and check blood count and clotting if the bleeding is severe or keeps returning.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Pacemaker or cochlear implant",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The caution with these implants is about monopolar electrocautery, not silver nitrate.",
+   "src": [
+    0
+   ]
+  }
+ ],
+ "cond_more": [
+  {
+   "t": "**Repeated use:** long use on mucosa or open wounds can stain the tissue blue-grey for good (argyria).",
+   "src": [
+    2,
+    3
+   ]
+  }
+ ],
+ "egypt": [
+  {
+   "drug": "",
+   "n": "Hemostop",
+   "co": "Weiss Medical",
+   "form": "applicator sticks, silver nitrate 75% with potassium nitrate 25%",
+   "src": [
+    8
+   ]
+  }
+ ],
+ "egypt_note": "An imported item sold by medical suppliers, and often out of stock: confirm the strength on the tube.",
+ "glance": {
+  "Pregnancy": "No data; brief local contact, use only if needed",
+  "Breastfeeding": "No data; brief local contact",
+  "Ramadan": "Fast valid if nothing reaches the throat; use pledgets, not sprays, or treat after sunset"
+ },
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {
+   "title": "MSD Manual: anterior epistaxis, treatment with cautery",
+   "url": "https://www.msdmanuals.com/professional/ear,-nose,-and-throat-disorders/how-to-do-nose-procedures/how-to-treat-anterior-epistaxis-with-cautery",
+   "opened": true
+  },
+  {
+   "title": "Surgicel Original, Johnson & Johnson: product information",
+   "url": "https://www.jnjmedtech.com/en-US/product/surgicel-original-absorbable-hemostat",
+   "opened": true
+  },
+  {
+   "title": "Silver nitrate applicators, prescribing information (Drugs.com)",
+   "url": "https://drugs.com/pro/silver-nitrate-applicators.html",
+   "opened": true
+  },
+  {
+   "title": "Avoca silver nitrate stick, SmPC, MHRA",
+   "url": "https://mhraproducts4853.blob.core.windows.net/docs/e2bce6b2d721e2fc6617c9e03de20f0fe847e721",
+   "opened": true
+  },
+  {
+   "title": "Avoca 40%, 75% and 95%, patient leaflet (Drugs.com UK)",
+   "url": "https://www.drugs.com/uk/pdf/leaflet/129242.pdf",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta al-Misriyyah: nasal drops and fasting (13031)",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/13031",
+   "opened": true
+  },
+  {
+   "title": "International Islamic Fiqh Academy, resolution 93 (1997)",
+   "url": "https://iifa-aifi.org/en/32535.html",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "Anas Store, Cairo: Hemostop silver nitrate sticks",
+   "url": "https://anastore.net/product/hemostop-silver-nitrate-sticks-applicator-turkish",
+   "opened": true
+  }
+ ],
+ "unsure": [
+  "No source gives pregnancy or breastfeeding data for silver nitrate sticks.",
+  "No fatwa speaks of nasal cautery; the ruling on nasal drops was applied to the anaesthetic used before it."
+ ],
+ "checked": []
+}

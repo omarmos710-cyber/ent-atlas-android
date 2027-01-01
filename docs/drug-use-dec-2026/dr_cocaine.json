@@ -1,0 +1,271 @@
+{
+ "id": "dr_cocaine",
+ "admin": [
+  {
+   "t": "**Healthy mucosa only:** never on broken mucosa or an open wound, and never by injection.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "t": "**10% metered spray:** press the pump 3 times to prime it, then count. Each spray holds about 13 mg, so a 70 kg adult reaches the limit at 8 to 9 sprays.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Pledgets:** against the septum, removed within 20 minutes. Measure the solution first: the full US set (two pledgets a side with 4% solution) holds 160 mg, above the 1.5 mg/kg limit of this page and of the UK product information for most adults.",
+   "src": [
+    1,
+    0
+   ]
+  },
+  {
+   "t": "**Monitor** blood pressure, pulse and rhythm during use and after removal: the rise can last an hour or more.",
+   "src": [
+    1,
+    0
+   ]
+  },
+  {
+   "t": "**No adrenaline or phenylephrine with it** if this can be avoided. If not, monitor the ECG and vital signs for longer.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "**Tell the patient** not to drive afterwards. A drug test can stay positive for a week in blood and longer in urine.",
+   "src": [
+    0,
+    1
+   ]
+  }
+ ],
+ "ramadan": [
+  {
+   "name": "",
+   "v": "care",
+   "label": "Broken if it reaches the throat",
+   "note": "That is Dar al-Ifta's ruling on nasal drops; the International Islamic Fiqh Academy allows them if nothing reaching the throat is swallowed. A patient going to theatre is excused, and the day is made up later.",
+   "src": [
+    2,
+    3
+   ]
+  }
+ ],
+ "ramadan_more": [
+  {
+   "t": "**Planned surgery** can be booked outside Ramadan when delay does no harm.",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "preg": [
+  {
+   "name": "",
+   "v": "no",
+   "label": "Avoid",
+   "note": "It crosses the placenta. The product information links it to miscarriage and withdrawal-like signs in the newborn. Old US letter C.",
+   "src": [
+    0,
+    4
+   ]
+  }
+ ],
+ "lact": [
+  {
+   "name": "",
+   "v": "no",
+   "label": "Stop for 48 hours",
+   "note": "It passes into milk, and babies cannot break it down well. The US product information advises discarding the milk for 48 hours after a single use; the UK one advises against use.",
+   "src": [
+    1,
+    5,
+    0
+   ]
+  }
+ ],
+ "cond": [
+  {
+   "name": "G6PD deficiency",
+   "v": "ok",
+   "label": "No warning",
+   "note": "Not in the risk table of the CPIC guideline, and neither product information gives a warning.",
+   "src": [
+    6,
+    0,
+    1
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "no",
+   "label": "Avoid",
+   "note": "It raises blood pressure and pulse. The US product information says to avoid it in uncontrolled hypertension; the UK one asks for caution.",
+   "src": [
+    1,
+    0
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "care",
+   "label": "Caution",
+   "note": "The UK product information asks for caution.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "ok",
+   "label": "No dose change",
+   "note": "No adjustment is needed, even in severe impairment.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "care",
+   "label": "Monitor",
+   "note": "No dose change, but watch the pulse and blood pressure and give no second dose within 24 hours.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "name": "Heart disease",
+   "v": "no",
+   "label": "Avoid",
+   "note": "Avoid in unstable angina, coronary disease, previous infarction and heart failure.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "name": "Epilepsy",
+   "v": "no",
+   "label": "Avoid",
+   "note": "Contraindicated in the UK product information, because it lowers the seizure threshold.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "Myasthenia gravis",
+   "v": "no",
+   "label": "Avoid with neostigmine",
+   "note": "Drugs that block cholinesterase slow its breakdown and are a contraindication.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Thyroid disease",
+   "v": "no",
+   "label": "Avoid if overactive",
+   "note": "The UK product information asks for caution in thyrotoxicosis; a sympathomimetic adds to the strain on the heart.",
+   "src": [
+    0
+   ]
+  }
+ ],
+ "cond_more": [
+  {
+   "t": "**Porphyria and inherited pseudocholinesterase deficiency:** contraindicated in the UK product information.",
+   "src": [
+    0
+   ]
+  }
+ ],
+ "egypt": [],
+ "egypt_note": "No brand on the Egyptian market could be confirmed.",
+ "glance": {
+  "Pregnancy": "Avoid",
+  "Breastfeeding": "Stop breastfeeding for 48 hours after use",
+  "Ramadan": "Breaks the fast if it reaches the throat; a patient in theatre is excused"
+ },
+ "fix": [
+  {
+   "old": "Avoid | Ischaemic heart disease, hypertension, arrhythmia, hyperthyroidism, phaeochromocytoma, pregnancy; patients on MAOIs, tricyclics or non-selective beta blockers",
+   "new": "Avoid | Ischaemic heart disease, hypertension, arrhythmia, hyperthyroidism, phaeochromocytoma, pregnancy; epilepsy, porphyria, pseudocholinesterase deficiency; patients on MAOIs, tricyclics, non-selective beta blockers or anticholinesterases",
+   "why": "The UK product information lists these as contraindications and the page did not.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "old": "- **Drugs:** patients taking MAOIs, tricyclics or non-selective beta blockers.",
+   "new": "- **Drugs:** patients taking MAOIs, tricyclics, non-selective beta blockers, or anticholinesterases such as neostigmine; the UK product information also rules out adrenaline and other sympathomimetics.\n- **Epilepsy, porphyria and inherited pseudocholinesterase deficiency.**",
+   "why": "Contraindications in the UK product information that were missing (the new text adds one bullet).",
+   "src": [
+    0
+   ]
+  },
+  {
+   "old": "Apply on pledgets or as a measured spray, keep within the dose limit, and allow 10 to 15 minutes. With Moffett's solution, adrenaline adds vasoconstriction and the bicarbonate improves absorption of the cocaine base.",
+   "new": "Apply on pledgets or as a measured spray, keep within the dose limit, and allow 10 to 15 minutes. With Moffett's solution, adrenaline adds vasoconstriction and the bicarbonate improves absorption of the cocaine base. The UK product information contraindicates cocaine together with adrenaline, so use this mixture only with ECG and blood pressure monitoring.",
+   "why": "The page recommends the mixture here but says elsewhere not to combine cocaine with adrenaline; both product informations warn against it.",
+   "src": [
+    0,
+    1
+   ]
+  }
+ ],
+ "absorb": [],
+ "sources": [
+  {
+   "title": "Cocaine hydrochloride solution 10%, SmPC (Martindale), emc",
+   "url": "https://www.medicines.org.uk/emc/product/3692/smpc",
+   "opened": true
+  },
+  {
+   "title": "Cocaine nasal solution 4%, US prescribing information",
+   "url": "https://drugs.com/pro/cocaine-hydrochloride-nasal-solution.html",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta al-Misriyyah, nasal drops and fasting (13031)",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/13031",
+   "opened": true
+  },
+  {
+   "title": "International Islamic Fiqh Academy, resolution 93, 1997",
+   "url": "https://iifa-aifi.org/en/32535.html",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: cocaine topical (old FDA C)",
+   "url": "https://www.drugs.com/pregnancy/cocaine-topical.html",
+   "opened": true
+  },
+  {
+   "title": "LactMed: cocaine (Drugs.com copy)",
+   "url": "https://www.drugs.com/breastfeeding/cocaine.html",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  }
+ ],
+ "unsure": [
+  "Whether Egypt licenses any topical cocaine product could not be established; no brand was found.",
+  "The label Avoid for overactive thyroid agrees with the page; the UK product information says only caution."
+ ],
+ "checked": [
+  {
+   "was": "**Pledgets:** two in each nostril against the septum, removed within 20 minutes.",
+   "now": "**Pledgets:** against the septum, removed within 20 minutes. Measure the solution first: the full US set (two pledgets a side with 4% solution) holds 160 mg, above the 1.5 mg/kg limit of this page and of the UK product information for most adults.",
+   "why": "Copying the US four-pledget set would give 160 mg, over the UK maximum of 1.5 mg/kg (105 mg at 70 kg)",
+   "src": [
+    0
+   ]
+  }
+ ]
+}

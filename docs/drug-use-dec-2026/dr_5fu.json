@@ -1,0 +1,302 @@
+{
+ "id": "dr_5fu",
+ "admin": [
+  {
+   "t": "**Injection:** dilute in 0.9% saline or 5% glucose. It is alkaline: do not mix with platinum drugs, methotrexate, diazepam or calcium folinate.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Storage:** room temperature, never in the fridge. Cold crystals dissolve at 60 C with shaking; let it cool to body temperature. Discard brown or dark yellow solution.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Cream:** a thin layer on the lesion only, with a dressing over malignant lesions where practical. Treat no more than 500 cm2 at a time. Wash the hands, and keep it off the eyes, lips and nasal lining.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "**What to tell the patient (cream):** a sore red reaction is expected, healing takes 1 to 2 months, avoid sun. Keep away from flames, because treated clothes and bedding burn easily.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "**Handling:** the injection is cytotoxic; trained staff only, and pregnant staff should not handle it.",
+   "src": [
+    0
+   ]
+  }
+ ],
+ "ramadan": [
+  {
+   "name": "Systemic",
+   "v": "care",
+   "label": "Do not delay for the fast",
+   "note": "An intravenous drug does not itself break the fast, but the patient is ill and excused. Diarrhoea and a sore mouth make fasting unsafe. Make up the days later.",
+   "src": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "name": "5% cream",
+   "v": "ok",
+   "label": "Fast not broken",
+   "note": "Creams on the skin do not break the fast. Keep the usual once or twice-daily routine.",
+   "src": [
+    1,
+    6
+   ]
+  }
+ ],
+ "preg": [
+  {
+   "name": "Systemic",
+   "v": "no",
+   "label": "Avoid",
+   "note": "Fetal harm and miscarriage are reported. Contraception during treatment and after it: at least 6 months for women and 3 months for men; other advice is 6 months for men too. Australian category D; old US letter D.",
+   "src": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "5% cream",
+   "v": "no",
+   "label": "Contraindicated",
+   "note": "Some is absorbed, more through broken skin. Contraception during treatment and after it: 6 months for women, 3 months for men.",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "lact": [
+  {
+   "name": "Systemic",
+   "v": "no",
+   "label": "Contraindicated",
+   "note": "Breastfeeding must stop. The product information gives no interval after the last dose; small reports used 24 to 72 hours, which is not an agreed standard.",
+   "src": [
+    0,
+    3
+   ]
+  },
+  {
+   "name": "5% cream",
+   "v": "care",
+   "label": "Sources differ",
+   "note": "The product information contraindicates it. A lactation review sees negligible risk if it is used away from the breast and the baby does not touch the treated skin.",
+   "src": [
+    1,
+    3
+   ]
+  }
+ ],
+ "cond": [
+  {
+   "name": "G6PD deficiency",
+   "v": "ok",
+   "label": "No warning",
+   "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.",
+   "src": [
+    0,
+    1,
+    4
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information gives no caution.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information gives no caution.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "care",
+   "label": "Reduce by 30 to 50%",
+   "note": "For systemic treatment. Impaired kidneys also raise the risk of encephalopathy from high ammonia. The cream has no kidney advice.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "care",
+   "label": "Reduce by 30 to 50%",
+   "note": "For systemic treatment. Stop if bilirubin is above 85 micromol/l (5 mg/dl). The cream has no liver advice.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "DPD deficiency",
+   "v": "no",
+   "label": "Contraindicated if complete",
+   "note": "Test before systemic treatment. Partial deficiency: consider a lower starting dose. With the cream, stop at any sign of systemic toxicity and test.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "Heart disease",
+   "v": "care",
+   "label": "Can cause coronary events",
+   "note": "Angina, infarction and arrhythmia occur, more with continuous infusion and in coronary disease. Monitor the heart; giving it again after such an event risks sudden death.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Epilepsy",
+   "v": "care",
+   "label": "Watch phenytoin",
+   "note": "Fluorouracil interacts with phenytoin and its level can rise. Check it. Systemic treatment only.",
+   "src": [
+    0
+   ]
+  }
+ ],
+ "egypt": [
+  {
+   "drug": "fluorouracil, injection",
+   "n": "Utoral",
+   "co": "Hikma",
+   "form": "ampoules 250 mg/5 ml; vials 500 mg/10 ml",
+   "src": [
+    8,
+    9
+   ]
+  },
+  {
+   "drug": "fluorouracil, injection",
+   "n": "5-Fluorouracil Ebewe",
+   "co": "Ebewe",
+   "form": "vials 250 mg/5 ml",
+   "src": [
+    8
+   ]
+  },
+  {
+   "drug": "fluorouracil, injection",
+   "n": "Neoflur",
+   "co": "",
+   "form": "ampoules 250 mg/5 ml",
+   "src": [
+    8
+   ]
+  },
+  {
+   "drug": "fluorouracil, cream",
+   "n": "Ezadex",
+   "co": "Kahira, Multipharma",
+   "form": "cream 5%, 20 g",
+   "src": [
+    10
+   ]
+  }
+ ],
+ "egypt_note": "",
+ "glance": {
+  "Pregnancy": "Avoid, cream included; contraception for 6 months (women) or 3 months (men) after treatment",
+  "Breastfeeding": "Contraindicated during systemic treatment; sources differ on the cream",
+  "Ramadan": "Infusion: do not delay for the fast. Cream: does not break it"
+ },
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {
+   "title": "Fluorouracil 50 mg/ml injection, SmPC (Hospira), emc",
+   "url": "https://www.medicines.org.uk/emc/product/3791/smpc",
+   "opened": true
+  },
+  {
+   "title": "Efudix 5% cream, SmPC (Viatris), emc",
+   "url": "https://www.medicines.org.uk/emc/product/9260/smpc",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: fluorouracil (TGA D, old FDA D)",
+   "url": "https://www.drugs.com/pregnancy/fluorouracil.html",
+   "opened": true
+  },
+  {
+   "title": "Lactation summary (Drugs.com): fluorouracil",
+   "url": "https://www.drugs.com/breastfeeding/fluorouracil.html",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta: injections and fasting (12661)",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/12661",
+   "opened": true
+  },
+  {
+   "title": "International Islamic Fiqh Academy, resolution 93, 1997",
+   "url": "https://iifa-aifi.org/en/32535.html",
+   "opened": true
+  },
+  {
+   "title": "Aadil et al., BMJ 2004",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Utoral ampoules and equivalents, Hikma",
+   "url": "https://dwaprices.com/med.php?id=28886",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Utoral 500 mg vial, Hikma",
+   "url": "https://dwaprices.com/med.php?id=12014",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Ezadex cream, Kahira, Multipharma",
+   "url": "https://dwaprices.com/med.php?id=18740",
+   "opened": true
+  }
+ ],
+ "unsure": [
+  "The page gives 2 to 4 weeks for the cream; the UK SmPC gives a usual first course of 3 to 4 weeks. Not contradictory enough for a fix.",
+  "Efudix is listed on Dwaprices (Valeant) without an active ingredient or strength, so it is left out of the Egyptian names.",
+  "No agreed interval for resuming breastfeeding after systemic fluorouracil was found."
+ ],
+ "checked": [
+  {
+   "was": "preg, Systemic. note: Fetal harm and miscarriage are reported. Contraception during treatment and after it: at least 6 months for women, up to 3 months for men. Australian category D; old US letter D.",
+   "now": "note: Fetal harm and miscarriage are reported. Contraception during treatment and after it: at least 6 months for women and 3 months for men; other advice is 6 months for men too. Australian category D; old US letter D.",
+   "why": "\"Up to 3 months\" reads as a maximum, and another source asks for 6 months in men too.",
+   "src": [
+    0,
+    2
+   ]
+  }
+ ]
+}

@@ -1,0 +1,292 @@
+{
+ "id": "dr_wax",
+ "admin": [
+  {
+   "t": "**Position:** let the drops stand at room temperature, lie with the blocked ear up, pull the auricle gently to straighten the canal, put the drops in and stay there for 5 to 10 minutes.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "t": "**Docusate 0.5% (UK label):** fill the ear at bedtime, plug it with cotton wool and leave it overnight; at most two nights running.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "**Peroxide drops:** keep the head tilted for several minutes, then wipe away the surplus. Do not use them within 2 to 3 days of syringing, or together with any other ear preparation.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "t": "**Irrigation:** water at body temperature (37 °C) to avoid dizziness, pressure kept low; dry the ear afterwards.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "t": "**Warn the patient:** the ear may feel more blocked for a few days. After olive oil, leave the hearing aid out, possibly overnight, because oil can damage it.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "t": "**Ask first about** a perforation, a grommet, ear surgery and nut allergy. Softening drops are not advised with an open drum unless the ENT surgeon clears it.",
+   "src": [
+    0,
+    5
+   ]
+  }
+ ],
+ "ramadan": [
+  {
+   "name": "",
+   "v": "ok",
+   "label": "Fast not broken",
+   "note": "Dar al-Ifta: ear drops do not break the fast while the drum is intact. The International Islamic Fiqh Academy says the same of ear washing, if nothing that reaches the throat is swallowed.",
+   "src": [
+    6,
+    7
+   ]
+  }
+ ],
+ "ramadan_more": [
+  {
+   "t": "**Perforation:** drops and irrigation are avoided anyway; use microsuction, which puts nothing into the ear.",
+   "src": [
+    5,
+    6
+   ]
+  }
+ ],
+ "preg": [
+  {
+   "name": "",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information gives no reason to avoid docusate drops, whose absorption is likely to be extremely low, and lists no known problem with peroxide drops. For arachis oil drops exposure is negligible, though data are few.",
+   "src": [
+    2,
+    3,
+    8
+   ]
+  }
+ ],
+ "lact": [
+  {
+   "name": "",
+   "v": "ok",
+   "label": "Compatible",
+   "note": "The same product information allows docusate and peroxide drops, and expects no effect from arachis oil drops, as almost nothing is absorbed.",
+   "src": [
+    2,
+    3,
+    8
+   ]
+  }
+ ],
+ "cond": [
+  {
+   "name": "G6PD deficiency",
+   "v": "ok",
+   "label": "No warning",
+   "note": "Not in the risk table of the CPIC guideline, and the product information of peroxide and docusate drops gives no warning.",
+   "src": [
+    2,
+    3,
+    9
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information gives no caution.",
+   "src": [
+    2,
+    3
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "care",
+   "label": "Irrigate gently, then acidify",
+   "note": "Drops are fine. Irrigation carries a higher risk of infection: avoid trauma, consider acidifying drops afterwards, and follow the patient closely.",
+   "src": [
+    3,
+    5
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "ok",
+   "label": "No restriction",
+   "note": "The product information gives no caution, and absorption of docusate from the ear is likely to be extremely low.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "ok",
+   "label": "No restriction",
+   "note": "The product information gives no caution, and absorption of docusate from the ear is likely to be extremely low.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "name": "Weakened immunity",
+   "v": "care",
+   "label": "Caution with irrigation",
+   "note": "The risk of otitis externa after wax removal, above all after irrigation, may be higher.",
+   "src": [
+    5
+   ]
+  },
+  {
+   "name": "Anticoagulants, bleeding disorder",
+   "v": "care",
+   "label": "Avoid scraping the canal",
+   "note": "Bruising and bleeding are likelier with manual removal. Ask about anticoagulants and warn the patient.",
+   "src": [
+    4,
+    5
+   ]
+  },
+  {
+   "name": "Eczema or psoriasis of the ear",
+   "v": "care",
+   "label": "Settle the skin first",
+   "note": "Active eczema or psoriasis rules out irrigation, and arachis oil drops with chlorobutanol are contraindicated in eczema and otitis externa.",
+   "src": [
+    4,
+    8
+   ]
+  }
+ ],
+ "egypt": [
+  {
+   "drug": "Urea hydrogen peroxide (carbamide peroxide)",
+   "n": "Remowax",
+   "co": "Hi-Pharm",
+   "form": "ear drops 5%, 15 ml",
+   "src": [
+    10
+   ]
+  },
+  {
+   "drug": "Urea hydrogen peroxide (carbamide peroxide)",
+   "n": "Perroxy",
+   "co": "Pharopharma",
+   "form": "ear drops 6.5%, 15 ml",
+   "src": [
+    11
+   ]
+  },
+  {
+   "drug": "Docusate sodium",
+   "n": "Wax Out",
+   "co": "Hi-Pharm",
+   "form": "ear drops 5 g/100 ml (5%), 15 ml",
+   "src": [
+    12,
+    13
+   ]
+  }
+ ],
+ "egypt_note": "Wax Out is ten times stronger than the UK docusate drops (0.5%), so follow its own leaflet. Auris ear drops are a mixture of oils that includes almond oil: avoid them in nut allergy. No Egyptian sodium bicarbonate ear drop could be confirmed.",
+ "glance": {
+  "Pregnancy": "Suitable; almost nothing is absorbed",
+  "Breastfeeding": "Compatible",
+  "Ramadan": "Fast not broken while the drum is intact, drops or irrigation"
+ },
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {
+   "title": "NHS: earwax build-up",
+   "url": "https://www.nhs.uk/conditions/earwax-build-up/",
+   "opened": true
+  },
+  {
+   "title": "Patient.info: sodium bicarbonate ear drops",
+   "url": "https://patient.info/medicine/sodium-bicarbonate-ear-drops",
+   "opened": true
+  },
+  {
+   "title": "Waxsol (docusate sodium 0.5%), SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/102516/smpc",
+   "opened": true
+  },
+  {
+   "title": "Otex (urea hydrogen peroxide), SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/299/smpc",
+   "opened": true
+  },
+  {
+   "title": "British Society of Audiology: aural care, ear wax removal, July 2025",
+   "url": "https://www.thebsa.org.uk/wp-content/uploads/2025/09/OD104-93-BSA-Aural-Care-Ear-Wax-Removal-July-2025.pdf",
+   "opened": true
+  },
+  {
+   "title": "AAO-HNSF guideline on earwax, 2017 (first part read)",
+   "url": "https://nature.berkeley.edu/garbelottoat/wp-content/uploads/q4.pdf",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta al-Misriyyah, ear drops, fatwa 14458",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/14458",
+   "opened": true
+  },
+  {
+   "title": "International Islamic Fiqh Academy, resolution 93",
+   "url": "https://iifa-aifi.org/en/32535.html",
+   "opened": true
+  },
+  {
+   "title": "Cerumol ear drops (arachis oil, chlorobutanol), SmPC, HPRA",
+   "url": "https://assets.hpra.ie/products/Human/19272/LicenseSPC_PA0610-018-001_04032016150037.pdf",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "Vezeeta Egypt: Remowax 5%, Hi-Pharm",
+   "url": "https://www.vezeeta.com/en-eg/pharmacy/remowax-5-ear-drops-15-ml",
+   "opened": true
+  },
+  {
+   "title": "Vezeeta Egypt: Perroxy 6.5%, Pharopharma",
+   "url": "https://www.vezeeta.com/en-eg/pharmacy/perroxy-6-5-ear-drops-15-ml",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Wax Out, Hi-Pharm",
+   "url": "https://www.dwaprices.com/med.php?id=12592",
+   "opened": true
+  },
+  {
+   "title": "Vezeeta Egypt: Wax Out, Hi-Pharm",
+   "url": "https://www.vezeeta.com/en-eg/pharmacy/wax-out-5-gm-100-ml-ear-drops-15-ml",
+   "opened": true
+  },
+  {
+   "title": "Vezeeta Egypt: Auris ear drops (contents)",
+   "url": "https://www.vezeeta.com/en-eg/pharmacy/auris-ear-drops-15-ml",
+   "opened": true
+  }
+ ],
+ "unsure": [
+  "Olive oil, almond oil and sodium bicarbonate drops: no pregnancy or breastfeeding statement found.",
+  "Auris: the listing shows 8 of its 10 ingredients and no company.",
+  "A brand called Ear Wax (carbamide peroxide) is listed without a company and with an implausible strength, so it was left out.",
+  "Whether the dose of Wax Out 5% is lower than that of the UK 0.5% drops is not known."
+ ],
+ "checked": []
+}

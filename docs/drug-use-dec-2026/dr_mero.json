@@ -1,0 +1,265 @@
+{
+ "id": "dr_mero",
+ "admin": [
+  {
+   "t": "**By vein:** infuse over 15 to 30 minutes. In adults up to 1 g may be injected over 5 minutes. There is little safety data for injecting 2 g, so infuse that dose.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Mixing for injection:** 1 g in 20 ml of water for injections.",
+   "src": [
+    1,
+    0
+   ]
+  },
+  {
+   "t": "**Infusion fluid:** saline or 5% glucose only. In glucose use it within 30 minutes; saline keeps longer.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Do not mix** it with any other drug.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Before the first dose:** the Egyptian national formulary requires a hypersensitivity test. Check the drug chart for valproate.",
+   "src": [
+    1,
+    0
+   ]
+  }
+ ],
+ "ramadan": [
+  {
+   "name": "",
+   "v": "care",
+   "label": "Do not delay for the fast",
+   "note": "Injections into a vein do not break the fast (Dar al-Ifta). The patient is severely ill and should not fast; the days are made up later. Keep the 8 hour interval.",
+   "src": [
+    2,
+    3,
+    0
+   ]
+  }
+ ],
+ "preg": [
+  {
+   "name": "",
+   "v": "care",
+   "label": "Only if clearly needed",
+   "note": "Few human data. Animal studies show no harm, but the product information prefers to avoid it as a precaution. Use it if a severe infection leaves no safer choice. Australian category B2; old US letter B, although the Egyptian formulary lists C.",
+   "src": [
+    0,
+    4,
+    1,
+    9
+   ]
+  }
+ ],
+ "lact": [
+  {
+   "name": "",
+   "v": "care",
+   "label": "Low transfer, few data",
+   "note": "In one mother the baby received under 0.2% of her weight-adjusted dose, and two reported babies came to no harm. Watch for loose stools or thrush.",
+   "src": [
+    5,
+    0
+   ]
+  }
+ ],
+ "cond": [
+  {
+   "name": "G6PD deficiency",
+   "v": "ok",
+   "label": "No warning",
+   "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.",
+   "src": [
+    0,
+    6
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information gives no caution. Each gram holds about 4 mmol (90 mg) of sodium.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information gives no caution.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "care",
+   "label": "Reduce at 50 ml/min and below",
+   "note": "Clearance 26 to 50 ml/min: the usual dose every 12 hours. 10 to 25: half the dose every 12 hours. Below 10: half the dose once daily. Give it after dialysis.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "care",
+   "label": "Monitor liver tests",
+   "note": "No dose change, but check liver function during treatment, more so with existing liver disease.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Epilepsy",
+   "v": "care",
+   "label": "Not with valproate",
+   "note": "It lowers valproate levels sharply, and seizures can follow. Choose another antibiotic or another antiseizure drug. Meropenem itself can cause seizures, but rarely.",
+   "src": [
+    0,
+    1
+   ]
+  }
+ ],
+ "egypt": [
+  {
+   "drug": "",
+   "n": "Meronem",
+   "co": "Pfizer, formerly AstraZeneca",
+   "form": "vials 500 mg and 1 g",
+   "src": [
+    7
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Meropenem Eva Pharma",
+   "co": "Eva Pharma",
+   "form": "vials 500 mg and 1 g",
+   "src": [
+    7
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Meropenem Mirola",
+   "co": "Mirola",
+   "form": "vial 1 g",
+   "src": [
+    8
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Merostarkyl",
+   "co": "",
+   "form": "vials 500 mg and 1 g",
+   "src": [
+    7
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Winpenem",
+   "co": "",
+   "form": "vials 500 mg and 1 g",
+   "src": [
+    7
+   ]
+  }
+ ],
+ "egypt_note": "",
+ "glance": {
+  "Pregnancy": "Only if clearly needed; few data",
+  "Breastfeeding": "Low transfer, few data; watch the baby",
+  "Ramadan": "Injections do not break the fast; do not delay a dose, and the patient should not fast"
+ },
+ "fix": [],
+ "absorb": [
+  "- **Pregnancy:** use if needed."
+ ],
+ "sources": [
+  {
+   "title": "Meropenem 1 g powder for injection, SmPC (Synchrony), emc",
+   "url": "https://www.medicines.org.uk/emc/product/10204/smpc",
+   "opened": true
+  },
+  {
+   "title": "Egyptian National Antimicrobial Formulary 2023, Egyptian Drug Authority",
+   "url": "https://www.edaegypt.gov.eg/media/qzvhzsrl/egyptian-national-antimicrobial-formulary-2023-v1.pdf",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta al-Misriyyah, fatwa 12661, injections",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/12661",
+   "opened": true
+  },
+  {
+   "title": "NHS SPS: optimising medicines during fasting",
+   "url": "https://www.sps.nhs.uk/articles/optimising-medicines-during-fasting/",
+   "opened": true
+  },
+  {
+   "title": "Meropenem GH product information, Australia (category B2)",
+   "url": "https://www.safetyandquality.gov.au/medicine-finder/meropenem-gh",
+   "opened": true
+  },
+  {
+   "title": "LactMed: meropenem (Drugs.com copy)",
+   "url": "https://www.drugs.com/breastfeeding/meropenem.html",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Meronem and its equivalents",
+   "url": "https://www.dwaprices.com/med.php?id=8037",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Meropenem Mirola",
+   "url": "https://dwaprices.com/med.php?id=6970",
+   "opened": true
+  },
+  {
+   "title": "Merrem (meropenem), US label 2008 (category B)",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/Label/2008/050706s022lbl.pdf",
+   "opened": true
+  }
+ ],
+ "unsure": [
+  "Companies of Merostarkyl and Winpenem were not shown on the pages opened."
+ ],
+ "checked": [
+  {
+   "was": "Australian category B2; the Egyptian formulary lists letter C.",
+   "now": "Australian category B2; old US letter B, although the Egyptian formulary lists C.",
+   "why": "The old US label says B; the formulary letter alone would mislead in an examination.",
+   "src": [
+    9,
+    1
+   ]
+  },
+  {
+   "was": "Meropenem itself causes seizures now and then.",
+   "now": "Meropenem itself can cause seizures, but rarely.",
+   "why": "The product information lists convulsions as rare.",
+   "src": [
+    0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "id": "dr_diur",
+ "admin": [
+  {"t": "**Thiazide:** one dose in the morning, so that the diuresis falls in the day.", "src": [0]},
+  {"t": "**Potassium:** with amiloride or triamterene, give no potassium tablets and no potassium salt substitute, and do not add spironolactone.", "src": [1, 2]},
+  {"t": "**Sun:** limit exposure and check the skin on hydrochlorothiazide. The risk of non-melanoma skin cancer rises with the total dose.", "src": [1]},
+  {"t": "**Eye pain or sudden blurred vision** in the first hours to weeks: stop the thiazide or acetazolamide at once. Thiazides can cause acute angle-closure glaucoma, and acetazolamide fluid under the choroid.", "src": [0, 1, 2, 3]},
+  {"t": "**Acetazolamide for months:** check the blood count and electrolytes at intervals. Ask about low mood.", "src": [3]}
+ ],
+ "ramadan": [
+  {"name": "", "v": "care", "label": "Take at Iftar, if fit to fast", "note": "Swallowed, so between sunset and dawn. A once-daily thiazide goes at Iftar, when lost fluid can be replaced; acetazolamide twice daily fits Iftar and Suhoor. NHS guidance warns of dehydration, low pressure, falls and kidney injury when people fast on diuretics.", "src": [4, 5]}
+ ],
+ "ramadan_more": [
+  {"t": "**Highest risk:** poor kidney function, low sodium or potassium, older age, hot weather and long days. Advise these patients against fasting on a diuretic.", "src": [5, 0]},
+  {"t": "**Break the fast** for dizziness, light-headedness or palpitations. Drink plenty between Iftar and Suhoor.", "src": [5]}
+ ],
+ "preg": [
+  {"name": "Thiazides, with or without amiloride or triamterene", "v": "no", "label": "Avoid", "note": "They cross the placenta and can reduce its blood flow. Low platelets, jaundice and electrolyte changes are described in the newborn. The weak evidence in Ménière's disease does not justify the risk. Australian category C for hydrochlorothiazide.", "src": [1, 0, 6, 7]},
+  {"name": "Acetazolamide", "v": "no", "label": "Avoid, above all first trimester", "note": "The product information says it should not be used: it caused malformations in animals at high doses. Small human series have not shown a rise. For raised intracranial pressure, decide with neurology. Australian category B3; old US letter C.", "src": [3, 8]}
+ ],
+ "lact": [
+  {"name": "Hydrochlorothiazide alone", "v": "care", "label": "Low dose acceptable", "note": "LactMed accepts up to 50 mg a day. Larger doses can reduce the milk. Do not use the combinations with triamterene or amiloride, which have no milk data. The product information advises against use.", "src": [9, 1, 2]},
+  {"name": "Bendroflumethiazide", "v": "no", "label": "Avoid", "note": "Its product information says to avoid it: it passes into milk and can suppress lactation.", "src": [0]},
+  {"name": "Acetazolamide", "v": "care", "label": "Acceptable with care", "note": "Milk levels are low at doses up to 1,000 mg a day and harm is unlikely. The product information asks for extreme caution.", "src": [10, 3]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "None of these drugs is in the risk table of the CPIC guideline, and none of the product information gives a warning.", "src": [11, 0, 1, 2, 3]},
+  {"name": "High blood pressure", "v": "ok", "label": "Suitable", "note": "Thiazides also treat hypertension. Watch for low pressure if other drugs are taken.", "src": [1, 0]},
+  {"name": "Diabetes", "v": "care", "label": "Glucose can rise", "note": "Thiazides can make diabetes worse. The amiloride combination is contraindicated in diabetes, and triamterene needs frequent potassium checks, because potassium can rise.", "src": [0, 1, 2]},
+  {"name": "Kidney disease", "v": "care", "label": "Avoid if severe", "note": "All are contraindicated in severe disease, and thiazides stop working below a clearance of about 30 ml/min. The combinations stop earlier: triamterene in any renal insufficiency, amiloride once urea is above 10 mmol/l, or creatinine above 130 micromol/l if it cannot be monitored closely.", "src": [0, 1, 2, 3]},
+  {"name": "Liver disease", "v": "care", "label": "Avoid if severe", "note": "Acetazolamide is contraindicated in cirrhosis and marked liver disease, and thiazides in severe disease: both can bring on encephalopathy or coma.", "src": [3, 0, 1, 2]},
+  {"name": "Gout", "v": "care", "label": "Avoid thiazides", "note": "They raise uric acid. Bendroflumethiazide is contraindicated in symptomatic hyperuricaemia.", "src": [0, 1]},
+  {"name": "Kidney stones", "v": "care", "label": "Weigh the risk first", "note": "Acetazolamide can lead to more stones, and triamterene has been found in stones.", "src": [3, 2]},
+  {"name": "Adrenal insufficiency", "v": "no", "label": "Contraindicated", "note": "Listed for bendroflumethiazide, co-amilozide and acetazolamide.", "src": [0, 1, 3]},
+  {"name": "Chronic lung disease", "v": "care", "label": "Caution with acetazolamide", "note": "In obstruction or emphysema it can make acidosis worse.", "src": [3]}
+ ],
+ "cond_more": [
+  {"t": "**Lupus:** thiazides can activate it or make it worse.", "src": [0, 1]},
+  {"t": "**Lithium:** contraindicated with the amiloride combination.", "src": [1]}
+ ],
+ "egypt": [
+  {"drug": "Hydrochlorothiazide", "n": "Hydrozide", "co": "EPCI", "form": "scored tablets 25 mg", "src": [12]},
+  {"drug": "Hydrochlorothiazide", "n": "HCT Georetic", "co": "", "form": "scored tablets 25 mg", "src": [12]},
+  {"drug": "Hydrochlorothiazide", "n": "Hydretic", "co": "Chemipharm", "form": "tablets 12.5 mg", "src": [13]},
+  {"drug": "Hydrochlorothiazide with amiloride", "n": "Moduretic", "co": "Kahira", "form": "tablets 5/50 mg (50 mg hydrochlorothiazide)", "src": [14]},
+  {"drug": "Acetazolamide", "n": "Cidamex", "co": "CID", "form": "tablets 250 mg", "src": [15]},
+  {"drug": "Acetazolamide", "n": "Acetamex", "co": "", "form": "tablets 250 mg", "src": [15]}
+ ],
+ "egypt_note": "Moduretic holds 50 mg of hydrochlorothiazide, twice the 25 mg dose on this page. No brand of bendroflumethiazide, or of hydrochlorothiazide with triamterene, could be confirmed. Stock changes from month to month: confirm the name and strength with the pharmacy.",
+ "glance": {"Pregnancy": "Avoid; acetazolamide above all in the first trimester", "Breastfeeding": "Hydrochlorothiazide alone (up to 50 mg a day) or acetazolamide with care; avoid bendroflumethiazide and the combinations", "Ramadan": "Take at Iftar if fit to fast; risk of dehydration"},
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {"title": "Bendroflumethiazide 2.5 mg tablets, SmPC (Brillpharma), HPRA", "url": "https://assets.hpra.ie/products/Human/25680/Licence_PA22749-021-001_25082023153222.pdf", "opened": true},
+  {"title": "Co-amilozide 5 mg/50 mg tablets, SmPC (Tillomed), emc", "url": "https://www.medicines.org.uk/emc/product/11722/smpc", "opened": true},
+  {"title": "Dyazide (triamterene with hydrochlorothiazide), US label (Drugs.com)", "url": "https://www.drugs.com/pro/dyazide.html", "opened": true},
+  {"title": "Diamox (acetazolamide) 250 mg tablets, SmPC (Advanz), emc", "url": "https://www.medicines.org.uk/emc/product/2785/smpc", "opened": true},
+  {"title": "Aadil et al., BMJ 2004", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001", "opened": true},
+  {"title": "NHS SPS: optimising medicines during fasting", "url": "https://www.sps.nhs.uk/articles/optimising-medicines-during-fasting/", "opened": true},
+  {"title": "Drugs.com pregnancy: hydrochlorothiazide (TGA C)", "url": "https://www.drugs.com/pregnancy/hydrochlorothiazide.html", "opened": true},
+  {"title": "Castillo-Bustamante et al., vestibular disorders in pregnancy, Cureus 2025", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12335615/", "opened": true},
+  {"title": "Drugs.com pregnancy: acetazolamide (TGA B3, old FDA C)", "url": "https://www.drugs.com/pregnancy/acetazolamide.html", "opened": true},
+  {"title": "LactMed: hydrochlorothiazide (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/hydrochlorothiazide.html", "opened": true},
+  {"title": "LactMed: acetazolamide (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/acetazolamide.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Dwaprices: Hydrozide and its equivalents", "url": "https://dwaprices.com/med.php?id=20621", "opened": true},
+  {"title": "Dwaprices: Hydretic", "url": "https://dwaprices.com/med.php?id=20597", "opened": true},
+  {"title": "Dwaprices: Moduretic and its equivalents", "url": "https://dwaprices.com/med.php?id=8271", "opened": true},
+  {"title": "Dwaprices: Cidamex and its equivalents", "url": "https://dwaprices.com/med.php?id=2559", "opened": true}
+ ],
+ "unsure": [
+  "CPIC: the supplement with the full list of reviewed drugs could not be opened; the main table does not name any of these drugs.",
+  "The strength of Moduretic is shown only as 5/50 mg; the split (amiloride 5 mg, hydrochlorothiazide 50 mg) follows the UK co-amilozide.",
+  "Moduretic holds 50 mg of hydrochlorothiazide, twice the 25 mg dose on the page; half a tablet would match it.",
+  "The page lists gout as a contraindication for all; the acetazolamide product information opened does not mention it. No fix proposed."
+ ],
+ "checked": [
+  {"was": "cond, Kidney disease: All are contraindicated in severe disease, and thiazides stop working below a clearance of about 30 ml/min. In milder disease check the electrolytes often.", "now": "All are contraindicated in severe disease, and thiazides stop working below a clearance of about 30 ml/min. The combinations stop earlier: triamterene in any renal insufficiency, amiloride once urea is above 10 mmol/l, or creatinine above 130 micromol/l if it cannot be monitored closely.", "why": "\"Contraindicated in severe disease\" was too mild for the combinations: triamterene is contraindicated in any renal insufficiency, and co-amilozide above a urea of 10 mmol/l or, without close monitoring, a creatinine above 130 micromol/l.", "src": [1, 2]},
+  {"was": "preg, Thiazides, with or without amiloride or triamterene: care", "now": "no", "why": "\"Avoid\" was shown in amber; the 2025 review says these drugs are generally avoided in pregnancy and the use here is a weak indication.", "src": [7, 0]},
+  {"was": "lact, Bendroflumethiazide: care", "now": "no", "why": "\"Avoid\" was shown in amber; the product information says to avoid it in mothers who wish to breastfeed.", "src": [0]},
+  {"was": "lact, Hydrochlorothiazide: Hydrochlorothiazide / LactMed accepts up to 50 mg a day. Larger doses can reduce the milk. The product information advises against use.", "now": "Hydrochlorothiazide alone / LactMed accepts up to 50 mg a day. Larger doses can reduce the milk. Do not use the combinations with triamterene or amiloride, which have no milk data. The product information advises against use.", "why": "LactMed covers hydrochlorothiazide alone, but the page prescribes it with triamterene or amiloride. Triamterene has not been studied in nursing mothers and its label says to stop nursing; amiloride passage into milk is unknown.", "src": [1, 2]},
+  {"was": "**Eye pain or sudden blurred vision** in the first hours to weeks: stop the thiazide at once, because it can cause acute angle-closure glaucoma.", "now": "**Eye pain or sudden blurred vision** in the first hours to weeks: stop the thiazide or acetazolamide at once. Thiazides can cause acute angle-closure glaucoma, and acetazolamide fluid under the choroid.", "why": "The acetazolamide product information carries the same kind of warning (choroidal effusion within hours of starting), which the line left out.", "src": [3]},
+  {"was": "egypt_note: No brand of bendroflumethiazide, or of hydrochlorothiazide with triamterene, could be confirmed. Stock changes from month to month: confirm the name and strength with the pharmacy.", "now": "Moduretic holds 50 mg of hydrochlorothiazide, twice the 25 mg dose on this page. No brand of bendroflumethiazide, or of hydrochlorothiazide with triamterene, could be confirmed. Stock changes from month to month: confirm the name and strength with the pharmacy.", "why": "The doubled strength was only in the list of uncertain points, where the reader does not see it.", "src": [14, 1]},
+  {"was": "Breastfeeding: Hydrochlorothiazide up to 50 mg a day or acetazolamide with care; avoid bendroflumethiazide", "now": "Hydrochlorothiazide alone (up to 50 mg a day) or acetazolamide with care; avoid bendroflumethiazide and the combinations", "why": "Follows the corrected breastfeeding rows.", "src": [9, 0, 1, 2]}
+ ]
+}

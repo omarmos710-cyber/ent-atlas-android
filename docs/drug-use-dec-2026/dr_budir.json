@@ -1,0 +1,369 @@
+{
+ "id": "dr_budir",
+ "admin": [
+  {
+   "t": "**Fluticasone nasule:** flick it, shake it several times, twist off the top, blow the nose, and squeeze once into each nostril until the sides touch: each squeeze is about half the dose, 6 drops.",
+   "src": [
+    0,
+    20
+   ]
+  },
+  {
+   "t": "**Position for drops:** lie on the back with the head just over the edge of the bed and the chin pointing up, breathing through the mouth. Stay for 1 to 2 minutes. Do not tip the head back while sitting or standing.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "**Budesonide rinse:** shake the ampoule gently, empty it into the isotonic rinse, and use it at once: the maker allows mixing with 0.9% saline, but only for 30 minutes. Discard what is left in an opened ampoule.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "t": "**Rinsing:** tilt the head sideways over the sink, breathe through the mouth, and adjust the tilt so that the fluid does not run into the throat or the ears. Use only distilled, sterile or boiled and cooled water.",
+   "src": [
+    4,
+    5
+   ]
+  },
+  {
+   "t": "**Count all the steroids:** in one study 23% of patients on budesonide rinses had mild adrenal suppression without symptoms, linked to steroid sprays or inhalers used as well.",
+   "src": [
+    6
+   ]
+  }
+ ],
+ "ramadan": [
+  {
+   "name": "",
+   "v": "care",
+   "label": "After Iftar, before dawn",
+   "note": "Dar al-Ifta: nasal drops void the fast if they reach the throat. Head-down drops and large rinses easily do, so keep them for the night.",
+   "src": [
+    7
+   ]
+  }
+ ],
+ "ramadan_more": [
+  {
+   "t": "**Timing:** once daily after Iftar, or twice daily after Iftar and before dawn; both fit the licensed dose of the fluticasone drops.",
+   "src": [
+    0,
+    7
+   ]
+  },
+  {
+   "t": "**The International Islamic Fiqh Academy** holds that nasal drops do not break the fast if nothing that reaches the throat is swallowed, and advises moving treatment to after sunset when the delay does no harm.",
+   "src": [
+    8
+   ]
+  }
+ ],
+ "preg": [
+  {
+   "name": "Fluticasone drops",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The NHS allows the drops: very little is absorbed and almost none reaches the baby. The product information asks to weigh benefit against risk. Australian category B3.",
+   "src": [
+    0,
+    1,
+    9,
+    10
+   ]
+  },
+  {
+   "name": "Budesonide rinse",
+   "v": "care",
+   "label": "Lowest effective dose",
+   "note": "Inhaled and nasal budesonide showed no increase in birth defects, but the rinse is unlicensed and no pregnancy data were found for it. Australian category A for nasal budesonide.",
+   "src": [
+    3,
+    11
+   ]
+  },
+  {
+   "name": "Betamethasone drops",
+   "v": "care",
+   "label": "Short course only",
+   "note": "The NHS allows them, as little is absorbed. The product information calls safety unproven, and long courses at high dose have systemic effects.",
+   "src": [
+    12,
+    13
+   ]
+  }
+ ],
+ "lact": [
+  {
+   "name": "",
+   "v": "ok",
+   "label": "Compatible",
+   "note": "Budesonide reaches the milk without expected effect on the baby, and the amounts from fluticasone or betamethasone drops are likely to be tiny.",
+   "src": [
+    3,
+    9,
+    13
+   ]
+  }
+ ],
+ "cond": [
+  {
+   "name": "G6PD deficiency",
+   "v": "ok",
+   "label": "No warning",
+   "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.",
+   "src": [
+    0,
+    3,
+    12,
+    14
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information of the three drugs gives no caution.",
+   "src": [
+    0,
+    3,
+    12
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "care",
+   "label": "Keep betamethasone short",
+   "note": "The product information gives no caution, but betamethasone drops can cause Cushing's syndrome at high dose over a long time. Fluticasone drops are hardly absorbed (0.06%).",
+   "src": [
+    0,
+    3,
+    12
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "ok",
+   "label": "No restriction",
+   "note": "The product information of fluticasone drops and of budesonide gives no caution.",
+   "src": [
+    0,
+    3
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "care",
+   "label": "Watch with budesonide",
+   "note": "Poor liver function raises the exposure to budesonide; watch for systemic effects.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "name": "Glaucoma",
+   "v": "care",
+   "label": "Check the eye pressure",
+   "note": "Glaucoma and cataract are reported with nasal steroids. Studies of budesonide rinses found no meaningful rise in pressure, but longer use might.",
+   "src": [
+    0,
+    6
+   ]
+  },
+  {
+   "name": "Asthma on inhaled steroids",
+   "v": "care",
+   "label": "Add up the doses",
+   "note": "The nasal and inhaled doses add together, with a higher risk of adrenal suppression.",
+   "src": [
+    0,
+    6
+   ]
+  },
+  {
+   "name": "Tuberculosis, nasal infection",
+   "v": "care",
+   "label": "Treat the infection first",
+   "note": "Betamethasone drops are not advised with lung tuberculosis, an untreated nasal infection, or after nasal surgery until it has healed.",
+   "src": [
+    12
+   ]
+  }
+ ],
+ "egypt": [
+  {
+   "drug": "Budesonide for nebuliser (used in the rinse)",
+   "n": "Pulmicort",
+   "co": "AstraZeneca",
+   "form": "ampoules 0.25 and 0.5 mg/ml",
+   "src": [
+    15,
+    16
+   ]
+  },
+  {
+   "drug": "Budesonide for nebuliser (used in the rinse)",
+   "n": "Sonidair",
+   "co": "MDI Pharma",
+   "form": "ampoules 0.25, 0.5 and 1 mg in 2 ml",
+   "src": [
+    16,
+    17
+   ]
+  },
+  {
+   "drug": "Budesonide for nebuliser (used in the rinse)",
+   "n": "Budexan",
+   "co": "Amriya",
+   "form": "ampoules 0.5 and 1 mg in 2 ml",
+   "src": [
+    16,
+    18
+   ]
+  },
+  {
+   "drug": "Budesonide for nebuliser (used in the rinse)",
+   "n": "Lungocort",
+   "co": "",
+   "form": "ampoules 0.25, 0.5 and 1 mg in 2 ml",
+   "src": [
+    16
+   ]
+  }
+ ],
+ "egypt_note": "Check whether the label states milligrams per ml or per 2 ml ampoule. The Egyptian national formulary lists fluticasone 400 microgram single-dose nasal drops, but no brand could be confirmed, nor one of plain betamethasone nose drops.",
+ "glance": {
+  "Pregnancy": "Fluticasone drops suitable; budesonide rinse at the lowest dose; betamethasone drops for a short course only",
+  "Breastfeeding": "Compatible",
+  "Ramadan": "At night: after Iftar, and before dawn if twice daily"
+ },
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {
+   "title": "Flixonase nasule drops 400 micrograms, SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/5503/smpc",
+   "opened": true
+  },
+  {
+   "title": "NHS: how and when to use fluticasone nasal spray and drops",
+   "url": "https://www.nhs.uk/medicines/fluticasone-nasal-spray-and-drops/how-and-when-to-use-fluticasone-nasal-spray-and-drops",
+   "opened": true
+  },
+  {
+   "title": "East Kent Hospitals NHS: how to use nose drops",
+   "url": "https://leaflets.ekhuft.nhs.uk/how-to-use-nose-drops/html",
+   "opened": true
+  },
+  {
+   "title": "Pulmicort Respules 1 mg (budesonide), SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/881/smpc",
+   "opened": true
+  },
+  {
+   "title": "MedlinePlus: saline nasal washes",
+   "url": "https://medlineplus.gov/ency/patientinstructions/000801.htm",
+   "opened": true
+  },
+  {
+   "title": "CDC: how to safely rinse sinuses",
+   "url": "https://www.cdc.gov/naegleria/prevention/sinus-rinsing.html",
+   "opened": true
+  },
+  {
+   "title": "Bertazzoni et al., high-volume nasal irrigations with steroids, 2024",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11735482",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta al-Misriyyah, nasal drops, fatwa 13031",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/13031",
+   "opened": true
+  },
+  {
+   "title": "International Islamic Fiqh Academy, resolution 93",
+   "url": "https://iifa-aifi.org/en/32535.html",
+   "opened": true
+  },
+  {
+   "title": "NHS: fluticasone nasal spray and drops in pregnancy and breastfeeding",
+   "url": "https://www.nhs.uk/medicines/fluticasone-nasal-spray-and-drops/pregnancy-breastfeeding-and-fertility-while-using-fluticasone-nasal-spray-and-drops",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: fluticasone (TGA B3)",
+   "url": "https://www.drugs.com/pregnancy/fluticasone.html",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: budesonide nasal (TGA A)",
+   "url": "https://drugs.com/pregnancy/budesonide-nasal.html",
+   "opened": true
+  },
+  {
+   "title": "Betnesol 0.1% eye, ear and nose drops, SmPC, emc",
+   "url": "https://medicines.org.uk/emc/medicine/38901/spc",
+   "opened": true
+  },
+  {
+   "title": "NHS: betamethasone for eyes, ears and nose in pregnancy and breastfeeding",
+   "url": "https://www.nhs.uk/medicines/betamethasone-eyes-ears-and-nose/pregnancy-breastfeeding-and-fertility-while-using-betamethasone-for-eyes-ears-and-nose",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "Vezeeta Egypt: Pulmicort 0.5 mg/ml, AstraZeneca",
+   "url": "https://www.vezeeta.com/en-eg/pharmacy/pulmicort-0-5-mg-ml-20-nebulizer-vial-susp",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Sonidair 1 mg/2 ml, MDI Pharma, and equivalents",
+   "url": "https://dwaprices.com/med.php?id=10589",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Sonidair 0.25 mg/2 ml",
+   "url": "https://www.dwaprices.com/med.php?id=14925",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Budexan 0.5 mg/2 ml",
+   "url": "https://www.dwaprices.com/med.php?id=15555",
+   "opened": true
+  },
+  {
+   "title": "Egyptian Drug Authority: national formulary, respiratory medicines, 2026",
+   "url": "https://www.edaegypt.gov.eg/media/pejljjxb/respiratory-medicines-formulary-2026_.pdf",
+   "opened": true
+  },
+  {
+   "title": "Flixonase nasule drops, patient leaflet, emc",
+   "url": "https://emc.medicines.org.uk/emc/files/pil.5503.pdf",
+   "opened": true
+  }
+ ],
+ "unsure": [
+  "Mixing budesonide ampoules into a 240 ml rinse is unlicensed; the 30 minute limit is the maker's advice for the nebuliser mixture.",
+  "No pregnancy or breastfeeding data for budesonide rinses found.",
+  "No Egyptian brand of fluticasone nasules or plain betamethasone nose drops confirmed.",
+  "Steroid-releasing sinus implants: not researched.",
+  "The Australian category B3 for fluticasone comes from a page about inhaled fluticasone."
+ ],
+ "checked": [
+  {
+   "was": "**Fluticasone nasule:** flick it, shake it several times, twist off the top, blow the nose, and squeeze once into each nostril until the sides touch: that is about half the dose, 6 drops. Throw the rest away.",
+   "now": "**Fluticasone nasule:** flick it, shake it several times, twist off the top, blow the nose, and squeeze once into each nostril until the sides touch: each squeeze is about half the dose, 6 drops.",
+   "why": "The technique is confirmed by the patient leaflet, which the row did not cite. \"Throw the rest away\" is in none of the sources opened.",
+   "src": [
+    0,
+    20
+   ]
+  }
+ ]
+}

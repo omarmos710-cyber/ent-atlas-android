@@ -1,0 +1,59 @@
+{
+ "id": "dr_cido",
+ "admin": [
+  {"t": "**Off-label:** it is licensed only as an intravenous infusion for cytomegalovirus retinitis, and the product information says not to give it by any other route. The Task Force advises special written consent that covers off-label use and kidney injury.", "src": [0, 1]},
+  {"t": "**Dilute it:** the vial holds 75 mg/ml, ten times or more the strength injected into papillomas.", "src": [0]},
+  {"t": "**Small volumes:** surgeons usually stay under 4 ml in an adult and under 2 ml in a child, and always within the weight limit.", "src": [1, 7]},
+  {"t": "**Biopsy** the papilloma regularly while treatment continues.", "src": [1]},
+  {"t": "**Check first:** creatinine, urine protein and white cell count. Stop other nephrotoxic drugs at least 7 days before.", "src": [0]},
+  {"t": "**Handling:** prepare it in a safety cabinet with gloves, eye protection and a closed gown. Wash off any skin contact at once and discard it as hazardous waste.", "src": [0]}
+ ],
+ "ramadan": [
+  {"name": "", "v": "care", "label": "Fast not broken by the injection", "note": "Dar al-Ifta and the International Islamic Fiqh Academy hold that injections do not break the fast, and the Academy says the same of anaesthetic gases. A patient having airway surgery that day is ill and is excused.", "src": [2, 3]}
+ ],
+ "ramadan_more": [
+  {"t": "**Timing:** never postpone a narrowing airway for the fast. A planned session can wait only if delay does no harm.", "src": [3]}
+ ],
+ "preg": [
+  {"name": "", "v": "no", "label": "Avoid", "note": "It harmed the fetus in animals, and there are no human data. Exclude pregnancy first. Australian category D.", "src": [0, 4]}
+ ],
+ "preg_more": [
+  {"t": "**Contraception:** women during treatment and for 6 months after; men during treatment and for 3 months after. Older American advice for women is only 30 days. All of it was written for intravenous use.", "src": [0, 4]}
+ ],
+ "lact": [
+  {"name": "", "v": "no", "label": "Do not breastfeed", "note": "There are no data in milk, and the possible harm to the baby is serious.", "src": [5, 0, 4]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "care", "label": "Only with probenecid", "note": "The warning is about probenecid, the tablet given with intravenous cidofovir: haemolytic anaemia may be linked to G6PD deficiency. There is none for cidofovir itself, which is not in the risk table of the CPIC guideline.", "src": [0, 6]},
+  {"name": "High blood pressure", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [0]},
+  {"name": "Diabetes", "v": "care", "label": "Caution", "note": "With intravenous use, diabetes may raise the risk of low eye pressure (hypotony).", "src": [0]},
+  {"name": "Kidney disease", "v": "no", "label": "Avoid", "note": "Contraindicated intravenously when creatinine clearance is 55 ml/min or less, or urine protein is 2+ or more. No safe limit has been set for injection into the larynx.", "src": [0]},
+  {"name": "Liver disease", "v": "info", "label": "Not studied", "note": "Safety is not established; use with caution.", "src": [0]}
+ ],
+ "egypt": [],
+ "egypt_note": "No brand on the Egyptian market could be confirmed.",
+ "glance": {"Pregnancy": "Avoid; contraception for 6 months after (women) and 3 months after (men)", "Breastfeeding": "Do not breastfeed", "Ramadan": "The injection does not break the fast; never delay for a narrowing airway"},
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {"title": "Cidofovir 75 mg/ml concentrate, SmPC (Tillomed), emc", "url": "https://www.medicines.org.uk/emc/product/11151/smpc", "opened": true},
+  {"title": "RRP Task Force: use of intralesional cidofovir (PubMed 23070868)", "url": "https://pubmed.ncbi.nlm.nih.gov/23070868/", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah, injections and fasting (12661)", "url": "https://www.dar-alifta.org/ar/fatwa/details/12661", "opened": true},
+  {"title": "International Islamic Fiqh Academy, resolution 93, 1997", "url": "https://iifa-aifi.org/en/32535.html", "opened": true},
+  {"title": "Drugs.com pregnancy: cidofovir (TGA D)", "url": "https://www.drugs.com/pregnancy/cidofovir.html", "opened": true},
+  {"title": "LactMed: cidofovir (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/cidofovir.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "RRP Task Force cidofovir survey, abstract (Read by QxMD)", "url": "https://www.qxmd.com/r/23070868", "opened": true}
+ ],
+ "unsure": [
+  "No source was found for safety, pregnancy or kidney limits after intralesional injection: all come from the intravenous product information.",
+  "The statement that no safe kidney limit exists for laryngeal injection reflects that none was found in the sources opened.",
+  "No Egyptian brand found on Dwaprices or by search."
+ ],
+ "checked": [
+  {"was": "The product information reports haemolytic anaemia that may be linked to G6PD deficiency. It is not in the risk table of the CPIC guideline.", "now": "The warning is about probenecid, the tablet given with intravenous cidofovir: haemolytic anaemia may be linked to G6PD deficiency. There is none for cidofovir itself, which is not in the risk table of the CPIC guideline.", "why": "In the SmPC the G6PD warning stands in the list of probenecid side effects, not those of cidofovir.", "src": [0, 6]},
+  {"was": "it is licensed only as an intravenous infusion for cytomegalovirus retinitis.", "now": "it is licensed only as an intravenous infusion for cytomegalovirus retinitis, and the product information says not to give it by any other route.", "why": "SmPC section 4.4 forbids other routes; the resident must know this before consent.", "src": [0]},
+  {"was": "Contraception:** women during treatment and for 6 months after; men during treatment and for 3 months after. This advice was written for intravenous use.", "now": "Contraception:** women during treatment and for 6 months after; men during treatment and for 3 months after. Older American advice for women is only 30 days. All of it was written for intravenous use.", "why": "Both intervals confirmed in the UK SmPC; the American page gives 30 and 90 days, so the longer UK figure is kept and the difference is shown.", "src": [0, 4]},
+  {"was": "G6PD deficiency: Caution", "now": "Only with probenecid", "why": "The label must match the corrected note.", "src": [0]}
+ ]
+}

@@ -1,0 +1,275 @@
+{
+ "id": "dr_rai",
+ "admin": [
+  {
+   "t": "**Capsule:** swallowed whole on an empty stomach with plenty of fluid. The European guideline asks for an overnight fast and 1 to 2 hours without food afterwards.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "t": "**Fluids:** drink freely for 24 to 48 hours and empty the bladder often; catheterise a patient who cannot void after a high dose. Treat constipation first.",
+   "src": [
+    1,
+    0
+   ]
+  },
+  {
+   "t": "**Salivary glands:** citric acid sweets or drinks help to protect them.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Stop beforehand:** carbimazole or propylthiouracil about 1 week, liothyronine 2 weeks, levothyroxine 4 weeks (not when recombinant TSH is used), water-soluble contrast 6 to 8 weeks, amiodarone 3 to 6 months.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Afterwards:** sleep apart and avoid long close contact, above all with children and pregnant women. For the first 3 days sit to pass urine, flush twice and use a separate towel.",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "ramadan": [
+  {
+   "name": "",
+   "v": "care",
+   "label": "Plan it after Ramadan",
+   "note": "The capsule is swallowed and the patient must drink freely for the next 1 to 2 days, so treatment days are not fasting days. If the team agrees that delay does no harm, book it after Ramadan.",
+   "src": [
+    0,
+    1,
+    3,
+    4
+   ]
+  }
+ ],
+ "ramadan_more": [
+  {
+   "t": "**When it cannot wait:** give it as planned. The patient does not fast on the treatment days and makes them up later.",
+   "src": [
+    4,
+    3
+   ]
+  },
+  {
+   "t": "**Fasting before the capsule** is part of the preparation: an overnight fast is enough.",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "preg": [
+  {
+   "name": "",
+   "v": "no",
+   "label": "Contraindicated",
+   "note": "It crosses the placenta and can cause severe, permanent hypothyroidism in the baby. Do a pregnancy test within 72 hours before the dose. Old US letter X.",
+   "src": [
+    0,
+    5,
+    1
+   ]
+  }
+ ],
+ "preg_more": [
+  {
+   "t": "**Contraception, women:** UK hospital advice is 6 months. The product information says 6 months after benign disease and 12 months after thyroid cancer.",
+   "src": [
+    2,
+    0
+   ]
+  },
+  {
+   "t": "**Contraception, men:** UK hospital advice is 4 months, and the US label says at least 6 months. The product information asks both sexes for 6 months after benign disease and 12 months after thyroid cancer. Consider sperm banking before high cumulative doses.",
+   "src": [
+    2,
+    0,
+    5
+   ]
+  },
+  {
+   "t": "**Cancer found in pregnancy:** postpone radioiodine until after delivery.",
+   "src": [
+    0
+   ]
+  }
+ ],
+ "lact": [
+  {
+   "name": "",
+   "v": "no",
+   "label": "Stop before treatment",
+   "note": "Stop at least 6 weeks before the dose (8 weeks in the product information), so that the breast tissue settles, and do not restart for this baby.",
+   "src": [
+    1,
+    0,
+    6
+   ]
+  }
+ ],
+ "lact_more": [
+  {
+   "t": "**Later babies** can be breastfed.",
+   "src": [
+    5,
+    2
+   ]
+  }
+ ],
+ "cond": [
+  {
+   "name": "G6PD deficiency",
+   "v": "ok",
+   "label": "No warning",
+   "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.",
+   "src": [
+    7,
+    0,
+    5
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "care",
+   "label": "Watch sodium on thiazides",
+   "note": "Serious hyponatraemia has followed treatment in older patients after thyroidectomy, with thiazides as a risk factor. Check electrolytes.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information gives no caution; a capsule holds only 23 mg of sucrose.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "care",
+   "label": "Adjust the activity",
+   "note": "It leaves by the kidneys, so poor function raises the radiation dose to the body. Dialysis removes it; time the sessions with nuclear medicine.",
+   "src": [
+    0,
+    5
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "info",
+   "label": "No specific advice",
+   "note": "The product information gives no advice on liver disease.",
+   "src": [
+    0,
+    5
+   ]
+  },
+  {
+   "name": "Dysphagia, ulcer or gastritis",
+   "v": "no",
+   "label": "No capsule",
+   "note": "The capsule is contraindicated with dysphagia, oesophageal narrowing, active gastritis, erosions or peptic ulcer.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Thyroid eye disease",
+   "v": "care",
+   "label": "Steroid cover",
+   "note": "It can appear or worsen after treatment for Graves' disease; give a corticosteroid with the dose.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Incontinence",
+   "v": "care",
+   "label": "Treat as an inpatient",
+   "note": "Excreta must be collected safely.",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "egypt": [],
+ "egypt_note": "No brand applies. Egypt's Atomic Energy Authority produces iodine-131 at Inshas, and nuclear medicine centres give it, for example Kasr Al-Ainy and the National Cancer Institute in Cairo.",
+ "glance": {
+  "Pregnancy": "Contraindicated; women avoid pregnancy for 6 to 12 months afterwards",
+  "Breastfeeding": "Contraindicated; stop at least 6 weeks before and do not restart for this baby",
+  "Ramadan": "Plan it after Ramadan if delay is safe; treatment days are not fasting days"
+ },
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {
+   "title": "Sodium iodide (I-131) capsule T, SmPC, Curium, 2024",
+   "url": "https://www.curiumpharma.com/wp-content/uploads/IE_5302_38-APP_SPC-23042024.pdf",
+   "opened": true
+  },
+  {
+   "title": "EANM guideline on radioiodine therapy of benign thyroid disease, 2023",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10542302/",
+   "opened": true
+  },
+  {
+   "title": "Royal Free Hospital (NHS): radioactive iodine for thyroid cancer",
+   "url": "https://www.royalfree.nhs.uk/patients-and-visitors/patient-information-leaflets/radioactive-iodine-treatment-thyroid-carcinoma",
+   "opened": true
+  },
+  {
+   "title": "Raza et al., Thyroid diseases and Ramadan, 2012",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3401749",
+   "opened": true
+  },
+  {
+   "title": "International Islamic Fiqh Academy, resolution 93, 1997",
+   "url": "https://iifa-aifi.org/en/32535.html",
+   "opened": true
+  },
+  {
+   "title": "Sodium iodide I-131 capsules, US prescribing information, 2018",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/016517s016lbl.pdf",
+   "opened": true
+  },
+  {
+   "title": "MotherToBaby: iodine-131",
+   "url": "https://mothertobaby.org/fact-sheets/iodine-131/",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "Nuclear medicine status in Egypt, Egyptian Journal of Nuclear Medicine, 2024",
+   "url": "https://egyjnm.journals.ekb.eg/article_404608_4582492d841b9ffef67f0b1f40c69b52.pdf",
+   "opened": true
+  }
+ ],
+ "unsure": [
+  "No body's ruling on radioiodine and the fast was found; the text rests on the capsule being swallowed and the fluids needed.",
+  "LactMed's page on iodine-131 showed a robot check.",
+  "Advice on contraception differs: UK hospital advice is 6 months for women and 4 for men. The 2024 product information recommends 6 months (benign) or 12 months (cancer) for both sexes, yet also says that men should not father a child for 6 months. All are shown."
+ ],
+ "checked": [
+  {
+   "was": "preg_more, 1. t: **Contraception, men:** 4 months by UK hospital advice, 6 months by the product information. Consider sperm banking before high cumulative doses.",
+   "now": "t: **Contraception, men:** UK hospital advice is 4 months, and the US label says at least 6 months. The product information asks both sexes for 6 months after benign disease and 12 months after thyroid cancer. Consider sperm banking before high cumulative doses.",
+   "why": "For men after thyroid cancer the product information asks for 12 months of contraception in both sexes; only 6 months was shown.",
+   "src": [
+    0,
+    2,
+    5
+   ]
+  }
+ ]
+}

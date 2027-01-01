@@ -1,0 +1,394 @@
+{
+ "id": "dr_xero",
+ "admin": [
+  {
+   "t": "**Pilocarpine and food:** swallow with a glass of water, during or straight after a meal. After radiotherapy, the last tablet goes with the evening meal.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "t": "**Fluids:** sweating can be heavy, so tell the patient to drink more. Stop and review if the intake cannot keep up.",
+   "src": [
+    2,
+    1
+   ]
+  },
+  {
+   "t": "**Night driving:** pilocarpine blurs vision and depth perception, most of all in the dark. If this happens, no night driving.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "**Saliva substitutes:** use as often as needed, also before and during meals; each dose lasts a few hours at most. For patients with their own teeth, choose a neutral pH and a product with fluoride.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "t": "**Animal ingredients:** AS Saliva Orthana contains pork, and BioXtra and Oralieve contain cow's milk. Check the label before advising a product.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "t": "**Fluoride toothpaste 5,000 ppm:** a 2 cm ribbon after each of three meals, brushed for about three minutes and never swallowed. Not for patients under 16.",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "ramadan": [
+  {
+   "name": "Pilocarpine",
+   "v": "care",
+   "label": "Poor fit with fasting",
+   "note": "It is taken three times a day with meals, which the night does not allow. It also causes sweating, so there is a risk of dehydration through a long dry day.",
+   "src": [
+    0,
+    2,
+    6
+   ]
+  },
+  {
+   "name": "Saliva sprays, gels and mouthwash",
+   "v": "care",
+   "label": "Allowed if not swallowed",
+   "note": "Dar al-Ifta and the Fiqh Academy accept mouth sprays, and the Academy accepts mouthwash if nothing that reaches the throat is swallowed. A saliva substitute is easily swallowed, so keep it mainly for the night.",
+   "src": [
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Fluoride toothpaste",
+   "v": "ok",
+   "label": "After Iftar and Suhoor",
+   "note": "Brush after the night meals. It has to be spat out in any case.",
+   "src": [
+    5,
+    8
+   ]
+  }
+ ],
+ "ramadan_more": [
+  {
+   "t": "**A patient who depends on pilocarpine,** or cannot manage a dry mouth without water, is better advised not to fast than to squeeze three doses into the night.",
+   "src": [
+    0,
+    6
+   ]
+  }
+ ],
+ "preg": [
+  {
+   "name": "Pilocarpine",
+   "v": "no",
+   "label": "Avoid",
+   "note": "The product information does not recommend it in pregnancy, or without contraception in women who could conceive. Animal studies showed harm to the fetus at high doses. Old US letter C.",
+   "src": [
+    2,
+    9
+   ]
+  },
+  {
+   "name": "Cevimeline",
+   "v": "care",
+   "label": "Only if clearly needed",
+   "note": "There are no adequate human studies. Use only if the benefit justifies the risk to the fetus.",
+   "src": [
+    10
+   ]
+  },
+  {
+   "name": "Amifostine",
+   "v": "no",
+   "label": "Avoid",
+   "note": "It was toxic to the embryo in animals at doses below the human dose. Check for pregnancy before starting.",
+   "src": [
+    11
+   ]
+  },
+  {
+   "name": "Fluoride toothpaste 5,000 ppm",
+   "v": "care",
+   "label": "Weigh benefit and risk",
+   "note": "There are no adequate data, so use it only after a careful assessment.",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "lact": [
+  {
+   "name": "Pilocarpine",
+   "v": "care",
+   "label": "No data for tablets",
+   "note": "It passes into the milk of animals; human milk has not been studied. Another drug may be preferable, above all with a newborn or preterm baby. If it is used, watch the baby for diarrhoea, drooling and extra urine.",
+   "src": [
+    2,
+    12
+   ]
+  },
+  {
+   "name": "Cevimeline",
+   "v": "care",
+   "label": "No data",
+   "note": "It is not known whether it reaches the milk. Choose between the drug and breastfeeding.",
+   "src": [
+    10
+   ]
+  },
+  {
+   "name": "Amifostine",
+   "v": "no",
+   "label": "Do not breastfeed",
+   "note": "The product information advises against breastfeeding during treatment.",
+   "src": [
+    11
+   ]
+  },
+  {
+   "name": "Fluoride toothpaste 5,000 ppm",
+   "v": "care",
+   "label": "Weigh benefit and risk",
+   "note": "It is not known whether the extra fluoride reaches the milk.",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "cond": [
+  {
+   "name": "G6PD deficiency",
+   "v": "ok",
+   "label": "No warning",
+   "note": "Pilocarpine is not in the risk table of the CPIC guideline, and the product information gives no warning.",
+   "src": [
+    13,
+    2
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "care",
+   "label": "Watch the blood pressure",
+   "note": "Pilocarpine can lower or raise the pressure, and may disturb conduction in patients on beta blockers. Amifostine often drops the pressure: give it lying down and measure before and after.",
+   "src": [
+    9,
+    2,
+    11
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information for pilocarpine gives no caution.",
+   "src": [
+    2,
+    9
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "care",
+   "label": "Use with caution",
+   "note": "There is too little information to set a dose. Avoid in uncontrolled kidney and heart disease. It can bring on renal colic in patients with stones.",
+   "src": [
+    2,
+    0
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "care",
+   "label": "Reduce the starting dose",
+   "note": "Moderate impairment: start at 5 mg twice daily. Severe impairment (Child-Pugh 10 to 15): not recommended.",
+   "src": [
+    9,
+    0
+   ]
+  },
+  {
+   "name": "Asthma",
+   "v": "no",
+   "label": "Avoid if uncontrolled",
+   "note": "Pilocarpine and cevimeline raise airway resistance. In controlled asthma or COPD, use only with close supervision.",
+   "src": [
+    2,
+    10
+   ]
+  },
+  {
+   "name": "Heart disease",
+   "v": "care",
+   "label": "Close supervision",
+   "note": "The patient may not compensate for changes in rhythm or pressure. Avoid in uncontrolled disease.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "name": "Glaucoma",
+   "v": "no",
+   "label": "Avoid if narrow-angle",
+   "note": "The US label forbids it in narrow-angle glaucoma and the UK text advises caution. Acute iritis is a contraindication in both.",
+   "src": [
+    9,
+    2
+   ]
+  },
+  {
+   "name": "Peptic ulcer or gallstones",
+   "v": "care",
+   "label": "Use with caution",
+   "note": "It increases gastric acid, and can bring on cholecystitis or biliary obstruction.",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "egypt": [
+  {
+   "drug": "Saliva substitute",
+   "n": "Artificial Saliva",
+   "co": "Sigma Tec",
+   "form": "mouth spray 30 ml (calcium, magnesium, potassium and sodium salts)",
+   "src": [
+    14
+   ]
+  },
+  {
+   "drug": "Enzyme mouthwash",
+   "n": "Biotene",
+   "co": "Amasis Maher",
+   "form": "mouthwash 250 and 474 ml (lysozyme, lactoferrin, lactoperoxidase, glucose oxidase)",
+   "src": [
+    15,
+    16
+   ]
+  }
+ ],
+ "egypt_note": "No brand of pilocarpine tablets could be confirmed on the Egyptian market. The pilocarpine brands found there (Ocucarpine, Orchicarpine, Isopto Carpine) are eye drops. Stock changes, so confirm with the pharmacy.",
+ "glance": {
+  "Pregnancy": "Avoid pilocarpine and amifostine; fluoride 5,000 ppm toothpaste only after weighing benefit and risk",
+  "Breastfeeding": "No data for pilocarpine tablets, so another drug may be preferable; no breastfeeding with amifostine",
+  "Ramadan": "Three daily doses of pilocarpine do not fit the night and it adds a risk of dehydration; mouth sprays are allowed if not swallowed"
+ },
+ "fix": [
+  {
+   "old": "Uncontrolled asthma and COPD, narrow-angle glaucoma, acute iritis, significant cardiovascular disease, and beta blockers (conduction effects).",
+   "new": "**Contraindicated:** uncontrolled asthma, acute iritis, narrow-angle glaucoma (US label; a caution in the UK), and uncontrolled heart or kidney disease. **Caution:** controlled asthma, COPD, significant cardiovascular disease, gallstones, kidney stones, peptic ulcer, and beta blockers (conduction effects).",
+   "why": "The SmPC lists COPD, significant cardiovascular disease and beta blockers as cautions under supervision, not as contraindications; it adds gallstones, kidney stones and peptic ulcer.",
+   "src": [
+    2,
+    9
+   ]
+  }
+ ],
+ "absorb": [],
+ "sources": [
+  {
+   "title": "Salagen 5 mg tablets, SmPC, HPRA Ireland",
+   "url": "https://assets.hpra.ie/products/Human/13124/LicenseSPC_PA0013-107-001_21092007020031.pdf",
+   "opened": true
+  },
+  {
+   "title": "Salagen patient leaflet, emc",
+   "url": "https://www.medicines.org.uk/emc/files/pil.1370.pdf",
+   "opened": true
+  },
+  {
+   "title": "Salagen (pilocarpine) 5 mg tablets, SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/1370/smpc",
+   "opened": true
+  },
+  {
+   "title": "NHS SPS: considerations for artificial saliva products",
+   "url": "https://sps.nhs.uk/articles/considerations-for-artificial-saliva-products-in-dentistry/",
+   "opened": true
+  },
+  {
+   "title": "Macmillan: artificial saliva table, 2022",
+   "url": "https://macmillan.org.uk/dfsmedia/1a6f23537f7f4519bb0cf14c45b2a629/8462-10061/artificial-saliva-table-2022",
+   "opened": true
+  },
+  {
+   "title": "Fluoride 5,000 ppm toothpaste, SmPC (Morningside), emc",
+   "url": "https://www.medicines.org.uk/emc/product/9575/smpc",
+   "opened": true
+  },
+  {
+   "title": "Aadil et al., BMJ 2004",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta al-Misriyyah: mouth spray (fatwa 20058)",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/20058",
+   "opened": true
+  },
+  {
+   "title": "International Islamic Fiqh Academy, resolution 93, 1997",
+   "url": "https://iifa-aifi.org/en/32535.html",
+   "opened": true
+  },
+  {
+   "title": "Pilocarpine tablets, US product information (Drugs.com)",
+   "url": "https://www.drugs.com/pro/pilocarpine.html",
+   "opened": true
+  },
+  {
+   "title": "Cevimeline, US product information (Drugs.com)",
+   "url": "https://www.drugs.com/pro/cevimeline.html",
+   "opened": true
+  },
+  {
+   "title": "Amifostine (Ethyol), US product information (Drugs.com)",
+   "url": "https://www.drugs.com/pro/ethyol.html",
+   "opened": true
+  },
+  {
+   "title": "LactMed: pilocarpine (Drugs.com copy)",
+   "url": "https://drugs.com/breastfeeding/pilocarpine.html",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Artificial Saliva spray, Sigma Tec",
+   "url": "https://dwaprices.com/med.php?id=14442",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Biotene mouthwash 250 ml",
+   "url": "https://dwaprices.com/med.php?id=1573",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Biotene mouthwash 474 ml",
+   "url": "https://dwaprices.com/med.php?id=1574",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Ocucarpine eye drops and their equivalents",
+   "url": "https://www.dwaprices.com/med.php?id=23953",
+   "opened": true
+  }
+ ],
+ "unsure": [
+  "Pilocarpine tablets (Salagen) on the Egyptian market: none found on dwaprices or Vademecum Egypt; only eye drops.",
+  "Dwaprices entries for Artificial Saliva and Biotene may be old; present stock not confirmed.",
+  "Saliva substitutes in pregnancy and breastfeeding: no source found that says anything, so no row was written.",
+  "The emc page shows section 4.2 as images; dose timing taken from the Irish SmPC (2007 version) and the current patient leaflet.",
+  "Australian pregnancy category for pilocarpine not shown on the page opened.",
+  "Second check: the LactMed page on pilocarpine was not opened again; the signs to watch in the baby rest on the first reading."
+ ],
+ "checked": []
+}

@@ -1,0 +1,364 @@
+{
+ "id": "dr_txa",
+ "admin": [
+  {
+   "t": "**Tablets:** swallow whole with water, with or without food. Never double up after a missed dose.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Injection:** slowly into a vein, no faster than 1 ml (100 mg) a minute, so 1 g takes 10 minutes. It can also go into most infusion fluids.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "**Do not mix** with blood for transfusion or with penicillin solutions.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "**Label the syringe for intravenous use:** ampoules given into the spine by mistake have killed.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "**Mouthwash:** stir one 500 mg tablet into 10 to 15 ml of water until it disperses (3 to 5 minutes). Swish for 2 minutes and spit out, four times a day for up to 7 days.",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "ramadan": [
+  {
+   "name": "",
+   "v": "care",
+   "label": "Iftar and Suhoor",
+   "note": "Tablets are taken between sunset and dawn. Two doses a day fit Iftar and Suhoor and are within the licence for local bleeding (15 to 25 mg/kg, two or three times daily). The licensed nosebleed course is 1 g three times daily for 7 days, which does not fit: advise not to fast for that week. Injections into a vein do not break the fast.",
+   "src": [
+    3,
+    4,
+    5
+   ]
+  }
+ ],
+ "ramadan_more": [
+  {
+   "t": "**Mouthwash and gargle:** Dar al-Ifta and the Fiqh Academy accept them if they are not swallowed. Still, use them at night if you can.",
+   "src": [
+    6,
+    7
+   ]
+  },
+  {
+   "t": "**Nebulised:** the Fiqh Academy counts nebulised treatment as breaking the fast.",
+   "src": [
+    8
+   ]
+  },
+  {
+   "t": "**Active bleeding:** treat at once by any route; the patient is ill and makes up the days later.",
+   "src": [
+    4,
+    7
+   ]
+  }
+ ],
+ "preg": [
+  {
+   "name": "",
+   "v": "care",
+   "label": "Only if clearly needed",
+   "note": "It crosses the placenta. Animal studies show no malformations but human data are limited, so the injection is not advised in the first trimester. Later, use it when the benefit is clear. Australian category B1.",
+   "src": [
+    1,
+    3,
+    9,
+    10,
+    18
+   ]
+  }
+ ],
+ "lact": [
+  {
+   "name": "",
+   "v": "ok",
+   "label": "Usually compatible",
+   "note": "Milk holds about 1% of the mother's blood level, and infants followed up in one study did as well as controls. The injection's product information still advises against it. Watch for poor feeding, vomiting or diarrhoea.",
+   "src": [
+    1,
+    3,
+    9,
+    11
+   ]
+  }
+ ],
+ "cond": [
+  {
+   "name": "G6PD deficiency",
+   "v": "ok",
+   "label": "No warning",
+   "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.",
+   "src": [
+    1,
+    3,
+    12
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information gives no caution.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information gives no caution.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "care",
+   "label": "Reduce the dose",
+   "note": "Creatinine 120 to 249 micromol/l: tablets 15 mg/kg twice daily, injection 10 mg/kg every 12 hours. At 250 to 500: the same dose once a day. Severe impairment is a contraindication.",
+   "src": [
+    1,
+    3,
+    18
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "ok",
+   "label": "No dose change",
+   "note": "No adjustment is needed.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "name": "Epilepsy",
+   "v": "no",
+   "label": "Contraindicated",
+   "note": "A history of convulsions is a contraindication. Most reported convulsions followed high intravenous doses in heart surgery.",
+   "src": [
+    1,
+    3
+   ]
+  },
+  {
+   "name": "Previous thrombosis",
+   "v": "no",
+   "label": "Avoid",
+   "note": "Active thrombosis is a contraindication. After a past thrombosis the tablets are contraindicated; the injection needs a strong indication and close supervision.",
+   "src": [
+    1,
+    3,
+    18
+   ]
+  },
+  {
+   "name": "Blood in the urine",
+   "v": "care",
+   "label": "Caution",
+   "note": "When bleeding comes from the kidney or ureter, clots can block the urinary tract.",
+   "src": [
+    1,
+    3
+   ]
+  }
+ ],
+ "cond_more": [
+  {
+   "t": "**Combined contraceptive pill:** take care, because the risk of thrombosis is higher.",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "egypt": [
+  {
+   "drug": "",
+   "n": "Kapron",
+   "co": "Amoun",
+   "form": "tablets 500 and 650 mg; ampoules 500 mg/5 ml",
+   "src": [
+    13,
+    14
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Hemoxamine",
+   "co": "CID",
+   "form": "tablets 500 mg; ampoules 500 mg/5 ml",
+   "src": [
+    15,
+    16
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Hemokapron",
+   "co": "EGPI",
+   "form": "tablets 500 mg; ampoules 500 mg/5 ml",
+   "src": [
+    13,
+    17
+   ]
+  }
+ ],
+ "egypt_note": "",
+ "glance": {
+  "Pregnancy": "Only if clearly needed; avoid in the first trimester",
+  "Breastfeeding": "Usually compatible; very little reaches the milk",
+  "Ramadan": "Two tablet doses fit Iftar and Suhoor, three do not; the injection does not break the fast"
+ },
+ "fix": [
+  {
+   "old": "- **Pregnancy:** it can be used.",
+   "new": "- **Pregnancy:** only when clearly needed, and avoid it in the first trimester if possible.",
+   "why": "The UK injection SmPC advises against use in the first trimester and allows later use only if the benefit outweighs the risk; the NHS says it is not often recommended in pregnancy but can be taken if needed.",
+   "src": [
+    1,
+    9
+   ]
+  }
+ ],
+ "absorb": [],
+ "sources": [
+  {
+   "title": "NHS: how and when to take tranexamic acid",
+   "url": "https://www.nhs.uk/medicines/tranexamic-acid/how-and-when-to-take-tranexamic-acid",
+   "opened": true
+  },
+  {
+   "title": "Tranexamic acid 100 mg/ml injection, SmPC (Ibigen), emc",
+   "url": "https://www.medicines.org.uk/emc/product/8835/smpc",
+   "opened": true
+  },
+  {
+   "title": "Australian Prescriber: preparing tranexamic acid 4.8% mouthwash",
+   "url": "https://www.nps.org.au/australian-prescriber/articles/preparing-tranexamic-acid-4-8-mouthwash",
+   "opened": true
+  },
+  {
+   "title": "Tranexamic acid 500 mg tablets, SmPC (Sovereign Medical), emc",
+   "url": "https://www.medicines.org.uk/emc/product/14622/smpc",
+   "opened": true
+  },
+  {
+   "title": "Aadil et al., BMJ 2004",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta al-Misriyyah: injections and fasting (12661)",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/12661",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta al-Misriyyah: gargle and fasting (20217)",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/20217",
+   "opened": true
+  },
+  {
+   "title": "International Islamic Fiqh Academy, resolution 93 (1997)",
+   "url": "https://iifa-aifi.org/en/32535.html",
+   "opened": true
+  },
+  {
+   "title": "International Islamic Fiqh Academy, resolution 219 (2018)",
+   "url": "https://iifa-aifi.org/en/34472.html",
+   "opened": true
+  },
+  {
+   "title": "NHS: tranexamic acid in pregnancy and breastfeeding",
+   "url": "https://www.nhs.uk/medicines/tranexamic-acid/pregnancy-breastfeeding-and-fertility-while-taking-tranexamic-acid",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: tranexamic acid (TGA B1)",
+   "url": "https://drugs.com/pregnancy/tranexamic-acid.html",
+   "opened": true
+  },
+  {
+   "title": "LactMed: tranexamic acid (Drugs.com copy)",
+   "url": "https://www.drugs.com/breastfeeding/tranexamic-acid.html",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Kapron 650 mg and its equivalents",
+   "url": "https://dwaprices.com/med.php?id=2071",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Kapron ampoules",
+   "url": "https://dwaprices.com/med.php?id=21252",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Hemoxamine tablets, CID",
+   "url": "https://dwaprices.com/med.php?id=20329",
+   "opened": true
+  },
+  {
+   "title": "Vezeeta Egypt: Hemoxamine ampoules, CID",
+   "url": "https://www.vezeeta.com/en-eg/pharmacy/hemoxamine-500-mg-5-ml-5-ampoule",
+   "opened": true
+  },
+  {
+   "title": "Vezeeta Egypt: Hemokapron tablets, EGPI",
+   "url": "https://www.vezeeta.com/en-eg/pharmacy/hemokapron-500-mg-20-f-c-tablet",
+   "opened": true
+  },
+  {
+   "title": "Tranexamic acid 500 mg/5 ml injection, second SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/3374/smpc",
+   "opened": true
+  }
+ ],
+ "unsure": [
+  "The pledget technique for epistaxis (volume and time in the nose) was not added: the trial papers could not be opened.",
+  "Hemokapron ampoules are named only in the equivalents list of the Kapron page."
+ ],
+ "checked": [
+  {
+   "was": "The licensed two doses a day fit Iftar and Suhoor; three do not.",
+   "now": "Two doses a day fit Iftar and Suhoor and are within the licence for local bleeding (15 to 25 mg/kg, two or three times daily). The licensed nosebleed course is 1 g three times daily for 7 days, which does not fit: advise not to fast for that week.",
+   "why": "The old line read as if twice daily were the licensed dose for epistaxis; the tablet product information gives three times daily",
+   "src": [
+    3
+   ]
+  },
+  {
+   "was": "Two tablet doses fit Iftar and Suhoor; the injection does not break the fast",
+   "now": "Two tablet doses fit Iftar and Suhoor, three do not; the injection does not break the fast",
+   "why": "Kept in step with the chapter",
+   "src": [
+    3
+   ]
+  },
+  {
+   "was": "For past thrombosis the tablets are also contraindicated, unless there is a strong indication and close supervision.",
+   "now": "After a past thrombosis the tablets are contraindicated; the injection needs a strong indication and close supervision.",
+   "why": "The exception belongs to the injection, not to the tablets, whose contraindication is absolute",
+   "src": []
+  }
+ ]
+}

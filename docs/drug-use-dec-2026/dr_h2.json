@@ -1,0 +1,69 @@
+{
+ "id": "dr_h2",
+ "admin": [
+  {"t": "**Food:** famotidine with or without food; food does not change the absorption of nizatidine. Cimetidine is usually taken with meals and at bedtime.", "src": [0, 1, 2]},
+  {"t": "**Single daily dose:** in the evening or at bedtime.", "src": [0, 1]},
+  {"t": "**Antacids and sucralfate:** take famotidine 1 to 2 hours before an antacid, and 2 hours apart from sucralfate.", "src": [0]},
+  {"t": "**Azole antifungals:** less acid means less ketoconazole and itraconazole absorbed; give ketoconazole 2 hours before famotidine.", "src": [0]}
+ ],
+ "ramadan": [
+  {"name": "", "v": "ok", "label": "Iftar or bedtime", "note": "Tablets and liquids are swallowed, so they are taken only between sunset and dawn. Once daily: at Iftar or bedtime. Twice daily: Iftar and Suhoor. No food rule applies to famotidine.", "src": [3, 4, 0]}
+ ],
+ "ramadan_more": [
+  {"t": "**Cimetidine four times a day** does not fit the night. Use famotidine once or twice daily.", "src": [2, 0, 4]},
+  {"t": "**Injection** (muscle or vein) does not break the fast, by the ruling of Dar al-Ifta al-Misriyyah.", "src": [5]},
+  {"t": "**Ulcer disease:** a 2024 review lists a history of duodenal ulcer among the reasons not to fast.", "src": [6]}
+ ],
+ "preg": [
+  {"name": "", "v": "care", "label": "Second choice", "note": "UKTIS sees no clear risk with the class, but omeprazole is usually tried first. Famotidine and cimetidine: Australian category B1; nizatidine B3. All three: old US letter B.", "src": [7, 8, 9, 10]}
+ ],
+ "lact": [
+  {"name": "Famotidine, nizatidine", "v": "ok", "label": "Preferred choices", "note": "Very small amounts reach the milk, under 2% of the mother's dose for famotidine, and no side effects are reported in infants. The UK product information is more cautious.", "src": [11, 12, 0, 1]},
+  {"name": "Cimetidine", "v": "care", "label": "Least preferred", "note": "Moderate amounts reach the milk, and it inhibits liver enzymes.", "src": [11]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [13, 0, 1, 2]},
+  {"name": "High blood pressure", "v": "ok", "label": "Famotidine suitable", "note": "The product information gives no caution. Cimetidine can raise nifedipine, diltiazem and metoprolol levels.", "src": [0, 2]},
+  {"name": "Diabetes", "v": "ok", "label": "Famotidine suitable", "note": "The product information gives no caution. Cimetidine can raise metformin and glipizide levels.", "src": [0, 2]},
+  {"name": "Kidney disease", "v": "care", "label": "Reduce the dose", "note": "Famotidine: half the daily dose below 30 ml/min, and 20 mg at night below 10. Nizatidine: reduce below 50 ml/min. Cimetidine: 200 mg two to four times daily from 0 to 50 ml/min. Confusion and seizures are likelier if this is missed.", "src": [0, 1, 2]},
+  {"name": "Liver disease", "v": "care", "label": "Caution with nizatidine", "note": "Nizatidine is partly cleared by the liver. Famotidine: no dose change is given, but check liver function in long high-dose use.", "src": [1, 0]},
+  {"name": "Long QT", "v": "care", "label": "Caution in kidney disease", "note": "QT prolongation is a very rare effect of famotidine, likelier when kidney function is poor.", "src": [0]},
+  {"name": "Epilepsy", "v": "care", "label": "Caution", "note": "Seizures are reported with famotidine, mainly in kidney impairment. Cimetidine raises phenytoin levels.", "src": [0, 2]}
+ ],
+ "egypt": [
+  {"drug": "Famotidine", "n": "Antodine", "co": "Amoun", "form": "tablets 20 and 40 mg; effervescent tablets 20 mg; suspension 40 mg/5 ml; ampoules 20 mg/2 ml", "src": [14, 15]},
+  {"drug": "Famotidine", "n": "Famotak", "co": "Sedico", "form": "tablets 20 and 40 mg", "src": [15, 14]},
+  {"drug": "Famotidine", "n": "Famotin", "co": "Memphis", "form": "tablets 20 and 40 mg", "src": [15, 14]},
+  {"drug": "Famotidine", "n": "Gastrotidine", "co": "Chemipharm", "form": "ampoules 20 mg/2 ml", "src": [15, 14]},
+  {"drug": "Famotidine", "n": "Rani-F", "co": "Pharco", "form": "effervescent sachets 20 mg", "src": [15, 14]},
+  {"drug": "Nizatidine", "n": "Axin", "co": "Future Pharmaceutical Industries", "form": "capsules 150 mg", "src": [16]}
+ ],
+ "egypt_note": "Rani-F contains famotidine, not ranitidine. No cimetidine brand on the Egyptian market could be confirmed.",
+ "glance": {"Pregnancy": "Second choice after omeprazole", "Breastfeeding": "Famotidine and nizatidine preferred; cimetidine is the last choice", "Ramadan": "Once daily at Iftar or bedtime; twice daily at Iftar and Suhoor"},
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {"title": "Famotidine 40 mg film-coated tablets, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/101256/smpc", "opened": true},
+  {"title": "Nizatidine 150 mg capsules, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/2711/smpc", "opened": true},
+  {"title": "Cimetidine 200 mg/5 ml oral solution, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/1734/smpc", "opened": true},
+  {"title": "International Islamic Fiqh Academy, resolution 93, 1997", "url": "https://iifa-aifi.org/en/32535.html", "opened": true},
+  {"title": "Aadil et al., BMJ 2004", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah, injections (12661)", "url": "https://www.dar-alifta.org/ar/fatwa/details/12661", "opened": true},
+  {"title": "Bhuiyan et al., Patient care during Ramadan, 2024", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11268016", "opened": true},
+  {"title": "UKTIS bumps: H2 receptor antagonists", "url": "https://www.medicinesinpregnancy.org/leaflets-a-z/h2-receptor-antagonists/", "opened": true},
+  {"title": "Drugs.com pregnancy: famotidine (TGA B1, old FDA B)", "url": "https://www.drugs.com/pregnancy/famotidine.html", "opened": true},
+  {"title": "Drugs.com pregnancy: nizatidine (TGA B3, old FDA B)", "url": "https://www.drugs.com/pregnancy/nizatidine.html", "opened": true},
+  {"title": "Drugs.com pregnancy: cimetidine (TGA B1, old FDA B)", "url": "https://www.drugs.com/pregnancy/cimetidine.html", "opened": true},
+  {"title": "NHS SPS: treating heartburn and dyspepsia during breastfeeding", "url": "https://sps.nhs.uk/articles/treating-heartburn-and-dyspepsia-during-breastfeeding/", "opened": true},
+  {"title": "LactMed: famotidine (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/famotidine.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Dwaprices: Antodine suspension and its equivalents", "url": "https://dwaprices.com/med.php?id=812", "opened": true},
+  {"title": "Dwaprices: medicines for gastric ulcer (brand, ingredient, company)", "url": "https://dwaprices.com/ause.php?id=55", "opened": true},
+  {"title": "Dwaprices: Axin and other nizatidine products", "url": "https://dwaprices.com/med.php?id=14778", "opened": true}
+ ],
+ "unsure": [
+  "No cimetidine brand could be confirmed for Egypt.",
+  "Nizatidine company names other than Axin were not shown."
+ ],
+ "checked": []
+}

@@ -1,0 +1,57 @@
+{
+ "id": "dr_cina",
+ "admin": [
+  {"t": "**Food:** with a meal or just after one; food raises absorption.", "src": [0]},
+  {"t": "**Swallow whole:** do not chew or crush the tablet.", "src": [0]},
+  {"t": "**Before the first dose:** check the calcium. Do not start if the corrected calcium is below the normal range.", "src": [0]},
+  {"t": "**Smoking** speeds clearance by about a third, so starting or stopping can change the dose needed.", "src": [0]}
+ ],
+ "ramadan": [
+  {"name": "", "v": "care", "label": "With Iftar, or Iftar and Suhoor", "note": "It is swallowed with food, so once daily goes with Iftar and twice daily with Iftar and Suhoor. Three or four doses a day do not fit the night: do not fast, or ask the endocrinologist for another plan.", "src": [0, 1]}
+ ],
+ "ramadan_more": [
+  {"t": "**High calcium:** a 15-year-old with undiagnosed hyperparathyroidism developed symptomatic hypercalcaemia during the Ramadan fast. Advise against fasting while the calcium is clearly raised.", "src": [2]},
+  {"t": "**Cramps, tingling or a seizure** mean low calcium: measure it the same day and break the fast for treatment.", "src": [0]}
+ ],
+ "preg": [
+  {"name": "", "v": "care", "label": "Only if clearly needed", "note": "There are no useful human data. Animal studies showed no malformations, only lower fetal weight at doses that harmed the mother. Australian category B3; old US letter C.", "src": [0, 3]}
+ ],
+ "lact": [
+  {"name": "", "v": "care", "label": "No data, watch the baby", "note": "Milk levels have not been measured. LactMed does not see it as a reason to stop breastfeeding, but asks for careful monitoring; the product information asks for a choice between the two.", "src": [4, 0]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [5, 0]},
+  {"name": "High blood pressure", "v": "ok", "label": "Suitable", "note": "The product information gives no caution. It raises the level of metoprolol.", "src": [0]},
+  {"name": "Diabetes", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [0]},
+  {"name": "Kidney disease", "v": "care", "label": "On dialysis only", "note": "For secondary hyperparathyroidism it is not for patients who are not yet on dialysis, because low calcium is more likely. No dose change for kidney function itself.", "src": [0]},
+  {"name": "Liver disease", "v": "care", "label": "Monitor closely", "note": "Levels are 2 to 4 times higher in moderate or severe disease. The starting dose is the same.", "src": [0]},
+  {"name": "Long QT", "v": "care", "label": "Keep calcium normal", "note": "Low calcium prolongs the QT interval and can cause ventricular arrhythmia; take care with other drugs that prolong it.", "src": [0]},
+  {"name": "Epilepsy", "v": "care", "label": "Keep calcium normal", "note": "A fall in calcium lowers the seizure threshold.", "src": [0]},
+  {"name": "Heart disease", "v": "care", "label": "Caution in heart failure", "note": "Low blood pressure and worse heart failure are reported. It strongly raises flecainide and propafenone levels.", "src": [0]}
+ ],
+ "egypt": [
+  {"drug": "", "n": "Mimpara", "co": "Amgen", "form": "tablets 30, 60 and 90 mg", "src": [6]},
+  {"drug": "", "n": "Cinacalcet", "co": "EGPI", "form": "tablets 30, 60 and 90 mg", "src": [7]},
+  {"drug": "", "n": "Paracalcet", "co": "", "form": "tablets 30 and 60 mg", "src": [6, 7]}
+ ],
+ "egypt_note": "",
+ "glance": {"Pregnancy": "No useful human data; only if clearly needed", "Breastfeeding": "No milk data; if it is needed, watch the baby closely", "Ramadan": "With Iftar, or with Iftar and Suhoor; no fasting while calcium is clearly raised"},
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {"title": "Cinacalcet 30 mg film-coated tablets, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/11483/smpc", "opened": true},
+  {"title": "Aadil et al., BMJ 2004", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001", "opened": true},
+  {"title": "Eze and Elfadil, hyperparathyroidism unmasked during Ramadan, case report, 2024", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10964445", "opened": true},
+  {"title": "Drugs.com pregnancy: cinacalcet (TGA B3, old FDA C)", "url": "https://www.drugs.com/pregnancy/cinacalcet.html", "opened": true},
+  {"title": "LactMed: cinacalcet (Drugs.com copy)", "url": "https://drugs.com/breastfeeding/cinacalcet.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Dwaprices: Mimpara and its equivalents", "url": "https://dwaprices.com/med.php?id=8182", "opened": true},
+  {"title": "Dwaprices: Cinacalcet EGPI and its equivalents", "url": "https://dwaprices.com/med.php?id=16337", "opened": true}
+ ],
+ "unsure": [
+  "No study of cinacalcet during Ramadan was found; the advice not to fast with a clearly raised calcium rests on one case report and clinical judgement.",
+  "The company that makes Paracalcet was not shown.",
+  "The product information for the UK generic opened covers secondary hyperparathyroidism in most detail."
+ ],
+ "checked": []
+}

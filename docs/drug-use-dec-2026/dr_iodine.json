@@ -1,0 +1,87 @@
+{
+ "id": "dr_iodine",
+ "admin": [
+  {"t": "**Lugol's iodine:** dilute the dose well in milk or water before it is swallowed. It is a short preoperative course, not a long treatment.", "src": [0]},
+  {"t": "**Propranolol:** tell the anaesthetist. Do not stop it suddenly; reduce it over 7 to 14 days, above all in ischaemic heart disease.", "src": [1]},
+  {"t": "**Colestyramine:** never swallow the powder dry. Stir it into water, juice or thin soup.", "src": [2]},
+  {"t": "**Other medicines with colestyramine:** give them at least 1 hour before it or 4 to 6 hours after it; it also binds levothyroxine, warfarin and digoxin.", "src": [2]},
+  {"t": "**Tests:** iodine interferes with thyroid function tests and with later radioiodine.", "src": [0, 3]}
+ ],
+ "ramadan": [
+  {"name": "Thyroid storm", "v": "no", "label": "Do not delay for the fast", "note": "It is an emergency and the patient is excused from fasting. The days are made up later.", "src": [4, 5]},
+  {"name": "Lugol's iodine", "v": "care", "label": "Operate after Ramadan if safe", "note": "It is swallowed three times a day, which does not fit the night. Elective surgery can usually wait until after Ramadan; if it cannot, the patient does not fast during the course.", "src": [0, 4, 6]},
+  {"name": "Propranolol", "v": "no", "label": "Fasting not advised", "note": "The product information lists prolonged fasting as a contraindication, because of hypoglycaemia. Three or four doses do not fit the night either, and no once-daily capsule could be confirmed in Egypt. Do not stop it suddenly for the fast.", "src": [1, 7, 6]}
+ ],
+ "ramadan_more": [
+  {"t": "**Hydrocortisone or other drugs by vein** do not break the fast, by the ruling of Dar al-Ifta al-Misriyyah, but a patient this ill should not be fasting.", "src": [8, 5]}
+ ],
+ "preg": [
+  {"name": "Lugol's iodine", "v": "no", "label": "Contraindicated before surgery", "note": "Iodide crosses the placenta; goitre and hypothyroidism in the newborn are reported. Thyroid storm is different: published regimens for pregnant women include iodide after the antithyroid drug, so decide at once with endocrinology and obstetrics.", "src": [0, 9, 20, 21]},
+  {"name": "Propranolol", "v": "care", "label": "If needed, with growth scans", "note": "No sign of malformations, but it can slow growth and cause low glucose and a slow pulse in the newborn. The NHS offers extra scans from about 32 weeks. Australian category C; old US letter C.", "src": [1, 10, 11]},
+  {"name": "Colestyramine", "v": "care", "label": "Only if needed", "note": "It is not absorbed, but it can reduce fat-soluble vitamins. Australian category B2; old US letter C.", "src": [2, 12]},
+  {"name": "Hydrocortisone by injection", "v": "care", "label": "If the benefit is clear", "note": "Long high-dose courses can suppress the baby's adrenals. Australian category C; old US letter C.", "src": [13]}
+ ],
+ "lact": [
+  {"name": "Lugol's iodine", "v": "no", "label": "Contraindicated", "note": "Iodide passes into milk and can cause goitre in the baby.", "src": [0]},
+  {"name": "Propranolol", "v": "ok", "label": "Preferred beta-blocker", "note": "Very small amounts reach the milk. Watch the baby for drowsiness, poor feeding or jitteriness, which can mean a slow pulse or low glucose.", "src": [14, 10]},
+  {"name": "Colestyramine", "v": "care", "label": "Acceptable with caution", "note": "It is not absorbed by the mother, but her fat-soluble vitamins may fall.", "src": [12, 2]},
+  {"name": "Hydrocortisone by injection", "v": "care", "label": "Short courses only", "note": "Up to 160 mg a day is generally compatible; higher doses, as in thyroid storm, may suppress the baby's adrenals.", "src": [13]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "None of these drugs is in the risk table of the CPIC guideline, and the product information for potassium iodide and propranolol gives no warning.", "src": [15, 3, 1]},
+  {"name": "High blood pressure", "v": "ok", "label": "Propranolol also treats it", "note": "Potassium iodide can raise potassium further with captopril, enalapril or potassium-sparing diuretics.", "src": [1, 3]},
+  {"name": "Diabetes", "v": "care", "label": "Hides low glucose", "note": "Propranolol masks the fast pulse of hypoglycaemia and prolongs the effect of insulin. Each sachet of ordinary colestyramine holds 3.8 g of sucrose.", "src": [1, 2]},
+  {"name": "Kidney disease", "v": "care", "label": "Watch the potassium", "note": "Use potassium iodide with caution. Start propranolol with care, because its half-life may be longer. Long high-dose colestyramine can cause acidosis.", "src": [3, 1, 2]},
+  {"name": "Liver disease", "v": "care", "label": "Propranolol with caution", "note": "Its half-life may be longer, and it can worsen liver function or encephalopathy in portal hypertension and cirrhosis.", "src": [1]},
+  {"name": "Asthma", "v": "no", "label": "No propranolol", "note": "It is contraindicated with asthma or any history of bronchospasm.", "src": [1]},
+  {"name": "Heart disease", "v": "care", "label": "Check before propranolol", "note": "Contraindicated in heart block, marked bradycardia, low blood pressure and uncontrolled heart failure.", "src": [1]},
+  {"name": "Nodular goitre", "v": "care", "label": "Iodine can worsen it", "note": "Iodine can set off hyperthyroidism in a nodular goitre.", "src": [3]},
+  {"name": "Myasthenia gravis", "v": "care", "label": "Propranolol may worsen it", "note": "Worsening is listed as a very rare effect.", "src": [1]}
+ ],
+ "egypt": [
+  {"drug": "Propranolol", "n": "Inderal", "co": "AstraZeneca", "form": "tablets 10 and 40 mg", "src": [16]},
+  {"drug": "Propranolol", "n": "Prolol", "co": "EIPICO", "form": "tablets 10 and 40 mg", "src": [17, 16]},
+  {"drug": "Propranolol", "n": "Indolol", "co": "Kahira", "form": "tablets 10 and 40 mg", "src": [18, 16]},
+  {"drug": "Colestyramine", "n": "Cholestran", "co": "Pharco", "form": "sachets 4 g", "src": [19]}
+ ],
+ "egypt_note": "No brand of Lugol's iodine or of potassium iodide tablets for this use could be confirmed on the Egyptian market, nor a once-daily propranolol capsule.",
+ "glance": {"Pregnancy": "Iodine contraindicated before surgery (in thyroid storm, specialist decision); propranolol only if needed, with growth scans", "Breastfeeding": "Iodine contraindicated; propranolol is a preferred beta-blocker", "Ramadan": "Thyroid storm: never delay treatment; plan elective surgery with iodine after Ramadan; fasting not advised on propranolol"},
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {"title": "Aqueous iodine oral solution (Lugol's), SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/4828/smpc", "opened": true},
+  {"title": "Propranolol 40 mg tablets, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/11812/smpc", "opened": true},
+  {"title": "Questran (colestyramine) 4 g sachets, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/10589/smpc", "opened": true},
+  {"title": "Potassium iodide 65 mg tablets, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/15911/smpc", "opened": true},
+  {"title": "Raza et al., Thyroid diseases and Ramadan, 2012", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3401749", "opened": true},
+  {"title": "Bhuiyan et al., Patient care during Ramadan, 2024", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11268016", "opened": true},
+  {"title": "Aadil et al., BMJ 2004", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001", "opened": true},
+  {"title": "Propranolol 80 mg sustained release capsules, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/11218/smpc", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah, injections (12661)", "url": "https://www.dar-alifta.org/ar/fatwa/details/12661", "opened": true},
+  {"title": "Drugs.com pregnancy: potassium iodide", "url": "https://www.drugs.com/pregnancy/potassium-iodide.html", "opened": true},
+  {"title": "NHS: propranolol in pregnancy and breastfeeding", "url": "https://www.nhs.uk/medicines/propranolol/pregnancy-breastfeeding-and-fertility-while-taking-propranolol/", "opened": true},
+  {"title": "Drugs.com pregnancy: propranolol (TGA C, old FDA C)", "url": "https://www.drugs.com/pregnancy/propranolol.html", "opened": true},
+  {"title": "Drugs.com pregnancy: cholestyramine (TGA B2, old FDA C)", "url": "https://www.drugs.com/pregnancy/cholestyramine.html", "opened": true},
+  {"title": "Drugs.com pregnancy: hydrocortisone (TGA C by injection, old FDA C)", "url": "https://www.drugs.com/pregnancy/hydrocortisone.html", "opened": true},
+  {"title": "NHS SPS: beta-blockers during breastfeeding", "url": "https://sps.nhs.uk/articles/using-beta-blockers-during-breastfeeding/", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Dwaprices: Inderal and its equivalents", "url": "https://dwaprices.com/med.php?id=6445", "opened": true},
+  {"title": "Dwaprices: Prolol, EIPICO", "url": "https://dwaprices.com/med.php?id=25337", "opened": true},
+  {"title": "Dwaprices: Indolol, Kahira", "url": "https://dwaprices.com/med.php?id=6452", "opened": true},
+  {"title": "Dwaprices: Cholestran, Pharco", "url": "https://dwaprices.com/med.php?id=2520", "opened": true},
+  {"title": "Thyroid storm in pregnancy: a review, Thyroid Research 2024, table 3", "url": "https://thyroidresearchjournal.biomedcentral.com/articles/10.1186/s13044-024-00190-y/tables/3", "opened": true},
+  {"title": "American Family Physician: ACOG bulletin on thyroid disease in pregnancy, 2002", "url": "https://www.aafp.org/pubs/afp/issues/2002/0515/p2158.html", "opened": true}
+ ],
+ "unsure": [
+  "The UK product information for Lugol's iodine gives 6 days before surgery; the page follows the American guideline (about 10 days). Not changed.",
+  "Esmolol, diltiazem, dexamethasone and plasma exchange are on the page but were not researched for this chapter.",
+  "No Egyptian source for Lugol's iodine, potassium iodide or sustained release propranolol was found."
+ ],
+ "checked": [
+  {"was": "preg, Lugol's iodine: Contraindicated / Iodide crosses the placenta; goitre and hypothyroidism in the newborn are reported.", "now": "Contraindicated before surgery / Iodide crosses the placenta; goitre and hypothyroidism in the newborn are reported. Thyroid storm is different: published regimens for pregnant women include iodide after the antithyroid drug, so decide at once with endocrinology and obstetrics.", "why": "A flat contraindication could make a resident withhold iodide in thyroid storm. A 2024 review and the American obstetric bulletin both include iodide in the treatment of storm in pregnancy.", "src": [20, 21]},
+  {"was": "ramadan, Propranolol: care / Use a once-daily form / Three or four doses do not fit the night. The sustained release capsule (80 mg, up to 240 mg a day) is licensed for thyrotoxicosis once a day, morning or evening.", "now": "no / Fasting not advised / The product information lists prolonged fasting as a contraindication, because of hypoglycaemia. Three or four doses do not fit the night either, and no once-daily capsule could be confirmed in Egypt. Do not stop it suddenly for the fast.", "why": "Both product information documents list prolonged fasting as a contraindication, and dr_migr already says so in red. The row advised a once-daily capsule that could not be confirmed in Egypt.", "src": [1, 7]},
+  {"was": "**Low glucose:** the product information lists prolonged fasting among the contraindications to propranolol, because it can cause hypoglycaemia and hide it. Weigh this before agreeing to a fast.", "now": "(removed)", "why": "Now in the propranolol row, where \"weigh this\" contradicted the contraindication.", "src": [1, 7]},
+  {"was": "Pregnancy: Iodine contraindicated; propranolol only if needed, with growth scans", "now": "Iodine contraindicated before surgery (in thyroid storm, specialist decision); propranolol only if needed, with growth scans", "why": "Follows the corrected row.", "src": [20, 21]},
+  {"was": "Ramadan: Thyroid storm: never delay treatment; elective surgery with iodine is best planned after Ramadan", "now": "Thyroid storm: never delay treatment; plan elective surgery with iodine after Ramadan; fasting not advised on propranolol", "why": "Follows the corrected row.", "src": [1, 7]}
+ ]
+}

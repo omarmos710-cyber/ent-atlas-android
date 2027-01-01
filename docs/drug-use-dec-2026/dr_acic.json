@@ -1,0 +1,81 @@
+{
+ "id": "dr_acic",
+ "admin": [
+  {"t": "**Valaciclovir:** with or without food.", "src": [0]},
+  {"t": "**Aciclovir tablets:** swallow whole with a little water, or disperse in at least 50 ml of water. The five daily doses are about 4 hours apart, with the night dose left out.", "src": [1]},
+  {"t": "**Fluids:** keep the patient well hydrated, above all the elderly and anyone on high doses.", "src": [1, 0]},
+  {"t": "**Intravenous aciclovir:** over 1 hour, never as a bolus, and no stronger than 5 mg/ml. Good hydration keeps crystals out of the kidney tubules.", "src": [2]},
+  {"t": "**Check the cannula:** the solution is strongly alkaline (pH about 11), and a leak inflames the tissue and can break the skin.", "src": [2]},
+  {"t": "**Obesity (intravenous):** dosing by actual weight gives high levels; consider a lower dose, more so with poor kidneys or old age.", "src": [2]}
+ ],
+ "ramadan": [
+  {"name": "Aciclovir", "v": "no", "label": "Do not fast on treatment", "note": "Five doses a day through the waking hours cannot be moved into the night, and the patient must drink well. For shingles or Ramsay Hunt syndrome, start at once and make up the days later.", "src": [1, 3]},
+  {"name": "Valaciclovir", "v": "care", "label": "Three doses do not fit", "note": "The shingles dose is three times a day for 7 days and cannot be spaced between sunset and dawn. Advise not to fast until the course ends.", "src": [0, 3]}
+ ],
+ "ramadan_more": [
+  {"t": "**Herpes simplex only:** the product information has twice-daily valaciclovir courses, 500 mg twice daily for a recurrence, or 2 g twice in one day about 12 hours apart for a cold sore. These fit Iftar and Suhoor if the patient can drink enough.", "src": [0, 3]},
+  {"t": "**Intravenous treatment:** never delayed for the fast. Injections do not break it, but the patient is ill and is excused.", "src": [4, 5]}
+ ],
+ "preg": [
+  {"name": "Aciclovir", "v": "ok", "label": "Suitable", "note": "Long and extensive use: no known risk, and 756 first-trimester exposures in the registry showed birth defects at the usual background rate. Australian category B3; old US letter B.", "src": [6, 7, 8]},
+  {"name": "Valaciclovir", "v": "care", "label": "Use if needed", "note": "It turns into aciclovir in the body, but its own registry is small (111 pregnancies, with no signal of harm). Australian category B3.", "src": [7, 0]}
+ ],
+ "lact": [
+  {"name": "Aciclovir", "v": "ok", "label": "Compatible", "note": "Even at the highest doses the baby receives about 1% of an infant's treatment dose. No harm has been reported.", "src": [9]},
+  {"name": "Valaciclovir", "v": "ok", "label": "Compatible", "note": "It reaches the milk as aciclovir, at under 1% of an infant's treatment dose. No special precautions are needed.", "src": [10]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Neither is in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [11, 1, 0]},
+  {"name": "High blood pressure", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [1, 0]},
+  {"name": "Diabetes", "v": "ok", "label": "Suitable", "note": "The product information gives no caution. Check kidney function first.", "src": [1, 0]},
+  {"name": "Kidney disease", "v": "care", "label": "Reduce the dose", "note": "Shingles, valaciclovir by creatinine clearance: 30 to 49 ml/min, 1 g twice daily; 10 to 29, 1 g once daily; below 10, 500 mg once daily. Aciclovir 800 mg: 10 to 25 ml/min, three times daily; below 10, twice daily. Intravenous: every 12 hours at 25 to 50 ml/min, every 24 hours at 10 to 25.", "src": [0, 1, 2]},
+  {"name": "Liver disease", "v": "care", "label": "Caution if severe", "note": "Valaciclovir needs no change in mild or moderate cirrhosis; experience in advanced disease is limited. Aciclovir tablets carry a caution for severe liver disease.", "src": [0, 1]},
+  {"name": "Epilepsy", "v": "care", "label": "Caution", "note": "Confusion, hallucinations and convulsions have occurred, mostly in the elderly and with poor kidneys. They usually clear when the drug is stopped.", "src": [0, 1]}
+ ],
+ "egypt": [
+  {"drug": "Aciclovir", "n": "Zovirax", "co": "GlaxoSmithKline", "form": "tablets 400 and 800 mg; suspension 400 mg/5 ml; vials 250 mg", "src": [12, 13, 14]},
+  {"drug": "Aciclovir", "n": "Acyclovir Stada", "co": "Global Napi", "form": "tablets 400 and 800 mg", "src": [15]},
+  {"drug": "Aciclovir", "n": "Lovir", "co": "Sun Pharma Egypt", "form": "dispersible tablets 400 and 800 mg", "src": [16]},
+  {"drug": "Valaciclovir", "n": "Valtrex", "co": "GlaxoSmithKline", "form": "tablets 500 mg", "src": [17]},
+  {"drug": "Valaciclovir", "n": "Valysernex", "co": "Eva Pharma", "form": "caplets 500 mg and 1 g", "src": [18, 19]},
+  {"drug": "Valaciclovir", "n": "Valtrovir", "co": "Hikma", "form": "tablets 1 g", "src": [20]}
+ ],
+ "egypt_note": "",
+ "glance": {"Pregnancy": "Aciclovir suitable; valaciclovir if needed", "Breastfeeding": "Compatible", "Ramadan": "Shingles doses do not fit the night: advise not to fast until the course ends"},
+ "fix": [
+  {"old": "## Cautions and pregnancy", "new": "## Cautions", "why": "The pregnancy line has moved to the new chapter, so the heading would promise something that is no longer there.", "src": [6]}
+ ],
+ "absorb": [
+  "- **Pregnancy:** aciclovir has extensive safety data."
+ ],
+ "sources": [
+  {"title": "Valaciclovir 500 mg tablets, SmPC (Milpharm), emc", "url": "https://www.medicines.org.uk/emc/product/3037/smpc", "opened": true},
+  {"title": "Aciclovir 800 mg tablets, SmPC (Wockhardt), emc", "url": "https://www.medicines.org.uk/emc/product/2351/smpc", "opened": true},
+  {"title": "Aciclovir 25 mg/ml concentrate for infusion, SmPC (Hospira), emc", "url": "https://www.medicines.org.uk/emc/product/377/smpc", "opened": true},
+  {"title": "Aadil et al., BMJ 2004", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah, injections and fasting (12661)", "url": "https://www.dar-alifta.org/ar/fatwa/details/12661", "opened": true},
+  {"title": "International Islamic Fiqh Academy, resolution 93, 1997", "url": "https://iifa-aifi.org/en/32535.html", "opened": true},
+  {"title": "Bumps (UKTIS): aciclovir", "url": "https://www.medicinesinpregnancy.org/leaflets-a-z/aciclovir/", "opened": true},
+  {"title": "Drugs.com pregnancy: valaciclovir (TGA B3)", "url": "https://www.drugs.com/pregnancy/valacyclovir.html", "opened": true},
+  {"title": "Drugs.com pregnancy: aciclovir (TGA B3, old FDA B)", "url": "https://www.drugs.com/pregnancy/acyclovir.html", "opened": true},
+  {"title": "LactMed: aciclovir (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/acyclovir.html", "opened": true},
+  {"title": "LactMed: valaciclovir (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/valacyclovir.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Dwaprices: Zovirax 800 mg and equivalents", "url": "https://dwaprices.com/med.php?id=12940", "opened": true},
+  {"title": "Dwaprices: Zovirax 400 mg", "url": "https://www.dwaprices.com/med.php?id=30034", "opened": true},
+  {"title": "Dwaprices: Zovirax infusion", "url": "https://dwaprices.com/med.php?id=12935", "opened": true},
+  {"title": "Dwaprices: Acyclovir Stada", "url": "https://www.dwaprices.com/med.php?id=13457", "opened": true},
+  {"title": "Dwaprices: Lovir", "url": "https://www.dwaprices.com/med.php?id=31696", "opened": true},
+  {"title": "Dwaprices: Valtrex", "url": "https://www.dwaprices.com/med.php?id=28950", "opened": true},
+  {"title": "Dwaprices: Valysernex 1000 mg", "url": "https://www.dwaprices.com/med.php?id=28952", "opened": true},
+  {"title": "Dwaprices: Valysernex 500 mg", "url": "https://www.dwaprices.com/med.php?id=28953", "opened": true},
+  {"title": "Dwaprices: Valtrovir", "url": "https://www.dwaprices.com/med.php?id=28951", "opened": true}
+ ],
+ "unsure": [
+  "Child dose on the page (20 mg/kg four times daily for zoster over the age of 2): the UK product information gives this dose for chickenpox and says there are no specific data on shingles in children with normal immunity. Left unchanged; the owner may wish to add that.",
+  "Strength of Acyclovir Stada 400 mg and Lovir 400 mg comes from the equivalents lists on Dwaprices, not from their own pages."
+ ],
+ "checked": [
+  {"was": "Neither is among the drugs assessed in the CPIC guideline", "now": "Neither is in the risk table of the CPIC guideline", "why": "Agreed wording: the full CPIC drug list is in a supplement that was not opened.", "src": [11]}
+ ]
+}

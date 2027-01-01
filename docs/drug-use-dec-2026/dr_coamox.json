@@ -1,0 +1,369 @@
+{
+ "id": "dr_coamox",
+ "admin": [
+  {
+   "t": "**Food:** take it at the start of a meal. This eases stomach upset and helps the clavulanate to be absorbed.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "t": "**Reading the Egyptian pack:** 1 g means 875/125 mg and 625 mg means 500/125 mg. The ratio of the two drugs differs between strengths, so do not swap one for the other by weight.",
+   "src": [
+    2,
+    1
+   ]
+  },
+  {
+   "t": "**Intravenous:** dissolve 1.2 g in 20 ml of water for injections. Give it slowly over 3 to 4 minutes, or in 100 ml of saline over 30 to 40 minutes. Babies under 3 months: infusion only. Never intramuscular.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "t": "**After mixing:** use it within 20 minutes. Do not mix it with an aminoglycoside, blood products or lipid emulsion.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "t": "**Before the injection:** the Egyptian national formulary requires a hypersensitivity test. Ask also about jaundice with an earlier course.",
+   "src": [
+    4,
+    0
+   ]
+  },
+  {
+   "t": "**High doses:** keep up fluids and urine output, because crystals can form in the urine.",
+   "src": [
+    0
+   ]
+  }
+ ],
+ "ramadan": [
+  {
+   "name": "",
+   "v": "care",
+   "label": "Use the 875/125 mg tablet",
+   "note": "It is swallowed, so it is taken only between sunset and dawn. The adult 875/125 mg (1 g) tablet is licensed twice daily and fits Iftar and Suhoor, at the start of each meal.",
+   "src": [
+    1,
+    5
+   ]
+  }
+ ],
+ "ramadan_more": [
+  {
+   "t": "**Three daily doses:** the 625 mg tablet, and the higher 875/125 mg dose that the product information describes for otitis media and sinusitis, do not fit the night. A patient who needs them should not fast until better.",
+   "src": [
+    0,
+    1,
+    5
+   ]
+  },
+  {
+   "t": "**Children who fast:** the 457 mg suspension (400/57 mg in 5 ml) belongs to the formulation that is licensed in two daily doses.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "**Intravenous treatment:** injections do not break the fast (Dar al-Ifta), but the patient is ill and should not fast. Never delay a dose.",
+   "src": [
+    6,
+    7
+   ]
+  }
+ ],
+ "preg": [
+  {
+   "name": "",
+   "v": "care",
+   "label": "Usable, not in ruptured membranes",
+   "note": "Generally safe: human data show no increase in birth defects. Do not give it as prophylaxis in preterm rupture of the membranes, because of necrotising enterocolitis in the baby. The product information keeps it for essential use. Australian category B1; the Egyptian formulary lists letter B.",
+   "src": [
+    0,
+    8,
+    9,
+    10,
+    4
+   ]
+  }
+ ],
+ "lact": [
+  {
+   "name": "",
+   "v": "ok",
+   "label": "Compatible",
+   "note": "Small amounts reach the milk. In 67 breastfed babies there were no serious effects. Watch for loose stools, thrush, a rash or irritability.",
+   "src": [
+    11,
+    8
+   ]
+  }
+ ],
+ "cond": [
+  {
+   "name": "G6PD deficiency",
+   "v": "ok",
+   "label": "No warning",
+   "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.",
+   "src": [
+    0,
+    1,
+    3,
+    12
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information gives no caution.",
+   "src": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "Chemical urine strips can give a false positive for glucose; use a glucose oxidase test.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "care",
+   "label": "Reduce below 30 ml/min",
+   "note": "Clearance 10 to 30 ml/min: 625 mg twice daily. Below 10: 625 mg once daily. Do not use the 875/125 mg tablet below 30. Intravenous: 1.2 g first, then 600 mg every 12 hours, or every 24 hours below 10.",
+   "src": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "care",
+   "label": "Monitor liver tests",
+   "note": "Never again after jaundice or hepatitis from co-amoxiclav. In other liver disease dose with caution and check liver function at intervals.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Epilepsy",
+   "v": "care",
+   "label": "Caution at high dose",
+   "note": "Convulsions can occur with high doses or poor kidney function.",
+   "src": [
+    0
+   ]
+  }
+ ],
+ "egypt": [
+  {
+   "drug": "",
+   "n": "Augmentin",
+   "co": "GlaxoSmithKline, made by Medical Union Pharmaceuticals",
+   "form": "tablets 625 mg and 1 g; suspension 156, 228, 312 and 457 mg/5 ml and ES-600; infant drops 62.5 mg/ml; vials 600 mg and 1.2 g",
+   "src": [
+    13,
+    14
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Hibiotic",
+   "co": "Amoun",
+   "form": "tablets 375 mg, 625 mg and 1 g; suspension 228, 312, 457 and 600 mg/5 ml",
+   "src": [
+    15,
+    14
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Megamox",
+   "co": "Al Jazeera Pharmaceutical",
+   "form": "tablets 625 mg and 1 g; suspension 228 and 457 mg/5 ml and ES 642.9 mg/5 ml",
+   "src": [
+    16,
+    14,
+    13
+   ]
+  },
+  {
+   "drug": "",
+   "n": "E-Moxclav",
+   "co": "EIPICO",
+   "form": "tablets 375 mg, 625 mg and 1 g; suspension 156, 228, 312 and 457 mg/5 ml",
+   "src": [
+    2,
+    17
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Curam",
+   "co": "Sandoz",
+   "form": "tablets 625 mg and 1 g; vial 1.2 g",
+   "src": [
+    14,
+    13,
+    18
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Clavimox",
+   "co": "Pharco",
+   "form": "tablets 625 mg and 1 g; suspension 228.5 and 457 mg/5 ml",
+   "src": [
+    14,
+    13
+   ]
+  }
+ ],
+ "egypt_note": "",
+ "glance": {
+  "Pregnancy": "Generally safe; not in preterm rupture of the membranes",
+  "Breastfeeding": "Compatible",
+  "Ramadan": "Adults: 875/125 mg twice daily at Iftar and Suhoor; three daily doses do not fit the night"
+ },
+ "fix": [],
+ "absorb": [
+  "- **Pregnancy:** generally safe; avoid near term in preterm rupture of membranes (necrotising enterocolitis in the baby)."
+ ],
+ "sources": [
+  {
+   "title": "Co-amoxiclav 500/125 mg tablets, SmPC (Sandoz), emc",
+   "url": "https://www.medicines.org.uk/emc/product/6544/smpc",
+   "opened": true
+  },
+  {
+   "title": "Co-amoxiclav 875/125 mg tablets, SmPC (Brown & Burk), emc",
+   "url": "https://www.medicines.org.uk/emc/product/10877/smpc",
+   "opened": true
+  },
+  {
+   "title": "EIPICO product list 2021",
+   "url": "https://www.cphi-online.com/EIPICO%20PRODUCTS%202021%20PDF-file115496.pdf",
+   "opened": true
+  },
+  {
+   "title": "Co-amoxiclav 1000/200 mg powder for injection, SmPC (Esteve), emc",
+   "url": "https://www.medicines.org.uk/emc/product/11108/smpc",
+   "opened": true
+  },
+  {
+   "title": "Egyptian National Antimicrobial Formulary 2023, Egyptian Drug Authority",
+   "url": "https://www.edaegypt.gov.eg/media/qzvhzsrl/egyptian-national-antimicrobial-formulary-2023-v1.pdf",
+   "opened": true
+  },
+  {
+   "title": "Aadil et al., BMJ 2004",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta al-Misriyyah, fatwa 12661, injections",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/12661",
+   "opened": true
+  },
+  {
+   "title": "NHS SPS: optimising medicines during fasting",
+   "url": "https://www.sps.nhs.uk/articles/optimising-medicines-during-fasting/",
+   "opened": true
+  },
+  {
+   "title": "NHS: co-amoxiclav in pregnancy and breastfeeding",
+   "url": "https://www.nhs.uk/medicines/co-amoxiclav/pregnancy-breastfeeding-and-fertility-while-taking-co-amoxiclav",
+   "opened": true
+  },
+  {
+   "title": "NICE NG25: preterm labour and birth",
+   "url": "https://www.nice.org.uk/guidance/NG25/chapter/Recommendations",
+   "opened": true
+  },
+  {
+   "title": "Augmentin Duo product information, Australia (category B1)",
+   "url": "https://www.safetyandquality.gov.au/medicine-finder/augmentin-duo-tablets",
+   "opened": true
+  },
+  {
+   "title": "MotherToBaby fact sheet: amoxicillin and clavulanic acid (NCBI)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK582571/",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Augmentin 1 g and its equivalents",
+   "url": "https://www.dwaprices.com/med.php?id=1126",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: list of penicillin brands and companies",
+   "url": "https://dwaprices.com/ause.php?id=26",
+   "opened": true
+  },
+  {
+   "title": "Tdawi Egypt: Hibiotic 1 g (875/125 mg)",
+   "url": "https://tdawi.com/en_eg/hibiotic-1-gm-16-tablets",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Megamox 625 mg",
+   "url": "https://www.dwaprices.com/med.php?id=7884",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: E-Moxclav 1 g",
+   "url": "https://dwaprices.com/med.php?id=4151",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Curam 1.2 g vial",
+   "url": "https://www.dwaprices.com/med.php?id=16942",
+   "opened": true
+  }
+ ],
+ "unsure": [],
+ "checked": [
+  {
+   "was": "tablets 1 g; suspension 457 mg/5 ml and ES-600; infant drops 62.5 mg/ml",
+   "now": "tablets 625 mg and 1 g; suspension 156, 228, 312 and 457 mg/5 ml and ES-600; infant drops 62.5 mg/ml; vials 600 mg and 1.2 g",
+   "why": "Augmentin: fuller list of forms, seen on the brand list; the vial matters in ENT.",
+   "src": [
+    13,
+    14
+   ]
+  },
+  {
+   "was": "tablets 1 g",
+   "now": "tablets 375 mg, 625 mg and 1 g; suspension 228, 312, 457 and 600 mg/5 ml",
+   "why": "Hibiotic: only the 1 g tablet was given; the brand list shows the others.",
+   "src": [
+    14
+   ]
+  },
+  {
+   "was": "tablets 625 mg and 1 g; ES suspension 642.9 mg/5 ml",
+   "now": "tablets 625 mg and 1 g; suspension 228 and 457 mg/5 ml and ES 642.9 mg/5 ml",
+   "why": "Megamox: same reason.",
+   "src": [
+    14
+   ]
+  }
+ ]
+}

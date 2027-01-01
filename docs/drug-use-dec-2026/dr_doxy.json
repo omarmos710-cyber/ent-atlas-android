@@ -1,0 +1,75 @@
+{
+ "id": "dr_doxy",
+ "admin": [
+  {"t": "**Swallowing:** whole, with a full glass of water, sitting or standing. No lying down for 30 minutes, and not just before bed: a capsule that sticks can ulcerate the oesophagus.", "src": [0, 1]},
+  {"t": "**Food:** with or without. Take it with food if it upsets the stomach.", "src": [0]},
+  {"t": "**Milk:** has little effect on absorption according to the product information; other sources give a fall of up to 20%, usually not important.", "src": [0, 2]},
+  {"t": "**Keep well apart from** antacids, iron, zinc, calcium and bismuth, which block absorption.", "src": [0]},
+  {"t": "**Sun:** avoid strong sun, and stop at the first redness that looks like sunburn.", "src": [0]},
+  {"t": "**Missed dose:** take it when remembered, unless the next one is nearly due. Never double.", "src": [1]}
+ ],
+ "ramadan": [
+  {"name": "", "v": "ok", "label": "Take at Iftar", "note": "It is swallowed, so it is taken after sunset; one dose a day fits easily. Iftar suits best: it goes with food and plenty of water, hours before sleep.", "src": [0, 3]}
+ ],
+ "ramadan_more": [
+  {"t": "**Avoid taking it at Suhoor and going back to bed:** lying down soon after the capsule risks oesophageal ulceration.", "src": [0, 1]},
+  {"t": "**Twice-daily courses:** Iftar and Suhoor, staying upright for 30 minutes after each. For Lyme disease the once-daily 200 mg regimen above is easier.", "src": [1, 3]}
+ ],
+ "preg": [
+  {"name": "", "v": "no", "label": "Avoid", "note": "It can stain the baby's first teeth and slow bone growth, chiefly in the second and third trimesters. Exposure early in the first trimester carries less risk. Australian category D; old US letter D.", "src": [0, 4, 5]}
+ ],
+ "lact": [
+  {"name": "", "v": "care", "label": "One short course if needed", "note": "Milk levels are low and calcium in milk limits absorption, so a single course under 3 weeks is accepted. Avoid long or repeated courses, and watch for a rash, loose stools or thrush.", "src": [6, 7]}
+ ],
+ "lact_more": [
+  {"t": "**The UK product information contraindicates it** in breastfeeding, so choose another antibiotic first when one will do.", "src": [0, 5]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [0, 8]},
+  {"name": "High blood pressure", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [0]},
+  {"name": "Diabetes", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [0]},
+  {"name": "Kidney disease", "v": "ok", "label": "No dose change", "note": "Usual doses do not accumulate in renal impairment.", "src": [0]},
+  {"name": "Liver disease", "v": "care", "label": "Caution", "note": "Use carefully in liver impairment and with other drugs that can harm the liver.", "src": [0]},
+  {"name": "Myasthenia gravis", "v": "care", "label": "Caution", "note": "The product information advises care, as with other tetracyclines.", "src": [0]},
+  {"name": "Intracranial hypertension", "v": "care", "label": "Stop if headache or visual loss", "note": "It can raise intracranial pressure, rarely with permanent visual loss. Do not combine with isotretinoin or other oral retinoids.", "src": [0]},
+  {"name": "Lupus", "v": "care", "label": "May flare", "note": "Systemic lupus can worsen during treatment.", "src": [0]}
+ ],
+ "egypt": [
+  {"drug": "", "n": "Vibramycin", "co": "Pfizer", "form": "capsules 100 mg", "src": [9]},
+  {"drug": "", "n": "Doxymycin", "co": "El Nile", "form": "capsules 100 mg", "src": [10]},
+  {"drug": "", "n": "Tabocine", "co": "Tabuk", "form": "capsules 100 mg", "src": [11]},
+  {"drug": "", "n": "Doxydox", "co": "EIPICO", "form": "capsules 100 mg", "src": [12]},
+  {"drug": "", "n": "Doxy M.R.", "co": "Adwia", "form": "capsules 100 mg", "src": [13]}
+ ],
+ "glance": {"Pregnancy": "Avoid (teeth and bone)", "Breastfeeding": "Another drug first; a single course under 3 weeks is accepted", "Ramadan": "Once daily at Iftar with a full glass of water, not just before sleep"},
+ "fix": [
+  {"old": "Avoid | Children under 12, pregnancy and breastfeeding; with antacids, iron, calcium or milk at the same time", "new": "Avoid | Children under 12 and pregnancy; antacids, iron, zinc or calcium supplements at the same time", "why": "LactMed and NHS SPS accept one course under 3 weeks in breastfeeding, and the SmPC says milk does not notably change absorption and may be taken with the capsule.", "src": [0, 6, 7]},
+  {"old": "Well absorbed; absorption is reduced by **divalent and trivalent cations** (antacids, calcium, iron, zinc, milk). Excreted in bile and faeces, so no renal dose adjustment.", "new": "Well absorbed; absorption is reduced by **divalent and trivalent cations** (antacids, calcium, iron, zinc), but only slightly by food or milk. Excreted in bile and faeces, so no renal dose adjustment.", "why": "The SmPC states that food and milk do not notably affect absorption (unlike older tetracyclines); published falls are up to about 20%.", "src": [0, 2]},
+  {"old": "- **Avoid** in children under 12 (exceptions above), in pregnancy and in breastfeeding: it binds to developing teeth and bone.", "new": "- **Avoid** in children under 12 (exceptions above) and in pregnancy: it binds to developing teeth and bone. In breastfeeding, one short course only if needed.", "why": "Agrees with LactMed and NHS SPS; the SmPC contraindication is stated in the new chapter.", "src": [0, 6, 7]},
+  {"old": "- **Do not take it at the same time as** antacids, iron, calcium or milk.", "new": "- **Do not take it at the same time as** antacids, iron, zinc or calcium supplements.", "why": "Milk is allowed by the SmPC; zinc was missing.", "src": [0]},
+  {"old": "- Taking it with milk or calcium supplements.", "new": "- Taking it with antacids, iron or calcium supplements.", "why": "Same reason: milk is not a real problem with doxycycline.", "src": [0]}
+ ],
+ "egypt_note": "",
+ "absorb": [],
+ "sources": [
+  {"title": "Doxycycline 100 mg capsules, SmPC (Sovereign Medical), emc", "url": "https://www.medicines.org.uk/emc/product/13082/smpc", "opened": true},
+  {"title": "NHS: how and when to take doxycycline", "url": "https://www.nhs.uk/medicines/doxycycline/how-and-when-to-take-doxycycline", "opened": true},
+  {"title": "Drug Topics: should patients on doxycycline avoid dairy products", "url": "https://www.drugtopics.com/view/should-patients-doxycycline-avoid-dairy-products", "opened": true},
+  {"title": "Aadil et al., BMJ 2004", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001", "opened": true},
+  {"title": "Drugs.com pregnancy: doxycycline (TGA D, old FDA D)", "url": "https://www.drugs.com/pregnancy/doxycycline.html", "opened": true},
+  {"title": "NHS: doxycycline in pregnancy and breastfeeding", "url": "https://www.nhs.uk/medicines/doxycycline/pregnancy-breastfeeding-and-fertility-while-taking-doxycycline", "opened": true},
+  {"title": "LactMed: doxycycline (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/doxycycline.html", "opened": true},
+  {"title": "NHS SPS: tetracyclines during breastfeeding", "url": "https://www.sps.nhs.uk/articles/using-tetracycline-antibiotics-during-breastfeeding/", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Dwaprices: Vibramycin 100 mg, Pfizer, and its equivalents", "url": "https://www.dwaprices.com/med.php?id=29237", "opened": true},
+  {"title": "Dwaprices: Doxymycin 100 mg, El Nile", "url": "https://www.dwaprices.com/med.php?id=3879", "opened": true},
+  {"title": "Dwaprices: Tabocine 100 mg, Tabuk", "url": "https://www.dwaprices.com/med.php?id=11132", "opened": true},
+  {"title": "Dwaprices: Doxydox 100 mg, EIPICO", "url": "https://www.dwaprices.com/med.php?id=17891", "opened": true},
+  {"title": "Dwaprices: Doxy M.R. 100 mg, Adwia", "url": "https://www.dwaprices.com/med.php?id=3876", "opened": true}
+ ],
+ "unsure": [
+  "Milk: the SmPC says no notable effect, one study quoted by Drug Topics found a 9 to 35% fall. The page follows the SmPC and gives the figure of up to 20%.",
+  "Age limit: the UK SmPC opened now contraindicates it under 8 years and allows it from 8 to under 12 only when nothing else will do. The page keeps the older and stricter limit of 12 years with its exceptions, so nothing was changed."
+ ],
+ "checked": []
+}

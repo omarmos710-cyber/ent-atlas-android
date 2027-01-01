@@ -1,0 +1,50 @@
+{
+ "id": "dr_heliox",
+ "admin": [
+  {"t": "**The gas:** use a ready-mixed cylinder or a proper blender, never pure helium, which would give a hypoxic mixture.", "src": [0]},
+  {"t": "**Mask:** it must fit tightly. In bronchiolitis, benefit came with a tight mask or CPAP and not with low-flow nasal cannulae.", "src": [0]},
+  {"t": "**Equipment:** only regulators, flowmeters and ventilators made or corrected for heliox. Others misread the flow, the volume and the oxygen delivered.", "src": [1, 0]},
+  {"t": "**Monitor oxygen saturation all the time.** The effect appears within minutes. If nothing has improved by then, change the plan.", "src": [1, 0]},
+  {"t": "**Warm and humidify the gas:** helium carries heat away, and infants cool quickly. The gas also dries the mucosa.", "src": [0, 1]},
+  {"t": "**Fire and pressure:** no flames, smoking, oil or grease near the cylinder; the oxygen in it feeds a fire.", "src": [1, 2]}
+ ],
+ "ramadan": [
+  {"name": "", "v": "care", "label": "Do not delay for the fast", "note": "The Fiqh Academy rules that oxygen does not break the fast, and heliox is helium with oxygen; no separate ruling on it was found. A patient with an obstructed airway is ill, excused, and makes up the days later.", "src": [3]}
+ ],
+ "preg": [
+  {"name": "", "v": "care", "label": "Only if clearly needed", "note": "There are no adequate studies in women or mammals. A threatened airway is a clear need.", "src": [1]}
+ ],
+ "lact": [
+  {"name": "", "v": "info", "label": "No data", "note": "No adequate studies exist. Do not withhold it in an airway emergency.", "src": [1]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [4, 1]},
+  {"name": "High blood pressure", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [1]},
+  {"name": "Diabetes", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [1]},
+  {"name": "Kidney disease", "v": "info", "label": "No guidance", "note": "The product information does not discuss kidney disease.", "src": [1]},
+  {"name": "Liver disease", "v": "info", "label": "No guidance", "note": "The product information does not discuss liver disease.", "src": [1]},
+  {"name": "Pneumothorax", "v": "no", "label": "Contraindicated", "note": "So is subcutaneous emphysema: the gas diffuses fast and may make trapped air worse. Look for both, above all after trauma.", "src": [1]},
+  {"name": "COPD with high carbon dioxide", "v": "care", "label": "Check blood gases", "note": "Breathing may depend on low oxygen, so watch for a rising acidosis.", "src": [1]},
+  {"name": "High oxygen needs", "v": "no", "label": "Unsuitable", "note": "The mixture leaves little room for extra oxygen. Infants who need more than 50 to 60% oxygen are unlikely to benefit.", "src": [0]}
+ ],
+ "egypt": [],
+ "egypt_note": "No brand on the Egyptian market could be confirmed.",
+ "glance": {"Pregnancy": "Only if clearly needed; no adequate studies", "Breastfeeding": "No data", "Ramadan": "Emergency treatment: do not delay it for the fast"},
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {"title": "Neonatal applications of heliox, practical review, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8960277", "opened": true},
+  {"title": "Heliox28, Australian product information", "url": "https://www.nps.org.au/medicine-finder/heliox28", "opened": true},
+  {"title": "Heliox 70/30, US label (Drugs.com)", "url": "https://Drugs.com/pro/heliox.html", "opened": true},
+  {"title": "International Islamic Fiqh Academy, resolution 93, 1997", "url": "https://iifa-aifi.org/en/32535.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true}
+ ],
+ "unsure": [
+  "Whether any company supplies medical heliox in Egypt; Air Liquide Egypt's pages appeared in the search but were not seen to offer it.",
+  "No source gave a correction factor for an oxygen flowmeter that could be confirmed, so none is stated.",
+  "Dar al-Ifta or Academy rulings on heliox itself: none found."
+ ],
+ "checked": [
+  {"was": "G6PD deficiency [ok] No warning: Not listed as a risk in the CPIC guideline, and the product information gives no warning.", "now": "G6PD deficiency [ok] No warning: Not in the risk table of the CPIC guideline, and the product information gives no warning.", "why": "Agreed wording.", "src": [4, 1]}
+ ]
+}

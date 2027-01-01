@@ -1,0 +1,310 @@
+{
+ "id": "dr_saline",
+ "admin": [
+  {
+   "t": "**Water:** distilled or sterile, or tap water kept at a rolling boil for 1 minute and cooled. Store it in a clean covered container.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Home recipe:** 1 teaspoon of non-iodised salt and half a teaspoon of sodium bicarbonate in 500 to 600 ml of water, at about body temperature. Make it fresh, and halve the salt if it stings.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "**Technique:** tilt the head sideways over the sink, breathe through the mouth, squeeze gently into the upper nostril, and change the tilt if the fluid runs to the throat or the ears. Then blow gently.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "**Order:** rinse before the steroid spray, so that the spray reaches a clean mucosa.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "**Bottle:** rinse it with safe water after every use, let it dry, and replace it every 3 months.",
+   "src": [
+    2,
+    3
+   ]
+  },
+  {
+   "t": "**Do not rinse** a completely blocked nose. Swallowing a little does no harm.",
+   "src": [
+    2,
+    3
+   ]
+  }
+ ],
+ "ramadan": [
+  {
+   "name": "",
+   "v": "care",
+   "label": "After Iftar, before dawn",
+   "note": "Dar al-Ifta: nasal drops void the fast if they reach the throat. A large rinse easily does, so do the one or two daily rinses at night.",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "ramadan_more": [
+  {
+   "t": "**The International Islamic Fiqh Academy** holds that nasal drops and sprays do not break the fast if nothing that reaches the throat is swallowed, and advises moving treatment to after sunset when the delay does no harm.",
+   "src": [
+    5
+   ]
+  },
+  {
+   "t": "**Ablution:** the CDC counts ritual nose rinsing among the uses that need safe water, and has a leaflet on it in Arabic.",
+   "src": [
+    0
+   ]
+  }
+ ],
+ "preg": [
+  {
+   "name": "",
+   "v": "ok",
+   "label": "Suitable, a first step",
+   "note": "The UK teratology service advises frequent saline rinsing in pregnancy, with a ready-made powder or solution rather than a home mixture unless the recipe is followed exactly. In a small randomised trial, hypertonic rinses three times a day improved rhinitis, with less antihistamine and no adverse effect.",
+   "src": [
+    6,
+    7
+   ]
+  }
+ ],
+ "preg_more": [
+  {
+   "t": "**Plain saline only:** Nasal Clean sachets, sold in Egypt, also contain borax. European guidance warns that more than 10 mg of boron a day (about 88 mg of borax) may harm the unborn child; the amount in a sachet is not published.",
+   "src": [
+    8,
+    9
+   ]
+  }
+ ],
+ "lact": [
+  {
+   "name": "",
+   "v": "info",
+   "label": "No specific data",
+   "note": "No source on breastfeeding was found. The solution is salt and water used in the nose, and the little that is swallowed carries a small amount of salt.",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "cond": [
+  {
+   "name": "G6PD deficiency",
+   "v": "ok",
+   "label": "No warning",
+   "note": "Salt water is not in the risk table of the CPIC guideline.",
+   "src": [
+    10
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "info",
+   "label": "Do not swallow it",
+   "note": "No specific advice was found. The fluid should not be swallowed; the salt in a small mouthful is little.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "info",
+   "label": "No specific advice",
+   "note": "The patient information gives no advice on diabetes.",
+   "src": [
+    2,
+    3
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "info",
+   "label": "No specific advice",
+   "note": "The patient information gives no advice on kidney disease. Let the fluid run out; do not swallow it.",
+   "src": [
+    2,
+    3
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "info",
+   "label": "No specific advice",
+   "note": "The patient information gives no advice on liver disease.",
+   "src": [
+    2,
+    3
+   ]
+  }
+ ],
+ "egypt": [
+  {
+   "drug": "",
+   "n": "Salinex",
+   "co": "El Nile",
+   "form": "nasal drops 0.9%, 20 ml",
+   "src": [
+    11
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Lyse",
+   "co": "Pharopharma",
+   "form": "nasal drops 0.65%, 15 ml",
+   "src": [
+    12
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Saline",
+   "co": "Pharco",
+   "form": "nasal drops 7.4 mg/ml, 15 ml",
+   "src": [
+    13
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Otrivin Baby Saline",
+   "co": "",
+   "form": "nasal drops, 15 ml",
+   "src": [
+    12,
+    13
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Salinol",
+   "co": "",
+   "form": "nasal gel 0.9%, 30 g",
+   "src": [
+    12,
+    13
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Physiomer Hypertonic",
+   "co": "",
+   "form": "sea water nasal spray, 135 ml",
+   "src": [
+    14
+   ]
+  }
+ ],
+ "egypt_note": "All of these are low-volume products. No high-volume rinse bottle registered in Egypt could be confirmed, so a clean squeeze bottle and the home recipe are the alternative.",
+ "glance": {
+  "Pregnancy": "Suitable, a first step; plain saline without borax",
+  "Breastfeeding": "No specific data; salt water used only in the nose",
+  "Ramadan": "Rinse at night, after Iftar and before dawn"
+ },
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {
+   "title": "CDC: how to safely rinse sinuses",
+   "url": "https://www.cdc.gov/naegleria/prevention/sinus-rinsing.html",
+   "opened": true
+  },
+  {
+   "title": "West Suffolk NHS: nasal irrigation",
+   "url": "https://www.wsh.nhs.uk/CMS-Documents/Patient-leaflets/ENT/6775-1-Nasal-irrigation.pdf",
+   "opened": true
+  },
+  {
+   "title": "MedlinePlus: saline nasal washes",
+   "url": "https://medlineplus.gov/ency/patientinstructions/000801.htm",
+   "opened": true
+  },
+  {
+   "title": "Guy's and St Thomas' NHS: NeilMed sinus rinse",
+   "url": "https://www.guysandstthomas.nhs.uk/health-information/neilmed-sinus-rinse",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta al-Misriyyah, nasal drops, fatwa 13031",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/13031",
+   "opened": true
+  },
+  {
+   "title": "International Islamic Fiqh Academy, resolution 93",
+   "url": "https://iifa-aifi.org/en/32535.html",
+   "opened": true
+  },
+  {
+   "title": "UKTIS bumps: treatment of allergic rhinitis in pregnancy",
+   "url": "https://www.medicinesinpregnancy.org/leaflets-a-z/hay-fever/",
+   "opened": true
+  },
+  {
+   "title": "Nasal lavage in pregnant women with seasonal allergic rhinitis, randomised study (abstract)",
+   "url": "https://air.unimi.it/handle/2434/71308",
+   "opened": true
+  },
+  {
+   "title": "Vezeeta Egypt: Nasal Clean sachets (contents)",
+   "url": "https://www.vezeeta.com/en-eg/pharmacy/nasal-clean-alkaline-wash-pd-6-sachets",
+   "opened": true
+  },
+  {
+   "title": "EMA: questions and answers on boric acid and borates in medicines",
+   "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/questions-and-answers-boric-acid-and-borates-used-excipients-medicinal-products-human-use-rev1_en.pdf",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "Vezeeta Egypt: Salinex, El Nile",
+   "url": "https://www.vezeeta.com/en-eg/pharmacy/salinex-0-9-nasal-drops-20-ml",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Lyse, Pharopharma, and equivalents",
+   "url": "https://www.dwaprices.com/med.php?id=7636",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Saline nasal drops, Pharco, and equivalents",
+   "url": "https://dwaprices.com/med.php?id=26479",
+   "opened": true
+  },
+  {
+   "title": "Vezeeta Egypt: Physiomer Hypertonic",
+   "url": "https://www.vezeeta.com/en-eg/pharmacy/physiomer-hypertonic-nasal-spray-135-ml",
+   "opened": true
+  }
+ ],
+ "unsure": [
+  "No source found on breastfeeding, blood pressure, diabetes, kidney or liver disease for saline rinses.",
+  "Amount of borax in a Nasal Clean sachet not published on the listing.",
+  "The UKTIS leaflet prefers ready-made pharmacy saline to homemade solutions in pregnancy.",
+  "Strength of Physiomer Hypertonic and Otrivin Baby Saline not shown."
+ ],
+ "checked": [
+  {
+   "was": "preg, : The UK teratology service advises frequent saline rinsing in pregnancy. In a small randomised trial, hypertonic rinses three times a day improved rhinitis, with less antihistamine and no adverse effect.",
+   "now": "The UK teratology service advises frequent saline rinsing in pregnancy, with a ready-made powder or solution rather than a home mixture unless the recipe is followed exactly. In a small randomised trial, hypertonic rinses three times a day improved rhinitis, with less antihistamine and no adverse effect.",
+   "why": "The cited leaflet prefers ready-made powders or solutions to home mixtures; this stood only in the uncertain points, while the chapter offers a home recipe.",
+   "src": [
+    6
+   ]
+  }
+ ]
+}

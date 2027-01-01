@@ -1,0 +1,59 @@
+{
+ "id": "dr_fluor",
+ "admin": [
+  {"t": "**The product information forbids this route.** It lists injection into the CSF as a contraindication, so the use is off-label in the strictest sense. Record the dose and the specific consent.", "src": [0, 1]},
+  {"t": "**Measure the dose twice:** a 500 mg in 5 ml ampoule holds 50 times the 10 mg dose. Draw up 0.1 ml in a 1 ml syringe, and mix it into 10 ml of the patient's CSF.", "src": [2, 1]},
+  {"t": "**Premedication:** some teams give intravenous dexamethasone 10 mg and diphenhydramine, and some add levetiracetam. There is no agreed protocol.", "src": [1, 2]},
+  {"t": "**Waiting and position:** one review says the dye shows at the leak after about 30 minutes. In an awake protocol, patients lay flat for 60 minutes, and had the endoscopy 2 to 12 hours after the injection, after sitting for 2 to 5 minutes with the chin on the chest.", "src": [1, 2]},
+  {"t": "**Allergy:** ask about earlier reactions, asthma, eczema and beta blockers, which weaken the response to adrenaline. Have resuscitation drugs ready. Skin tests are not reliable.", "src": [0]},
+  {"t": "**Warn the patient and the ward:** skin may look yellow for 6 to 12 hours and urine for 24 to 36 hours after an intravenous dose. Some blood and urine tests can be wrong for up to 3 days.", "src": [0]}
+ ],
+ "ramadan": [
+  {"name": "", "v": "care", "label": "Do not delay for the fast", "note": "This belongs to an operation under anaesthesia, for a leak that carries a risk of meningitis. The patient is ill and excused, and makes up the days later. Dar al-Ifta rules on skin, muscle and vein injections; none was found on the spinal route.", "src": [3, 1]}
+ ],
+ "preg": [
+  {"name": "", "v": "care", "label": "Avoid unless essential", "note": "The product information asks to avoid it unless the benefit probably exceeds the risk; it crosses the placenta in animals. Localise the leak another way if possible.", "src": [0]}
+ ],
+ "lact": [
+  {"name": "", "v": "care", "label": "Advice differs", "note": "After an intravenous dose, the product information says stop for 7 days and discard the milk. LactMed finds it unlikely to harm most babies, but advises no phototherapy or strong light for a few days. The intrathecal dose is 50 times smaller.", "src": [0, 4, 2]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [5, 0]},
+  {"name": "High blood pressure", "v": "ok", "label": "Suitable", "note": "The product information gives no caution for hypertension itself. Ask about beta blockers.", "src": [0]},
+  {"name": "Diabetes", "v": "care", "label": "Ask beforehand", "note": "The product information asks for a detailed history of diabetes before use. Blood and urine results can be wrong for up to 3 days.", "src": [0]},
+  {"name": "Kidney disease", "v": "care", "label": "Slower excretion", "note": "No change is usually needed for an intravenous dose, even below a GFR of 20 ml/min; the dose is cut in dialysis. Nothing is stated for the spinal route.", "src": [0]},
+  {"name": "Liver disease", "v": "info", "label": "No guidance", "note": "The product information does not discuss liver disease.", "src": [0]},
+  {"name": "Epilepsy", "v": "care", "label": "High caution", "note": "Seizures followed intrathecal dye in 3 of 119 patients in one series that injected it without mixing it first. Prefer imaging and beta-2 transferrin.", "src": [1]},
+  {"name": "Asthma or strong allergy", "v": "care", "label": "Higher risk of anaphylaxis", "note": "Severe and even fatal reactions have occurred. Do not give it after an earlier allergic reaction to fluorescein.", "src": [0]},
+  {"name": "Heart disease", "v": "care", "label": "Caution", "note": "Chest pain, myocardial infarction and shock have followed intravenous use.", "src": [0]}
+ ],
+ "egypt": [
+  {"drug": "", "n": "Fluorescein", "co": "CID", "form": "ampoule 500 mg, for intravenous use", "src": [6]}
+ ],
+ "egypt_note": "The listing does not say whether the ampoule is free of preservative: read the label before any intrathecal use. Stock changes, so confirm with the pharmacy.",
+ "glance": {"Pregnancy": "Avoid unless essential; localise the leak another way", "Breastfeeding": "Product information: stop for 7 days; LactMed is more reassuring, and the intrathecal dose is small", "Ramadan": "Part of an operation: do not delay it for the fast"},
+ "fix": [
+  {"old": "- **Consent:** this is off-label use; explain the rare risks and record it.", "new": "- **Consent:** this is off-label use, and the product information of the intravenous dye lists intrathecal injection as a contraindication; explain the rare risks and record it.", "why": "The UK product information goes further than off-label: it forbids intrathecal injection. The reader should know this before asking for consent.", "src": [0]}
+ ],
+ "absorb": [],
+ "sources": [
+  {"title": "Fluorescein sodium injection, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/8829/smpc", "opened": true},
+  {"title": "Intrathecal fluorescein, systematic review, Eur Arch Otorhinolaryngol 2024", "url": "https://link.springer.com/article/10.1007/s00405-024-08603-2", "opened": true},
+  {"title": "Benedict et al., intrathecal fluorescein, J Neurol Surg B 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9897891", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah: skin, muscle and vein injections (fatwa 12661)", "url": "https://www.dar-alifta.org/ar/fatwa/details/12661", "opened": true},
+  {"title": "LactMed: fluorescein (Drugs.com copy)", "url": "https://drugs.com/breastfeeding/fluorescein.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Dwaprices: Fluorescein 500 mg ampoule, CID", "url": "https://www.dwaprices.com/med.php?id=19232", "opened": true}
+ ],
+ "unsure": [
+  "Whether the Egyptian CID ampoule is preservative-free, and its volume, could not be confirmed.",
+  "No pregnancy or breastfeeding data exist for the intrathecal route; facts come from intravenous use.",
+  "Pregnancy category letters were not looked up on a page that showed them.",
+  "The injection time of 10 minutes on the page was not confirmed in the two papers opened; not contradicted either."
+ ],
+ "checked": [
+  {"was": "**Waiting and position:** dye shows at the leak after about 30 minutes. In one awake protocol, patients lay flat for 60 minutes, then sat with the chin on the chest for the endoscopy.", "now": "**Waiting and position:** one review says the dye shows at the leak after about 30 minutes. In an awake protocol, patients lay flat for 60 minutes, and had the endoscopy 2 to 12 hours after the injection, after sitting for 2 to 5 minutes with the chin on the chest.", "why": "The old line read as if the endoscopy came straight after the 60 minutes; the paper waited 2 to 12 hours.", "src": [2]},
+  {"was": "Epilepsy [care] High caution: Seizures are among the commonest serious reactions to intrathecal dye. Prefer imaging and beta-2 transferrin.", "now": "Epilepsy [care] High caution: Seizures followed intrathecal dye in 3 of 119 patients in one series that injected it without mixing it first. Prefer imaging and beta-2 transferrin.", "why": "The sources give one series, not a ranking of reactions.", "src": [1]},
+  {"was": "G6PD deficiency [ok] No warning: Not listed as a risk in the CPIC guideline, and the product information gives no warning.", "now": "G6PD deficiency [ok] No warning: Not in the risk table of the CPIC guideline, and the product information gives no warning.", "why": "Agreed wording.", "src": [5, 0]}
+ ]
+}

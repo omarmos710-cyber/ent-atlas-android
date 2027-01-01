@@ -1,0 +1,299 @@
+{
+ "id": "dr_piptaz",
+ "admin": [
+  {
+   "t": "**Route:** intravenous infusion over 30 minutes, not a quick injection.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "t": "**Mixing:** dissolve 4.5 g in 20 ml of water for injections or saline, then dilute to at least 50 ml with saline. Shake the dry powder loose first.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Do not use** lactated Ringer solution or a plain bicarbonate solution.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Aminoglycosides:** give them separately. Mixed together, the aminoglycoside is inactivated.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Before the first dose:** the Egyptian national formulary requires a hypersensitivity test.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "**Long courses:** check the blood count, potassium and kidney function at intervals.",
+   "src": [
+    0
+   ]
+  }
+ ],
+ "ramadan": [
+  {
+   "name": "",
+   "v": "care",
+   "label": "Do not delay for the fast",
+   "note": "Injections into a vein do not break the fast (Dar al-Ifta). The patient has a serious infection and should not fast; the days are made up later. Keep the 6 or 8 hour interval.",
+   "src": [
+    2,
+    3,
+    0
+   ]
+  }
+ ],
+ "preg": [
+  {
+   "name": "",
+   "v": "care",
+   "label": "If clearly needed",
+   "note": "Few human data, but no harm has been shown and penicillins are thought low risk. Both drugs cross the placenta. Australian category B1; the Egyptian formulary lists letter B.",
+   "src": [
+    0,
+    4,
+    5,
+    1
+   ]
+  }
+ ],
+ "lact": [
+  {
+   "name": "",
+   "v": "care",
+   "label": "Acceptable, watch the baby",
+   "note": "Piperacillin reaches the milk in low amounts. Tazobactam has not been studied. Watch the baby for loose stools or thrush.",
+   "src": [
+    4,
+    0,
+    5
+   ]
+  }
+ ],
+ "cond": [
+  {
+   "name": "G6PD deficiency",
+   "v": "ok",
+   "label": "No warning",
+   "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.",
+   "src": [
+    0,
+    6
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "care",
+   "label": "Count the sodium",
+   "note": "Each 4.5 g vial holds 217 mg of sodium. Allow for it in a patient on salt restriction.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "Chemical urine tests can give a false positive for glucose; use an enzymatic test.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "care",
+   "label": "Reduce at 40 ml/min and below",
+   "note": "Clearance 20 to 40 ml/min: at most 4.5 g every 8 hours. Below 20: at most 4.5 g every 12 hours. It can harm the kidneys, more so with vancomycin.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "ok",
+   "label": "No adjustment",
+   "note": "The dose does not change in liver disease.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "Epilepsy",
+   "v": "care",
+   "label": "Caution",
+   "note": "Convulsions can occur with high doses, more so with poor kidney function.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Bleeding disorder",
+   "v": "care",
+   "label": "Watch clotting",
+   "note": "Bleeding is possible, mainly in kidney failure. Check clotting more often with heparin or oral anticoagulants, and stop the drug if bleeding starts.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Heart disease",
+   "v": "care",
+   "label": "Check potassium",
+   "note": "Potassium may fall, more so with low reserves or other drugs that lower it. The sodium in each vial also counts.",
+   "src": [
+    0
+   ]
+  }
+ ],
+ "egypt": [
+  {
+   "drug": "",
+   "n": "Tazocin",
+   "co": "Pfizer",
+   "form": "vial 4.5 g",
+   "src": [
+    7
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Piperacillin/Tazobactam Kabi",
+   "co": "Fresenius Kabi",
+   "form": "vial 4.5 g",
+   "src": [
+    8
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Advoctam",
+   "co": "Medical Union Pharmaceuticals",
+   "form": "vial 4.5 g",
+   "src": [
+    9
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Piperacillin-Tazobactam Sandoz",
+   "co": "Sandoz",
+   "form": "vial 4.5 g",
+   "src": [
+    7
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Piprataz",
+   "co": "",
+   "form": "vial 4.5 g",
+   "src": [
+    7
+   ]
+  }
+ ],
+ "egypt_note": "",
+ "glance": {
+  "Pregnancy": "Use if clearly needed; no harm shown, few data",
+  "Breastfeeding": "Acceptable, but few data; watch the baby",
+  "Ramadan": "Infusions do not break the fast; do not delay a dose, and the patient should not fast"
+ },
+ "fix": [],
+ "absorb": [
+  "- **Pregnancy:** use if needed."
+ ],
+ "sources": [
+  {
+   "title": "Piperacillin/tazobactam 4 g/0.5 g, SmPC (Wockhardt), emc",
+   "url": "https://www.medicines.org.uk/emc/product/6526/smpc",
+   "opened": true
+  },
+  {
+   "title": "Egyptian National Antimicrobial Formulary 2023, Egyptian Drug Authority",
+   "url": "https://www.edaegypt.gov.eg/media/qzvhzsrl/egyptian-national-antimicrobial-formulary-2023-v1.pdf",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta al-Misriyyah, fatwa 12661, injections",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/12661",
+   "opened": true
+  },
+  {
+   "title": "NHS SPS: optimising medicines during fasting",
+   "url": "https://www.sps.nhs.uk/articles/optimising-medicines-during-fasting/",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy and breastfeeding: piperacillin/tazobactam (TGA B1)",
+   "url": "https://www.drugs.com/pregnancy/piperacillin-tazobactam.html",
+   "opened": true
+  },
+  {
+   "title": "HSE Ireland: antimicrobial safety in pregnancy and lactation",
+   "url": "https://www.hse.ie/eng/services/publications/clinical-strategy-and-programmes/antimicrobial-safety-in-pregnancy-and-lactation.pdf",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Tazocin and its equivalents",
+   "url": "https://dwaprices.com/med.php?id=11218",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Piperacillin/Tazobactam Kabi",
+   "url": "https://dwaprices.com/med.php?id=4436",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Advoctam",
+   "url": "https://www.dwaprices.com/med.php?id=13528",
+   "opened": true
+  }
+ ],
+ "unsure": [
+  "The 3 to 4 hour extended infusion on the page is not in the UK product information opened (30 minutes); the page text on it was left alone."
+ ],
+ "checked": [
+  {
+   "was": "in 20 ml of water for injections, saline or 5% glucose, then dilute to at least 50 ml.",
+   "now": "in 20 ml of water for injections or saline, then dilute to at least 50 ml with saline.",
+   "why": "The product information gives other dilution volumes after glucose, so the one line was wrong for it.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "was": "ok",
+   "now": "care",
+   "why": "No data exist on tazobactam in milk, and the Irish guide reports that the UK breastfeeding service advises caution; LactMed accepts it.",
+   "src": [
+    0,
+    4,
+    5
+   ]
+  },
+  {
+   "was": "Acceptable",
+   "now": "Acceptable, watch the baby",
+   "why": "Label matched to the new colour.",
+   "src": [
+    4,
+    5
+   ]
+  }
+ ]
+}

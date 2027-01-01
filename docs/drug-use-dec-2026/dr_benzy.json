@@ -1,0 +1,429 @@
+{
+ "id": "dr_benzy",
+ "admin": [
+  {
+   "t": "**Benzydamine rinse:** rinse or gargle, then spit it out. No more than 7 days in a row unless you are supervising, as in radiotherapy.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Children:** the rinse is not for age 12 or under. The spray may be used at a lower dose: 4 puffs from 6 to 12 years, 1 puff per 4 kg (at most 4) under 6.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "t": "**Viscous lidocaine:** for the mouth, swish and spit out; for the throat, gargle, and it may be swallowed. Leave 3 hours between doses, and allow no food for 60 minutes.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "**Choline salicylate gel:** a small strip on a clean finger, at most every 3 hours. For a denture sore, put it on the gum, not on the denture, and wait 30 minutes before refitting.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "t": "**Doxepin rinse:** in the trial, 25 mg in 5 ml was swished for 1 minute, gargled and spat out. It stings at first and can cause drowsiness.",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "ramadan": [
+  {
+   "name": "Rinse or gargle, spat out",
+   "v": "ok",
+   "label": "Fast not broken if spat out",
+   "note": "Dar al-Ifta allows a gargle when it is needed, with care not to swallow; what slips down by accident does not break the fast. The International Islamic Fiqh Academy agrees if nothing is swallowed.",
+   "src": [
+    5,
+    6
+   ]
+  },
+  {
+   "name": "Throat spray",
+   "v": "ok",
+   "label": "Fast not broken",
+   "note": "This is Dar al-Ifta's ruling on a mouth spray for local treatment. The Academy adds that nothing reaching the throat may be swallowed.",
+   "src": [
+    7,
+    6
+   ]
+  },
+  {
+   "name": "Viscous lidocaine, gels",
+   "v": "care",
+   "label": "Use after Iftar",
+   "note": "What is swallowed breaks the fast. Keep these for the night, and wait 60 minutes between lidocaine and food.",
+   "src": [
+    6,
+    2
+   ]
+  }
+ ],
+ "preg": [
+  {
+   "name": "Benzydamine",
+   "v": "care",
+   "label": "Only if clearly needed",
+   "note": "Little is absorbed, but there are no clinical data. Egypt's safety alert of November 2025 asks for the lowest dose for the shortest time and warns of harm to the fetus from systemic use late in pregnancy.",
+   "src": [
+    8,
+    0,
+    9
+   ]
+  },
+  {
+   "name": "Viscous lidocaine",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "Use it when it is clearly needed. Australian category A; old US letter B.",
+   "src": [
+    10,
+    2
+   ]
+  },
+  {
+   "name": "Choline salicylate",
+   "v": "care",
+   "label": "Avoid in the third trimester",
+   "note": "More than 100 mg of salicylate a day is contraindicated in the third trimester. Before that, use it only on advice.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "name": "Doxepin rinse",
+   "v": "care",
+   "label": "Only if clearly needed",
+   "note": "No data for the rinse; human data for the oral drug are inadequate. Australian category C.",
+   "src": [
+    11
+   ]
+  }
+ ],
+ "lact": [
+  {
+   "name": "Benzydamine",
+   "v": "ok",
+   "label": "Compatible, short use",
+   "note": "Very little is absorbed, and the NHS allows it for as short a time as possible. The product information is stricter and keeps it for essential use.",
+   "src": [
+    9,
+    12,
+    0
+   ]
+  },
+  {
+   "name": "Viscous lidocaine",
+   "v": "ok",
+   "label": "Compatible",
+   "note": "Little reaches the milk, and the baby absorbs little of it.",
+   "src": [
+    13
+   ]
+  },
+  {
+   "name": "Choline salicylate",
+   "v": "ok",
+   "label": "Compatible, short use",
+   "note": "Only small amounts reach the milk at the recommended dose.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "name": "Doxepin rinse",
+   "v": "no",
+   "label": "Avoid",
+   "note": "Oral doxepin has caused drowsiness and breathing trouble in breastfed babies. There are no data for the rinse.",
+   "src": [
+    14,
+    11
+   ]
+  }
+ ],
+ "cond": [
+  {
+   "name": "G6PD deficiency",
+   "v": "care",
+   "label": "Care with lidocaine",
+   "note": "The US information for lidocaine injection says these patients are more prone to methaemoglobinaemia. The product information for benzydamine and choline salicylate gives no warning. None of the three is in the risk table of the CPIC guideline.",
+   "src": [
+    15,
+    0,
+    3,
+    16
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information for benzydamine, viscous lidocaine and choline salicylate gives no caution.",
+   "src": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information for the same three gives no caution.",
+   "src": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "care",
+   "label": "Keep courses short",
+   "note": "The benzydamine product information gives no advice, but about half of an absorbed dose leaves in the urine, and long overuse has been linked to kidney problems.",
+   "src": [
+    1,
+    12
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "care",
+   "label": "Care with lidocaine",
+   "note": "Liver disease can double the half-life of lidocaine. The benzydamine product information gives no advice.",
+   "src": [
+    2,
+    0
+   ]
+  },
+  {
+   "name": "Asthma",
+   "v": "care",
+   "label": "Caution",
+   "note": "Benzydamine and salicylates can trigger bronchospasm. Avoid both in anyone who reacts to aspirin or another NSAID.",
+   "src": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "name": "Peptic ulcer",
+   "v": "no",
+   "label": "No choline salicylate",
+   "note": "Active peptic ulcer is a contraindication to the gel.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "name": "Glaucoma",
+   "v": "care",
+   "label": "Care with doxepin rinse",
+   "note": "The trial excluded untreated narrow-angle glaucoma and urinary retention.",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "cond_more": [
+  {
+   "t": "**Anticoagulants:** salicylates can strengthen their effect.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "t": "**Alcohol:** each 15 ml of the UK benzydamine rinse holds about 1.1 g of ethanol. Check the label of the local brand if this matters to the patient.",
+   "src": [
+    0
+   ]
+  }
+ ],
+ "egypt": [
+  {
+   "drug": "Benzydamine",
+   "n": "Tantum Verde",
+   "co": "EIPICO",
+   "form": "mouthwash 0.15%, 125 ml; lozenges 3 mg",
+   "src": [
+    17,
+    18
+   ]
+  },
+  {
+   "drug": "Benzydamine",
+   "n": "Throcalmine",
+   "co": "Bioriginal",
+   "form": "mouthwash 150 mg/100 ml",
+   "src": [
+    19
+   ]
+  },
+  {
+   "drug": "Choline salicylate with cetalkonium",
+   "n": "Mundisal",
+   "co": "Pharco, Mundipharma",
+   "form": "oral gel, 15 g",
+   "src": [
+    20
+   ]
+  },
+  {
+   "drug": "Choline salicylate with cetalkonium",
+   "n": "Pansoral",
+   "co": "Global Napi, Pierre Fabre",
+   "form": "oral gel, 15 g",
+   "src": [
+    21
+   ]
+  }
+ ],
+ "egypt_note": "BBC oral spray (Amoun) is a mixture of benzydamine, benzocaine and cetalkonium, not benzydamine alone. Benzocaine can cause methaemoglobinaemia. Stock changes from month to month: confirm the name and strength with the pharmacy.",
+ "glance": {
+  "Pregnancy": "Benzydamine only if clearly needed; no choline salicylate in the third trimester",
+  "Breastfeeding": "Benzydamine and lidocaine compatible; avoid doxepin rinse",
+  "Ramadan": "Rinse and spit, or a throat spray, does not break the fast"
+ },
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {
+   "title": "Difflam (benzydamine) 0.15% oral rinse, SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/102500/smpc",
+   "opened": true
+  },
+  {
+   "title": "Difflam (benzydamine) 0.15% spray, SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/102501/smpc",
+   "opened": true
+  },
+  {
+   "title": "Lidocaine viscous 2%, US label, DailyMed",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5a41d694-4628-4911-e053-2991aa0a91e5",
+   "opened": true
+  },
+  {
+   "title": "Bonjela (choline salicylate) gel, SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/624/smpc",
+   "opened": true
+  },
+  {
+   "title": "Doxepin rinse trial in oral mucositis, 2014",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4026580",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta al-Misriyyah, gargle and fasting (20217)",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/20217",
+   "opened": true
+  },
+  {
+   "title": "International Islamic Fiqh Academy, resolution 93, 1997",
+   "url": "https://iifa-aifi.org/en/32535.html",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta al-Misriyyah, mouth spray and fasting (20058)",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/20058",
+   "opened": true
+  },
+  {
+   "title": "Egyptian pharmacovigilance safety alert: benzydamine, November 2025",
+   "url": "https://dev.edaegypt.gov.eg/media/xbrp5m24/benzdiamine-safety-alert.pdf",
+   "opened": true
+  },
+  {
+   "title": "NHS: benzydamine in pregnancy and breastfeeding",
+   "url": "https://www.nhs.uk/medicines/benzydamine/pregnancy-breastfeeding-and-fertility-while-using-benzydamine",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: lidocaine (TGA A, old FDA B)",
+   "url": "https://www.drugs.com/pregnancy/lidocaine.html",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: doxepin (TGA C)",
+   "url": "https://www.drugs.com/pregnancy/doxepin.html",
+   "opened": true
+  },
+  {
+   "title": "e-lactancia: benzydamine",
+   "url": "https://www.e-lactancia.org/breastfeeding/benzydamine-hydrochloride/product/",
+   "opened": true
+  },
+  {
+   "title": "LactMed: lidocaine (Drugs.com copy)",
+   "url": "https://www.drugs.com/breastfeeding/lidocaine.html",
+   "opened": true
+  },
+  {
+   "title": "LactMed: doxepin (Drugs.com copy)",
+   "url": "https://www.drugs.com/breastfeeding/doxepin.html",
+   "opened": true
+  },
+  {
+   "title": "Lidocaine injection, US prescribing information",
+   "url": "https://www.drugs.com/pro/lidocaine.html",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Tantum Verde mouthwash",
+   "url": "https://www.dwaprices.com/med.php?id=11172",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Tantum Verde-P lozenges",
+   "url": "https://www.dwaprices.com/med.php?id=11173",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Throcalmine",
+   "url": "https://www.dwaprices.com/med.php?id=28146",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Mundisal",
+   "url": "https://www.dwaprices.com/med.php?id=8450",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Pansoral",
+   "url": "https://www.dwaprices.com/med.php?id=24505",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: BBC oral spray",
+   "url": "https://www.dwaprices.com/med.php?id=1227",
+   "opened": true
+  }
+ ],
+ "unsure": [
+  "Pregnancy letter for benzydamine not found.",
+  "Barrier gels were not researched: no single product is named on the page.",
+  "Benzocaine and methaemoglobinaemia in the brand note repeats the lidocaine page of this app.",
+  "No Egyptian brand of viscous lidocaine or doxepin rinse was confirmed."
+ ],
+ "checked": [
+  {
+   "was": "CPIC has assessed none of the three.",
+   "now": "None of the three is in the risk table of the CPIC guideline.",
+   "why": "Agreed wording: absence from the risk table is not the same as not assessed",
+   "src": [
+    16
+   ]
+  }
+ ]
+}

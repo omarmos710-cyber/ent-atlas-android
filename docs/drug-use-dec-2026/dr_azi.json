@@ -1,0 +1,317 @@
+{
+ "id": "dr_azi",
+ "admin": [
+  {
+   "t": "**Tablets and suspension:** with or without food. Taking the dose just before a meal may settle the stomach.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "t": "**Capsules** (many Egyptian 250 and 500 mg packs): on an empty stomach, at least 1 hour before or 2 hours after food. A fatty meal cuts absorption by over 40%.",
+   "src": [
+    2,
+    3
+   ]
+  },
+  {
+   "t": "**Once daily,** at the same time each day. If a dose is missed by up to 12 hours, take it at once; if later, wait for the next one.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Antacids:** the Egyptian national formulary advises against taking them together. The UK product information finds no relevant effect.",
+   "src": [
+    1,
+    0
+   ]
+  },
+  {
+   "t": "**By vein:** infuse over 1 hour at 2 mg/ml, or 3 hours at 1 mg/ml. Never as a quick injection or into muscle.",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "ramadan": [
+  {
+   "name": "",
+   "v": "ok",
+   "label": "Once daily at Iftar",
+   "note": "It is swallowed, so it is taken only between sunset and dawn. One dose a day fits easily. Tablets or suspension go with Iftar.",
+   "src": [
+    0,
+    4
+   ]
+  }
+ ],
+ "ramadan_more": [
+  {
+   "t": "**Capsules:** they need an empty stomach, so take them at least 2 hours after Iftar, for example at bedtime, or 1 hour before Suhoor.",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "preg": [
+  {
+   "name": "",
+   "v": "care",
+   "label": "Only if needed",
+   "note": "Use it if there is no better alternative. More than 7000 exposed pregnancies do not suggest more birth defects. The evidence on early miscarriage is unclear. If a macrolide is needed, erythromycin is usually preferred. Australian category B1; the Egyptian formulary lists letter B.",
+   "src": [
+    0,
+    5,
+    6,
+    1
+   ]
+  }
+ ],
+ "lact": [
+  {
+   "name": "",
+   "v": "ok",
+   "label": "Compatible",
+   "note": "It reaches the milk and can build up because of its long half-life, but no serious effect has been seen in babies. Watch for diarrhoea, thrush or a rash. A link with pyloric stenosis is not confirmed.",
+   "src": [
+    7,
+    0,
+    5
+   ]
+  }
+ ],
+ "cond": [
+  {
+   "name": "G6PD deficiency",
+   "v": "ok",
+   "label": "No warning",
+   "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.",
+   "src": [
+    0,
+    2,
+    8
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information gives no caution.",
+   "src": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information gives no caution.",
+   "src": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "ok",
+   "label": "No change above 10 ml/min",
+   "note": "Use with caution below 10 ml/min, when blood levels rise.",
+   "src": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "care",
+   "label": "Caution if severe",
+   "note": "No change in mild or moderate disease. Severe disease has not been studied. Stop it if hepatitis appears.",
+   "src": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "Long QT",
+   "v": "care",
+   "label": "Avoid if possible",
+   "note": "It can prolong the QT interval. The risk rises with low potassium or magnesium, bradycardia and other QT drugs.",
+   "src": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "Heart disease",
+   "v": "care",
+   "label": "Caution",
+   "note": "Take care with arrhythmia, bradycardia and severe heart failure, and in the elderly. It can raise digoxin levels.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Myasthenia gravis",
+   "v": "care",
+   "label": "May worsen",
+   "note": "Worsening and new cases have been reported.",
+   "src": [
+    0,
+    2,
+    1
+   ]
+  }
+ ],
+ "egypt": [
+  {
+   "drug": "",
+   "n": "Zithromax",
+   "co": "Pfizer",
+   "form": "capsules 250 mg",
+   "src": [
+    9
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Xithrone",
+   "co": "Amoun",
+   "form": "tablets 500 mg; vial 500 mg",
+   "src": [
+    10,
+    11
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Zithrokan",
+   "co": "Hikma",
+   "form": "capsules 500 mg",
+   "src": [
+    3
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Epizithro",
+   "co": "EIPICO",
+   "form": "suspension 200 mg/5 ml",
+   "src": [
+    12
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Azrolid",
+   "co": "",
+   "form": "tablets 500 mg; suspension 200 mg/5 ml",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "egypt_note": "",
+ "glance": {
+  "Pregnancy": "Only if there is no better alternative",
+  "Breastfeeding": "Compatible",
+  "Ramadan": "Once daily at Iftar; capsules on an empty stomach, 2 hours after it"
+ },
+ "fix": [
+  {
+   "old": "Avoid | QT prolongation; hepatic impairment",
+   "new": "Avoid | QT prolongation; caution in severe liver disease",
+   "why": "The UK product information needs no dose change in mild or moderate liver disease (Child-Pugh A and B) and asks only for caution in severe disease. It does not contraindicate it.",
+   "src": [
+    0,
+    2
+   ]
+  },
+  {
+   "old": "- **Avoid** with QT prolongation and in hepatic impairment.",
+   "new": "- **Avoid** with QT prolongation. **Liver disease:** no dose change if mild or moderate; use with caution if severe.",
+   "why": "Same reason: the page would withhold a drug that is allowed in mild and moderate liver disease.",
+   "src": [
+    0,
+    2
+   ]
+  }
+ ],
+ "absorb": [
+  "- **Pregnancy:** use only if there is no alternative."
+ ],
+ "sources": [
+  {
+   "title": "Azithromycin 500 mg tablets, SmPC (Sandoz), emc",
+   "url": "https://www.medicines.org.uk/emc/product/6541/smpc",
+   "opened": true
+  },
+  {
+   "title": "Egyptian National Antimicrobial Formulary 2023, Egyptian Drug Authority",
+   "url": "https://www.edaegypt.gov.eg/media/qzvhzsrl/egyptian-national-antimicrobial-formulary-2023-v1.pdf",
+   "opened": true
+  },
+  {
+   "title": "Zithromax 250 mg capsules, SmPC (Pfizer), emc",
+   "url": "https://www.medicines.org.uk/emc/product/1073/smpc",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Zithrokan and its equivalents",
+   "url": "https://dwaprices.com/med.php?id=12888",
+   "opened": true
+  },
+  {
+   "title": "Aadil et al., BMJ 2004",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: azithromycin (TGA B1)",
+   "url": "https://www.drugs.com/pregnancy/azithromycin.html",
+   "opened": true
+  },
+  {
+   "title": "MHRA public assessment report: macrolides in pregnancy",
+   "url": "https://gov.uk/government/publications/public-assessment-report-safety-of-macrolide-antibiotics-in-pregnancy-a-review-of-the-epidemiological-evidence/safety-of-macrolide-antibiotics-in-pregnancy-a-review-of-the-epidemiological-evidence",
+   "opened": true
+  },
+  {
+   "title": "NHS SPS: macrolides during breastfeeding",
+   "url": "https://www.sps.nhs.uk/articles/using-macrolide-antibiotics-during-breastfeeding/",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Zithromax",
+   "url": "https://dwaprices.com/med.php?id=12894",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Xithrone tablets",
+   "url": "https://dwaprices.com/med.php?id=12705",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Xithrone vial",
+   "url": "https://www.dwaprices.com/med.php?id=29764",
+   "opened": true
+  },
+  {
+   "title": "EIPICO product list 2021",
+   "url": "https://www.cphi-online.com/EIPICO%20PRODUCTS%202021%20PDF-file115496.pdf",
+   "opened": true
+  }
+ ],
+ "unsure": [
+  "The page says antacids reduce absorption. UK product information (both opened) finds no relevant change in exposure, the Egyptian formulary advises against taking them together: both are quoted, no fix proposed.",
+  "Company of Azrolid not shown on the pages opened."
+ ],
+ "checked": []
+}

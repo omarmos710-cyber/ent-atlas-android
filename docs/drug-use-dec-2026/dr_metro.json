@@ -1,0 +1,78 @@
+{
+ "id": "dr_metro",
+ "admin": [
+  {"t": "**Tablets:** swallow whole with water, during or after a meal. Do not chew.", "src": [0, 1]},
+  {"t": "**Infusion:** run in 500 mg (100 ml) at about 5 ml/min, over 20 to 60 minutes, and change to tablets as soon as the patient can swallow.", "src": [2]},
+  {"t": "**Do not mix the infusion with** penicillin G, cefoxitin or aztreonam, and keep it away from aluminium equipment. Each 100 ml carries 310 mg of sodium.", "src": [2]},
+  {"t": "**Suppositories:** 1 g every 8 hours for 3 days, then oral treatment. If the rectal route must go on longer, give it every 12 hours.", "src": [3]},
+  {"t": "**Alcohol:** none during the course and for at least 48 hours after the last dose.", "src": [0, 1]},
+  {"t": "**Warn the patient:** urine may turn dark. No driving if dizzy, drowsy, confused or seeing abnormally.", "src": [0, 1]}
+ ],
+ "ramadan": [
+  {"name": "", "v": "care", "label": "Three daily doses do not fit", "note": "Tablets are swallowed, so they fit only between sunset and dawn, and they need food. An 8-hourly course cannot be spaced across the night.", "src": [1, 4, 5]}
+ ],
+ "ramadan_more": [
+  {"t": "**Quinsy, deep neck or intracranial infection:** keep the 8-hourly doses. The patient is ill, should not fast, and makes up the days later.", "src": [1, 6]},
+  {"t": "**Milder dental infection or sinusitis:** a twice-daily drug that covers anaerobes by itself fits better, for example co-amoxiclav 875/125 mg with Iftar and with Suhoor.", "src": [4, 7]},
+  {"t": "**Infusion and suppository:** neither breaks the fast, according to Dar al-Ifta and the International Islamic Fiqh Academy.", "src": [6, 8, 9, 10]}
+ ],
+ "preg": [
+  {"name": "", "v": "care", "label": "Use only if needed", "note": "Most studies of more than 5,000 exposed pregnancies show no rise in birth defects. Normal doses are used when the infection needs them; avoid short high-dose regimens such as 2 g. Australian category B2; old US letter B.", "src": [1, 11]}
+ ],
+ "lact": [
+  {"name": "", "v": "ok", "label": "Compatible for short courses", "note": "The baby receives less than a treatment dose for an infant. Watch for loose stools, thrush, a rash or poor feeding; ask for advice if treatment goes beyond a few weeks.", "src": [12, 13, 14]}
+ ],
+ "lact_more": [
+  {"t": "**The product information is stricter:** it advises stopping breastfeeding during treatment and for 12 to 24 hours after it ends. The NHS specialist service considers this unnecessary, even with 2 g doses.", "src": [0, 12]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [0, 15]},
+  {"name": "High blood pressure", "v": "ok", "label": "Suitable", "note": "The product information gives no caution. Count the 310 mg of sodium in each 500 mg infusion if salt is restricted.", "src": [0, 2]},
+  {"name": "Diabetes", "v": "ok", "label": "Suitable", "note": "No caution, but it can make some laboratory glucose and liver enzyme results falsely low.", "src": [0]},
+  {"name": "Kidney disease", "v": "ok", "label": "No dose change", "note": "Breakdown products are retained, with unknown effect. Give the next dose straight after haemodialysis, which removes the drug.", "src": [1, 2]},
+  {"name": "Liver disease", "v": "care", "label": "Cut the dose if severe", "note": "It accumulates in advanced disease. In hepatic encephalopathy give one third of the daily dose, once a day.", "src": [1, 3]},
+  {"name": "Epilepsy", "v": "care", "label": "Caution", "note": "High doses can cause seizures. Phenytoin and phenobarbital lower its level.", "src": [0, 2]},
+  {"name": "Neuropathy", "v": "care", "label": "Avoid long courses", "note": "Use with caution in active nerve or brain disease. Beyond 10 days, check for neuropathy and follow the white cell count.", "src": [0, 1]},
+  {"name": "Cockayne syndrome", "v": "no", "label": "Avoid", "note": "Severe and fatal liver failure has been reported. Only if nothing else will do, with liver tests before, during and after.", "src": [0, 1]}
+ ],
+ "egypt": [
+  {"drug": "", "n": "Flagyl", "co": "Sanofi", "form": "tablets 250 and 500 mg; suspension 125 mg/5 ml; infusion 500 mg/100 ml", "src": [16, 17]},
+  {"drug": "", "n": "Amrizole", "co": "Amriya", "form": "tablets 250 and 500 mg; suspension 125 mg/5 ml; vial 500 mg/100 ml; rectal suppositories 1 g", "src": [18]},
+  {"drug": "", "n": "Dumozol", "co": "Mina Pharm", "form": "tablets 500 mg; suspension 125 mg/5 ml", "src": [18, 19]}
+ ],
+ "glance": {"Pregnancy": "Normal doses if needed; avoid high-dose regimens", "Breastfeeding": "Compatible for short courses", "Ramadan": "Three daily doses do not fit the night; in milder infection use a twice-daily drug that covers anaerobes"},
+ "absorb": [
+  "- **Pregnancy:** avoid high-dose regimens; normal doses are used when needed."
+ ],
+ "egypt_note": "",
+ "fix": [],
+ "sources": [
+  {"title": "Metronidazole 500 mg tablets, SmPC (Milpharm), emc", "url": "https://www.medicines.org.uk/emc/product/13016/smpc", "opened": true},
+  {"title": "Metronidazole 400 mg tablets, SmPC, emc", "url": "https://medicines.org.uk/emc/product/11952/smpc", "opened": true},
+  {"title": "Metronidazole 500 mg/100 ml intravenous infusion, SmPC (Baxter), emc", "url": "https://www.medicines.org.uk/emc/product/1842/smpc", "opened": true},
+  {"title": "Flagyl 1 g suppositories, SmPC, emc", "url": "https://medicines.org.uk/emc/product/9239", "opened": true},
+  {"title": "Aadil et al., BMJ 2004", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001", "opened": true},
+  {"title": "NHS SPS: optimising medicines during fasting", "url": "https://www.sps.nhs.uk/articles/optimising-medicines-during-fasting/", "opened": true},
+  {"title": "International Islamic Fiqh Academy, resolution 93, 1997", "url": "https://iifa-aifi.org/en/32535.html", "opened": true},
+  {"title": "Co-amoxiclav 875/125 mg tablets, SmPC (Brown & Burk), emc", "url": "https://www.medicines.org.uk/emc/product/10877/smpc", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah, fatwa 12661 (injections)", "url": "https://www.dar-alifta.org/ar/fatwa/details/12661", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah, fatwa 20269 (suppositories)", "url": "https://www.dar-alifta.org/ar/fatwa/details/20269", "opened": true},
+  {"title": "International Islamic Fiqh Academy, resolution 219, 2018", "url": "https://iifa-aifi.org/en/34472.html", "opened": true},
+  {"title": "Drugs.com pregnancy: metronidazole (TGA B2, old FDA B)", "url": "https://www.drugs.com/pregnancy/metronidazole.html", "opened": true},
+  {"title": "NHS SPS: metronidazole during breastfeeding", "url": "https://sps.nhs.uk/articles/using-metronidazole-during-breastfeeding/", "opened": true},
+  {"title": "LactMed: metronidazole (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/metronidazole.html", "opened": true},
+  {"title": "NHS: metronidazole in pregnancy and breastfeeding", "url": "https://www.nhs.uk/medicines/metronidazole/pregnancy-breastfeeding-and-fertility-while-taking-or-using-metronidazole", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Dwaprices: Flagyl 500 mg, Sanofi, and its equivalents", "url": "https://www.dwaprices.com/med.php?id=4906", "opened": true},
+  {"title": "Dwaprices: Flagyl infusion", "url": "https://www.dwaprices.com/med.php?id=4905", "opened": true},
+  {"title": "Dwaprices: Amrizole 500 mg, Amriya, and its equivalents", "url": "https://dwaprices.com/med.php?id=692", "opened": true},
+  {"title": "Dwaprices: Dumozol 500 mg, Mina Pharm", "url": "https://dwaprices.com/med.php?id=17957", "opened": true}
+ ],
+ "unsure": [
+  "No licensed twice-daily oral metronidazole regimen for ENT anaerobic infection was found. The licensed twice-daily regimens are for bacterial vaginosis, trichomoniasis, giardiasis and H. pylori."
+ ],
+ "checked": [
+  {"was": "**Alcohol:** none during the course and for 48 hours after the last dose.", "now": "**Alcohol:** none during the course and for at least 48 hours after the last dose.", "why": "The SmPC says at least 48 hours.", "src": [0]},
+  {"was": "it advises stopping breastfeeding for 12 to 24 hours after a dose. The NHS specialist service does not consider this necessary, even after a single 2 g dose.", "now": "it advises stopping breastfeeding during treatment and for 12 to 24 hours after it ends. The NHS specialist service considers this unnecessary, even with 2 g doses.", "why": "The SmPC interval runs from the end of treatment; after each dose it applies only to a single high dose.", "src": [0, 12]}
+ ]
+}

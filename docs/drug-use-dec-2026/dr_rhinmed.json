@@ -1,0 +1,450 @@
+{
+ "id": "dr_rhinmed",
+ "admin": [
+  {
+   "t": "**Decongestant spray:** at most 5 days, 1 to 3 times a day, 8 hours apart. Write the stop date on the prescription. If it stops working, stop it; do not raise the dose.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Do not stop a blood pressure drug for a blocked nose** without a replacement. Ask the prescriber to change the class, because rhinitis is common with doxazosin and nasal congestion uncommon with ramipril.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "**Aspirin and NSAIDs:** ask about asthma, rhinitis or urticaria after any of them. One such reaction rules out the whole group.",
+   "src": [
+    3,
+    4
+   ]
+  },
+  {
+   "t": "**Terbinafine:** warn of taste loss before starting. Taste usually returns within weeks of stopping. Smell loss can be permanent, so stop at the first sign.",
+   "src": [
+    5
+   ]
+  },
+  {
+   "t": "**Alpha blocker with sildenafil:** both block the nose and lower the blood pressure. Start sildenafil only on a stable dose, at 25 mg, at least 6 hours after doxazosin.",
+   "src": [
+    1,
+    6
+   ]
+  }
+ ],
+ "ramadan": [
+  {
+   "name": "Nasal sprays",
+   "v": "care",
+   "label": "Valid if none reaches the throat",
+   "note": "Dar al-Ifta rules that the day is void if drops reach the throat. Spray lightly, head slightly forward, without a deep sniff, or use the spray after Iftar and before dawn.",
+   "src": [
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Ramipril, doxazosin, terbinafine",
+   "v": "care",
+   "label": "Once a day, in the evening",
+   "note": "One dose a day moves to the night. Ramipril lowers the pressure more in a dehydrated patient, and doxazosin can cause fainting on standing, so check the pressure.",
+   "src": [
+    9,
+    10,
+    2,
+    1,
+    5
+   ]
+  }
+ ],
+ "ramadan_more": [
+  {
+   "t": "**Nasal steroid used once a day:** give it after Iftar.",
+   "src": [
+    9,
+    8
+   ]
+  }
+ ],
+ "preg": [
+  {
+   "name": "Blocked nose of pregnancy",
+   "v": "ok",
+   "label": "Saline first",
+   "note": "Pregnancy itself blocks the nose in about one in five women. Start with saline and a raised bed head; no turbinate surgery.",
+   "src": [
+    11
+   ]
+  },
+  {
+   "name": "Nasal steroid",
+   "v": "ok",
+   "label": "Suitable if saline fails",
+   "note": "It can be used for allergic rhinitis. A fluticasone trial showed no benefit in the blocked nose of pregnancy itself.",
+   "src": [
+    12,
+    11
+   ]
+  },
+  {
+   "name": "Decongestants",
+   "v": "no",
+   "label": "Avoid",
+   "note": "NHS advice is against them at every stage, because they could reduce the blood flow to the placenta. They also cause rebound congestion.",
+   "src": [
+    12,
+    0,
+    11
+   ]
+  },
+  {
+   "name": "ACE inhibitors",
+   "v": "no",
+   "label": "Stop as soon as pregnant",
+   "note": "Contraindicated in the second and third trimesters and not recommended in the first. Arrange another drug at once.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "name": "NSAIDs, aspirin above 100 mg a day",
+   "v": "no",
+   "label": "Avoid from 20 weeks",
+   "note": "They can reduce the amniotic fluid from week 20, and are contraindicated in the third trimester. Before 20 weeks only if clearly needed.",
+   "src": [
+    3,
+    4,
+    16
+   ]
+  },
+  {
+   "name": "Doxazosin, terbinafine",
+   "v": "care",
+   "label": "Only if clearly needed",
+   "note": "Human data are few for both.",
+   "src": [
+    1,
+    5
+   ]
+  }
+ ],
+ "lact": [
+  {
+   "name": "Nasal steroid",
+   "v": "ok",
+   "label": "Compatible",
+   "note": "Beclometasone, budesonide, fluticasone and mometasone are all accepted, because hardly any is absorbed.",
+   "src": [
+    13
+   ]
+  },
+  {
+   "name": "Decongestant spray",
+   "v": "care",
+   "label": "Short course only",
+   "note": "LactMed expects very little oxymetazoline in the milk and prefers it to tablets. There are no such data for xylometazoline.",
+   "src": [
+    14,
+    0
+   ]
+  },
+  {
+   "name": "Ibuprofen",
+   "v": "ok",
+   "label": "Compatible",
+   "note": "Very little reaches the milk, and harm is unlikely.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "name": "Aspirin",
+   "v": "no",
+   "label": "Avoid",
+   "note": "The product information forbids it, because of the risk of Reye's syndrome.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "name": "Terbinafine, ramipril",
+   "v": "no",
+   "label": "Avoid",
+   "note": "Terbinafine reaches the milk. Ramipril has too few data, above all for a newborn or preterm baby.",
+   "src": [
+    5,
+    2
+   ]
+  }
+ ],
+ "cond": [
+  {
+   "name": "G6PD deficiency",
+   "v": "ok",
+   "label": "No warning for most",
+   "note": "None of these drugs is rated high or medium risk in the CPIC guideline. Aspirin is rated low risk up to 1 g a day, but its product information warns of haemolysis at high doses.",
+   "src": [
+    15,
+    4
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "care",
+   "label": "Check both drug and spray",
+   "note": "The treatment may be the cause of the blocked nose. A decongestant can raise the pressure and disturb the rhythm, and NSAIDs also need caution.",
+   "src": [
+    0,
+    2,
+    1,
+    3
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "care",
+   "label": "Caution with decongestants",
+   "note": "The product information for xylometazoline asks for caution. Ramipril can lower blood glucose in a patient on insulin or tablets.",
+   "src": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "care",
+   "label": "Depends on the drug",
+   "note": "Terbinafine: contraindicated below 30 ml/min, not recommended below 50. Ramipril: lower the dose. NSAIDs: contraindicated in severe failure. Doxazosin: usual dose.",
+   "src": [
+    5,
+    2,
+    3,
+    1
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "no",
+   "label": "Avoid terbinafine",
+   "note": "Terbinafine is contraindicated in severe disease and not recommended in any active or chronic disease. Use doxazosin with caution and not in severe disease, and no more than 2.5 mg of ramipril a day.",
+   "src": [
+    5,
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Asthma with nasal polyps",
+   "v": "care",
+   "label": "Ask about aspirin and NSAIDs",
+   "note": "Aspirin and NSAIDs can bring on severe bronchospasm. They are contraindicated after any reaction.",
+   "src": [
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Heart disease or thyrotoxicosis",
+   "v": "care",
+   "label": "Caution with decongestants",
+   "note": "There is a risk of arrhythmia, and more so with long QT syndrome.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Glaucoma",
+   "v": "no",
+   "label": "No decongestant spray",
+   "note": "Narrow-angle glaucoma is a contraindication to xylometazoline.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Enlarged prostate",
+   "v": "care",
+   "label": "Two-way link",
+   "note": "Xylometazoline is contraindicated, and the alpha blocker given for the prostate may be what blocks the nose.",
+   "src": [
+    0,
+    1
+   ]
+  }
+ ],
+ "cond_more": [
+  {
+   "t": "**Details of each drug:** see [[t:dr_decon]], [[t:dr_cocaine]], [[t:dr_ins]], [[t:dr_nsaid]], [[t:dr_metro]] and [[t:dr_clari]].",
+   "src": [
+    0
+   ]
+  }
+ ],
+ "egypt": [],
+ "egypt_note": "",
+ "glance": {
+  "Pregnancy": "Saline, then a nasal steroid; no decongestants, no ACE inhibitor, no NSAID from 20 weeks",
+  "Breastfeeding": "Nasal steroids and ibuprofen are compatible; avoid aspirin, terbinafine and ramipril",
+  "Ramadan": "A nasal spray is valid if nothing reaches the throat; once-daily tablets move to the evening"
+ },
+ "fix": [
+  {
+   "old": "Most drug-related smell and taste disturbance is reversible on stopping the drug, but zinc nasal sprays have caused permanent anosmia. Olfactory training helps recovery from many causes of smell loss.",
+   "new": "Most drug-related smell and taste disturbance is reversible on stopping the drug, but zinc nasal sprays have caused permanent anosmia, and the product information of terbinafine lists permanent smell loss too. Olfactory training helps recovery from many causes of smell loss.",
+   "why": "The terbinafine product information lists smell loss, including permanent anosmia.",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "absorb": [],
+ "sources": [
+  {
+   "title": "Xylometazoline 0.1% nasal spray (Otrivine), SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/5984/smpc",
+   "opened": true
+  },
+  {
+   "title": "Doxazosin (Cardura) 1 mg, SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/1064/smpc",
+   "opened": true
+  },
+  {
+   "title": "Ramipril, SmPC (Sandoz), emc",
+   "url": "https://www.medicines.org.uk/emc/product/10157/smpc",
+   "opened": true
+  },
+  {
+   "title": "Ibuprofen tablets, SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/1548/smpc",
+   "opened": true
+  },
+  {
+   "title": "Aspirin 300 mg (Nu-Seals), SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/8627/smpc",
+   "opened": true
+  },
+  {
+   "title": "Terbinafine 250 mg, SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/7133/smpc",
+   "opened": true
+  },
+  {
+   "title": "Sildenafil, SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/7141/smpc",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta al-Misriyyah: nasal drops (fatwa 13031)",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/13031",
+   "opened": true
+  },
+  {
+   "title": "International Islamic Fiqh Academy, resolution 93, 1997",
+   "url": "https://iifa-aifi.org/en/32535.html",
+   "opened": true
+  },
+  {
+   "title": "Aadil et al., BMJ 2004",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001",
+   "opened": true
+  },
+  {
+   "title": "NHS SPS: medicines during fasting",
+   "url": "https://www.sps.nhs.uk/articles/optimising-medicines-during-fasting/",
+   "opened": true
+  },
+  {
+   "title": "GPnotebook: pregnancy rhinitis",
+   "url": "https://gpnotebook.com/en-GB/pages/respiratory-and-chest-medicine/pregnancy-rhinitis",
+   "opened": true
+  },
+  {
+   "title": "NHS SPS: allergic rhinitis treatment in pregnancy",
+   "url": "https://www.sps.nhs.uk/articles/hayfever-or-allergic-rhinitis-treatment-during-pregnancy/",
+   "opened": true
+  },
+  {
+   "title": "NHS SPS: topical corticosteroids in breastfeeding",
+   "url": "https://sps.nhs.uk/articles/using-inhaled-or-topical-corticosteroids-during-breastfeeding/",
+   "opened": true
+  },
+  {
+   "title": "LactMed: oxymetazoline (Drugs.com copy)",
+   "url": "https://Drugs.com/breastfeeding/oxymetazoline.html",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "MHRA Drug Safety Update, June 2023: NSAIDs after 20 weeks of pregnancy",
+   "url": "https://www.gov.uk/drug-safety-update/non-steroidal-anti-inflammatory-drugs-nsaids-potential-risks-following-prolonged-use-after-20-weeks-of-pregnancy",
+   "opened": true
+  }
+ ],
+ "unsure": [
+  "Beta blockers, methyldopa, reserpine, oestrogens, psychotropics, gabapentin and intranasal zinc: no product information opened, so they have no rows.",
+  "The combined pill as a cause of a blocked nose was not checked.",
+  "The ruling on nasal sprays is for drops in general; no ruling for a once-daily steroid spray was looked for.",
+  "Links use [[t:dr_x]] without a label, because the checker rejects the pipe."
+ ],
+ "checked": [
+  {
+   "was": "**Terbinafine:** warn of taste loss before starting. Taste usually returns within weeks of stopping. Smell loss is rare but can be permanent, so stop at the first sign.",
+   "now": "**Terbinafine:** warn of taste loss before starting. Taste usually returns within weeks of stopping. Smell loss can be permanent, so stop at the first sign.",
+   "why": "The product information gives its frequency as not known, not rare.",
+   "src": [
+    5
+   ]
+  },
+  {
+   "was": "Kidney disease [care] Depends on the drug: Terbinafine: avoid below 50 ml/min. Ramipril: lower the dose. NSAIDs: contraindicated in severe failure. Doxazosin: usual dose.",
+   "now": "Kidney disease [care] Depends on the drug: Terbinafine: contraindicated below 30 ml/min, not recommended below 50. Ramipril: lower the dose. NSAIDs: contraindicated in severe failure. Doxazosin: usual dose.",
+   "why": "Separate the contraindication from the advice.",
+   "src": [
+    5
+   ]
+  },
+  {
+   "was": "Liver disease [care] Avoid terbinafine: Terbinafine is not for active or chronic liver disease. Use doxazosin with caution, and no more than 2.5 mg of ramipril a day.",
+   "now": "Liver disease [no] Avoid terbinafine: Terbinafine is contraindicated in severe disease and not recommended in any active or chronic disease. Use doxazosin with caution and not in severe disease, and no more than 2.5 mg of ramipril a day.",
+   "why": "Terbinafine is contraindicated in severe disease, and the label says avoid, so the colour is red.",
+   "src": [
+    5,
+    1
+   ]
+  },
+  {
+   "was": "G6PD deficiency [ok] No warning for most: CPIC lists none of these drugs as high or medium risk. Aspirin is rated low risk up to 1 g a day, but its product information warns of haemolysis at high doses.",
+   "now": "G6PD deficiency [ok] No warning for most: None of these drugs is rated high or medium risk in the CPIC guideline. Aspirin is rated low risk up to 1 g a day, but its product information warns of haemolysis at high doses.",
+   "why": "Agreed wording; no more than the risk table could be read.",
+   "src": [
+    15
+   ]
+  },
+  {
+   "was": "Most drug-related smell and taste disturbance is reversible on stopping the drug, but zinc nasal sprays have caused permanent anosmia, and the product information of terbinafine lists it as a rare effect. Olfactory training helps recovery from many causes of smell loss.",
+   "now": "Most drug-related smell and taste disturbance is reversible on stopping the drug, but zinc nasal sprays have caused permanent anosmia, and the product information of terbinafine lists permanent smell loss too. Olfactory training helps recovery from many causes of smell loss.",
+   "why": "The frequency is given as not known.",
+   "src": [
+    5
+   ]
+  },
+  {
+   "was": "NSAIDs: not in the third trimester",
+   "now": "Avoid from 20 weeks",
+   "why": "agrees with dr_nsaid (MHRA 2023)",
+   "src": [
+    3,
+    4,
+    16
+   ]
+  }
+ ]
+}

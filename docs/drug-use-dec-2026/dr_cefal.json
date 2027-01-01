@@ -1,0 +1,351 @@
+{
+ "id": "dr_cefal",
+ "admin": [
+  {
+   "t": "**Cefalexin and food:** with or without. Food only slows absorption a little; give it with food if the stomach is upset.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "t": "**Cefuroxime tablets and food:** always after food, which improves absorption.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "**Cefuroxime tablets:** swallow whole. They must not be crushed, so use the suspension if the patient cannot swallow them. The tablet and suspension are not equal milligram for milligram.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "**Antacids and acid-lowering drugs** can reduce the absorption of cefuroxime tablets.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "**Cefuroxime by injection:** into a vein over 3 to 5 minutes, or as an infusion over 30 to 60 minutes. Into muscle, no more than 750 mg at one site.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "t": "**Before the first injection:** ask about reactions to penicillins and cephalosporins. The Egyptian national formulary requires a hypersensitivity test.",
+   "src": [
+    3,
+    0,
+    1
+   ]
+  }
+ ],
+ "ramadan": [
+  {
+   "name": "Cefalexin",
+   "v": "ok",
+   "label": "Iftar and Suhoor",
+   "note": "It is swallowed, so it is taken only between sunset and dawn. In adults 500 mg every 12 hours is licensed for skin infection and streptococcal pharyngitis, with or without food.",
+   "src": [
+    0,
+    4
+   ]
+  },
+  {
+   "name": "Cefuroxime tablets",
+   "v": "ok",
+   "label": "Iftar and Suhoor",
+   "note": "The standard dose is already twice daily. Take it after the meal each time, because it needs food.",
+   "src": [
+    2,
+    5,
+    4
+   ]
+  }
+ ],
+ "ramadan_more": [
+  {
+   "t": "**Cefalexin three or four times daily,** for more severe infection or otitis media, does not fit the night. Use a twice-daily drug, or advise against fasting until better.",
+   "src": [
+    0,
+    4
+   ]
+  },
+  {
+   "t": "**Injections** into a vein or muscle do not break the fast (Dar al-Ifta).",
+   "src": [
+    6
+   ]
+  }
+ ],
+ "preg": [
+  {
+   "name": "",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "Both are safe to use. Most studies of cephalosporins show no harm to the baby; a slightly higher rate of heart defects in a few studies is not confirmed. Cefalexin: Australian category A, old US letter B. Cefuroxime: Australian category B1.",
+   "src": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  }
+ ],
+ "lact": [
+  {
+   "name": "",
+   "v": "ok",
+   "label": "Compatible",
+   "note": "Small amounts of both reach the milk. A few babies have had diarrhoea. Watch also for thrush or a rash.",
+   "src": [
+    12,
+    13,
+    8
+   ]
+  }
+ ],
+ "cond": [
+  {
+   "name": "G6PD deficiency",
+   "v": "ok",
+   "label": "No warning",
+   "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.",
+   "src": [
+    0,
+    2,
+    3,
+    14
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information gives no caution.",
+   "src": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "Test urine glucose with a glucose oxidase method: cefalexin can give a false positive with copper tests, cefuroxime a false negative with ferricyanide. Cefalexin raises metformin levels a little.",
+   "src": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "care",
+   "label": "Reduce the dose",
+   "note": "Cefalexin: at most 1 g a day at 30 to 59 ml/min, 250 mg every 8 to 12 hours at 15 to 29, 250 mg once daily at 5 to 14. Cefuroxime tablets: the usual dose once a day at 10 to 29, every 48 hours below 10. Cefuroxime by vein: 750 mg twice daily at 10 to 20, once daily below 10.",
+   "src": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "ok",
+   "label": "No adjustment",
+   "note": "Both leave through the kidney. The Egyptian formulary makes no change for liver disease.",
+   "src": [
+    2,
+    3,
+    1
+   ]
+  },
+  {
+   "name": "Epilepsy",
+   "v": "care",
+   "label": "Caution with cefalexin",
+   "note": "Seizures and encephalopathy are possible, mainly in the elderly, in severe kidney disease or with a brain disorder.",
+   "src": [
+    0,
+    1
+   ]
+  }
+ ],
+ "egypt": [
+  {
+   "drug": "Cefalexin",
+   "n": "Ceporex",
+   "co": "GlaxoSmithKline",
+   "form": "tablets 500 mg; syrup 250 mg/5 ml; vial 500 mg",
+   "src": [
+    15
+   ]
+  },
+  {
+   "drug": "Cefalexin",
+   "n": "Keflex",
+   "co": "EPCI",
+   "form": "capsules 250 and 500 mg; suspension 250 mg/5 ml",
+   "src": [
+    16,
+    15
+   ]
+  },
+  {
+   "drug": "Cefalexin",
+   "n": "Neocef",
+   "co": "",
+   "form": "capsules 500 mg; syrup 250 mg/5 ml",
+   "src": [
+    15
+   ]
+  },
+  {
+   "drug": "Cefuroxime",
+   "n": "Zinnat",
+   "co": "GlaxoSmithKline",
+   "form": "tablets 500 mg",
+   "src": [
+    17
+   ]
+  },
+  {
+   "drug": "Cefuroxime",
+   "n": "Ceroxim",
+   "co": "",
+   "form": "tablets 500 mg; suspension 250 mg/5 ml",
+   "src": [
+    17
+   ]
+  },
+  {
+   "drug": "Cefuroxime",
+   "n": "Cefumax",
+   "co": "",
+   "form": "vials 250 mg, 750 mg and 1.5 g",
+   "src": [
+    17
+   ]
+  }
+ ],
+ "egypt_note": "",
+ "glance": {
+  "Pregnancy": "Suitable",
+  "Breastfeeding": "Compatible",
+  "Ramadan": "Iftar and Suhoor: cefalexin 500 mg every 12 hours, or cefuroxime after food"
+ },
+ "fix": [],
+ "absorb": [
+  "- **Pregnancy:** safe."
+ ],
+ "sources": [
+  {
+   "title": "Cefalexin 500 mg capsules, SmPC (Milpharm), emc",
+   "url": "https://www.medicines.org.uk/emc/product/554/smpc",
+   "opened": true
+  },
+  {
+   "title": "Egyptian National Antimicrobial Formulary 2023, Egyptian Drug Authority",
+   "url": "https://www.edaegypt.gov.eg/media/qzvhzsrl/egyptian-national-antimicrobial-formulary-2023-v1.pdf",
+   "opened": true
+  },
+  {
+   "title": "Zinnat (cefuroxime axetil) 250 mg tablets, SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/3810/smpc",
+   "opened": true
+  },
+  {
+   "title": "Zinacef (cefuroxime) 750 mg powder for injection, SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/14149/smpc",
+   "opened": true
+  },
+  {
+   "title": "Aadil et al., BMJ 2004",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001",
+   "opened": true
+  },
+  {
+   "title": "NHS SPS: optimising medicines during fasting",
+   "url": "https://www.sps.nhs.uk/articles/optimising-medicines-during-fasting/",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta al-Misriyyah, fatwa 12661, injections",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/12661",
+   "opened": true
+  },
+  {
+   "title": "UKTIS bumps: cephalosporin antibiotics",
+   "url": "https://medicinesinpregnancy.org/leaflets-a-z/cephalosporins/",
+   "opened": true
+  },
+  {
+   "title": "NHS: cefalexin in pregnancy and breastfeeding",
+   "url": "https://www.nhs.uk/medicines/cefalexin/pregnancy-breastfeeding-and-fertility-while-taking-cefalexin",
+   "opened": true
+  },
+  {
+   "title": "HSE Ireland: antimicrobial safety in pregnancy and lactation",
+   "url": "https://www.hse.ie/eng/services/publications/clinical-strategy-and-programmes/antimicrobial-safety-in-pregnancy-and-lactation.pdf",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: cephalexin (TGA A, old FDA B)",
+   "url": "https://www.drugs.com/pregnancy/cephalexin.html",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: cefuroxime (TGA B1)",
+   "url": "https://drugs.com/pregnancy/cefuroxime.html",
+   "opened": true
+  },
+  {
+   "title": "LactMed: cephalexin (Drugs.com copy)",
+   "url": "https://drugs.com/breastfeeding/cephalexin.html",
+   "opened": true
+  },
+  {
+   "title": "LactMed: cefuroxime",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK501464/",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Ceporex and its equivalents",
+   "url": "https://dwaprices.com/med.php?id=2383",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Keflex",
+   "url": "https://dwaprices.com/med.php?id=6808",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Zinnat and its equivalents",
+   "url": "https://dwaprices.com/med.php?id=12874",
+   "opened": true
+  }
+ ],
+ "unsure": [
+  "The kidney doses of cefalexin come from the Egyptian formulary; the UK product information only says to reduce the dose if kidney function is markedly impaired.",
+  "Companies of Neocef, Ceroxim and Cefumax were not shown on the pages opened.",
+  "Cefazolin, named on the page for prophylaxis, was not researched."
+ ],
+ "checked": [
+  {
+   "was": "ask about reactions to penicillins and cephalosporins.",
+   "now": "ask about reactions to penicillins and cephalosporins. The Egyptian national formulary requires a hypersensitivity test.",
+   "why": "The formulary asks for it for every injectable cephalosporin, as the penicillin pages already say.",
+   "src": [
+    1
+   ]
+  }
+ ]
+}

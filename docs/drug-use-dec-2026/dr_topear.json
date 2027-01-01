@@ -1,0 +1,405 @@
+{
+ "id": "dr_topear",
+ "admin": [
+  {
+   "t": "**Look first:** the drum must be intact for EMLA or tetracaine, because both may harm the inner ear if they reach the middle ear.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "t": "**Tetracaine 4% gel:** the product information says not to use it in the ear or before any procedure that may open the middle ear. Wear gloves, because repeated contact sensitises the skin. Keep it at 2 to 8 degrees.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "**Phenol:** wear gloves, use a single-use applicator, and touch the drum only when the tip is wet. It burns skin: wash any splash with soap and water for 15 to 20 minutes.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "**Phenol once only if possible:** in a series of 11,500 minor drum procedures, lasting perforations were rare, and two thirds of them followed a repeat application. Numbness lasted 15 to 20 minutes with 20% to 25% phenol.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "t": "**Canal injection:** aspirate, then inject slowly. The UK product information rules out adrenaline in the ear.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "t": "**Add up the doses:** toxicity is additive when two local anaesthetics are used.",
+   "src": [
+    0
+   ]
+  }
+ ],
+ "ramadan": [
+  {
+   "name": "Cream, gel or phenol",
+   "v": "ok",
+   "label": "Fast not broken if drum intact",
+   "note": "Dar al-Ifta holds that ear drops do not break the fast while the drum is intact. With a perforation that lets them reach the throat, they do. The International Islamic Fiqh Academy allows them if nothing reaching the throat is swallowed.",
+   "src": [
+    5,
+    6
+   ]
+  },
+  {
+   "name": "Canal injection",
+   "v": "ok",
+   "label": "Fast not broken",
+   "note": "Dar al-Ifta and the Academy hold that injections do not break the fast.",
+   "src": [
+    7,
+    6
+   ]
+  }
+ ],
+ "preg": [
+  {
+   "name": "EMLA",
+   "v": "care",
+   "label": "Use if needed",
+   "note": "Human data are few, and animal studies showed no harm. Both drugs cross the placenta. Old US letter B.",
+   "src": [
+    0,
+    8
+   ]
+  },
+  {
+   "name": "Tetracaine",
+   "v": "care",
+   "label": "Better avoided",
+   "note": "There are no adequate data, and the product information prefers to avoid it.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "name": "Phenol",
+   "v": "info",
+   "label": "No data for ear use",
+   "note": "No data for use on the drum. It is absorbed through skin, and harm to the fetus in animals came only with doses that were toxic to the mother.",
+   "src": [
+    9
+   ]
+  },
+  {
+   "name": "Lidocaine injection",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The best-studied choice. Australian category A; old US letter B.",
+   "src": [
+    10,
+    4
+   ]
+  }
+ ],
+ "lact": [
+  {
+   "name": "EMLA",
+   "v": "ok",
+   "label": "Compatible",
+   "note": "Only tiny amounts reach the milk.",
+   "src": [
+    0,
+    11,
+    12
+   ]
+  },
+  {
+   "name": "Tetracaine",
+   "v": "care",
+   "label": "Probably compatible",
+   "note": "LactMed finds use away from the breast unlikely to affect the baby. The product information advises against it for lack of data.",
+   "src": [
+    13,
+    1
+   ]
+  },
+  {
+   "name": "Phenol",
+   "v": "info",
+   "label": "No data",
+   "note": "The sources opened give no information on milk.",
+   "src": [
+    9,
+    2
+   ]
+  },
+  {
+   "name": "Lidocaine injection",
+   "v": "ok",
+   "label": "Compatible",
+   "note": "Little reaches the milk, and the baby absorbs little of it.",
+   "src": [
+    12
+   ]
+  }
+ ],
+ "cond": [
+  {
+   "name": "G6PD deficiency",
+   "v": "care",
+   "label": "Choose another agent than EMLA",
+   "note": "The product information says prilocaine is more likely to cause methaemoglobinaemia in these patients, and methylene blue cannot be used to treat it. The US information for lidocaine also asks for close monitoring. None of them is in the risk table of the CPIC guideline.",
+   "src": [
+    0,
+    14,
+    15
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "care",
+   "label": "Avoid adrenaline if possible",
+   "note": "The product information for EMLA and tetracaine gives no caution. Lidocaine with adrenaline needs caution.",
+   "src": [
+    0,
+    1,
+    4
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "care",
+   "label": "Suitable without adrenaline",
+   "note": "The product information for EMLA and tetracaine gives no caution. Adrenaline needs caution in advanced diabetes.",
+   "src": [
+    0,
+    1,
+    4
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "ok",
+   "label": "No dose change",
+   "note": "EMLA needs no reduction. For phenol, keep to a tiny spot: large absorbed amounts damage the kidney.",
+   "src": [
+    0,
+    9
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "ok",
+   "label": "No change for one dose",
+   "note": "A single dose of EMLA needs no reduction. Lidocaine injection needs caution in advanced liver disease.",
+   "src": [
+    0,
+    4
+   ]
+  },
+  {
+   "name": "Epilepsy",
+   "v": "care",
+   "label": "Caution",
+   "note": "The product information asks for caution with tetracaine, although little is absorbed, and with lidocaine injection.",
+   "src": [
+    1,
+    4
+   ]
+  },
+  {
+   "name": "Heart disease",
+   "v": "care",
+   "label": "Caution with amiodarone",
+   "note": "With EMLA or lidocaine, consider ECG monitoring in patients on amiodarone or a similar drug.",
+   "src": [
+    0,
+    4
+   ]
+  }
+ ],
+ "cond_more": [
+  {
+   "t": "**Babies:** no EMLA before 37 weeks of gestational age, nor under 12 months with drugs that cause methaemoglobinaemia (sulfonamides, nitrofurantoin, phenytoin, phenobarbital). No tetracaine under 1 month.",
+   "src": [
+    0,
+    1
+   ]
+  }
+ ],
+ "egypt": [
+  {
+   "drug": "Lidocaine with prilocaine",
+   "n": "Emla",
+   "co": "AstraZeneca",
+   "form": "cream 5% (2.5% of each drug), 5 g tubes",
+   "src": [
+    16
+   ]
+  },
+  {
+   "drug": "Lidocaine with prilocaine",
+   "n": "Pridocaine",
+   "co": "Global Napi",
+   "form": "cream, 15 and 30 g, strength not shown on the listing",
+   "src": [
+    17,
+    18
+   ]
+  }
+ ],
+ "egypt_note": "No Egyptian brand of tetracaine gel or ear phenol could be confirmed. Lidocaine brands are on [[t:dr_lido]]. Stock changes from month to month: confirm the name and strength with the pharmacy.",
+ "glance": {
+  "Pregnancy": "Lidocaine injection best studied; EMLA if needed; avoid tetracaine",
+  "Breastfeeding": "Lidocaine and EMLA compatible; no data for phenol",
+  "Ramadan": "Does not break the fast if the drum is intact"
+ },
+ "fix": [
+  {
+   "old": "Tetracaine | Fill the canal for 15 to 45 minutes, then remove",
+   "new": "Tetracaine | Fill the canal for 15 to 45 minutes, then remove. Off-label: the product information says not to use it in the ear or before opening the middle ear",
+   "why": "The product information contraindicates use in the ears, warns of ototoxicity, and advises against use before procedures that may enter the middle ear (which includes myringotomy).",
+   "src": [
+    1
+   ]
+  },
+  {
+   "old": "- **Technique:** fill the canal for 15 to 45 minutes, then remove it.",
+   "new": "- **Technique:** fill the canal for 15 to 45 minutes, then remove it.\n- **Off-label, and only if the drum is intact:** it may be ototoxic in the middle ear. The product information says not to use it in the ear, nor before a procedure that may open the middle ear, such as myringotomy.",
+   "why": "Safety: the page gave this warning for EMLA only (the new text adds one bullet).",
+   "src": [
+    1
+   ]
+  },
+  {
+   "old": "Phenol: excess causes a burn and a persistent perforation. EMLA: **methaemoglobinaemia** from prilocaine, mainly in infants and with large areas (not a practical concern in the adult ear). Tetracaine: allergy (ester anaesthetic). All: vertigo if they reach the inner ear.",
+   "new": "Phenol: excess causes a burn and a persistent perforation. EMLA: **methaemoglobinaemia** from prilocaine, mainly in infants and with large areas (not a practical concern in the adult ear, except in G6PD deficiency). Tetracaine: allergy (ester anaesthetic). All: vertigo if they reach the inner ear.",
+   "why": "The product information warns that patients with G6PD deficiency are more susceptible.",
+   "src": [
+    0
+   ]
+  }
+ ],
+ "absorb": [],
+ "sources": [
+  {
+   "title": "EMLA cream 5%, SmPC (Aspen), emc",
+   "url": "https://www.medicines.org.uk/emc/product/871/smpc",
+   "opened": true
+  },
+  {
+   "title": "Ametop (tetracaine 4% gel), SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/9055/smpc",
+   "opened": true
+  },
+  {
+   "title": "Phenol applicator for the ear drum, instructions for use (Summit Medical)",
+   "url": "https://summitmedicalusa.com/wordpress/wp-content/uploads/2023/04/IFU-25290-Phenol-Pro-IFU-Rev-M.pdf",
+   "opened": true
+  },
+  {
+   "title": "Is phenol a safe local anaesthetic for grommet insertion? J Laryngol Otol 2007",
+   "url": "https://www.cambridge.org/core/journals/journal-of-laryngology-and-otology/article/is-phenol-a-safe-local-anaesthetic-for-grommet-insertion/F72CE9B01935F2AB015C400FCE810346",
+   "opened": true
+  },
+  {
+   "title": "Lidocaine 2% with adrenaline 1:200,000, SmPC (Aspen), emc",
+   "url": "https://www.medicines.org.uk/emc/product/2396/smpc",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta al-Misriyyah, ear drops and fasting (14458)",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/14458",
+   "opened": true
+  },
+  {
+   "title": "International Islamic Fiqh Academy, resolution 93, 1997",
+   "url": "https://iifa-aifi.org/en/32535.html",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta al-Misriyyah, injections and fasting (12661)",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/12661",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: lidocaine with prilocaine cream (old FDA B)",
+   "url": "https://www.drugs.com/pregnancy/lidocaine-prilocaine-topical.html",
+   "opened": true
+  },
+  {
+   "title": "UK Government: phenol, toxicological overview",
+   "url": "https://gov.uk/government/publications/phenol-properties-incident-management-and-toxicology/phenol-toxicological-overview",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: lidocaine (TGA A, old FDA B)",
+   "url": "https://www.drugs.com/pregnancy/lidocaine.html",
+   "opened": true
+  },
+  {
+   "title": "LactMed: prilocaine (Drugs.com copy)",
+   "url": "https://www.drugs.com/breastfeeding/prilocaine.html",
+   "opened": true
+  },
+  {
+   "title": "LactMed: lidocaine (Drugs.com copy)",
+   "url": "https://www.drugs.com/breastfeeding/lidocaine.html",
+   "opened": true
+  },
+  {
+   "title": "LactMed: tetracaine (Drugs.com copy)",
+   "url": "https://Drugs.com/breastfeeding/tetracaine.html",
+   "opened": true
+  },
+  {
+   "title": "Lidocaine injection, US prescribing information",
+   "url": "https://www.drugs.com/pro/lidocaine.html",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Emla 5% cream",
+   "url": "https://www.dwaprices.com/med.php?id=4136",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Pridocaine 15 g",
+   "url": "https://www.dwaprices.com/med.php?id=12996",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Pridocaine 30 g",
+   "url": "https://www.dwaprices.com/med.php?id=31130",
+   "opened": true
+  }
+ ],
+ "unsure": [
+  "EMLA, tetracaine gel and lidocaine are not licensed for the drum; application times in the page were not re-checked.",
+  "The phenol series is described in a published letter, and its printed percentages do not match its counts, so only the counts and the two-thirds figure are used.",
+  "The strength of Pridocaine is not shown on its Dwaprices page; the ingredients are."
+ ],
+ "checked": [
+  {
+   "was": "CPIC has not assessed these drugs.",
+   "now": "None of them is in the risk table of the CPIC guideline.",
+   "why": "Agreed wording: absence from the risk table is not the same as not assessed",
+   "src": [
+    15
+   ]
+  },
+  {
+   "was": "Both brands grouped as lidocaine 2.5% with prilocaine 2.5%",
+   "now": "Grouped as lidocaine with prilocaine; the strength of Pridocaine is stated as not shown",
+   "why": "The Pridocaine listing gives the ingredients but no strength",
+   "src": [
+    16,
+    17
+   ]
+  }
+ ]
+}

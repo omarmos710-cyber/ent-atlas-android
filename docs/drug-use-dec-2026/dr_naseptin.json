@@ -1,0 +1,66 @@
+{
+ "id": "dr_naseptin",
+ "admin": [
+  {"t": "**Naseptin:** put a small amount inside each nostril with the little finger.", "src": [0]},
+  {"t": "**Mupirocin:** use an amount the size of a match head inside each nostril, then press the sides of the nose together to spread it. A cotton bud is easier for infants and very ill patients.", "src": [1]},
+  {"t": "**Use the nasal product:** the UK mupirocin skin ointment is stated to be unsuitable for the nose.", "src": [2]},
+  {"t": "**Keep out of the eyes;** keep Naseptin out of the ears too, because neomycin is ototoxic.", "src": [0, 1]},
+  {"t": "**One nasal product at a time:** do not use mupirocin together with another intranasal product.", "src": [3]},
+  {"t": "**Stop** and wipe mupirocin off if there is marked irritation or a sensitivity reaction.", "src": [1]}
+ ],
+ "ramadan": [
+  {"name": "", "v": "care", "label": "Iftar and Suhoor if twice daily", "note": "Naseptin for epistaxis and mupirocin can both be given twice daily, which fits the night. The fast holds as long as nothing that reaches the throat is swallowed.", "src": [0, 1, 4, 5]}
+ ],
+ "ramadan_more": [
+  {"t": "**Four times daily Naseptin (to clear staphylococci):** some doses fall in the day. The International Islamic Fiqh Academy accepts nasal medicines if nothing reaching the throat is swallowed; Dar al-Ifta voids the day if nasal drops reach the throat.", "src": [0, 5, 6]}
+ ],
+ "preg": [
+  {"name": "Naseptin", "v": "ok", "label": "Suitable", "note": "Neither ingredient can be detected in the blood after use, and harm to the fetus is unlikely. Chlorhexidine on the skin is Australian category A.", "src": [0, 7]},
+  {"name": "Mupirocin (nasal)", "v": "care", "label": "If the benefit outweighs the risk", "note": "Animal studies show no harm and very little is absorbed, but there is no clinical experience in pregnancy. Australian category B1.", "src": [1, 8]}
+ ],
+ "lact": [
+  {"name": "Naseptin", "v": "ok", "label": "Compatible", "note": "Not detectable in the mother's blood, so an effect on breastfeeding is unlikely.", "src": [0]},
+  {"name": "Mupirocin (nasal)", "v": "ok", "label": "Compatible", "note": "No milk measurements exist, but absorption is minimal and a meaningful amount in milk is unlikely.", "src": [1, 9, 3]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Neither product is in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [10, 0, 1]},
+  {"name": "High blood pressure", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [0, 1]},
+  {"name": "Diabetes", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [0, 1]},
+  {"name": "Kidney disease", "v": "care", "label": "Short courses of Naseptin", "note": "Prolonged neomycin can harm the kidney and the ear, although little is absorbed. Mupirocin needs no dose change, but the skin ointment contains polyethylene glycol: keep it off open wounds and damaged skin in moderate or severe kidney disease.", "src": [0, 3, 2]},
+  {"name": "Liver disease", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [0, 1]},
+  {"name": "Hearing loss", "v": "care", "label": "Caution with Naseptin", "note": "Prolonged neomycin is ototoxic; take care in children, older people and anyone with impaired hearing.", "src": [0]}
+ ],
+ "egypt": [
+  {"drug": "Mupirocin", "n": "Bactroban", "co": "", "form": "skin ointment and skin cream 2%, 15 g", "src": [11]},
+  {"drug": "Mupirocin", "n": "Mupirax", "co": "Global Napi", "form": "skin ointment 2%, 10 and 30 g", "src": [11]},
+  {"drug": "Mupirocin", "n": "Bactroform", "co": "Western Pharmaceutical Industries", "form": "skin ointment 2%, 15 g", "src": [11, 12]}
+ ],
+ "egypt_note": "These are skin products. No nasal mupirocin ointment and no Naseptin could be confirmed on the Egyptian market, and the UK mupirocin skin ointment is stated to be unsuitable for the nose. Ask the hospital pharmacy for a nasal preparation.",
+ "glance": {"Pregnancy": "Naseptin suitable; mupirocin if the benefit outweighs the risk", "Breastfeeding": "Compatible", "Ramadan": "Twice daily at Iftar and Suhoor; nothing should reach the throat"},
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {"title": "Naseptin nasal cream, SmPC (January 2026), emc", "url": "https://www.medicines.org.uk/emc/product/5524/smpc", "opened": true},
+  {"title": "Bactroban 2% nasal ointment, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/1155/smpc", "opened": true},
+  {"title": "Bactroban 2% skin ointment, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/1156/smpc", "opened": true},
+  {"title": "PDR: mupirocin", "url": "https://www.pdr.net/drug-summary/Bactroban-mupirocin-2209", "opened": true},
+  {"title": "Aadil et al., BMJ 2004", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001", "opened": true},
+  {"title": "International Islamic Fiqh Academy, resolution 93, 1997", "url": "https://iifa-aifi.org/en/32535.html", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah: nasal drops in fasting (fatwa 13031)", "url": "https://www.dar-alifta.org/ar/fatwa/details/13031", "opened": true},
+  {"title": "Drugs.com pregnancy: chlorhexidine topical (TGA A)", "url": "https://www.drugs.com/pregnancy/chlorhexidine-topical.html", "opened": true},
+  {"title": "Bactroban nasal ointment, Australian product information (category B1)", "url": "https://au.gsk.com/media/6753/bactroban_nasal_ointment_pi_au.pdf", "opened": true},
+  {"title": "e-lactancia: mupirocin", "url": "https://www.e-lactancia.org/breastfeeding/mupirocin/product/", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Dwaprices: Mupirax and equivalents", "url": "https://www.dwaprices.com/med.php?id=23111", "opened": true},
+  {"title": "Vezeeta: Bactroform ointment", "url": "https://www.vezeeta.com/en-eg/pharmacy/bactroform-2-topical-ointment-15-gm", "opened": true}
+ ],
+ "unsure": [
+  "No fatwa was found that names a nasal cream or ointment; the rulings on nasal drops and sprays are used.",
+  "The base of the Egyptian mupirocin ointments was not confirmed; only the UK skin ointment is stated to be unsuitable for the nose.",
+  "The company of Bactroban in Egypt was not shown on the page opened."
+ ],
+ "checked": [
+  {"was": "Neither product is among the drugs assessed in the CPIC guideline", "now": "Neither product is in the risk table of the CPIC guideline", "why": "Agreed wording: the full drug list of the guideline is in a supplement that could not be opened.", "src": [10]},
+  {"was": "Mupirocin needs no dose change.", "now": "Mupirocin needs no dose change, but the skin ointment contains polyethylene glycol: keep it off open wounds and damaged skin in moderate or severe kidney disease.", "why": "Only skin ointments were found in Egypt, and the UK skin ointment carries this warning.", "src": [2]}
+ ]
+}

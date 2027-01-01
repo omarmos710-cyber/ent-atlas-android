@@ -1,0 +1,67 @@
+{
+ "id": "dr_gent",
+ "admin": [
+  {"t": "**Once-daily dose:** into a vein only, diluted in up to 100 ml of saline 0.9% or glucose 5%, over 20 to 30 minutes and up to 60 minutes.", "src": [0]},
+  {"t": "**Divided doses:** into muscle, or slowly into a vein over at least 3 minutes. The doses are the same by either route.", "src": [0, 1]},
+  {"t": "**Never mix with penicillins or cephalosporins** in one syringe or bag: they are incompatible in solution. Give them separately.", "src": [1, 2]},
+  {"t": "**Hydration:** correct dehydration first and keep the patient well hydrated. Volume depletion raises kidney toxicity.", "src": [0, 3]},
+  {"t": "**Length:** review at 48 to 72 hours and stop by day 7. Harm to the kidney and ear rises after 5 to 7 days.", "src": [0]},
+  {"t": "**Before each course:** ask about hearing, balance and deafness after antibiotics in the mother's family.", "src": [1]}
+ ],
+ "ramadan": [
+  {"name": "", "v": "care", "label": "Do not delay for the fast", "note": "Injections into muscle or a vein do not break the fast, according to Dar al-Ifta and the International Islamic Fiqh Academy. A patient ill enough for gentamicin is excused and makes up the days later.", "src": [4, 5]}
+ ],
+ "ramadan_more": [
+  {"t": "**Advise against fasting during the course:** a day without fluids dries the patient out, and dehydration adds to the harm to the kidney and the ear.", "src": [0, 3]}
+ ],
+ "preg": [
+  {"name": "", "v": "no", "label": "Avoid unless life-threatening", "note": "It crosses the placenta and can damage the hearing and kidneys of the fetus. Only for a life-threatening infection with no other choice; then check the newborn's hearing and kidney function. Australian category D; old US letter D.", "src": [0, 1, 6]}
+ ],
+ "lact": [
+  {"name": "", "v": "care", "label": "Usually acceptable", "note": "Very little passes into milk and the baby absorbs hardly any. Watch for loose stools, thrush or blood in the stool.", "src": [0, 7]}
+ ],
+ "lact_more": [
+  {"t": "**Avoid it if the mother has kidney failure,** or if the baby may have a damaged gut lining, where more is absorbed.", "src": [1, 3]},
+  {"t": "**Ear drops:** little or no risk to the baby.", "src": [7]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [0, 1, 8]},
+  {"name": "High blood pressure", "v": "ok", "label": "Suitable", "note": "No caution for hypertension itself. Loop diuretics such as furosemide add to ear and kidney damage.", "src": [0, 1]},
+  {"name": "Diabetes", "v": "ok", "label": "Suitable", "note": "The product information gives no caution. Check kidney function first, as in every patient.", "src": [0, 1]},
+  {"name": "Kidney disease", "v": "care", "label": "Lengthen the interval", "note": "It is cleared only by the kidney. Keep the first dose, then give doses less often by clearance and levels. Another drug is safer if one will do.", "src": [0, 1, 3]},
+  {"name": "Liver disease", "v": "ok", "label": "No dose change", "note": "No adjustment is needed.", "src": [0]},
+  {"name": "Myasthenia gravis", "v": "no", "label": "Contraindicated", "note": "It blocks neuromuscular transmission and can cause severe weakness.", "src": [0, 1]},
+  {"name": "Parkinson's disease", "v": "care", "label": "Caution", "note": "Muscle weakness can worsen; watch closely.", "src": [0, 3]},
+  {"name": "Hearing loss", "v": "care", "label": "Prefer another drug", "note": "Avoid it with a maternal history of aminoglycoside deafness or a known mitochondrial variant such as m.1555A>G: damage occurs even with normal levels.", "src": [1, 2]}
+ ],
+ "egypt": [
+  {"drug": "", "n": "Garamycin", "co": "Memphis, for Schering Plough", "form": "ampoules 80 mg/2 ml", "src": [9]},
+  {"drug": "", "n": "Gentamicin Memphis", "co": "Memphis", "form": "ampoules 80 mg/2 ml", "src": [10]},
+  {"drug": "", "n": "Gentamicin Sulphate CID", "co": "CID", "form": "ampoules 80 mg", "src": [11]}
+ ],
+ "glance": {"Pregnancy": "Avoid unless life-threatening (fetal hearing and kidneys)", "Breastfeeding": "Usually acceptable; not if the mother has kidney failure", "Ramadan": "Injections do not break the fast, but advise against fasting: dehydration adds to toxicity"},
+ "absorb": [
+  "- **Pregnancy:** avoid (fetal ototoxicity)."
+ ],
+ "egypt_note": "",
+ "fix": [],
+ "sources": [
+  {"title": "Gentamicin 40 mg/ml injection or infusion, SmPC (Panpharma), emc", "url": "https://www.medicines.org.uk/emc/product/12877/smpc", "opened": true},
+  {"title": "Gentamicin 40 mg/ml injection, SmPC (Wockhardt), emc", "url": "https://www.medicines.org.uk/emc/product/2394/smpc", "opened": true},
+  {"title": "Gentamicin 10 mg/ml injection, SmPC (Wockhardt), emc", "url": "https://www.medicines.org.uk/emc/product/2407/smpc", "opened": true},
+  {"title": "Genticin Injectable 40 mg/ml, SmPC (Advanz), emc", "url": "https://medicines.org.uk/emc/product/6553/smpc", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah, fatwa 12661 (injections)", "url": "https://www.dar-alifta.org/ar/fatwa/details/12661", "opened": true},
+  {"title": "International Islamic Fiqh Academy, resolution 93, 1997", "url": "https://iifa-aifi.org/en/32535.html", "opened": true},
+  {"title": "Drugs.com pregnancy: gentamicin (TGA D, old FDA D)", "url": "https://www.drugs.com/pregnancy/gentamicin.html", "opened": true},
+  {"title": "LactMed: gentamicin (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/gentamicin.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Dwaprices: Garamycin 80 mg/2 ml, Memphis for Schering Plough", "url": "https://www.dwaprices.com/med.php?id=5330", "opened": true},
+  {"title": "Dwaprices: Gentamicin 80 mg/2 ml, Memphis, and its equivalents", "url": "https://dwaprices.com/med.php?id=19718", "opened": true},
+  {"title": "Dwaprices: Gentamicin Sulphate CID 80 mg", "url": "https://www.dwaprices.com/med.php?id=19723", "opened": true}
+ ],
+ "unsure": [
+  "UK products differ on infusion time: Wockhardt says no longer than 20 minutes, Panpharma 20 to 30 and up to 60 minutes for once-daily dosing. The chapter follows Panpharma, which covers once-daily dosing.",
+  "The mechanism line for myasthenia (neuromuscular blockade) also stands on the existing page."
+ ],
+ "checked": []
+}

@@ -1,0 +1,666 @@
+{
+ "id": "dr_tki",
+ "admin": [
+  {
+   "t": "**Lenvatinib:** once daily at the same time, with or without food. Swallow whole, or disperse the unopened capsules in water, milk or apple juice. Skip a dose that is more than 12 hours late.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Sorafenib:** without food or with a low or moderate fat meal. If the meal is rich in fat, take it at least 1 hour before or 2 hours after.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "**Cabozantinib:** empty stomach, nothing to eat from 2 hours before until 1 hour after. Swallow whole.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "**Dabrafenib with trametinib:** at least 1 hour before or 2 hours after a meal, with water. Dabrafenib doses are about 12 hours apart; trametinib goes with one of them. Pause treatment if the temperature reaches 38 C.",
+   "src": [
+    5,
+    6
+   ]
+  },
+  {
+   "t": "**Selpercatinib, vandetanib, larotrectinib, entrectinib:** with or without food. Selpercatinib needs a meal if the patient is on a proton pump inhibitor. No grapefruit with larotrectinib or entrectinib.",
+   "src": [
+    3,
+    4,
+    7,
+    8
+   ]
+  },
+  {
+   "t": "**Before elective surgery:** stop cabozantinib at least 28 days before, dental extractions included, and vandetanib at least 4 weeks. By the US labels, stop sorafenib at least 10 days, and lenvatinib and selpercatinib at least 1 week before. Restart only when the wound has healed, and not within 2 weeks of major surgery.",
+   "src": [
+    0,
+    1,
+    2,
+    4,
+    29,
+    27,
+    28,
+    30
+   ]
+  }
+ ],
+ "ramadan": [
+  {
+   "name": "Lenvatinib, vandetanib, entrectinib",
+   "v": "care",
+   "label": "Once a night, same time",
+   "note": "One daily dose, with or without food, so Iftar or Suhoor both work. Diarrhoea and dehydration on lenvatinib can lead to kidney failure, so fasting is unwise if either is present.",
+   "src": [
+    0,
+    4,
+    8,
+    12
+   ]
+  },
+  {
+   "name": "Cabozantinib",
+   "v": "care",
+   "label": "At sunset, meal 1 hour later",
+   "note": "One daily dose on an empty stomach. Swallow it with water at sunset and eat an hour later, or take it at least 2 hours after the evening meal and eat nothing for an hour.",
+   "src": [
+    2,
+    12
+   ]
+  },
+  {
+   "name": "Sorafenib",
+   "v": "care",
+   "label": "Iftar and Suhoor, light meals",
+   "note": "Two daily doses. A fatty Iftar means taking the tablets 1 hour before or 2 hours after it. The gap between doses becomes uneven.",
+   "src": [
+    1,
+    12
+   ]
+  },
+  {
+   "name": "Selpercatinib, larotrectinib",
+   "v": "care",
+   "label": "Iftar and Suhoor",
+   "note": "Two daily doses, with or without food. The gap between doses becomes uneven, so watch for side effects.",
+   "src": [
+    3,
+    7,
+    12
+   ]
+  },
+  {
+   "name": "Dabrafenib with trametinib",
+   "v": "care",
+   "label": "Fits the fast poorly",
+   "note": "Dabrafenib needs about 12 hours between doses and an empty stomach, which a short night does not allow. Fever is common on the combination and can bring dehydration. Advise against fasting.",
+   "src": [
+    5,
+    6,
+    12
+   ]
+  }
+ ],
+ "ramadan_more": [
+  {
+   "t": "**Who should not fast:** anyone with diarrhoea, vomiting, fever or symptoms from the cancer. The sick are exempt and make up the days later.",
+   "src": [
+    0,
+    6,
+    12
+   ]
+  },
+  {
+   "t": "**Anaplastic cancer:** start treatment at once; never wait for the end of the month.",
+   "src": [
+    11,
+    12
+   ]
+  }
+ ],
+ "preg": [
+  {
+   "name": "Lenvatinib",
+   "v": "no",
+   "label": "Avoid",
+   "note": "Teratogenic in animals; no human data. Highly effective contraception during treatment and for at least 1 month after; add a barrier method to the pill. Australian category D.",
+   "src": [
+    0,
+    13
+   ]
+  },
+  {
+   "name": "Sorafenib",
+   "v": "no",
+   "label": "Avoid",
+   "note": "Harmful to the fetus in animals. The UK product information asks for contraception during treatment and gives no interval afterwards; the US label says 6 months after the last dose for women and 3 months for men. Australian category D.",
+   "src": [
+    1,
+    27,
+    14
+   ]
+  },
+  {
+   "name": "Cabozantinib",
+   "v": "no",
+   "label": "Avoid",
+   "note": "Contraception for women and men during treatment and for at least 4 months after; add a barrier method to the pill. Australian category D.",
+   "src": [
+    2,
+    15
+   ]
+  },
+  {
+   "name": "Selpercatinib",
+   "v": "no",
+   "label": "Avoid",
+   "note": "No human data. Contraception for women and men during treatment and for at least 1 week after.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "name": "Vandetanib",
+   "v": "no",
+   "label": "Avoid",
+   "note": "Toxic to the embryo in rats. Contraception during treatment and for at least 4 months after for women; the US label asks the same of men. Australian category D.",
+   "src": [
+    4,
+    28,
+    16
+   ]
+  },
+  {
+   "name": "Dabrafenib with trametinib",
+   "v": "no",
+   "label": "Avoid",
+   "note": "Contraception during treatment and for 16 weeks after the last trametinib dose (2 weeks after dabrafenib alone). Use a non-hormonal method, because dabrafenib can make hormonal ones fail. Australian category D.",
+   "src": [
+    5,
+    6,
+    9,
+    17,
+    18
+   ]
+  },
+  {
+   "name": "Larotrectinib, entrectinib",
+   "v": "no",
+   "label": "Avoid",
+   "note": "Pregnancy test before starting. Larotrectinib: contraception for at least 1 month after the last dose, women and men. Entrectinib: at least 5 weeks for women and 3 months for men. Add a barrier method to the pill.",
+   "src": [
+    7,
+    8
+   ]
+  }
+ ],
+ "preg_more": [
+  {
+   "t": "**Fertility:** selpercatinib, cabozantinib and dabrafenib may impair it. Discuss preservation before starting.",
+   "src": [
+    2,
+    3,
+    5
+   ]
+  }
+ ],
+ "lact": [
+  {
+   "name": "Lenvatinib",
+   "v": "no",
+   "label": "Contraindicated",
+   "note": "No human milk data; found in rat milk. US advice is to wait at least 1 week after the last dose.",
+   "src": [
+    0,
+    21
+   ]
+  },
+  {
+   "name": "Sorafenib",
+   "v": "no",
+   "label": "Do not breastfeed",
+   "note": "No milk data. The UK product information gives no interval; US advice is 2 weeks after the last dose.",
+   "src": [
+    1,
+    22
+   ]
+  },
+  {
+   "name": "Cabozantinib",
+   "v": "no",
+   "label": "Stop, then wait 4 months",
+   "note": "Not during treatment, nor for at least 4 months after the last dose.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "name": "Selpercatinib",
+   "v": "no",
+   "label": "Stop, then wait 1 week",
+   "note": "Not during treatment, nor for at least 1 week after the last dose.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "name": "Vandetanib",
+   "v": "no",
+   "label": "Stop, then wait 4 months",
+   "note": "Contraindicated during treatment. The UK product information gives no interval; the US label says 4 months after the last dose.",
+   "src": [
+    4,
+    28
+   ]
+  },
+  {
+   "name": "Dabrafenib with trametinib",
+   "v": "no",
+   "label": "Do not breastfeed",
+   "note": "No milk data. The UK product information gives no interval; US advice is 2 weeks after dabrafenib and 4 months after trametinib.",
+   "src": [
+    5,
+    6,
+    17,
+    18
+   ]
+  },
+  {
+   "name": "Larotrectinib, entrectinib",
+   "v": "no",
+   "label": "Do not breastfeed",
+   "note": "Larotrectinib: wait 3 days after the last dose (US advice 1 week). Entrectinib: stop during treatment; the UK product information gives no interval, US advice is 7 days.",
+   "src": [
+    7,
+    8,
+    19,
+    20
+   ]
+  }
+ ],
+ "cond": [
+  {
+   "name": "G6PD deficiency",
+   "v": "care",
+   "label": "Care with dabrafenib",
+   "note": "Dabrafenib carries a sulfonamide group, and its US label asks for monitoring for haemolytic anaemia. CPIC makes no recommendation for dabrafenib or trametinib. The others are not in its risk table, and their product information gives no warning.",
+   "src": [
+    0,
+    1,
+    2,
+    4,
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "care",
+   "label": "Control it first",
+   "note": "Normalise it before lenvatinib, cabozantinib or selpercatinib. On lenvatinib check after 1 week, every 2 weeks for 2 months, then monthly. Sorafenib, vandetanib and trametinib raise it too.",
+   "src": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "care",
+   "label": "Check glucose",
+   "note": "Sorafenib can cause hypoglycaemia. Dabrafenib can raise glucose. Vandetanib raises metformin levels, so a lower metformin dose may be needed.",
+   "src": [
+    1,
+    4,
+    9
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "care",
+   "label": "Depends on the drug",
+   "note": "Lenvatinib: start at 14 mg if severe. Cabozantinib: not if severe. Vandetanib: start at 200 mg when clearance is 30 to 49 ml/min, not below 30. Sorafenib, selpercatinib and larotrectinib: no change short of dialysis.",
+   "src": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    7
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "care",
+   "label": "Depends on the drug",
+   "note": "Child-Pugh C: lenvatinib starts at 14 mg, selpercatinib is 80 mg twice daily, cabozantinib is not recommended. Larotrectinib: halve the starting dose in B or C. Vandetanib: not if bilirubin is above 1.5 times the limit.",
+   "src": [
+    0,
+    2,
+    3,
+    4,
+    7
+   ]
+  },
+  {
+   "name": "Long QT",
+   "v": "no",
+   "label": "Vandetanib contraindicated",
+   "note": "Never vandetanib in congenital long QT or a QTc above 480 ms. Avoid entrectinib above 450 ms, and start selpercatinib only at 470 ms or less. Use lenvatinib, sorafenib and cabozantinib with ECG and electrolyte checks.",
+   "src": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    8
+   ]
+  },
+  {
+   "name": "Heart disease",
+   "v": "care",
+   "label": "Check the ejection fraction",
+   "note": "Trametinib: echocardiogram before, at 1 month, then about every 3 months. Entrectinib, lenvatinib and vandetanib can cause heart failure. Sorafenib is linked to cardiac ischaemia.",
+   "src": [
+    0,
+    1,
+    4,
+    6,
+    8
+   ]
+  },
+  {
+   "name": "Bleeding disorder",
+   "v": "care",
+   "label": "High bleeding risk",
+   "note": "Do not give cabozantinib to a patient who has, or is at risk of, severe haemorrhage. Fatal bleeds occur with lenvatinib and trametinib; anticoagulants and antiplatelets may add to the risk with trametinib.",
+   "src": [
+    0,
+    2,
+    6
+   ]
+  }
+ ],
+ "egypt": [
+  {
+   "drug": "lenvatinib",
+   "n": "Lenvima",
+   "co": "Eisai, Multipharma",
+   "form": "capsules 4 and 10 mg",
+   "src": [
+    23
+   ]
+  },
+  {
+   "drug": "sorafenib",
+   "n": "Nexavar",
+   "co": "Bayer",
+   "form": "tablets 200 mg",
+   "src": [
+    24
+   ]
+  },
+  {
+   "drug": "cabozantinib",
+   "n": "Cabometyx",
+   "co": "Takeda",
+   "form": "tablets 20, 40 and 60 mg",
+   "src": [
+    25
+   ]
+  },
+  {
+   "drug": "selpercatinib",
+   "n": "Retevmo",
+   "co": "Eli Lilly",
+   "form": "capsules 40 and 80 mg",
+   "src": [
+    26
+   ]
+  }
+ ],
+ "egypt_note": "Being listed is no proof of stock: confirm with the oncology pharmacy. No Egyptian listing was found for vandetanib, dabrafenib, trametinib, larotrectinib or entrectinib.",
+ "glance": {
+  "Pregnancy": "Avoid all; contraception after the last dose runs from 1 week (selpercatinib) to 6 months (women on sorafenib, US label)",
+  "Breastfeeding": "Do not breastfeed; the wait after the last dose depends on the drug",
+  "Ramadan": "Once-daily drugs fit the night; dabrafenib fits poorly, and patients who are unwell should not fast"
+ },
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {
+   "title": "Lenvatinib 10 mg capsules, SmPC (Eisai), emc",
+   "url": "https://www.medicines.org.uk/emc/product/7881/smpc",
+   "opened": true
+  },
+  {
+   "title": "Nexavar (sorafenib), SmPC (Bayer), emc",
+   "url": "https://www.medicines.org.uk/emc/product/226/smpc",
+   "opened": true
+  },
+  {
+   "title": "Cabometyx (cabozantinib), SmPC (Ipsen), emc",
+   "url": "https://www.medicines.org.uk/emc/product/4331",
+   "opened": true
+  },
+  {
+   "title": "Retsevmo (selpercatinib), SmPC (Lilly), emc",
+   "url": "https://www.medicines.org.uk/emc/product/12195/smpc",
+   "opened": true
+  },
+  {
+   "title": "Caprelsa (vandetanib), SmPC (Sanofi), emc",
+   "url": "https://www.medicines.org.uk/emc/product/3944",
+   "opened": true
+  },
+  {
+   "title": "Tafinlar (dabrafenib), SmPC (Novartis), emc",
+   "url": "https://www.medicines.org.uk/emc/product/5190/smpc",
+   "opened": true
+  },
+  {
+   "title": "Trametinib, SmPC (Novartis), emc",
+   "url": "https://www.medicines.org.uk/emc/product/5072/smpc",
+   "opened": true
+  },
+  {
+   "title": "Vitrakvi (larotrectinib), SmPC (Bayer), emc",
+   "url": "https://www.medicines.org.uk/emc/product/12101/smpc",
+   "opened": true
+  },
+  {
+   "title": "Rozlytrek (entrectinib), SmPC (Roche), emc",
+   "url": "https://www.medicines.org.uk/emc/product/11686/smpc",
+   "opened": true
+  },
+  {
+   "title": "Tafinlar, US prescribing information (Drugs.com)",
+   "url": "https://drugs.com/pro/tafinlar.html",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "International Islamic Fiqh Academy, resolution 93, 1997",
+   "url": "https://iifa-aifi.org/en/32535.html",
+   "opened": true
+  },
+  {
+   "title": "Aadil et al., BMJ 2004",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: lenvatinib",
+   "url": "https://www.drugs.com/pregnancy/lenvatinib.html",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: sorafenib",
+   "url": "https://www.drugs.com/pregnancy/sorafenib.html",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: cabozantinib",
+   "url": "https://www.drugs.com/pregnancy/cabozantinib.html",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: vandetanib",
+   "url": "https://www.drugs.com/pregnancy/vandetanib.html",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: dabrafenib",
+   "url": "https://www.drugs.com/pregnancy/dabrafenib.html",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: trametinib",
+   "url": "https://www.drugs.com/pregnancy/trametinib.html",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: larotrectinib",
+   "url": "https://www.drugs.com/pregnancy/larotrectinib.html",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: entrectinib",
+   "url": "https://www.drugs.com/pregnancy/entrectinib.html",
+   "opened": true
+  },
+  {
+   "title": "Lactation summary (Drugs.com): lenvatinib",
+   "url": "https://www.drugs.com/breastfeeding/lenvatinib.html",
+   "opened": true
+  },
+  {
+   "title": "Lactation summary (Drugs.com): sorafenib",
+   "url": "https://www.drugs.com/breastfeeding/sorafenib.html",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Lenvima, Eisai",
+   "url": "https://dwaprices.com/med.php?id=21701",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Nexavar, Bayer",
+   "url": "https://dwaprices.com/med.php?id=8807",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Cabometyx, Takeda",
+   "url": "https://www.dwaprices.com/med.php?id=27993",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Retevmo, Lilly",
+   "url": "https://dwaprices.com/med.php?id=4577",
+   "opened": true
+  },
+  {
+   "title": "Nexavar, US prescribing information (Drugs.com)",
+   "url": "https://www.drugs.com/pro/nexavar.html",
+   "opened": true
+  },
+  {
+   "title": "Caprelsa, US prescribing information (Drugs.com)",
+   "url": "https://drugs.com/pro/caprelsa.html",
+   "opened": true
+  },
+  {
+   "title": "Lenvima, US prescribing information (Drugs.com)",
+   "url": "https://drugs.com/pro/lenvima.html",
+   "opened": true
+  },
+  {
+   "title": "Retevmo, US prescribing information, 2026",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/213246s017lbl.pdf",
+   "opened": true
+  }
+ ],
+ "unsure": [
+  "Dabrafenib and G6PD: the warning is in the US label; the part of the UK SmPC that could be read did not show one.",
+  "No Australian category was seen for selpercatinib, larotrectinib or entrectinib.",
+  "Generic sorafenib (Soranib) is marked as an illegal import on Dwaprices, so it is left out.",
+  "Dwaprices names Takeda for Cabometyx and shows no real price for it.",
+  "Surgery: the intervals for lenvatinib, sorafenib and selpercatinib, and the 2 weeks after major surgery, come from the US labels; the UK SmPCs opened give no number for them.",
+  "Sorafenib: the Drugs.com pregnancy page still shows an older interval of 2 weeks for both sexes; the current US label was followed.",
+  "Sorafenib, vandetanib, entrectinib, dabrafenib and trametinib: the UK SmPC gives no breastfeeding interval after the last dose; the US figure is shown."
+ ],
+ "checked": [
+  {
+   "was": "preg, Sorafenib. note: Harmful to the fetus in animals. Effective contraception during treatment; the UK product information gives no interval afterwards, and US advice is at least 2 weeks for women and men. Australian category D.",
+   "now": "note: Harmful to the fetus in animals. The UK product information asks for contraception during treatment and gives no interval afterwards; the US label says 6 months after the last dose for women and 3 months for men. Australian category D.",
+   "why": "The US interval of 2 weeks was wrong for women and men: the current US label says 6 months and 3 months. Two weeks is the breastfeeding interval.",
+   "src": [
+    27,
+    1
+   ]
+  },
+  {
+   "was": "preg, Vandetanib. note: Toxic to the embryo in rats. Contraception for women during treatment and for at least 4 months after. Australian category D.",
+   "now": "note: Toxic to the embryo in rats. Contraception during treatment and for at least 4 months after for women; the US label asks the same of men. Australian category D.",
+   "why": "The US label asks the same interval of men; the UK text names women only.",
+   "src": [
+    4,
+    28,
+    16
+   ]
+  },
+  {
+   "was": "lact, Vandetanib. label: Contraindicated; note: The product information gives no interval after the last dose.",
+   "now": "label: Stop, then wait 4 months; note: Contraindicated during treatment. The UK product information gives no interval; the US label says 4 months after the last dose.",
+   "why": "An interval does exist: the US label says 4 months after the last dose.",
+   "src": [
+    28,
+    4
+   ]
+  },
+  {
+   "was": "admin, 5. t: **Before surgery:** stop cabozantinib at least 28 days before, dental extractions included. Consider at least 4 weeks for vandetanib. Pause lenvatinib and sorafenib too; no fixed interval is given. Restart only when the wound has healed.",
+   "now": "t: **Before elective surgery:** stop cabozantinib at least 28 days before, dental extractions included, and vandetanib at least 4 weeks. By the US labels, stop sorafenib at least 10 days, and lenvatinib and selpercatinib at least 1 week before. Restart only when the wound has healed, and not within 2 weeks of major surgery.",
+   "why": "The US labels do give intervals for lenvatinib, sorafenib and selpercatinib, and the page warns against operating without stopping lenvatinib.",
+   "src": [
+    29,
+    27,
+    28,
+    2,
+    4,
+    30
+   ]
+  },
+  {
+   "was": "glance, Pregnancy. Avoid all; contraception from 1 week (selpercatinib) to 16 weeks (trametinib) after the last dose",
+   "now": "Avoid all; contraception after the last dose runs from 1 week (selpercatinib) to 6 months (women on sorafenib, US label)",
+   "why": "16 weeks was not the longest: cabozantinib and vandetanib need 4 months, sorafenib 6 months in the US label.",
+   "src": [
+    27,
+    2,
+    4
+   ]
+  },
+  {
+   "was": "cond, G6PD deficiency. note: Dabrafenib carries a sulfonamide group, and its US label asks for monitoring for haemolytic anaemia. CPIC makes no recommendation for dabrafenib or trametinib. The others are not assessed there, and their product information gives no warning.",
+   "now": "note: Dabrafenib carries a sulfonamide group, and its US label asks for monitoring for haemolytic anaemia. CPIC makes no recommendation for dabrafenib or trametinib. The others are not in its risk table, and their product information gives no warning.",
+   "why": "Agreed wording for drugs missing from the CPIC table.",
+   "src": [
+    10
+   ]
+  }
+ ]
+}

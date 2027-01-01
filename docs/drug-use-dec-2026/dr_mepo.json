@@ -1,0 +1,64 @@
+{
+ "id": "dr_mepo",
+ "admin": [
+  {"t": "**Mepolizumab and benralizumab:** under the skin of the thigh or abdomen, or the upper arm if someone else injects. Avoid bruised, tender or hard skin.", "src": [0, 1]},
+  {"t": "**Warm them first:** take the pen out of the fridge about 30 minutes before. Do not shake or heat it.", "src": [0, 1]},
+  {"t": "**300 mg of mepolizumab (EGPA):** split it over several injections, at least 5 cm apart.", "src": [0]},
+  {"t": "**Reslizumab:** dilute in 50 ml of sodium chloride 0.9% and infuse over 20 to 50 minutes through a 0.2 micrometre filter. Never give it as a bolus or undiluted.", "src": [2]},
+  {"t": "**After the dose:** watch for allergy. Reslizumab reactions come during or within 20 minutes of the infusion; the others within hours, sometimes days.", "src": [2, 0, 1]},
+  {"t": "**Keep the steroids going:** taper them slowly under supervision, never abruptly. None of these drugs treats an acute asthma attack.", "src": [0, 1]}
+ ],
+ "ramadan": [
+  {"name": "Mepolizumab, benralizumab", "v": "ok", "label": "Fast not broken", "note": "An injection under the skin does not break the fast. Give it on the planned day.", "src": [3, 4, 0]},
+  {"name": "Reslizumab", "v": "ok", "label": "Fast not broken", "note": "A drug given into a vein does not break the fast, as long as it is not a nutritional fluid.", "src": [3, 4, 2]}
+ ],
+ "preg": [
+  {"name": "Mepolizumab", "v": "care", "label": "Better avoided unless needed", "note": "Too few human data; animal studies show no harm. Use it only if the benefit outweighs the risk. Australian category B1.", "src": [0, 5, 6]},
+  {"name": "Benralizumab", "v": "care", "label": "Better avoided unless needed", "note": "Too few human data. Use it only if the benefit outweighs the risk. Australian category B1.", "src": [1, 6, 7]},
+  {"name": "Reslizumab", "v": "care", "label": "Better avoided unless needed", "note": "Too few human data; animal studies show no harm. It stays in the body for a long time.", "src": [2]}
+ ],
+ "lact": [
+  {"name": "Mepolizumab", "v": "care", "label": "Possibly acceptable", "note": "No human data, but a large antibody should reach the milk in very low amounts. Waiting 2 weeks after birth lowers transfer.", "src": [8, 0]},
+  {"name": "Benralizumab", "v": "info", "label": "No data", "note": "Passage into milk is unknown. Weigh the benefit of breastfeeding against that of the drug.", "src": [1]},
+  {"name": "Reslizumab", "v": "care", "label": "Not in the first days after birth", "note": "Passage into human milk is unknown. A risk in the first few days cannot be excluded; later use may be appropriate.", "src": [2]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "None is in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [9, 0, 1, 2, 8]},
+  {"name": "High blood pressure", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [0, 1]},
+  {"name": "Diabetes", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [0, 1]},
+  {"name": "Kidney disease", "v": "ok", "label": "No dose change", "note": "No adjustment is needed for any of the three.", "src": [0, 1, 2]},
+  {"name": "Liver disease", "v": "ok", "label": "No dose change", "note": "No adjustment is needed for any of the three.", "src": [0, 1, 2]},
+  {"name": "Worm infection", "v": "care", "label": "Treat before starting", "note": "If an infection during treatment does not respond, pause the drug until it clears.", "src": [0, 1, 2]},
+  {"name": "Severe EGPA", "v": "care", "label": "Benralizumab not studied", "note": "It has not been studied in life-threatening or organ-threatening EGPA.", "src": [1]}
+ ],
+ "egypt": [
+  {"drug": "Mepolizumab", "n": "Nucala", "co": "GSK", "form": "vial 100 mg", "src": [10, 11]},
+  {"drug": "Benralizumab", "n": "Fasenra", "co": "AstraZeneca", "form": "pre-filled pen 30 mg/1 ml", "src": [12]}
+ ],
+ "egypt_note": "Nucala was launched in Egypt for severe asthma; a licence for nasal polyps there was not confirmed. No reslizumab brand could be confirmed on the Egyptian market.",
+ "glance": {"Pregnancy": "Limited data; better avoided unless the benefit outweighs the risk", "Breastfeeding": "Little or no data; mepolizumab possibly acceptable", "Ramadan": "Injections and infusions do not break the fast"},
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {"title": "Nucala 100 mg pre-filled pen, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/10564/smpc", "opened": true},
+  {"title": "Fasenra 30 mg pre-filled pen, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/10559/smpc", "opened": true},
+  {"title": "Cinqaero (reslizumab), EU product information", "url": "https://ec.europa.eu/health/documents/community-register/2017/20170428137621/anx_137621_en.pdf", "opened": true},
+  {"title": "International Islamic Fiqh Academy, resolution 93, 1997", "url": "https://iifa-aifi.org/en/32535.html", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah: injections in fasting (fatwa 12661)", "url": "https://www.dar-alifta.org/ar/fatwa/details/12661", "opened": true},
+  {"title": "Drugs.com pregnancy: mepolizumab (TGA B1)", "url": "https://www.drugs.com/pregnancy/mepolizumab.html", "opened": true},
+  {"title": "Sitek et al., risks and safety of biologics, World Allergy Organ J 2023", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9853370/", "opened": true},
+  {"title": "Drugs.com pregnancy: benralizumab", "url": "https://www.drugs.com/pregnancy/benralizumab.html", "opened": true},
+  {"title": "LactMed: mepolizumab (Drugs.com copy)", "url": "https://drugs.com/breastfeeding/mepolizumab.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Ahram Online: GSK launches Nucala in Egypt", "url": "https://english.ahram.org.eg/News/586205.aspx", "opened": true},
+  {"title": "Dwaprices: Nucala 100 mg vial", "url": "https://dwaprices.com/med.php?id=4228", "opened": true},
+  {"title": "Dwaprices: Fasenra 30 mg pen", "url": "https://dwaprices.com/med.php?id=31998", "opened": true}
+ ],
+ "unsure": [
+  "No fatwa names biologic injections; the general rulings on injections are used.",
+  "The page lists only mepolizumab for EGPA; the UK product information of Fasenra also covers benralizumab 30 mg every 4 weeks for EGPA. Not proposed as a fix because the page is not wrong."
+ ],
+ "checked": [
+  {"was": "None is among the drugs assessed in the CPIC guideline", "now": "None is in the risk table of the CPIC guideline", "why": "Agreed wording: the full drug list of the guideline is in a supplement that could not be opened.", "src": [8]}
+ ]
+}

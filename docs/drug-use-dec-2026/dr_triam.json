@@ -1,0 +1,68 @@
+{
+ "id": "dr_triam",
+ "admin": [
+  {"t": "**Shake the vial** to an even suspension, draw up and inject without delay so that the crystals do not settle. Discard it if it has clumped after freezing.", "src": [0]},
+  {"t": "**Skin lesions:** use a tuberculin syringe with a 23 to 25 gauge needle and inject into the lesion itself, at points at least 1 cm apart.", "src": [0]},
+  {"t": "**Limits for the 10 mg/ml strength in the skin:** usually 2 to 3 mg a site, at most 5 mg a site and 30 mg in one session.", "src": [1]},
+  {"t": "**Never** into a vein, the eye, the epidural space or the spinal canal. Injection into the turbinates or about the head has caused blindness.", "src": [1, 2]},
+  {"t": "**Do not mix** it with other medicines in the syringe, according to the UK product information.", "src": [1, 2]},
+  {"t": "**Benzyl alcohol:** the UK products contain it, so do not give them to newborn or premature babies. Check the pack before treating a child under 3 years.", "src": [1, 2]}
+ ],
+ "ramadan": [
+  {"name": "", "v": "ok", "label": "Fast not broken", "note": "Dar al-Ifta rules that injections into skin or muscle do not break the fast. Keloid sessions can go on at the usual interval.", "src": [3]}
+ ],
+ "ramadan_more": [
+  {"t": "**Vocal fold or airway injection in the clinic:** book it after Iftar, because the throat is sprayed with anaesthetic and fluid may be swallowed.", "src": [4]}
+ ],
+ "preg": [
+  {"name": "", "v": "care", "label": "Postpone if not urgent", "note": "It crosses the placenta, and no human data describe the risk of the injection. Repeated or long use may slow growth. A keloid can usually wait until after delivery. Australian category A; old US letter C.", "src": [1, 5, 0]}
+ ],
+ "lact": [
+  {"name": "", "v": "ok", "label": "Compatible", "note": "LactMed expects no harm to the baby from local injections.", "src": [6]}
+ ],
+ "lact_more": [
+  {"t": "**Milk supply:** it fell sharply in a mother given a high-dose depot injection, and recovered with treatment.", "src": [7, 6]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [8, 1, 2]},
+  {"name": "High blood pressure", "v": "care", "label": "Caution with large doses", "note": "Listed as a caution for systemic steroid. The more is injected in total, the more reaches the blood.", "src": [1, 0]},
+  {"name": "Diabetes", "v": "care", "label": "Monitor glucose", "note": "Absorbed steroid can raise glucose, mainly with large or repeated doses. Drug doses may need adjusting.", "src": [0, 1]},
+  {"name": "Kidney disease", "v": "care", "label": "Caution", "note": "Listed as a caution because of salt retention; no dose change is given.", "src": [0, 1]},
+  {"name": "Liver disease", "v": "care", "label": "Caution", "note": "Liver failure is a caution, and cirrhosis increases the effect.", "src": [2, 0]},
+  {"name": "Glaucoma", "v": "care", "label": "Caution", "note": "Steroids can raise eye pressure. Take special care with injections on the face and head.", "src": [1, 2]},
+  {"name": "Tuberculosis", "v": "care", "label": "Caution", "note": "Latent tuberculosis is listed as a caution.", "src": [1, 2]}
+ ],
+ "egypt": [
+  {"drug": "", "n": "Kenacort-A", "co": "", "form": "vial 40 mg/ml", "src": [9]},
+  {"drug": "", "n": "Epirelefan", "co": "EIPICO", "form": "ampoule 40 mg/ml", "src": [10]},
+  {"drug": "", "n": "Amcinol", "co": "", "form": "ampoule 40 mg/ml", "src": [9]},
+  {"drug": "", "n": "Triacetocort", "co": "AIT", "form": "vial 40 mg/ml", "src": [11]},
+  {"drug": "", "n": "Triamcinolone acetonide", "co": "T3A Pharma", "form": "vial 40 mg/ml", "src": [12]}
+ ],
+ "egypt_note": "All the injections found are 40 mg/ml; no 10 mg/ml product could be confirmed. Stock changes from month to month: confirm the name and strength with the pharmacy.",
+ "glance": {"Pregnancy": "Postpone if not urgent", "Breastfeeding": "Compatible; a large dose can reduce the milk supply", "Ramadan": "A skin injection does not break the fast"},
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {"title": "Kenalog-10 injection, US label", "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2014/012041s042lbl.pdf", "opened": true},
+  {"title": "Adcortyl Intra-articular/Intradermal 10 mg/ml, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/1410/smpc", "opened": true},
+  {"title": "Kenalog 40 mg/ml, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/6748/smpc", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah: injections and fasting (12661)", "url": "https://www.dar-alifta.org/ar/fatwa/details/12661", "opened": true},
+  {"title": "International Islamic Fiqh Academy, resolution 93", "url": "https://iifa-aifi.org/en/32535.html", "opened": true},
+  {"title": "Drugs.com pregnancy: triamcinolone (TGA A)", "url": "https://www.drugs.com/pregnancy/triamcinolone.html", "opened": true},
+  {"title": "LactMed: triamcinolone (PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/30000183/", "opened": true},
+  {"title": "Loss of milk supply after triamcinolone, Breastfeed Rev 2012", "url": "https://pubmed.ncbi.nlm.nih.gov/22724311/", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Dwaprices: Kenacort-A and its equivalents", "url": "https://www.dwaprices.com/med.php?id=6839", "opened": true},
+  {"title": "Dwaprices: Epirelefan", "url": "https://www.dwaprices.com/med.php?id=18448", "opened": true},
+  {"title": "Dwaprices: Triacetocort", "url": "https://dwaprices.com/med.php?id=7797", "opened": true},
+  {"title": "Dwaprices: Triamcinolone acetonide T3A", "url": "https://dwaprices.com/med.php?id=28461", "opened": true}
+ ],
+ "unsure": [
+  "CPIC: the supplement with the full list of reviewed drugs could not be opened; the main table does not name triamcinolone.",
+  "The UK product information limits use to the joint, muscle and skin; injection into the larynx or trachea is off label and no source on its fasting status was found.",
+  "Dwaprices gives an old company name (SmithKline Beecham) for Kenacort-A, so the company is left blank.",
+  "The page advises keloid injections every 4 to 6 weeks; the UK SmPC allows repeats every 1 or 2 weeks if needed and the US label weekly or less often. No fix proposed: the page interval is within the US wording."
+ ],
+ "checked": []
+}

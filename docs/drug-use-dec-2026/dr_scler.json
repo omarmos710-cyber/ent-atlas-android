@@ -1,0 +1,86 @@
+{
+ "id": "dr_scler",
+ "admin": [
+  {"t": "**Technique:** puncture the cyst under ultrasound, aspirate the fluid, then inject the agent into the empty cyst. Most children need a general anaesthetic.", "src": [0, 1]},
+  {"t": "**OK-432:** dissolve in saline to 0.01 mg/ml, at most 0.2 mg in a session, with 6 to 12 weeks between sessions. Fever starts about six hours later and settles with paracetamol.", "src": [0, 1]},
+  {"t": "**Doxycycline in infants:** one expert review advises no more than 250 to 300 mg per instillation. Hypoglycaemia and metabolic acidosis have occurred in newborns and infants, so check glucose and acid-base.", "src": [2]},
+  {"t": "**Bleomycin, two kinds of unit:** 1 USP unit is 1000 IU. One cited series allows 0.5 USP units/kg (500 IU/kg) a session in children and 15 USP units (15 000 IU) in adults. Warn the anaesthetist, now and for later operations: high inspired oxygen increases lung damage.", "src": [1, 3, 16, 17]},
+  {"t": "**Detergent sclerosants:** confirm the needle position with duplex ultrasound. Injection into an artery can cost a limb, and leakage causes necrosis. Do not mix with heparin; keep resuscitation equipment ready.", "src": [4]},
+  {"t": "**Afterwards:** watch the airway closely when the lesion lies near the mouth, pharynx or larynx. Swelling has led to obstruction and tracheostomy.", "src": [1]}
+ ],
+ "ramadan": [
+  {"name": "", "v": "ok", "label": "Fast not broken", "note": "Dar al-Ifta rules that injections do not break the fast. Most patients are small children, or are fasted for an anaesthetic anyway.", "src": [5, 1]}
+ ],
+ "ramadan_more": [
+  {"t": "**Timing:** fever and swelling last for days, so an elective session is better booked outside Ramadan. With fever or airway swelling the patient should not fast.", "src": [0, 1, 6]}
+ ],
+ "preg": [
+  {"name": "Bleomycin", "v": "no", "label": "Avoid", "note": "It can harm the fetus. Men and women need contraception until six months after treatment. Australian category D.", "src": [3, 7]},
+  {"name": "Doxycycline", "v": "no", "label": "Avoid", "note": "In the second and third trimesters it can discolour the baby's teeth and slow bone growth. Australian category D.", "src": [8]},
+  {"name": "Sodium tetradecyl, polidocanol", "v": "no", "label": "Postpone until after birth", "note": "Safety is not established for sodium tetradecyl sulfate. Polidocanol foam is contraindicated.", "src": [4, 9]},
+  {"name": "Ethanol", "v": "no", "label": "Postpone until after birth", "note": "It has not been evaluated in pregnancy, and animal studies showed harm.", "src": [10]},
+  {"name": "OK-432", "v": "info", "label": "No data", "note": "Trials tested women for pregnancy before treatment. Postpone an elective session.", "src": [0]}
+ ],
+ "lact": [
+  {"name": "Bleomycin", "v": "no", "label": "Contraindicated", "note": "The product information forbids breastfeeding during treatment.", "src": [3]},
+  {"name": "Doxycycline", "v": "care", "label": "Single session acceptable", "note": "Short courses by mouth are accepted. Avoid repeated or prolonged use; watch the baby for a rash, diarrhoea or thrush.", "src": [8]},
+  {"name": "Sodium tetradecyl, polidocanol", "v": "care", "label": "No data", "note": "It is not known whether they reach the milk. Use sodium tetradecyl sulfate with caution; the polidocanol monograph advises against use.", "src": [4, 9]},
+  {"name": "Ethanol", "v": "care", "label": "Only after small doses", "note": "The US label, which covers up to 5 ml for a heart procedure, expects no significant rise in the mother's blood alcohol. Larger volumes used in malformations were not studied: wait until the alcohol has cleared.", "src": [10]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and the product information of bleomycin and sodium tetradecyl sulfate gives no warning.", "src": [11, 3, 4]},
+  {"name": "High blood pressure", "v": "care", "label": "Control it first", "note": "The polidocanol monograph asks for a careful decision if hypertension is uncontrolled. There is no caution for bleomycin or sodium tetradecyl sulfate.", "src": [9, 3, 4]},
+  {"name": "Diabetes", "v": "care", "label": "Control it first", "note": "Uncontrolled diabetes is a contraindication to sodium tetradecyl sulfate.", "src": [4]},
+  {"name": "Kidney disease", "v": "care", "label": "Reduce bleomycin", "note": "Bleomycin: 75% of the dose at GFR 10 to 50 ml/min and 50% below 10. Polidocanol foam is not recommended in dialysis.", "src": [3, 9]},
+  {"name": "Liver disease", "v": "care", "label": "Caution", "note": "It may increase the toxicity of bleomycin. Polidocanol has not been studied.", "src": [3, 9]},
+  {"name": "Penicillin allergy", "v": "no", "label": "Avoid OK-432", "note": "OK-432 is prepared with benzylpenicillin. Ask about allergy in every patient, and choose another agent if there is one.", "src": [1, 0]},
+  {"name": "Lung disease", "v": "no", "label": "Avoid bleomycin", "note": "Severely impaired lung function, lung infection and earlier bleomycin lung damage are contraindications.", "src": [3]},
+  {"name": "Clotting risk or patent foramen ovale", "v": "no", "label": "Avoid detergent sclerosants", "note": "Recent or likely thrombosis, which includes the combined pill, rules out sodium tetradecyl sulfate; acute thrombosis and thrombophilia rule out polidocanol. Foam is also excluded with a symptomatic patent foramen ovale.", "src": [4, 9]},
+  {"name": "Asthma", "v": "care", "label": "Control it first", "note": "Uncontrolled asthma is a contraindication to sodium tetradecyl sulfate. Take special care in any asthmatic or strongly allergic patient, and have treatment for anaphylaxis ready.", "src": [4]}
+ ],
+ "egypt": [
+  {"drug": "Bleomycin", "n": "Bleocip", "co": "Cipla, Star International", "form": "vial listed as 15 IU", "src": [12, 13]},
+  {"drug": "Polidocanol", "n": "Docavarico", "co": "Amoun", "form": "ampoules 10, 20 and 60 mg", "src": [14]}
+ ],
+ "egypt_note": "The Bleocip listing prints 15 IU, but vials of this size normally hold 15 USP units, which is 15 000 IU: read the label before you work out a dose. No brand of OK-432 (Picibanil) or sodium tetradecyl sulfate could be confirmed on the Egyptian market. Aethoxysklerol (polidocanol) is listed there only as an illegal import. Stock changes, so confirm with the pharmacy.",
+ "glance": {"Pregnancy": "Avoid bleomycin and doxycycline; postpone the others until after birth", "Breastfeeding": "Not with bleomycin; a single doxycycline session is acceptable; caution with the detergents", "Ramadan": "The injection does not break the fast; fever and swelling for days make an elective session better outside Ramadan"},
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {"title": "OK-432 trial NCT03427619, study document", "url": "https://cdn.clinicaltrials.gov/large-docs/19/NCT03427619/Prot_SAP_000.pdf", "opened": true},
+  {"title": "OK-432 for lymphatic malformations, clinical series (PMC9486752)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9486752", "opened": true},
+  {"title": "Commentary on sclerotherapy of lymphatic malformations, CVIR 2023", "url": "https://link.springer.com/content/pdf/10.1007/s00270-022-03344-3.pdf", "opened": true},
+  {"title": "Bleomycin, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/15505/smpc", "opened": true},
+  {"title": "Fibrovein (sodium tetradecyl sulfate), SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/7533/smpc", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah: skin, muscle and vein injections (fatwa 12661)", "url": "https://www.dar-alifta.org/ar/fatwa/details/12661", "opened": true},
+  {"title": "International Islamic Fiqh Academy, resolution 93, 1997", "url": "https://iifa-aifi.org/en/32535.html", "opened": true},
+  {"title": "Drugs.com pregnancy: bleomycin (TGA D)", "url": "https://www.drugs.com/pregnancy/bleomycin.html", "opened": true},
+  {"title": "Drugs.com pregnancy: doxycycline (TGA D)", "url": "https://www.drugs.com/pregnancy/doxycycline.html", "opened": true},
+  {"title": "Varithena (polidocanol foam), Canadian product monograph", "url": "https://pdf.hres.ca/dpd_pm/00041869.PDF", "opened": true},
+  {"title": "Dehydrated alcohol injection, US product information (Drugs.com)", "url": "https://www.drugs.com/pro/dehydrated-alcohol-injection.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Dwaprices: Bleocip and its equivalent", "url": "https://www.dwaprices.com/med.php?id=15372", "opened": true},
+  {"title": "Vezeeta Egypt: Bleocip", "url": "https://www.vezeeta.com/en-eg/pharmacy/bleocip-15-i-u-vial", "opened": true},
+  {"title": "Dwaprices: Docavarico and its equivalents", "url": "https://www.dwaprices.com/med.php?id=17746", "opened": true},
+  {"title": "Dwaprices: Aethoxysklerol, marked as an illegal import", "url": "https://dwaprices.com/med.php?id=13563", "opened": true},
+  {"title": "Florida Society of Clinical Oncology: bleomycin, 1 USP unit equals 1000 IU", "url": "https://flasco.org/update-national-shortage-bleomycin-sulfate-injection", "opened": true},
+  {"title": "Bleomycin 15 000 IU powder, SmPC, emc", "url": "https://www.medicines.org.uk/emc/medicine/44456/spc", "opened": true}
+ ],
+ "unsure": [
+  "Intralesional doses of bleomycin and doxycycline are off-label; pregnancy and milk data come from use by vein or mouth.",
+  "No licensed product information for OK-432 was found; facts come from a trial document and a clinical series.",
+  "The UK polidocanol SmPC page showed no text; the Canadian monograph is for varicose veins, as is that of sodium tetradecyl sulfate.",
+  "The US alcohol label is for septal ablation, not malformations.",
+  "Dwaprices gives two volumes for Docavarico 10 mg (2 ml and 5 ml), so only the milligrams are stated.",
+  "Bleocip: whether the vial holds 15 USP units (15 000 IU) was inferred from other 15-unit vials; its own label was not seen."
+ ],
+ "checked": [
+  {"was": "**Bleomycin:** a cited consensus allows 0.5 units/kg per session in children and 15 units in adults. Warn the anaesthetist, now and for later operations: high inspired oxygen increases lung damage.", "now": "**Bleomycin, two kinds of unit:** 1 USP unit is 1000 IU. One cited series allows 0.5 USP units/kg (500 IU/kg) a session in children and 15 USP units (15 000 IU) in adults. Warn the anaesthetist, now and for later operations: high inspired oxygen increases lung damage.", "why": "UK product information doses in IU, the series in USP units: a thousandfold error is possible.", "src": [1, 3, 16]},
+  {"was": "Ethanol [ok] Negligible exposure: The US label expects no significant rise in the mother's blood alcohol after doses up to 5 ml.", "now": "Ethanol [care] Only after small doses: The US label, which covers up to 5 ml for a heart procedure, expects no significant rise in the mother's blood alcohol. Larger volumes used in malformations were not studied: wait until the alcohol has cleared.", "why": "The label covers up to 5 ml for the heart; malformations may need more, so green was not justified.", "src": [10]},
+  {"was": "Asthma [care] Caution with detergents: Take special care in any asthmatic or strongly allergic patient, and have treatment for anaphylaxis ready.", "now": "Asthma [care] Control it first: Uncontrolled asthma is a contraindication to sodium tetradecyl sulfate. Take special care in any asthmatic or strongly allergic patient, and have treatment for anaphylaxis ready.", "why": "Uncontrolled asthma is listed among the contraindications.", "src": [4]},
+  {"was": "Clotting risk or patent foramen ovale [no] Avoid detergent foam: Recent thrombosis and high thrombosis risk, including the combined pill, rule out sodium tetradecyl sulfate. Foam is also excluded with a symptomatic patent foramen ovale.", "now": "Clotting risk or patent foramen ovale [no] Avoid detergent sclerosants: Recent or likely thrombosis, which includes the combined pill, rules out sodium tetradecyl sulfate; acute thrombosis and thrombophilia rule out polidocanol. Foam is also excluded with a symptomatic patent foramen ovale.", "why": "Thrombosis rules out the liquid as well as the foam.", "src": [4, 9]},
+  {"was": "G6PD deficiency [ok] No warning: The CPIC guideline lists none of these agents as a risk, and the product information of bleomycin and sodium tetradecyl sulfate gives no warning.", "now": "G6PD deficiency [ok] No warning: Not in the risk table of the CPIC guideline, and the product information of bleomycin and sodium tetradecyl sulfate gives no warning.", "why": "Agreed wording.", "src": [11, 3, 4]},
+  {"was": "Bleocip: vial 15 units", "now": "Bleocip: vial listed as 15 IU", "why": "The listing prints IU.", "src": [12]},
+  {"was": "No brand of OK-432 (Picibanil) or sodium tetradecyl sulfate could be confirmed on the Egyptian market. Aethoxysklerol (polidocanol) is listed there only as an illegal import. Stock changes, so confirm with the pharmacy.", "now": "The Bleocip listing prints 15 IU, but vials of this size normally hold 15 USP units, which is 15 000 IU: read the label before you work out a dose. No brand of OK-432 (Picibanil) or sodium tetradecyl sulfate could be confirmed on the Egyptian market. Aethoxysklerol (polidocanol) is listed there only as an illegal import. Stock changes, so confirm with the pharmacy.", "why": "Same unit trap on the Egyptian listing.", "src": [12, 16]}
+ ]
+}

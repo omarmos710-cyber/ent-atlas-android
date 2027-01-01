@@ -1,0 +1,76 @@
+{
+ "id": "dr_dexa",
+ "admin": [
+  {"t": "**Intravenous:** inject slowly, over several minutes. Rapid injection of very large doses has caused cardiovascular collapse.", "src": [0]},
+  {"t": "**Perineal burning:** warn an awake patient of a short burning or tingling in the perineum after a large intravenous dose.", "src": [0, 1]},
+  {"t": "**Infusion:** may be given undiluted, or added to sodium chloride 0.9% or glucose 5%.", "src": [1]},
+  {"t": "**Do not mix with:** vancomycin, midazolam, ciprofloxacin or glycopyrrolate in the same syringe or line.", "src": [1]},
+  {"t": "**Tablets:** with or after food, as one morning dose when possible. Keep antacids at least 2 hours apart.", "src": [2]}
+ ],
+ "ramadan": [
+  {"name": "", "v": "ok", "label": "Fast not broken by injection", "note": "Dar al-Ifta and the Islamic Fiqh Academy rule that injections into muscle or vein do not break the fast.", "src": [3, 4]}
+ ],
+ "ramadan_more": [
+  {"t": "**Croup, airway oedema, meningitis:** give the dose at once and never wait for sunset. The patient is ill and excused; days are made up later.", "src": [3, 4]},
+  {"t": "**Tablets or syrup:** swallowed, so between sunset and dawn. One daily dose goes with the Suhoor meal.", "src": [2, 5]}
+ ],
+ "preg": [
+  {"name": "", "v": "care", "label": "Only when clearly needed", "note": "It crosses the placenta readily, whereas about 88% of prednisolone is inactivated there. No rise in birth defects is proven in humans; long or repeated use may slow growth. Australian category A by mouth, C by injection.", "src": [1, 6, 7, 8]}
+ ],
+ "preg_more": [
+  {"t": "**Newborn:** low glucose has followed a short course given shortly before a late preterm birth, and adrenal suppression is possible after long treatment.", "src": [1, 7]}
+ ],
+ "lact": [
+  {"name": "", "v": "care", "label": "Single dose acceptable", "note": "No milk levels are published. A single dose is generally compatible; for a longer course prednisolone or methylprednisolone is preferred, above all with a newborn or preterm baby.", "src": [7, 9]}
+ ],
+ "lact_more": [
+  {"t": "**Milk supply:** a medium or large dose can reduce it for a while.", "src": [9]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [10, 1]},
+  {"name": "High blood pressure", "v": "care", "label": "Monitor blood pressure", "note": "Check it regularly, above all at high doses or when it is hard to control.", "src": [1, 2]},
+  {"name": "Diabetes", "v": "care", "label": "Monitor glucose", "note": "Insulin or tablets may need to be increased.", "src": [1, 2]},
+  {"name": "Kidney disease", "v": "care", "label": "No dose change, monitor", "note": "The dose is not reduced, but renal insufficiency is listed as a caution.", "src": [0, 1]},
+  {"name": "Liver disease", "v": "care", "label": "Monitor", "note": "Usually no change. In severe disease it is cleared more slowly, so the dose may need reducing.", "src": [0, 2]},
+  {"name": "Peptic ulcer", "v": "care", "label": "Caution", "note": "An active or latent ulcer is listed as a caution.", "src": [1]},
+  {"name": "Glaucoma", "v": "care", "label": "Caution with long use", "note": "Long treatment can cause glaucoma and cataract. Ask about a family history.", "src": [1]},
+  {"name": "Epilepsy", "v": "care", "label": "Caution", "note": "Listed as a caution.", "src": [1]},
+  {"name": "Phaeochromocytoma", "v": "care", "label": "Weigh the risk first", "note": "A crisis, sometimes fatal, has been reported. Give it only after weighing the risk.", "src": [1]}
+ ],
+ "egypt": [
+  {"drug": "", "n": "Dexamethasone Amriya", "co": "Amriya", "form": "ampoules 8 mg/2 ml", "src": [11]},
+  {"drug": "", "n": "Epidron", "co": "EIPICO", "form": "vial 4 mg/ml, 2 ml", "src": [12]},
+  {"drug": "", "n": "Fortecortin", "co": "Merck", "form": "ampoules 8 mg/2 ml", "src": [13]},
+  {"drug": "", "n": "Dexamethasone EIPICO", "co": "EIPICO", "form": "ampoules 8 mg/2 ml", "src": [14]},
+  {"drug": "", "n": "Dexazone", "co": "Kahira", "form": "tablets 0.5 mg", "src": [15]},
+  {"drug": "", "n": "Orazone", "co": "Arab Drug Company", "form": "tablets 0.5 mg; syrup 0.1 mg/ml (0.5 mg/5 ml)", "src": [16]}
+ ],
+ "egypt_note": "",
+ "glance": {"Pregnancy": "Only when clearly needed; it crosses the placenta, unlike prednisolone", "Breastfeeding": "Single dose acceptable; prednisolone preferred for a course", "Ramadan": "Injection does not break the fast; tablets with Suhoor; never delay an airway dose"},
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {"title": "Dexamethasone 3.3 mg/ml injection, SmPC (Wockhardt), emc", "url": "https://www.medicines.org.uk/emc/product/2633/smpc", "opened": true},
+  {"title": "Dexamethasone 3.3 mg/ml injection, SmPC (hameln), emc", "url": "https://www.medicines.org.uk/emc/product/4659/smpc", "opened": true},
+  {"title": "Dexamethasone 4 mg tablets, SmPC (Krka), emc", "url": "https://www.medicines.org.uk/emc/product/14515/smpc", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah: injections and fasting (12661)", "url": "https://www.dar-alifta.org/ar/fatwa/details/12661", "opened": true},
+  {"title": "International Islamic Fiqh Academy, resolution 93", "url": "https://iifa-aifi.org/en/32535.html", "opened": true},
+  {"title": "Aadil et al., BMJ 2004", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001", "opened": true},
+  {"title": "Dexamethasone 2 mg tablets, SmPC (Aspen), emc", "url": "https://www.medicines.org.uk/emc/product/5411/smpc", "opened": true},
+  {"title": "Drugs.com pregnancy: dexamethasone (TGA A oral, C injection)", "url": "https://www.drugs.com/pregnancy/dexamethasone.html", "opened": true},
+  {"title": "Prednisolone 5 mg tablets, SmPC (Wockhardt), emc", "url": "https://www.medicines.org.uk/emc/product/2427/smpc", "opened": true},
+  {"title": "LactMed: dexamethasone (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/dexamethasone.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Dwaprices: Dexamethasone Amriya and its equivalents", "url": "https://www.dwaprices.com/med.php?id=3537", "opened": true},
+  {"title": "Dwaprices: Epidron", "url": "https://dwaprices.com/med.php?id=4256", "opened": true},
+  {"title": "Dwaprices: Fortecortin", "url": "https://www.dwaprices.com/med.php?id=5109", "opened": true},
+  {"title": "Dwaprices: Dexamethasone EIPICO", "url": "https://dwaprices.com/med.php?id=17422", "opened": true},
+  {"title": "Dwaprices: Dexazone", "url": "https://dwaprices.com/med.php?id=3554", "opened": true},
+  {"title": "Dwaprices: Orazone", "url": "https://www.dwaprices.com/med.php?id=24229", "opened": true}
+ ],
+ "unsure": [
+  "CPIC: the supplement with the full list of reviewed drugs could not be opened; the main table does not name dexamethasone.",
+  "Giving the injection solution by mouth for croup was not checked, so it is not mentioned."
+ ],
+ "checked": []
+}

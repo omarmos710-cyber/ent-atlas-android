@@ -1,0 +1,449 @@
+{
+ "id": "dr_taxane",
+ "admin": [
+  {
+   "t": "**Docetaxel:** a 1-hour infusion, diluted in 250 ml of 5% glucose or 0.9% saline to no more than 0.74 mg/ml. Discard the bag if crystals appear.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Paclitaxel:** dilute to 0.3 to 1.2 mg/ml and give through an in-line filter of 0.22 micron or finer. No plasticised PVC: use glass, polypropylene or polyolefin.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "**With cisplatin:** paclitaxel goes first. The other order slows its clearance and deepens marrow suppression.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "**Premedication, docetaxel:** dexamethasone 8 mg twice daily for 3 days, starting the day before.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Premedication, paclitaxel:** dexamethasone 20 mg by mouth 12 and 6 hours before, or intravenously 30 to 60 minutes before; plus an intravenous antihistamine and H2 blocker 30 to 60 minutes before.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "**Handling:** cytotoxic, gloves on. Wash skin with soap and water, mucous membranes with water. Pregnant staff should not handle paclitaxel.",
+   "src": [
+    0,
+    1
+   ]
+  }
+ ],
+ "ramadan": [
+  {
+   "name": "",
+   "v": "care",
+   "label": "Do not delay for the fast",
+   "note": "An intravenous drug does not itself break the fast, but the patient is ill and excused. Keep to the treatment dates and make up the days later.",
+   "src": [
+    7,
+    8,
+    9
+   ]
+  }
+ ],
+ "ramadan_more": [
+  {
+   "t": "**Steroid tablets do break it:** the two daily doses before docetaxel can go to Iftar and Suhoor. For paclitaxel choose the intravenous dose, given 30 to 60 minutes before.",
+   "src": [
+    0,
+    1,
+    7
+   ]
+  },
+  {
+   "t": "**No fasting** with fever, neutropenia, mucositis or diarrhoea, nor on the days of cisplatin in TPF, which need heavy hydration.",
+   "src": [
+    0,
+    9
+   ]
+  }
+ ],
+ "preg": [
+  {
+   "name": "Docetaxel",
+   "v": "no",
+   "label": "Avoid",
+   "note": "Toxic to the embryo in animals. Contraception during treatment and after it: 2 months for women, 4 months for men. Australian category D.",
+   "src": [
+    0,
+    3
+   ]
+  },
+  {
+   "name": "Paclitaxel",
+   "v": "no",
+   "label": "Avoid",
+   "note": "Toxic to the embryo and fetus in animals. Contraception during treatment and after the last dose: at least 7 months for women, 4 months for men. Australian category D.",
+   "src": [
+    1,
+    2,
+    4
+   ]
+  }
+ ],
+ "preg_more": [
+  {
+   "t": "**Paclitaxel brands differ:** another UK product asks for 6 months in both sexes. Use the longer figure.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "**With cisplatin or 5-FU** the longest interval of the regimen applies: after TPF at least 7 months for women and 4 months for men. Men should be offered sperm storage before the first dose.",
+   "src": [
+    0,
+    1,
+    17
+   ]
+  }
+ ],
+ "lact": [
+  {
+   "name": "Docetaxel",
+   "v": "no",
+   "label": "Do not breastfeed",
+   "note": "No milk data. Stop during treatment; the UK product information gives no interval, and the US manufacturer advises 1 week after the last dose. After TPF wait at least 4 weeks, because of the cisplatin.",
+   "src": [
+    0,
+    5,
+    17
+   ]
+  },
+  {
+   "name": "Paclitaxel",
+   "v": "no",
+   "label": "Stop, then wait 2 weeks",
+   "note": "It has been found in milk. No breastfeeding during treatment, nor for 2 weeks after the last dose.",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "cond": [
+  {
+   "name": "G6PD deficiency",
+   "v": "ok",
+   "label": "No warning",
+   "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.",
+   "src": [
+    0,
+    1,
+    6
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "care",
+   "label": "Watch the infusion",
+   "note": "Paclitaxel can move the pressure either way and slow the pulse: check vital signs often in the first hour. The steroid premedication can raise blood pressure.",
+   "src": [
+    1,
+    10
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "care",
+   "label": "Steroid premedication",
+   "note": "No caution for the taxanes themselves. Dexamethasone raises glucose: test more often and adjust insulin or tablets.",
+   "src": [
+    0,
+    1,
+    10
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "care",
+   "label": "No dose advice",
+   "note": "There are no docetaxel data in severe impairment, and the paclitaxel product information gives no dose. The cisplatin in TPF is the limiting drug.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "no",
+   "label": "Not if severe",
+   "note": "Both are contraindicated in severe impairment. Docetaxel should also be avoided when bilirubin is raised, or when transaminases exceed 3.5 times and alkaline phosphatase 6 times the limit. Check liver tests first.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "Neuropathy",
+   "v": "care",
+   "label": "Reduce if severe",
+   "note": "Numbness and pain can worsen with each dose. Severe neuropathy calls for a lower dose, 20% less for paclitaxel.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "Epilepsy",
+   "v": "care",
+   "label": "Contains alcohol",
+   "note": "Both concentrates are about half alcohol by volume, which matters in epilepsy, liver disease and alcohol dependence.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "Heart disease",
+   "v": "care",
+   "label": "Monitor",
+   "note": "Serious conduction problems are rare with paclitaxel; if one occurs, monitor the ECG continuously at later doses.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "name": "Effusion or ascites",
+   "v": "care",
+   "label": "Watch closely",
+   "note": "Docetaxel causes fluid retention. Watch patients with a pleural or pericardial effusion or ascites, and do not omit the steroid.",
+   "src": [
+    0
+   ]
+  }
+ ],
+ "egypt": [
+  {
+   "drug": "docetaxel",
+   "n": "Taxotere",
+   "co": "Sanofi",
+   "form": "vials 20 and 80 mg",
+   "src": [
+    11
+   ]
+  },
+  {
+   "drug": "docetaxel",
+   "n": "Docetax",
+   "co": "Cipla, Star International",
+   "form": "vials 20, 80 and 120 mg (20 mg in 0.5 ml, not 20 mg in 1 ml)",
+   "src": [
+    11,
+    12
+   ]
+  },
+  {
+   "drug": "docetaxel",
+   "n": "Docetaxel Sandoz",
+   "co": "Sandoz",
+   "form": "vials 20 and 80 mg",
+   "src": [
+    11,
+    12
+   ]
+  },
+  {
+   "drug": "paclitaxel",
+   "n": "Taxol",
+   "co": "Bristol-Myers Squibb",
+   "form": "vials 30 mg",
+   "src": [
+    14
+   ]
+  },
+  {
+   "drug": "paclitaxel",
+   "n": "Unitaxel",
+   "co": "Hikma",
+   "form": "vials 30 mg",
+   "src": [
+    13
+   ]
+  },
+  {
+   "drug": "paclitaxel",
+   "n": "Paclitaxel Ebewe",
+   "co": "Sandoz",
+   "form": "vials 100 mg",
+   "src": [
+    15
+   ]
+  },
+  {
+   "drug": "paclitaxel",
+   "n": "Paclitax",
+   "co": "Star International",
+   "form": "vials 30 and 100 mg",
+   "src": [
+    13,
+    16
+   ]
+  }
+ ],
+ "egypt_note": "",
+ "glance": {
+  "Pregnancy": "Avoid; afterwards women wait 2 months (docetaxel alone) or 7 months (paclitaxel, TPF), men 4 months",
+  "Breastfeeding": "Stop; wait 1 week after docetaxel alone (US advice), 2 weeks after paclitaxel, 4 weeks after TPF",
+  "Ramadan": "Do not delay treatment; the infusion does not break the fast, steroid tablets do"
+ },
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {
+   "title": "Docetaxel 20 mg/ml, SmPC (Seacross), emc",
+   "url": "https://www.medicines.org.uk/emc/product/7206/smpc",
+   "opened": true
+  },
+  {
+   "title": "Paclitaxel 6 mg/ml, SmPC (Hospira, 2026), emc",
+   "url": "https://www.medicines.org.uk/emc/product/3891/smpc",
+   "opened": true
+  },
+  {
+   "title": "Paclitaxel 6 mg/ml, SmPC (Seacross, 2025), emc",
+   "url": "https://medicines.org.uk/emc/product/10076/smpc",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: docetaxel",
+   "url": "https://www.drugs.com/pregnancy/docetaxel.html",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: paclitaxel",
+   "url": "https://www.drugs.com/pregnancy/paclitaxel.html",
+   "opened": true
+  },
+  {
+   "title": "Lactation summary (Drugs.com): docetaxel",
+   "url": "https://www.drugs.com/breastfeeding/docetaxel.html",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta: injections and fasting (12661)",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/12661",
+   "opened": true
+  },
+  {
+   "title": "International Islamic Fiqh Academy, resolution 93, 1997",
+   "url": "https://iifa-aifi.org/en/32535.html",
+   "opened": true
+  },
+  {
+   "title": "Aadil et al., BMJ 2004",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001",
+   "opened": true
+  },
+  {
+   "title": "Dexamethasone 4 mg tablets, SmPC (Advanz), emc",
+   "url": "https://www.medicines.org.uk/emc/product/10720/smpc",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Taxotere, Sanofi, and its equivalents",
+   "url": "https://dwaprices.com/med.php?id=11214",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Docetax, Cipla, Star International",
+   "url": "https://www.dwaprices.com/med.php?id=17749",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Unitaxel, Hikma, and its equivalents",
+   "url": "https://www.dwaprices.com/med.php?id=28764",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Taxol, Bristol-Myers Squibb",
+   "url": "https://www.dwaprices.com/med.php?id=11212",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Paclitaxel Ebewe 100 mg, Sandoz",
+   "url": "https://dwaprices.com/med.php?id=33367",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Paclitax, Star International",
+   "url": "https://www.dwaprices.com/med.php?id=9545",
+   "opened": true
+  },
+  {
+   "title": "Cisplatin 1 mg/ml, SmPC (Hospira), emc",
+   "url": "https://www.medicines.org.uk/emc/product/3788/smpc",
+   "opened": true
+  }
+ ],
+ "unsure": [
+  "Paclitaxel contraception: the Hospira SmPC (revised 02/2026) says 7 months for women and 4 for men; the Seacross SmPC (03/2025) says 6 months for both. Both are shown.",
+  "Docetaxel: the hepatic thresholds come from data at 100 mg/m2 as a single agent.",
+  "Drugs.com gives no old US letter for either drug.",
+  "Other strengths of Unitaxel are probably sold but were not confirmed."
+ ],
+ "checked": [
+  {
+   "was": "preg_more, 1. t: **With cisplatin or 5-FU** the longest interval of the regimen applies. Men should be offered sperm storage before the first dose.",
+   "now": "t: **With cisplatin or 5-FU** the longest interval of the regimen applies: after TPF at least 7 months for women and 4 months for men. Men should be offered sperm storage before the first dose.",
+   "why": "In ENT docetaxel is given mostly as TPF, where the cisplatin interval is longer; the figure is now stated.",
+   "src": [
+    17,
+    0
+   ]
+  },
+  {
+   "was": "lact, Docetaxel. note: No milk data. Stop during treatment; the UK product information gives no interval, and the US manufacturer advises 1 week after the last dose.",
+   "now": "note: No milk data. Stop during treatment; the UK product information gives no interval, and the US manufacturer advises 1 week after the last dose. After TPF wait at least 4 weeks, because of the cisplatin.",
+   "why": "After TPF the 1 week for docetaxel would be too short, because cisplatin needs 4 weeks.",
+   "src": [
+    17,
+    5
+   ]
+  },
+  {
+   "was": "glance, Pregnancy. Avoid; contraception for 2 months (docetaxel) or 7 months (paclitaxel) in women, 4 months in men",
+   "now": "Avoid; afterwards women wait 2 months (docetaxel alone) or 7 months (paclitaxel, TPF), men 4 months",
+   "why": "The glance row could be read as 2 months after TPF.",
+   "src": [
+    17,
+    0,
+    1
+   ]
+  },
+  {
+   "was": "glance, Breastfeeding. Stop; wait 2 weeks after paclitaxel, 1 week after docetaxel (US advice)",
+   "now": "Stop; wait 1 week after docetaxel alone (US advice), 2 weeks after paclitaxel, 4 weeks after TPF",
+   "why": "Same reason.",
+   "src": [
+    17,
+    1,
+    5
+   ]
+  },
+  {
+   "was": "egypt, Docetax. vials 20, 80 and 120 mg",
+   "now": "vials 20, 80 and 120 mg (20 mg in 0.5 ml, not 20 mg in 1 ml)",
+   "why": "Docetaxel concentrates differ in strength: Taxotere is listed as 20 mg in 1 ml and Docetax as 20 mg in 0.5 ml, so equal volumes are not equal doses.",
+   "src": [
+    11,
+    12
+   ]
+  }
+ ]
+}

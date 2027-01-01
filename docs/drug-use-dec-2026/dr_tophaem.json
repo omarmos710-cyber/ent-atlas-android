@@ -1,0 +1,284 @@
+{
+ "id": "dr_tophaem",
+ "admin": [
+  {
+   "t": "**Oxidised cellulose:** put it on dry; do not wet it and do not soak it in thrombin. Do not lay it where silver nitrate has just been used, because it may then not be absorbed. Make sure none can be inhaled in tonsil or nose bleeding.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Gelatin sponge:** dry, or soaked in saline with the air squeezed out, under moderate pressure. Wet the pledget before lifting it, so that the sponge stays in place.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "**Gelatin-thrombin matrix:** onto a surface that is actively bleeding, held under saline-moistened gauze for about 2 minutes. Then wash away and suction what has not joined the clot. It swells by 10 to 20% in about 10 minutes.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "t": "**Fibrin sealant:** warm to 33 to 37 °C, dry the surface, apply a thin layer and wait at least 2 minutes. Spraying with gas can cause gas embolism, so keep to the stated pressure.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "t": "**Absorbable nasal foam:** place it fully inside the nose, wetted with saline if the cavity is dry. Start saline rinses after 48 hours; it breaks up and drains within days.",
+   "src": [
+    5
+   ]
+  },
+  {
+   "t": "**Origin:** Gelfoam, Spongostan and Surgiflo contain pig gelatin, Floseal cattle gelatin, and fibrin sealant human plasma. Tell the patient beforehand if this matters to them.",
+   "src": [
+    1,
+    2,
+    3,
+    4,
+    6
+   ]
+  }
+ ],
+ "ramadan": [
+  {
+   "name": "",
+   "v": "info",
+   "label": "Do not delay for the fast",
+   "note": "These are used in theatre or for active bleeding, so treat at once. The patient is ill, may break the fast and makes up the day later.",
+   "src": [
+    7,
+    8
+   ]
+  }
+ ],
+ "ramadan_more": [
+  {
+   "t": "**Dissolving nasal packs:** saline rinses follow them. By Dar al-Ifta's ruling on nasal drops, what reaches the throat breaks the fast, so rinse between Iftar and Suhoor.",
+   "src": [
+    5,
+    9
+   ]
+  }
+ ],
+ "preg": [
+  {
+   "name": "Gelatin-thrombin matrix",
+   "v": "care",
+   "label": "Only if clearly needed",
+   "note": "Safety in pregnancy is not established. Topical thrombin: old US letter C.",
+   "src": [
+    3,
+    10
+   ]
+  },
+  {
+   "name": "Fibrin sealant",
+   "v": "care",
+   "label": "Only if clearly needed",
+   "note": "No controlled data, and no harm reported. It is made from human plasma, and parvovirus B19 is a particular concern in pregnancy.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "name": "Cellulose, gelatin sponge, foam",
+   "v": "info",
+   "label": "No data",
+   "note": "The manufacturers' information does not mention pregnancy. They act locally.",
+   "src": [
+    0,
+    1,
+    5
+   ]
+  }
+ ],
+ "lact": [
+  {
+   "name": "Fibrin sealant",
+   "v": "care",
+   "label": "Only if clearly needed",
+   "note": "Safety is not established; no harm has been reported.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "name": "Thrombin, gelatin, cellulose, foam",
+   "v": "info",
+   "label": "No data",
+   "note": "The manufacturers' information does not cover breastfeeding. They act locally.",
+   "src": [
+    0,
+    1,
+    3,
+    5,
+    10
+   ]
+  }
+ ],
+ "cond": [
+  {
+   "name": "G6PD deficiency",
+   "v": "info",
+   "label": "No warning",
+   "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.",
+   "src": [
+    3,
+    4,
+    11
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information gives no caution.",
+   "src": [
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information gives no caution.",
+   "src": [
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "info",
+   "label": "No warning",
+   "note": "No dose change is given; these are local agents.",
+   "src": [
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "info",
+   "label": "No warning",
+   "note": "No dose change is given; these are local agents.",
+   "src": [
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Allergy to pork, beef or aprotinin",
+   "v": "no",
+   "label": "Check before use",
+   "note": "Gelatin sponge and Surgiflo are contraindicated in pork gelatin allergy, Floseal in bovine allergy, Tisseel in aprotinin allergy. Fatal anaphylaxis has been reported.",
+   "src": [
+    1,
+    3,
+    4,
+    6
+   ]
+  },
+  {
+   "name": "Infected site",
+   "v": "no",
+   "label": "Avoid gelatin",
+   "note": "Do not use Gelfoam or Floseal where there is infection. Toxic shock syndrome has followed gelatin sponge and foam packs in the nose.",
+   "src": [
+    1,
+    3,
+    5
+   ]
+  },
+  {
+   "name": "Weak immunity",
+   "v": "care",
+   "label": "Caution with plasma products",
+   "note": "Fibrin sealant could carry parvovirus B19.",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "egypt": [],
+ "egypt_note": "No brand on the Egyptian market could be confirmed.",
+ "glance": {
+  "Pregnancy": "Thrombin and fibrin products only if clearly needed; no data for the others",
+  "Breastfeeding": "No data for most; local use",
+  "Ramadan": "Theatre and emergency use, so do not delay for the fast"
+ },
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {
+   "title": "Surgicel Original, Johnson & Johnson: product information",
+   "url": "https://www.jnjmedtech.com/en-US/product/surgicel-original-absorbable-hemostat",
+   "opened": true
+  },
+  {
+   "title": "Gelfoam, Pfizer labelling",
+   "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=624",
+   "opened": true
+  },
+  {
+   "title": "Spongostan, Johnson & Johnson",
+   "url": "https://www.jnjmedtech.com/en-EMEA/product/spongostan-absorbable-haemostatic-gelatin-products",
+   "opened": true
+  },
+  {
+   "title": "Floseal, instructions for use, Baxter",
+   "url": "https://advancedsurgery.baxter.com/sites/g/files/ebysai3391/files/2021-11/Floseal_Fast_Prep_IFU_5mL_10mL_US.pdf",
+   "opened": true
+  },
+  {
+   "title": "Tisseel, SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/1801/smpc",
+   "opened": true
+  },
+  {
+   "title": "NasoPore, instructions for use, Stryker",
+   "url": "https://www.stryker.com/content/dam/stryker/ent/ifus/us/bioresorbable-dressings/NasoPore%20IFU.pdf",
+   "opened": true
+  },
+  {
+   "title": "Surgiflo, Johnson & Johnson: comparison table and safety information",
+   "url": "https://www.jnjmedtech.com/system/files/pdf/SURGIFLO%20Hemostatic%20Matrix%20Comparison%20Table_0.pdf",
+   "opened": true
+  },
+  {
+   "title": "Aadil et al., BMJ 2004",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001",
+   "opened": true
+  },
+  {
+   "title": "International Islamic Fiqh Academy, resolution 93 (1997)",
+   "url": "https://iifa-aifi.org/en/32535.html",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta al-Misriyyah: nasal drops and fasting (13031)",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/13031",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: topical thrombin (old FDA C)",
+   "url": "https://www.drugs.com/pregnancy/thrombin-topical.html",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  }
+ ],
+ "unsure": [
+  "Surgicel (Johnson & Johnson) and Gelfoam are on sale at a Cairo medical supplier (egyptiandrugstore.com), but its pages do not state the material, so they were not listed as confirmed brands.",
+  "Bone wax, microfibrillar collagen, polyethylene glycol sealants and hyaluronic acid or carboxymethylcellulose packs: no manufacturer information was opened."
+ ],
+ "checked": []
+}

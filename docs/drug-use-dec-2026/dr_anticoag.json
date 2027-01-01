@@ -1,0 +1,823 @@
+{
+ "id": "dr_anticoag",
+ "admin": [
+  {
+   "t": "**Food:** rivaroxaban 15 mg and 20 mg must be taken with food. Apixaban, edoxaban, dabigatran, clopidogrel, prasugrel and ticagrelor may be taken with or without it.",
+   "src": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "t": "**Feeding tube or painful swallowing:** rivaroxaban, apixaban, edoxaban and ticagrelor tablets can be crushed in water. Never open dabigatran capsules (more bleeding), and never crush prasugrel or gastro-resistant aspirin.",
+   "src": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "t": "**Warfarin:** the same time every day. Keep the intake of green leafy vegetables steady and avoid cranberry products.",
+   "src": [
+    8
+   ]
+  },
+  {
+   "t": "**Enoxaparin:** under the skin of the abdomen, lying down, whole needle straight into a held skin fold. Keep the air bubble in, change sides each time and do not rub.",
+   "src": [
+    9
+   ]
+  },
+  {
+   "t": "**Missed dose:** rivaroxaban, edoxaban or apixaban as soon as remembered; dabigatran only if the next dose is more than 6 hours away; clopidogrel if less than 12 hours late; ticagrelor just the next dose on time. Do not double, with one exception: on rivaroxaban 15 mg twice daily (first 3 weeks after a clot) two tablets may be taken together to reach 30 mg that day.",
+   "src": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6
+   ]
+  },
+  {
+   "t": "**Origin:** enoxaparin is made from pig intestine. Tell the patient if this matters to them.",
+   "src": [
+    9
+   ]
+  }
+ ],
+ "ramadan": [
+  {
+   "name": "Warfarin",
+   "v": "ok",
+   "label": "Once daily, in the evening",
+   "note": "Take it at the same time every night. Check the INR if the time or the diet changes.",
+   "src": [
+    8,
+    10
+   ]
+  },
+  {
+   "name": "Rivaroxaban 20 mg",
+   "v": "ok",
+   "label": "With the Iftar meal",
+   "note": "One dose a day, and it needs food. In the first 3 weeks after a clot the dose is 15 mg twice daily, so give it with both Iftar and Suhoor.",
+   "src": [
+    0,
+    10
+   ]
+  },
+  {
+   "name": "Edoxaban",
+   "v": "ok",
+   "label": "Take at Iftar",
+   "note": "One dose a day, with or without food.",
+   "src": [
+    2,
+    10
+   ]
+  },
+  {
+   "name": "Apixaban and dabigatran",
+   "v": "care",
+   "label": "Iftar and Suhoor",
+   "note": "Two doses a day with unequal gaps. Keep the gaps as wide as the night allows, and never skip or join doses.",
+   "src": [
+    1,
+    3,
+    10,
+    11
+   ]
+  },
+  {
+   "name": "Enoxaparin",
+   "v": "ok",
+   "label": "Fast not broken",
+   "note": "Dar al-Ifta rules that injections under the skin or into a vein do not break the fast.",
+   "src": [
+    12
+   ]
+  },
+  {
+   "name": "Aspirin, clopidogrel and prasugrel",
+   "v": "ok",
+   "label": "Take at Iftar",
+   "note": "One dose a day.",
+   "src": [
+    4,
+    5,
+    7,
+    10
+   ]
+  },
+  {
+   "name": "Ticagrelor",
+   "v": "care",
+   "label": "Iftar and Suhoor",
+   "note": "Two doses a day; do not skip one, above all after a recent stent.",
+   "src": [
+    6,
+    10
+   ]
+  }
+ ],
+ "ramadan_more": [
+  {
+   "t": "**Plan before Ramadan:** in a Saudi study half the patients changed their own doses, and those who did were admitted more than twice as often (15.4% against 6.6%).",
+   "src": [
+    11
+   ]
+  },
+  {
+   "t": "**Anticoagulants are time-critical:** if safe timing is not possible, advise not to fast. Active bleeding is never left until sunset.",
+   "src": [
+    10,
+    13
+   ]
+  }
+ ],
+ "preg": [
+  {
+   "name": "Warfarin",
+   "v": "no",
+   "label": "Avoid",
+   "note": "Contraindicated in the first and third trimesters: birth defects (about 5% after first-trimester exposure) and bleeding in the fetus. Women who could conceive need effective contraception. A mechanical valve is the exception, under specialist care. Australian category D.",
+   "src": [
+    8,
+    14
+   ]
+  },
+  {
+   "name": "Direct oral anticoagulants",
+   "v": "no",
+   "label": "Avoid",
+   "note": "Rivaroxaban and edoxaban are contraindicated; apixaban and dabigatran are to be avoided. Risk of bleeding. Rivaroxaban and apixaban are Australian category C.",
+   "src": [
+    0,
+    1,
+    2,
+    3,
+    15,
+    16
+   ]
+  },
+  {
+   "name": "Enoxaparin",
+   "v": "care",
+   "label": "When clearly needed",
+   "note": "It does not seem to cross the placenta in the second and third trimesters, and studies show no rise in birth defects. Australian category C.",
+   "src": [
+    9,
+    17
+   ]
+  },
+  {
+   "name": "Aspirin",
+   "v": "care",
+   "label": "Up to 100 mg a day only",
+   "note": "Low dose is used under obstetric care, for example to prevent pre-eclampsia. Above 100 mg a day avoid it from 20 weeks; it is contraindicated in the third trimester. Australian category C.",
+   "src": [
+    7,
+    18
+   ]
+  },
+  {
+   "name": "Clopidogrel, prasugrel, ticagrelor",
+   "v": "care",
+   "label": "Best avoided",
+   "note": "Very few human data. Use only if the heart needs it, with cardiology advice. Clopidogrel is Australian category B1.",
+   "src": [
+    4,
+    5,
+    6,
+    19
+   ]
+  }
+ ],
+ "lact": [
+  {
+   "name": "Warfarin",
+   "v": "ok",
+   "label": "Compatible",
+   "note": "Very little reaches the milk, and the infants tested had normal clotting.",
+   "src": [
+    8,
+    20,
+    40
+   ]
+  },
+  {
+   "name": "Enoxaparin",
+   "v": "ok",
+   "label": "Compatible",
+   "note": "The molecule is large, so it is not expected to enter milk or be absorbed by the baby.",
+   "src": [
+    9,
+    21
+   ]
+  },
+  {
+   "name": "Rivaroxaban and dabigatran",
+   "v": "care",
+   "label": "Another drug first",
+   "note": "The product information advises against breastfeeding. LactMed finds low milk levels and does not ask to stop; watch a newborn or preterm baby for bleeding.",
+   "src": [
+    0,
+    3,
+    22,
+    23,
+    40
+   ]
+  },
+  {
+   "name": "Edoxaban",
+   "v": "no",
+   "label": "Contraindicated",
+   "note": "The product information contraindicates it, and the NHS Specialist Pharmacy Service advises against it for want of evidence.",
+   "src": [
+    2,
+    40
+   ]
+  },
+  {
+   "name": "Apixaban",
+   "v": "no",
+   "label": "Choose another drug",
+   "note": "High levels were found in milk, with a risk of bleeding in the baby.",
+   "src": [
+    1,
+    24,
+    40
+   ]
+  },
+  {
+   "name": "Aspirin, low dose",
+   "v": "ok",
+   "label": "Low dose acceptable",
+   "note": "With 75 to 325 mg a day no aspirin is found in milk. Watch the baby for bruising. Avoid long-term high doses.",
+   "src": [
+    7,
+    25
+   ]
+  },
+  {
+   "name": "Clopidogrel",
+   "v": "care",
+   "label": "Watch for bruising",
+   "note": "Minute amounts reach the milk and no harm is reported, but the product information advises against breastfeeding.",
+   "src": [
+    4,
+    26
+   ]
+  },
+  {
+   "name": "Prasugrel and ticagrelor",
+   "v": "no",
+   "label": "Avoid",
+   "note": "No human data; both pass into the milk of animals.",
+   "src": [
+    5,
+    6
+   ]
+  }
+ ],
+ "cond": [
+  {
+   "name": "G6PD deficiency",
+   "v": "ok",
+   "label": "Low risk",
+   "note": "CPIC rates aspirin up to 1 g a day as low to no risk. The other drugs are not in its risk table, and the product information read gives no warning.",
+   "src": [
+    4,
+    8,
+    27
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "care",
+   "label": "Control it first",
+   "note": "Uncontrolled severe hypertension raises the risk of bleeding: edoxaban is contraindicated, rivaroxaban is not advised, and warfarin and enoxaparin need caution. Aspirin also asks for caution.",
+   "src": [
+    0,
+    2,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "care",
+   "label": "Watch potassium and eyes",
+   "note": "Enoxaparin can raise potassium, more so in diabetes, and needs caution in recent diabetic retinopathy. The other drugs carry no specific caution.",
+   "src": [
+    9
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "care",
+   "label": "Check creatinine clearance",
+   "note": "Dabigatran: contraindicated below 30 ml/min. Edoxaban, and rivaroxaban in atrial fibrillation: lower dose already below 50. Apixaban and enoxaparin: lower dose or caution at 15 to 30. None of these below 15. Aspirin: contraindicated in severe impairment.",
+   "src": [
+    0,
+    1,
+    2,
+    3,
+    7,
+    9
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "no",
+   "label": "Avoid if severe",
+   "note": "Rivaroxaban, apixaban and edoxaban are contraindicated when liver disease disturbs clotting, and dabigatran when it threatens survival. Aspirin, clopidogrel, prasugrel and ticagrelor are contraindicated in severe disease. On warfarin check the INR more often.",
+   "src": [
+    0,
+    1,
+    4,
+    5,
+    6,
+    7,
+    8,
+    2,
+    3
+   ]
+  },
+  {
+   "name": "Peptic ulcer",
+   "v": "no",
+   "label": "Avoid if active",
+   "note": "Aspirin is contraindicated in active or recurrent ulcer, clopidogrel in a bleeding ulcer. With clopidogrel use pantoprazole, not omeprazole or esomeprazole.",
+   "src": [
+    4,
+    7
+   ]
+  },
+  {
+   "name": "Asthma",
+   "v": "care",
+   "label": "Caution",
+   "note": "Aspirin can trigger bronchospasm, above all with nasal polyps. Ticagrelor can cause breathlessness.",
+   "src": [
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Artificial heart valve",
+   "v": "no",
+   "label": "Avoid all DOACs",
+   "note": "Dabigatran is contraindicated with a prosthetic valve that needs anticoagulation; rivaroxaban, apixaban and edoxaban are not recommended.",
+   "src": [
+    3,
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Previous stroke",
+   "v": "no",
+   "label": "Never prasugrel",
+   "note": "A past stroke or TIA contraindicates prasugrel; a past intracranial haemorrhage contraindicates ticagrelor.",
+   "src": [
+    5,
+    6
+   ]
+  }
+ ],
+ "cond_more": [
+  {
+   "t": "**Thyroid disease:** both an overactive and an underactive thyroid change the response to warfarin, so follow the INR closely.",
+   "src": [
+    8
+   ]
+  }
+ ],
+ "egypt": [
+  {
+   "drug": "Warfarin",
+   "n": "Marevan",
+   "co": "GlaxoSmithKline",
+   "form": "tablets 1, 3 and 5 mg",
+   "src": [
+    28,
+    29
+   ]
+  },
+  {
+   "drug": "Rivaroxaban",
+   "n": "Xarelto",
+   "co": "Bayer",
+   "form": "tablets 20 mg",
+   "src": [
+    30
+   ]
+  },
+  {
+   "drug": "Apixaban",
+   "n": "Eliquis",
+   "co": "Pfizer",
+   "form": "tablets 2.5 and 5 mg",
+   "src": [
+    31,
+    32
+   ]
+  },
+  {
+   "drug": "Dabigatran",
+   "n": "Pradaxa",
+   "co": "",
+   "form": "capsules 150 mg",
+   "src": [
+    33
+   ]
+  },
+  {
+   "drug": "Enoxaparin",
+   "n": "Clexane",
+   "co": "Sanofi",
+   "form": "prefilled syringes 20, 40, 60, 80 and 100 mg",
+   "src": [
+    34
+   ]
+  },
+  {
+   "drug": "Aspirin",
+   "n": "Aspocid",
+   "co": "CID",
+   "form": "tablets 75 mg",
+   "src": [
+    35
+   ]
+  },
+  {
+   "drug": "Aspirin",
+   "n": "Jusprin",
+   "co": "Future Pharmaceutical Industries",
+   "form": "enteric-coated tablets 81 mg",
+   "src": [
+    36
+   ]
+  },
+  {
+   "drug": "Clopidogrel",
+   "n": "Plavix",
+   "co": "Sanofi",
+   "form": "tablets 75 mg",
+   "src": [
+    37
+   ]
+  },
+  {
+   "drug": "Ticagrelor",
+   "n": "Brilique",
+   "co": "AstraZeneca",
+   "form": "tablets 60 and 90 mg",
+   "src": [
+    38,
+    39
+   ]
+  }
+ ],
+ "egypt_note": "",
+ "glance": {
+  "Pregnancy": "Avoid warfarin and DOACs; enoxaparin when needed; aspirin only up to 100 mg a day",
+  "Breastfeeding": "Warfarin, enoxaparin and low-dose aspirin are compatible; avoid apixaban and edoxaban",
+  "Ramadan": "Once-daily drugs at Iftar (rivaroxaban with food); injections do not break the fast"
+ },
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {
+   "title": "Rivaroxaban 20 mg tablets, SmPC (Genus), emc",
+   "url": "https://www.medicines.org.uk/emc/product/15609/smpc",
+   "opened": true
+  },
+  {
+   "title": "Apixaban 5 mg tablets, SmPC (Zentiva), emc",
+   "url": "https://www.medicines.org.uk/emc/product/100318/smpc",
+   "opened": true
+  },
+  {
+   "title": "Edoxaban (Lixiana), SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/6905/smpc",
+   "opened": true
+  },
+  {
+   "title": "Dabigatran 150 mg capsules, SmPC (Liconsa), emc",
+   "url": "https://www.medicines.org.uk/emc/product/100188/smpc",
+   "opened": true
+  },
+  {
+   "title": "Clopidogrel 75 mg tablets, SmPC (Milpharm), emc",
+   "url": "https://www.medicines.org.uk/emc/product/5207/smpc",
+   "opened": true
+  },
+  {
+   "title": "Prasugrel 10 mg tablets, SmPC (Krka), emc",
+   "url": "https://www.medicines.org.uk/emc/product/14557/smpc",
+   "opened": true
+  },
+  {
+   "title": "Ticagrelor (Brilique) 90 mg, SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/5767/smpc",
+   "opened": true
+  },
+  {
+   "title": "Aspirin 75 mg gastro-resistant tablets, SmPC (Dexcel), emc",
+   "url": "https://www.medicines.org.uk/emc/product/2614/smpc",
+   "opened": true
+  },
+  {
+   "title": "Warfarin 0.5 mg tablets, SmPC (Ranbaxy), emc",
+   "url": "https://www.medicines.org.uk/emc/product/3064/smpc",
+   "opened": true
+  },
+  {
+   "title": "Enoxaparin (Arovi), SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/9326/smpc",
+   "opened": true
+  },
+  {
+   "title": "Aadil et al., BMJ 2004",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001",
+   "opened": true
+  },
+  {
+   "title": "Batarfi et al., 2021: oral anticoagulants in Ramadan",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7886720",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta al-Misriyyah: injections and fasting (12661)",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/12661",
+   "opened": true
+  },
+  {
+   "title": "NHS Specialist Pharmacy Service: medicines during fasting",
+   "url": "https://www.sps.nhs.uk/articles/optimising-medicines-during-fasting/",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: warfarin (TGA D)",
+   "url": "https://www.drugs.com/pregnancy/warfarin.html",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: rivaroxaban (TGA C)",
+   "url": "https://www.drugs.com/pregnancy/rivaroxaban.html",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: apixaban (TGA C)",
+   "url": "https://www.drugs.com/pregnancy/apixaban.html",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: enoxaparin (TGA C)",
+   "url": "https://www.drugs.com/pregnancy/enoxaparin.html",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: aspirin (TGA C)",
+   "url": "https://www.drugs.com/pregnancy/aspirin.html",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: clopidogrel (TGA B1)",
+   "url": "https://www.drugs.com/pregnancy/clopidogrel.html",
+   "opened": true
+  },
+  {
+   "title": "LactMed: warfarin (Drugs.com copy)",
+   "url": "https://www.drugs.com/breastfeeding/warfarin.html",
+   "opened": true
+  },
+  {
+   "title": "LactMed: enoxaparin (Drugs.com copy)",
+   "url": "https://www.drugs.com/breastfeeding/enoxaparin.html",
+   "opened": true
+  },
+  {
+   "title": "LactMed: rivaroxaban (Drugs.com copy)",
+   "url": "https://www.drugs.com/breastfeeding/rivaroxaban.html",
+   "opened": true
+  },
+  {
+   "title": "LactMed: dabigatran (Drugs.com copy)",
+   "url": "https://www.drugs.com/breastfeeding/dabigatran.html",
+   "opened": true
+  },
+  {
+   "title": "LactMed: apixaban (Drugs.com copy)",
+   "url": "https://www.drugs.com/breastfeeding/apixaban.html",
+   "opened": true
+  },
+  {
+   "title": "LactMed: aspirin (Drugs.com copy)",
+   "url": "https://www.drugs.com/breastfeeding/aspirin.html",
+   "opened": true
+  },
+  {
+   "title": "LactMed: clopidogrel (Drugs.com copy)",
+   "url": "https://www.drugs.com/breastfeeding/clopidogrel.html",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "Vezeeta Egypt: Marevan",
+   "url": "https://www.vezeeta.com/en-eg/pharmacy/marevan-1-mg-100-tablet",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Marevan strengths",
+   "url": "https://dwaprices.com/similars.php?id=33148",
+   "opened": true
+  },
+  {
+   "title": "Vezeeta Egypt: Xarelto",
+   "url": "https://www.vezeeta.com/en-eg/pharmacy/xarelto-20-mg-28-f-c-tablet",
+   "opened": true
+  },
+  {
+   "title": "Egyptian Drug Authority leaflet: Eliquis 2.5 mg",
+   "url": "https://www.edaegypt.gov.eg/ar/إصدارات-الهيئة/نشرات-إلكترونية-elabelling/2-eliquis-2-5-mg-film-coated-tablets",
+   "opened": true
+  },
+  {
+   "title": "Vezeeta Egypt: Eliquis 5 mg",
+   "url": "https://www.vezeeta.com/en-eg/pharmacy/eliquis-5-mg-20-f-c-tablet",
+   "opened": true
+  },
+  {
+   "title": "Vezeeta Egypt: Pradaxa",
+   "url": "https://www.vezeeta.com/en-eg/pharmacy/pradaxa-150-mg-30-capsules",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Clexane and its equivalents",
+   "url": "https://www.dwaprices.com/med.php?id=16504",
+   "opened": true
+  },
+  {
+   "title": "Vezeeta Egypt: Aspocid",
+   "url": "https://www.vezeeta.com/en-eg/pharmacy/aspocid-75mg-30-tablets",
+   "opened": true
+  },
+  {
+   "title": "Vezeeta Egypt: Jusprin",
+   "url": "https://www.vezeeta.com/en-eg/pharmacy/jusprin-81-mg-60-enteric-coated-tablet",
+   "opened": true
+  },
+  {
+   "title": "Sanofi Egypt: Plavix",
+   "url": "https://www.campus.sanofi/eg/products/plavix/plavix-new-indication",
+   "opened": true
+  },
+  {
+   "title": "Vezeeta Egypt: Brilique 60 mg",
+   "url": "https://www.vezeeta.com/en-eg/pharmacy/brilique-60-mg-56-f-c-tablet",
+   "opened": true
+  },
+  {
+   "title": "Bloom Pharmacy Egypt: Brilique 90 mg",
+   "url": "https://www.bloompharmacy.com/products/brilique-90-mg-56-tablets",
+   "opened": true
+  },
+  {
+   "title": "NHS Specialist Pharmacy Service: oral anticoagulants during breastfeeding",
+   "url": "https://www.sps.nhs.uk/articles/using-oral-anticoagulants-during-breastfeeding/",
+   "opened": true
+  }
+ ],
+ "unsure": [
+  "Marevan 100-tablet packs carry the GlaxoSmithKline name; the company of the newer 102-tablet packs was not checked.",
+  "Edoxaban and prasugrel: no Egyptian brand was confirmed.",
+  "Eliquis: the Egyptian Drug Authority leaflet names Pfizer only as the contact for side effect reports.",
+  "The DOAC product information was read up to section 5; no G6PD warning was seen there.",
+  "Warfarin: the 5% figure for birth defects comes from the Drugs.com page, not from the UK product information, which gives no percentage.",
+  "The unadjusted comparison in the Saudi Ramadan study has no printed p value; the adjusted odds ratio was 2.66."
+ ],
+ "checked": [
+  {
+   "was": "**Food:** rivaroxaban 20 mg must be taken with food.",
+   "now": "**Food:** rivaroxaban 15 mg and 20 mg must be taken with food.",
+   "why": "The food rule covers both strengths",
+   "src": [
+    0
+   ]
+  },
+  {
+   "was": "**Missed dose:** rivaroxaban, edoxaban or apixaban as soon as remembered; dabigatran only if the next dose is at least 6 hours away; clopidogrel if less than 12 hours late. Never double the dose.",
+   "now": "**Missed dose:** rivaroxaban, edoxaban or apixaban as soon as remembered; dabigatran only if the next dose is more than 6 hours away; clopidogrel if less than 12 hours late; ticagrelor just the next dose on time. Do not double, with one exception: on rivaroxaban 15 mg twice daily (first 3 weeks after a clot) two tablets may be taken together to reach 30 mg that day.",
+   "why": "Never double was wrong for rivaroxaban in days 1 to 21 of clot treatment; ticagrelor was missing",
+   "src": [
+    0,
+    3,
+    6
+   ]
+  },
+  {
+   "was": "One dose a day, and it needs food.",
+   "now": "One dose a day, and it needs food. In the first 3 weeks after a clot the dose is 15 mg twice daily, so give it with both Iftar and Suhoor.",
+   "why": "The once-daily advice could be misapplied to the twice-daily starting phase",
+   "src": [
+    0
+   ]
+  },
+  {
+   "was": "bleeding in the fetus. A mechanical valve is the exception, under specialist care.",
+   "now": "bleeding in the fetus. Women who could conceive need effective contraception. A mechanical valve is the exception, under specialist care.",
+   "why": "Contraception advice in the product information was missing",
+   "src": [
+    8
+   ]
+  },
+  {
+   "was": "Dabigatran: contraindicated below 30 ml/min. Rivaroxaban, apixaban, edoxaban and enoxaparin: reduced dose or caution at 15 to 30, not below 15. Aspirin: contraindicated in severe impairment.",
+   "now": "Dabigatran: contraindicated below 30 ml/min. Edoxaban, and rivaroxaban in atrial fibrillation: lower dose already below 50. Apixaban and enoxaparin: lower dose or caution at 15 to 30. None of these below 15. Aspirin: contraindicated in severe impairment.",
+   "why": "Edoxaban is halved from 50 ml/min down and rivaroxaban falls to 15 mg in atrial fibrillation below 50; the old text put both at 30",
+   "src": [
+    0,
+    1,
+    2,
+    3,
+    9
+   ]
+  },
+  {
+   "was": "Rivaroxaban and apixaban are contraindicated when liver disease disturbs clotting.",
+   "now": "Rivaroxaban, apixaban and edoxaban are contraindicated when liver disease disturbs clotting, and dabigatran when it threatens survival.",
+   "why": "Edoxaban and dabigatran carry liver contraindications too; leaving them out implied they were safer",
+   "src": [
+    2,
+    3
+   ]
+  },
+  {
+   "was": "Never dabigatran",
+   "now": "Avoid all DOACs",
+   "why": "The old label suggested that the other DOACs are acceptable",
+   "src": [
+    3
+   ]
+  },
+  {
+   "was": "Dabigatran is contraindicated with a prosthetic valve that needs anticoagulation.",
+   "now": "Dabigatran is contraindicated with a prosthetic valve that needs anticoagulation; rivaroxaban, apixaban and edoxaban are not recommended.",
+   "why": "The factor Xa inhibitors are not recommended with prosthetic (edoxaban: mechanical) valves",
+   "src": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "was": "The other drugs were not assessed, and their product information gives no warning in the parts read.",
+   "now": "The other drugs are not in its risk table, and the product information read gives no warning.",
+   "why": "Agreed wording",
+   "src": [
+    27
+   ]
+  },
+  {
+   "was": "prefilled syringes 20, 40, 80 and 100 mg",
+   "now": "prefilled syringes 20, 40, 60, 80 and 100 mg",
+   "why": "The 60 mg syringe is on the same listing",
+   "src": [
+    34
+   ]
+  },
+  {
+   "was": "Above 100 mg a day it is contraindicated in the third trimester.",
+   "now": "Above 100 mg a day avoid it from 20 weeks; it is contraindicated in the third trimester.",
+   "why": "The third-trimester limit alone left weeks 20 to 28 looking safe",
+   "src": [
+    18
+   ]
+  },
+  {
+   "was": "The product information contraindicates it.",
+   "now": "The product information contraindicates it, and the NHS Specialist Pharmacy Service advises against it for want of evidence.",
+   "why": "Confirmed with a second source",
+   "src": []
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "id": "dr_itster",
+ "admin": [
+  {"t": "**Before:** clear wax so the whole drum is seen. Numb the drum with phenol, lidocaine spray, or EMLA for about 30 minutes.", "src": [0]},
+  {"t": "**Warm the solution** to body temperature, for example by holding the syringe in the palm for 5 to 10 minutes. A cold solution causes a caloric response with vertigo.", "src": [0, 1]},
+  {"t": "**Injection:** use a 25 to 27 gauge spinal needle. The anterior part of the drum is the usual site; inject until the middle ear is full.", "src": [0, 1, 2]},
+  {"t": "**Position:** supine, head turned to the opposite side with the injected ear up, for 20 to 30 minutes.", "src": [0, 1, 2]},
+  {"t": "**During that time:** no swallowing, talking or yawning, so that the drug does not drain down the Eustachian tube.", "src": [0, 1]},
+  {"t": "**Going home:** warn of brief dizziness and make sure someone goes with the patient.", "src": [0]}
+ ],
+ "ramadan": [
+  {"name": "", "v": "care", "label": "Inject after Iftar if possible", "note": "No ruling that names intratympanic injection was found. Injections do not break the fast, but Dar al-Ifta rules that ear drops do if they reach the throat through a perforated drum, and this fluid can drain down the Eustachian tube.", "src": [3, 4, 0]}
+ ],
+ "ramadan_more": [
+  {"t": "**In the daytime:** the Islamic Fiqh Academy accepts ear drops if nothing that reaches the throat is swallowed, so let the patient spit out rather than swallow.", "src": [5]},
+  {"t": "**Sudden hearing loss:** do not postpone treatment to the end of Ramadan; an evening appointment is enough.", "src": [5]}
+ ],
+ "preg": [
+  {"name": "", "v": "care", "label": "Possible when needed", "note": "Data are few. In one study, 7 women in the second or third trimester had four injections of dexamethasone 2.5 mg, and all delivered healthy babies at term. Dexamethasone that is absorbed crosses the placenta. Australian category C for injected dexamethasone.", "src": [6, 7, 8]}
+ ],
+ "lact": [
+  {"name": "", "v": "ok", "label": "Compatible", "note": "No data are published for this route. LactMed expects no harm to the baby from local injections of dexamethasone or methylprednisolone.", "src": [9, 10]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Neither steroid is in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [11, 7, 12]},
+  {"name": "High blood pressure", "v": "ok", "label": "Preferred to tablets", "note": "Little drug reaches the blood by this route, so the effects of systemic steroids, such as a rise in blood pressure, are kept to a minimum.", "src": [2]},
+  {"name": "Diabetes", "v": "ok", "label": "Preferred to tablets", "note": "In patients with diabetes and sudden deafness, hearing results were similar to systemic steroids and glucose was easier to control.", "src": [13, 14, 2]},
+  {"name": "Kidney disease", "v": "info", "label": "No data for this route", "note": "The product information advises caution with systemic doses; the dose here is very small.", "src": [7, 12]},
+  {"name": "Liver disease", "v": "info", "label": "No data for this route", "note": "The product information advises caution with systemic doses; the dose here is very small.", "src": [7, 12]},
+  {"name": "Ear infection", "v": "no", "label": "Treat it first", "note": "Acute otitis externa is a contraindication; the injection can also carry infection into the middle ear.", "src": [0]}
+ ],
+ "egypt": [
+  {"drug": "Dexamethasone", "n": "Dexamethasone Amriya", "co": "Amriya", "form": "ampoules 8 mg/2 ml (4 mg/ml)", "src": [15]},
+  {"drug": "Dexamethasone", "n": "Epidron", "co": "EIPICO", "form": "vial 4 mg/ml, 2 ml", "src": [16]},
+  {"drug": "Methylprednisolone", "n": "Solu-Medrol", "co": "Pfizer", "form": "vials 500 mg and 1 g", "src": [17, 18]}
+ ],
+ "egypt_note": "No brand made for the ear could be confirmed. The dexamethasone ampoules listed here hold 4 mg/ml, below the 10 to 24 mg/ml used in the regimens above; a stronger solution has to come from the hospital pharmacy.",
+ "glance": {"Pregnancy": "Possible when needed; few data, no harm seen in a small series", "Breastfeeding": "Compatible", "Ramadan": "Inject after Iftar if possible, because the fluid can drain to the throat"},
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {"title": "StatPearls: intratympanic steroid injection", "url": "https://ncbi.nlm.nih.gov/books/NBK567708", "opened": true},
+  {"title": "Liu et al., World J Otorhinolaryngol Head Neck Surg 2016", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5698530", "opened": true},
+  {"title": "Bear and Mikulec, Missouri Medicine 2014", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6179477", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah: injections and fasting (12661)", "url": "https://www.dar-alifta.org/ar/fatwa/details/12661", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah: ear drops and fasting (14458)", "url": "https://www.dar-alifta.org/ar/fatwa/details/14458", "opened": true},
+  {"title": "International Islamic Fiqh Academy, resolution 93", "url": "https://iifa-aifi.org/en/32535.html", "opened": true},
+  {"title": "Lyu et al., intratympanic dexamethasone in pregnancy, World J Clin Cases 2020", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7520784", "opened": true},
+  {"title": "Dexamethasone 3.3 mg/ml injection, SmPC (hameln), emc", "url": "https://www.medicines.org.uk/emc/product/4659/smpc", "opened": true},
+  {"title": "Drugs.com pregnancy: dexamethasone (TGA A oral, C injection)", "url": "https://www.drugs.com/pregnancy/dexamethasone.html", "opened": true},
+  {"title": "LactMed: dexamethasone (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/dexamethasone.html", "opened": true},
+  {"title": "LactMed: methylprednisolone (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/methylprednisolone.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Solu-Medrone (methylprednisolone), SmPC (Pfizer), emc", "url": "https://www.medicines.org.uk/emc/product/1550/smpc", "opened": true},
+  {"title": "Systemic or intratympanic steroid in sudden deafness with diabetes, Korean J Otolaryngol 2008", "url": "https://search.bvsalud.org/gim/resource/en/wpr-654297", "opened": true},
+  {"title": "Kim et al., sudden deafness with diabetes, Korean J Otorhinolaryngol 2019", "url": "https://synapse.koreamed.org/articles/1157221", "opened": true},
+  {"title": "Dwaprices: Dexamethasone Amriya and its equivalents", "url": "https://www.dwaprices.com/med.php?id=3537", "opened": true},
+  {"title": "Dwaprices: Epidron", "url": "https://dwaprices.com/med.php?id=4256", "opened": true},
+  {"title": "Dwaprices: Solu-Medrol 500 mg and its equivalents", "url": "https://www.dwaprices.com/med.php?id=27261", "opened": true},
+  {"title": "Dwaprices: Solu-Medrol 1 g", "url": "https://dwaprices.com/med.php?id=10673", "opened": true}
+ ],
+ "unsure": [
+  "CPIC: the supplement with the full list of reviewed drugs could not be opened; the main table does not name dexamethasone or methylprednisolone.",
+  "No fatwa that names intratympanic injection was found.",
+  "Advice on keeping the ear dry after the injection was not confirmed in an opened source, so it is left out."
+ ],
+ "checked": []
+}

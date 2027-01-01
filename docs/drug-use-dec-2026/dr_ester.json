@@ -1,0 +1,259 @@
+{
+ "id": "dr_ester",
+ "admin": [
+  {
+   "t": "**Look at the drum first:** the product information of betamethasone and of prednisolone drops contraindicates use in the ear when the drum is perforated.",
+   "src": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "t": "**Position:** head tilted or lying with the treated ear up. Put in 2 or 3 drops without touching the ear, and stay there for a couple of minutes.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "t": "**Missed dose:** skip it and carry on; never double.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "t": "**Stopping:** stop if there is no response in 7 days. After more than 6 to 8 weeks of use, withdraw slowly to avoid a relapse.",
+   "src": [
+    0,
+    1
+   ]
+  }
+ ],
+ "ramadan": [
+  {
+   "name": "",
+   "v": "ok",
+   "label": "Fast not broken",
+   "note": "Dar al-Ifta: ear drops do not break the fast while the drum is intact, even if a taste is noticed. These drops should not be used with a perforation, where the ruling differs.",
+   "src": [
+    0,
+    5
+   ]
+  }
+ ],
+ "ramadan_more": [
+  {
+   "t": "**Timing:** daytime doses can continue, so the frequent dosing of the first days does not need to change.",
+   "src": [
+    0,
+    5
+   ]
+  }
+ ],
+ "preg": [
+  {
+   "name": "",
+   "v": "ok",
+   "label": "Suitable, short course",
+   "note": "The NHS allows betamethasone ear drops: very little reaches the blood and almost none reaches the baby. The product information is more cautious, as steroids harmed animal fetuses and human data are few.",
+   "src": [
+    0,
+    6
+   ]
+  }
+ ],
+ "lact": [
+  {
+   "name": "",
+   "v": "ok",
+   "label": "Compatible",
+   "note": "Only tiny amounts are likely to pass into the milk, and side effects in the baby are very unlikely (NHS, betamethasone). For prednisolone drops the product information says that a risk cannot be excluded.",
+   "src": [
+    1,
+    6
+   ]
+  }
+ ],
+ "cond": [
+  {
+   "name": "G6PD deficiency",
+   "v": "ok",
+   "label": "No warning",
+   "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.",
+   "src": [
+    0,
+    1,
+    7
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information gives no caution.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information gives no caution, and very little is absorbed.",
+   "src": [
+    0,
+    1,
+    6
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "ok",
+   "label": "No restriction",
+   "note": "The product information gives no dose change, and very little is absorbed.",
+   "src": [
+    1,
+    2,
+    6
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "ok",
+   "label": "No restriction",
+   "note": "The product information gives no dose change, and very little is absorbed.",
+   "src": [
+    1,
+    2,
+    6
+   ]
+  },
+  {
+   "name": "Glaucoma",
+   "v": "care",
+   "label": "Keep out of the eyes",
+   "note": "The same bottles are contraindicated in the eye in glaucoma. Refer to an ophthalmologist if vision blurs.",
+   "src": [
+    0,
+    1
+   ]
+  }
+ ],
+ "egypt": [
+  {
+   "drug": "Dexamethasone",
+   "n": "Epidexone",
+   "co": "EIPICO",
+   "form": "eye and ear drops 1 mg/ml (0.1%), 5 ml",
+   "src": [
+    8
+   ]
+  },
+  {
+   "drug": "Dexamethasone",
+   "n": "Dexonium",
+   "co": "Alexandria",
+   "form": "eye and ear drops 0.1%, 10 ml",
+   "src": [
+    9
+   ]
+  }
+ ],
+ "egypt_note": "No betamethasone or prednisolone phosphate ear drop without an antibiotic could be confirmed in Egypt. Both brands above are plain dexamethasone 0.1%. Look-alike names such as Dexatrol and Dexaron Plus also contain neomycin and polymyxin B.",
+ "glance": {
+  "Pregnancy": "Short courses suitable; very little is absorbed",
+  "Breastfeeding": "Compatible",
+  "Ramadan": "Fast not broken, as the drum must be intact for these drops"
+ },
+ "fix": [
+  {
+   "old": "Avoid | Untreated bacterial, fungal or viral infection of the canal",
+   "new": "Avoid | Untreated bacterial, fungal or viral infection of the canal; a perforated drum (contraindicated in the product information)",
+   "why": "The UK product information of betamethasone 0.1% and of prednisolone 0.5% drops contraindicates ear use with a perforated tympanic membrane, and the NHS page says the same; the page did not mention it.",
+   "src": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "old": "- **Avoid** in an untreated bacterial, fungal or viral infection of the canal.",
+   "new": "- **Avoid** in an untreated bacterial, fungal or viral infection of the canal, and with a perforated drum (contraindicated in the product information).",
+   "why": "Same omission as in the table: perforation is a contraindication in the product information.",
+   "src": [
+    0,
+    1,
+    2,
+    3
+   ]
+  }
+ ],
+ "absorb": [
+  "- **Pregnancy:** short courses are acceptable."
+ ],
+ "sources": [
+  {
+   "title": "Betnesol 0.1% eye, ear and nose drops, SmPC, emc",
+   "url": "https://medicines.org.uk/emc/medicine/38901/spc",
+   "opened": true
+  },
+  {
+   "title": "Prednisolone sodium phosphate 0.5% eye and ear drops, SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/9148/smpc",
+   "opened": true
+  },
+  {
+   "title": "Vistamethasone 0.1% drops, SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/3395/smpc",
+   "opened": true
+  },
+  {
+   "title": "NHS: who can and cannot use betamethasone for eyes, ears and nose",
+   "url": "https://www.nhs.uk/medicines/betamethasone-eyes-ears-and-nose/who-can-and-cannot-use-betamethasone-for-eyes-ears-and-nose",
+   "opened": true
+  },
+  {
+   "title": "NHS: how and when to use betamethasone for eyes, ears and nose",
+   "url": "https://www.nhs.uk/medicines/betamethasone-eyes-ears-and-nose/how-and-when-to-use-betamethasone-for-eyes-ears-and-nose",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta al-Misriyyah, ear drops, fatwa 14458",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/14458",
+   "opened": true
+  },
+  {
+   "title": "NHS: betamethasone for eyes, ears and nose in pregnancy and breastfeeding",
+   "url": "https://www.nhs.uk/medicines/betamethasone-eyes-ears-and-nose/pregnancy-breastfeeding-and-fertility-while-using-betamethasone-for-eyes-ears-and-nose",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Epidexone eye/ear drops, EIPICO",
+   "url": "https://www.dwaprices.com/med.php?id=4252",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Dexonium eye/ear drops, Alexandria",
+   "url": "https://www.dwaprices.com/med.php?id=3557",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Dexaron Plus and equivalents",
+   "url": "https://dwaprices.com/med.php?id=17429",
+   "opened": true
+  }
+ ],
+ "unsure": [
+  "No Egyptian betamethasone or prednisolone phosphate ear drop without an antibiotic found.",
+  "Australian category C was seen for betamethasone in general, not for ear drops, so no letter is given."
+ ],
+ "checked": []
+}

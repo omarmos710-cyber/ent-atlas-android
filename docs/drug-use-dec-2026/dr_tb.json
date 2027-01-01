@@ -1,0 +1,110 @@
+{
+ "id": "dr_tb",
+ "admin": [
+  {"t": "**One dose a day on an empty stomach:** 1 hour before a meal or 2 hours after, with water. Food lowers the absorption of rifampicin and isoniazid.", "src": [0, 1]},
+  {"t": "**Swallow the combination tablets whole;** do not divide them. Take antacids at least 1 hour later.", "src": [0, 1]},
+  {"t": "**Never let the patient stop and restart alone:** after a break the combination tablet is not simply resumed; the drugs are brought back separately, starting rifampicin at a lower dose.", "src": [0]},
+  {"t": "**Isoniazid and food:** matured cheese, cured meat, tuna, mackerel and salmon can cause flushing, headache and palpitations.", "src": [1, 2]},
+  {"t": "**Warn about colour:** urine, tears and milk turn orange, which is harmless, but soft contact lenses stain for good.", "src": [3, 4]},
+  {"t": "**Contraception:** the pill and implants are unreliable with rifampicin. Use a non-hormonal method such as an IUD.", "src": [1, 5]}
+ ],
+ "ramadan": [
+  {"name": "", "v": "care", "label": "2 hours after Iftar", "note": "Tablets are swallowed, so they fit only between sunset and dawn, once a day. The stomach must be empty: 2 hours after Iftar, or 1 hour before Suhoor.", "src": [0, 6]}
+ ],
+ "ramadan_more": [
+  {"t": "**Never miss a day for the fast:** broken treatment means restarting the drugs one by one.", "src": [0]},
+  {"t": "**Do not fast** while acutely ill, with vomiting or signs of hepatitis, or on injectable drugs for resistant disease. The days are made up later.", "src": [6, 7]},
+  {"t": "**Diabetes:** rifampicin and isoniazid unsettle glucose control, so fasting on insulin or a sulfonylurea needs extra care.", "src": [0, 8]}
+ ],
+ "preg": [
+  {"name": "First-line drugs", "v": "ok", "label": "Treat as usual", "note": "WHO considers the standard 6-month regimen safe in pregnancy, and untreated tuberculosis is the greater danger. Add pyridoxine. Australian category: rifampicin C, isoniazid A, ethambutol A; old US letter C for all four.", "src": [9, 10, 11, 12, 13, 14]},
+  {"name": "Streptomycin and amikacin", "v": "no", "label": "Contraindicated", "note": "Streptomycin has caused total, permanent deafness in children exposed in the womb. Amikacin: Australian category D; old US letter D for both.", "src": [4, 15, 16]}
+ ],
+ "preg_more": [
+  {"t": "**Late pregnancy:** rifampicin can cause bleeding in mother and newborn. MSF advises vitamin K 10 mg daily for the 2 weeks before delivery, and 1 mg by intramuscular injection for the baby at birth.", "src": [0, 1, 5]},
+  {"t": "**Pyrazinamide:** WHO includes it; the American advice decides case by case, because human data are few.", "src": [4, 9, 14]}
+ ],
+ "lact": [
+  {"name": "", "v": "ok", "label": "Continue breastfeeding", "note": "Levels in milk are too low to harm the baby, and too low to protect or treat it. Give the mother pyridoxine. Watch the baby for jaundice.", "src": [4, 17, 18, 19, 20]}
+ ],
+ "lact_more": [
+  {"t": "**Pyridoxine for the baby:** MSF gives 5 mg a day to the breastfed infant of a mother on isoniazid.", "src": [5, 10]},
+  {"t": "**The UK product information is stricter:** it advises against breastfeeding on rifampicin and isoniazid unless the benefit is greater, and contraindicates it on pyrazinamide.", "src": [1, 21]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "None of the four is in the risk table of the CPIC guideline, and the product information gives no G6PD warning. Rifampicin can rarely cause haemolysis by itself.", "src": [0, 1, 2, 21, 22, 23]},
+  {"name": "High blood pressure", "v": "care", "label": "Drug levels fall", "note": "Rifampicin weakens amlodipine, nifedipine, bisoprolol, propranolol and losartan. Do not combine it with oral verapamil. Recheck the pressure after starting and after stopping it.", "src": [0, 1]},
+  {"name": "Diabetes", "v": "care", "label": "Glucose harder to control", "note": "Rifampicin lowers sulfonylurea and repaglinide levels, and isoniazid can upset control. Give pyridoxine. Avoid ethambutol in diabetic retinopathy.", "src": [0, 2, 5, 10]},
+  {"name": "Kidney disease", "v": "care", "label": "Change below 50 ml/min", "note": "Do not use the four-drug tablet below 30 ml/min, and prefer separate drugs below 50. Below 30, WHO gives pyrazinamide and ethambutol three times a week. Rifampicin up to 600 mg needs no change.", "src": [0, 1, 9]},
+  {"name": "Liver disease", "v": "care", "label": "Liver tests and specialist", "note": "Do not use the combination after acute liver disease or drug-induced hepatitis. Pyrazinamide is the most toxic to the liver; ethambutol is considered safe.", "src": [0, 9]},
+  {"name": "Gout", "v": "care", "label": "Pyrazinamide raises urate", "note": "The UK product information contraindicates pyrazinamide in gout; WHO asks for caution, and bars it in an acute attack. Stop it if gouty arthritis appears.", "src": [0, 21]},
+  {"name": "Eye disease", "v": "care", "label": "Ethambutol needs vision tests", "note": "Contraindicated in known optic neuritis with poor vision. Test acuity and colour vision in each eye before starting, and stop if vision changes.", "src": [0, 22]},
+  {"name": "Epilepsy", "v": "care", "label": "Caution with isoniazid", "note": "Seizures may become more frequent. Isoniazid also interacts with carbamazepine and phenytoin.", "src": [2, 3]}
+ ],
+ "egypt": [
+  {"drug": "Rifampicin, isoniazid, pyrazinamide and ethambutol", "n": "TB Cure", "co": "Saja", "form": "tablets, 30", "src": [24]},
+  {"drug": "Rifampicin, isoniazid, pyrazinamide and ethambutol", "n": "Quadrostar", "co": "International Drug Agency", "form": "tablets, 10", "src": [25]},
+  {"drug": "Rifampicin with isoniazid", "n": "Rimactazide", "co": "Novartis", "form": "tablets, rifampicin 300 mg strength", "src": [26]},
+  {"drug": "Rifampicin with isoniazid", "n": "Rifampson", "co": "Memphis", "form": "capsules 150/300 mg", "src": [27]},
+  {"drug": "Rifampicin with isoniazid", "n": "Isorifa", "co": "Jedco", "form": "capsules 150/300 mg", "src": [28]},
+  {"drug": "Rifampicin", "n": "Rimactane", "co": "Novartis", "form": "capsules 300 mg; syrup 2%", "src": [29, 30]},
+  {"drug": "Rifampicin", "n": "Rifampin Debeiky", "co": "Debeiky", "form": "capsules 150 and 300 mg", "src": [31]},
+  {"drug": "Isoniazid", "n": "Isocid", "co": "CID", "form": "tablets 100 mg; Forte tablets 200 mg", "src": [32]},
+  {"drug": "Isoniazid", "n": "T.B.Zide", "co": "El Nasr", "form": "tablets 50 and 100 mg; Forte tablets 200 and 300 mg", "src": [33]},
+  {"drug": "Pyrazinamide", "n": "P.T.B.", "co": "Amoun", "form": "tablets 500 mg", "src": [34]},
+  {"drug": "Ethambutol", "n": "Etibi", "co": "Memphis", "form": "tablets 500 mg", "src": [35]},
+  {"drug": "Ethambutol", "n": "Ethambutol El Nile", "co": "El Nile", "form": "tablets 500 mg", "src": [36]}
+ ],
+ "egypt_note": "The price guide does not show the strength of each drug in TB Cure and Quadrostar: read it on the pack before working out the dose. It lists Rifampson and Isorifa only as 150/300 mg: confirm on the pack that the 300 mg is rifampicin. Stock changes from month to month.",
+ "glance": {"Pregnancy": "First-line drugs are used, with pyridoxine; streptomycin and amikacin are contraindicated", "Breastfeeding": "Continue; pyridoxine for the mother and watch the baby", "Ramadan": "Once daily, 2 hours after Iftar or 1 hour before Suhoor; never miss a dose"},
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {"title": "Rifampicin, isoniazid, pyrazinamide and ethambutol tablets, WHO prequalification SmPC (Macleods, TB168)", "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB168part4v3_0.pdf", "opened": true},
+  {"title": "Rifinah 300/150 mg tablets, SmPC (Sanofi), emc", "url": "https://www.medicines.org.uk/emc/product/6124/smpc", "opened": true},
+  {"title": "Isoniazid 100 mg tablets, SmPC (Morningside), emc", "url": "https://www.medicines.org.uk/emc/product/14798/smpc", "opened": true},
+  {"title": "Rifater tablets, SmPC (Sanofi), emc", "url": "https://www.medicines.org.uk/emc/product/1596/smpc", "opened": true},
+  {"title": "CDC: tuberculosis treatment during pregnancy", "url": "https://cdc.gov/tb/hcp/clinical-care/pregnancy.html", "opened": true},
+  {"title": "MSF tuberculosis guide: pregnancy, breastfeeding, diabetes, kidney disease", "url": "https://medicalguidelines.msf.org/en/node/1129", "opened": true},
+  {"title": "Aadil et al., BMJ 2004", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001", "opened": true},
+  {"title": "International Islamic Fiqh Academy, resolution 93, 1997", "url": "https://iifa-aifi.org/en/32535.html", "opened": true},
+  {"title": "NHS SPS: optimising medicines during fasting", "url": "https://www.sps.nhs.uk/articles/optimising-medicines-during-fasting/", "opened": true},
+  {"title": "WHO TB Knowledge Sharing Platform: treatment in special situations", "url": "https://tbksp.who.int/en/node/3025", "opened": true},
+  {"title": "Isoniazid 300 mg tablets, WHO prequalification SmPC (Mylan, TB285)", "url": "https://extranet.who.int/prequal/sites/default/files/whopar_files/TB285Part4.pdf", "opened": true},
+  {"title": "Drugs.com pregnancy: rifampicin (TGA C, old FDA C)", "url": "https://www.drugs.com/pregnancy/rifampin.html", "opened": true},
+  {"title": "Drugs.com pregnancy: isoniazid (TGA A, old FDA C)", "url": "https://www.drugs.com/pregnancy/isoniazid.html", "opened": true},
+  {"title": "Drugs.com pregnancy: ethambutol (TGA A, old FDA C)", "url": "https://www.drugs.com/pregnancy/ethambutol.html", "opened": true},
+  {"title": "Drugs.com pregnancy: pyrazinamide (old FDA C)", "url": "https://www.drugs.com/pregnancy/pyrazinamide.html", "opened": true},
+  {"title": "Drugs.com pregnancy: amikacin (TGA D, old FDA D)", "url": "https://www.drugs.com/pregnancy/amikacin.html", "opened": true},
+  {"title": "Drugs.com pregnancy: streptomycin (old FDA D)", "url": "https://www.drugs.com/pregnancy/streptomycin.html", "opened": true},
+  {"title": "LactMed: isoniazid (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/isoniazid.html", "opened": true},
+  {"title": "LactMed: rifampicin (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/rifampin.html", "opened": true},
+  {"title": "LactMed: pyrazinamide (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/pyrazinamide.html", "opened": true},
+  {"title": "LactMed: ethambutol (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/ethambutol.html", "opened": true},
+  {"title": "Zinamide (pyrazinamide) 500 mg tablets, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/5273/smpc", "opened": true},
+  {"title": "Ethambutol 400 mg tablets, SmPC (Brown & Burk), emc", "url": "https://www.medicines.org.uk/emc/product/14175/smpc", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Dwaprices: TB Cure, Saja", "url": "https://www.dwaprices.com/med.php?id=31465", "opened": true},
+  {"title": "Dwaprices: Quadrostar, International Drug Agency", "url": "https://www.dwaprices.com/med.php?id=25527", "opened": true},
+  {"title": "Dwaprices: Rimactazide, Novartis", "url": "https://dwaprices.com/med.php?id=9849", "opened": true},
+  {"title": "Dwaprices: Rifampson 150/300 mg, Memphis", "url": "https://www.dwaprices.com/med.php?id=26082", "opened": true},
+  {"title": "Dwaprices: Isorifa 150/300 mg, Jedco", "url": "https://www.dwaprices.com/med.php?id=21032", "opened": true},
+  {"title": "Dwaprices: Rimactane 300 mg, Novartis", "url": "https://www.dwaprices.com/med.php?id=9848", "opened": true},
+  {"title": "Dwaprices: Rimactane 2% syrup, Novartis", "url": "https://www.dwaprices.com/med.php?id=26111", "opened": true},
+  {"title": "Dwaprices: Rifampin 300 mg, Debeiky, and its equivalents", "url": "https://www.dwaprices.com/med.php?id=9834", "opened": true},
+  {"title": "Dwaprices: Isocid 100 mg, CID, and its equivalents", "url": "https://www.dwaprices.com/med.php?id=20987", "opened": true},
+  {"title": "Dwaprices: T.B.Zide 100 mg, El Nasr, and its equivalents", "url": "https://www.dwaprices.com/med.php?id=27840", "opened": true},
+  {"title": "Dwaprices: P.T.B. 500 mg, Amoun", "url": "https://www.dwaprices.com/med.php?id=24433", "opened": true},
+  {"title": "Vezeeta Egypt: Etibi 500 mg, Memphis", "url": "https://www.vezeeta.com/en-eg/pharmacy/etibi-500-mg-25-f-c-tablet", "opened": true},
+  {"title": "Dwaprices: Ethambutol 500 mg, El Nile", "url": "https://www.dwaprices.com/med.php?id=30498", "opened": true}
+ ],
+ "unsure": [
+  "The strengths inside TB Cure and Quadrostar are not stated on the page opened.",
+  "The page line under \"## Pregnancy\" in Safety repeats the new chapter but cannot be put in \"absorb\", because the check accepts only lines that contain the word pregnancy, breast, G6PD or food."
+ ],
+ "checked": [
+  {"was": "None of the four is among the drugs assessed in the CPIC guideline", "now": "None of the four is in the risk table of the CPIC guideline", "why": "Agreed wording: the full CPIC drug list is in a supplement that was not opened.", "src": [23]},
+  {"was": "Rifampicin weakens amlodipine, nifedipine, verapamil, bisoprolol, propranolol and losartan.", "now": "Rifampicin weakens amlodipine, nifedipine, bisoprolol, propranolol and losartan. Do not combine it with oral verapamil.", "why": "The WHO product information says oral verapamil should not be given with rifampicin; a weakened effect alone understates it.", "src": [0, 1]},
+  {"was": "capsules, isoniazid 150 mg with rifampicin 300 mg (Rifampson, Isorifa)", "now": "capsules 150/300 mg, with a note to confirm on the pack which drug is the 300 mg", "why": "The price guide does not say which figure belongs to which drug; a mistake would double the isoniazid and halve the rifampicin.", "src": [27, 28]}
+ ]
+}

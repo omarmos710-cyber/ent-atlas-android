@@ -1,0 +1,60 @@
+{
+ "id": "dr_omal",
+ "admin": [
+  {"t": "**Route:** under the skin only, never into a vein or muscle. Use the thigh or abdomen, at least 5 cm from the navel; the upper arm if someone else injects.", "src": [0, 1]},
+  {"t": "**Warm it first:** take the pen out of the fridge 30 minutes before.", "src": [0]},
+  {"t": "**Large doses:** split them over two or more sites, at least 2.5 cm apart.", "src": [0, 1]},
+  {"t": "**First 3 doses:** given by or under a professional, with treatment for anaphylaxis at hand. Most reactions come within 2 hours, but some start after a day.", "src": [0]},
+  {"t": "**Observation in the Egyptian formulary:** 2 hours after each of the first 3 injections and 30 minutes after later ones.", "src": [1]},
+  {"t": "**Self-injection:** from the 4th dose, only with no history of anaphylaxis and after training.", "src": [0]}
+ ],
+ "ramadan": [
+  {"name": "", "v": "ok", "label": "Fast not broken", "note": "An injection under the skin does not break the fast. Give it on the planned day.", "src": [2, 3, 0]}
+ ],
+ "ramadan_more": [
+  {"t": "**If anaphylaxis occurs:** treat at once. The fast never delays adrenaline.", "src": [0]}
+ ],
+ "preg": [
+  {"name": "", "v": "care", "label": "May be used if clinically needed", "note": "Between 300 and 1,000 pregnancy outcomes show no malformations or toxicity, but the antibody crosses the placenta. Australian category B1.", "src": [0, 1, 4]}
+ ],
+ "lact": [
+  {"name": "", "v": "ok", "label": "Acceptable", "note": "Milk levels are very low. In a registry, 154 breastfed babies had no more harm or infection than others.", "src": [5, 1]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [6, 0]},
+  {"name": "High blood pressure", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [0]},
+  {"name": "Diabetes", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [0]},
+  {"name": "Kidney disease", "v": "care", "label": "Use with caution", "note": "It has not been studied in kidney impairment; no dose change is recommended.", "src": [0]},
+  {"name": "Liver disease", "v": "care", "label": "Use with caution", "note": "It has not been studied in liver impairment; no dose change is recommended.", "src": [0]},
+  {"name": "Asthma", "v": "care", "label": "Never for an acute attack", "note": "Do not stop steroids abruptly when starting it. Watch for eosinophilia and vasculitis (EGPA).", "src": [1, 0]},
+  {"name": "Worm infection", "v": "care", "label": "Caution in endemic areas", "note": "It may weaken the response to anti-worm treatment. Consider stopping it if the infection does not clear.", "src": [0]},
+  {"name": "Previous anaphylaxis", "v": "care", "label": "Professional must inject", "note": "A history of anaphylaxis rules out self-injection.", "src": [0]},
+  {"name": "Heart disease or stroke", "v": "care", "label": "Weigh the risk", "note": "Arterial events such as stroke and infarction were numerically more frequent in studies; a causal link is not proven.", "src": [0, 7]}
+ ],
+ "cond_more": [
+  {"t": "**Latex allergy:** the needle cap of the pre-filled syringe contains a latex derivative.", "src": [7]}
+ ],
+ "egypt": [
+  {"drug": "", "n": "Xolair", "co": "Novartis", "form": "vial 150 mg; pre-filled syringes 75 and 150 mg", "src": [8, 9]}
+ ],
+ "egypt_note": "",
+ "glance": {"Pregnancy": "May be used if clinically needed", "Breastfeeding": "Acceptable; very low milk levels", "Ramadan": "Injection does not break the fast"},
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {"title": "Xolair 150 mg pre-filled pen, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/15780/smpc", "opened": true},
+  {"title": "Egyptian National Drug Formulary, respiratory medicines, 2026 (EDA)", "url": "https://www.edaegypt.gov.eg/media/pejljjxb/respiratory-medicines-formulary-2026_.pdf", "opened": true},
+  {"title": "International Islamic Fiqh Academy, resolution 93, 1997", "url": "https://iifa-aifi.org/en/32535.html", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah: injections in fasting (fatwa 12661)", "url": "https://www.dar-alifta.org/ar/fatwa/details/12661", "opened": true},
+  {"title": "Drugs.com pregnancy: omalizumab (TGA B1)", "url": "https://drugs.com/pregnancy/omalizumab.html", "opened": true},
+  {"title": "LactMed: omalizumab (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/omalizumab.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Xolair 150 mg pre-filled syringe, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/4725/smpc", "opened": true},
+  {"title": "Dwaprices: Xolair 150 mg vial", "url": "https://www.dwaprices.com/med.php?id=29768", "opened": true},
+  {"title": "Egyptian Drug Authority assessment report: Xolair syringe, 2025", "url": "https://www.edaegypt.gov.eg/media/bmhdebdd/xolair-par.pdf", "opened": true}
+ ],
+ "unsure": [
+  "No fatwa names biologic injections; the general rulings on injections are used."
+ ],
+ "checked": []
+}

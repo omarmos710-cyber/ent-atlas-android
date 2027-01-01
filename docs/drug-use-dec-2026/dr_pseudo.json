@@ -1,0 +1,78 @@
+{
+ "id": "dr_pseudo",
+ "admin": [
+  {"t": "**Before the first dose:** measure the blood pressure, and ask about heart disease, diabetes, thyroid disease, prostate symptoms and glaucoma. Each is a contraindication or a caution.", "src": [0, 1]},
+  {"t": "**Medicines to ask about:** contraindicated with an MAOI (now or in the last 14 days), a beta blocker or another decongestant, nasal sprays included.", "src": [0, 1]},
+  {"t": "**Short term only:** it is not for prolonged use.", "src": [2]},
+  {"t": "**Stop at once** for a sudden severe headache, seizure, confusion or visual loss (PRES or RCVS), sudden abdominal pain with rectal bleeding (ischaemic colitis), or a pustular rash with fever.", "src": [0, 1, 3]},
+  {"t": "**Supply in Egypt:** a pharmacy may give one pack per patient per visit, and no repeat for a week.", "src": [4]}
+ ],
+ "ramadan": [
+  {"name": "", "v": "care", "label": "Does not fit the fast", "note": "It is swallowed, and a dose every 4 to 6 hours cannot be spaced across the night.", "src": [0, 5]}
+ ],
+ "ramadan_more": [
+  {"t": "**Long-acting form:** 120 mg every 12 hours suits Iftar and Suhoor, but the Iftar dose may disturb sleep.", "src": [6, 1, 5]},
+  {"t": "**Before a daytime flight:** a tablet breaks the fast, because it is swallowed.", "src": [5]}
+ ],
+ "preg": [
+  {"name": "Pseudoephedrine", "v": "no", "label": "Avoid", "note": "It may reduce placental blood flow, and first-trimester use has been linked, weakly, to gastroschisis. Australian category B2.", "src": [7, 1, 8]},
+  {"name": "Phenylephrine (oral)", "v": "no", "label": "Avoid", "note": "A link between first-trimester use and fetal abnormality is possible. Not for a woman with a history of pre-eclampsia.", "src": [9]}
+ ],
+ "lact": [
+  {"name": "Pseudoephedrine", "v": "no", "label": "Avoid", "note": "Little reaches the milk, but one 60 mg dose cut milk production by 24% over a day. Babies may be irritable.", "src": [10, 7, 1]},
+  {"name": "Phenylephrine (oral)", "v": "no", "label": "Avoid", "note": "The product information advises against it. It is poorly absorbed, and an effect on milk supply is not proven.", "src": [9, 10]}
+ ],
+ "lact_more": [
+  {"t": "**Alternative:** steam first, then a xylometazoline or oxymetazoline nasal spray for no more than 5 days, which does not reduce the milk.", "src": [10]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [11, 0, 1, 9]},
+  {"name": "High blood pressure", "v": "no", "label": "Contraindicated", "note": "The UK product information excludes any hypertension. The MHRA and the Egyptian Drug Authority exclude severe or uncontrolled hypertension, which raises the risk of PRES and RCVS.", "src": [0, 1, 9, 2, 3]},
+  {"name": "Diabetes", "v": "no", "label": "Contraindicated", "note": "Listed as a contraindication for pseudoephedrine and phenylephrine in the UK product information.", "src": [0, 1, 9]},
+  {"name": "Kidney disease", "v": "no", "label": "Contraindicated if severe", "note": "Severe acute or chronic disease or renal failure is a contraindication. Use with caution in mild to moderate disease.", "src": [1, 0, 3]},
+  {"name": "Liver disease", "v": "care", "label": "Caution if severe", "note": "Use pseudoephedrine with caution in severe liver impairment.", "src": [0, 1]},
+  {"name": "Heart disease", "v": "no", "label": "Contraindicated", "note": "Includes ischaemic heart disease and occlusive vascular disease.", "src": [1, 0]},
+  {"name": "Thyroid disease", "v": "no", "label": "Not in hyperthyroidism", "note": "Also not for a patient on thyroid hormone unless a doctor decides so.", "src": [0]},
+  {"name": "Glaucoma", "v": "no", "label": "Not in closed-angle glaucoma", "note": "Contraindicated for both drugs.", "src": [0, 1, 9]},
+  {"name": "Enlarged prostate", "v": "no", "label": "Avoid", "note": "Phenylephrine is contraindicated. Pseudoephedrine can cause urinary retention and is not for these patients unless there is a clear reason.", "src": [1, 9, 0]}
+ ],
+ "egypt": [
+  {"drug": "", "n": "Sudophine", "co": "Eva Pharma", "form": "syrup 10 mg/5 ml, 120 ml", "src": [12]},
+  {"drug": "", "n": "Decongess", "co": "Pharopharma", "form": "sustained-release capsules 120 mg", "src": [13]}
+ ],
+ "egypt_note": "These two contain pseudoephedrine alone. Many cold and allergy brands combine it with an antihistamine or an analgesic (Lorafedrine, for example, with desloratadine), so read the full composition. Confirm stock with the pharmacy.",
+ "glance": {"Pregnancy": "Avoid", "Breastfeeding": "Avoid; it reduces milk supply", "Ramadan": "Every 4 to 6 hours does not fit the fast; a 12-hour form can, but may disturb sleep"},
+ "fix": [
+  {"old": "Avoid | Uncontrolled hypertension, severe kidney disease, ischaemic heart disease, within 2 weeks of an MAOI, phaeochromocytoma, hyperthyroidism, narrow-angle glaucoma", "new": "Avoid | Hypertension (absolutely if severe or uncontrolled), ischaemic heart disease, diabetes, severe kidney disease, a beta blocker, within 2 weeks of an MAOI, phaeochromocytoma, hyperthyroidism, narrow-angle glaucoma", "why": "Three UK product informations list any hypertension, diabetes mellitus and beta blockers as contraindications; the page had only uncontrolled hypertension and no diabetes or beta blocker.", "src": [0, 14, 1]},
+  {"old": "- **Heart and vessels:** uncontrolled hypertension; ischaemic heart disease.", "new": "- **Heart and vessels:** hypertension (any grade in the UK product information; severe or uncontrolled for the MHRA and the Egyptian Drug Authority); ischaemic heart disease; a beta blocker.", "why": "As above.", "src": [0, 14, 1, 2, 3]},
+  {"old": "- **Endocrine:** phaeochromocytoma; hyperthyroidism.", "new": "- **Endocrine:** phaeochromocytoma; hyperthyroidism; diabetes.", "why": "Diabetes mellitus is a listed contraindication in the UK product information.", "src": [0, 14, 1]},
+  {"old": "Child dose | Not recommended under 12 years in the UK", "new": "Child dose | UK tablets: not under 12 years; UK liquid (30 mg/5 ml): from 6 years, for up to 5 days; never under 6 years", "why": "The UK liquid is licensed from 6 to 12 years (30 mg every 4 to 6 hours, up to 4 times a day); only the tablets start at 12.", "src": [14, 0]},
+  {"old": "- **Under 12 years:** not recommended in the UK.", "new": "- **Under 12 years:** the UK tablets are not licensed. The UK liquid is licensed from 6 years (30 mg every 4 to 6 hours, up to 4 times a day, for no more than 5 days) and is contraindicated under 6.", "why": "As above.", "src": [14, 0]}
+ ],
+ "absorb": [],
+ "sources": [
+  {"title": "Sudafed Decongestant 60 mg tablets, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/6199/smpc", "opened": true},
+  {"title": "Care Decongestant (pseudoephedrine 60 mg) tablets, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/4900/smpc", "opened": true},
+  {"title": "MHRA Drug Safety Update, pseudoephedrine, 2024", "url": "https://gov.uk/drug-safety-update/pseudoephedrine-very-rare-risk-of-posterior-reversible-encephalopathy-syndrome-pres-and-reversible-cerebral-vasoconstriction-syndrome-rcvs", "opened": true},
+  {"title": "Egyptian Drug Authority letter on pseudoephedrine, May 2024", "url": "https://www.edaegypt.gov.eg/media/y42fmcbl/dhpc-pseudoephedrine.pdf", "opened": true},
+  {"title": "Egyptian Drug Authority guideline on pseudoephedrine supply, 2025", "url": "https://www.edaegypt.gov.eg/media/ptffdqgh/guideline-ver-02-psudoehedrine.pdf", "opened": true},
+  {"title": "Aadil et al., BMJ 2004", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001", "opened": true},
+  {"title": "Sinus 12 Hour, pseudoephedrine 120 mg extended release, DailyMed", "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=26206f75-648f-47c9-8bad-25127c33961d", "opened": true},
+  {"title": "NHS: pseudoephedrine in pregnancy and breastfeeding", "url": "https://www.nhs.uk/medicines/pseudoephedrine/pregnancy-breastfeeding-and-fertility-while-taking-pseudoephedrine", "opened": true},
+  {"title": "Drugs.com pregnancy: pseudoephedrine (TGA B2)", "url": "https://www.drugs.com/pregnancy/pseudoephedrine.html", "opened": true},
+  {"title": "Phenylephrine 12.2 mg capsules, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/101786/smpc", "opened": true},
+  {"title": "Breastfeeding Network: decongestants", "url": "https://breastfeedingnetwork.org.uk/?p=19809", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Dwaprices: Sudophine syrup", "url": "https://www.dwaprices.com/med.php?id=27603", "opened": true},
+  {"title": "Dwaprices: Decongess capsules", "url": "https://dwaprices.com/med.php?id=3365", "opened": true},
+  {"title": "Sudafed Decongestant Liquid 30 mg/5 ml, SmPC (2025), emc", "url": "https://www.medicines.org.uk/emc/product/6198/smpc", "opened": true}
+ ],
+ "unsure": [
+  "Decongess and Sudophine were last updated on Dwaprices in 2022 and undated, so they may no longer be stocked."
+ ],
+ "checked": [
+  {"was": "cond Enlarged prostate, v: care", "now": "v: no", "why": "Prostatic enlargement is a contraindication in the phenylephrine product information, not only a caution; the pseudoephedrine one says not to take it unless a physician decides so.", "src": [9, 0, 1]},
+  {"was": "cond Enlarged prostate, label: Risk of retention", "now": "label: Avoid", "why": "Prostatic enlargement is a contraindication in the phenylephrine product information, not only a caution; the pseudoephedrine one says not to take it unless a physician decides so.", "src": [9, 0, 1]},
+  {"was": "cond Enlarged prostate, note: Urinary retention is reported. The phenylephrine product information advises against use.", "now": "note: Phenylephrine is contraindicated. Pseudoephedrine can cause urinary retention and is not for these patients unless there is a clear reason.", "why": "Prostatic enlargement is a contraindication in the phenylephrine product information, not only a caution; the pseudoephedrine one says not to take it unless a physician decides so.", "src": [9, 0, 1]}
+ ]
+}

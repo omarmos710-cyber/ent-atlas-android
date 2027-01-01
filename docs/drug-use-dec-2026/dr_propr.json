@@ -1,0 +1,329 @@
+{
+ "id": "dr_propr",
+ "admin": [
+  {
+   "t": "**With a feed:** give each dose during or straight after a feed, two doses a day at least 9 hours apart. This is the main protection against hypoglycaemia.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "t": "**Skip the dose** if the infant is not feeding, is vomiting or is ill.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "t": "**Spat out or unsure:** do not repeat the dose. Wait for the next one.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "t": "**Mixing:** a dose may go into a little breast milk, formula, or apple or orange juice. Do not add it to a full bottle, and use it within 2 hours.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "**First dose and each increase:** measure heart rate and blood pressure for 2 hours.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**The licensed solution:** measure with its oral syringe, do not shake the bottle, and discard it 2 months after opening.",
+   "src": [
+    0
+   ]
+  }
+ ],
+ "ramadan": [
+  {
+   "name": "",
+   "v": "info",
+   "label": "Does not apply to infants",
+   "note": "The patients are infants, and their safety depends on regular feeds. In adults on propranolol, the product information lists prolonged fasting as a contraindication, because of hypoglycaemia.",
+   "src": [
+    0,
+    2
+   ]
+  }
+ ],
+ "ramadan_more": [
+  {
+   "t": "**An adult or adolescent on propranolol** should not fast on it until the prescriber has reviewed it. Do not stop it suddenly for Ramadan: it is tapered over 7 to 14 days.",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "preg": [
+  {
+   "name": "",
+   "v": "care",
+   "label": "Only if essential",
+   "note": "This matters for a woman who takes propranolol herself. There is no evidence of malformations, but it can slow growth, and cause bradycardia and hypoglycaemia in the newborn. Growth scans are offered from about 32 weeks. Australian category C; old US letter C.",
+   "src": [
+    2,
+    3,
+    4
+   ]
+  }
+ ],
+ "lact": [
+  {
+   "name": "",
+   "v": "ok",
+   "label": "Low risk",
+   "note": "Very little reaches the milk (at most about 0.9% of the mother's dose by weight). The tablet product information advises against it, but the NHS and LactMed accept it if the baby is healthy. Watch for poor feeding, sleepiness and pallor.",
+   "src": [
+    3,
+    5,
+    2
+   ]
+  }
+ ],
+ "lact_more": [
+  {
+   "t": "**A breastfed infant with a haemangioma:** ask what the mother takes. The European licence forbids propranolol in the infant if she takes a drug that must not be combined with it.",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "cond": [
+  {
+   "name": "G6PD deficiency",
+   "v": "ok",
+   "label": "No warning",
+   "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.",
+   "src": [
+    6,
+    0,
+    2
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "care",
+   "label": "Watch for low pressure",
+   "note": "It lowers the pressure, more so with other antihypertensives. European limits for an infant: do not give below 65/45 mmHg at 0 to 3 months, 70/50 at 3 to 6 months, 80/55 at 6 to 12 months. The US label uses 50/30.",
+   "src": [
+    0,
+    1,
+    2,
+    11
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "care",
+   "label": "Check glucose more often",
+   "note": "It hides the tachycardia of hypoglycaemia and prolongs low glucose after insulin. In a diabetic child, involve the endocrinologist.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "care",
+   "label": "Not recommended in infants",
+   "note": "There are no data in infants. In adults the half-life can rise, so start with care.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "care",
+   "label": "Not recommended in infants",
+   "note": "There are no data in infants. In adults with cirrhosis, start low; it can bring on encephalopathy.",
+   "src": [
+    1,
+    2,
+    7
+   ]
+  },
+  {
+   "name": "Asthma",
+   "v": "no",
+   "label": "Contraindicated",
+   "note": "So is any history of bronchospasm. Interrupt treatment during a chest infection with wheeze.",
+   "src": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "Heart disease",
+   "v": "no",
+   "label": "Avoid if slow, blocked or failing",
+   "note": "Contraindicated in second or third degree heart block, uncontrolled heart failure, or a slow pulse. European limits: below 100 a minute at 0 to 3 months, 90 at 3 to 6 months, 80 at 6 to 12 months. The US label uses 80 at any age.",
+   "src": [
+    0,
+    1,
+    11
+   ]
+  },
+  {
+   "name": "Poor feeding or low glucose",
+   "v": "no",
+   "label": "Do not give",
+   "note": "Fasting, vomiting and infection bring on hypoglycaemia. Steroids given at the same time may add to the risk.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "Large ulcerated haemangioma",
+   "v": "care",
+   "label": "Check potassium",
+   "note": "Hyperkalaemia has been reported, so measure the electrolytes.",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "egypt": [
+  {
+   "drug": "",
+   "n": "Inderal",
+   "co": "AstraZeneca",
+   "form": "tablets 10 and 40 mg",
+   "src": [
+    8
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Indolol",
+   "co": "Kahira",
+   "form": "tablets 10 and 40 mg",
+   "src": [
+    9
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Prolol",
+   "co": "EIPICO",
+   "form": "tablets 10 and 40 mg",
+   "src": [
+    10,
+    8
+   ]
+  }
+ ],
+ "egypt_note": "These are adult tablets. No brand of the infant oral solution could be confirmed on the Egyptian market; the Egyptian Drug Authority formulary lists only tablets of 10 and 40 mg and ampoules of 1 mg/ml. Stock changes, so confirm with the pharmacy.",
+ "glance": {
+  "Pregnancy": "For a woman taking it: only if essential, with growth scans",
+  "Breastfeeding": "Low risk with a healthy baby",
+  "Ramadan": "Does not apply to infants, who must keep feeding; adults should not combine it with prolonged fasting"
+ },
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {
+   "title": "Hemangeol (propranolol for infants), US product information (Drugs.com)",
+   "url": "https://drugs.com/pro/hemangeol.html",
+   "opened": true
+  },
+  {
+   "title": "Hemangiol, EMA product information (Latvian text, read in translation)",
+   "url": "https://www.ema.europa.eu/lv/documents/product-information/hemangiol-epar-product-information_lv.pdf",
+   "opened": true
+  },
+  {
+   "title": "Propranolol tablets, SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/100087/smpc",
+   "opened": true
+  },
+  {
+   "title": "NHS: propranolol in pregnancy and breastfeeding",
+   "url": "https://www.nhs.uk/medicines/propranolol/pregnancy-breastfeeding-and-fertility-while-taking-propranolol",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: propranolol (TGA C, old FDA C)",
+   "url": "https://drugs.com/pregnancy/propranolol.html",
+   "opened": true
+  },
+  {
+   "title": "LactMed: propranolol (Drugs.com copy)",
+   "url": "https://drugs.com/breastfeeding/propranolol.html",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "Egyptian Drug Authority: cardiovascular drug formulary",
+   "url": "https://www.edaegypt.gov.eg/media/lnfgpu5s/cardiovascular-system-egyptian-drug-formulary.pdf",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Inderal 10 mg and equivalents",
+   "url": "https://www.dwaprices.com/med.php?id=20773",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Indolol 10 mg and equivalents",
+   "url": "https://dwaprices.com/med.php?id=6451",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Prolol 40 mg",
+   "url": "https://dwaprices.com/med.php?id=25337",
+   "opened": true
+  },
+  {
+   "title": "Hemangiol, EMA product information (French text, read in translation)",
+   "url": "https://www.ema.europa.eu/fr/documents/product-information/hemangiol-epar-product-information_fr.pdf",
+   "opened": true
+  }
+ ],
+ "unsure": [
+  "The Egyptian formulary says that adult tablets are taken before meals, which is the opposite of the advice for infants; left out of the chapter to avoid confusion.",
+  "Dwaprices names AstraZeneca for Inderal; the present licence holder was not checked.",
+  "The English EMA text of Hemangiol was not reachable; the Latvian and French files were read through translation and agree with each other. Their heart rate and blood pressure limits are stricter than the US label."
+ ],
+ "checked": [
+  {
+   "was": "cond, High blood pressure. note: It lowers the pressure, more so with other antihypertensives. Do not start in an infant below 50/30 mmHg.",
+   "now": "note: It lowers the pressure, more so with other antihypertensives. European limits for an infant: do not give below 65/45 mmHg at 0 to 3 months, 70/50 at 3 to 6 months, 80/55 at 6 to 12 months. The US label uses 50/30.",
+   "why": "Only the laxer US limit was shown. The European licence has higher limits by age, and treatment starts mostly in the first months.",
+   "src": [
+    1,
+    11,
+    0
+   ]
+  },
+  {
+   "was": "cond, Heart disease. note: Contraindicated with a heart rate below 80 in an infant, second or third degree heart block, or uncontrolled heart failure.",
+   "now": "note: Contraindicated in second or third degree heart block, uncontrolled heart failure, or a slow pulse. European limits: below 100 a minute at 0 to 3 months, 90 at 3 to 6 months, 80 at 6 to 12 months. The US label uses 80 at any age.",
+   "why": "Same: the European heart rate limit is 100 in the first 3 months, not 80.",
+   "src": [
+    1,
+    11,
+    0
+   ]
+  },
+  {
+   "was": "lact, 0. note: Very little reaches the milk (0.1 to 0.9% of the mother's dose by weight). The tablet product information advises against it, but the NHS and LactMed accept it if the baby is healthy. Watch for poor feeding, sleepiness and pallor.",
+   "now": "note: Very little reaches the milk (at most about 0.9% of the mother's dose by weight). The tablet product information advises against it, but the NHS and LactMed accept it if the baby is healthy. Watch for poor feeding, sleepiness and pallor.",
+   "why": "LactMed gives a range from below 0.1%.",
+   "src": [
+    5
+   ]
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "id": "dr_hae",
+ "admin": [
+  {"t": "**Icatibant:** inject slowly under the skin, preferably of the abdomen. A reaction at the site is almost universal and passes.", "src": [0]},
+  {"t": "**Repeat icatibant:** after 6 hours if needed, and again 6 hours later; no more than 3 injections in 24 hours.", "src": [0]},
+  {"t": "**C1-esterase inhibitor:** dissolve it, then give a slow intravenous injection at once, or within 8 hours at room temperature. Before a procedure, give it less than 6 hours ahead. Record the batch number.", "src": [1]},
+  {"t": "**Throat attacks:** treat as early as possible and observe in hospital even after the injection. Prepare early intubation or a surgical airway if the swelling advances.", "src": [2, 0]},
+  {"t": "**Lanadelumab:** 15 minutes out of the fridge, then under the skin of the abdomen, thigh or outer upper arm, rotating the sites.", "src": [3]},
+  {"t": "**By mouth:** berotralstat with food. A fatty meal raises danazol absorption 3 to 4 times, so take it the same way each day.", "src": [4, 5]}
+ ],
+ "ramadan": [
+  {"name": "Acute attack", "v": "no", "label": "Do not delay for the fast", "note": "Treat at once, whatever the hour. The injections do not break the fast, but a patient with throat swelling is ill and is excused.", "src": [2, 6, 7]},
+  {"name": "Lanadelumab", "v": "ok", "label": "Fast not broken", "note": "An injection under the skin does not break the fast.", "src": [6, 7, 3]},
+  {"name": "Berotralstat", "v": "ok", "label": "Take at Iftar", "note": "One capsule a day, at any time, with food.", "src": [4, 8]},
+  {"name": "Danazol, tranexamic acid", "v": "care", "label": "Iftar and Suhoor if twice daily", "note": "Both are licensed in two or three daily doses, so the twice-daily form fits the night. Take danazol with the meal both times.", "src": [5, 9, 8]}
+ ],
+ "preg": [
+  {"name": "C1-esterase inhibitor", "v": "ok", "label": "First choice", "note": "The international guideline prefers the plasma-derived product in pregnancy. Limited data show no added risk. Old US letter C.", "src": [2, 1, 10]},
+  {"name": "Icatibant", "v": "care", "label": "If the benefit outweighs the risk", "note": "Only isolated case reports exist, and they show no harm. It may be justified in a life-threatening throat attack. Australian category C.", "src": [0, 2, 11]},
+  {"name": "Tranexamic acid", "v": "care", "label": "Only without C1 inhibitor", "note": "The guideline allows it for long-term prevention when C1 inhibitor is not available, although its effect is unproven. It does not treat an attack. It crosses the placenta. Australian category B1.", "src": [2, 9, 12]},
+  {"name": "Lanadelumab, berotralstat", "v": "care", "label": "Not recommended", "note": "Data are too limited. Berotralstat also needs effective contraception during treatment and for a month after it.", "src": [2, 3, 4]},
+  {"name": "Danazol", "v": "no", "label": "Contraindicated", "note": "It can masculinise a female fetus. Test for pregnancy first and use non-hormonal contraception. Old US letter X.", "src": [5, 2]}
+ ],
+ "lact": [
+  {"name": "C1-esterase inhibitor", "v": "ok", "label": "First choice", "note": "Milk levels should be small, and case series show no harm to the baby.", "src": [2, 13]},
+  {"name": "Icatibant", "v": "care", "label": "Wait 12 hours before feeding", "note": "The product information advises no breastfeeding for 12 hours after a dose. Little is expected in the milk.", "src": [0, 14]},
+  {"name": "Tranexamic acid", "v": "ok", "label": "Compatible", "note": "Milk holds about one hundredth of the mother's blood level, and the guideline found it safe.", "src": [9, 2]},
+  {"name": "Lanadelumab", "v": "care", "label": "Not in the first days after birth", "note": "A risk cannot be excluded in the first few days; after that it may be used if needed.", "src": [3]},
+  {"name": "Berotralstat", "v": "care", "label": "Weigh the benefit", "note": "It passes into the milk of animals, and a risk to the baby cannot be excluded.", "src": [4]},
+  {"name": "Danazol", "v": "no", "label": "Contraindicated", "note": "Stop breastfeeding before starting an androgen.", "src": [5, 2]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "None of these drugs is in the risk table of the CPIC guideline, and the product information opened gives no warning.", "src": [15, 0, 1, 3, 4, 9]},
+  {"name": "High blood pressure", "v": "care", "label": "No ACE inhibitor", "note": "ACE inhibitors must be avoided in hereditary angioedema; choose another drug class. Danazol can retain fluid and worsen hypertension.", "src": [2, 0, 5]},
+  {"name": "Diabetes", "v": "care", "label": "Caution with danazol", "note": "Danazol can cause insulin resistance. The other drugs carry no caution.", "src": [5, 0, 1, 3, 4, 9]},
+  {"name": "Kidney disease", "v": "care", "label": "Depends on the drug", "note": "Icatibant and lanadelumab: no change. Tranexamic acid: 15 mg/kg twice daily at a creatinine of 120 to 249 micromol/l, once daily at 250 to 500; contraindicated if severe. Avoid berotralstat in severe disease; danazol is contraindicated if marked.", "src": [0, 3, 9, 4, 5]},
+  {"name": "Liver disease", "v": "care", "label": "Depends on the drug", "note": "Icatibant and lanadelumab: no change. Avoid berotralstat in moderate or severe disease. Danazol is contraindicated if marked, and needs regular liver tests.", "src": [0, 3, 4, 5]},
+  {"name": "Heart disease", "v": "care", "label": "Caution with icatibant", "note": "Take care in acute ischaemia, unstable angina and the weeks after a stroke. Danazol is contraindicated in marked heart impairment.", "src": [0, 5]},
+  {"name": "Past or active thrombosis", "v": "no", "label": "Not tranexamic acid or danazol", "note": "Both are contraindicated. Thrombosis is a rare reaction to C1-esterase inhibitor.", "src": [9, 5, 1]},
+  {"name": "Epilepsy", "v": "no", "label": "Not tranexamic acid", "note": "A history of convulsions is a contraindication. Danazol needs close observation.", "src": [9, 5]},
+  {"name": "Long QT", "v": "care", "label": "Better to avoid berotralstat", "note": "High levels can prolong the QT interval. The product information prefers to avoid it with a prolonged QT, electrolyte disturbance or interacting drugs.", "src": [4]}
+ ],
+ "cond_more": [
+  {"t": "**Oestrogen:** avoid combined contraceptives and oestrogen replacement, which can trigger attacks. Progesterone-only pills are acceptable.", "src": [2]}
+ ],
+ "egypt": [
+  {"drug": "Tranexamic acid", "n": "Kapron", "co": "Amoun", "form": "tablets 500 mg; intravenous ampoules 500 mg/5 ml", "src": [16, 17]},
+  {"drug": "Tranexamic acid", "n": "Tranex", "co": "EGPI", "form": "tablets 500 mg", "src": [18]},
+  {"drug": "Danazol", "n": "Danol", "co": "Sanofi", "form": "capsules 200 mg", "src": [19]},
+  {"drug": "Danazol", "n": "Dazol", "co": "Alfacure", "form": "capsules 200 mg", "src": [20]}
+ ],
+ "egypt_note": "No brand of icatibant, C1-esterase inhibitor, lanadelumab, berotralstat or ecallantide could be confirmed on the Egyptian market. Arrange a supply, or a plan with plasma, before an attack or an operation. For adrenaline, antihistamines and steroids see their own pages.",
+ "glance": {"Pregnancy": "C1-esterase inhibitor first choice; danazol contraindicated", "Breastfeeding": "C1-esterase inhibitor first choice; wait 12 hours after icatibant; no danazol", "Ramadan": "Treat an attack at once; injections do not break the fast; berotralstat at Iftar"},
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {"title": "Icatibant 30 mg pre-filled syringe, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/102391/smpc", "opened": true},
+  {"title": "Berinert 1500 (C1-esterase inhibitor), SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/7043/smpc", "opened": true},
+  {"title": "WAO/EAACI guideline on hereditary angioedema, 2021 revision", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9023902", "opened": true},
+  {"title": "Takhzyro (lanadelumab) 300 mg, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/12051/smpc", "opened": true},
+  {"title": "Orladeyo (berotralstat) 150 mg, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/12883/smpc", "opened": true},
+  {"title": "Danazol capsules, US label, 2011", "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2011/017557s033s039s040s041s042lbl.pdf", "opened": true},
+  {"title": "International Islamic Fiqh Academy, resolution 93, 1997", "url": "https://iifa-aifi.org/en/32535.html", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah: injections in fasting (fatwa 12661)", "url": "https://www.dar-alifta.org/ar/fatwa/details/12661", "opened": true},
+  {"title": "Aadil et al., BMJ 2004", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001", "opened": true},
+  {"title": "Tranexamic acid 500 mg tablets, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/14622/smpc", "opened": true},
+  {"title": "Drugs.com pregnancy: C1-esterase inhibitor (old FDA C)", "url": "https://www.drugs.com/pregnancy/c1-esterase-inhibitor-human.html", "opened": true},
+  {"title": "Icatibant, Australian product information (category C)", "url": "https://www.safetyandquality.gov.au/medicine-finder/icatibant-lupin", "opened": true},
+  {"title": "Drugs.com pregnancy: tranexamic acid (TGA B1)", "url": "https://drugs.com/pregnancy/tranexamic-acid.html", "opened": true},
+  {"title": "LactMed: C1-esterase inhibitor (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/c1-esterase-inhibitor.html", "opened": true},
+  {"title": "LactMed: icatibant (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/icatibant.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Dwaprices: Kapron tablets", "url": "https://www.dwaprices.com/med.php?id=21251", "opened": true},
+  {"title": "Dwaprices: Kapron ampoules and equivalents", "url": "https://dwaprices.com/med.php?id=21252", "opened": true},
+  {"title": "Dwaprices: Tranex", "url": "https://dwaprices.com/med.php?id=28397", "opened": true},
+  {"title": "Dwaprices: Danol 200 mg", "url": "https://dwaprices.com/med.php?id=17094", "opened": true},
+  {"title": "Dwaprices: Dazol 200 mg", "url": "https://dwaprices.com/med.php?id=17137", "opened": true}
+ ],
+ "unsure": [
+  "Ecallantide: no product information was opened; the guideline does not recommend it in pregnancy.",
+  "Danazol: only a 2011 US label could be opened, no current UK product information.",
+  "The danazol and tranexamic acid prices in Dwaprices date from 2022 to 2024; stock not confirmed.",
+  "The guideline prefers plasma-derived C1 inhibitor for prophylaxis before procedures; it does not prefer danazol, and most of its experts do not recommend tranexamic acid. The page says 'in some protocols', which is not wrong, so no fix.",
+  "'Arrange a supply or a plan with plasma': plasma as a fallback is in the guideline; the advice to plan is ours.",
+  "G6PD was looked for in the product information of icatibant, C1 inhibitor, lanadelumab, berotralstat and tranexamic acid, not specifically in the danazol label.",
+  "Allergic angioedema drugs (adrenaline, antihistamines, steroids) are left to their own pages.",
+  "'Take danazol the same way each day' is a practical conclusion from the food effect in the label."
+ ],
+ "checked": [
+  {"was": "cond, Long QT: Caution with berotralstat / High levels can prolong the QT interval; correct electrolytes and check other QT drugs.", "now": "Better to avoid berotralstat / High levels can prolong the QT interval. The product information prefers to avoid it with a prolonged QT, electrolyte disturbance or interacting drugs.", "why": "The product information prefers to avoid berotralstat with existing QT prolongation or other QT risks; \"caution\" was too weak.", "src": [4]},
+  {"was": "preg, Tranexamic acid: The guideline allows it when C1 inhibitor is not available, although its effect is unproven. It crosses the placenta. Australian category B1.", "now": "The guideline allows it for long-term prevention when C1 inhibitor is not available, although its effect is unproven. It does not treat an attack. It crosses the placenta. Australian category B1.", "why": "The guideline allows it in pregnancy only as long-term prevention and advises against it for attacks; the row did not say so.", "src": [2]}
+ ]
+}

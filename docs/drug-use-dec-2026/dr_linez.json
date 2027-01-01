@@ -1,0 +1,70 @@
+{
+ "id": "dr_linez",
+ "admin": [
+  {"t": "**Tablets and suspension:** with or without food. The dose is the same as by vein, because absorption is complete.", "src": [0]},
+  {"t": "**Infusion:** over 30 to 120 minutes. Add nothing to the bag, and flush the line before and after ceftriaxone, co-trimoxazole, phenytoin or amphotericin.", "src": [1]},
+  {"t": "**Light:** leave the bag in its wrapper until use.", "src": [1]},
+  {"t": "**Food rich in tyramine:** avoid large amounts of aged cheese, fermented or dried meat, pickled cabbage and soy sauce. More than 100 mg of tyramine can raise blood pressure sharply.", "src": [1, 2]},
+  {"t": "**Cold remedies:** no pseudoephedrine. In a study it raised systolic pressure by 30 to 40 mmHg.", "src": [0]},
+  {"t": "**Vision:** ask the patient to report any change at once, and check vision regularly beyond 28 days.", "src": [0]}
+ ],
+ "ramadan": [
+  {"name": "", "v": "care", "label": "Iftar and Suhoor", "note": "Tablets are swallowed, so they fit only between sunset and dawn. Two doses a day are possible at Iftar and Suhoor, with or without food, though the gaps are uneven.", "src": [0, 3]}
+ ],
+ "ramadan_more": [
+  {"t": "**Serious MRSA infection:** keep strict 12-hourly doses. The patient is ill and should not fast until clearly better.", "src": [0, 3]},
+  {"t": "**Diabetes on insulin or a sulfonylurea:** advise against fasting, since linezolid can itself cause hypoglycaemia.", "src": [1, 4]},
+  {"t": "**Infusion:** does not break the fast according to Dar al-Ifta and the Fiqh Academy.", "src": [5, 6]}
+ ],
+ "preg": [
+  {"name": "", "v": "care", "label": "Only if clearly needed", "note": "Few human data, with no pattern of birth defects so far. Animals showed fetal toxicity but no malformations. Australian category B3; old US letter C.", "src": [0, 1, 7]}
+ ],
+ "lact": [
+  {"name": "", "v": "care", "label": "Possible, watch the baby", "note": "LactMed says breastfeeding need not stop. The baby receives about 6 to 9% of an infant dose. Watch for diarrhoea and vomiting.", "src": [1, 8]}
+ ],
+ "lact_more": [
+  {"t": "**The UK product information is stricter:** it advises stopping breastfeeding before and during treatment.", "src": [0, 2]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [0, 9]},
+  {"name": "High blood pressure", "v": "care", "label": "Not if uncontrolled", "note": "Give it in uncontrolled hypertension only if blood pressure can be monitored. No pseudoephedrine, vasopressors or large tyramine-rich meals.", "src": [0, 1]},
+  {"name": "Diabetes", "v": "care", "label": "Risk of low glucose", "note": "Hypoglycaemia has occurred with insulin and oral drugs. Check glucose often; the diabetic treatment may need reducing.", "src": [1]},
+  {"name": "Kidney disease", "v": "care", "label": "Caution below 30 ml/min", "note": "No dose change, but low platelets are more common and breakdown products build up. On dialysis, give the dose after the session.", "src": [0, 1]},
+  {"name": "Liver disease", "v": "care", "label": "Few data", "note": "No dose change. In severe disease, only if the benefit is greater than the risk.", "src": [0, 2]},
+  {"name": "Epilepsy", "v": "care", "label": "Caution", "note": "Seizures have been reported, mostly in patients who had them before.", "src": [0]},
+  {"name": "Depression", "v": "care", "label": "Check the drugs first", "note": "With an SSRI, a tricyclic or another serotonergic drug there is a risk of serotonin syndrome: only if essential, under close observation. Never within 2 weeks of an MAO inhibitor.", "src": [0]},
+  {"name": "Thyroid disease", "v": "care", "label": "Not if overactive", "note": "In thyrotoxicosis, phaeochromocytoma or carcinoid, only with blood pressure monitoring.", "src": [0]}
+ ],
+ "egypt": [
+  {"drug": "", "n": "Zyvox", "co": "Pfizer", "form": "infusion 2 mg/ml, 300 ml", "src": [10]},
+  {"drug": "", "n": "Averozolid", "co": "Averroes Pharma", "form": "tablets 600 mg; suspension 100 mg/5 ml; infusion 200 mg/100 ml", "src": [11, 12]},
+  {"drug": "", "n": "Linezolid Global Napi", "co": "Global Napi Pharmaceuticals", "form": "tablets 600 mg", "src": [12]},
+  {"drug": "", "n": "Linezox", "co": "Therapeutica Pharma", "form": "tablets 600 mg; suspension 100 mg/5 ml", "src": [12, 13]}
+ ],
+ "glance": {"Pregnancy": "Only if clearly needed", "Breastfeeding": "Possible with the baby watched for diarrhoea; the UK product information says stop", "Ramadan": "Iftar and Suhoor if well enough; no fasting in serious infection"},
+ "absorb": [
+  "- **Pregnancy:** avoid unless essential."
+ ],
+ "egypt_note": "",
+ "fix": [],
+ "sources": [
+  {"title": "Linezolid 600 mg tablets, SmPC (Amarox), emc", "url": "https://www.medicines.org.uk/emc/product/13583/smpc", "opened": true},
+  {"title": "Zyvox, US product information, 2026", "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/21130s049lbl.pdf", "opened": true},
+  {"title": "Zyvox 600 mg tablets, SmPC (Pfizer), emc", "url": "https://www.medicines.org.uk/emc/product/1688/smpc", "opened": true},
+  {"title": "Aadil et al., BMJ 2004", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001", "opened": true},
+  {"title": "NHS SPS: optimising medicines during fasting", "url": "https://www.sps.nhs.uk/articles/optimising-medicines-during-fasting/", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah, fatwa 12661 (injections)", "url": "https://www.dar-alifta.org/ar/fatwa/details/12661", "opened": true},
+  {"title": "International Islamic Fiqh Academy, resolution 93, 1997", "url": "https://iifa-aifi.org/en/32535.html", "opened": true},
+  {"title": "Drugs.com pregnancy: linezolid (TGA B3, old FDA C)", "url": "https://www.drugs.com/pregnancy/linezolid.html", "opened": true},
+  {"title": "LactMed: linezolid (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/linezolid.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Dwaprices: Zyvox 2 mg/ml infusion, Pfizer", "url": "https://www.dwaprices.com/med.php?id=12965", "opened": true},
+  {"title": "Dwaprices: Averozolid 600 mg, Averroes", "url": "https://www.dwaprices.com/med.php?id=14748", "opened": true},
+  {"title": "Dwaprices: Linezolid 600 mg, Global Napi, and its equivalents", "url": "https://www.dwaprices.com/med.php?id=7330", "opened": true},
+  {"title": "Dwaprices: Linezox 600 mg, Therapeutica", "url": "https://www.dwaprices.com/med.php?id=21852", "opened": true}
+ ],
+ "unsure": [
+  "Zyvox tablets: only the infusion is listed on the Egyptian price guide."
+ ],
+ "checked": []
+}
