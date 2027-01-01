@@ -1,0 +1,65 @@
+{
+ "id": "dr_beta",
+ "admin": [
+  {"t": "**Food:** with or after a meal, with a glass of water. Food eases indigestion; it slows absorption but does not reduce it.", "src": [0, 1]},
+  {"t": "**Antihistamines:** avoid giving one regularly with it, because in theory they oppose its effect.", "src": [0]},
+  {"t": "**Not an acute drug:** it is for prevention in Ménière's disease, not for benign positional vertigo or central dizziness.", "src": [1]}
+ ],
+ "ramadan": [
+  {"name": "", "v": "ok", "label": "Iftar and Suhoor", "note": "Use the 24 mg tablet twice a day in place of 16 mg three times a day: the daily dose is the same, and both doses go with a meal.", "src": [1, 2]}
+ ],
+ "ramadan_more": [
+  {"t": "**During an attack with vomiting:** the patient is ill and should not fast that day; dehydration adds to the dizziness.", "src": [3]}
+ ],
+ "preg": [
+  {"name": "", "v": "care", "label": "Avoid as a precaution", "note": "There are no adequate human data. Benefit in Ménière's disease is uncertain, so it can usually be stopped.", "src": [0, 4]}
+ ],
+ "lact": [
+  {"name": "", "v": "care", "label": "Not usually used", "note": "It is not known whether it passes into human milk; it does in rats.", "src": [0, 4]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [5, 0]},
+  {"name": "High blood pressure", "v": "ok", "label": "Suitable", "note": "The product information gives no caution for high pressure; the caution is for very low pressure.", "src": [0, 1]},
+  {"name": "Diabetes", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [0]},
+  {"name": "Kidney disease", "v": "ok", "label": "No dose change", "note": "Experience suggests that no adjustment is needed, but there are no trials.", "src": [0]},
+  {"name": "Liver disease", "v": "ok", "label": "No dose change", "note": "Experience suggests that no adjustment is needed, but there are no trials.", "src": [0]},
+  {"name": "Asthma", "v": "care", "label": "Watch closely", "note": "A few patients with asthma have not tolerated it.", "src": [0]},
+  {"name": "Peptic ulcer", "v": "care", "label": "Caution", "note": "Use with care if there is an ulcer now or in the past.", "src": [0, 1]},
+  {"name": "Phaeochromocytoma", "v": "no", "label": "Contraindicated", "note": "It is a listed contraindication.", "src": [0]},
+  {"name": "Low blood pressure", "v": "care", "label": "Caution", "note": "Use with care in severe hypotension.", "src": [1, 6]}
+ ],
+ "egypt": [
+  {"drug": "", "n": "Betaserc", "co": "Abbott", "form": "tablets 8, 16 and 24 mg", "src": [7, 8]},
+  {"drug": "", "n": "Microserc", "co": "Amriya", "form": "tablets 24 mg", "src": [9]},
+  {"drug": "", "n": "Histotec", "co": "EIPICO", "form": "tablets 8, 16 and 24 mg", "src": [10, 8]},
+  {"drug": "", "n": "Verserc", "co": "Chemipharm", "form": "tablets 8, 16 and 24 mg", "src": [8]},
+  {"drug": "", "n": "Histine", "co": "Future Pharmaceutical Industries", "form": "tablets 8, 16 and 24 mg", "src": [11, 8]},
+  {"drug": "", "n": "Betabalance", "co": "", "form": "tablets 24 mg", "src": [12]}
+ ],
+ "egypt_note": "",
+ "glance": {"Pregnancy": "Avoid as a precaution", "Breastfeeding": "Not usually used; no human data", "Ramadan": "24 mg with Iftar and 24 mg with Suhoor"},
+ "fix": [],
+ "absorb": [
+  "- **Pregnancy:** avoid unless essential."
+ ],
+ "sources": [
+  {"title": "Serc 16 mg tablets, SmPC (Viatris), emc", "url": "https://www.medicines.org.uk/emc/product/1172/smpc", "opened": true},
+  {"title": "Betahistine 16 mg tablets, SmPC (Milpharm), emc", "url": "https://www.medicines.org.uk/emc/product/7053/smpc", "opened": true},
+  {"title": "Aadil et al., BMJ 2004", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001", "opened": true},
+  {"title": "NHS SPS: optimising medicines during fasting", "url": "https://www.sps.nhs.uk/articles/optimising-medicines-during-fasting/", "opened": true},
+  {"title": "NHS: betahistine in pregnancy and breastfeeding", "url": "https://www.nhs.uk/medicines/betahistine/pregnancy-breastfeeding-and-fertility-while-taking-betahistine", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "NHS: who can and cannot take betahistine", "url": "https://www.nhs.uk/medicines/betahistine/who-can-and-cannot-take-betahistine/", "opened": true},
+  {"title": "Tdawi pharmacy: Betaserc 24 mg", "url": "https://tdawi.com/en_eg/betaserc-24-mg-40-tablets", "opened": true},
+  {"title": "Dwaprices: Verserc and its equivalents", "url": "https://www.dwaprices.com/med.php?id=12243", "opened": true},
+  {"title": "Dwaprices: Microserc", "url": "https://www.dwaprices.com/med.php?id=8152", "opened": true},
+  {"title": "Dwaprices: Histotec", "url": "https://www.dwaprices.com/med.php?id=6188", "opened": true},
+  {"title": "Dwaprices: Histine", "url": "https://dwaprices.com/med.php?id=20522", "opened": true},
+  {"title": "Dwaprices: Betabalance", "url": "https://www.dwaprices.com/med.php?id=15103", "opened": true}
+ ],
+ "unsure": [
+  "CPIC: the supplement with the full list of reviewed drugs could not be opened; the main table does not name betahistine.",
+  "No pregnancy letter was seen in an opened source.",
+  "High doses above 48 mg a day are beyond the UK product information (the page says specialist advice only)."
+ ]
+}

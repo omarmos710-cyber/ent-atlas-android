@@ -1,0 +1,58 @@
+{
+ "id": "dr_fluc",
+ "admin": [
+  {"t": "**Capsules:** swallow whole, once a day, at any time. Food and antacids do not matter.", "src": [0]},
+  {"t": "**Before starting:** check for warfarin, a sulfonylurea, a statin or a QT-prolonging drug. Erythromycin, quinidine and pimozide are contraindicated with it.", "src": [0]},
+  {"t": "**Women who could be pregnant:** consider contraception during a longer course and for 1 week after it.", "src": [0]}
+ ],
+ "ramadan": [
+  {"name": "", "v": "ok", "label": "Take at Iftar", "note": "It is swallowed, so it is taken after sunset. One dose a day fits easily, at Iftar or Suhoor, with or without food.", "src": [0, 1]}
+ ],
+ "ramadan_more": [
+  {"t": "**Painful swallowing or oesophageal thrush:** a patient who cannot eat or drink enough at night should not fast.", "src": [1]}
+ ],
+ "preg": [
+  {"name": "", "v": "no", "label": "Avoid", "note": "High doses (400 to 800 mg a day) in early pregnancy are linked to a pattern of face, skull, bone and heart defects, and miscarriage may be more frequent. Australian category D.", "src": [0, 2]}
+ ],
+ "preg_more": [
+  {"t": "**A single 150 mg dose** has not raised the overall rate of birth defects, so a woman who took one before knowing can be reassured.", "src": [0, 2]},
+  {"t": "**Oral thrush in pregnancy:** a local antifungal comes first. A short fluconazole course only if clearly needed, a long or high-dose one only for a life-threatening infection.", "src": [0, 3]}
+ ],
+ "lact": [
+  {"name": "", "v": "ok", "label": "Compatible", "note": "The amount in milk is fairly high but lower than the dose given to newborns. Watch the baby for vomiting, loose stools or poor feeding.", "src": [3, 4]}
+ ],
+ "lact_more": [
+  {"t": "**The UK product information is stricter:** it allows breastfeeding after a single 150 mg dose, but not with repeated or high doses.", "src": [0]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [0, 5]},
+  {"name": "High blood pressure", "v": "care", "label": "Watch the other tablets", "note": "It raises amlodipine, nifedipine, felodipine and verapamil levels, and weakens the activation of losartan. Check the pressure more often.", "src": [0]},
+  {"name": "Diabetes", "v": "care", "label": "Hypoglycaemia with sulfonylureas", "note": "It prolongs their action. Check glucose and lower the sulfonylurea if needed.", "src": [0]},
+  {"name": "Kidney disease", "v": "care", "label": "Halve at 50 ml/min or less", "note": "Give the first dose in full, then half. On haemodialysis, a full dose after each session. A single dose needs no change.", "src": [0]},
+  {"name": "Liver disease", "v": "care", "label": "Caution", "note": "Few data. Serious liver injury is rare but can be fatal; follow liver tests and stop if symptoms appear.", "src": [0]},
+  {"name": "Long QT", "v": "care", "label": "Correct potassium first", "note": "Torsades is very rare; low potassium and advanced heart failure raise the risk. Avoid other QT-prolonging drugs.", "src": [0]},
+  {"name": "Long-term steroids", "v": "care", "label": "Watch for adrenal failure", "note": "Stopping a long fluconazole course speeds up prednisone breakdown, and acute adrenal insufficiency has followed. Monitor when it ends.", "src": [0]}
+ ],
+ "egypt": [
+  {"drug": "", "n": "Diflucan", "co": "Pfizer", "form": "capsules 150 mg", "src": [6]},
+  {"drug": "", "n": "Flucoral", "co": "SEDICO", "form": "capsules 150 mg", "src": [7, 8]},
+  {"drug": "", "n": "Flocazole", "co": "SPIMACO", "form": "capsules 150 mg", "src": [9]}
+ ],
+ "egypt_note": "Most packs hold only one to four capsules of 150 mg. A pack of seven 50 mg capsules is listed too: check that it is in stock before prescribing 50 or 100 mg a day.",
+ "glance": {"Pregnancy": "Avoid; high doses are linked to birth defects", "Breastfeeding": "Compatible; the product information accepts only a single 150 mg dose", "Ramadan": "Once daily at Iftar, with or without food"},
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {"title": "Fluconazole 50 mg capsules, SmPC (Milpharm), emc", "url": "https://www.medicines.org.uk/emc/product/4719/smpc", "opened": true},
+  {"title": "Aadil et al., BMJ 2004", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001", "opened": true},
+  {"title": "Drugs.com pregnancy: fluconazole (TGA D)", "url": "https://www.drugs.com/pregnancy/fluconazole.html", "opened": true},
+  {"title": "NHS: fluconazole in pregnancy and breastfeeding", "url": "https://www.nhs.uk/medicines/fluconazole/pregnancy-breastfeeding-and-fertility-while-taking-fluconazole", "opened": true},
+  {"title": "LactMed: fluconazole (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/fluconazole.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Dwaprices: Diflucan 150 mg, Pfizer, and its equivalents", "url": "https://dwaprices.com/med.php?id=3663", "opened": true},
+  {"title": "Flucoral 150 mg, SEDICO", "url": "https://www.cphi-online.com/product/flucoral-150-mg/", "opened": true},
+  {"title": "Dwaprices: Flucoral 150 mg, SEDICO", "url": "https://dwaprices.com/med.php?id=4993", "opened": true},
+  {"title": "Dwaprices: Flocazole 150 mg, SPIMACO", "url": "https://www.dwaprices.com/med.php?id=4960", "opened": true}
+ ],
+ "unsure": []
+}

@@ -1,0 +1,74 @@
+{
+ "id": "dr_adren",
+ "admin": [
+  {"t": "**Anaphylaxis:** into the muscle of the middle third of the outer thigh, with a 21 or 23 gauge needle long enough to reach it. Not under the skin and not into the buttock.", "src": [0, 1]},
+  {"t": "**Posture:** lie the patient flat, legs raised if it helps; semi-sitting if breathing is hard. Do not let the patient stand or walk.", "src": [1]},
+  {"t": "**Nebuliser (croup):** 5 ml of 1:1,000 undiluted, with oxygen at 6 litres a minute or more. Hold the mask close and keep the mist out of the eyes. Use cardiac monitoring.", "src": [2]},
+  {"t": "**After a nebuliser:** watch the child for at least 3 hours for a return of stridor.", "src": [3]},
+  {"t": "**Read the ampoule:** 1 mg/ml (1:1,000) is not for the vein. Give intravenous adrenaline only as an expert, diluted, with ECG monitoring.", "src": [0, 4, 1]},
+  {"t": "**Storage:** keep ampoules in the carton, away from light, below 25 degrees.", "src": [0]}
+ ],
+ "ramadan": [
+  {"name": "Injection for anaphylaxis", "v": "no", "label": "Do not delay for the fast", "note": "Give it at once. The injection itself does not break the fast, but the patient is ill, needs fluids and observation, and is excused.", "src": [5, 6, 1]},
+  {"name": "Nebulised", "v": "no", "label": "Do not delay for the fast", "note": "The International Islamic Fiqh Academy holds that nebulised treatment breaks the fast. Dar al-Ifta permits inhalers and gives no separate ruling on nebulisers. Severe stridor is an emergency, and the day is made up later.", "src": [7, 8]},
+  {"name": "With local anaesthetic", "v": "ok", "label": "Fast not broken", "note": "Dar al-Ifta and the Academy hold that injections do not break the fast.", "src": [5, 6]}
+ ],
+ "preg": [
+  {"name": "", "v": "ok", "label": "Same dose in anaphylaxis", "note": "It is the first-line treatment and must not be withheld. From 20 weeks, turn the patient onto her left side or push the uterus to the left. Australian category A.", "src": [1, 9]}
+ ],
+ "preg_more": [
+  {"t": "**Other uses:** the least amount that works, because adrenaline can narrow the uterine vessels. Avoid it in the second stage of labour.", "src": [0, 9, 10]}
+ ],
+ "lact": [
+  {"name": "", "v": "ok", "label": "Compatible", "note": "It is broken down quickly and is not absorbed by mouth, so the baby is not expected to be affected. Treat anaphylaxis as usual.", "src": [11, 0]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [12, 0]},
+  {"name": "High blood pressure", "v": "care", "label": "Caution outside emergencies", "note": "It raises blood pressure; a wrong route or dose can cause a brain haemorrhage. With local anaesthetic, use the least that works.", "src": [0, 10]},
+  {"name": "Diabetes", "v": "care", "label": "Glucose may rise", "note": "It can raise the blood glucose and blunt insulin and tablets. Check the glucose afterwards.", "src": [0, 4]},
+  {"name": "Kidney disease", "v": "care", "label": "Caution if severe", "note": "The product information asks for caution in severe impairment.", "src": [0, 4]},
+  {"name": "Liver disease", "v": "ok", "label": "No warning", "note": "The product information gives no caution for liver disease.", "src": [0]},
+  {"name": "Heart disease", "v": "care", "label": "Caution outside emergencies", "note": "It can cause arrhythmia and ischaemia. QT prolongation and torsade de pointes have been reported.", "src": [0, 4]},
+  {"name": "Thyroid disease", "v": "care", "label": "Caution if overactive", "note": "An overactive thyroid raises the risk of toxicity.", "src": [0, 4]},
+  {"name": "Glaucoma", "v": "care", "label": "Caution if narrow-angle", "note": "It may raise the eye pressure.", "src": [0, 4]},
+  {"name": "Enlarged prostate", "v": "care", "label": "Caution", "note": "It can make passing urine harder.", "src": [0, 4]}
+ ],
+ "cond_more": [
+  {"t": "**Asthma and sulphite allergy:** the ampoule contains metabisulphite, but this is no reason to hold it back in a serious allergic reaction.", "src": [0]},
+  {"t": "**Beta blockers:** adrenaline may work less well; consider glucagon if anaphylaxis does not respond to adrenaline and fluids.", "src": [1]}
+ ],
+ "egypt": [
+  {"drug": "", "n": "Adrenaline-CID", "co": "CID", "form": "ampoules 1 mg/ml", "src": [13]},
+  {"drug": "", "n": "Epinephrine-Misr", "co": "Misr", "form": "ampoules 1 mg/ml and 0.25 mg/ml", "src": [14, 15]},
+  {"drug": "", "n": "Adrenamax", "co": "Chemipharm", "form": "ampoules 1 mg/ml", "src": [16]},
+  {"drug": "", "n": "Epinephrine-Memphis", "co": "Memphis", "form": "ampoules 1 mg/ml", "src": [17]}
+ ],
+ "egypt_note": "Two strengths are sold: 500 micrograms is 0.5 ml of a 1 mg/ml ampoule but 2 ml of a 0.25 mg/ml ampoule. Read the label before drawing up. Stock changes from month to month: confirm the name and strength with the pharmacy.",
+ "glance": {"Pregnancy": "Same dose in anaphylaxis; never withhold it", "Breastfeeding": "Compatible", "Ramadan": "Do not delay for the fast; injections do not break it, a nebuliser does by one ruling"},
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {"title": "Adrenaline 1:1,000 ampoules, SmPC (hameln), emc", "url": "https://www.medicines.org.uk/emc/product/6284/smpc", "opened": true},
+  {"title": "Resuscitation Council UK: anaphylaxis guidance 2021", "url": "https://resus.org.uk/media/337/download", "opened": true},
+  {"title": "Children's Health Queensland: nebulised adrenaline in croup", "url": "https://www.childrens.health.qld.gov.au/__data/assets/pdf_file/0034/193669/Adrenaline-Use-Croup.pdf", "opened": true},
+  {"title": "Royal Children's Hospital Melbourne: croup", "url": "https://www.rch.org.au/clinicalguide/guideline_index/Croup_laryngotracheobronchitis", "opened": true},
+  {"title": "Adrenaline 1:10,000 syringe, SmPC (Martindale), emc", "url": "https://www.medicines.org.uk/emc/product/3448/smpc", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah, injections and fasting (12661)", "url": "https://www.dar-alifta.org/ar/fatwa/details/12661", "opened": true},
+  {"title": "International Islamic Fiqh Academy, resolution 93, 1997", "url": "https://iifa-aifi.org/en/32535.html", "opened": true},
+  {"title": "International Islamic Fiqh Academy, resolution 219, 2018", "url": "https://iifa-aifi.org/en/34472.html", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah, asthma inhaler and fasting (18348)", "url": "https://www.dar-alifta.org/ar/fatwa/details/18348", "opened": true},
+  {"title": "Drugs.com pregnancy: adrenaline (TGA A)", "url": "https://www.drugs.com/pregnancy/epinephrine.html", "opened": true},
+  {"title": "Lidocaine 2% with adrenaline 1:200,000, SmPC (Aspen), emc", "url": "https://www.medicines.org.uk/emc/product/2396/smpc", "opened": true},
+  {"title": "LactMed: adrenaline (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/epinephrine.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Dwaprices: Adrenaline-CID", "url": "https://www.dwaprices.com/med.php?id=174", "opened": true},
+  {"title": "Dwaprices: Epinephrine-Misr 1 mg/ml", "url": "https://dwaprices.com/med.php?id=18436", "opened": true},
+  {"title": "Dwaprices: Epinephrine-Misr 0.25 mg/ml", "url": "https://dwaprices.com/med.php?id=4284", "opened": true},
+  {"title": "Dwaprices: Adrenamax", "url": "https://dwaprices.com/med.php?id=13506", "opened": true},
+  {"title": "Dwaprices: Epinephrine-Memphis", "url": "https://dwaprices.com/med.php?id=18435", "opened": true}
+ ],
+ "unsure": [
+  "No adrenaline auto-injector on the Egyptian market was found.",
+  "The UK ampoule and lidocaine mixtures are contraindicated in the ears and nose; this is stated on the lidocaine page."
+ ]
+}

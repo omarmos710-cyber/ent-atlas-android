@@ -450,3 +450,16 @@ mark.amhit.on{background:var(--accent);color:var(--on-accent,#fff)}
 .iml .artw.cards td{border:0;padding:0;background:none;font-size:15px;line-height:1.45}.iml .artw.cards caption{padding:0 0 10px}.iml .artw.cards tbody th{border:0;padding:0;font:600 17px/1.3 var(--f-display);margin:0 0 4px;color:var(--ink)}
 .iml .artw.cards td::before{content:attr(data-l) ": ";font-weight:700}.iml .artw.cards tr>:first-child::before{content:none}.iml .artw.cards tr>:first-child{font:600 17px/1.3 var(--f-display);margin:0 0 4px;color:var(--ink)}
 .iml .artw.cards .arx{text-align:left}}
+/* drug pages, chapter "In practice": what it is, a coloured label, and why */
+.aruse{list-style:none;margin:12px 0 16px;padding:0;border:1px solid var(--line);border-radius:14px;background:var(--surface);overflow:hidden}
+.aruse li{--uc:var(--muted);--us:var(--soft);display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px;row-gap:5px;align-items:start;padding:12px 14px 13px;border-bottom:1px solid var(--line)}
+.aruse li:last-child{border-bottom:0}
+.aruse .u-ok{--uc:var(--arok);--us:var(--arok-soft)}
+.aruse .u-care{--uc:var(--arbr);--us:color-mix(in srgb,var(--arbr) 13%,var(--surface))}
+.aruse .u-no{--uc:var(--arred);--us:var(--arred-soft)}
+.aruse b{font:700 15.5px/1.4 var(--f-body);padding-top:2px}
+.aruse .uv{max-width:13.5em;font:700 12.5px/1.3 var(--f-body);color:var(--uc);background:var(--us);border:1px solid color-mix(in srgb,var(--uc) 32%,var(--line));border-radius:9px;padding:4px 9px;text-align:right;text-wrap:balance}
+.aruse .un{grid-column:1/-1;font-size:.9em;line-height:1.55}
+.aruse .solo{grid-template-columns:minmax(0,1fr)}
+.aruse .solo b,.aruse .un:empty{display:none}
+.aruse .solo .uv{justify-self:start;max-width:none;text-align:left}

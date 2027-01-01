@@ -1,0 +1,71 @@
+{
+ "id": "dr_azel",
+ "admin": [
+  {"t": "**Prepare the combination spray:** shake gently for 5 seconds. Press the pump 6 times before the first use, and once if it has not been used for more than 7 days.", "src": [0]},
+  {"t": "**Position:** blow the nose, then bend the head forward with the chin towards the chest. Tilting the head back lets the drug run into the throat and gives the bitter taste.", "src": [0, 1, 2]},
+  {"t": "**Aim:** use the opposite hand and point the nozzle away from the septum, towards the outer side. Breathe in gently; do not sniff hard.", "src": [2]},
+  {"t": "**Combination spray:** use it regularly, not only on bad days, for the full effect. Keep it out of the eyes.", "src": [0]},
+  {"t": "**Do not combine:** avoid the fluticasone combination with ritonavir or cobicistat, which can cause Cushing's syndrome and adrenal suppression. Alcohol and sedatives can add to drowsiness.", "src": [0]}
+ ],
+ "ramadan": [
+  {"name": "", "v": "ok", "label": "After Iftar and at Suhoor", "note": "Two doses a day fit the night, so no daytime spray is needed. The head-forward position also keeps the drug out of the throat.", "src": [0, 2, 3]}
+ ],
+ "ramadan_more": [
+  {"t": "**If a daytime dose is used:** Dar al-Ifta rules that the day is void if nasal drops reach the throat. The International Islamic Fiqh Academy accepts nasal sprays as long as nothing that reaches the throat is swallowed.", "src": [4, 5]},
+  {"t": "**Eye drops:** Dar al-Ifta rules that they do not break the fast, even if they reach the throat.", "src": [6]}
+ ],
+ "preg": [
+  {"name": "", "v": "care", "label": "Only if the benefit justifies it", "note": "There are no adequate human studies. Very high oral doses harmed animal fetuses, but absorption from the nose is low. Australian category B3, alone or with fluticasone.", "src": [1, 0, 7, 8]}
+ ],
+ "lact": [
+  {"name": "", "v": "care", "label": "Small occasional doses acceptable", "note": "Larger or prolonged doses may make the baby drowsy or reduce the milk. The bitter taste may put the baby off the breast.", "src": [9]}
+ ],
+ "lact_more": [
+  {"t": "**Preferred alternatives:** an oral non-sedating antihistamine such as cetirizine or loratadine.", "src": [9]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [10, 0, 1]},
+  {"name": "High blood pressure", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [0, 1]},
+  {"name": "Diabetes", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [0, 1]},
+  {"name": "Kidney disease", "v": "info", "label": "No data", "note": "The combination has not been studied in kidney impairment, and no dose change is given.", "src": [0]},
+  {"name": "Liver disease", "v": "care", "label": "Caution if severe", "note": "Azelastine with fluticasone: fluticasone levels are likely to be higher in severe liver disease, with more systemic steroid effects.", "src": [0]},
+  {"name": "Glaucoma", "v": "care", "label": "Monitor with the combination", "note": "Fluticasone can raise eye pressure and cause cataract. Watch closely if there is a history, and refer if vision changes.", "src": [0]},
+  {"name": "Recent nasal surgery or infection", "v": "care", "label": "Weigh the benefit", "note": "For the combination, weigh benefit against risk after recent nasal surgery or injury, in tuberculosis and in untreated infection.", "src": [0]}
+ ],
+ "egypt": [
+  {"drug": "Azelastine", "n": "Zalastin", "co": "European Egyptian Pharmaceutical Industries", "form": "nasal spray 0.1% (100 mg/100 ml), 15 ml", "src": [11]},
+  {"drug": "Azelastine", "n": "Azelast", "co": "Kahira", "form": "eye drops 0.05%", "src": [12]},
+  {"drug": "Azelastine with fluticasone propionate", "n": "Azelast Plus", "co": "Hikma", "form": "nasal spray 125 and 50 micrograms per spray, 25 ml", "src": [13]},
+  {"drug": "Azelastine with fluticasone propionate", "n": "Ticanase Plus", "co": "European Egyptian Pharmaceutical Industries", "form": "nasal spray 125 and 50 micrograms per spray, 15 ml", "src": [14]},
+  {"drug": "Azelastine with fluticasone propionate", "n": "Allergicasone", "co": "Al Esraa Pharmaceutical Optima", "form": "nasal spray 125 and 50 micrograms per spray, 140 sprays", "src": [13, 15]},
+  {"drug": "Azelastine with fluticasone propionate", "n": "Nasopectra", "co": "MDI Pharma", "form": "nasal spray, 120 sprays; strength listed as 125 or 137 and 50 micrograms per spray", "src": [13, 16]}
+ ],
+ "egypt_note": "",
+ "glance": {"Pregnancy": "Only if the benefit justifies it; limited human data", "Breastfeeding": "Small occasional doses acceptable; oral cetirizine or loratadine preferred", "Ramadan": "Twice daily fits the night: after Iftar and at Suhoor"},
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {"title": "Dymista (azelastine with fluticasone) nasal spray, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/9450/smpc", "opened": true},
+  {"title": "Rhinolast (azelastine 0.1%) nasal spray, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/1623/smpc/print", "opened": true},
+  {"title": "BSACI: how to use a nasal spray", "url": "https://www.bsaci.org/wp-content/uploads/2024/03/How-to-use-a-Nasal-spray-PIL.pdf", "opened": true},
+  {"title": "Aadil et al., BMJ 2004", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah: nasal drops in fasting (fatwa 13031)", "url": "https://www.dar-alifta.org/ar/fatwa/details/13031", "opened": true},
+  {"title": "International Islamic Fiqh Academy, resolution 93, 1997", "url": "https://iifa-aifi.org/en/32535.html", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah: eye drops in fasting (fatwa 12483)", "url": "https://www.dar-alifta.org/ar/fatwa/details/12483", "opened": true},
+  {"title": "Drugs.com pregnancy: azelastine nasal (TGA B3)", "url": "https://drugs.com/pregnancy/azelastine-nasal.html", "opened": true},
+  {"title": "Drugs.com pregnancy: azelastine with fluticasone nasal (TGA B3)", "url": "https://drugs.com/pregnancy/azelastine-fluticasone-nasal.html", "opened": true},
+  {"title": "LactMed: azelastine (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/azelastine.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Dwaprices: Zalastin nasal spray", "url": "https://dwaprices.com/med.php?id=12766", "opened": true},
+  {"title": "Dwaprices: Azelast eye drops and equivalents", "url": "https://dwaprices.com/med.php?id=1198", "opened": true},
+  {"title": "Dwaprices: Azelast Plus and equivalents", "url": "https://dwaprices.com/med.php?id=14799", "opened": true},
+  {"title": "Dwaprices: Ticanase Plus", "url": "https://dwaprices.com/med.php?id=13007", "opened": true},
+  {"title": "Allergicasone, Al Esraa Pharmaceutical Optima", "url": "https://www.cphi-online.com/product/allergicasone/", "opened": true},
+  {"title": "Egyptian Drug Store: Nasopectra", "url": "https://egyptiandrugstore.com/nasopectra-137-50-mcg-actuation-azelastine-fluticasone-propionate-120-actuations-nasal-spray-p4511", "opened": true}
+ ],
+ "unsure": [
+  "Olopatadine with mometasone was not researched: no statement about it is made in the chapter.",
+  "The company of Azelast eye drops is shown by Dwaprices as 'Kahira > EPCI'.",
+  "The Egyptian combination sprays are listed as 125 micrograms of azelastine per spray, the UK product as 137."
+ ]
+}

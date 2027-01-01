@@ -1,0 +1,125 @@
+{
+ "id": "dr_migr",
+ "admin": [
+  {"t": "**Amitriptyline, pizotifen and flunarizine:** one dose in the evening or at bedtime.", "src": [0, 1, 2]},
+  {"t": "**Venlafaxine, prolonged release:** with food, at the same time each day. Swallow whole.", "src": [3]},
+  {"t": "**Topiramate:** with or without food; do not break the tablet. Good fluid intake lowers the risk of kidney stones and overheating.", "src": [4]},
+  {"t": "**Flunarizine:** stop if there is no benefit after 2 months. For maintenance, leave 2 days a week free of it, and take a break after 6 months.", "src": [2]},
+  {"t": "**Erenumab pen:** leave at room temperature for 30 minutes, do not shake, and inject under the skin of the abdomen or thigh. The cap contains latex. Ask about constipation, which can be severe.", "src": [5]},
+  {"t": "**Stopping:** never suddenly. Taper propranolol over 7 to 14 days, amitriptyline over several weeks, venlafaxine over at least 1 to 2 weeks, and topiramate and pizotifen gradually.", "src": [6, 0, 3, 4, 1]}
+ ],
+ "ramadan": [
+  {"name": "Amitriptyline, pizotifen, flunarizine", "v": "ok", "label": "One dose after Iftar", "note": "The usual evening dose already fits the night.", "src": [0, 1, 2, 7]},
+  {"name": "Venlafaxine, prolonged release", "v": "ok", "label": "With Iftar or Suhoor", "note": "One dose a day with a meal, always the same one. Low sodium is likelier in a dehydrated patient.", "src": [3]},
+  {"name": "Topiramate", "v": "care", "label": "Iftar and Suhoor", "note": "Two doses fit the night, but a day without water raises the risk of kidney stones and overheating. Advise against fasting after a kidney stone or in great heat.", "src": [4]},
+  {"name": "Candesartan", "v": "care", "label": "Take at Iftar", "note": "Once daily, with or without food. NHS guidance warns of dehydration, low pressure and kidney injury when people fast on this group.", "src": [8, 9]},
+  {"name": "Propranolol", "v": "no", "label": "Fasting not advised", "note": "The product information lists prolonged fasting as a contraindication, because of hypoglycaemia. Change to another drug before Ramadan; do not stop it suddenly.", "src": [6]},
+  {"name": "Erenumab and similar antibodies", "v": "ok", "label": "Fast not broken", "note": "Dar al-Ifta rules that injections under the skin do not break the fast.", "src": [10, 5]}
+ ],
+ "ramadan_more": [
+  {"t": "**Plan ahead:** start or change prevention at least a month before Ramadan, and cut down caffeine gradually before it.", "src": [11]},
+  {"t": "**During an attack:** the patient is ill and need not fast. Drink plenty between sunset and dawn.", "src": [11]}
+ ],
+ "preg": [
+  {"name": "Propranolol", "v": "care", "label": "First choice if one is needed", "note": "A 2025 review puts beta blockers first for migraine in pregnancy. No malformations are proven, but growth can slow, and the newborn can have a slow pulse or low glucose. Australian category C; old US letter C.", "src": [12, 6, 13]},
+  {"name": "Amitriptyline", "v": "care", "label": "Second choice", "note": "Preferred when a beta blocker is unsuitable. Withdrawal symptoms can occur in the newborn after late use. Australian category C.", "src": [12, 0, 14]},
+  {"name": "Topiramate", "v": "no", "label": "Contraindicated", "note": "It raises major malformations about threefold, including cleft lip and palate, slows growth and may affect development. A woman who could become pregnant needs highly effective contraception during treatment and for 4 weeks after. Australian category D.", "src": [4, 15]},
+  {"name": "Candesartan", "v": "no", "label": "Contraindicated", "note": "It can damage the kidneys of the fetus and cause death in the second and third trimesters, and is not recommended in the first. Stop it as soon as pregnancy is known. Australian category D.", "src": [8, 16]},
+  {"name": "Venlafaxine", "v": "care", "label": "Avoid for migraine", "note": "Late use can cause breathing and feeding problems in the newborn. Australian category B2.", "src": [12, 3, 17]},
+  {"name": "Pizotifen", "v": "care", "label": "Only if nothing else works", "note": "Fewer than 50 exposed pregnancies have been studied; no concern has been raised.", "src": [18, 1]},
+  {"name": "Flunarizine and erenumab", "v": "care", "label": "Avoid as a precaution", "note": "There are no human data for flunarizine and few for erenumab.", "src": [2, 5]}
+ ],
+ "lact": [
+  {"name": "Propranolol", "v": "ok", "label": "Low risk", "note": "Very little reaches the milk. Watch for poor feeding and sleepiness. The product information advises against use.", "src": [19, 6]},
+  {"name": "Amitriptyline", "v": "ok", "label": "Compatible at low doses", "note": "Milk levels are low and growth has been normal. One newborn was heavily sedated, so watch for sleepiness.", "src": [20, 14]},
+  {"name": "Candesartan", "v": "care", "label": "Acceptable in older babies", "note": "It hardly reaches the milk. Take care with a newborn or preterm baby. The product information advises against use.", "src": [21, 8]},
+  {"name": "Topiramate", "v": "care", "label": "Only with monitoring", "note": "The baby can receive a fair share of the dose. Watch for diarrhoea, drowsiness and poor weight gain.", "src": [22, 4]},
+  {"name": "Venlafaxine", "v": "care", "label": "Only with monitoring", "note": "The active metabolite is found in most breastfed babies. Watch for drowsiness, poor feeding and poor weight gain.", "src": [23, 3]},
+  {"name": "Pizotifen", "v": "care", "label": "Not recommended", "note": "The product information advises against use, although milk levels are unlikely to affect the baby.", "src": [1]},
+  {"name": "Flunarizine", "v": "care", "label": "Choose another drug", "note": "There are no human milk data, and it stays in the body for weeks.", "src": [24, 2]},
+  {"name": "Erenumab", "v": "care", "label": "Avoid in the first days", "note": "Passage into milk is unknown. After the first few days after birth, use it only if clearly needed.", "src": [5]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "None of these drugs is in the risk table of the CPIC guideline, and none of the product information gives a warning.", "src": [25, 6, 0, 4, 1, 8, 3, 2, 5]},
+  {"name": "High blood pressure", "v": "care", "label": "Venlafaxine can raise it", "note": "Check blood pressure before and during venlafaxine. Candesartan is the natural choice, as it also treats hypertension.", "src": [3, 8]},
+  {"name": "Diabetes", "v": "care", "label": "Propranolol hides low glucose", "note": "It masks the fast pulse and prolongs the effect of insulin. Amitriptyline and venlafaxine can change glucose control, and pizotifen causes weight gain.", "src": [6, 0, 3, 1]},
+  {"name": "Kidney disease", "v": "care", "label": "Adjust the dose", "note": "Topiramate: half the dose at a clearance of 70 ml/min or less. Venlafaxine: half below 30. Candesartan: start at 4 mg. Pizotifen and propranolol: caution. Amitriptyline: usual dose.", "src": [4, 3, 8, 1, 6, 0]},
+  {"name": "Liver disease", "v": "care", "label": "Avoid some if severe", "note": "Amitriptyline and candesartan are contraindicated in severe disease, and candesartan in cholestasis. Halve venlafaxine. Use propranolol, topiramate and pizotifen with caution.", "src": [0, 8, 3, 6, 4, 1]},
+  {"name": "Asthma", "v": "no", "label": "Never propranolol", "note": "Asthma or any past bronchospasm is a contraindication.", "src": [6]},
+  {"name": "Heart disease", "v": "care", "label": "Check before prescribing", "note": "Propranolol: not in heart block, slow pulse or uncontrolled failure. Amitriptyline: not in any block, arrhythmia, coronary insufficiency or recent infarction. Venlafaxine: caution.", "src": [6, 0, 3]},
+  {"name": "Glaucoma", "v": "care", "label": "Caution with four of them", "note": "Amitriptyline, pizotifen and venlafaxine need care with a narrow angle. Topiramate can cause acute angle closure, mostly in the first month.", "src": [0, 1, 3, 4]},
+  {"name": "Depression", "v": "care", "label": "Never flunarizine", "note": "Current or recurrent depression is a contraindication to flunarizine. Topiramate can lower mood; ask about suicidal thoughts.", "src": [2, 4]}
+ ],
+ "cond_more": [
+  {"t": "**Parkinson's disease:** flunarizine is contraindicated.", "src": [2]},
+  {"t": "**Epilepsy:** caution with amitriptyline, venlafaxine and pizotifen.", "src": [0, 3, 1]},
+  {"t": "**Kidney stones:** topiramate raises the risk.", "src": [4]}
+ ],
+ "egypt": [
+  {"drug": "Propranolol", "n": "Inderal", "co": "AstraZeneca", "form": "tablets 10 and 40 mg", "src": [26]},
+  {"drug": "Propranolol", "n": "Prolol", "co": "EIPICO", "form": "tablets 10 and 40 mg", "src": [27, 26]},
+  {"drug": "Amitriptyline", "n": "Tryptizol", "co": "Kahira", "form": "tablets 10 and 25 mg", "src": [28]},
+  {"drug": "Topiramate", "n": "Topamax", "co": "Janssen", "form": "tablets 25 and 100 mg; capsules 15 and 50 mg", "src": [29]},
+  {"drug": "Topiramate", "n": "Conviban", "co": "", "form": "tablets 25, 50 and 100 mg", "src": [29]},
+  {"drug": "Pizotifen", "n": "Mosegor", "co": "", "form": "tablets 0.5 mg", "src": [30]},
+  {"drug": "Candesartan", "n": "Atacand", "co": "AstraZeneca", "form": "tablets 4, 8 and 16 mg", "src": [31]},
+  {"drug": "Candesartan", "n": "Albustix", "co": "", "form": "tablets 4, 8, 16 and 32 mg", "src": [31]},
+  {"drug": "Venlafaxine", "n": "Efexor XR", "co": "Wyeth", "form": "prolonged-release capsules 75 and 150 mg", "src": [32]},
+  {"drug": "Flunarizine", "n": "Sibelium", "co": "Janssen", "form": "capsules 5 mg", "src": [33]},
+  {"drug": "Erenumab", "n": "Aimovig", "co": "Novartis", "form": "pre-filled pen 70 mg", "src": [34]},
+  {"drug": "Galcanezumab", "n": "Emgality", "co": "Eli Lilly", "form": "pre-filled pen 120 mg", "src": [35]}
+ ],
+ "egypt_note": "",
+ "glance": {"Pregnancy": "Never topiramate or candesartan; propranolol first if one is needed", "Breastfeeding": "Propranolol or amitriptyline preferred", "Ramadan": "Evening dose for most; fasting not advised on propranolol; fluids with topiramate"},
+ "fix": [
+  {"old": "Beta blockers mask hypoglycaemia; tricyclics are dangerous in overdose; topiramate and valproate must not be used in pregnancy; valproate must not be started in anyone under 55, male or female, unless two specialists agree that nothing else is suitable.", "new": "Beta blockers mask hypoglycaemia; tricyclics are dangerous in overdose; topiramate, candesartan and valproate must not be used in pregnancy; valproate must not be started in anyone under 55, male or female, unless two specialists agree that nothing else is suitable.", "why": "The line names the drugs to avoid in pregnancy but leaves out candesartan, which is contraindicated in the second and third trimesters and not recommended in the first.", "src": [8, 16]}
+ ],
+ "absorb": [],
+ "sources": [
+  {"title": "Amitriptyline 10 mg tablets, SmPC (Brown & Burk), emc", "url": "https://www.medicines.org.uk/emc/product/10849/smpc", "opened": true},
+  {"title": "Pizotifen 0.5 mg tablets, SmPC (Sovereign), emc", "url": "https://www.medicines.org.uk/emc/product/13264/smpc", "opened": true},
+  {"title": "Sibelium (flunarizine) 5 mg tablets, SmPC (Janssen), HPRA", "url": "https://assets.hpra.ie/products/Human/20804/Licence_PA22612-011-001_17082020174859.pdf", "opened": true},
+  {"title": "Efexor XL (venlafaxine) 75 mg, SmPC (Viatris), emc", "url": "https://www.medicines.org.uk/emc/product/5474/smpc", "opened": true},
+  {"title": "Topiramate 25 mg tablets, SmPC (Viatris), emc", "url": "https://www.medicines.org.uk/emc/product/15976/smpc", "opened": true},
+  {"title": "Aimovig (erenumab) pen, SmPC (Novartis), emc", "url": "https://www.medicines.org.uk/emc/product/9380/smpc", "opened": true},
+  {"title": "Propranolol 40 mg tablets, SmPC (Flamingo), emc", "url": "https://www.medicines.org.uk/emc/product/100087/smpc", "opened": true},
+  {"title": "Aadil et al., BMJ 2004", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001", "opened": true},
+  {"title": "Candesartan 8 mg tablets, SmPC (Sandoz), emc", "url": "https://www.medicines.org.uk/emc/product/4147/smpc", "opened": true},
+  {"title": "NHS SPS: optimising medicines during fasting", "url": "https://www.sps.nhs.uk/articles/optimising-medicines-during-fasting/", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah: injections and fasting (12661)", "url": "https://www.dar-alifta.org/ar/fatwa/details/12661", "opened": true},
+  {"title": "The Migraine Trust: managing migraine during Ramadan, 2022", "url": "https://migrainetrust.org/news/managing-migraine-during-ramadan/", "opened": true},
+  {"title": "Castillo-Bustamante et al., vestibular disorders in pregnancy, Cureus 2025", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12335615/", "opened": true},
+  {"title": "Drugs.com pregnancy: propranolol (TGA C, old FDA C)", "url": "https://drugs.com/pregnancy/propranolol.html", "opened": true},
+  {"title": "Drugs.com pregnancy: amitriptyline (TGA C)", "url": "https://www.drugs.com/pregnancy/amitriptyline.html", "opened": true},
+  {"title": "Drugs.com pregnancy: topiramate (TGA D)", "url": "https://www.drugs.com/pregnancy/topiramate.html", "opened": true},
+  {"title": "Drugs.com pregnancy: candesartan (TGA D)", "url": "https://www.drugs.com/pregnancy/candesartan.html", "opened": true},
+  {"title": "Drugs.com pregnancy: venlafaxine (TGA B2)", "url": "https://www.drugs.com/pregnancy/venlafaxine.html", "opened": true},
+  {"title": "UKTIS bumps: pizotifen", "url": "https://medicinesinpregnancy.org/leaflets-a-z/pizotifen", "opened": true},
+  {"title": "LactMed: propranolol (Drugs.com copy)", "url": "https://drugs.com/breastfeeding/propranolol.html", "opened": true},
+  {"title": "LactMed: amitriptyline (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/amitriptyline.html", "opened": true},
+  {"title": "LactMed: candesartan (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/candesartan.html", "opened": true},
+  {"title": "LactMed: topiramate (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/topiramate.html", "opened": true},
+  {"title": "LactMed: venlafaxine (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/venlafaxine.html", "opened": true},
+  {"title": "LactMed: flunarizine (Drugs.com copy)", "url": "https://drugs.com/breastfeeding/flunarizine.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Dwaprices: Inderal and its equivalents", "url": "https://www.dwaprices.com/med.php?id=20773", "opened": true},
+  {"title": "Dwaprices: Prolol 40 mg", "url": "https://dwaprices.com/med.php?id=25337", "opened": true},
+  {"title": "Dwaprices: Tryptizol", "url": "https://www.dwaprices.com/med.php?id=11749", "opened": true},
+  {"title": "Dwaprices: Topamax and its equivalents", "url": "https://dwaprices.com/med.php?id=28297", "opened": true},
+  {"title": "Vezeeta pharmacy: Mosegor 0.5 mg", "url": "https://www.vezeeta.com/en-eg/pharmacy/mosegor-0-5-mg-20-coated-tablet", "opened": true},
+  {"title": "Dwaprices: Atacand and its equivalents", "url": "https://dwaprices.com/med.php?id=1057", "opened": true},
+  {"title": "Dwaprices: Efexor XR", "url": "https://www.dwaprices.com/med.php?id=4005", "opened": true},
+  {"title": "Dwaprices: Sibelium", "url": "https://www.dwaprices.com/med.php?id=10413", "opened": true},
+  {"title": "Dwaprices: Aimovig", "url": "https://dwaprices.com/med.php?id=13594", "opened": true},
+  {"title": "Dwaprices: Emgality", "url": "https://dwaprices.com/med.php?id=18245", "opened": true}
+ ],
+ "unsure": [
+  "CPIC: the supplement with the full list of reviewed drugs could not be opened; the main table does not name any of these drugs.",
+  "Nortriptyline, fremanezumab and galcanezumab: their product information was not opened; the antibody statements rest on erenumab only.",
+  "Valproate appears on the page only as a warning and is not covered in the chapter.",
+  "Pages for propranolol in pregnancy and breastfeeding, and for Inderal and Prolol, were opened this session by the agent who wrote dr_propr.json.",
+  "No fremanezumab brand was confirmed in Egypt.",
+  "The Migraine Trust advises taking prevention before dawn; for the sedating drugs the chapter keeps the evening dose of the product information.",
+  "Advising against fasting on topiramate after a kidney stone or in great heat is drawn from the hydration warning in the product information."
+ ]
+}

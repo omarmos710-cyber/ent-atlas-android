@@ -1,0 +1,60 @@
+{
+ "id": "dr_bupi",
+ "admin": [
+  {"t": "**Inject slowly:** aspirate before and during the injection, give it in small steps, and keep talking to the patient. Rate: bupivacaine 25 to 50 mg a minute, levobupivacaine 7.5 to 30 mg a minute.", "src": [0, 1]},
+  {"t": "**Head and neck:** even a small dose can cause a toxic reaction if it enters an artery. Have monitoring and resuscitation equipment ready.", "src": [1, 2]},
+  {"t": "**Never** for intravenous regional anaesthesia (Bier's block).", "src": [0, 1]},
+  {"t": "**With adrenaline:** the UK product information rules it out in the external ear, nose and digits.", "src": [3]},
+  {"t": "**Dilution (levobupivacaine):** only with sodium chloride 0.9%. Do not add bicarbonate, because it can precipitate.", "src": [1]}
+ ],
+ "ramadan": [
+  {"name": "", "v": "ok", "label": "Fast not broken", "note": "Dar al-Ifta and the International Islamic Fiqh Academy hold that injections do not break the fast. A patient having surgery that day is usually excused for the operation itself.", "src": [4, 5]}
+ ],
+ "preg": [
+  {"name": "Bupivacaine", "v": "ok", "label": "Suitable", "note": "Long use has shown no harm in human pregnancy. In early pregnancy use it only if the benefit is clear. Australian category A.", "src": [0, 6]},
+  {"name": "Levobupivacaine", "v": "care", "label": "Prefer bupivacaine early on", "note": "There are no human data for the first trimester, and animal studies raised a concern. Australian category B3.", "src": [1, 7]}
+ ],
+ "lact": [
+  {"name": "Bupivacaine", "v": "ok", "label": "Compatible", "note": "Very little reaches the milk and the baby does not absorb it by mouth.", "src": [8, 0]},
+  {"name": "Levobupivacaine", "v": "ok", "label": "Compatible", "note": "Passage into milk is almost the same as for bupivacaine, and none was left by 24 hours.", "src": [8, 1]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "care", "label": "Watch for methaemoglobinaemia", "note": "The US product information says these patients are more prone to it with local anaesthetics and should be monitored closely. The UK documents give no warning, and CPIC has not assessed either drug.", "src": [2, 0, 1, 9]},
+  {"name": "High blood pressure", "v": "care", "label": "Plain is suitable", "note": "The product information gives no caution for plain solutions. Use the adrenaline mixture with caution.", "src": [0, 1, 2]},
+  {"name": "Diabetes", "v": "care", "label": "Plain is suitable", "note": "The product information gives no caution for plain solutions. Adrenaline can raise the blood glucose.", "src": [0, 1, 3]},
+  {"name": "Kidney disease", "v": "care", "label": "Caution if severe", "note": "Use a reduced dose or extra care with bupivacaine. Levobupivacaine is not excreted unchanged, but it has not been studied in kidney failure.", "src": [0, 1]},
+  {"name": "Liver disease", "v": "care", "label": "Lower the dose if advanced", "note": "Both are cleared by the liver, so repeat doses build up. Reduce the dose and watch for toxicity.", "src": [2, 0, 1, 7]},
+  {"name": "Heart disease", "v": "care", "label": "Caution", "note": "Extra care in heart block and serious arrhythmia; monitor the ECG with amiodarone. The adrenaline mixture is contraindicated in severe heart disease.", "src": [0, 1, 3]},
+  {"name": "Thyroid disease", "v": "care", "label": "No adrenaline if overactive", "note": "The adrenaline mixture is contraindicated in thyrotoxicosis.", "src": [3]},
+  {"name": "Asthma", "v": "care", "label": "Check for sulphite", "note": "The adrenaline mixture contains metabisulphite, which can provoke an asthma-like attack.", "src": [3]}
+ ],
+ "egypt": [
+  {"drug": "Bupivacaine", "n": "Markyrene", "co": "Sigma Tec, Debeiky", "form": "vial 0.5%, 20 ml", "src": [10]},
+  {"drug": "Bupivacaine", "n": "Bucain", "co": "", "form": "vial 0.5%, 20 ml", "src": [11]},
+  {"drug": "Levobupivacaine", "n": "Chirocaine", "co": "AbbVie, Multipharma", "form": "ampoules 2.5, 5 and 7.5 mg/ml", "src": [12]}
+ ],
+ "egypt_note": "Marcaine Spinal Heavy is for spinal injection only: do not use it for infiltration. Stock changes from month to month: confirm the name and strength with the pharmacy.",
+ "glance": {"Pregnancy": "Bupivacaine suitable; levobupivacaine has no first-trimester data", "Breastfeeding": "Compatible", "Ramadan": "Injection does not break the fast"},
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {"title": "Bupivacaine 0.25% injection, SmPC (Aspen), emc", "url": "https://www.medicines.org.uk/emc/product/13990/smpc", "opened": true},
+  {"title": "Chirocaine (levobupivacaine) 5 mg/ml, SmPC, emc", "url": "https://medicines.org.uk/emc/product/6637/smpc", "opened": true},
+  {"title": "Marcaine, US prescribing information", "url": "https://www.drugs.com/pro/marcaine.html", "opened": true},
+  {"title": "Bupivacaine 0.5% with adrenaline, SmPC (Advanz), emc", "url": "https://www.medicines.org.uk/emc/product/6621/smpc", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah, injections and fasting (12661)", "url": "https://www.dar-alifta.org/ar/fatwa/details/12661", "opened": true},
+  {"title": "International Islamic Fiqh Academy, resolution 93, 1997", "url": "https://iifa-aifi.org/en/32535.html", "opened": true},
+  {"title": "Drugs.com pregnancy: bupivacaine (TGA A)", "url": "https://www.drugs.com/pregnancy/bupivacaine.html", "opened": true},
+  {"title": "Levobupivacaine, Australian product information (category B3)", "url": "https://apps.medicines.org.au/files/vepchiro.pdf", "opened": true},
+  {"title": "LactMed: bupivacaine (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/bupivacaine.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Dwaprices: Markyrene", "url": "https://www.dwaprices.com/med.php?id=22306", "opened": true},
+  {"title": "Dwaprices: Bucain", "url": "https://www.dwaprices.com/med.php?id=1777", "opened": true},
+  {"title": "Dwaprices: Chirocaine", "url": "https://www.dwaprices.com/med.php?id=16237", "opened": true},
+  {"title": "Dwaprices: Marcaine Spinal Heavy", "url": "https://dwaprices.com/med.php?id=7722", "opened": true}
+ ],
+ "unsure": [
+  "The company that makes Bucain is not shown on its page.",
+  "The advice not to use Marcaine Spinal Heavy for infiltration follows from its label as a spinal product."
+ ]
+}

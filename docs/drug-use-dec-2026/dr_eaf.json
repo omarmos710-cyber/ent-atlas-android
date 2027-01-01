@@ -1,0 +1,65 @@
+{
+ "id": "dr_eaf",
+ "admin": [
+  {"t": "**Clean first:** drops go into a canal cleared of debris. Lie with the affected ear up, put in 2 or 3 drops and keep that position for a few minutes.", "src": [0, 1, 2]},
+  {"t": "**Cream instead of drops:** in one study a single filling worked: the canal was cleaned under the microscope, then filled with 1% clotrimazole cream from the drum outwards through a cannula, with a check on day 7.", "src": [2]},
+  {"t": "**Do not use together with** framycetin, gramicidin and dexamethasone drops: a heat reaction has been reported. The same mixture is sold in Egypt as Naudibact and, with cinchocaine, as Otal.", "src": [3, 4, 5]},
+  {"t": "**Go on after it looks clear:** 2 or 3 times a day for at least 2 more weeks. The NHS sets a limit of 4 weeks in total.", "src": [0, 3]},
+  {"t": "**Perforation:** no clinical sign of ototoxicity has been reported with clotrimazole. Do not syringe such an ear, as that can carry the infection deeper.", "src": [6]}
+ ],
+ "ramadan": [{"name": "", "v": "care", "label": "Depends on the drum", "note": "Dar al-Ifta: ear drops do not break the fast while the drum is intact, even if a taste is noticed. With a perforation that lets them reach the throat directly, they do.", "src": [7]}],
+ "ramadan_more": [
+  {"t": "**Perforation or open cavity:** clotrimazole may be given twice a day, so put the drops in after sunset and before dawn.", "src": [3, 7]}
+ ],
+ "preg": [
+  {"name": "Clotrimazole", "v": "ok", "label": "Suitable", "note": "The UK teratology service knows of no risk in pregnancy, and blood levels after skin use are below detection. Old US letter B.", "src": [3, 8, 9]},
+  {"name": "Miconazole", "v": "ok", "label": "Second choice", "note": "A large review found no link between first-trimester use and birth defects, and vaginal trials later in pregnancy showed no harm. Clotrimazole is better supported.", "src": [8, 10]},
+  {"name": "Boric acid", "v": "care", "label": "Keep the amount small", "note": "European guidance on boric acid in medicines warns that more than 10 mg of boron a day (57 mg of boric acid) may harm the unborn child.", "src": [11]}
+ ],
+ "lact": [{"name": "Clotrimazole, miconazole", "v": "ok", "label": "Compatible", "note": "Both are poorly absorbed from the skin and by mouth, so an effect on the baby is unlikely.", "src": [12, 13]},
+  {"name": "Boric acid", "v": "info", "label": "No data for the ear", "note": "The European daily limit for adults, 10 mg of boron, also covers breastfeeding women.", "src": [11]}],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Clotrimazole is not in the risk table of the CPIC guideline, and its product information gives no warning.", "src": [3, 14]},
+  {"name": "High blood pressure", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [3]},
+  {"name": "Diabetes", "v": "care", "label": "Look for deep infection", "note": "The drug itself carries no caution. The American guideline asks you to check for diabetes in every otitis externa, because it changes the management.", "src": [3, 15]},
+  {"name": "Kidney disease", "v": "ok", "label": "No restriction", "note": "Blood levels after skin use are below detection, and the product information gives no caution.", "src": [3]},
+  {"name": "Liver disease", "v": "ok", "label": "No restriction", "note": "Blood levels after skin use are below detection, and the product information gives no caution.", "src": [3]},
+  {"name": "Weakened immunity", "v": "care", "label": "Watch for spread", "note": "Extensive fungal disease with temporal bone involvement is rare, and is seen mainly in these patients.", "src": [2]}
+ ],
+ "egypt": [
+  {"drug": "Clotrimazole", "n": "Candistan", "co": "Arab Drug Company", "form": "topical solution 1%, 20 ml; also cream and powder", "src": [16, 17]},
+  {"drug": "Clotrimazole", "n": "Dermatin", "co": "Pharco", "form": "topical solution 1%, 20 ml; also powder", "src": [18, 19]},
+  {"drug": "Clotrimazole", "n": "Locasten", "co": "", "form": "topical solution 1%, 20 ml; cream 1%", "src": [16, 18]},
+  {"drug": "Miconazole", "n": "Daktarin", "co": "Janssen", "form": "cream 2%, 15 g", "src": [20]},
+  {"drug": "Miconazole", "n": "Miconaz", "co": "Medical Union Pharmaceuticals", "form": "cream 2%, 20 g", "src": [21]}
+ ],
+ "egypt_note": "These are skin preparations; no clotrimazole product labelled as ear drops could be confirmed in Egypt. The UK 1% solution, which is licensed for the ear, uses macrogol 400: read the pack for alcohol before a solution goes into an open ear.",
+ "glance": {"Pregnancy": "Clotrimazole suitable; no known risk", "Breastfeeding": "Compatible", "Ramadan": "Fast not broken if the drum is intact; with a perforation give the drops at night"},
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {"title": "NHS: clotrimazole cream, spray and solution (ear use, pregnancy, breastfeeding)", "url": "https://www.nhs.uk/medicines/clotrimazole/pregnancy-breastfeeding-and-fertility-while-using-clotrimazole-cream-spray-and-solution", "opened": true},
+  {"title": "Patient.info: clotrimazole for ear infections", "url": "https://patient.info/medicine/clotrimazole-for-ear-infections-canesten", "opened": true},
+  {"title": "Single-visit clotrimazole cream for otomycosis (PMC6348305)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6348305", "opened": true},
+  {"title": "Canesten solution (clotrimazole 1%), SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/2209/smpc", "opened": true},
+  {"title": "Dwaprices: Naudibact", "url": "https://dwaprices.com/med.php?id=23310", "opened": true},
+  {"title": "Dwaprices: Otal", "url": "https://dwaprices.com/med.php?id=24348", "opened": true},
+  {"title": "Haq and Deshmukh, recurrent otomycosis and clotrimazole, Cureus 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9643015", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah, ear drops, fatwa 14458", "url": "https://www.dar-alifta.org/ar/fatwa/details/14458", "opened": true},
+  {"title": "UKTIS bumps: clotrimazole", "url": "https://medicinesinpregnancy.org/leaflets-a-z/clotrimazole", "opened": true},
+  {"title": "Drugs.com pregnancy: clotrimazole topical (old FDA B)", "url": "https://www.drugs.com/pregnancy/clotrimazole-topical.html", "opened": true},
+  {"title": "Drugs.com pregnancy: miconazole topical", "url": "https://www.drugs.com/pregnancy/miconazole-topical.html", "opened": true},
+  {"title": "EMA: questions and answers on boric acid and borates in medicines", "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/questions-and-answers-boric-acid-and-borates-used-excipients-medicinal-products-human-use-rev1_en.pdf", "opened": true},
+  {"title": "LactMed: clotrimazole (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/clotrimazole.html", "opened": true},
+  {"title": "LactMed: miconazole (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/miconazole.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "AAFP summary of the AAO-HNSF acute otitis externa guideline, 2014", "url": "https://www.aafp.org/pubs/afp/issues/2014/1115/p731.html", "opened": true},
+  {"title": "Dwaprices: Candistan solution, Arab Drug Company, and equivalents", "url": "https://dwaprices.com/med.php?id=1990", "opened": true},
+  {"title": "Vezeeta Egypt: Candistan 1% solution", "url": "https://www.vezeeta.com/en-eg/pharmacy/candistan-1-solution-20-ml", "opened": true},
+  {"title": "Dwaprices: Dermatin solution, Pharco, and equivalents", "url": "https://dwaprices.com/med.php?id=3465", "opened": true},
+  {"title": "Vezeeta Egypt: Dermatin 1% solution", "url": "https://www.vezeeta.com/en-eg/pharmacy/dermatin-1-topical-solution-20-ml", "opened": true},
+  {"title": "Dwaprices: Daktarin cream", "url": "https://www.dwaprices.com/med.php?id=17067", "opened": true},
+  {"title": "Dwaprices: Miconaz cream", "url": "https://dwaprices.com/med.php?id=8138", "opened": true}
+ ],
+ "unsure": ["Vehicle (alcohol or macrogol) of the Egyptian clotrimazole solutions not found.", "Deja Osha drops 15 ml (Sigma Cure) are listed as clotrimazole without a strength or route, so they were left out.", "Econazole, ciclopirox and systemic itraconazole or voriconazole are not covered in this chapter; the last two have their own pages.", "The bumps leaflet speaks mainly of thrush treatment."]
+}

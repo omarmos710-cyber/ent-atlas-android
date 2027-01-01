@@ -1,0 +1,73 @@
+{
+ "id": "dr_mpred",
+ "admin": [
+  {"t": "**Methylprednisolone pulse:** infuse over at least 30 minutes. More than 500 mg in under 10 minutes has caused arrhythmia and cardiac arrest.", "src": [0]},
+  {"t": "**Methylprednisolone, 250 mg or less:** inject over at least 5 minutes.", "src": [0]},
+  {"t": "**Hydrocortisone injection:** dissolve 100 mg in no more than 2 ml of water for injections and give it over 1 to 10 minutes. The muscle can be used if there is no vein.", "src": [1]},
+  {"t": "**Hydrocortisone infusion:** add the solution to 100 ml or more of glucose 5% or sodium chloride 0.9%, and use it at once.", "src": [1]},
+  {"t": "**Do not mix** methylprednisolone with other drugs; give it separately.", "src": [0]},
+  {"t": "**High-dose hydrocortisone beyond 48 to 72 hours** can raise sodium; methylprednisolone may then be preferable.", "src": [1]}
+ ],
+ "ramadan": [
+  {"name": "", "v": "ok", "label": "Fast not broken by injection", "note": "Dar al-Ifta and the Islamic Fiqh Academy rule that injections into vein or muscle do not break the fast. A pulse can be given by day if the patient is well enough to fast.", "src": [2, 3]}
+ ],
+ "ramadan_more": [
+  {"t": "**Adrenal crisis or severe allergy:** treat at once. The patient breaks the fast, takes fluids and does not fast again until fully well.", "src": [4, 5]},
+  {"t": "**Long-term steroid users who wish to fast:** hydrocortisone tablets taken several times a day may be changed to prednisolone 5 mg once at dawn. The patient keeps a hydrocortisone injection and knows how to use it.", "src": [4]},
+  {"t": "**Must not fast:** an adrenal crisis in the last 12 months, or adrenal insufficiency with insulin-treated diabetes. Pregnant women with adrenal insufficiency should not fast either.", "src": [4, 5]}
+ ],
+ "preg": [
+  {"name": "Hydrocortisone", "v": "care", "label": "Give when needed", "note": "Never withhold it in adrenal insufficiency: the untreated disease harms mother and baby. It crosses the placenta; long high-dose use can suppress the baby's adrenals. Australian category A by mouth, C by injection; old US letter C.", "src": [1, 6]},
+  {"name": "Methylprednisolone", "v": "care", "label": "Only when clearly needed", "note": "It crosses the placenta. Early steroid use has been linked to a small rise in cleft lip. Watch the newborn for adrenal suppression after substantial doses. Australian category A.", "src": [0, 7]}
+ ],
+ "lact": [
+  {"name": "Hydrocortisone", "v": "ok", "label": "Compatible up to 160 mg a day", "note": "Doses up to 160 mg a day are unlikely to affect the baby. Larger or longer doses may cause some adrenal suppression.", "src": [1, 6]},
+  {"name": "Methylprednisolone", "v": "care", "label": "Wait 2 to 4 hours after a pulse", "note": "Up to 40 mg a day needs no precaution. After a 1 g infusion, waiting 2 to 4 hours before the next feed greatly lowers the baby's dose.", "src": [0, 8]}
+ ],
+ "lact_more": [
+  {"t": "**Milk supply:** medium or large steroid doses can reduce it for a while.", "src": [8, 9]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and neither product information gives a warning.", "src": [10, 0, 1]},
+  {"name": "High blood pressure", "v": "care", "label": "Monitor blood pressure", "note": "Hydrocortisone can raise it, and hypertension is a listed caution for methylprednisolone. Check it often during treatment.", "src": [0, 1]},
+  {"name": "Diabetes", "v": "care", "label": "Monitor glucose often", "note": "Both raise blood glucose and can make diabetes worse.", "src": [0, 1]},
+  {"name": "Kidney disease", "v": "care", "label": "Caution", "note": "No dose change is given for either, but renal insufficiency is listed as a caution.", "src": [0, 1]},
+  {"name": "Liver disease", "v": "care", "label": "Caution", "note": "Hydrocortisone is cleared more slowly, so a lower dose may be considered. Pulses of methylprednisolone, usually 1 g a day or more, can injure the liver: check liver function.", "src": [1, 0]},
+  {"name": "Heart disease", "v": "care", "label": "Slow infusion, monitor", "note": "Use with caution in heart failure or after a recent heart attack; rapid pulses can cause arrhythmia.", "src": [0, 1]},
+  {"name": "Peptic ulcer", "v": "care", "label": "Caution", "note": "Steroids can hide the signs of a perforation or a bleed.", "src": [1, 0]},
+  {"name": "Thyroid disease", "v": "care", "label": "Check potassium if weak", "note": "Hypothyroidism increases the effect. In hyperthyroidism, sudden weakness may be thyrotoxic periodic paralysis.", "src": [0, 1]},
+  {"name": "Phaeochromocytoma", "v": "care", "label": "Weigh the risk first", "note": "A crisis, sometimes fatal, has been reported with both.", "src": [0, 1]}
+ ],
+ "egypt": [
+  {"drug": "Methylprednisolone", "n": "Solu-Medrol", "co": "Pfizer", "form": "vials 500 mg and 1 g", "src": [11, 12]},
+  {"drug": "Methylprednisolone", "n": "Globisolone", "co": "", "form": "vials 500 mg and 1 g", "src": [11]},
+  {"drug": "Hydrocortisone", "n": "Solu-Cortef", "co": "EIPICO, for Pfizer", "form": "vial 100 mg", "src": [13]},
+  {"drug": "Hydrocortisone", "n": "Hydrocortisone sodium succinate", "co": "EIPICO", "form": "vial 100 mg", "src": [14]},
+  {"drug": "Hydrocortisone", "n": "Sigmacortin", "co": "", "form": "vial 500 mg", "src": [13]}
+ ],
+ "egypt_note": "",
+ "glance": {"Pregnancy": "Give when needed; never withhold hydrocortisone in adrenal insufficiency", "Breastfeeding": "Compatible; wait 2 to 4 hours after a 1 g methylprednisolone pulse", "Ramadan": "Injections do not break the fast; adrenal crisis is treated at once and the patient stops fasting"},
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {"title": "Solu-Medrone (methylprednisolone), SmPC (Pfizer), emc", "url": "https://www.medicines.org.uk/emc/product/1550/smpc", "opened": true},
+  {"title": "Solu-Cortef (hydrocortisone) 100 mg, SmPC (Pfizer), emc", "url": "https://www.medicines.org.uk/emc/product/1542/smpc", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah: injections and fasting (12661)", "url": "https://www.dar-alifta.org/ar/fatwa/details/12661", "opened": true},
+  {"title": "International Islamic Fiqh Academy, resolution 93", "url": "https://iifa-aifi.org/en/32535.html", "opened": true},
+  {"title": "Fasting with adrenal insufficiency, practical guidance for Ramadan, 2020", "url": "https://core.ac.uk/download/323059312.pdf", "opened": true},
+  {"title": "Society for Endocrinology: fasting with adrenal insufficiency, leaflet", "url": "https://www.endocrinology.org/media/4120/fasting-with-adrenal-insufficiency-leaflet-web-colour.pdf", "opened": true},
+  {"title": "Drugs.com pregnancy: hydrocortisone (TGA A oral, C injection; old FDA C)", "url": "https://www.drugs.com/pregnancy/hydrocortisone.html", "opened": true},
+  {"title": "Drugs.com pregnancy: methylprednisolone (TGA A)", "url": "https://www.drugs.com/pregnancy/methylprednisolone.html", "opened": true},
+  {"title": "LactMed: methylprednisolone (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/methylprednisolone.html", "opened": true},
+  {"title": "LactMed: hydrocortisone (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/hydrocortisone.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Dwaprices: Solu-Medrol 500 mg and its equivalents", "url": "https://www.dwaprices.com/med.php?id=27261", "opened": true},
+  {"title": "Dwaprices: Solu-Medrol 1 g", "url": "https://dwaprices.com/med.php?id=10673", "opened": true},
+  {"title": "Dwaprices: Solu-Cortef and its equivalents", "url": "https://www.dwaprices.com/med.php?id=10672", "opened": true},
+  {"title": "Dwaprices: Hydrocortisone sodium succinate EIPICO", "url": "https://www.dwaprices.com/med.php?id=20605", "opened": true}
+ ],
+ "unsure": [
+  "CPIC: the supplement with the full list of reviewed drugs could not be opened; the main table does not name hydrocortisone or methylprednisolone.",
+  "Companies of Globisolone and Sigmacortin were not shown on the pages opened, so they are left blank."
+ ]
+}

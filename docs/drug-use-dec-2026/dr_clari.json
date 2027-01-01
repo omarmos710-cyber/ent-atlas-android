@@ -1,0 +1,298 @@
+{
+ "id": "dr_clari",
+ "admin": [
+  {
+   "t": "**Food:** ordinary tablets and suspension with or without food, every 12 hours.",
+   "src": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "t": "**Modified-release tablets (XL, SR):** once daily with food. Do not crush or chew them.",
+   "src": [
+    3,
+    2
+   ]
+  },
+  {
+   "t": "**Suspension:** shake well before each dose.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "**Before every course:** read the drug chart for statins, colchicine, anticoagulants, calcium-channel blockers, diabetes drugs and drugs that prolong the QT interval.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Domperidone** must not be taken with it.",
+   "src": [
+    0
+   ]
+  }
+ ],
+ "ramadan": [
+  {
+   "name": "",
+   "v": "ok",
+   "label": "Iftar and Suhoor",
+   "note": "It is swallowed, so it is taken only between sunset and dawn. The usual dose is already twice daily, with or without food.",
+   "src": [
+    0,
+    4
+   ]
+  }
+ ],
+ "ramadan_more": [
+  {
+   "t": "**Once daily:** the modified-release tablet, or the long-term 250 mg dose, can be taken with Iftar. Do not use modified-release tablets below a clearance of 30 ml/min.",
+   "src": [
+    3,
+    4
+   ]
+  }
+ ],
+ "preg": [
+  {
+   "name": "",
+   "v": "care",
+   "label": "Not first choice",
+   "note": "Avoid it, above all in the first trimester, unless the benefit clearly outweighs the risk. Some studies link it with miscarriage; the data on birth defects conflict. If a macrolide is needed, erythromycin is preferred. Australian category B3; the Egyptian formulary lists letter C.",
+   "src": [
+    0,
+    5,
+    6,
+    7,
+    2
+   ]
+  }
+ ],
+ "lact": [
+  {
+   "name": "",
+   "v": "ok",
+   "label": "Compatible",
+   "note": "A breastfed baby receives under 2% of the mother's dose. Watch for diarrhoea, thrush, a rash or irritability. A link with pyloric stenosis, mainly in the first weeks of life, is not confirmed.",
+   "src": [
+    8,
+    0,
+    7
+   ]
+  }
+ ],
+ "cond": [
+  {
+   "name": "G6PD deficiency",
+   "v": "ok",
+   "label": "No warning",
+   "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.",
+   "src": [
+    0,
+    1,
+    9
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "care",
+   "label": "Calcium-channel blockers",
+   "note": "With amlodipine, diltiazem or verapamil the blood pressure can fall too far. Choose another antibiotic or monitor.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "care",
+   "label": "Low glucose",
+   "note": "With sulfonylureas, repaglinide or insulin it can cause marked hypoglycaemia. Check glucose closely.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "care",
+   "label": "Halve below 30 ml/min",
+   "note": "250 mg once daily, or twice daily if severe, for at most 14 days. So the 12 week sinus course is not for these patients.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "care",
+   "label": "Caution",
+   "note": "Contraindicated when severe liver failure and kidney impairment occur together. Stop it if hepatitis or jaundice appears.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "Long QT",
+   "v": "no",
+   "label": "Contraindicated",
+   "note": "Also with past ventricular arrhythmia, low potassium or low magnesium.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Heart disease",
+   "v": "care",
+   "label": "Caution",
+   "note": "Take care in coronary disease, severe heart failure, conduction disease and bradycardia: arrhythmia, infarction and death have been linked with macrolides.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Myasthenia gravis",
+   "v": "care",
+   "label": "May worsen",
+   "note": "The Egyptian national formulary warns of worsening. The UK product information opened does not mention it.",
+   "src": [
+    2,
+    0
+   ]
+  }
+ ],
+ "egypt": [
+  {
+   "drug": "",
+   "n": "Klacid",
+   "co": "Abbott, Kahira",
+   "form": "tablets 250 and 500 mg; suspension 125 and 250 mg/5 ml",
+   "src": [
+    10
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Klarimix",
+   "co": "Sigma",
+   "form": "tablets 250 mg; suspension 125 and 250 mg/5 ml",
+   "src": [
+    11,
+    10
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Clarithro",
+   "co": "Amriya, Pharco B",
+   "form": "tablets 250 and 500 mg",
+   "src": [
+    12,
+    10
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Clarikan",
+   "co": "",
+   "form": "SR tablets 500 mg; suspension 250 mg/5 ml",
+   "src": [
+    10
+   ]
+  }
+ ],
+ "egypt_note": "",
+ "glance": {
+  "Pregnancy": "Not first choice, above all in the first trimester; erythromycin is preferred",
+  "Breastfeeding": "Compatible",
+  "Ramadan": "Iftar and Suhoor; modified-release or long-term dose once daily with Iftar"
+ },
+ "fix": [
+  {
+   "old": "- **Do not combine** with simvastatin, lomitapide, colchicine, ergotamine, ticagrelor or ivabradine.",
+   "new": "- **Do not combine** with domperidone, simvastatin, lomitapide, colchicine, ergotamine, ticagrelor, ivabradine, ranolazine, pimozide or oral midazolam.",
+   "why": "The list leaves out drugs that the UK product information contraindicates. Domperidone matters most, because it is widely used for nausea and reflux and adds to the QT risk.",
+   "src": [
+    0
+   ]
+  }
+ ],
+ "absorb": [
+  "- **Pregnancy:** avoid, especially in the first trimester, unless the benefit clearly outweighs the risk; erythromycin is preferred."
+ ],
+ "sources": [
+  {
+   "title": "Clarithromycin 500 mg tablets, SmPC (Ranbaxy), emc",
+   "url": "https://www.medicines.org.uk/emc/product/4357/smpc",
+   "opened": true
+  },
+  {
+   "title": "Clarithromycin 500 mg tablets, SmPC (Milpharm), emc",
+   "url": "https://www.medicines.org.uk/emc/product/7072/smpc",
+   "opened": true
+  },
+  {
+   "title": "Egyptian National Antimicrobial Formulary 2023, Egyptian Drug Authority",
+   "url": "https://www.edaegypt.gov.eg/media/qzvhzsrl/egyptian-national-antimicrobial-formulary-2023-v1.pdf",
+   "opened": true
+  },
+  {
+   "title": "Clarithromycin 500 mg prolonged-release tablets, SmPC, HPRA Ireland",
+   "url": "https://assets.hpra.ie/products/Human/26331/Licence_PA23142-006-001_05122024115929.pdf",
+   "opened": true
+  },
+  {
+   "title": "Aadil et al., BMJ 2004",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001",
+   "opened": true
+  },
+  {
+   "title": "MHRA public assessment report: macrolides in pregnancy",
+   "url": "https://gov.uk/government/publications/public-assessment-report-safety-of-macrolide-antibiotics-in-pregnancy-a-review-of-the-epidemiological-evidence/safety-of-macrolide-antibiotics-in-pregnancy-a-review-of-the-epidemiological-evidence",
+   "opened": true
+  },
+  {
+   "title": "NICE NG84: acute sore throat",
+   "url": "https://www.nice.org.uk/guidance/NG84/chapter/recommendations",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: clarithromycin (TGA B3)",
+   "url": "https://www.drugs.com/pregnancy/clarithromycin.html",
+   "opened": true
+  },
+  {
+   "title": "NHS SPS: macrolides during breastfeeding",
+   "url": "https://www.sps.nhs.uk/articles/using-macrolide-antibiotics-during-breastfeeding/",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Klacid and its equivalents",
+   "url": "https://www.dwaprices.com/med.php?id=6954",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Klarimix",
+   "url": "https://www.dwaprices.com/med.php?id=6960",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Clarithro",
+   "url": "https://dwaprices.com/med.php?id=2700",
+   "opened": true
+  }
+ ],
+ "unsure": [
+  "UK product information says safety in breastfeeding is not established; the green level rests on NHS SPS, NHS and LactMed, which accept it.",
+  "Company of Clarikan not shown on the pages opened.",
+  "The Egyptian formulary also calls it contraindicated after earlier clarithromycin jaundice."
+ ]
+}

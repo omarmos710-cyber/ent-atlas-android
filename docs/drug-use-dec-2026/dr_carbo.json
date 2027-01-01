@@ -1,0 +1,281 @@
+{
+ "id": "dr_carbo",
+ "admin": [
+  {
+   "t": "**Route:** a single short intravenous infusion over 15 to 60 minutes, diluted in 5% glucose or 0.9% saline.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**No aluminium** in needles or infusion sets: it forms a precipitate and weakens the dose.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Fluids:** no hydration is needed before or after, unlike cisplatin. Give an antiemetic first.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Reactions:** allergy can come during the infusion and can be fatal. Keep anaphylaxis treatment at hand.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Next course:** not before 4 weeks with the standard single dose, and only when neutrophils reach 2,000 and platelets 100,000 per cubic mm.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Handling:** cytotoxic. Trained staff only; wash skin or eyes with plenty of water after contact.",
+   "src": [
+    0
+   ]
+  }
+ ],
+ "ramadan": [
+  {
+   "name": "",
+   "v": "care",
+   "label": "Do not delay for the fast",
+   "note": "An intravenous drug does not itself break the fast, but the patient is ill and excused. Keep to the treatment dates and make up the days later.",
+   "src": [
+    4,
+    5,
+    6
+   ]
+  }
+ ],
+ "ramadan_more": [
+  {
+   "t": "**No fasting** while vomiting, febrile or neutropenic.",
+   "src": [
+    6
+   ]
+  }
+ ],
+ "preg": [
+  {
+   "name": "",
+   "v": "no",
+   "label": "Avoid",
+   "note": "Can harm the fetus. Contraception during treatment and after the last dose: at least 7 months for women, 4 months for men. Australian category D; old US letter D.",
+   "src": [
+    0,
+    1
+   ]
+  }
+ ],
+ "preg_more": [
+  {
+   "t": "**Fertility:** may be lost for good in both sexes. Offer sperm or egg preservation before the first dose.",
+   "src": [
+    0
+   ]
+  }
+ ],
+ "lact": [
+  {
+   "name": "",
+   "v": "no",
+   "label": "Stop, then wait 1 month",
+   "note": "Carboplatin passes into milk. No breastfeeding during treatment, nor for 1 month after the last dose.",
+   "src": [
+    0
+   ]
+  }
+ ],
+ "lact_more": [
+  {
+   "t": "**In one mother** on weekly doses it was still measurable in milk about 13 days after a dose.",
+   "src": [
+    1,
+    2
+   ]
+  }
+ ],
+ "cond": [
+  {
+   "name": "G6PD deficiency",
+   "v": "ok",
+   "label": "No warning",
+   "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.",
+   "src": [
+    0,
+    3
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information gives no caution. Loop diuretics add to the risk to kidney and ear.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "No caution for carboplatin. If dexamethasone is added against vomiting, test glucose more often.",
+   "src": [
+    0,
+    7
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "care",
+   "label": "Dose by renal function",
+   "note": "With fixed doses: 250 mg/m2 at a clearance of 41 to 59 ml/min, 200 mg/m2 at 16 to 40. Below 30 it is contraindicated unless the benefit is judged greater. Below 60 marrow suppression is worse.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "care",
+   "label": "Monitor",
+   "note": "No dose change is given. Stop if liver function becomes abnormal: hepatic veno-occlusive disease has been reported.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Hearing loss",
+   "v": "care",
+   "label": "Audiogram first",
+   "note": "Ear damage is likelier in children, after cisplatin and with aminoglycosides. Follow children up for years, as the loss can appear late.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Epilepsy",
+   "v": "care",
+   "label": "Avoid phenytoin with it",
+   "note": "Phenytoin and fosphenytoin are not recommended with carboplatin, because seizures can worsen.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Bleeding tumour",
+   "v": "no",
+   "label": "Contraindicated",
+   "note": "Bleeding tumours and severe marrow suppression are contraindications; platelets fall most with this drug.",
+   "src": [
+    0
+   ]
+  }
+ ],
+ "egypt": [
+  {
+   "drug": "",
+   "n": "Carbotinol",
+   "co": "Hikma",
+   "form": "vials 50, 150 and 450 mg",
+   "src": [
+    8
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Carbosin",
+   "co": "Pharmachemie, Copad Pharma",
+   "form": "vials 150 and 450 mg",
+   "src": [
+    8,
+    9
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Carboplatin Ebewe",
+   "co": "Ebewe",
+   "form": "vials 150 and 450 mg",
+   "src": [
+    8
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Carboplatin Mylan",
+   "co": "Mylan",
+   "form": "vials 150 and 450 mg",
+   "src": [
+    8
+   ]
+  }
+ ],
+ "egypt_note": "",
+ "glance": {
+  "Pregnancy": "Avoid; contraception for 7 months (women) or 4 months (men) after the last dose",
+  "Breastfeeding": "Stop; wait 1 month after the last dose",
+  "Ramadan": "Do not delay treatment; the infusion does not break the fast, but a patient on chemotherapy is excused"
+ },
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {
+   "title": "Carboplatin 10 mg/ml, SmPC (Hospira), emc",
+   "url": "https://www.medicines.org.uk/emc/product/3787/smpc",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: carboplatin (TGA D, old FDA D)",
+   "url": "https://www.drugs.com/pregnancy/carboplatin.html",
+   "opened": true
+  },
+  {
+   "title": "Lactation summary (Drugs.com): carboplatin",
+   "url": "https://www.drugs.com/breastfeeding/carboplatin.html",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta: injections and fasting (12661)",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/12661",
+   "opened": true
+  },
+  {
+   "title": "International Islamic Fiqh Academy, resolution 93, 1997",
+   "url": "https://iifa-aifi.org/en/32535.html",
+   "opened": true
+  },
+  {
+   "title": "Aadil et al., BMJ 2004",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001",
+   "opened": true
+  },
+  {
+   "title": "Dexamethasone 4 mg tablets, SmPC (Advanz), emc",
+   "url": "https://www.medicines.org.uk/emc/product/10720/smpc",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Carbotinol, Hikma, and its equivalents",
+   "url": "https://www.dwaprices.com/med.php?id=2049",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Carbosin, Pharmachemie",
+   "url": "https://dwaprices.com/med.php?id=15827",
+   "opened": true
+  }
+ ],
+ "unsure": [
+  "The SmPC interval of 4 weeks between courses belongs to the licensed single-agent dose; head and neck regimens repeat every 3 weeks, as the page says.",
+  "The SmPC does not mention pregnant staff."
+ ]
+}

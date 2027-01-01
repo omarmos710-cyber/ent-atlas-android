@@ -1,0 +1,80 @@
+{
+ "id": "dr_para",
+ "admin": [
+  {"t": "**Suspension:** shake the bottle for at least 10 seconds and measure with the spoon supplied, not a kitchen spoon.", "src": [0]},
+  {"t": "**Check the strength before turning mg into ml:** in Egypt the liquids are 120, 150 and 250 mg/5 ml, and the drops 100 mg/ml. For example 150 mg is about 6 ml, 5 ml, 3 ml and 1.5 ml in that order.", "src": [1, 2, 3, 4]},
+  {"t": "**Interval:** at least 4 hours between doses, and at most 4 doses in 24 hours, by any route. Count every other product that contains paracetamol.", "src": [0, 5, 6, 7]},
+  {"t": "**Soluble tablets:** dissolve in at least half a tumbler of water.", "src": [8]},
+  {"t": "**Suppository:** give it whole; do not cut it to make a smaller dose. Some brands contain soya oil: check in peanut or soya allergy.", "src": [7]},
+  {"t": "**Infusion:** over 15 minutes. Prescribe in both mg and ml, and watch the end of the infusion for air, above all with a central line.", "src": [6]}
+ ],
+ "ramadan": [
+  {"name": "", "v": "care", "label": "Between Iftar and Suhoor", "note": "Syrup, drops and tablets are swallowed, so they are taken only between sunset and dawn. Keep at least 4 hours between doses; do not squeeze four doses into the night.", "src": [0, 9]}
+ ],
+ "ramadan_more": [
+  {"t": "**By day:** Dar al-Ifta rules that suppositories do not break the fast, and neither do injections into a vein.", "src": [10, 11]},
+  {"t": "**After tonsillectomy, or with fever and poor drinking:** advise not to fast. Regular doses and fluids are needed, and dehydration raises the risk of liver injury.", "src": [6, 9]}
+ ],
+ "preg": [
+  {"name": "", "v": "ok", "label": "First-choice painkiller", "note": "Large data sets show no birth defects or harm to the newborn, and the MHRA (2025) found no evidence that it causes autism. Use the lowest effective dose for the shortest time; do not leave a fever untreated. Australian category A.", "src": [0, 12, 13, 14]}
+ ],
+ "lact": [
+  {"name": "", "v": "ok", "label": "Compatible", "note": "Usually the best painkiller while breastfeeding. The amount in milk is far below a baby's own dose; one rash has been reported.", "src": [13, 15]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "care", "label": "Caution", "note": "Not in the risk table of the CPIC guideline, but some product information (infusion and some tablets) asks for caution because haemolytic anaemia is possible. Keep to the correct dose.", "src": [5, 6, 16]},
+  {"name": "High blood pressure", "v": "care", "label": "Avoid soluble tablets", "note": "A soluble 500 mg tablet can contain 388 mg of sodium. In a trial in people with hypertension, 4 g a day for two weeks raised systolic pressure by about 5 mmHg, so keep regular use short.", "src": [8, 17]},
+  {"name": "Diabetes", "v": "ok", "label": "Suitable", "note": "The product information gives no caution, but it may disturb blood glucose tests that use glucose oxidase and peroxidase.", "src": [5]},
+  {"name": "Kidney disease", "v": "care", "label": "Lengthen the interval", "note": "By mouth, GFR 10 to 50 ml/min: 500 mg every 6 hours; below 10: every 8 hours. Infusion, clearance 30 or less: reduce the dose and leave at least 6 hours.", "src": [5, 6]},
+  {"name": "Liver disease", "v": "care", "label": "Reduce the dose", "note": "By mouth, at most 2 g a day in liver impairment or Gilbert's syndrome. The infusion is limited to 3 g a day, and is contraindicated in severe hepatocellular insufficiency.", "src": [5, 6]},
+  {"name": "Asthma", "v": "ok", "label": "Usually suitable", "note": "Fewer than 5% of aspirin-sensitive asthmatics tested had bronchospasm, so take care in that group only.", "src": [5]},
+  {"name": "Malnutrition or alcohol misuse", "v": "care", "label": "Lower daily maximum", "note": "At most 2 g a day by mouth in chronic alcoholism, and 3 g a day by infusion in either. Low glutathione also allows a metabolic acidosis, above all with flucloxacillin.", "src": [5, 6]}
+ ],
+ "egypt": [
+  {"drug": "", "n": "Cetal", "co": "EIPICO", "form": "suspension 250 mg/5 ml; drops 100 mg/ml; tablets 500 mg and 1 g; suppositories 120 and 300 mg", "src": [1, 3, 18, 19, 20]},
+  {"drug": "", "n": "Temporal", "co": "Medical Union Pharmaceuticals", "form": "suspension 250 mg/5 ml; tablets 1 g", "src": [21, 22, 23]},
+  {"drug": "", "n": "Panadol", "co": "GlaxoSmithKline", "form": "Baby and Infant suspension 120 mg/5 ml; Advance tablets 500 mg", "src": [4, 24]},
+  {"drug": "", "n": "Abimol", "co": "GlaxoSmithKline", "form": "syrup 150 mg/5 ml; tablets 500 mg; suppositories 300 mg", "src": [2]},
+  {"drug": "", "n": "Paramol", "co": "Misr", "form": "syrup 120 mg/5 ml; tablets 500 mg; suppositories 125 mg", "src": [25, 26, 27]},
+  {"drug": "", "n": "Perfalgan", "co": "UPSA", "form": "vial for infusion 1 g/100 ml", "src": [28]}
+ ],
+ "egypt_note": "",
+ "glance": {"Pregnancy": "First-choice painkiller, at the lowest dose for the shortest time", "Breastfeeding": "Compatible; usually the best painkiller", "Ramadan": "By mouth between Iftar and Suhoor, at least 4 hours apart; a suppository does not break the fast"},
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {"title": "Paracetamol 120 mg/5 ml oral suspension, SmPC (Pinewood), emc", "url": "https://www.medicines.org.uk/emc/product/4108/smpc", "opened": true},
+  {"title": "Dwaprices: Cetal suspension and its equivalents", "url": "https://dwaprices.com/med.php?id=2437", "opened": true},
+  {"title": "Dwaprices: Abimol tablets, syrup and suppositories", "url": "https://dwaprices.com/med.php?id=25", "opened": true},
+  {"title": "Dwaprices: Cetal oral drops", "url": "https://www.dwaprices.com/med.php?id=2435", "opened": true},
+  {"title": "Vezeeta Egypt: Panadol Baby and Infant suspension", "url": "https://www.vezeeta.com/en-eg/pharmacy/panadol-baby-infant-120mg-5ml-suspension-100-ml", "opened": true},
+  {"title": "Paracetamol 500 mg tablets, SmPC (RxFarma), emc", "url": "https://medicines.org.uk/emc/product/15241/smpc", "opened": true},
+  {"title": "Paracetamol 10 mg/ml solution for infusion, SmPC (B. Braun), emc", "url": "https://www.medicines.org.uk/emc/product/15148/smpc", "opened": true},
+  {"title": "Paracetamol 125 mg suppositories, SmPC (Typharm), emc", "url": "https://www.medicines.org.uk/emc/product/8080/smpc", "opened": true},
+  {"title": "Paracetamol 500 mg soluble tablets, SmPC (Zentiva), emc", "url": "https://www.medicines.org.uk/emc/product/4199/smpc", "opened": true},
+  {"title": "Aadil et al., BMJ 2004", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah: suppositories and fasting (20269)", "url": "https://www.dar-alifta.org/ar/fatwa/details/20269", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah: injections and fasting (12661)", "url": "https://www.dar-alifta.org/ar/fatwa/details/12661", "opened": true},
+  {"title": "MHRA Drug Safety Update, September 2025: paracetamol and pregnancy", "url": "https://www.gov.uk/drug-safety-update/paracetamol-and-pregnancy-reminder-that-taking-paracetamol-during-pregnancy-remains-safe", "opened": true},
+  {"title": "NHS: paracetamol in pregnancy and breastfeeding", "url": "https://www.nhs.uk/medicines/paracetamol-for-adults/pregnancy-breastfeeding-and-fertility-while-taking-paracetamol-for-adults", "opened": true},
+  {"title": "Drugs.com pregnancy: acetaminophen (TGA A)", "url": "https://drugs.com/pregnancy/acetaminophen.html", "opened": true},
+  {"title": "LactMed: acetaminophen (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/acetaminophen.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "PATH-BP trial: regular paracetamol in people with hypertension, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612370", "opened": true},
+  {"title": "Cetal, EIPICO", "url": "https://www.cphi-online.com/product/cetal-paracetamol/", "opened": true},
+  {"title": "Dwaprices: Cetal suppositories", "url": "https://www.dwaprices.com/med.php?id=16186", "opened": true},
+  {"title": "Dwaprices: Cetal 1000 mg tablets", "url": "https://dwaprices.com/med.php?id=5957", "opened": true},
+  {"title": "Dwaprices: Temporal suspension", "url": "https://dwaprices.com/med.php?id=11252", "opened": true},
+  {"title": "Dwaprices: Temporal 1000 mg tablets", "url": "https://www.dwaprices.com/med.php?id=28005", "opened": true},
+  {"title": "Vademecum Egypt: Temporal, Medical Union Pharmaceuticals", "url": "https://www.vademecum.es/egipto/equivalencias/24001618/temporal-oral-suspension-250-mg-5-ml", "opened": true},
+  {"title": "Dwaprices: Panadol Advance", "url": "https://www.dwaprices.com/med.php?id=9560", "opened": true},
+  {"title": "Dwaprices: Paramol 500 mg tablets", "url": "https://www.dwaprices.com/med.php?id=24567", "opened": true},
+  {"title": "Dwaprices: Paramol syrup", "url": "https://dwaprices.com/med.php?id=9634", "opened": true},
+  {"title": "Dwaprices: Paramol suppositories", "url": "https://dwaprices.com/med.php?id=24566", "opened": true},
+  {"title": "Dwaprices: Perfalgan", "url": "https://www.dwaprices.com/med.php?id=24734", "opened": true}
+ ],
+ "unsure": [
+  "Infants up to 10 kg, infusion: the page gives 10 mg/kg a dose; the B. Braun UK SmPC gives 7.5 mg/kg (maximum 30 mg/kg a day). The BNF for Children could not be opened, so the page was left as it is.",
+  "The names Extra, Cold and Flu, Night and Joint are combinations or modified-release forms and were left out."
+ ]
+}

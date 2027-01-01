@@ -1,0 +1,73 @@
+{
+ "id": "dr_cipro",
+ "admin": [
+  {"t": "**Tablets:** swallow whole with water, with or without food. An empty stomach gives faster absorption.", "src": [0]},
+  {"t": "**Dairy:** not with milk, yoghurt or calcium-enriched juice on their own. The calcium in an ordinary meal does not matter.", "src": [0]},
+  {"t": "**Antacids, iron, calcium, magnesium, sucralfate:** take ciprofloxacin 1 to 2 hours before them, or at least 4 hours after.", "src": [0]},
+  {"t": "**Infusion:** 400 mg over 60 minutes into a large vein. Do not mix with penicillins or heparin.", "src": [1]},
+  {"t": "**Fluids and sun:** keep well hydrated, because crystals can form in the urine, and avoid strong sun.", "src": [0]},
+  {"t": "**Tell the patient:** stop at the first tendon pain, and go to hospital for sudden chest, back or abdominal pain.", "src": [0]}
+ ],
+ "ramadan": [
+  {"name": "", "v": "care", "label": "Iftar and Suhoor", "note": "Tablets are swallowed, so they fit only between sunset and dawn. Two doses a day are possible at Iftar and Suhoor, though the gaps are uneven.", "src": [0, 2]}
+ ],
+ "ramadan_more": [
+  {"t": "**At both meals:** take it with the main dish and water, not with milk or yoghurt alone, and drink plenty through the night.", "src": [0]},
+  {"t": "**Necrotising otitis externa:** in a diabetic patient the drug can lower or raise glucose, and fasting on insulin or a sulfonylurea adds to the risk. Advise against fasting.", "src": [0, 3]},
+  {"t": "**Infusion:** does not break the fast according to Dar al-Ifta and the Fiqh Academy, but a patient who needs it is ill and is excused.", "src": [4, 5]}
+ ],
+ "preg": [
+  {"name": "", "v": "care", "label": "Another drug first", "note": "Human data, mostly short first-trimester courses, show no rise in birth defects, but young animals had cartilage damage. The product information prefers to avoid it. Australian category B3.", "src": [0, 6, 7]}
+ ],
+ "preg_more": [
+  {"t": "**Severe Pseudomonas infection:** it may still be given when the alternatives are unsuitable or have failed, after weighing the benefit.", "src": [6, 7]}
+ ],
+ "lact": [
+  {"name": "", "v": "care", "label": "Acceptable if needed", "note": "Milk levels are low and studies suggest little risk. Waiting 3 to 4 hours after a dose lowers exposure further. Watch for loose stools and thrush.", "src": [8]}
+ ],
+ "lact_more": [
+  {"t": "**The UK product information says not to use it** while breastfeeding, for fear of joint damage.", "src": [0]},
+  {"t": "**Ear drops:** negligible risk to the baby.", "src": [8]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "care", "label": "Sources disagree", "note": "CPIC rates it low to no risk. The product information reports haemolysis and advises avoiding it unless the benefit is greater, then watching for haemolysis.", "src": [0, 9]},
+  {"name": "High blood pressure", "v": "care", "label": "Aortic risk", "note": "Hypertension is one of the listed risk factors for aortic aneurysm and dissection. Use only when no other antibiotic will do.", "src": [0]},
+  {"name": "Diabetes", "v": "care", "label": "Check glucose closely", "note": "Both low and high glucose occur, mostly with insulin or a sulfonylurea; hypoglycaemic coma has been reported.", "src": [0]},
+  {"name": "Kidney disease", "v": "care", "label": "Reduce below 60 ml/min", "note": "Clearance 30 to 60 ml/min: 250 to 500 mg every 12 hours. Below 30 or on dialysis: 250 to 500 mg every 24 hours, after the session.", "src": [0]},
+  {"name": "Liver disease", "v": "ok", "label": "No dose change", "note": "No adjustment is needed.", "src": [0]},
+  {"name": "Epilepsy", "v": "care", "label": "Caution", "note": "It lowers the seizure threshold and status epilepticus has been reported. Stop it if a seizure occurs.", "src": [0]},
+  {"name": "Long QT", "v": "care", "label": "Caution", "note": "Take care with a long QT, heart disease, low potassium or other QT-prolonging drugs.", "src": [0]},
+  {"name": "Myasthenia gravis", "v": "care", "label": "Can worsen weakness", "note": "Use with caution.", "src": [0]},
+  {"name": "Aortic aneurysm", "v": "care", "label": "Prefer another drug", "note": "Also with a family history, valve disease or connective tissue disease. Only after weighing benefit and risk, and steroids add to it.", "src": [0]}
+ ],
+ "egypt": [
+  {"drug": "", "n": "Ciprobay", "co": "Hikma", "form": "tablets 250, 500 and 750 mg", "src": [10, 11]},
+  {"drug": "", "n": "Ciprofar", "co": "Pharco", "form": "tablets 250, 500 and 750 mg", "src": [11, 12]},
+  {"drug": "", "n": "Ciprocin", "co": "EIPICO", "form": "tablets 500 and 750 mg", "src": [11, 13]},
+  {"drug": "", "n": "Ciprofloxacin Amriya", "co": "European Egyptian Pharmaceutical Industries", "form": "tablets 500 mg", "src": [14]}
+ ],
+ "glance": {"Pregnancy": "Another drug first; no rise in birth defects seen", "Breastfeeding": "Acceptable if needed; the product information advises against it", "Ramadan": "Iftar and Suhoor with plenty of water, not with milk or yoghurt alone"},
+ "egypt_note": "",
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {"title": "Ciprofloxacin 500 mg tablets, SmPC (Milpharm), emc", "url": "https://www.medicines.org.uk/emc/product/7257/smpc", "opened": true},
+  {"title": "Ciprofloxacin 2 mg/ml solution for infusion, SmPC (Pfizer), HPRA", "url": "https://assets.hpra.ie/products/Human/17619/Licence_PA0822-237-002_12082021213650.pdf", "opened": true},
+  {"title": "Aadil et al., BMJ 2004", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001", "opened": true},
+  {"title": "NHS SPS: optimising medicines during fasting", "url": "https://www.sps.nhs.uk/articles/optimising-medicines-during-fasting/", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah, fatwa 12661 (injections)", "url": "https://www.dar-alifta.org/ar/fatwa/details/12661", "opened": true},
+  {"title": "International Islamic Fiqh Academy, resolution 93, 1997", "url": "https://iifa-aifi.org/en/32535.html", "opened": true},
+  {"title": "Drugs.com pregnancy: ciprofloxacin (TGA B3)", "url": "https://www.drugs.com/pregnancy/ciprofloxacin.html", "opened": true},
+  {"title": "NHS: ciprofloxacin in pregnancy and breastfeeding", "url": "https://www.nhs.uk/medicines/ciprofloxacin/pregnancy-breastfeeding-and-fertility-while-taking-or-using-ciprofloxacin", "opened": true},
+  {"title": "LactMed: ciprofloxacin (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/ciprofloxacin.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Vezeeta Egypt: Ciprobay 500 mg, Hikma", "url": "https://www.vezeeta.com/en-eg/pharmacy/ciprobay-500-mg-10-f-c-tablets", "opened": true},
+  {"title": "Dwaprices: Ciprofar 500 mg, Pharco, and its equivalents", "url": "https://www.dwaprices.com/med.php?id=2638", "opened": true},
+  {"title": "Dwaprices: Ciprofar 250 mg, Pharco", "url": "https://dwaprices.com/med.php?id=16379", "opened": true},
+  {"title": "Dwaprices: Ciprocin 500 mg, EIPICO", "url": "https://dwaprices.com/med.php?id=2631", "opened": true},
+  {"title": "Dwaprices: Ciprofloxacin Amriya 500 mg", "url": "https://dwaprices.com/med.php?id=2643", "opened": true}
+ ],
+ "unsure": [
+  "Old US pregnancy letter: Drugs.com gives C only for the extended-release tablets and \"not assigned\" for the others, so it is left out."
+ ]
+}

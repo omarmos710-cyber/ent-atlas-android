@@ -1,0 +1,210 @@
+{
+ "id": "dr_ipra",
+ "admin": [
+  {
+   "t": "**Prime it:** 7 presses before first use, 2 after more than 24 hours without use, and 7 after more than a week.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Keep it out of the eyes:** show the patient how to aim, as isolated eye complications have followed contact with the spray.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Blocked tip:** hold it under warm running water for about a minute, dry it, prime it again and replace the cap.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**With other drugs:** a nasal steroid, antihistamine or decongestant can be given alongside. Other anticholinergics, including inhaled ipratropium, may add to the side effects.",
+   "src": [
+    0
+   ]
+  }
+ ],
+ "ramadan": [
+  {
+   "name": "",
+   "v": "care",
+   "label": "After Iftar, before dawn",
+   "note": "Dar al-Ifta: nasal drops void the fast if they reach the throat. Two doses a day are within the licence, so both can be given at night.",
+   "src": [
+    0,
+    1
+   ]
+  }
+ ],
+ "ramadan_more": [
+  {
+   "t": "**The International Islamic Fiqh Academy** holds that nasal drops and sprays do not break the fast if nothing that reaches the throat is swallowed.",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "preg": [
+  {
+   "name": "",
+   "v": "care",
+   "label": "If clearly needed",
+   "note": "Safety of the nasal spray is not established, but years of inhaled use show no rise in birth defects or miscarriage, and little is absorbed. Australian category B1; old US letter B.",
+   "src": [
+    0,
+    3,
+    4
+   ]
+  }
+ ],
+ "lact": [
+  {
+   "name": "",
+   "v": "ok",
+   "label": "Compatible",
+   "note": "The risk from inhaled ipratropium is rated small, and breastfeeding can go on. The nasal product information finds important amounts in the baby unlikely, but asks for caution.",
+   "src": [
+    0,
+    5
+   ]
+  }
+ ],
+ "cond": [
+  {
+   "name": "G6PD deficiency",
+   "v": "ok",
+   "label": "No warning",
+   "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.",
+   "src": [
+    0,
+    6
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information gives no caution.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information gives no caution.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "info",
+   "label": "No specific advice",
+   "note": "The product information gives none. Less than 20% of the nasal dose is absorbed.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "info",
+   "label": "No specific advice",
+   "note": "The product information gives none. Less than 20% of the nasal dose is absorbed.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Glaucoma",
+   "v": "care",
+   "label": "Caution if narrow-angle",
+   "note": "Caution in narrow-angle glaucoma. Signs of an acute attack need miotic drops and an ophthalmologist at once.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Enlarged prostate",
+   "v": "care",
+   "label": "Risk of urinary retention",
+   "note": "Caution with any obstruction of the urine outflow.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Cystic fibrosis",
+   "v": "care",
+   "label": "Slower bowel",
+   "note": "Disturbed bowel movement is possible.",
+   "src": [
+    0
+   ]
+  }
+ ],
+ "egypt": [],
+ "egypt_note": "No ipratropium nasal spray could be confirmed on the Egyptian market. What is listed is for inhalation (Atrovent and generic nebuliser vials, and inhalers combined with fenoterol).",
+ "glance": {
+  "Pregnancy": "Limited data for the spray; use if clearly needed",
+  "Breastfeeding": "Compatible",
+  "Ramadan": "Twice daily at night, after Iftar and before dawn"
+ },
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {
+   "title": "Ipratropium bromide 21 micrograms nasal spray (Clonmel), SmPC, HPRA",
+   "url": "https://assets.hpra.ie/products/Human/18196/Licence_PA0126-418-001_29042026094138.pdf",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta al-Misriyyah, nasal drops, fatwa 13031",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/13031",
+   "opened": true
+  },
+  {
+   "title": "International Islamic Fiqh Academy, resolution 93",
+   "url": "https://iifa-aifi.org/en/32535.html",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: ipratropium (TGA B1)",
+   "url": "https://www.drugs.com/pregnancy/ipratropium.html",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: ipratropium nasal (old FDA B)",
+   "url": "https://www.drugs.com/pregnancy/ipratropium-nasal.html",
+   "opened": true
+  },
+  {
+   "title": "LactMed: ipratropium (Drugs.com copy)",
+   "url": "https://www.drugs.com/breastfeeding/ipratropium.html",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Atrovent and ipratropium products in Egypt",
+   "url": "https://www.dwaprices.com/med.php?id=14598",
+   "opened": true
+  },
+  {
+   "title": "Egyptian Drug Authority: national formulary, respiratory medicines, 2026",
+   "url": "https://www.edaegypt.gov.eg/media/pejljjxb/respiratory-medicines-formulary-2026_.pdf",
+   "opened": true
+  }
+ ],
+ "unsure": [
+  "No Egyptian ipratropium nasal spray found.",
+  "LactMed covers inhaled, not nasal, ipratropium.",
+  "The old line on pregnancy under Cautions was not absorbed, because the heading there is Cautions and pregnancy."
+ ]
+}

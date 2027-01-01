@@ -1,0 +1,299 @@
+{
+ "id": "dr_clinda",
+ "admin": [
+  {
+   "t": "**Capsules:** swallow whole with a full glass of water, sitting or standing, and stay upright for at least 30 minutes. They can ulcerate the oesophagus.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Food:** with or without.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**By vein:** always dilute, to 18 mg/ml or less, and infuse no faster than 30 mg a minute: 600 mg in 50 ml over 20 minutes. Never as an undiluted push. No more than 1.2 g in one hour.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "**Into muscle:** no more than 600 mg in one injection.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "**Do not mix** it with ceftriaxone, ciprofloxacin, aminophylline, phenytoin, calcium gluconate or magnesium sulphate.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "**Tell the patient** to stop it and return at once if marked diarrhoea starts, even weeks after the course.",
+   "src": [
+    0,
+    1
+   ]
+  }
+ ],
+ "ramadan": [
+  {
+   "name": "",
+   "v": "care",
+   "label": "Four daily doses do not fit",
+   "note": "Capsules are swallowed, so they are taken only between sunset and dawn. The licensed dose is every 6 hours. Change the drug or advise against fasting until better.",
+   "src": [
+    0,
+    3,
+    4
+   ]
+  }
+ ],
+ "ramadan_more": [
+  {
+   "t": "**Sore throat in penicillin allergy:** clarithromycin twice daily for 5 days fits Iftar and Suhoor.",
+   "src": [
+    5
+   ]
+  },
+  {
+   "t": "**Any capsule taken at Suhoor:** full glass of water, and no lying down for 30 minutes.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Intravenous treatment:** injections do not break the fast (Dar al-Ifta), but the patient is ill and should not fast. Never delay a dose.",
+   "src": [
+    6,
+    4
+   ]
+  }
+ ],
+ "preg": [
+  {
+   "name": "",
+   "v": "ok",
+   "label": "Suitable if needed",
+   "note": "Use it when needed: trials in the second and third trimesters show no rise in birth defects. First trimester data are fewer. Australian category A; the Egyptian formulary lists letter B.",
+   "src": [
+    7,
+    0,
+    8,
+    2
+   ]
+  }
+ ],
+ "lact": [
+  {
+   "name": "",
+   "v": "care",
+   "label": "Watch the baby's stools",
+   "note": "Breastfeeding can go on, but another antibiotic may be preferred. The baby can get diarrhoea, thrush, a rash or, rarely, blood in the stool.",
+   "src": [
+    9,
+    0
+   ]
+  }
+ ],
+ "cond": [
+  {
+   "name": "G6PD deficiency",
+   "v": "ok",
+   "label": "No warning",
+   "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.",
+   "src": [
+    0,
+    1,
+    10
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information gives no caution.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information gives no caution.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "ok",
+   "label": "No change",
+   "note": "Check kidney function on long courses, or with drugs that harm the kidney.",
+   "src": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "care",
+   "label": "Monitor",
+   "note": "The UK product information makes no dose change. The Egyptian formulary notes slower elimination: follow liver enzymes in moderate or severe disease.",
+   "src": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "Bowel disease",
+   "v": "care",
+   "label": "Caution",
+   "note": "Take care after colitis or other bowel disease, because of C. difficile. Stop it at once if marked diarrhoea starts.",
+   "src": [
+    0,
+    1
+   ]
+  }
+ ],
+ "egypt": [
+  {
+   "drug": "",
+   "n": "Dalacin C",
+   "co": "Pfizer",
+   "form": "capsules 150 and 300 mg; ampoule 600 mg/4 ml",
+   "src": [
+    11,
+    12
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Clindam",
+   "co": "Sigma, October Pharma",
+   "form": "capsules 150 and 300 mg",
+   "src": [
+    13,
+    12
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Clinacyn",
+   "co": "Sigma",
+   "form": "capsules 150 and 300 mg",
+   "src": [
+    14,
+    12
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Mepaclind",
+   "co": "",
+   "form": "capsules 150 and 300 mg",
+   "src": [
+    12
+   ]
+  }
+ ],
+ "egypt_note": "",
+ "glance": {
+  "Pregnancy": "Suitable if needed",
+  "Breastfeeding": "Breastfeeding can go on; watch the baby's stools",
+  "Ramadan": "Four daily doses do not fit the night; change the drug or advise against fasting"
+ },
+ "fix": [],
+ "absorb": [
+  "- **Pregnancy:** use if needed."
+ ],
+ "sources": [
+  {
+   "title": "Clindamycin 300 mg capsules, SmPC (Brown & Burk), emc",
+   "url": "https://www.medicines.org.uk/emc/product/10645/smpc",
+   "opened": true
+  },
+  {
+   "title": "Clindamycin 150 mg/ml injection, SmPC (Advanz), emc",
+   "url": "https://www.medicines.org.uk/emc/product/3350/smpc",
+   "opened": true
+  },
+  {
+   "title": "Egyptian National Antimicrobial Formulary 2023, Egyptian Drug Authority",
+   "url": "https://www.edaegypt.gov.eg/media/qzvhzsrl/egyptian-national-antimicrobial-formulary-2023-v1.pdf",
+   "opened": true
+  },
+  {
+   "title": "Aadil et al., BMJ 2004",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001",
+   "opened": true
+  },
+  {
+   "title": "NHS SPS: optimising medicines during fasting",
+   "url": "https://www.sps.nhs.uk/articles/optimising-medicines-during-fasting/",
+   "opened": true
+  },
+  {
+   "title": "NICE NG84: acute sore throat",
+   "url": "https://www.nice.org.uk/guidance/NG84/chapter/recommendations",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta al-Misriyyah, fatwa 12661, injections",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/12661",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: clindamycin (TGA A)",
+   "url": "https://www.drugs.com/pregnancy/clindamycin.html",
+   "opened": true
+  },
+  {
+   "title": "MotherToBaby: clindamycin",
+   "url": "https://mothertobaby.org/fact-sheets/clindamycin-pregnancy/",
+   "opened": true
+  },
+  {
+   "title": "LactMed: clindamycin (Drugs.com copy)",
+   "url": "https://www.drugs.com/breastfeeding/clindamycin.html",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Dalacin C 300 mg capsules",
+   "url": "https://dwaprices.com/med.php?id=3294",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Dalacin C ampoule and equivalents",
+   "url": "https://dwaprices.com/med.php?id=3290",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Clindam",
+   "url": "https://dwaprices.com/med.php?id=2770",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Clinacyn",
+   "url": "https://dwaprices.com/med.php?id=2759",
+   "opened": true
+  }
+ ],
+ "unsure": [
+  "The page does not list warfarin under interactions; the UK product information reports a raised INR and bleeding and asks for monitoring. Not wrong, so no fix proposed.",
+  "Company of Mepaclind not shown on the pages opened."
+ ]
+}

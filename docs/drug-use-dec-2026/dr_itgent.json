@@ -1,0 +1,66 @@
+{
+ "id": "dr_itgent",
+ "admin": [
+  {"t": "**Before the first injection:** ask about deafness in the mother's family or after antibiotics. With the mitochondrial variant m.1555A>G a single dose can deafen; test if in doubt.", "src": [0, 1]},
+  {"t": "**Buffering:** 1.5 ml of gentamicin 40 mg/ml with 0.5 ml of sodium bicarbonate 8.4% gives about 27 mg/ml.", "src": [0]},
+  {"t": "**Warm the solution** to body temperature, so that it does not cause a caloric response with vertigo.", "src": [0]},
+  {"t": "**Injection:** through the numbed posterior part of the drum, over the round window. About 0.3 to 0.5 ml is usually enough to cover it.", "src": [0, 2]},
+  {"t": "**Position:** supine, head turned to the opposite side, for 30 minutes, without swallowing or talking. Then suck the excess out of the ear canal.", "src": [2, 3]},
+  {"t": "**Afterwards:** warn of brief pain and dizziness, and make sure someone goes home with the patient. The effect on balance begins after 2 to 3 days.", "src": [0, 4, 3]}
+ ],
+ "ramadan": [
+  {"name": "", "v": "care", "label": "Inject after Iftar if possible", "note": "No ruling that names intratympanic injection was found. Injections do not break the fast, but Dar al-Ifta rules that ear drops do if they reach the throat through a perforated drum, and this fluid can drain down the Eustachian tube.", "src": [5, 6, 3]}
+ ],
+ "ramadan_more": [
+  {"t": "**In the days of imbalance that follow:** a patient who is vomiting or unsteady is ill and should not fast. Treatment is planned, so it can also wait until after Ramadan.", "src": [7, 8]}
+ ],
+ "preg": [
+  {"name": "", "v": "no", "label": "Contraindicated", "note": "A 2025 review lists it as contraindicated because of the risk to the hearing of the fetus. Gentamicin crosses the placenta and can damage the fetal ear and kidney. Use a steroid injection instead if one is needed. Australian category D; old US letter D.", "src": [9, 1, 10]}
+ ],
+ "lact": [
+  {"name": "", "v": "ok", "label": "Little or no risk", "note": "LactMed gives this answer for ear drops; no data exist for injection through the drum. Very little gentamicin passes into milk.", "src": [11]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [12, 1]},
+  {"name": "High blood pressure", "v": "ok", "label": "Suitable", "note": "The product information gives no caution. Avoid furosemide near the injection, because it adds to ear damage.", "src": [1]},
+  {"name": "Diabetes", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [1]},
+  {"name": "Kidney disease", "v": "care", "label": "Caution", "note": "Very little is expected in the blood by this route, but poor kidney function raises the risk of ear and kidney damage from any gentamicin that is absorbed.", "src": [4, 1]},
+  {"name": "Liver disease", "v": "info", "label": "No data for this route", "note": "No dose change is given for liver disease in the product information.", "src": [1]},
+  {"name": "Inherited aminoglycoside deafness", "v": "no", "label": "Do not give", "note": "With a mitochondrial variant such as m.1555A>G, deafness can be complete and permanent.", "src": [0, 1]},
+  {"name": "Myasthenia gravis", "v": "care", "label": "Contraindicated by injection", "note": "The product information for the injection lists it as a contraindication. Choose a steroid through the drum instead.", "src": [1]},
+  {"name": "Ear infection", "v": "no", "label": "Treat it first", "note": "Acute otitis externa is a contraindication to injection through the drum.", "src": [3]},
+  {"name": "Disease of both ears", "v": "care", "label": "Avoid where possible", "note": "Losing both labyrinths leaves lasting imbalance and oscillopsia.", "src": [0, 4]}
+ ],
+ "egypt": [
+  {"drug": "", "n": "Garamycin", "co": "Memphis, for Schering Plough", "form": "ampoules 80 mg/2 ml (40 mg/ml)", "src": [13]},
+  {"drug": "", "n": "Gentamicin Memphis", "co": "Memphis", "form": "ampoules 80 mg/2 ml (40 mg/ml)", "src": [14]}
+ ],
+ "egypt_note": "Use the 40 mg/ml ampoule; the 20 mg/2 ml ampoule (10 mg/ml) is too weak for this regimen. Stock changes from month to month: confirm the name and strength with the pharmacy.",
+ "glance": {"Pregnancy": "Contraindicated (risk to the hearing of the fetus)", "Breastfeeding": "Little or no risk", "Ramadan": "Inject after Iftar if possible, or plan it after Ramadan"},
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {"title": "Chai and Li, intratympanic gentamicin for Ménière's disease, IntechOpen 2019", "url": "https://intechopen.com/chapters/67598", "opened": true},
+  {"title": "Gentamicin 40 mg/ml injection, SmPC (Wockhardt), emc", "url": "https://www.medicines.org.uk/emc/product/2394/smpc", "opened": true},
+  {"title": "Lin et al., Ann Otol Rhinol Laryngol 2005", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4477784", "opened": true},
+  {"title": "StatPearls: intratympanic steroid injection (the same technique)", "url": "https://ncbi.nlm.nih.gov/books/NBK567708", "opened": true},
+  {"title": "Schoo et al., intratympanic therapies for Ménière's disease, 2017", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5857942", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah: injections and fasting (12661)", "url": "https://www.dar-alifta.org/ar/fatwa/details/12661", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah: ear drops and fasting (14458)", "url": "https://www.dar-alifta.org/ar/fatwa/details/14458", "opened": true},
+  {"title": "International Islamic Fiqh Academy, resolution 93", "url": "https://iifa-aifi.org/en/32535.html", "opened": true},
+  {"title": "NHS SPS: optimising medicines during fasting", "url": "https://www.sps.nhs.uk/articles/optimising-medicines-during-fasting/", "opened": true},
+  {"title": "Castillo-Bustamante et al., vestibular disorders in pregnancy, Cureus 2025", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12335615/", "opened": true},
+  {"title": "Drugs.com pregnancy: gentamicin (TGA D, old FDA D)", "url": "https://www.drugs.com/pregnancy/gentamicin.html", "opened": true},
+  {"title": "LactMed: gentamicin (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/gentamicin.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Dwaprices: Garamycin and its equivalents", "url": "https://www.dwaprices.com/med.php?id=5330", "opened": true},
+  {"title": "Dwaprices: Gentamicin Memphis", "url": "https://dwaprices.com/med.php?id=19718", "opened": true}
+ ],
+ "unsure": [
+  "CPIC: the supplement with the full list of reviewed drugs could not be opened; the main table does not name gentamicin.",
+  "No fatwa that names intratympanic injection was found.",
+  "Two facts (letters for pregnancy, the Gentamicin Memphis ampoule) rest on pages opened this session by the agent who wrote dr_gent.json.",
+  "The warning about swallowing comes from a source on steroid injection with the same technique; it agrees with the existing page.",
+  "Systemic absorption: one review says there are no significant systemic effects; no serum levels were found."
+ ]
+}

@@ -1,0 +1,394 @@
+{
+ "id": "dr_decon",
+ "admin": [
+  {
+   "t": "**Spacing:** at least 8 hours between doses of xylometazoline (3 a day at most), and at least 10 hours for oxymetazoline (2 a day at most).",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "t": "**Give the stop date with the prescription:** no more than 5 days in a row. The Egyptian non-prescription list is stricter for oxymetazoline: 3 days, and only from 12 years.",
+   "src": [
+    2,
+    3
+   ]
+  },
+  {
+   "t": "**Spray:** one press into each nostril while breathing in; keep it away from the eyes.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "**One decongestant at a time:** do not combine with another nasal or oral one, such as pseudoephedrine or phenylephrine.",
+   "src": [
+    0,
+    2
+   ]
+  },
+  {
+   "t": "**If the patient cannot stop:** withdraw gradually and follow up, as sudden stopping can make the blockage worse. Most recover within 3 months when treated early.",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "ramadan": [
+  {
+   "name": "",
+   "v": "care",
+   "label": "Give it at night",
+   "note": "Dar al-Ifta: nasal drops void the fast if they reach the throat. Give a dose at bedtime; the course is only a few days long.",
+   "src": [
+    2,
+    4
+   ]
+  }
+ ],
+ "ramadan_more": [
+  {
+   "t": "**A second dose before dawn** only if the night is long enough: 8 hours after xylometazoline, 10 hours after oxymetazoline.",
+   "src": [
+    0,
+    1,
+    4
+   ]
+  },
+  {
+   "t": "**The International Islamic Fiqh Academy** holds that nasal drops and sprays do not break the fast if nothing that reaches the throat is swallowed.",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "preg": [
+  {
+   "name": "",
+   "v": "no",
+   "label": "Avoid",
+   "note": "The product information, the NHS and the Egyptian formulary all advise against use, because they constrict blood vessels and could reduce the flow to the placenta. Saline and a steroid spray are the alternatives.",
+   "src": [
+    0,
+    6,
+    7,
+    8
+   ]
+  }
+ ],
+ "lact": [
+  {
+   "name": "",
+   "v": "ok",
+   "label": "Compatible, short course",
+   "note": "Little is expected to reach the milk, and unlike pseudoephedrine tablets they do not reduce the supply. Keep to 5 days. The product information is more cautious, for lack of data.",
+   "src": [
+    0,
+    9,
+    10
+   ]
+  }
+ ],
+ "cond": [
+  {
+   "name": "G6PD deficiency",
+   "v": "ok",
+   "label": "No warning",
+   "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.",
+   "src": [
+    0,
+    1,
+    11
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "care",
+   "label": "Caution, avoid oxymetazoline",
+   "note": "Xylometazoline carries a caution; the UK oxymetazoline leaflet says not to use it at all in high blood pressure.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "care",
+   "label": "Caution, avoid oxymetazoline",
+   "note": "Xylometazoline carries a caution; the UK oxymetazoline leaflet says not to use it at all in diabetes.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "care",
+   "label": "Xylometazoline dose unchanged",
+   "note": "The Egyptian formulary asks for no adjustment of xylometazoline; the oxymetazoline leaflet asks for caution in kidney problems.",
+   "src": [
+    1,
+    8
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "care",
+   "label": "Xylometazoline dose unchanged",
+   "note": "The Egyptian formulary asks for no adjustment of xylometazoline; the oxymetazoline leaflet asks for caution in liver problems.",
+   "src": [
+    1,
+    8
+   ]
+  },
+  {
+   "name": "Heart disease, long QT",
+   "v": "care",
+   "label": "Risk of arrhythmia",
+   "note": "Use with caution in heart disease. In long QT syndrome the risk of a serious ventricular arrhythmia may be higher. Oxymetazoline is not for patients with heart disease.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "Narrow-angle glaucoma",
+   "v": "no",
+   "label": "Avoid",
+   "note": "Contraindicated.",
+   "src": [
+    0,
+    1,
+    8
+   ]
+  },
+  {
+   "name": "Enlarged prostate",
+   "v": "no",
+   "label": "Avoid xylometazoline",
+   "note": "Listed as a contraindication in the UK product information and the Egyptian formulary.",
+   "src": [
+    0,
+    8
+   ]
+  },
+  {
+   "name": "Thyroid disease",
+   "v": "care",
+   "label": "Caution when overactive",
+   "note": "Xylometazoline carries a caution in hyperthyroidism; the oxymetazoline leaflet says not to use it in thyroid problems.",
+   "src": [
+    0,
+    1
+   ]
+  }
+ ],
+ "egypt": [
+  {
+   "drug": "Xylometazoline",
+   "n": "Otrivin",
+   "co": "Novartis",
+   "form": "adult nasal drops and spray 0.1%; children's drops 0.05%",
+   "src": [
+    12
+   ]
+  },
+  {
+   "drug": "Xylometazoline",
+   "n": "Nasostop",
+   "co": "Hi-Pharm",
+   "form": "adult nasal drops 0.1%; children's drops 0.05%",
+   "src": [
+    12,
+    13
+   ]
+  },
+  {
+   "drug": "Xylometazoline",
+   "n": "Rhinex",
+   "co": "CID",
+   "form": "adult nasal drops 0.1%; children's drops 0.05%",
+   "src": [
+    12,
+    14
+   ]
+  },
+  {
+   "drug": "Xylometazoline",
+   "n": "Balkis",
+   "co": "",
+   "form": "adult nasal drops 0.1%; children's drops",
+   "src": [
+    12
+   ]
+  },
+  {
+   "drug": "Oxymetazoline",
+   "n": "Afrin",
+   "co": "Medical Union Pharmaceuticals",
+   "form": "nasal spray 0.05%; children's drops 0.025%",
+   "src": [
+    15
+   ]
+  },
+  {
+   "drug": "Oxymetazoline",
+   "n": "Iliadin",
+   "co": "",
+   "form": "adult drops and spray 0.05%; children's drops 0.025%",
+   "src": [
+    15
+   ]
+  },
+  {
+   "drug": "Oxymetazoline",
+   "n": "Oxymet",
+   "co": "",
+   "form": "adult nasal drops 0.05%; children's drops 0.025%",
+   "src": [
+    15,
+    16
+   ]
+  },
+  {
+   "drug": "Oxymetazoline",
+   "n": "Normifrin",
+   "co": "",
+   "form": "nasal spray 0.5 mg/ml, 20 ml",
+   "src": [
+    15
+   ]
+  }
+ ],
+ "egypt_note": "Some children's drops are sold as infantile, yet the Egyptian rules contraindicate 0.05% xylometazoline under 6 years and 0.1% under 12 years.",
+ "glance": {
+  "Pregnancy": "Avoid; use saline or a steroid spray",
+  "Breastfeeding": "Compatible for a short course",
+  "Ramadan": "One dose at night; a second before dawn only if 8 to 10 hours apart"
+ },
+ "fix": [
+  {
+   "old": "Avoid | Within 2 weeks of an MAOI; after trans-sphenoidal surgery; dry rhinitis; narrow-angle glaucoma; caution in hypertension, heart disease, hyperthyroidism",
+   "new": "Avoid | Within 2 weeks of an MAOI; after trans-sphenoidal surgery; dry rhinitis; narrow-angle glaucoma; phaeochromocytoma; prostatic hypertrophy; pregnancy; caution in hypertension, heart disease, long QT, diabetes, hyperthyroidism",
+   "why": "The November 2026 UK product information of xylometazoline and the 2026 Egyptian formulary also list phaeochromocytoma and prostatic hypertrophy as contraindications, advise against use in pregnancy, and ask for caution in diabetes; the UK one adds long QT.",
+   "src": [
+    0,
+    8
+   ]
+  },
+  {
+   "old": "- **Avoid** within 2 weeks of an MAOI, after trans-sphenoidal surgery, in dry rhinitis and in narrow-angle glaucoma.",
+   "new": "- **Avoid** within 2 weeks of an MAOI, after trans-sphenoidal surgery, in dry rhinitis, narrow-angle glaucoma, phaeochromocytoma and prostatic hypertrophy, and in pregnancy.",
+   "why": "Same missing contraindications as in the table.",
+   "src": [
+    0,
+    8
+   ]
+  },
+  {
+   "old": "- **Caution** in hypertension, heart disease and hyperthyroidism.",
+   "new": "- **Caution** in hypertension, heart disease, long QT syndrome, diabetes and hyperthyroidism.",
+   "why": "Diabetes and long QT syndrome are listed as cautions in the current product information.",
+   "src": [
+    0
+   ]
+  }
+ ],
+ "absorb": [],
+ "sources": [
+  {
+   "title": "Otrivine adult nasal drops (xylometazoline 0.1%), SmPC, November 2026, emc",
+   "url": "https://www.medicines.org.uk/emc/product/1412/smpc",
+   "opened": true
+  },
+  {
+   "title": "Oxymetazoline 0.05% nasal spray (Boots), patient information, emc",
+   "url": "https://www.medicines.org.uk/emc/product/11520/smpc",
+   "opened": true
+  },
+  {
+   "title": "MHRA Drug Safety Update, 30 April 2026: nasal decongestants",
+   "url": "https://www.gov.uk/drug-safety-update/nasal-decongestant-sprays-and-drops-containing-xylometazoline-hydrochloride-slash-oxymetazoline-hydrochloride-increased-risk-of-rebound-congestion-rhinitis-medicamentosa-and-tachyphylaxis-with-overuse",
+   "opened": true
+  },
+  {
+   "title": "Egyptian Drug Authority: list of non-prescription medicines",
+   "url": "https://edaegypt.gov.eg/media/g3bpugfb/otc2.pdf",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta al-Misriyyah, nasal drops, fatwa 13031",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/13031",
+   "opened": true
+  },
+  {
+   "title": "International Islamic Fiqh Academy, resolution 93",
+   "url": "https://iifa-aifi.org/en/32535.html",
+   "opened": true
+  },
+  {
+   "title": "NHS: decongestants",
+   "url": "https://www.nhs.uk/medicines/decongestants/",
+   "opened": true
+  },
+  {
+   "title": "UKTIS bumps: treatment of allergic rhinitis in pregnancy",
+   "url": "https://www.medicinesinpregnancy.org/leaflets-a-z/hay-fever/",
+   "opened": true
+  },
+  {
+   "title": "Egyptian Drug Authority: national formulary, respiratory medicines, 2026",
+   "url": "https://www.edaegypt.gov.eg/media/pejljjxb/respiratory-medicines-formulary-2026_.pdf",
+   "opened": true
+  },
+  {
+   "title": "LactMed: oxymetazoline (Drugs.com copy)",
+   "url": "https://www.drugs.com/breastfeeding/oxymetazoline.html",
+   "opened": true
+  },
+  {
+   "title": "Breastfeeding Network: decongestants",
+   "url": "https://www.breastfeedingnetwork.org.uk/decongestants",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Otrivin and equivalents",
+   "url": "https://dwaprices.com/med.php?id=9461",
+   "opened": true
+  },
+  {
+   "title": "Vezeeta Egypt: Nasostop, Hi-Pharm",
+   "url": "https://www.vezeeta.com/en-eg/pharmacy/nasostop-0-1-adult-nasal-drops-15-ml",
+   "opened": true
+  },
+  {
+   "title": "Vezeeta Egypt: Rhinex, CID",
+   "url": "https://www.vezeeta.com/en-eg/pharmacy/rhinex-0-1-adult-nasal-drops-10-ml",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Afrin and equivalents",
+   "url": "https://www.dwaprices.com/med.php?id=13567",
+   "opened": true
+  },
+  {
+   "title": "Vezeeta Egypt: Oxymet 0.025%",
+   "url": "https://www.vezeeta.com/en-eg/pharmacy/oxymet-0-025-paed-nasal-drops-15-ml",
+   "opened": true
+  }
+ ],
+ "unsure": [
+  "The Egyptian formulary (2026) still allows 7 days of xylometazoline; the chapter follows the newer UK limit of 5 days.",
+  "Companies of Balkis, Iliadin, Oxymet and Normifrin not seen on the pages opened.",
+  "Balkis children's drops are listed as both 0.5% and 0.05%, so no strength is given.",
+  "Otrivin is listed under Novartis and GlaxoSmithKline; the brand now belongs to Haleon in the UK.",
+  "Phenylephrine nasal products were not researched.",
+  "No pregnancy letter was confirmed for these sprays."
+ ]
+}

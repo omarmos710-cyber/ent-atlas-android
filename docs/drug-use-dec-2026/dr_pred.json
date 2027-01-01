@@ -1,0 +1,78 @@
+{
+ "id": "dr_pred",
+ "admin": [
+  {"t": "**Food and time:** one dose with or after breakfast. Food limits stomach upset, and a morning dose disturbs sleep less.", "src": [0, 1]},
+  {"t": "**Soluble tablets:** best dissolved in water and drunk at once; they may also be swallowed whole.", "src": [2]},
+  {"t": "**Gastro-resistant tablets:** swallow whole, with or without food. No indigestion remedy within 2 hours before or after.", "src": [1]},
+  {"t": "**Missed dose:** take it the same day when remembered. If it is already the next day, skip it; never double the dose.", "src": [1]},
+  {"t": "**Stopping:** after more than 3 weeks, reduce gradually. A course of 3 weeks or less can usually be stopped at once if a relapse is unlikely, but consider a taper after more than 40 mg a day, repeated courses or evening doses.", "src": [0]}
+ ],
+ "ramadan": [
+  {"name": "", "v": "ok", "label": "Take at Suhoor", "note": "It is swallowed, so it is taken only between sunset and dawn. A single daily dose fits well: give it with the Suhoor meal, because it needs food and an early dose disturbs sleep less.", "src": [3, 4, 1]}
+ ],
+ "ramadan_more": [
+  {"t": "**Adrenal suppression:** guidance on fasting with adrenal insufficiency gives prednisolone once daily at dawn. A higher dose taken for another disease stays the same. Pregnant women and those whose steroid dependence was found in the last 3 months should not fast.", "src": [5]},
+  {"t": "**Must not fast:** an adrenal crisis in the last 12 months, or adrenal insufficiency with insulin-treated diabetes.", "src": [5]},
+  {"t": "**If ill while fasting on long-term steroids:** break the fast at once and double the dose. For vomiting or severe illness, give hydrocortisone 100 mg intramuscularly and send to hospital.", "src": [5, 6]}
+ ],
+ "preg": [
+  {"name": "", "v": "care", "label": "Use when the benefit is clear", "note": "The placenta inactivates about 88% of the dose, so the baby receives little. Some studies, not all, link early use to a small rise in cleft lip or palate; long or repeated courses may slow growth. Australian category A; old US letter C.", "src": [0, 7, 8, 9]}
+ ],
+ "preg_more": [
+  {"t": "**After long or high-dose treatment** in pregnancy, watch the newborn for adrenal suppression.", "src": [7]}
+ ],
+ "lact": [
+  {"name": "", "v": "ok", "label": "Compatible", "note": "Very little reaches the milk and no harm to infants has been reported. There is no need to delay a feed after a dose.", "src": [10, 9]}
+ ],
+ "lact_more": [
+  {"t": "**More than 40 mg a day:** monitor the baby for adrenal suppression, mainly if the course is long.", "src": [0, 9]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [11, 0]},
+  {"name": "High blood pressure", "v": "care", "label": "Monitor blood pressure", "note": "The product information lists hypertension as a caution that needs frequent checks.", "src": [0]},
+  {"name": "Diabetes", "v": "care", "label": "Expect higher glucose", "note": "Steroids raise blood glucose. Check it often and have a plan before starting.", "src": [0]},
+  {"name": "Kidney disease", "v": "care", "label": "Caution", "note": "Listed as a caution; no dose reduction is given.", "src": [0, 12]},
+  {"name": "Liver disease", "v": "care", "label": "Stronger effect", "note": "Cirrhosis and chronic liver disease increase the effect of the drug. Use with caution.", "src": [0, 12]},
+  {"name": "Heart disease", "v": "care", "label": "Caution in heart failure", "note": "Congestive heart failure is listed as a caution that needs monitoring.", "src": [0]},
+  {"name": "Peptic ulcer", "v": "care", "label": "Caution", "note": "Peptic ulceration is listed as a caution that needs monitoring.", "src": [0]},
+  {"name": "Glaucoma", "v": "care", "label": "Caution with long use", "note": "Prolonged use can raise eye pressure and damage the optic nerve. Ask about a family history.", "src": [0, 12]},
+  {"name": "Epilepsy", "v": "care", "label": "Caution", "note": "Seizure disorders are listed as a caution.", "src": [0]}
+ ],
+ "egypt": [
+  {"drug": "", "n": "Hostacortin H", "co": "Sanofi", "form": "tablets 5 mg", "src": [13]},
+  {"drug": "", "n": "Solupred Oro", "co": "Sanofi", "form": "orodispersible tablets 5 and 20 mg", "src": [14, 15]},
+  {"drug": "", "n": "Predsol", "co": "Borg", "form": "syrup 5 mg/5 ml; Predsol Forte syrup 15 mg/5 ml", "src": [16, 14]},
+  {"drug": "", "n": "Epicopred", "co": "", "form": "orodispersible tablets 20 mg", "src": [14]},
+  {"drug": "", "n": "Disprelone", "co": "", "form": "orodispersible tablets 5 and 20 mg; dispersible tablets 20 mg", "src": [14]}
+ ],
+ "egypt_note": "",
+ "glance": {"Pregnancy": "Use when the benefit is clear; the placenta inactivates most of it", "Breastfeeding": "Compatible; monitor the baby above 40 mg a day", "Ramadan": "One daily dose with the Suhoor meal"},
+ "fix": [],
+ "absorb": [
+  "- **Pregnancy:** acceptable when needed, because the placenta largely inactivates it."
+ ],
+ "sources": [
+  {"title": "Prednisolone 5 mg tablets, SmPC (Wockhardt), emc", "url": "https://www.medicines.org.uk/emc/product/2427/smpc", "opened": true},
+  {"title": "NHS: how and when to take prednisolone", "url": "https://www.nhs.uk/medicines/prednisolone/how-and-when-to-take-prednisolone-tablets-and-liquid", "opened": true},
+  {"title": "Prednisolone 5 mg soluble tablets, SmPC (Advanz), emc", "url": "https://www.medicines.org.uk/emc/product/3413/smpc", "opened": true},
+  {"title": "Aadil et al., BMJ 2004", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001", "opened": true},
+  {"title": "NHS SPS: optimising medicines during fasting", "url": "https://www.sps.nhs.uk/articles/optimising-medicines-during-fasting/", "opened": true},
+  {"title": "Fasting with adrenal insufficiency, practical guidance for Ramadan, 2020", "url": "https://core.ac.uk/download/323059312.pdf", "opened": true},
+  {"title": "Society for Endocrinology: fasting with adrenal insufficiency, leaflet", "url": "https://www.endocrinology.org/media/4120/fasting-with-adrenal-insufficiency-leaflet-web-colour.pdf", "opened": true},
+  {"title": "Drugs.com pregnancy: prednisolone (TGA A, old FDA C)", "url": "https://www.drugs.com/pregnancy/prednisolone.html", "opened": true},
+  {"title": "UKTIS bumps: corticosteroids (prednisolone)", "url": "https://www.medicinesinpregnancy.org/Medicine--pregnancy/Prednisolone/", "opened": true},
+  {"title": "NHS: prednisolone in pregnancy and breastfeeding", "url": "https://www.nhs.uk/medicines/prednisolone/pregnancy-breastfeeding-and-fertility-while-taking-prednisolone-tablets-and-liquid", "opened": true},
+  {"title": "LactMed: prednisolone (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/prednisolone.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Prednisolone 5 mg tablets, SmPC (Strides), emc", "url": "https://www.medicines.org.uk/emc/product/14313/smpc", "opened": true},
+  {"title": "Dwaprices: Hostacortin H", "url": "https://www.dwaprices.com/med.php?id=6208", "opened": true},
+  {"title": "Dwaprices: Solupred Oro 20 mg and its equivalents", "url": "https://www.dwaprices.com/med.php?id=10677", "opened": true},
+  {"title": "Dwaprices: Solupred Oro 5 mg", "url": "https://www.dwaprices.com/med.php?id=27264", "opened": true},
+  {"title": "Dwaprices: Predsol syrup", "url": "https://www.dwaprices.com/med.php?id=13168", "opened": true}
+ ],
+ "unsure": [
+  "CPIC: the supplement with the full list of reviewed drugs could not be opened; the main table does not name prednisolone.",
+  "Companies of Epicopred and Disprelone were not shown on the page opened, so they are left blank.",
+  "How to take the orodispersible tablet (Solupred Oro) was not confirmed: the French product page could not be opened."
+ ]
+}

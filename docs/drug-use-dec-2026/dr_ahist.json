@@ -1,0 +1,104 @@
+{
+ "id": "dr_ahist",
+ "admin": [
+  {"t": "**Food:** cetirizine and loratadine with or without food. Fexofenadine before a meal. Bilastine one hour before or two hours after food.", "src": [0, 1, 2, 3]},
+  {"t": "**Fruit juice:** give fexofenadine with water only, and keep juice away from bilastine as well. Grapefruit and other juices lower their absorption.", "src": [4, 3]},
+  {"t": "**Antacids:** leave 2 hours between fexofenadine and an aluminium or magnesium antacid.", "src": [2]},
+  {"t": "**Alcohol and sedatives:** avoid them with chlorphenamine, and warn about driving and machines.", "src": [5]},
+  {"t": "**Skin prick tests:** stop cetirizine 3 days before and loratadine at least 48 hours before, or the test may be falsely negative.", "src": [0, 1]}
+ ],
+ "ramadan": [
+  {"name": "Cetirizine and loratadine", "v": "ok", "label": "Once daily in the evening", "note": "Swallowed, so take between sunset and dawn. Food does not matter: Iftar or bedtime.", "src": [0, 1, 6]},
+  {"name": "Fexofenadine and bilastine", "v": "care", "label": "Away from food and juice", "note": "Fexofenadine: with water before a meal, not with Iftar juice. Bilastine: at least two hours after Iftar, for example at bedtime.", "src": [2, 4, 3, 6]},
+  {"name": "Chlorphenamine", "v": "care", "label": "Use a once-daily drug", "note": "It is taken every 4 to 6 hours, which does not fit the fast. Use cetirizine or loratadine instead.", "src": [5, 0, 1, 6]}
+ ],
+ "preg": [
+  {"name": "Loratadine", "v": "ok", "label": "Suitable", "note": "Data on over 1,000 pregnancies show no malformations or toxicity. It is a preferred choice. Australian category B1; old US letter B.", "src": [1, 7, 8, 9, 10]},
+  {"name": "Cetirizine", "v": "ok", "label": "Suitable", "note": "Fewer data than loratadine, but no sign of harm. Australian category B2; old US letter B.", "src": [11, 0, 8, 12, 10]},
+  {"name": "Chlorphenamine", "v": "care", "label": "If a sedating drug is needed", "note": "Long experience shows no good evidence of harm, but it sedates, and use in the third trimester may cause reactions in the newborn. Australian category A.", "src": [13, 5, 14, 8]},
+  {"name": "Fexofenadine", "v": "care", "label": "Not a first choice", "note": "Little human information; use loratadine or cetirizine instead. Australian category B2; old US letter C.", "src": [15, 2, 16]},
+  {"name": "Bilastine", "v": "care", "label": "Better avoided", "note": "Data are limited, so the product information prefers to avoid it.", "src": [3]},
+  {"name": "Hydroxyzine", "v": "no", "label": "Avoid", "note": "The product information contraindicates it in pregnancy.", "src": [17]}
+ ],
+ "lact": [
+  {"name": "Cetirizine and loratadine", "v": "ok", "label": "Compatible, preferred", "note": "Very little reaches the milk. Watch the baby for drowsiness, irritability or poor feeding.", "src": [18, 11, 7]},
+  {"name": "Chlorphenamine", "v": "care", "label": "Occasional or short use", "note": "The preferred sedating choice, but it can make the baby sleepy. Advise against sharing a bed with the baby.", "src": [18, 13]},
+  {"name": "Fexofenadine", "v": "care", "label": "Cetirizine or loratadine first", "note": "Evidence is very limited; tiny amounts seem to reach the milk.", "src": [18, 15]},
+  {"name": "Bilastine", "v": "info", "label": "No data", "note": "Passage into human milk has not been studied.", "src": [3]},
+  {"name": "Hydroxyzine", "v": "no", "label": "Avoid", "note": "The product information contraindicates it; sedation has been reported in some babies.", "src": [17, 18]}
+ ],
+ "lact_more": [
+  {"t": "**Sources differ:** the loratadine product information advises against breastfeeding and the cetirizine one asks for caution. NHS services accept both.", "src": [1, 0, 18]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "None of these drugs is in the risk table of the CPIC guideline, and the product information opened gives no warning.", "src": [19, 0, 1, 2, 3, 5]},
+  {"name": "High blood pressure", "v": "care", "label": "Caution with chlorphenamine", "note": "Chlorphenamine: care in severe hypertension or cardiovascular disease. Cetirizine, loratadine and bilastine: no caution for blood pressure.", "src": [5, 0, 1, 3]},
+  {"name": "Diabetes", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [0, 1, 2, 3, 5]},
+  {"name": "Kidney disease", "v": "care", "label": "Reduce cetirizine", "note": "Cetirizine by eGFR: 30 to under 60, 5 mg daily; 15 to under 30, 5 mg every 2 days; below 15, contraindicated. Loratadine: no change in the UK, but the Egyptian formulary gives 10 mg every 48 hours below 30 ml/min. Bilastine: avoid with P-glycoprotein inhibitors such as erythromycin or diltiazem.", "src": [0, 1, 20, 3]},
+  {"name": "Liver disease", "v": "care", "label": "Reduce loratadine if severe", "note": "Loratadine in severe disease: 10 mg every other day in adults. Cetirizine needs no change unless the kidneys are also impaired. Chlorphenamine: caution, and avoid in severe disease.", "src": [1, 0, 5, 20]},
+  {"name": "Epilepsy", "v": "care", "label": "Caution", "note": "Care with cetirizine and chlorphenamine; the Egyptian formulary lists epilepsy as a contraindication to chlorphenamine.", "src": [0, 5, 20]},
+  {"name": "Enlarged prostate", "v": "care", "label": "Avoid chlorphenamine", "note": "Antimuscarinic effects can cause retention. Cetirizine also carries a caution for urinary retention.", "src": [5, 0]},
+  {"name": "Glaucoma", "v": "care", "label": "Avoid chlorphenamine", "note": "The product information advises caution with raised eye pressure. Hydroxyzine carries the same caution.", "src": [5, 17]},
+  {"name": "Long QT", "v": "care", "label": "Not hydroxyzine", "note": "Hydroxyzine is contraindicated with a long QT or risk factors for it. Bilastine: caution, as QT prolongation is reported.", "src": [17, 3]}
+ ],
+ "cond_more": [
+  {"t": "**Fexofenadine in kidney disease:** the UK product information needs no change. The US label starts at 60 mg once daily, and the Egyptian formulary reduces the dose below an eGFR of 50.", "src": [2, 4, 20]},
+  {"t": "**Fexofenadine in heart disease:** warn about tachycardia and palpitations.", "src": [2]}
+ ],
+ "egypt": [
+  {"drug": "Cetirizine", "n": "Zyrtec", "co": "GlaxoSmithKline", "form": "tablets 10 mg; syrup 1 mg/ml; drops 10 mg/ml", "src": [21, 22]},
+  {"drug": "Cetirizine", "n": "Cetrak", "co": "Pharco", "form": "tablets 10 mg", "src": [21, 22]},
+  {"drug": "Cetirizine", "n": "Alerid", "co": "Global Napi", "form": "tablets 10 mg", "src": [21, 22]},
+  {"drug": "Levocetirizine", "n": "Levcet", "co": "Marcyrl", "form": "tablets 5 mg; syrup 2.5 mg/5 ml", "src": [22]},
+  {"drug": "Loratadine", "n": "Claritine", "co": "Sedico for Bayer", "form": "tablets 10 mg; syrup 1 mg/ml", "src": [22]},
+  {"drug": "Loratadine", "n": "Mosedin", "co": "Amoun", "form": "tablets 10 mg", "src": [22]},
+  {"drug": "Desloratadine", "n": "Aerius", "co": "Schering-Plough", "form": "tablets 5 mg", "src": [22]},
+  {"drug": "Desloratadine", "n": "Desa", "co": "Delta Pharma", "form": "tablets 5 mg; syrup 2.5 mg/5 ml", "src": [22]},
+  {"drug": "Fexofenadine", "n": "Telfast", "co": "Sanofi", "form": "tablets 120 and 180 mg; suspension 30 mg/5 ml", "src": [22]},
+  {"drug": "Fexofenadine", "n": "Allerfen", "co": "Amoun", "form": "tablets 180 mg", "src": [22]},
+  {"drug": "Fexofenadine", "n": "Fexon", "co": "Hikma", "form": "tablets 180 mg", "src": [22]},
+  {"drug": "Bilastine", "n": "Bilastigec", "co": "Zeta Pharma", "form": "tablets 20 mg; syrup 2.5 mg/ml", "src": [23, 22]},
+  {"drug": "Bilastine", "n": "Contrahistadin", "co": "Global Advanced Pharmaceuticals", "form": "tablets 20 mg", "src": [23, 22]},
+  {"drug": "Chlorphenamine", "n": "Anallerge", "co": "Kahira", "form": "tablets 4 mg; syrup 2 mg/5 ml", "src": [24, 25]},
+  {"drug": "Chlorphenamine", "n": "Allergyl", "co": "Arab Drug Company", "form": "tablets 4 mg; syrup 2 mg/5 ml", "src": [24, 22]}
+ ],
+ "egypt_note": "",
+ "glance": {"Pregnancy": "Loratadine or cetirizine preferred; avoid hydroxyzine", "Breastfeeding": "Cetirizine and loratadine compatible; chlorphenamine for short use only", "Ramadan": "Once-daily drugs in the evening; keep fexofenadine and bilastine away from food and juice"},
+ "fix": [],
+ "absorb": [
+  "- **Pregnancy:** loratadine and cetirizine have the most data and are preferred if one is needed."
+ ],
+ "sources": [
+  {"title": "Zirtek (cetirizine) 10 mg tablets, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/6751/smpc", "opened": true},
+  {"title": "Loratadine 10 mg tablets, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/8911/smpc", "opened": true},
+  {"title": "Fexofenadine 120 mg tablets, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/14824/smpc", "opened": true},
+  {"title": "Ilaxten (bilastine) 20 mg tablets, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/4551/smpc", "opened": true},
+  {"title": "Fexofenadine, US label (Drugs.com copy)", "url": "https://www.drugs.com/pro/fexofenadine.html", "opened": true},
+  {"title": "Piriton Allergy (chlorphenamine) tablets, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/3927/smpc", "opened": true},
+  {"title": "Aadil et al., BMJ 2004", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001", "opened": true},
+  {"title": "NHS: loratadine in pregnancy and breastfeeding", "url": "https://www.nhs.uk/medicines/loratadine/pregnancy-breastfeeding-and-fertility-while-taking-loratadine", "opened": true},
+  {"title": "GPnotebook: antihistamines in pregnancy", "url": "https://gpnotebook.com/en-GB/pages/gynaecology/antihistamines-in-pregnancy", "opened": true},
+  {"title": "Allereze (loratadine), Australian product information (category B1)", "url": "https://www.safetyandquality.gov.au/medicine-finder/allereze-tablets", "opened": true},
+  {"title": "Kar et al., review of antihistamines in pregnancy, 2012 (old FDA letters)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3356948", "opened": true},
+  {"title": "NHS: cetirizine in pregnancy and breastfeeding", "url": "https://www.nhs.uk/medicines/cetirizine/pregnancy-breastfeeding-and-fertility-while-taking-cetirizine", "opened": true},
+  {"title": "Zyrtec, Australian product information (category B2)", "url": "https://www.safetyandquality.gov.au/medicine-finder/zyrtec", "opened": true},
+  {"title": "NHS: chlorphenamine in pregnancy and breastfeeding", "url": "https://www.nhs.uk/medicines/chlorphenamine-including-piriton/pregnancy-breastfeeding-and-fertility-while-taking-chlorphenamine", "opened": true},
+  {"title": "Drugs.com pregnancy: chlorphenamine (TGA A)", "url": "https://drugs.com/pregnancy/chlorpheniramine.html", "opened": true},
+  {"title": "NHS: fexofenadine in pregnancy and breastfeeding", "url": "https://www.nhs.uk/medicines/fexofenadine/pregnancy-breastfeeding-and-fertility-while-taking-fexofenadine", "opened": true},
+  {"title": "Drugs.com pregnancy: fexofenadine (TGA B2, old FDA C)", "url": "https://drugs.com/pregnancy/fexofenadine.html", "opened": true},
+  {"title": "Hydroxyzine tablets, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/101785/smpc", "opened": true},
+  {"title": "NHS SPS: antihistamines during breastfeeding", "url": "https://www.sps.nhs.uk/articles/selecting-and-using-antihistamines-during-breastfeeding/", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Egyptian National Drug Formulary, respiratory medicines, 2026 (EDA)", "url": "https://www.edaegypt.gov.eg/media/pejljjxb/respiratory-medicines-formulary-2026_.pdf", "opened": true},
+  {"title": "Dwaprices: Zyrtec and equivalents", "url": "https://www.dwaprices.com/med.php?id=12961", "opened": true},
+  {"title": "Dwaprices: antihistamine list, Egypt", "url": "https://dwaprices.com/ause.php?id=41", "opened": true},
+  {"title": "Dwaprices: Bilastigec and equivalents", "url": "https://dwaprices.com/med.php?id=15192", "opened": true},
+  {"title": "Dwaprices: Anallerge and equivalents", "url": "https://www.dwaprices.com/med.php?id=14098", "opened": true},
+  {"title": "Dwaprices: Anallerge syrup", "url": "https://dwaprices.com/med.php?id=715", "opened": true}
+ ],
+ "unsure": [
+  "Loratadine: its product information advises against use in breastfeeding and prefers avoidance in pregnancy as a precaution; NHS and SPS allow both, and are followed.",
+  "Promethazine, desloratadine and levocetirizine: product information not opened, so no separate rows (promethazine in breastfeeding: SPS advises caution).",
+  "'Avoid chlorphenamine' in prostate and glaucoma follows the page's own contraindications; the UK product information says caution."
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "id": "dr_carbi",
+ "admin": [
+  {"t": "**Carbimazole:** start in 2 or 3 divided doses a day; the maintenance dose is taken once a day.", "src": [0]},
+  {"t": "**Propylthiouracil:** once a day or in divided doses.", "src": [1]},
+  {"t": "**Tell every patient:** stop and have a blood count the same day for a sore throat, fever, mouth ulcers or bruising. Itching, loss of appetite or right upper abdominal pain mean liver tests.", "src": [0, 1]},
+  {"t": "**Before thyroidectomy:** check the clotting. Propylthiouracil can lower prothrombin, and carbimazole can strengthen warfarin.", "src": [1, 0]},
+  {"t": "**Before radioiodine:** stop either drug about a week before, and restart several days after.", "src": [2, 0]}
+ ],
+ "ramadan": [
+  {"name": "Carbimazole", "v": "ok", "label": "Once daily at Iftar", "note": "It is swallowed, so it is taken only between sunset and dawn. One daily dose fits any time of night; a divided starting dose can go to Iftar and Suhoor.", "src": [3, 0, 4]},
+  {"name": "Propylthiouracil", "v": "care", "label": "Change the drug if possible", "note": "A review of thyroid disease in Ramadan advises against it because it is dosed every 4 to 6 hours, and suggests methimazole. The UK product information does allow one daily dose.", "src": [4, 1]}
+ ],
+ "ramadan_more": [
+  {"t": "**Not controlled yet:** thyrotoxicosis with severe symptoms, dehydration or diarrhoea is a reason not to fast until it settles. Mild, treated disease usually allows fasting.", "src": [4, 5]},
+  {"t": "**Sore throat or fever while fasting:** do not wait for sunset; have the blood count at once.", "src": [0, 1]}
+ ],
+ "preg": [
+  {"name": "Propylthiouracil", "v": "care", "label": "First trimester choice", "note": "Preferred to about week 16, then change to carbimazole because of the liver risk. High doses can cause fetal goitre and hypothyroidism. Australian category C; old US letter D.", "src": [6, 1, 7]},
+  {"name": "Carbimazole", "v": "no", "label": "Avoid in the first trimester", "note": "It can cause an embryopathy: aplasia cutis, choanal atresia, oesophageal atresia, abdominal wall and heart defects, mostly at 15 mg a day or more. It is used after the first trimester.", "src": [8, 0, 6]}
+ ],
+ "preg_more": [
+  {"t": "**Contraception:** effective contraception for every woman who could become pregnant and takes carbimazole.", "src": [8, 9]},
+  {"t": "**No block-and-replace in pregnancy:** give the lowest effective dose without levothyroxine, and monitor mother, fetus and newborn.", "src": [0, 8]},
+  {"t": "**Do not leave it untreated:** hyperthyroidism itself harms the mother and the fetus.", "src": [9, 1]}
+ ],
+ "lact": [
+  {"name": "Carbimazole", "v": "care", "label": "Low dose, watch the baby", "note": "Up to 20 mg a day of methimazole, its active form, is considered safe. The UK product information advises against breastfeeding. Watch the baby for infection and check growth.", "src": [6, 10, 0]},
+  {"name": "Propylthiouracil", "v": "care", "label": "Second choice", "note": "Small amounts reach the milk; up to 450 mg a day is considered safe. Methimazole is preferred because of the liver risk. The product information advises checking the baby's thyroid function.", "src": [6, 1]}
+ ],
+ "lact_more": [
+  {"t": "**Timing:** take the dose just after a feed.", "src": [6]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [11, 0, 1]},
+  {"name": "High blood pressure", "v": "ok", "label": "Suitable", "note": "The product information gives no caution. Doses of beta-blockers may need to fall as the thyroid settles.", "src": [0, 1]},
+  {"name": "Diabetes", "v": "care", "label": "Rare low glucose", "note": "Carbimazole can rarely cause insulin autoimmune syndrome with a marked fall in glucose. Propylthiouracil: no caution given.", "src": [0, 1]},
+  {"name": "Kidney disease", "v": "care", "label": "Reduce propylthiouracil", "note": "GFR 10 to 50 ml/min: 75% of the dose. Below 10: 50%. Carbimazole has no set reduction, but its half-life may be longer.", "src": [1, 0]},
+  {"name": "Liver disease", "v": "care", "label": "Avoid if severe", "note": "Carbimazole is contraindicated in severe liver failure and needs caution in milder disease. Propylthiouracil has caused fatal liver injury, mostly in the first 6 months.", "src": [0, 1]},
+  {"name": "Blood disorders", "v": "no", "label": "Avoid", "note": "Carbimazole is contraindicated in serious blood disease. A past agranulocytosis on propylthiouracil rules it out, and the two drugs can cross-react.", "src": [0, 1]},
+  {"name": "Previous pancreatitis", "v": "no", "label": "Never restart carbimazole", "note": "If pancreatitis followed carbimazole or methimazole, use another treatment; a second exposure brings it back sooner.", "src": [0, 9]},
+  {"name": "Warfarin or bleeding", "v": "care", "label": "Monitor clotting", "note": "Check the INR more often, especially before surgery.", "src": [0, 1]}
+ ],
+ "egypt": [
+  {"drug": "Carbimazole", "n": "Carbimazole CID", "co": "CID", "form": "tablets 5 mg", "src": [12]},
+  {"drug": "Carbimazole", "n": "Thyrocarbin", "co": "Royal Link Pharma", "form": "tablets 5 and 20 mg", "src": [13, 12]},
+  {"drug": "Propylthiouracil", "n": "Thyrocil", "co": "Amoun", "form": "tablets 50 mg", "src": [14]}
+ ],
+ "egypt_note": "",
+ "glance": {"Pregnancy": "Propylthiouracil in the first trimester (carbimazole embryopathy), carbimazole thereafter", "Breastfeeding": "Both possible at low dose; watch the baby", "Ramadan": "Carbimazole once daily at Iftar; propylthiouracil is hard to fit, so change it if possible"},
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {"title": "Carbimazole 20 mg tablets, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/14324/smpc", "opened": true},
+  {"title": "Propylthiouracil 50 mg tablets, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/3123/smpc", "opened": true},
+  {"title": "Sodium iodide (I-131) capsule T, SmPC, Curium", "url": "https://www.curiumpharma.com/wp-content/uploads/IE_5302_38-APP_SPC-23042024.pdf", "opened": true},
+  {"title": "Aadil et al., BMJ 2004", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001", "opened": true},
+  {"title": "Raza et al., Thyroid diseases and Ramadan, 2012", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3401749", "opened": true},
+  {"title": "Bhuiyan et al., Patient care during Ramadan, 2024", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11268016", "opened": true},
+  {"title": "Hyperthyroidism in pregnancy: guideline review, 2023", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9948172/", "opened": true},
+  {"title": "Drugs.com pregnancy: propylthiouracil (TGA C, old FDA D)", "url": "https://www.drugs.com/pregnancy/propylthiouracil.html", "opened": true},
+  {"title": "MHRA Drug Safety Update: carbimazole and congenital malformations, 2019", "url": "https://www.gov.uk/drug-safety-update/carbimazole-increased-risk-of-congenital-malformations-strengthened-advice-on-contraception", "opened": true},
+  {"title": "Letter to healthcare professionals agreed with the MHRA: carbimazole, August 2025", "url": "https://assets.publishing.service.gov.uk/media/68a6fc97960e2d135b4c8d24/DHPC_Letter_for_Carbimazole_August_2025.pdf", "opened": true},
+  {"title": "LactMed: carbimazole (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/carbimazole.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Dwaprices: Carbimazole CID and its equivalents", "url": "https://dwaprices.com/med.php?id=2039", "opened": true},
+  {"title": "Dwaprices: Thyrocarbin, Royal Link Pharma", "url": "https://www.dwaprices.com/med.php?id=28162", "opened": true},
+  {"title": "Dwaprices: Thyrocil, Amoun", "url": "https://dwaprices.com/med.php?id=11398", "opened": true}
+ ],
+ "unsure": [
+  "LactMed's propylthiouracil page showed a robot check; the 450 mg limit comes from a 2023 guideline review.",
+  "No letter category for carbimazole was shown on the pages opened.",
+  "Neither product information says whether to take the tablets with food."
+ ]
+}

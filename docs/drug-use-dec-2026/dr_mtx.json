@@ -1,0 +1,409 @@
+{
+ "id": "dr_mtx",
+ "admin": [
+  {
+   "t": "**Once a week:** write the day of the week on the prescription and tell the patient why.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "t": "**Tablets:** swallow whole with water, before or after food, then wash the hands. Folic acid goes on a different day.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "t": "**Injection for home use:** under the skin of the abdomen or upper thigh, away from the navel.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "**Missed weekly dose:** it can be taken up to 2 days late. Never two doses together.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "t": "**Before starting:** drain a pleural effusion or ascites, correct dehydration, and get a chest X-ray, blood count, liver and kidney tests.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "t": "**Handling and sun:** pregnant staff should not handle it. The patient should avoid strong sunlight.",
+   "src": [
+    0,
+    1
+   ]
+  }
+ ],
+ "ramadan": [
+  {
+   "name": "Weekly tablet",
+   "v": "care",
+   "label": "Weekly, after sunset",
+   "note": "One dose a week, with or without food, so it fits an evening after Iftar on the fixed day. Dehydration raises its toxicity: plenty of fluid until dawn.",
+   "src": [
+    0,
+    3,
+    10
+   ]
+  },
+  {
+   "name": "Injection or infusion",
+   "v": "care",
+   "label": "Fast not broken",
+   "note": "Injections under the skin, into muscle or a vein do not break the fast. Good hydration still matters.",
+   "src": [
+    0,
+    8,
+    9
+   ]
+  }
+ ],
+ "ramadan_more": [
+  {
+   "t": "**Stop fasting, and check the blood count and kidneys,** if vomiting, diarrhoea, fever or mouth ulcers appear.",
+   "src": [
+    0,
+    10
+   ]
+  },
+  {
+   "t": "**Active vasculitis or palliative cancer treatment:** the patient is ill and excused; never postpone a dose.",
+   "src": [
+    10,
+    11
+   ]
+  }
+ ],
+ "preg": [
+  {
+   "name": "",
+   "v": "no",
+   "label": "Contraindicated",
+   "note": "Causes miscarriage and birth defects. After the last dose women wait at least 6 months and men at least 3 months. Exclude pregnancy before starting. Australian category D; old US letter X in rheumatoid arthritis and psoriasis.",
+   "src": [
+    0,
+    1,
+    2,
+    5
+   ]
+  }
+ ],
+ "preg_more": [
+  {
+   "t": "**Low weekly dose, risk in figures:** miscarriage 42.5% against 22.5%, major defects 6.6% against about 4% in comparison groups.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**British rheumatology guidance is shorter** for 25 mg a week or less: women stop at least 1 month before conception, and men need not stop.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "t": "**Unplanned pregnancy on a low weekly dose:** stop at once, give folic acid 5 mg daily and refer to fetal medicine; termination is not routinely advised.",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "lact": [
+  {
+   "name": "",
+   "v": "no",
+   "label": "Contraindicated",
+   "note": "The product information and British rheumatology guidance advise against it at any dose.",
+   "src": [
+    0,
+    1,
+    2,
+    4
+   ]
+  }
+ ],
+ "lact_more": [
+  {
+   "t": "**Sources differ on low weekly doses:** very little reaches the milk, and newer guidance (EULAR) accepts 25 mg a week or less.",
+   "src": [
+    6
+   ]
+  },
+  {
+   "t": "**After a high cancer dose:** at least 1 week without breastfeeding has been suggested.",
+   "src": [
+    6
+   ]
+  }
+ ],
+ "cond": [
+  {
+   "name": "G6PD deficiency",
+   "v": "ok",
+   "label": "No warning",
+   "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.",
+   "src": [
+    0,
+    1,
+    2,
+    7
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information gives no caution.",
+   "src": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "care",
+   "label": "Higher liver risk",
+   "note": "Diabetes and obesity raise the risk of liver damage, and cirrhosis has occurred on insulin with normal enzymes. Monitor more closely.",
+   "src": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "no",
+   "label": "Not below 30 ml/min",
+   "note": "For low weekly doses: half the dose at a clearance of 30 to 59 ml/min, contraindicated below 30. Doses above 100 mg/m2 are contraindicated below 60.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "no",
+   "label": "Contraindicated",
+   "note": "Not in significant impairment, active hepatitis, fibrosis, cirrhosis or alcohol abuse, nor with bilirubin above 85 micromol/l. The patient should avoid alcohol.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "Peptic ulcer",
+   "v": "no",
+   "label": "Not if active",
+   "note": "Active ulcers of the mouth or gut are a contraindication. Take great care with a past ulcer or ulcerative colitis.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "Lung disease",
+   "v": "care",
+   "label": "X-ray first",
+   "note": "Dry cough, fever or breathlessness may be methotrexate pneumonitis: stop and investigate.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Tuberculosis or hepatitis B, C",
+   "v": "no",
+   "label": "Contraindicated if active",
+   "note": "Latent infection can reactivate. Stop the drug during a serious infection. No live vaccines.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "Epilepsy",
+   "v": "care",
+   "label": "Check drug interactions",
+   "note": "Methotrexate interacts with phenytoin, carbamazepine, valproate and levetiracetam.",
+   "src": [
+    0
+   ]
+  }
+ ],
+ "egypt": [
+  {
+   "drug": "",
+   "n": "Methotrexate Orion",
+   "co": "Orion, S.M. Pharma",
+   "form": "tablets 2.5 mg",
+   "src": [
+    12
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Imutrexate",
+   "co": "EVA Pharma",
+   "form": "tablets 2.5 and 5 mg",
+   "src": [
+    13,
+    14
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Methotrexate Ebewe",
+   "co": "Novartis",
+   "form": "tablets 2.5 mg",
+   "src": [
+    14
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Metoject",
+   "co": "Sunny Medical",
+   "form": "prefilled syringe 12.5 mg",
+   "src": [
+    15
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Unitrexate",
+   "co": "Hikma",
+   "form": "vials 50 and 500 mg",
+   "src": [
+    16
+   ]
+  }
+ ],
+ "egypt_note": "",
+ "glance": {
+  "Pregnancy": "Contraindicated; after the last dose women wait at least 6 months, men at least 3",
+  "Breastfeeding": "Contraindicated",
+  "Ramadan": "Weekly dose after sunset with plenty of fluid; injections do not break the fast"
+ },
+ "fix": [
+  {
+   "old": "Avoid | Pregnancy (teratogenic; stop 3 to 6 months before conception), significant renal or liver impairment, active infection",
+   "new": "Avoid | Pregnancy (teratogenic; after the last dose women wait at least 6 months and men at least 3 months), breastfeeding, significant renal or liver impairment, active infection",
+   "why": "The product information gives separate, minimum intervals: at least 6 months for women and at least 3 months for men. '3 to 6 months' can be read as 3 months being enough for a woman.",
+   "src": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "old": "- **Pregnancy:** teratogenic; stop it 3 to 6 months before conception.",
+   "new": "- **Pregnancy and breastfeeding:** teratogenic; after the last dose women wait at least 6 months before conceiving, and men at least 3 months.",
+   "why": "The product information gives separate, minimum intervals: at least 6 months for women and at least 3 months for men. '3 to 6 months' can be read as 3 months being enough for a woman.",
+   "src": [
+    0,
+    1,
+    2
+   ]
+  }
+ ],
+ "absorb": [],
+ "sources": [
+  {
+   "title": "Methotrexate 2.5 mg tablets, SmPC (Advanz), emc",
+   "url": "https://www.medicines.org.uk/emc/product/511/smpc",
+   "opened": true
+  },
+  {
+   "title": "Metoject PEN, SmPC (medac), emc",
+   "url": "https://www.medicines.org.uk/emc/product/11352/smpc",
+   "opened": true
+  },
+  {
+   "title": "Methotrexate 25 mg/ml injection, SmPC (Hospira), emc",
+   "url": "https://www.medicines.org.uk/emc/product/1404/smpc",
+   "opened": true
+  },
+  {
+   "title": "NHS: how and when to take methotrexate",
+   "url": "https://www.nhs.uk/medicines/methotrexate/how-and-when-to-take-methotrexate",
+   "opened": true
+  },
+  {
+   "title": "British Society for Rheumatology guideline, pregnancy and breastfeeding, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10070073",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: methotrexate (TGA D, old FDA X)",
+   "url": "https://www.drugs.com/pregnancy/methotrexate.html",
+   "opened": true
+  },
+  {
+   "title": "Lactation summary (Drugs.com): methotrexate",
+   "url": "https://www.drugs.com/breastfeeding/methotrexate.html",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta: injections and fasting (12661)",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/12661",
+   "opened": true
+  },
+  {
+   "title": "International Islamic Fiqh Academy, resolution 93, 1997",
+   "url": "https://iifa-aifi.org/en/32535.html",
+   "opened": true
+  },
+  {
+   "title": "Aadil et al., BMJ 2004",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001",
+   "opened": true
+  },
+  {
+   "title": "NHS SPS: medicines during fasting",
+   "url": "https://www.sps.nhs.uk/articles/optimising-medicines-during-fasting/",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Methotrexate Orion, S.M. Pharma",
+   "url": "https://www.dwaprices.com/med.php?id=22649",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Imutrexate, EVA Pharma",
+   "url": "https://www.dwaprices.com/med.php?id=14338",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Methotrexate Ebewe tablets and equivalents",
+   "url": "https://www.dwaprices.com/med.php?id=8089",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Metoject, Sunny Medical",
+   "url": "https://dwaprices.com/med.php?id=33198",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Unitrexate 50 mg and equivalents, Hikma",
+   "url": "https://dwaprices.com/med.php?id=28778",
+   "opened": true
+  }
+ ],
+ "unsure": [
+  "Monitoring: the page says every 2 weeks at first, then every 2 to 3 months. The tablet SmPC says weekly until stable, then every 2 to 3 months; the Metoject SmPC says weekly for 2 weeks, every 2 weeks for a month, monthly to 6 months, then at least every 3 months. No fix proposed, but the monthly stage is missing on the page.",
+  "The tablet SmPC opened is marked discontinued in the UK, though revised in September 2026; it was used because the facts agree with the two injection SmPCs.",
+  "Dwaprices names Novartis as the company for the Ebewe tablets."
+ ]
+}

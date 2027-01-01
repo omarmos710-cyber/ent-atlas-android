@@ -19,6 +19,8 @@ Authoring format (one file per topic, file name = topic id):
   !table Title ... !!   rows "a | b | c", first row is the header
   !tree Root ... !!     rows "Key | Bold | rest"
   !ladder ... !!        rows "Title | text"
+  !use ... !!           rows "name | ok:Label | note" (drug pages: fasting, pregnancy, breastfeeding, long-term
+                        conditions); the level ok, care, no or info sets the colour of the label
   !path Title ... !!    decision pathway: rows "Step or question | branch: outcome ; branch: outcome"
   Inline: **bold**, *term*, [[4.1]] cross-reference to a numbered heading,
           [[t:thyroid]] or [[t:thyroid|label]] link to another Clinical topic (title by default).
@@ -273,6 +275,19 @@ def compile_one(tid, text, pics=False):
                 ''.join('<tr>%s</tr>' % ''.join(('<th scope="row">%s</th>' if i == 0 and cells[0][0] == '' else '<td>%s</td>') % inline(x, refs) for i, x in enumerate(r)) for r in cells[1:]))
             words += sum(len(' '.join(r).split()) for r in cells)
             return h
+        if kind == 'use':
+            # drug pages, chapter "In practice": rows "name | level:label | note"; level = ok, care, no or info
+            items = []
+            for r in rows:
+                if not r.strip(): continue
+                p = [x.strip() for x in cells_of(r, 2)] + ['', '']
+                lv, _, lab = p[1].partition(':')
+                if lv not in ('ok', 'care', 'no', 'info') or not lab.strip():
+                    raise ValueError('%s: "!use" row needs "name | ok:Label | note": %s' % (tid, r[:80]))
+                items.append('<li class="u-%s%s"><b>%s</b><span class="uv">%s</span><span class="un">%s</span></li>' % (
+                    lv, '' if p[0] else ' solo', inline(p[0], refs), inline(lab.strip(), refs), inline(p[2], refs)))
+            words += len(' '.join(rows).split())
+            return '<ul class="aruse">%s</ul>' % ''.join(items)
         if kind == 'tree':
             items = []
             for r in rows:
@@ -528,7 +543,7 @@ def compile_one(tid, text, pics=False):
             out.append('<div class="arcases" data-arcases="%s" data-lead="%s"></div>' % (html.escape(' '.join(spec.split())), html.escape(lead.strip())))
             continue
         m = re.match(r'!(\w+)\s*(.*)', ln)
-        if m and m.group(1) in ('pearl', 'flag', 'exam', 'update', 'note', 'ward', 'pit', 'differ', 'table', 'tree', 'ladder', 'path', 'see', 'danger', 'senior', 'consent', 'skills', 'how', 'evidence'):
+        if m and m.group(1) in ('pearl', 'flag', 'exam', 'update', 'note', 'ward', 'pit', 'differ', 'table', 'tree', 'ladder', 'path', 'see', 'danger', 'senior', 'consent', 'skills', 'how', 'evidence', 'use'):
             flush(); box = (m.group(1), m.group(2).strip(), []); continue
         m = re.match(r'\s{2,}(?:(- )|(\d+\.\s+))?(\S.*)', ln)
         if m and (lst or olst):

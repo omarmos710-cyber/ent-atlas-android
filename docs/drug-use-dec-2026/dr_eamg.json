@@ -1,0 +1,425 @@
+{
+ "id": "dr_eamg",
+ "admin": [
+  {
+   "t": "**See the drum first:** the product information of gentamicin, framycetin and neomycin ear preparations contraindicates them with a perforated drum, and the neomycin spray with a grommet too.",
+   "src": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "t": "**Drops:** clean and dry the canal, lie with the affected ear up, put in the drops and stay in that position for 5 minutes.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "t": "**Wick:** keep it wet by adding drops every 4 hours, and replace it at least every 24 hours (label of the neomycin, polymyxin B and hydrocortisone suspension).",
+   "src": [
+    3
+   ]
+  },
+  {
+   "t": "**Neomycin spray:** shake well and press several times before first use until a fine spray appears. Rest the nozzle tip in the ear opening and press once. Prime again after a week without use, and discard after a month.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "**Length:** stop after 7 days if there is no clinical improvement, as the steroid can hide a spreading infection.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "**Do not combine** framycetin, gramicidin and dexamethasone drops with clotrimazole solution: a heat reaction has been reported.",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "ramadan": [
+  {
+   "name": "",
+   "v": "ok",
+   "label": "Fast not broken",
+   "note": "Dar al-Ifta: ear drops do not break the fast while the drum is intact, even if a taste is noticed. If the drum is perforated the ruling changes, and these drops are best avoided anyway.",
+   "src": [
+    0,
+    5
+   ]
+  }
+ ],
+ "ramadan_more": [
+  {
+   "t": "**Timing:** three or four daily doses can stay as they are, by day and by night.",
+   "src": [
+    5,
+    6
+   ]
+  },
+  {
+   "t": "**If an open ear must be treated:** the drops break the fast when they reach the throat directly, so give them after sunset, or use a twice-daily quinolone drop.",
+   "src": [
+    5,
+    7
+   ]
+  }
+ ],
+ "preg": [
+  {
+   "name": "",
+   "v": "care",
+   "label": "Only if essential",
+   "note": "Aminoglycosides can harm fetal hearing, and safety of the ear forms is not established; the neomycin spray is not recommended. Ciprofloxacin drops, with negligible absorption, are the alternative. Australian category D for neomycin, given without naming a route.",
+   "src": [
+    0,
+    1,
+    2,
+    7,
+    8
+   ]
+  }
+ ],
+ "lact": [
+  {
+   "name": "",
+   "v": "ok",
+   "label": "Compatible",
+   "note": "LactMed rates the risk from ear drops with gentamicin or neomycin as little or none. The product information of the steroid combinations is more cautious, for lack of data.",
+   "src": [
+    1,
+    2,
+    9,
+    10
+   ]
+  }
+ ],
+ "cond": [
+  {
+   "name": "G6PD deficiency",
+   "v": "ok",
+   "label": "No warning",
+   "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.",
+   "src": [
+    0,
+    1,
+    11
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information gives no caution.",
+   "src": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information gives no caution.",
+   "src": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "care",
+   "label": "Higher risk of deafness",
+   "note": "Impaired kidneys raise the risk of aminoglycoside deafness, which is related to the dose. Keep the course short and be sure that the drum is intact.",
+   "src": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "care",
+   "label": "Higher risk of deafness",
+   "note": "The product information gives the same warning for liver impairment as for kidney impairment.",
+   "src": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Myasthenia gravis",
+   "v": "no",
+   "label": "Avoid gentamicin drops",
+   "note": "Contraindicated in the product information, because gentamicin can block neuromuscular transmission.",
+   "src": [
+    0,
+    12
+   ]
+  },
+  {
+   "name": "Family history of deafness",
+   "v": "care",
+   "label": "Ask about the mother's side",
+   "note": "Carriers of mitochondrial mutations such as m.1555A>G are at higher risk of aminoglycoside deafness, even at normal levels.",
+   "src": [
+    0,
+    1
+   ]
+  }
+ ],
+ "egypt": [
+  {
+   "drug": "Gentamicin",
+   "n": "Optigent",
+   "co": "EIPICO",
+   "form": "eye and ear drops 0.3%, 5 ml",
+   "src": [
+    13
+   ]
+  },
+  {
+   "drug": "Gentamicin",
+   "n": "Ocugent",
+   "co": "Rameda",
+   "form": "eye and ear drops 3 mg/ml",
+   "src": [
+    14
+   ]
+  },
+  {
+   "drug": "Gentamicin with prednisolone",
+   "n": "Apigent-P",
+   "co": "Amoun",
+   "form": "eye and ear drops, 5 ml",
+   "src": [
+    15
+   ]
+  },
+  {
+   "drug": "Gentamicin with prednisolone",
+   "n": "Pharogentone",
+   "co": "Pharopharma",
+   "form": "ear drops, 5 ml",
+   "src": [
+    16
+   ]
+  },
+  {
+   "drug": "Neomycin with polymyxin B and dexamethasone",
+   "n": "Dexatrol",
+   "co": "EIPICO",
+   "form": "eye and ear drops, 5 ml: dexamethasone 0.1%, neomycin sulfate 0.35%, polymyxin B 6000 IU",
+   "src": [
+    17,
+    18
+   ]
+  },
+  {
+   "drug": "Neomycin with polymyxin B and dexamethasone",
+   "n": "Dexaron Plus",
+   "co": "Amoun",
+   "form": "eye and ear drops, 5 ml",
+   "src": [
+    19
+   ]
+  },
+  {
+   "drug": "Neomycin with polymyxin B and gramicidin (no steroid)",
+   "n": "Neo-Myxidine",
+   "co": "EIPICO",
+   "form": "eye and ear drops, 5 ml",
+   "src": [
+    20
+   ]
+  },
+  {
+   "drug": "Neomycin with polymyxin B and gramicidin (no steroid)",
+   "n": "Panspect",
+   "co": "Sigma Tec",
+   "form": "eye and ear drops",
+   "src": [
+    21
+   ]
+  },
+  {
+   "drug": "Framycetin with gramicidin and dexamethasone",
+   "n": "Naudibact",
+   "co": "Pharopharma",
+   "form": "ear drops, 5 ml",
+   "src": [
+    22
+   ]
+  },
+  {
+   "drug": "Framycetin with gramicidin and dexamethasone",
+   "n": "Otal",
+   "co": "Amoun",
+   "form": "ear drops, 5 ml, also with cinchocaine, a local anaesthetic",
+   "src": [
+    23,
+    24
+   ]
+  }
+ ],
+ "egypt_note": "All of these contain an aminoglycoside, so the drum must be seen first. Strengths not given here are not shown on the listings: read the pack. No Egyptian neomycin, dexamethasone and acetic acid spray could be confirmed.",
+ "glance": {
+  "Pregnancy": "Only if essential (fetal ototoxicity); ciprofloxacin drops are the alternative",
+  "Breastfeeding": "Compatible",
+  "Ramadan": "Fast not broken while the drum is intact"
+ },
+ "fix": [
+  {
+   "old": "- **Pregnancy:** little is absorbed from an intact canal.",
+   "new": "- **Pregnancy:** little is absorbed from an intact canal, but the product information advises against use or allows it only if essential, because aminoglycosides can harm fetal hearing.",
+   "why": "On its own the line reads as reassurance. The UK product information says not recommended (neomycin spray) or only if considered essential (gentamicin), and names a risk of fetal ototoxicity.",
+   "src": [
+    0,
+    1,
+    2
+   ]
+  }
+ ],
+ "absorb": [],
+ "sources": [
+  {
+   "title": "Gentamicin 0.3% eye/ear drops, SmPC (FDC), emc",
+   "url": "https://www.medicines.org.uk/emc/product/4218/smpc",
+   "opened": true
+  },
+  {
+   "title": "Otomize ear spray (dexamethasone, neomycin, acetic acid), SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/101161/smpc",
+   "opened": true
+  },
+  {
+   "title": "Sofradex ear/eye drops (framycetin, gramicidin, dexamethasone), SmPC, emc",
+   "url": "https://medicines.org.uk/emc/medicine/100174/spc",
+   "opened": true
+  },
+  {
+   "title": "Cortisporin otic suspension, US prescribing information (Drugs.com copy)",
+   "url": "https://drugs.com/pro/cortisporin-otic-suspension.html",
+   "opened": true
+  },
+  {
+   "title": "Canesten solution (clotrimazole 1%), SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/2209/smpc",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta al-Misriyyah, ear drops, fatwa 14458",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/14458",
+   "opened": true
+  },
+  {
+   "title": "International Islamic Fiqh Academy, resolution 93",
+   "url": "https://iifa-aifi.org/en/32535.html",
+   "opened": true
+  },
+  {
+   "title": "Cetraxal 2 mg/ml ear drops (ciprofloxacin), SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/8847/smpc",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: neomycin (TGA D)",
+   "url": "https://www.drugs.com/pregnancy/neomycin.html",
+   "opened": true
+  },
+  {
+   "title": "LactMed: gentamicin (Drugs.com copy)",
+   "url": "https://www.drugs.com/breastfeeding/gentamicin.html",
+   "opened": true
+  },
+  {
+   "title": "LactMed: neomycin (Drugs.com copy)",
+   "url": "https://www.drugs.com/breastfeeding/neomycin.html",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "Genticin 0.3% eye/ear drops, SmPC (Advanz), emc",
+   "url": "https://www.medicines.org.uk/emc/product/6552/smpc",
+   "opened": true
+  },
+  {
+   "title": "Vezeeta Egypt: Optigent eye/ear drops, EIPICO",
+   "url": "https://www.vezeeta.com/en-eg/pharmacy/optigent-0-3-eye-ear-drops-5-ml",
+   "opened": true
+  },
+  {
+   "title": "Vezeeta Egypt: Ocugent eye/ear drops, Rameda",
+   "url": "https://www.vezeeta.com/en-eg/pharmacy/ocugent-3-eye-ear-drops",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Apigent-P, Amoun",
+   "url": "https://dwaprices.com/med.php?id=862",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Pharogentone, Pharopharma",
+   "url": "https://www.dwaprices.com/med.php?id=24858",
+   "opened": true
+  },
+  {
+   "title": "Vezeeta Egypt: Dexatrol eye/ear drops, EIPICO",
+   "url": "https://www.vezeeta.com/en-eg/pharmacy/dexatrol-eye-ear-drops-5-ml",
+   "opened": true
+  },
+  {
+   "title": "Dexatrol, EIPICO (strengths)",
+   "url": "https://www.cphi-online.com/product/dexatrol-dexamethasone-0-1-polymyxin-b-sulphate-6000-iu-neomycin-sulphate/",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Dexaron Plus, Amoun",
+   "url": "https://dwaprices.com/med.php?id=17429",
+   "opened": true
+  },
+  {
+   "title": "Vezeeta Egypt: Neo-Myxidine, EIPICO",
+   "url": "https://www.vezeeta.com/en-eg/pharmacy/neo-myxidine-eye-ear-drops-5-ml",
+   "opened": true
+  },
+  {
+   "title": "Vezeeta Egypt: Panspect, Sigma Tec",
+   "url": "https://www.vezeeta.com/en-eg/pharmacy/panspect-eye-ear-drops",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Naudibact, Pharopharma",
+   "url": "https://dwaprices.com/med.php?id=23310",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Otal, Amoun",
+   "url": "https://dwaprices.com/med.php?id=24348",
+   "opened": true
+  },
+  {
+   "title": "Vezeeta Egypt: Otal ear drops",
+   "url": "https://www.vezeeta.com/en-eg/pharmacy/otal-ear-drops-5-ml",
+   "opened": true
+  }
+ ],
+ "unsure": [
+  "Strengths of Apigent-P, Pharogentone, Dexaron Plus, Neo-Myxidine, Panspect, Naudibact and Otal are not shown on the listings.",
+  "Dexatrol: the maker's page gives polymyxin B 6000 IU without a unit volume (probably per ml), so none is stated.",
+  "Ocugent is titled 3% on the listing, whose text says 3 mg/ml (0.3%).",
+  "The Australian category D page for neomycin does not say which route it covers.",
+  "Some US neomycin, polymyxin B and hydrocortisone drops contain metabisulfite (asthma); not confirmed for Egyptian brands, so left out."
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "id": "dr_ddavp",
+ "admin": [
+  {"t": "**Into a vein:** dilute the dose in 50 ml of sodium chloride 0.9% and give it over 20 minutes. Watch for flushing, a fast pulse and a fall in blood pressure.", "src": [0]},
+  {"t": "**Check the ampoule:** the UK haemostatic ampoule holds 15 micrograms/ml, the Egyptian Minirin ampoule 4 micrograms/ml. At 4 micrograms/ml, a 20 kg child (6 micrograms) needs 1.5 ml.", "src": [0, 1]},
+  {"t": "**Nasal dose for bleeding:** 300 micrograms is one spray of 150 micrograms in each nostril. The sprays sold in Egypt give 10 micrograms a dose, so they cannot replace it.", "src": [2, 3, 4]},
+  {"t": "**Factor levels:** measure factor VIII before the dose and 20 minutes after the infusion (60 minutes after the spray).", "src": [0, 2]},
+  {"t": "**Fluids:** restrict them after each dose. Rising weight, or sodium below 130 mmol/l: cut fluids sharply and stop the drug.", "src": [0]},
+  {"t": "**Length:** no more than 2 days, because the response fades. Store the ampoules at 2 to 8 °C, away from light.", "src": [0]}
+ ],
+ "ramadan": [
+  {"name": "", "v": "info", "label": "Do not delay for the fast", "note": "It is given in hospital for surgery or bleeding. Dar al-Ifta rules that injections into a vein, a muscle or under the skin do not break the fast, but a nasal dose that reaches the throat does.", "src": [5, 6]}
+ ],
+ "ramadan_more": [
+  {"t": "**At Iftar after a dose:** the fluid limit still applies, so the patient must not drink freely to catch up.", "src": [0]}
+ ],
+ "preg": [
+  {"name": "", "v": "care", "label": "Use with caution", "note": "Human data are limited and animal studies show no harm. Watch the blood pressure, because pre-eclampsia is a concern, and the sodium. Old US letter B.", "src": [0, 2, 7]}
+ ],
+ "lact": [
+  {"name": "", "v": "ok", "label": "Compatible", "note": "Only negligible amounts reach the milk, and the baby absorbs little by mouth.", "src": [0, 8]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [0, 9]},
+  {"name": "High blood pressure", "v": "care", "label": "Not if diuretics are needed", "note": "A condition that needs diuretics is a contraindication, because of the fluid retained. The infusion itself can lower the pressure for a short time.", "src": [0]},
+  {"name": "Diabetes", "v": "care", "label": "Caution with sulfonylureas", "note": "Sulfonylureas add to the risk of low sodium.", "src": [0]},
+  {"name": "Kidney disease", "v": "care", "label": "Caution", "note": "Below a creatinine clearance of 50 ml/min the antidiuretic effect may last longer.", "src": [0]},
+  {"name": "Liver disease", "v": "info", "label": "No warning", "note": "The product information gives no caution or dose change.", "src": [0]},
+  {"name": "Heart disease", "v": "no", "label": "Contraindicated", "note": "Unstable angina and known or suspected heart failure are contraindications. Heart attacks have been reported.", "src": [0]},
+  {"name": "Low sodium or heavy drinking", "v": "no", "label": "Contraindicated", "note": "Known low sodium, inappropriate antidiuretic hormone secretion and habitual heavy drinking of fluids.", "src": [0]},
+  {"name": "Previous thrombosis", "v": "care", "label": "Caution", "note": "Deep vein thrombosis and stroke have been reported after it.", "src": [0]},
+  {"name": "Raised intracranial pressure", "v": "care", "label": "Caution", "note": "Fluid retention may make it worse.", "src": [0]}
+ ],
+ "egypt": [
+  {"drug": "", "n": "Minirin", "co": "Ferring", "form": "ampoules 4 micrograms/ml; nasal spray 10 micrograms a dose; tablets 0.1 and 0.2 mg; Melt sublingual tablets 60 and 120 micrograms", "src": [1, 10]},
+  {"drug": "", "n": "Egypress", "co": "", "form": "nasal spray 10 micrograms a dose", "src": [1, 3]},
+  {"drug": "", "n": "Apo-desmopressin", "co": "Apotex", "form": "nasal spray 10 micrograms a dose", "src": [4]}
+ ],
+ "egypt_note": "Only the ampoule suits bleeding. The strong haemostatic spray (150 micrograms a dose) was not found on the Egyptian market.",
+ "glance": {"Pregnancy": "With caution; watch blood pressure and sodium", "Breastfeeding": "Compatible; negligible amounts in milk", "Ramadan": "Hospital use, do not delay for the fast; the injection does not break it"},
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {"title": "Octim injection 15 micrograms/ml, SmPC (Ferring), emc", "url": "https://www.medicines.org.uk/emc/product/111/smpc", "opened": true},
+  {"title": "Dwaprices: Minirin 4 micrograms/ml and its equivalents", "url": "https://dwaprices.com/med.php?id=22788", "opened": true},
+  {"title": "Octim nasal spray 150 micrograms a dose, SmPC (Ferring), emc", "url": "https://www.medicines.org.uk/emc/product/89/smpc", "opened": true},
+  {"title": "Vezeeta Egypt: Egypress nasal spray", "url": "https://www.vezeeta.com/en-eg/pharmacy/egypress-10-mcg-dose-nasal-spray-2-5-ml", "opened": true},
+  {"title": "Dwaprices: Apo-desmopressin nasal spray", "url": "https://www.dwaprices.com/med.php?id=14316", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah: injections and fasting (12661)", "url": "https://www.dar-alifta.org/ar/fatwa/details/12661", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah: nasal drops and fasting (13031)", "url": "https://www.dar-alifta.org/ar/fatwa/details/13031", "opened": true},
+  {"title": "Drugs.com pregnancy: desmopressin (old FDA B)", "url": "https://www.drugs.com/pregnancy/desmopressin.html", "opened": true},
+  {"title": "LactMed: desmopressin (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/desmopressin.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Vezeeta Egypt: Minirin Melt", "url": "https://www.vezeeta.com/en-eg/pharmacy/minirin-melt-60-mcg-30-sublingual-tablet", "opened": true}
+ ],
+ "unsure": [
+  "The note that fluid retention may worsen raised intracranial pressure: the product information lists the caution; the reason given is the drug's known antidiuretic effect.",
+  "The page advises against use under 2 years; the UK injection SmPC gives a dose for infants but warns of a higher risk of low sodium. The page was left as it is."
+ ]
+}

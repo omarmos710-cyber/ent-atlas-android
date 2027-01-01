@@ -1,0 +1,355 @@
+{
+ "id": "dr_ceftri",
+ "admin": [
+  {
+   "t": "**Before the injection:** ask about reactions to any beta-lactam. The Egyptian Drug Authority advises a sensitivity test before each dose, given in a hospital. A negative test does not exclude a reaction.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "t": "**Ceftriaxone by vein:** infuse over at least 30 minutes, or inject 1 g over 5 minutes. Doses above 2 g go by vein only. Neonates: over 60 minutes.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "**Ceftriaxone into muscle:** deep, no more than 1 g at one site. A solution made with lidocaine must never go into a vein.",
+   "src": [
+    2,
+    3
+   ]
+  },
+  {
+   "t": "**Ceftriaxone and calcium:** never mix it or run it together with a calcium solution, at any age. Do not dissolve it in Ringer or Hartmann solution. After 28 days of age, one may follow the other if the line is flushed with saline.",
+   "src": [
+    2,
+    3
+   ]
+  },
+  {
+   "t": "**Cefotaxime by vein:** over 3 to 5 minutes, or infuse over 20 to 60 minutes. A rapid push through a central line has caused life-threatening arrhythmias.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "t": "**Do not mix** either drug with an aminoglycoside, nor ceftriaxone with vancomycin.",
+   "src": [
+    2,
+    4
+   ]
+  }
+ ],
+ "ramadan": [
+  {
+   "name": "",
+   "v": "care",
+   "label": "Do not delay for the fast",
+   "note": "Injections into a vein or muscle do not break the fast (Dar al-Ifta). In meningitis, orbital, mastoid or deep neck infection the patient is ill and should not fast; the days are made up later.",
+   "src": [
+    5,
+    6
+   ]
+  }
+ ],
+ "ramadan_more": [
+  {
+   "t": "**Stable outpatient on once-daily ceftriaxone:** the injection itself leaves the fast valid, so keep the same hour each day.",
+   "src": [
+    5,
+    2
+   ]
+  }
+ ],
+ "preg": [
+  {
+   "name": "",
+   "v": "ok",
+   "label": "Suitable if needed",
+   "note": "Safe in use: most studies of cephalosporins show no harm to the baby. The product information asks that the benefit outweigh the risk, above all in the first trimester. Both drugs: Australian category B1; old US letter B.",
+   "src": [
+    7,
+    2,
+    4,
+    8,
+    9
+   ]
+  }
+ ],
+ "lact": [
+  {
+   "name": "",
+   "v": "ok",
+   "label": "Compatible",
+   "note": "Small amounts of both reach the milk. Watch the baby for loose stools or thrush.",
+   "src": [
+    10,
+    11
+   ]
+  }
+ ],
+ "cond": [
+  {
+   "name": "G6PD deficiency",
+   "v": "ok",
+   "label": "No warning",
+   "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.",
+   "src": [
+    2,
+    4,
+    12
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information gives no caution. Sodium: about 83 mg in each gram of ceftriaxone, 48 mg in each gram of cefotaxime.",
+   "src": [
+    2,
+    4
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "care",
+   "label": "Check the glucose meter",
+   "note": "Ceftriaxone can make some blood glucose meters read falsely low. With either drug, test urine by an enzymatic method.",
+   "src": [
+    2,
+    4
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "care",
+   "label": "Cefotaxime needs reduction",
+   "note": "Ceftriaxone: no change for kidney disease alone, but at most 2 g a day below 10 ml/min. Cefotaxime: the Egyptian formulary halves the dose below 20 ml/min; the UK product information sets that limit at 5.",
+   "src": [
+    2,
+    13,
+    4
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "ok",
+   "label": "No change if kidneys are normal",
+   "note": "With liver and kidney disease together, ceftriaxone is limited to 2 g a day and needs close monitoring.",
+   "src": [
+    2,
+    13
+   ]
+  },
+  {
+   "name": "Gallstones and kidney stones",
+   "v": "care",
+   "label": "Caution with ceftriaxone",
+   "note": "Its calcium salt can deposit in the gallbladder and kidney, with colic or, rarely, pancreatitis. Take care after previous kidney stones.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "name": "Epilepsy",
+   "v": "care",
+   "label": "Caution with high doses",
+   "note": "Cefotaxime can cause encephalopathy and convulsions, mainly at high dose with poor kidney function.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "name": "Heart disease",
+   "v": "care",
+   "label": "Never push cefotaxime fast",
+   "note": "A rapid push through a central line can cause an arrhythmia.",
+   "src": [
+    4,
+    1
+   ]
+  }
+ ],
+ "egypt": [
+  {
+   "drug": "Ceftriaxone",
+   "n": "Rocephin",
+   "co": "Roche, EIPICO",
+   "form": "vials 1 g, separate packs for vein and muscle",
+   "src": [
+    14,
+    15
+   ]
+  },
+  {
+   "drug": "Ceftriaxone",
+   "n": "Epicephin",
+   "co": "EIPICO",
+   "form": "vials 250 mg, 500 mg, 1 g and 2 g",
+   "src": [
+    16
+   ]
+  },
+  {
+   "drug": "Ceftriaxone",
+   "n": "Ceftriaxone Sandoz",
+   "co": "Sandoz",
+   "form": "vials 500 mg and 1 g, separate packs for vein and muscle",
+   "src": [
+    15
+   ]
+  },
+  {
+   "drug": "Ceftriaxone",
+   "n": "Cefaxone",
+   "co": "Pharco B",
+   "form": "vials 500 mg, 1 g and 2 g",
+   "src": [
+    17,
+    15
+   ]
+  },
+  {
+   "drug": "Cefotaxime",
+   "n": "Cefotax",
+   "co": "EIPICO",
+   "form": "vials 250 mg, 500 mg, 1 g and 2 g",
+   "src": [
+    16
+   ]
+  },
+  {
+   "drug": "Cefotaxime",
+   "n": "Claforan",
+   "co": "Sanofi",
+   "form": "vial 250 mg",
+   "src": [
+    18
+   ]
+  }
+ ],
+ "egypt_note": "",
+ "glance": {
+  "Pregnancy": "Suitable if needed",
+  "Breastfeeding": "Compatible",
+  "Ramadan": "Injections do not break the fast; do not delay a dose, and an ill patient should not fast"
+ },
+ "fix": [
+  {
+   "old": "Calcium-containing infusions (ceftriaxone, neonates); minor effect on warfarin.",
+   "new": "**Calcium-containing infusions:** never mixed or run together with ceftriaxone, at any age. A neonate who needs intravenous calcium must not have ceftriaxone at all. **Warfarin** and similar drugs: the INR can rise, so monitor it.",
+   "why": "The page limits the calcium warning to neonates. The UK product information forbids mixing or simultaneous infusion at any age, even through different lines, and asks for close INR monitoring with oral anticoagulants.",
+   "src": [
+    2,
+    3
+   ]
+  }
+ ],
+ "absorb": [
+  "- **Pregnancy:** safe."
+ ],
+ "sources": [
+  {
+   "title": "Egyptian Drug Authority newsletter 156, January 2023 (ceftriaxone and cefotaxime)",
+   "url": "https://edaegypt.gov.eg/media/yfbdowoa/156-newsletter-hundred-fifty-six-january-2023-v3.pdf",
+   "opened": true
+  },
+  {
+   "title": "Egyptian Drug Authority: letter to professionals, cefotaxime, December 2022",
+   "url": "https://edaegypt.gov.eg/media/v0dkrmha/dhpc-cefotaxime.pdf",
+   "opened": true
+  },
+  {
+   "title": "Ceftriaxone 2 g powder for injection, SmPC (Synchrony), emc",
+   "url": "https://www.medicines.org.uk/emc/product/15078/smpc",
+   "opened": true
+  },
+  {
+   "title": "Egyptian Drug Authority newsletter 148, May 2022 (ceftriaxone)",
+   "url": "https://edaegypt.gov.eg/media/poumolqf/148-newsletter-hundred-forty-eight-may-2022.pdf",
+   "opened": true
+  },
+  {
+   "title": "Cefotaxime 1 g powder for injection, SmPC (Reig Jofre), emc",
+   "url": "https://www.medicines.org.uk/emc/product/100184/smpc",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta al-Misriyyah, fatwa 12661, injections",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/12661",
+   "opened": true
+  },
+  {
+   "title": "NHS SPS: optimising medicines during fasting",
+   "url": "https://www.sps.nhs.uk/articles/optimising-medicines-during-fasting/",
+   "opened": true
+  },
+  {
+   "title": "UKTIS bumps: cephalosporin antibiotics",
+   "url": "https://medicinesinpregnancy.org/leaflets-a-z/cephalosporins/",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: ceftriaxone (TGA B1, old FDA B)",
+   "url": "https://www.drugs.com/pregnancy/Ceftriaxone.html",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: cefotaxime (TGA B1, old FDA B)",
+   "url": "https://Drugs.com/pregnancy/cefotaxime.html",
+   "opened": true
+  },
+  {
+   "title": "LactMed: ceftriaxone (Drugs.com copy)",
+   "url": "https://www.drugs.com/breastfeeding/ceftriaxone.html",
+   "opened": true
+  },
+  {
+   "title": "LactMed: cefotaxime (Drugs.com copy)",
+   "url": "https://www.drugs.com/breastfeeding/cefotaxime.html",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "Egyptian National Antimicrobial Formulary 2023, Egyptian Drug Authority",
+   "url": "https://www.edaegypt.gov.eg/media/qzvhzsrl/egyptian-national-antimicrobial-formulary-2023-v1.pdf",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Rocephin",
+   "url": "https://dwaprices.com/med.php?id=9939",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Ceftriaxone Sandoz and its equivalents",
+   "url": "https://dwaprices.com/med.php?id=2289",
+   "opened": true
+  },
+  {
+   "title": "EIPICO product list 2021",
+   "url": "https://www.cphi-online.com/EIPICO%20PRODUCTS%202021%20PDF-file115496.pdf",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Cefaxone",
+   "url": "https://dwaprices.com/med.php?id=2216",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Claforan",
+   "url": "https://dwaprices.com/med.php?id=16435",
+   "opened": true
+  }
+ ],
+ "unsure": [
+  "The UK product information opened for cefotaxime has a garbled sentence on kidney impairment (limit 5 ml/min); the Egyptian formulary limit of 20 ml/min is given beside it.",
+  "The Egyptian Drug Authority newsletter advises a sensitivity test before each dose; UK product information does not ask for one.",
+  "Claforan: only the 250 mg vial was seen on an opened page; larger vials probably exist."
+ ]
+}

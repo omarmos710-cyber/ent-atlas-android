@@ -1,0 +1,61 @@
+{
+ "id": "dr_glyco",
+ "admin": [
+  {"t": "**Glycopyrronium and food:** give at least 1 hour before or 2 hours after a meal, or always at the same time in relation to meals. Avoid fatty food, because food cuts absorption sharply.", "src": [0]},
+  {"t": "**Giving the solution:** measure with the oral syringe supplied. It may go down a nasogastric or PEG tube; flush with 10 ml of water.", "src": [0]},
+  {"t": "**Do not swap products** microgram for microgram: another glycopyrronium product needs its own dose.", "src": [0]},
+  {"t": "**Hyoscine patch:** press it on clean, dry, hairless skin behind the ear. Change it every 3 days, using the other ear. Wash the hands after touching it, and keep them away from the eyes.", "src": [1]},
+  {"t": "**Part of a patch:** the leaflet says not to cut it. Children's hospitals do cut it, outside the licence, because there is no other option; mark halves or quarters with a pen first.", "src": [1, 2, 3]},
+  {"t": "**Heat:** both drugs reduce sweating. Keep the child cool. With fever or very hot weather, stop glycopyrronium, remove the patch and cool the child.", "src": [0, 4]}
+ ],
+ "ramadan": [
+  {"name": "Glycopyrronium", "v": "care", "label": "Three doses do not fit", "note": "It is swallowed, and the licence gives only a three-times-daily regimen, away from meals. Most patients are young children or have severe neurological disease, for whom fasting is seldom in question.", "src": [0, 5]},
+  {"name": "Hyoscine patch", "v": "ok", "label": "Fast not broken", "note": "The Fiqh Academy rules that skin patches do not break the fast. One patch lasts 3 days.", "src": [6, 1]}
+ ],
+ "ramadan_more": [{"t": "**Summer fasting:** less sweating and no fluids together raise the risk of overheating. A patient on either drug should stay out of the heat.", "src": [0, 4]}],
+ "preg": [
+  {"name": "Glycopyrronium", "v": "no", "label": "Avoid", "note": "The product information for the drooling solution forbids it. There are no controlled human data. Australian category B3.", "src": [0, 7]},
+  {"name": "Hyoscine patch", "v": "care", "label": "Only if benefit outweighs risk", "note": "No drug-related risk has been found, but data are limited. Avoid it in severe pre-eclampsia, because seizures have occurred. Australian category B2.", "src": [8, 1]}
+ ],
+ "lact": [
+  {"name": "Glycopyrronium", "v": "care", "label": "Avoid regular use", "note": "The product information forbids it. LactMed notes that the baby is unlikely to absorb it, but long-term oral use may reduce the milk supply.", "src": [0, 9]},
+  {"name": "Hyoscine patch", "v": "care", "label": "Avoid regular use", "note": "There are no published milk levels. Long-term use may reduce the milk supply.", "src": [10, 1]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Neither drug is among those assessed in the CPIC guideline, and the product information gives no warning.", "src": [11, 0, 1]},
+  {"name": "High blood pressure", "v": "care", "label": "Caution", "note": "The product information for glycopyrronium asks for caution, because it raises the heart rate.", "src": [0]},
+  {"name": "Diabetes", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [0, 1]},
+  {"name": "Kidney disease", "v": "care", "label": "Reduce, or avoid if severe", "note": "Glycopyrronium: cut the dose by about 30% at eGFR 30 to 89; contraindicated below 30 and in dialysis. Hyoscine: use with caution.", "src": [0, 1]},
+  {"name": "Liver disease", "v": "care", "label": "Caution with hyoscine", "note": "Glycopyrronium has not been studied, but a relevant rise in exposure is not expected. Hyoscine: use with caution.", "src": [0, 1]},
+  {"name": "Glaucoma", "v": "no", "label": "Avoid both", "note": "Glaucoma is a contraindication to glycopyrronium and to the hyoscine patch.", "src": [0, 1]},
+  {"name": "Myasthenia gravis", "v": "no", "label": "Avoid glycopyrronium", "note": "It is a contraindication in the product information.", "src": [0]},
+  {"name": "Epilepsy", "v": "care", "label": "Caution with hyoscine", "note": "Seizures have been reported with the patch.", "src": [1]},
+  {"name": "Urinary or bowel obstruction", "v": "no", "label": "Avoid glycopyrronium", "note": "Urinary retention, pyloric stenosis, ileus and a history of bowel obstruction are contraindications. With hyoscine, use caution, also in prostate disease.", "src": [0, 1]}
+ ],
+ "cond_more": [{"t": "**Botulinum toxin, sedating antihistamines and tricyclics** add to the anticholinergic effect; use them together with caution. Glycopyrronium must not be combined with solid potassium chloride tablets.", "src": [0]}],
+ "egypt": [],
+ "egypt_note": "No brand of oral glycopyrronium or of the hyoscine hydrobromide patch could be confirmed on the Egyptian market. Hyoscine butylbromide (Buscopan, Hyospasmol, Farcorelaxin and others) is a different drug, an antispasmodic, and does not replace the patch.",
+ "glance": {"Pregnancy": "Glycopyrronium: avoid; hyoscine patch: only if the benefit outweighs the risk", "Breastfeeding": "Avoid regular use of both; they may reduce the milk supply", "Ramadan": "Glycopyrronium three times a day does not fit the night; the hyoscine patch does not break the fast"},
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {"title": "Glycopyrronium 320 micrograms/ml oral solution (Sialanar), SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/2301/smpc", "opened": true},
+  {"title": "Scopoderm 1.5 mg patch, product information, emc", "url": "https://www.medicines.org.uk/emc/product/13379/smpc", "opened": true},
+  {"title": "NHS SPS: cutting or masking transdermal patches", "url": "https://sps.nhs.uk/articles/cutting-or-masking-transdermal-patches-safely/", "opened": true},
+  {"title": "Alder Hey: hyoscine patch for drooling, leaflet", "url": "https://alderhey.nhs.uk/wp-content/uploads/2023/06/Hyoscine-Hydrobromide-Patch-for-Drooling-PIAG-434.pdf", "opened": true},
+  {"title": "MHRA Drug Safety Update 2023: hyoscine patches and hyperthermia", "url": "https://gov.uk/drug-safety-update/hyoscine-hydrobromide-patches-scopoderm-1-dot-5mg-patch-or-scopoderm-tts-patch-risk-of-anticholinergic-side-effects-including-hyperthermia", "opened": true},
+  {"title": "Aadil et al., BMJ 2004", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001", "opened": true},
+  {"title": "International Islamic Fiqh Academy, resolution 93, 1997", "url": "https://iifa-aifi.org/en/32535.html", "opened": true},
+  {"title": "Drugs.com pregnancy: glycopyrrolate (TGA B3)", "url": "https://www.drugs.com/pregnancy/glycopyrrolate.html", "opened": true},
+  {"title": "Drugs.com pregnancy: scopolamine (TGA B2)", "url": "https://www.drugs.com/pregnancy/scopolamine.html", "opened": true},
+  {"title": "LactMed: glycopyrrolate", "url": "https://www.ncbi.nlm.nih.gov/books/NBK501480/", "opened": true},
+  {"title": "LactMed: scopolamine (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/scopolamine.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Dwaprices: hyoscine butylbromide brands", "url": "https://dwaprices.com/med.php?id=20630", "opened": true}
+ ],
+ "unsure": [
+  "Glycopyrronium or glycopyrrolate on the Egyptian market (any form) and hyoscine hydrobromide patches: no page found.",
+  "Whether both glycopyrronium drooling products (Sialanar and the 1 mg/5 ml solution) give the same food advice: only the first was opened.",
+  "The emc page for Scopoderm carries patient-leaflet style text; no separate statement on kidney or liver dose was found."
+ ]
+}

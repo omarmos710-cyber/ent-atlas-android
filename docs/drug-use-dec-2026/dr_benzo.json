@@ -1,0 +1,81 @@
+{
+ "id": "dr_benzo",
+ "admin": [
+  {"t": "**Elderly or frail patients:** start with half the usual adult dose.", "src": [0, 1]},
+  {"t": "**Alcohol and opioids:** none with the drug. The combination can stop breathing.", "src": [1, 2]},
+  {"t": "**Length:** agree the stop date before the first tablet. The limit in the product information is 4 weeks including the taper; for vertigo a few days are enough.", "src": [0, 1]},
+  {"t": "**After regular use:** reduce gradually. Sudden stopping can cause withdrawal symptoms and convulsions.", "src": [0, 2]}
+ ],
+ "ramadan": [
+  {"name": "", "v": "care", "label": "One dose after Iftar", "note": "Swallowed, so between sunset and dawn. For the short time it is needed, a single dose at bedtime uses its sedation. Do not squeeze three daily doses into the night.", "src": [3]}
+ ],
+ "ramadan_more": [
+  {"t": "**Violent vertigo with vomiting:** the patient is ill, needs fluids and should not fast. An injection in hospital does not itself break the fast.", "src": [4, 5]},
+  {"t": "**Clonazepam taken for epilepsy:** never miss or delay a dose for the fast.", "src": [4]}
+ ],
+ "preg": [
+  {"name": "", "v": "care", "label": "Only for a compelling reason", "note": "The UK product information contraindicates diazepam and lorazepam in pregnancy unless there is a compelling reason, and the Egyptian formulary advises against diazepam, mainly in the first and third trimesters. Late use can leave the newborn floppy, sleepy or in withdrawal. Australian category C for diazepam and lorazepam, B3 for clonazepam.", "src": [0, 1, 2, 6, 7, 8, 9]}
+ ],
+ "preg_more": [
+  {"t": "**A patient already taking one regularly:** do not stop it suddenly; weigh the risk and plan the change.", "src": [10, 0]}
+ ],
+ "lact": [
+  {"name": "Lorazepam", "v": "care", "label": "Preferred if one is needed", "note": "It acts for a shorter time, so it builds up less in the baby. Watch for drowsiness and poor feeding. The product information advises against use.", "src": [11, 1]},
+  {"name": "Diazepam", "v": "care", "label": "One or two doses only", "note": "One or two doses are not a significant risk to a healthy baby born at term. Repeated doses build up and cause sedation and weight loss.", "src": [11, 12, 10]},
+  {"name": "Clonazepam", "v": "care", "label": "Avoid long use", "note": "Its long half-life lets it build up; breathing pauses have been reported in babies.", "src": [11, 13]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "None of the three is in the risk table of the CPIC guideline, and none of the product information gives a warning.", "src": [14, 0, 1, 2]},
+  {"name": "High blood pressure", "v": "ok", "label": "Suitable", "note": "The product information gives no caution for the condition. Blood pressure drugs may act more strongly with lorazepam or clonazepam.", "src": [0, 1, 2]},
+  {"name": "Diabetes", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [0, 1, 2]},
+  {"name": "Kidney disease", "v": "care", "label": "Use a lower dose", "note": "Diazepam: reduce the dose, above all in severe disease. Lorazepam: a lower dose may be enough. Clonazepam: caution.", "src": [0, 1, 2]},
+  {"name": "Liver disease", "v": "no", "label": "Never in severe disease", "note": "All three are contraindicated in severe liver disease because they can bring on encephalopathy. Reduce the dose in milder disease.", "src": [0, 1, 2]},
+  {"name": "Sleep apnoea", "v": "no", "label": "Contraindicated", "note": "A contraindication for all three.", "src": [0, 1, 2]},
+  {"name": "Myasthenia gravis", "v": "no", "label": "Contraindicated", "note": "A contraindication for all three.", "src": [0, 1, 2]},
+  {"name": "Chronic lung disease", "v": "care", "label": "Avoid if severe", "note": "Severe respiratory failure is a contraindication. In milder chronic disease use a lower dose.", "src": [0, 2]},
+  {"name": "Epilepsy", "v": "care", "label": "Never stop suddenly", "note": "Sudden withdrawal can cause convulsions.", "src": [0, 2]}
+ ],
+ "cond_more": [
+  {"t": "**Narrow-angle glaucoma:** caution with lorazepam in an acute attack.", "src": [1]},
+  {"t": "**Acute porphyria:** diazepam is contraindicated.", "src": [0]}
+ ],
+ "egypt": [
+  {"drug": "Diazepam", "n": "Valpam", "co": "Amoun", "form": "tablets 2 and 5 mg; ampoules 5 mg/ml; syrup 2 mg/5 ml", "src": [15]},
+  {"drug": "Diazepam", "n": "Neuril", "co": "Memphis", "form": "tablets 2 and 5 mg; ampoules 10 mg/2 ml", "src": [16]},
+  {"drug": "Diazepam", "n": "Valium", "co": "", "form": "tablets 10 mg", "src": [15]},
+  {"drug": "Clonazepam", "n": "Rivotril", "co": "Roche", "form": "tablets 0.5 and 2 mg; oral drops 2.5 mg/ml", "src": [17]},
+  {"drug": "Clonazepam", "n": "Amotril", "co": "Amoun", "form": "tablets 0.5 and 2 mg", "src": [18]},
+  {"drug": "Clonazepam", "n": "Apetryl", "co": "", "form": "tablets 0.5 and 2 mg", "src": [17]},
+  {"drug": "Lorazepam", "n": "Apo-lorazepam", "co": "Apotex", "form": "tablets 2 mg", "src": [19]}
+ ],
+ "egypt_note": "",
+ "glance": {"Pregnancy": "Only for a compelling reason", "Breastfeeding": "One or two doses at most; lorazepam preferred if one is needed", "Ramadan": "One dose after Iftar; do not fast during a violent attack"},
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {"title": "Diazepam 5 mg tablets, SmPC (Milpharm), emc", "url": "https://www.medicines.org.uk/emc/product/102835/smpc", "opened": true},
+  {"title": "Lorazepam 1 mg tablets, SmPC (Genus), emc", "url": "https://www.medicines.org.uk/emc/product/6137/smpc", "opened": true},
+  {"title": "Clonazepam 0.5 mg tablets, SmPC (Roma), emc", "url": "https://www.medicines.org.uk/emc/product/101985/smpc", "opened": true},
+  {"title": "Aadil et al., BMJ 2004", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001", "opened": true},
+  {"title": "NHS SPS: optimising medicines during fasting", "url": "https://www.sps.nhs.uk/articles/optimising-medicines-during-fasting/", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah: injections and fasting (12661)", "url": "https://www.dar-alifta.org/ar/fatwa/details/12661", "opened": true},
+  {"title": "Egyptian Drug Authority: National Drug Formulary, nervous system, 2025", "url": "https://edaegypt.gov.eg/media/yr5frccu/nervous-system-2025.pdf", "opened": true},
+  {"title": "Drugs.com pregnancy: diazepam (TGA C)", "url": "https://www.drugs.com/pregnancy/diazepam.html", "opened": true},
+  {"title": "Drugs.com pregnancy: lorazepam (TGA C)", "url": "https://www.drugs.com/pregnancy/lorazepam.html", "opened": true},
+  {"title": "Drugs.com pregnancy: clonazepam (TGA B3)", "url": "https://www.drugs.com/pregnancy/clonazepam.html", "opened": true},
+  {"title": "NHS: diazepam in pregnancy and breastfeeding", "url": "https://www.nhs.uk/medicines/diazepam/pregnancy-breastfeeding-and-fertility-while-taking-diazepam", "opened": true},
+  {"title": "NHS SPS: benzodiazepines during breastfeeding", "url": "https://www.sps.nhs.uk/articles/using-benzodiazepines-during-breastfeeding/", "opened": true},
+  {"title": "LactMed: diazepam (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/diazepam.html", "opened": true},
+  {"title": "LactMed: clonazepam (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/clonazepam.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Dwaprices: Valpam 2 mg and its equivalents", "url": "https://www.dwaprices.com/med.php?id=28924", "opened": true},
+  {"title": "Dwaprices: Neuril", "url": "https://www.dwaprices.com/med.php?id=8738", "opened": true},
+  {"title": "Dwaprices: Rivotril and its equivalents", "url": "https://dwaprices.com/med.php?id=9926", "opened": true},
+  {"title": "Dwaprices: Amotril", "url": "https://www.dwaprices.com/med.php?id=623", "opened": true},
+  {"title": "Dwaprices: Apo-lorazepam", "url": "https://www.dwaprices.com/med.php?id=871", "opened": true}
+ ],
+ "unsure": [
+  "CPIC: the supplement with the full list of reviewed drugs could not be opened; the main table does not name diazepam, lorazepam or clonazepam.",
+  "Whether to take the tablets with food: the product information opened says nothing, so nothing is stated."
+ ]
+}

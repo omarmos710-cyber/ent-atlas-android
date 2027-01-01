@@ -1,0 +1,349 @@
+{
+ "id": "dr_penv",
+ "admin": [
+  {
+   "t": "**Penicillin V and food:** swallow it with water at least 30 minutes before food or 2 hours after it. The Egyptian national formulary says 1 hour before. Food lowers absorption slightly.",
+   "src": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "t": "**Penicillin V units:** 250 mg is 400,000 units. So a 1 million unit tablet is about 625 mg, a 1.5 million unit tablet about 940 mg, and 5 ml of the 400,000 unit suspension is 250 mg.",
+   "src": [
+    3,
+    4
+   ]
+  },
+  {
+   "t": "**Penicillin V is not enough** when the patient is vomiting or severely ill: absorption is unreliable, so give an injection.",
+   "src": [
+    0,
+    2
+   ]
+  },
+  {
+   "t": "**Benzylpenicillin units:** 600 mg is 1 million units, so a 1.2 g dose is two of the usual Egyptian vials.",
+   "src": [
+    5,
+    2
+   ]
+  },
+  {
+   "t": "**Benzylpenicillin by vein:** inject slowly, doses above 1.2 g no faster than 300 mg a minute, or infuse over 15 to 30 minutes. Fast injection can cause seizures. Do not mix it with other drugs or with lactated Ringer solution.",
+   "src": [
+    5,
+    2
+   ]
+  },
+  {
+   "t": "**Before the injection:** the Egyptian national formulary requires a hypersensitivity test. Watch the patient for 30 minutes, with adrenaline ready.",
+   "src": [
+    2,
+    5
+   ]
+  }
+ ],
+ "ramadan": [
+  {
+   "name": "Penicillin V",
+   "v": "care",
+   "label": "Twice daily for sore throat",
+   "note": "It is swallowed, so it is taken only between sunset and dawn. For adult sore throat NICE accepts 1 g twice daily, and the Egyptian formulary 500 mg two or three times daily. Four daily doses do not fit.",
+   "src": [
+    6,
+    2,
+    7,
+    0
+   ]
+  },
+  {
+   "name": "Benzylpenicillin",
+   "v": "care",
+   "label": "Do not delay for the fast",
+   "note": "Injections into muscle or vein do not break the fast (Dar al-Ifta). A patient who needs it is ill and should not fast.",
+   "src": [
+    8,
+    9
+   ]
+  }
+ ],
+ "ramadan_more": [
+  {
+   "t": "**Timing on an empty stomach:** one dose at sunset, 30 minutes before the main meal, and one 30 minutes before Suhoor.",
+   "src": [
+    0,
+    6
+   ]
+  },
+  {
+   "t": "**Children with sore throat:** the Egyptian formulary lists 250 mg (under 27 kg) or 500 mg (27 kg and over) two or three times daily for 10 days.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "**Other infections:** the licensed treatment dose is every 6 hours. Do not squeeze four doses into the night; advise against fasting until better.",
+   "src": [
+    0,
+    9
+   ]
+  }
+ ],
+ "preg": [
+  {
+   "name": "",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "Both are safe: long use has shown no harm to the baby. Australian category A; old US letter B.",
+   "src": [
+    10,
+    11,
+    12
+   ]
+  }
+ ],
+ "lact": [
+  {
+   "name": "",
+   "v": "ok",
+   "label": "Compatible",
+   "note": "Both reach the milk in small amounts. Watch the baby for loose stools, thrush or a rash.",
+   "src": [
+    11,
+    13,
+    14
+   ]
+  }
+ ],
+ "cond": [
+  {
+   "name": "G6PD deficiency",
+   "v": "ok",
+   "label": "No warning",
+   "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.",
+   "src": [
+    0,
+    1,
+    5,
+    15
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information gives no caution. High doses of benzylpenicillin add sodium, 38.6 mg in each 600 mg vial.",
+   "src": [
+    0,
+    5
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "Chemical urine tests can give a false positive for glucose; use an enzymatic test. Intramuscular benzylpenicillin may be absorbed late.",
+   "src": [
+    1,
+    5
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "care",
+   "label": "Reduce if severe",
+   "note": "Penicillin V: lengthen the interval to 8 to 12 hours. Benzylpenicillin in adults: 3 to 6 g a day at a clearance of 10 to 30 ml/min, 1.2 to 3 g a day below 10. High levels cause encephalopathy and seizures.",
+   "src": [
+    0,
+    5
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "ok",
+   "label": "No change if kidneys are normal",
+   "note": "Adjust only when liver and kidney failure occur together.",
+   "src": [
+    0,
+    5
+   ]
+  },
+  {
+   "name": "Epilepsy",
+   "v": "care",
+   "label": "Caution at high dose",
+   "note": "Benzylpenicillin can cause seizures, above all at 12 g a day or more or with poor kidney function.",
+   "src": [
+    5,
+    0
+   ]
+  },
+  {
+   "name": "Heart disease",
+   "v": "care",
+   "label": "Watch electrolytes",
+   "note": "High doses of benzylpenicillin carry sodium. In severe heart disease, or after 5 days of high doses, check electrolytes.",
+   "src": [
+    5
+   ]
+  },
+  {
+   "name": "Asthma",
+   "v": "care",
+   "label": "Caution",
+   "note": "Take a careful allergy history: the product information asks for caution in asthma and marked allergy.",
+   "src": [
+    0,
+    2
+   ]
+  }
+ ],
+ "egypt": [
+  {
+   "drug": "Penicillin V",
+   "n": "Ospen",
+   "co": "Sandoz",
+   "form": "tablets 1 and 1.5 million units; suspension 400,000 units/5 ml",
+   "src": [
+    4
+   ]
+  },
+  {
+   "drug": "Benzylpenicillin",
+   "n": "Aqua-pen",
+   "co": "CID, Misr",
+   "form": "vial 1 million units",
+   "src": [
+    16
+   ]
+  },
+  {
+   "drug": "Benzylpenicillin",
+   "n": "Benzyl penicillin",
+   "co": "Misr",
+   "form": "vial 1 million units",
+   "src": [
+    17
+   ]
+  },
+  {
+   "drug": "Benzylpenicillin",
+   "n": "Solupen",
+   "co": "",
+   "form": "vial 1 million units",
+   "src": [
+    16,
+    17
+   ]
+  }
+ ],
+ "egypt_note": "",
+ "glance": {
+  "Pregnancy": "Suitable",
+  "Breastfeeding": "Compatible",
+  "Ramadan": "Penicillin V 1 g twice daily for adult sore throat fits the night; injections do not break the fast"
+ },
+ "fix": [],
+ "absorb": [
+  "- **Pregnancy:** both are safe."
+ ],
+ "sources": [
+  {
+   "title": "Phenoxymethylpenicillin 250 mg tablets, SmPC (Flamingo), emc",
+   "url": "https://www.medicines.org.uk/emc/product/15480/smpc",
+   "opened": true
+  },
+  {
+   "title": "Phenoxymethylpenicillin 250 mg film-coated tablets, SmPC (Brown & Burk), emc",
+   "url": "https://www.medicines.org.uk/emc/product/10628/smpc",
+   "opened": true
+  },
+  {
+   "title": "Egyptian National Antimicrobial Formulary 2023, Egyptian Drug Authority",
+   "url": "https://www.edaegypt.gov.eg/media/qzvhzsrl/egyptian-national-antimicrobial-formulary-2023-v1.pdf",
+   "opened": true
+  },
+  {
+   "title": "Penicillin V potassium tablets, DailyMed (250 mg = 400,000 units)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=609c3e26-9220-4f3c-b393-a2b41b68de6c",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Ospen and its equivalents",
+   "url": "https://dwaprices.com/med.php?id=9410",
+   "opened": true
+  },
+  {
+   "title": "Benzylpenicillin sodium 600 mg powder for injection, SmPC (Sandoz), emc",
+   "url": "https://www.medicines.org.uk/emc/product/13988/smpc",
+   "opened": true
+  },
+  {
+   "title": "NICE NG84: acute sore throat",
+   "url": "https://www.nice.org.uk/guidance/NG84/chapter/recommendations",
+   "opened": true
+  },
+  {
+   "title": "Aadil et al., BMJ 2004",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta al-Misriyyah, fatwa 12661, injections",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/12661",
+   "opened": true
+  },
+  {
+   "title": "NHS SPS: optimising medicines during fasting",
+   "url": "https://www.sps.nhs.uk/articles/optimising-medicines-during-fasting/",
+   "opened": true
+  },
+  {
+   "title": "UKTIS bumps: penicillin antibiotics",
+   "url": "https://www.medicinesinpregnancy.org/leaflets-a-z/amoxicillin",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: penicillin V (TGA A, old FDA B)",
+   "url": "https://www.drugs.com/pregnancy/penicillin.html",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: penicillin G sodium (TGA A, old FDA B)",
+   "url": "https://drugs.com/pregnancy/penicillin-g-sodium.html",
+   "opened": true
+  },
+  {
+   "title": "LactMed: penicillin G (Drugs.com copy)",
+   "url": "https://drugs.com/breastfeeding/penicillin-g.html",
+   "opened": true
+  },
+  {
+   "title": "HSE Ireland: antimicrobial safety in pregnancy and lactation",
+   "url": "https://www.hse.ie/eng/services/publications/clinical-strategy-and-programmes/antimicrobial-safety-in-pregnancy-and-lactation.pdf",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Aqua-pen",
+   "url": "https://dwaprices.com/med.php?id=910",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Benzyl penicillin, Misr",
+   "url": "https://dwaprices.com/med.php?id=1405",
+   "opened": true
+  }
+ ],
+ "unsure": [
+  "UK product information gives 30 minutes before food for penicillin V, the Egyptian formulary 1 hour: both are quoted.",
+  "Suhoor and sunset timing of the 1 g twice-daily dose is worked out from the food rule; no source tested it in Ramadan.",
+  "Company of Solupen not shown on the pages opened. Dwaprices lists Aqua-pen as \"Misr > cid\"."
+ ]
+}

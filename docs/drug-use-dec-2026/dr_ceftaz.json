@@ -1,0 +1,279 @@
+{
+ "id": "dr_ceftaz",
+ "admin": [
+  {
+   "t": "**By vein:** infuse over 15 to 30 minutes in at least 50 ml, or inject slowly over 3 to 5 minutes.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "t": "**Into muscle:** deep into the buttock or the outer thigh, 1 g in 3 ml. The 2 g dose goes by vein.",
+   "src": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "t": "**Mixing:** gas is released as the powder dissolves and the pressure rises. Wait until the solution is clear before venting the vial.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "t": "**Do not dissolve** it in sodium bicarbonate. Do not put it in one line with an aminoglycoside, and flush the line between it and vancomycin.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "t": "**Before the first dose:** ask about reactions to any beta-lactam, above all anaphylaxis.",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "ramadan": [
+  {
+   "name": "",
+   "v": "care",
+   "label": "Do not delay for the fast",
+   "note": "Injections into a vein or muscle do not break the fast (Dar al-Ifta). The patient has a serious infection and should not fast; the days are made up later. Keep the 8 hour interval.",
+   "src": [
+    5,
+    6,
+    4
+   ]
+  }
+ ],
+ "preg": [
+  {
+   "name": "",
+   "v": "ok",
+   "label": "Suitable if needed",
+   "note": "Use it when needed: most studies of cephalosporins show no harm to the baby, though data on this drug are few. Australian category B1; the Egyptian formulary lists letter B.",
+   "src": [
+    7,
+    4,
+    3,
+    1
+   ]
+  }
+ ],
+ "lact": [
+  {
+   "name": "",
+   "v": "ok",
+   "label": "Compatible",
+   "note": "Low amounts reach the milk and no effect on the baby is expected. Watch for loose stools or thrush.",
+   "src": [
+    4,
+    8
+   ]
+  }
+ ],
+ "cond": [
+  {
+   "name": "G6PD deficiency",
+   "v": "ok",
+   "label": "No warning",
+   "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.",
+   "src": [
+    4,
+    0,
+    9
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information gives no caution. Each gram holds about 52 mg of sodium.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "Copper urine tests can give a false positive for glucose; use an enzymatic test.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "care",
+   "label": "Reduce at 50 ml/min and below",
+   "note": "After a first dose of 1 g: 1 g every 12 hours at 31 to 50 ml/min, 1 g once daily at 16 to 30, 500 mg once daily at 6 to 15, 500 mg every 48 hours below 5. In severe infection the unit dose may be raised by half.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "ok",
+   "label": "No change if mild or moderate",
+   "note": "Severe liver disease has not been studied; monitor closely.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "name": "Epilepsy",
+   "v": "care",
+   "label": "Caution",
+   "note": "Tremor, myoclonus, seizures and coma follow when the dose is not reduced in kidney disease.",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "cond_more": [
+  {
+   "t": "**Over 80 years:** the daily dose should not normally pass 3 g. This matters in necrotising otitis externa.",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "egypt": [
+  {
+   "drug": "",
+   "n": "Fortum",
+   "co": "GlaxoSmithKline",
+   "form": "vials 500 mg and 1 g",
+   "src": [
+    10,
+    11
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Cefidime",
+   "co": "EIPICO",
+   "form": "vials 250 mg, 500 mg, 1 g and 2 g",
+   "src": [
+    12,
+    11
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Fortazedim",
+   "co": "Medical Union Pharmaceuticals",
+   "form": "vials 250 mg, 500 mg and 1 g",
+   "src": [
+    11
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Ceftidin",
+   "co": "Kahira",
+   "form": "vials 500 mg and 1 g",
+   "src": [
+    13,
+    11
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Cefzim",
+   "co": "",
+   "form": "vials 250 mg, 500 mg, 1 g and 2 g",
+   "src": [
+    11
+   ]
+  }
+ ],
+ "egypt_note": "",
+ "glance": {
+  "Pregnancy": "Suitable if needed",
+  "Breastfeeding": "Compatible",
+  "Ramadan": "Injections do not break the fast; do not delay a dose, and the patient should not fast"
+ },
+ "fix": [],
+ "absorb": [
+  "- **Pregnancy:** use if needed."
+ ],
+ "sources": [
+  {
+   "title": "Ceftazidime 1 g powder for injection, SmPC (hameln), emc",
+   "url": "https://www.medicines.org.uk/emc/product/101952/smpc",
+   "opened": true
+  },
+  {
+   "title": "Egyptian National Antimicrobial Formulary 2023, Egyptian Drug Authority",
+   "url": "https://www.edaegypt.gov.eg/media/qzvhzsrl/egyptian-national-antimicrobial-formulary-2023-v1.pdf",
+   "opened": true
+  },
+  {
+   "title": "Fortum 1 g powder for injection, SmPC, HPRA Ireland",
+   "url": "https://assets.hpra.ie/products/Human/24401/Licence_PA23311-001-002_09122024120649.pdf",
+   "opened": true
+  },
+  {
+   "title": "Ceftazidime AFT product information, Australia (category B1)",
+   "url": "https://www.safetyandquality.gov.au/medicine-finder/ceftazidime-aft-powder-for-injection",
+   "opened": true
+  },
+  {
+   "title": "Ceftazidime 1 g powder for injection, SmPC (Wockhardt), emc",
+   "url": "https://www.medicines.org.uk/emc/product/6346/smpc",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta al-Misriyyah, fatwa 12661, injections",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/12661",
+   "opened": true
+  },
+  {
+   "title": "NHS SPS: optimising medicines during fasting",
+   "url": "https://www.sps.nhs.uk/articles/optimising-medicines-during-fasting/",
+   "opened": true
+  },
+  {
+   "title": "UKTIS bumps: cephalosporin antibiotics",
+   "url": "https://medicinesinpregnancy.org/leaflets-a-z/cephalosporins/",
+   "opened": true
+  },
+  {
+   "title": "LactMed: ceftazidime (Drugs.com copy)",
+   "url": "https://www.drugs.com/breastfeeding/ceftazidime.html",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "Egyptian Drug Store: Fortum 1 g, GSK",
+   "url": "https://egyptiandrugstore.com/fortum-1-gm-ceftazidime-vial-p2115",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Fortazedim and its equivalents",
+   "url": "https://www.dwaprices.com/med.php?id=19339",
+   "opened": true
+  },
+  {
+   "title": "EIPICO product list 2021",
+   "url": "https://www.cphi-online.com/EIPICO%20PRODUCTS%202021%20PDF-file115496.pdf",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Ceftidin",
+   "url": "https://www.dwaprices.com/med.php?id=2284",
+   "opened": true
+  }
+ ],
+ "unsure": [
+  "The slow injection time of 3 to 5 minutes comes from the Egyptian formulary; the UK and Irish product information opened give no time.",
+  "Company of Cefzim not shown on the pages opened."
+ ]
+}

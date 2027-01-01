@@ -1,0 +1,65 @@
+{
+ "id": "dr_botox",
+ "admin": [
+  {"t": "**Reconstitute:** only with preservative-free 0.9% sodium chloride. Let it run in gently and do not shake, because bubbles and agitation damage the toxin. If the vacuum does not pull the fluid in, discard the vial.", "src": [0]},
+  {"t": "**Storage:** Botox and Dysport are kept in the fridge; Xeomin keeps below 25 °C. Once mixed, use at once, or within 24 hours at 2 to 8 °C. One vial, one patient, one session.", "src": [0, 1, 2]},
+  {"t": "**Vocal fold injection:** patient sitting, neck slightly extended, 27-gauge EMG needle through the cricothyroid membrane. Ask for a long \"ee\" and inject where the muscle signal is strongest.", "src": [3]},
+  {"t": "**After a laryngeal injection:** nothing to eat or drink until the throat is no longer numb (1 to 2 hours). For the next days, small sips and small bites with the chin tucked down.", "src": [4]},
+  {"t": "**Salivary glands (Xeomin):** needle of 27 to 30 gauge, under ultrasound (preferred in adults, required in children). Leave at least 16 weeks between sessions.", "src": [2]},
+  {"t": "**Waste:** autoclave used vials and syringes or inactivate them with dilute hypochlorite. Have adrenaline at hand for anaphylaxis.", "src": [0, 1]}
+ ],
+ "ramadan": [{"name": "", "v": "ok", "label": "Fast not broken", "note": "Dar al-Ifta rules that injections into skin or muscle do not break the fast. The dose is given once every few months, so it can also be booked outside Ramadan.", "src": [5, 0]}],
+ "ramadan_more": [
+  {"t": "**Laryngeal injection:** choking on fluids is usual in the first days, and Iftar tempts the patient to drink fast. Teach small sips with the chin tucked.", "src": [4]},
+  {"t": "**Throat spray before the injection:** a mouth spray for local treatment does not break the fast, provided that nothing is swallowed.", "src": [6, 7]}
+ ],
+ "preg": [{"name": "", "v": "care", "label": "Only if clearly needed", "note": "The Botox product information does not recommend it in pregnancy; the others allow it if the benefit justifies the risk. UKTIS found no risk in about 250 pregnancies and accepts it for a medical condition, not for cosmetic use.", "src": [0, 2, 1, 8]}],
+ "lact": [{"name": "", "v": "care", "label": "Limited data, probably low risk", "note": "The product information advises against it. LactMed is more reassuring: after facial injections of 40 to 92 units the toxin was absent or minute in milk. Those data do not cover larger doses.", "src": [0, 2, 9]}],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [10, 2, 0]},
+  {"name": "High blood pressure", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [0, 2]},
+  {"name": "Diabetes", "v": "ok", "label": "Suitable", "note": "The US label for Dysport reports a small rise in blood glucose, which could matter only when diabetes is hard to control.", "src": [11]},
+  {"name": "Kidney disease", "v": "info", "label": "No dose guidance", "note": "The product information does not discuss kidney disease.", "src": [2, 1]},
+  {"name": "Liver disease", "v": "info", "label": "No dose guidance", "note": "The product information does not discuss liver disease.", "src": [2, 1]},
+  {"name": "Myasthenia gravis, Lambert-Eaton", "v": "no", "label": "Avoid", "note": "Even a normal dose can cause severe weakness. It is a contraindication for Xeomin, and a strong warning for Botox and Dysport.", "src": [2, 0, 1]},
+  {"name": "Dysphagia or aspiration", "v": "care", "label": "High caution", "note": "Spread to the pharynx can worsen swallowing, and rare deaths have followed. Take most care in motor neurone disease. Tell the patient to come at once if swallowing, speech or breathing gets worse.", "src": [2, 0]},
+  {"name": "Bleeding disorder or anticoagulant", "v": "care", "label": "Caution", "note": "The product information asks for caution. Bruising at the injection site is a known effect.", "src": [2]},
+  {"name": "Heart disease or epilepsy", "v": "care", "label": "Caution", "note": "Arrhythmia and myocardial infarction have been reported with Botox, and seizures mainly in patients prone to them.", "src": [0, 2]}
+ ],
+ "cond_more": [{"t": "**Allergy to cow's milk protein:** the US label forbids Dysport, which may contain traces of it.", "src": [11]}],
+ "egypt": [
+  {"drug": "", "n": "Botox", "co": "Allergan", "form": "vial 100 units", "src": [12]},
+  {"drug": "", "n": "Dysport", "co": "Ipsen, Haya Pharm", "form": "vial 500 units (not equal to Botox units)", "src": [13]},
+  {"drug": "", "n": "Nabota", "co": "Daewoong", "form": "vial 100 units", "src": [14]}
+ ],
+ "egypt_note": "",
+ "glance": {"Pregnancy": "Only if clearly needed; no cosmetic use", "Breastfeeding": "Limited data: minute amounts in milk after facial doses, but the product information advises against it", "Ramadan": "The injection does not break the fast"},
+ "fix": [
+  {"old": "Avoid | Myasthenia gravis and Lambert-Eaton syndrome; infection at the site; pregnancy and breastfeeding; caution with aminoglycosides (potentiation)", "new": "Avoid | Myasthenia gravis and Lambert-Eaton syndrome; infection at the site; in pregnancy and breastfeeding unless clearly needed; caution with aminoglycosides (potentiation)", "why": "Dysport and Xeomin product information allow use in pregnancy when the benefit justifies the risk, and UKTIS accepts medical use; an absolute ban contradicts them.", "src": [2, 1, 8]},
+  {"old": "- **Avoid** in myasthenia gravis and Lambert-Eaton syndrome, with infection at the site, and in pregnancy and breastfeeding.", "new": "- **Avoid** in myasthenia gravis and Lambert-Eaton syndrome, and with infection at the site. In pregnancy and breastfeeding, use it only when clearly needed.", "why": "Same reason as above.", "src": [2, 1, 8]}
+ ],
+ "absorb": [],
+ "sources": [
+  {"title": "Botox 100 units, SmPC (AbbVie), emc", "url": "https://www.medicines.org.uk/emc/product/859/smpc", "opened": true},
+  {"title": "Dysport 500 units, SmPC (Ipsen), emc", "url": "https://www.medicines.org.uk/emc/product/7261/smpc", "opened": true},
+  {"title": "Xeomin, SmPC (Merz), emc", "url": "https://www.medicines.org.uk/emc/product/6202/smpc", "opened": true},
+  {"title": "Laryngeal EMG injection technique, open-access study (PMC3202690)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3202690", "opened": true},
+  {"title": "University of Michigan: laryngeal Botox, patient leaflet", "url": "https://www.med.umich.edu/1libr/OTO/LaryngealBotox.pdf", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah: skin, muscle and vein injections (fatwa 12661)", "url": "https://www.dar-alifta.org/ar/fatwa/details/12661", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah: mouth spray (fatwa 20058)", "url": "https://www.dar-alifta.org/ar/fatwa/details/20058", "opened": true},
+  {"title": "International Islamic Fiqh Academy, resolution 93, 1997", "url": "https://iifa-aifi.org/en/32535.html", "opened": true},
+  {"title": "UKTIS bumps: botulinum toxin in pregnancy", "url": "https://medicinesinpregnancy.org/leaflets-a-z/botox-botulinum-toxin", "opened": true},
+  {"title": "LactMed: onabotulinumtoxinA (Drugs.com copy)", "url": "https://drugs.com/breastfeeding/onabotulinumtoxina.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Dysport, US product information (Drugs.com)", "url": "https://drugs.com/pro/dysport.html", "opened": true},
+  {"title": "Dwaprices: Botox Allergan 100 units", "url": "https://www.dwaprices.com/med.php?id=15453", "opened": true},
+  {"title": "Dwaprices: Dysport 500 units", "url": "https://dwaprices.com/med.php?id=3933", "opened": true},
+  {"title": "Egyptian Drug Authority: assessment report, Nabota, 2024", "url": "https://edaegypt.gov.eg/media/yhudkbph/par-nabota_.pdf", "opened": true},
+  {"title": "Drugs.com pregnancy: onabotulinumtoxinA", "url": "https://Drugs.com/pregnancy/onabotulinumtoxina.html", "opened": true}
+ ],
+ "unsure": [
+  "Australian and old US pregnancy letters: not shown on the pages opened.",
+  "Xeomin and rimabotulinumtoxinB on the Egyptian market: not confirmed.",
+  "Dwaprices lists Haya Pharm beside Ipsen for Dysport; its present distributor was not checked."
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "id": "dr_oralaf",
+ "admin": [
+  {"t": "**Timing:** after meals, and nystatin also at bedtime. Nothing to eat or drink for 30 minutes after nystatin.", "src": [0, 1]},
+  {"t": "**Nystatin suspension:** shake the bottle, drop the dose into the mouth and swirl it over the sore areas for as long as possible, then swallow. Do not dilute it.", "src": [2, 1]},
+  {"t": "**Miconazole gel:** measure it with the spoon in the pack, keep it in the mouth for as long as possible, then swallow.", "src": [0]},
+  {"t": "**Babies from 4 months (gel):** split the dose into small portions and smear them on with a clean finger, never at the back of the throat, and watch for choking. Wait until 5 to 6 months if the baby was born early or develops slowly.", "src": [0]},
+  {"t": "**Dentures:** take them out at night and brush the gel onto them.", "src": [0]},
+  {"t": "**Breastfed baby with thrush:** do not put the oral gel on the mother's nipple as a way of treating the baby.", "src": [0]}
+ ],
+ "ramadan": [
+  {"name": "Nystatin", "v": "care", "label": "Take after sunset", "note": "It is held in the mouth and then swallowed, so a daytime dose breaks the fast. Four doses a day do not fit the night evenly.", "src": [1, 3, 4]},
+  {"name": "Miconazole gel", "v": "care", "label": "Take after sunset", "note": "The same applies: it is held in the mouth, then swallowed, four times a day after meals.", "src": [0, 3, 4]}
+ ],
+ "ramadan_more": [
+  {"t": "**Once-daily alternative:** fluconazole capsules are licensed for oral thrush as one dose a day, with or without food, so Iftar or Suhoor suits. Avoid them in pregnancy unless clearly necessary.", "src": [5]},
+  {"t": "**Mouthwash ruling:** the International Islamic Fiqh Academy allows mouthwash and gargle while fasting if nothing is swallowed, but these two drugs are meant to be swallowed.", "src": [3]}
+ ],
+ "preg": [
+  {"name": "Nystatin", "v": "ok", "label": "Suitable", "note": "It is barely absorbed, and the NHS allows it in pregnancy. Australian category A; old US letter C.", "src": [6, 2, 7]},
+  {"name": "Miconazole gel", "v": "care", "label": "Prefer nystatin", "note": "Some is absorbed. Animal studies showed no harm at relevant doses, but the product information advises against it unless the benefit is greater. Australian category A.", "src": [0, 8]}
+ ],
+ "lact": [
+  {"name": "Nystatin", "v": "ok", "label": "Compatible", "note": "It is not absorbed enough to reach the milk, and years of use have shown no problems in breastfed babies.", "src": [6, 9]},
+  {"name": "Miconazole gel", "v": "ok", "label": "Probably compatible", "note": "Milk levels are unknown, but little is absorbed by mouth, so harm to the baby is unlikely. The product information advises caution.", "src": [10, 0]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Neither is among the drugs assessed in the CPIC guideline, and the product information gives no warning.", "src": [11, 2, 0]},
+  {"name": "High blood pressure", "v": "care", "label": "Check the tablets", "note": "Miconazole gel can raise the level of amlodipine-type drugs (dihydropyridines) and verapamil. Nystatin has no such effect, because it is not absorbed.", "src": [0, 2]},
+  {"name": "Diabetes", "v": "care", "label": "Watch for low glucose", "note": "Miconazole gel can strengthen sulfonylureas and cause hypoglycaemia. Nystatin suspension contains sucrose.", "src": [0, 2]},
+  {"name": "Kidney disease", "v": "ok", "label": "No dose change", "note": "The half-life of miconazole does not change in kidney impairment, and nystatin is not absorbed.", "src": [0, 2]},
+  {"name": "Liver disease", "v": "no", "label": "Avoid miconazole gel", "note": "Liver dysfunction is a contraindication to the gel. Nystatin is not absorbed, so it is the alternative.", "src": [0, 2]},
+  {"name": "Epilepsy", "v": "care", "label": "Check drug levels", "note": "Miconazole can raise phenytoin and carbamazepine levels.", "src": [0]},
+  {"name": "Long QT", "v": "care", "label": "Check other drugs", "note": "The gel must not be combined with QT-prolonging drugs that CYP3A4 breaks down, such as pimozide and quinidine.", "src": [0]}
+ ],
+ "egypt": [
+  {"drug": "Nystatin", "n": "Mycostatin", "co": "GlaxoSmithKline", "form": "suspension 100,000 units/ml, 30 ml", "src": [12]},
+  {"drug": "Nystatin", "n": "Nystatin", "co": "EIPICO", "form": "suspension 100,000 units/ml, 30 ml", "src": [13]},
+  {"drug": "Nystatin", "n": "Fungistatin", "co": "Delta Pharma", "form": "suspension 100,000 units/ml, 30 ml", "src": [14, 13]},
+  {"drug": "Miconazole oral gel", "n": "Daktarin", "co": "Janssen-Cilag, Soficopharm", "form": "oral gel 2%, 40 g", "src": [15]},
+  {"drug": "Miconazole oral gel", "n": "Miconaz", "co": "Medical Union Pharmaceuticals", "form": "oral gel 2%, 20 g", "src": [16]},
+  {"drug": "Miconazole oral gel", "n": "Micazole", "co": "Eva Pharma", "form": "oral gel 2%, 20 and 40 g", "src": [17]},
+  {"drug": "Miconazole oral gel", "n": "Mico Oral", "co": "Alfacure", "form": "oral gel 2%, 30 g", "src": [18]}
+ ],
+ "egypt_note": "Daktarin, Miconaz and Micazole may also be sold as skin or vaginal products: ask for the oral gel. Stock changes from month to month: confirm the name and strength with the pharmacy.",
+ "glance": {"Pregnancy": "Nystatin suitable; miconazole gel only if nystatin will not do", "Breastfeeding": "Nystatin compatible; miconazole gel probably compatible", "Ramadan": "Both are swallowed: doses after sunset only; once-daily fluconazole is an alternative"},
+ "fix": [
+  {"old": "Avoid | Miconazole with warfarin; miconazole in infants under 4 months or with poor swallowing (choking)", "new": "Avoid | Miconazole with warfarin; miconazole in infants under 4 months or with poor swallowing (choking); miconazole in liver disease", "why": "Liver dysfunction is a listed contraindication to the gel and was missing.", "src": [0]},
+  {"old": "- **Infants under 4 months,** or with poor swallowing: avoid miconazole gel, because they can choke on it.", "new": "- **Infants under 4 months,** or with poor swallowing: avoid miconazole gel, because they can choke on it.\n- **Liver disease:** avoid miconazole gel.", "why": "Liver dysfunction is a listed contraindication and was missing (adds one bullet after this one).", "src": [0]},
+  {"old": "**Miconazole** inhibits CYP2C9 and CYP3A4 even as an oral gel: it markedly raises the **INR with warfarin** (bleeding deaths have been reported) and raises levels of sulfonylureas, phenytoin and some statins. Avoid with warfarin, or monitor INR very closely.", "new": "**Miconazole** inhibits CYP2C9 and CYP3A4 even as an oral gel: it markedly raises the **INR with warfarin** (bleeding deaths have been reported) and raises levels of sulfonylureas and phenytoin. It must not be given with simvastatin or lovastatin, oral midazolam, triazolam, ergot drugs, or QT-prolonging drugs broken down by CYP3A4. Avoid with warfarin, or monitor INR very closely.", "why": "The product information lists these as contraindications, not only as raised levels.", "src": [0]}
+ ],
+ "absorb": [],
+ "sources": [
+  {"title": "Daktarin Oral Gel (miconazole 20 mg/g), SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/14746/smpc", "opened": true},
+  {"title": "NHS: about nystatin", "url": "https://www.nhs.uk/medicines/nystatin/about-nystatin", "opened": true},
+  {"title": "Nystan (nystatin) oral suspension 100,000 units/ml, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/408/smpc", "opened": true},
+  {"title": "International Islamic Fiqh Academy, resolution 93, 1997", "url": "https://iifa-aifi.org/en/32535.html", "opened": true},
+  {"title": "Aadil et al., BMJ 2004", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001", "opened": true},
+  {"title": "Fluconazole capsules, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/4719/smpc", "opened": true},
+  {"title": "NHS: nystatin in pregnancy and breastfeeding", "url": "https://www.nhs.uk/medicines/nystatin/pregnancy-breastfeeding-and-fertility-while-taking-or-using-nystatin", "opened": true},
+  {"title": "Drugs.com pregnancy: nystatin (TGA A, old FDA C)", "url": "https://www.drugs.com/pregnancy/nystatin.html", "opened": true},
+  {"title": "Drugs.com pregnancy: miconazole (TGA A)", "url": "https://www.drugs.com/pregnancy/miconazole.html", "opened": true},
+  {"title": "LactMed: nystatin (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/nystatin.html", "opened": true},
+  {"title": "LactMed: miconazole (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/miconazole.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Dwaprices: Mycostatin", "url": "https://dwaprices.com/med.php?id=8487", "opened": true},
+  {"title": "Dwaprices: Nystatin EIPICO and equivalents", "url": "https://dwaprices.com/med.php?id=9108", "opened": true},
+  {"title": "Delta Pharma: Fungistatin", "url": "https://deltapharma.eg/new/?p=813", "opened": true},
+  {"title": "Dwaprices: Daktarin oral gel", "url": "https://www.dwaprices.com/med.php?id=3289", "opened": true},
+  {"title": "Dwaprices: Miconaz oral gel", "url": "https://dwaprices.com/med.php?id=8139", "opened": true},
+  {"title": "Dwaprices: Micazole oral gel", "url": "https://dwaprices.com/med.php?id=8128", "opened": true},
+  {"title": "Dwaprices: Mico Oral", "url": "https://www.dwaprices.com/med.php?id=22702", "opened": true}
+ ],
+ "unsure": []
+}

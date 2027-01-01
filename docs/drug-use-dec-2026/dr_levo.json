@@ -1,0 +1,78 @@
+{
+ "id": "dr_levo",
+ "admin": [
+  {"t": "**Levothyroxine:** with water, on an empty stomach, at least 30 minutes before breakfast, at the same time each day.", "src": [0, 1]},
+  {"t": "**Keep 4 to 5 hours away:** calcium, iron, antacids, sucralfate and colestyramine. After thyroidectomy, write this on the prescription, because calcium is often given too.", "src": [1]},
+  {"t": "**Same brand:** some patients notice a change after switching. Check thyroid function, and then keep to one product.", "src": [1]},
+  {"t": "**Blood tests:** biotin supplements distort thyroid immunoassays, so tell the laboratory.", "src": [1, 2]},
+  {"t": "**Liothyronine:** for a dose under 20 micrograms, dissolve the tablet in 20 ml of water and measure the part needed with an oral syringe.", "src": [2]}
+ ],
+ "ramadan": [
+  {"name": "Levothyroxine", "v": "ok", "label": "At sunset, 30 minutes before food", "note": "It is swallowed, so it is taken only between sunset and dawn. Take it with water at sunset and wait 30 to 60 minutes before eating. Other valid times: at least 3 hours after Iftar, or 30 to 60 minutes before Suhoor, with nothing eaten in the 3 hours before.", "src": [3, 4, 5]},
+  {"name": "Liothyronine", "v": "care", "label": "Change the timing first", "note": "The usual dose every 8 hours does not fit the night. Ask the endocrinologist about levothyroxine for the month.", "src": [2, 3]}
+ ],
+ "ramadan_more": [
+  {"t": "**Trial evidence:** in 148 patients in Abu Dhabi, TSH held best with the dose before Iftar. Trials in Doha and Riyadh and a meta-analysis of 14 studies found no time clearly better, so let the patient choose the one they will keep to.", "src": [5, 6, 7, 4]},
+  {"t": "**After thyroidectomy for cancer:** patients who took the usual dose and ate Iftar at once had a mean TSH of 5.6 mU/l by the end of the month. An extra 25 to 50 micrograms kept it at 1.7, but 39% then had a low TSH. Keep the 30-minute gap, and check TSH after Ramadan.", "src": [8]},
+  {"t": "**Calcium:** keep it 4 hours from levothyroxine, for example levothyroxine before Iftar, and calcium late in the evening or at Suhoor.", "src": [1]}
+ ],
+ "preg": [
+  {"name": "Levothyroxine", "v": "ok", "label": "Essential, never stop", "note": "Untreated hypothyroidism risks miscarriage, pre-eclampsia, stillbirth and early delivery. The dose usually needs to rise by 25% to 30% from early pregnancy. Australian category A.", "src": [9, 10]},
+  {"name": "Liothyronine", "v": "care", "label": "Use levothyroxine instead", "note": "NHS guidance is to use only levothyroxine in pregnancy. Australian category A; old US letter A.", "src": [10, 11, 2]}
+ ],
+ "preg_more": [
+  {"t": "**Follow-up:** check TSH as soon as pregnancy is confirmed, 4 weeks after each dose change, and then every 6 to 8 weeks in the first half. After delivery, return to the earlier dose and check TSH at 6 weeks.", "src": [10]},
+  {"t": "**Pregnancy vitamins** contain iron or calcium: do not take them at the same time.", "src": [10, 1]}
+ ],
+ "lact": [
+  {"name": "Levothyroxine", "v": "ok", "label": "Compatible", "note": "It is a normal part of milk, only small amounts pass, and replacement doses have shown no harm in infants.", "src": [12, 1]},
+  {"name": "Liothyronine", "v": "care", "label": "Levothyroxine preferred", "note": "It is also a normal part of milk, but there are few data on treatment. It may interfere with newborn thyroid screening.", "src": [11, 2]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [13, 1, 2]},
+  {"name": "High blood pressure", "v": "care", "label": "Start low", "note": "The product information asks for care. In patients at cardiac risk, record an ECG before the first dose.", "src": [1]},
+  {"name": "Diabetes", "v": "care", "label": "Recheck glucose", "note": "Thyroid hormone raises blood glucose, so insulin or tablets may need a higher dose.", "src": [1, 2]},
+  {"name": "Kidney disease", "v": "info", "label": "No dose advice", "note": "The product information gives no dose change. Calcium salts taken as phosphate binders reduce absorption: 4 to 5 hours apart.", "src": [1]},
+  {"name": "Liver disease", "v": "info", "label": "No dose advice", "note": "The product information gives no dose change; follow the TSH.", "src": [1]},
+  {"name": "Heart disease", "v": "care", "label": "Start low, go slowly", "note": "Excess dose causes atrial fibrillation. Levothyroxine is contraindicated in acute myocardial infarction, and liothyronine in established ischaemia.", "src": [1, 2]},
+  {"name": "Adrenal insufficiency", "v": "no", "label": "Steroid first", "note": "Give the corticosteroid before thyroid hormone, or an adrenal crisis can follow. Think of it in pituitary disease.", "src": [1, 2]},
+  {"name": "Epilepsy", "v": "care", "label": "Caution", "note": "Seizures are reported rarely. Carbamazepine and phenytoin change the dose needed.", "src": [1]},
+  {"name": "Osteoporosis", "v": "care", "label": "Lowest effective dose", "note": "Too high a dose raises fracture risk; watch the TSH over the years.", "src": [1]}
+ ],
+ "egypt": [
+  {"drug": "Levothyroxine", "n": "Eltroxin", "co": "Aspen", "form": "tablets 50 and 100 micrograms", "src": [14]},
+  {"drug": "Levothyroxine", "n": "Euthyrox", "co": "Merck", "form": "tablets 25, 50, 75 and 100 micrograms", "src": [15]},
+  {"drug": "Levothyroxine", "n": "T4-Thyro", "co": "Medical Union Pharmaceuticals", "form": "tablets 50 and 100 micrograms", "src": [16, 15]},
+  {"drug": "Levothyroxine", "n": "Thyroxine", "co": "T3A Pharma", "form": "tablets 50 and 100 micrograms", "src": [17, 15]}
+ ],
+ "egypt_note": "No liothyronine brand on the Egyptian market could be confirmed.",
+ "glance": {"Pregnancy": "Essential; dose usually needs to rise by 25% to 30% from early pregnancy", "Breastfeeding": "Levothyroxine compatible", "Ramadan": "Levothyroxine at sunset, 30 to 60 minutes before eating; or at least 3 hours after Iftar; or before Suhoor"},
+ "fix": [],
+ "absorb": [
+  "- **Pregnancy:** treatment is essential, and the dose usually needs to rise by 25% to 30% from early pregnancy."
+ ],
+ "sources": [
+  {"title": "Thyroxine replacement during Ramadan fasting: narrative review, 2024", "url": "https://thieme-connect.de/products/ejournals/html/10.1055/s-0044-1791485", "opened": true},
+  {"title": "Levothyroxine 100 microgram tablets, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/5682/smpc", "opened": true},
+  {"title": "Liothyronine 20 microgram tablets, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/5905/smpc", "opened": true},
+  {"title": "Aadil et al., BMJ 2004", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001", "opened": true},
+  {"title": "Belal et al., Ir J Med Sci 2024 (meta-analysis of 14 studies)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10961289/", "opened": true},
+  {"title": "El-Kaissi et al., Eur Thyroid J 2021 (randomised, three timings)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8647124", "opened": true},
+  {"title": "Dabbous et al., 2019 (randomised)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6681581/", "opened": true},
+  {"title": "Mahzari et al., Int J Endocrinol 2023 (randomised)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9937748/", "opened": true},
+  {"title": "Alzahrani et al., J Endocr Soc 2024 (randomised, after thyroidectomy)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11497607/", "opened": true},
+  {"title": "Drugs.com pregnancy: levothyroxine (TGA A)", "url": "https://www.drugs.com/pregnancy/levothyroxine.html", "opened": true},
+  {"title": "NHS Bristol (Remedy): thyroid disease and pregnancy", "url": "https://remedy.bnssg.icb.nhs.uk/adults/endocrinology/thyroid-disease-and-pregnancy/", "opened": true},
+  {"title": "Drugs.com pregnancy: liothyronine (TGA A, old FDA A)", "url": "https://www.drugs.com/pregnancy/liothyronine.html", "opened": true},
+  {"title": "LactMed: levothyroxine (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/levothyroxine.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Dwaprices: Eltroxin and its equivalents", "url": "https://dwaprices.com/med.php?id=4098", "opened": true},
+  {"title": "Dwaprices: Euthyrox and its equivalents", "url": "https://dwaprices.com/med.php?id=4491", "opened": true},
+  {"title": "Dwaprices: T4-Thyro, MUP", "url": "https://dwaprices.com/med.php?id=27847", "opened": true},
+  {"title": "Dwaprices: Thyroxine, T3A", "url": "https://dwaprices.com/med.php?id=11401", "opened": true}
+ ],
+ "unsure": [
+  "The Basrah THYRAM study of timing (PubMed 32636883) could not be opened.",
+  "No Egyptian liothyronine brand was found."
+ ]
+}

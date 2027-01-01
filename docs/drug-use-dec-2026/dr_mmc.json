@@ -1,0 +1,221 @@
+{
+ "id": "dr_mmc",
+ "admin": [
+  {
+   "t": "**Preparation:** 20 mg in 40 ml of water for injections gives 0.5 mg/ml. Swirl until clear. It keeps 1 hour in water at room temperature, so make it up in theatre when needed, and protect it from light.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "**Application:** a soaked cottonoid on the raw area for 2 to 5 minutes, once.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "t": "**Rinse:** irrigate well with saline afterwards. None of the studies that rinsed reported side effects; rinsing may limit fibrin plugs.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "t": "**Never exceed the usual strength:** a child died of airway obstruction after 10 mg/ml.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "t": "**Protection:** gloves, gown and goggles for everyone at the table. Wash splashed skin with plenty of water, and treat used cottonoids as cytotoxic waste.",
+   "src": [
+    1,
+    2
+   ]
+  }
+ ],
+ "ramadan": [
+  {
+   "name": "",
+   "v": "care",
+   "label": "Plan the operation, not the drug",
+   "note": "It is applied once in theatre, not swallowed; injections and anaesthetic gases do not break the fast. Elective dilatation can wait until after Ramadan. A narrow airway cannot: operate, and the day is made up.",
+   "src": [
+    8,
+    9
+   ]
+  }
+ ],
+ "preg": [
+  {
+   "name": "",
+   "v": "no",
+   "label": "Avoid",
+   "note": "Teratogenic in animals; no human data. Blood levels after topical use are expected to be tiny, but the US label for eye surgery still warns of fetal harm. Do a pregnancy test first. Australian category D.",
+   "src": [
+    1,
+    4,
+    5
+   ]
+  }
+ ],
+ "preg_more": [
+  {
+   "t": "**After injection or bladder use:** contraception for 6 months, women and men. No interval is given for a single topical application.",
+   "src": [
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "t": "**Theatre staff:** it is mutagenic and possibly carcinogenic, so avoid all skin contact. Pregnant staff are advised not to handle chemotherapy drugs.",
+   "src": [
+    0,
+    1,
+    2
+   ]
+  }
+ ],
+ "lact": [
+  {
+   "name": "",
+   "v": "no",
+   "label": "Pause for 1 week",
+   "note": "No milk data. The US label for eye surgery advises no breastfeeding on the day and for 1 week after. With injection or bladder use it is contraindicated.",
+   "src": [
+    1,
+    2,
+    4
+   ]
+  }
+ ],
+ "lact_more": [
+  {
+   "t": "**A shorter wait has been proposed:** the drug leaves the blood within hours, and e-lactancia suggests about 9 hours, expressing and discarding the milk meanwhile.",
+   "src": [
+    6
+   ]
+  }
+ ],
+ "cond": [
+  {
+   "name": "G6PD deficiency",
+   "v": "ok",
+   "label": "No warning",
+   "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.",
+   "src": [
+    1,
+    2,
+    4,
+    7
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information gives no caution.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information gives no caution.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "care",
+   "label": "Warning is for injection",
+   "note": "The injection is not used in renal impairment, because it can cause haemolytic uraemic syndrome. No systemic side effect was reported in 538 patients after topical use.",
+   "src": [
+    1,
+    3
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "care",
+   "label": "Warning is for injection",
+   "note": "The injection is not recommended in liver impairment. No systemic side effect was reported after topical use.",
+   "src": [
+    1,
+    3
+   ]
+  }
+ ],
+ "egypt": [],
+ "egypt_note": "No brand on the Egyptian market could be confirmed.",
+ "glance": {
+  "Pregnancy": "Avoid; test before use, although blood levels after topical use are expected to be tiny",
+  "Breastfeeding": "Pause for 1 week after topical use (US eye-surgery label)",
+  "Ramadan": "Applied in theatre; schedule elective surgery outside Ramadan and never delay a narrow airway"
+ },
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {
+   "title": "Cisplatin 1 mg/ml, SmPC (Hospira), emc: handling of chemotherapy by pregnant staff",
+   "url": "https://www.medicines.org.uk/emc/product/3788/smpc",
+   "opened": true
+  },
+  {
+   "title": "Mitocin 20 mg (mitomycin), SmPC (Vygoris), emc",
+   "url": "https://www.medicines.org.uk/emc/product/100013/smpc",
+   "opened": true
+  },
+  {
+   "title": "Mitomycin medac 40 mg, bladder use, SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/641/smpc",
+   "opened": true
+  },
+  {
+   "title": "Systematic review, topical mitomycin in the upper aerodigestive tract",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2811249",
+   "opened": true
+  },
+  {
+   "title": "Mitosol (mitomycin for the eye), US prescribing information",
+   "url": "https://Drugs.com/pro/mitosol.html",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: mitomycin",
+   "url": "https://www.drugs.com/pregnancy/mitomycin.html",
+   "opened": true
+  },
+  {
+   "title": "e-lactancia: mitomycin",
+   "url": "https://www.e-lactancia.org/breastfeeding/mitomycin/product/",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "International Islamic Fiqh Academy, resolution 93, 1997",
+   "url": "https://iifa-aifi.org/en/32535.html",
+   "opened": true
+  },
+  {
+   "title": "Aadil et al., BMJ 2004",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001",
+   "opened": true
+  }
+ ],
+ "unsure": [
+  "No product is licensed for topical use in the airway: the facts come from the injection, bladder and eye products and one systematic review.",
+  "Pregnant staff: the mitomycin SmPCs do not mention them; the general advice is taken from the cisplatin SmPC.",
+  "No blood levels after airway use were found. The page's statement that absorption is negligible is supported only by the absence of systemic side effects and by the US eye label.",
+  "Egypt: no listing of mitomycin on Dwaprices, and it is not in the contents list of the Egyptian Drug Authority 2024 conventional anticancer formulary."
+ ]
+}

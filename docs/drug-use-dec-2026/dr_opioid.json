@@ -1,0 +1,85 @@
+{
+ "id": "dr_opioid",
+ "admin": [
+  {"t": "**Food:** tramadol and oxycodone with or without food. Never with alcohol.", "src": [0, 1]},
+  {"t": "**Long-acting morphine:** swallow whole. A broken, chewed or crushed tablet can release a fatal dose, so never crush it for a feeding tube.", "src": [2]},
+  {"t": "**Liquid morphine:** write the dose in both mg and ml. Some solutions contain alcohol (0.4 ml in each 5 ml of one UK product), which matters in children, liver disease and for patients who avoid it.", "src": [3]},
+  {"t": "**Fentanyl patch:** on dry, hairless skin of the trunk or upper arm that was not irradiated; clip hair, do not shave. Change it every 72 hours at a new site. Never cut or heat it, and watch the patient if fever develops.", "src": [4]},
+  {"t": "**Fentanyl patch is not for pain after surgery,** and generally not for a patient new to opioids.", "src": [4]},
+  {"t": "**Naloxone:** into a vein in an emergency; into a muscle only if there is no vein. It lasts 45 minutes to 4 hours, so keep watching the breathing.", "src": [5]}
+ ],
+ "ramadan": [
+  {"name": "Morphine by mouth", "v": "care", "label": "12-hourly form if stable", "note": "Doses every 4 hours do not fit the night. In stable cancer pain, long-acting morphine every 12 hours fits Iftar and Suhoor if the gaps stay close to 12 hours.", "src": [2, 3, 6]},
+  {"name": "Codeine, tramadol, oxycodone", "v": "care", "label": "Fast only when pain allows", "note": "They are needed every few hours, so they do not fit the night. Do not squeeze the doses together: that risks respiratory depression.", "src": [0, 1, 6]},
+  {"name": "Fentanyl patch", "v": "ok", "label": "Fast not broken", "note": "The International Islamic Fiqh Academy rules that medicated patches do not break the fast.", "src": [7]},
+  {"name": "Injections, naloxone", "v": "info", "label": "Do not delay for the fast", "note": "Dar al-Ifta rules that injections do not break the fast. Severe pain and overdose are treated at once.", "src": [5, 8]}
+ ],
+ "ramadan_more": [
+  {"t": "**Advise not to fast** with severe pain after surgery, cancer pain that is not yet stable, or vomiting and poor drinking.", "src": [6]}
+ ],
+ "preg": [
+  {"name": "Morphine", "v": "care", "label": "Only if clearly needed", "note": "Regular use causes withdrawal in the newborn, and use in labour can depress its breathing. Australian category C.", "src": [3, 9]},
+  {"name": "Codeine", "v": "care", "label": "Only if clearly needed", "note": "A possible link with heart and breathing malformations has been reported, so take most care in the first trimester. Withdrawal and depressed breathing in the newborn. Australian category A; old US letter C.", "src": [10, 11]},
+  {"name": "Tramadol", "v": "no", "label": "Avoid", "note": "The product information says not to use it. Withdrawal, and rare seizures, in the newborn. Australian category C.", "src": [0, 12]},
+  {"name": "Oxycodone, fentanyl patch", "v": "care", "label": "Avoid where possible", "note": "Human data are limited. Watch the newborn for withdrawal and depressed breathing.", "src": [1, 4]},
+  {"name": "Naloxone", "v": "care", "label": "Only if clearly needed", "note": "Few human data. It can set off withdrawal in the fetus of a dependent mother. Do not withhold it in an overdose.", "src": [5]}
+ ],
+ "lact": [
+  {"name": "Codeine", "v": "no", "label": "Contraindicated", "note": "Fast metabolisers pass dangerous amounts of morphine to the baby.", "src": [10, 11]},
+  {"name": "Tramadol", "v": "no", "label": "Avoid", "note": "The manufacturer and the FDA advise against it, although the amounts in milk are small.", "src": [0, 13]},
+  {"name": "Morphine, oxycodone", "v": "care", "label": "At most 2 to 3 days", "note": "The product information advises against them. LactMed accepts a low dose for 2 to 3 days with the baby watched closely for sleepiness, poor feeding or slow breathing. No long-acting forms.", "src": [1, 3, 14, 15]},
+  {"name": "Fentanyl patch", "v": "no", "label": "Stop breastfeeding", "note": "Until 72 hours after the patch comes off.", "src": [4]},
+  {"name": "Naloxone", "v": "care", "label": "Pause for 24 hours", "note": "It is not known whether it reaches the milk.", "src": [5]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "info", "label": "Not assessed", "note": "None of them is among the drugs assessed in the CPIC guideline.", "src": [16]},
+  {"name": "High blood pressure", "v": "ok", "label": "Suitable", "note": "The product information gives no caution. They can lower the pressure, above all in a patient short of fluid.", "src": [0, 3, 10]},
+  {"name": "Diabetes", "v": "ok", "label": "Suitable", "note": "The product information gives no caution. Low glucose is a listed side effect of tramadol.", "src": [0, 3, 10]},
+  {"name": "Kidney disease", "v": "care", "label": "Lower dose, longer gaps", "note": "Morphine: reduce the dose. Oxycodone: halve the starting dose. Tramadol: every 12 hours below 30 ml/min and not below 10. Codeine: reduce or avoid.", "src": [1, 3, 10, 17]},
+  {"name": "Liver disease", "v": "no", "label": "Avoid if severe", "note": "Codeine is contraindicated in liver disease, and morphine in acute liver disease. Otherwise reduce the dose or lengthen the gaps.", "src": [1, 3, 4, 10, 17]},
+  {"name": "Asthma", "v": "no", "label": "Never in an attack", "note": "Severe asthma and obstructive airways disease are contraindications to most of them. In mild, stable asthma use a reduced dose.", "src": [1, 2, 3, 10]},
+  {"name": "Sleep apnoea", "v": "care", "label": "Lowest dose, monitored", "note": "Opioids themselves cause central apnoea and low oxygen in sleep, and the risk rises with the dose.", "src": [3, 10, 17]},
+  {"name": "Epilepsy", "v": "no", "label": "Avoid tramadol", "note": "Tramadol can cause convulsions and is contraindicated in uncontrolled epilepsy. This morphine solution lists convulsive disorders as a contraindication; codeine needs caution.", "src": [0, 3, 10, 17]},
+  {"name": "Enlarged prostate", "v": "care", "label": "Risk of urine retention", "note": "Use with caution and at a reduced dose.", "src": [3, 10]}
+ ],
+ "cond_more": [
+  {"t": "**Head injury, raised intracranial pressure or paralytic ileus:** contraindications to codeine and morphine.", "src": [3, 10]},
+  {"t": "**Hypothyroidism:** reduce the dose.", "src": [3, 10]}
+ ],
+ "egypt": [
+  {"drug": "Tramadol", "n": "Tramal", "co": "Minapharm", "form": "capsules 50 mg; ampoules 100 mg/2 ml; oral drops 100 mg/ml", "src": [18]},
+  {"drug": "Morphine", "n": "Morphine sulphate", "co": "Misr", "form": "ampoules 10 mg/ml", "src": [19]},
+  {"drug": "Naloxone", "n": "Rescuerix", "co": "Sedico", "form": "ampoules 0.4 mg/ml", "src": [20]}
+ ],
+ "egypt_note": "No Egyptian brand of codeine alone, oxycodone, oral morphine or fentanyl patch could be confirmed..",
+ "glance": {"Pregnancy": "Only if clearly needed; avoid tramadol; newborn withdrawal and depressed breathing", "Breastfeeding": "Codeine and tramadol no; morphine at low dose for 2 to 3 days at most", "Ramadan": "Long-acting morphine at Iftar and Suhoor if stable; patches do not break the fast; do not fast in severe pain"},
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {"title": "Tramadol 50 mg capsules, SmPC (Milpharm), emc", "url": "https://www.medicines.org.uk/emc/product/7123/smpc", "opened": true},
+  {"title": "Oxycodone 20 mg tablets, SmPC (G.L. Pharma), emc", "url": "https://www.medicines.org.uk/emc/product/12696/smpc", "opened": true},
+  {"title": "MST Continus, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/7664/smpc", "opened": true},
+  {"title": "Morphine 10 mg/5 ml oral solution, SmPC (Martindale), emc", "url": "https://www.medicines.org.uk/emc/product/3427/smpc", "opened": true},
+  {"title": "Durogesic DTrans fentanyl patch, SmPC (Janssen), emc", "url": "https://www.medicines.org.uk/emc/product/6940/smpc", "opened": true},
+  {"title": "Naloxone 400 micrograms/ml, SmPC (Orpha-Devel), emc", "url": "https://www.medicines.org.uk/emc/product/8967/smpc", "opened": true},
+  {"title": "Aadil et al., BMJ 2004", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001", "opened": true},
+  {"title": "International Islamic Fiqh Academy, resolution 93 (1997)", "url": "https://iifa-aifi.org/en/32535.html", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah: injections and fasting (12661)", "url": "https://www.dar-alifta.org/ar/fatwa/details/12661", "opened": true},
+  {"title": "Drugs.com pregnancy: morphine (TGA C)", "url": "https://www.drugs.com/pregnancy/morphine.html", "opened": true},
+  {"title": "Codeine 30 mg tablets, SmPC (Wockhardt), emc", "url": "https://www.medicines.org.uk/emc/product/2375/smpc", "opened": true},
+  {"title": "Drugs.com pregnancy: codeine (TGA A, old FDA C)", "url": "https://www.drugs.com/pregnancy/codeine.html", "opened": true},
+  {"title": "Drugs.com pregnancy: tramadol (TGA C)", "url": "https://www.drugs.com/pregnancy/tramadol.html", "opened": true},
+  {"title": "LactMed: tramadol (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/tramadol.html", "opened": true},
+  {"title": "LactMed: morphine (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/morphine.html", "opened": true},
+  {"title": "LactMed: oxycodone (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/oxycodone.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Tramadol (Zamadol) 50 mg, SmPC, emc", "url": "https://www.medicines.org.uk/emc/medicine/9156/spc", "opened": true},
+  {"title": "Dwaprices: Tramal and its equivalents", "url": "https://dwaprices.com/med.php?id=28390", "opened": true},
+  {"title": "Vezeeta Egypt: morphine sulphate ampoules, Misr", "url": "https://www.vezeeta.com/en-eg/pharmacy/morphine-sulphate-10-mg-ml-6-ampoule", "opened": true},
+  {"title": "Dwaprices: Rescuerix (naloxone)", "url": "https://dwaprices.com/med.php?id=25907", "opened": true}
+ ],
+ "unsure": [
+  "The product information was not searched for G6PD; only the CPIC list was used.",
+  "Dihydrocodeine: no product information was opened."
+ ]
+}

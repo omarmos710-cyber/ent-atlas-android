@@ -1,0 +1,96 @@
+{
+ "id": "dr_nsaid",
+ "admin": [
+  {"t": "**Food:** ibuprofen, naproxen and diclofenac with or after food, with water. Celecoxib and etoricoxib with or without it.", "src": [0, 1, 2, 3, 4]},
+  {"t": "**Children's suspension:** measure with the spoon or syringe supplied. Get the child drinking first, because dehydration puts the kidneys at risk.", "src": [5]},
+  {"t": "**Swallow whole:** prolonged-release diclofenac is not crushed or chewed. If swallowing hurts, use a suspension, or open a celecoxib capsule onto yoghurt or mashed banana.", "src": [2, 3]},
+  {"t": "**Ketorolac injection:** into a muscle, or into a vein over at least 15 seconds; for 2 days at most. Do not mix it in a syringe with morphine or pethidine.", "src": [6]},
+  {"t": "**Ketorolac and surgery:** its product information forbids use before or during an operation, and after one with a high risk of bleeding. Choose another NSAID for tonsillectomy.", "src": [6]},
+  {"t": "**Never combine** two NSAIDs, a COX-2 inhibitor included.", "src": [6]}
+ ],
+ "ramadan": [
+  {"name": "Ibuprofen", "v": "care", "label": "Three doses do not fit", "note": "It is swallowed, so it is taken only between sunset and dawn. Do not squeeze three doses into the night: change to a twice-daily drug or use paracetamol.", "src": [0, 7]},
+  {"name": "Naproxen", "v": "care", "label": "Iftar and Suhoor", "note": "Two doses a day, each with the meal. Keep up fluids through the night.", "src": [0, 1, 7]},
+  {"name": "Diclofenac", "v": "care", "label": "Iftar and Suhoor", "note": "The prolonged-release 75 mg tablet is licensed once or twice a day, with food.", "src": [2, 7]},
+  {"name": "Etoricoxib", "v": "care", "label": "Take at Iftar", "note": "One dose a day, with or without food. Rehydrate before the first dose.", "src": [4, 7]},
+  {"name": "Ketorolac injection", "v": "info", "label": "Fast not broken", "note": "Dar al-Ifta rules that injections into a muscle or vein do not break the fast. Hospital pain relief is not delayed.", "src": [6, 8]}
+ ],
+ "ramadan_more": [
+  {"t": "**Kidneys:** a day without fluid plus an NSAID can injure them. Advise against fasting, or against the NSAID, in the elderly, in kidney disease, and with ACE inhibitors or diuretics.", "src": [0, 6, 9]},
+  {"t": "**In the first days after tonsillectomy:** advise not to fast. Regular pain relief and drinking matter more.", "src": [5, 7]}
+ ],
+ "preg": [
+  {"name": "Ibuprofen, naproxen, diclofenac", "v": "no", "label": "Avoid from 20 weeks", "note": "Before 20 weeks only if clearly necessary; paracetamol comes first. From 20 weeks they can reduce the amniotic fluid and narrow the ductus arteriosus; after 28 weeks they are contraindicated. Ibuprofen is Australian category C.", "src": [0, 1, 2, 10, 11]},
+  {"name": "Ketorolac, celecoxib, etoricoxib", "v": "no", "label": "Contraindicated", "note": "Throughout pregnancy. Celecoxib also needs effective contraception, because it causes malformations in animals.", "src": [3, 4, 6]}
+ ],
+ "preg_more": [
+  {"t": "**If an NSAID was taken for several days after 20 weeks:** stop it and consider a scan for the amniotic fluid.", "src": [10]}
+ ],
+ "lact": [
+  {"name": "Ibuprofen", "v": "ok", "label": "Preferred NSAID", "note": "Very little reaches the milk, far less than a baby's own dose.", "src": [0, 12]},
+  {"name": "Diclofenac", "v": "care", "label": "Acceptable, second choice", "note": "Milk levels look low but data are few. The product information says to avoid it if possible.", "src": [2, 13]},
+  {"name": "Naproxen", "v": "care", "label": "Another drug first", "note": "It lasts long in the body, and one newborn had a serious reaction.", "src": [1, 14]},
+  {"name": "Ketorolac, etoricoxib", "v": "no", "label": "Contraindicated", "note": "The product information contraindicates both in breastfeeding.", "src": [4, 6]},
+  {"name": "Celecoxib", "v": "care", "label": "Another drug first", "note": "The product information contraindicates it, although LactMed finds low milk levels and no harm.", "src": [3, 15]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and the product information gives no G6PD warning. Haemolytic anaemia is listed as an uncommon effect of ibuprofen.", "src": [0, 2, 3, 16, 17]},
+  {"name": "High blood pressure", "v": "care", "label": "Monitor the pressure", "note": "All of them retain fluid. Etoricoxib is contraindicated while the pressure stays above 140/90 mmHg.", "src": [0, 1, 2, 3, 4, 6]},
+  {"name": "Diabetes", "v": "care", "label": "Weigh heart risk", "note": "Diabetes adds to the cardiovascular risk. With diclofenac, check the glucose of patients on antidiabetic drugs.", "src": [0, 2, 4]},
+  {"name": "Kidney disease", "v": "no", "label": "Avoid if severe", "note": "All are contraindicated in severe disease: naproxen, celecoxib and etoricoxib below 30 ml/min, ketorolac above a creatinine of 160 micromol/l. In milder disease use the lowest dose and check function.", "src": [0, 1, 2, 3, 4, 6]},
+  {"name": "Liver disease", "v": "no", "label": "Avoid if severe", "note": "All are contraindicated in severe disease. Moderate disease: halve the starting dose of celecoxib, and give at most 30 mg of etoricoxib a day.", "src": [0, 1, 2, 3, 4, 6]},
+  {"name": "Asthma", "v": "no", "label": "Avoid if NSAID-sensitive", "note": "All are contraindicated after an asthma attack, rhinitis or urticaria from aspirin or an NSAID. Ketorolac is contraindicated in anyone with a history of asthma. In other asthmatics bronchospasm is still possible.", "src": [0, 1, 2, 3, 4, 6]},
+  {"name": "Peptic ulcer", "v": "no", "label": "Contraindicated", "note": "Active ulcer or bleeding rules out all of them. A past or recurrent ulcer rules out the non-selective ones.", "src": [0, 1, 2, 3, 4, 6]},
+  {"name": "Heart disease", "v": "no", "label": "Check which drug", "note": "Severe heart failure rules out all. Diclofenac, celecoxib and etoricoxib are also contraindicated in ischaemic heart, peripheral arterial and cerebrovascular disease.", "src": [0, 1, 2, 3, 4, 6]},
+  {"name": "Bleeding disorder", "v": "no", "label": "No ketorolac", "note": "Ketorolac is contraindicated with a clotting disorder, an anticoagulant or aspirin.", "src": [6]}
+ ],
+ "egypt": [
+  {"drug": "Ibuprofen", "n": "Brufen", "co": "Abbott", "form": "suspension 100 mg/5 ml; tablets 400 mg", "src": [18, 19]},
+  {"drug": "Diclofenac", "n": "Cataflam", "co": "Novartis", "form": "tablets 50 mg (potassium salt)", "src": [20]},
+  {"drug": "Diclofenac", "n": "Voltaren", "co": "Novartis", "form": "tablets 50 mg (sodium salt)", "src": [21]},
+  {"drug": "Naproxen", "n": "Naprosyn", "co": "Misr", "form": "tablets 500 mg", "src": [22]},
+  {"drug": "Ketorolac", "n": "Ketolac", "co": "Amriya", "form": "ampoules 30 mg/2 ml", "src": [23]},
+  {"drug": "Celecoxib", "n": "Celebrex", "co": "Pfizer", "form": "capsules 200 mg", "src": [24]},
+  {"drug": "Etoricoxib", "n": "Arcoxia", "co": "Merck Sharp and Dohme", "form": "tablets 90 mg", "src": [25]}
+ ],
+ "egypt_note": "",
+ "glance": {"Pregnancy": "Avoid from 20 weeks and contraindicated after 28; no COX-2 inhibitor or ketorolac at any stage", "Breastfeeding": "Ibuprofen is preferred; avoid ketorolac and etoricoxib", "Ramadan": "Ibuprofen three times a day does not fit; naproxen at Iftar and Suhoor with food and fluids"},
+ "fix": [
+  {"old": "- **Pregnancy:** the third trimester.", "new": "- **Pregnancy:** the third trimester for all. Avoid from 20 weeks unless clearly needed; ketorolac and COX-2 inhibitors are contraindicated throughout.", "why": "MHRA (June 2023) advises against systemic NSAIDs from week 20; the ketorolac, celecoxib and etoricoxib SmPCs contraindicate them in all trimesters.", "src": [3, 4, 6, 10]},
+  {"old": "- **Heart:** severe heart failure; diclofenac also in ischaemic heart, peripheral arterial or cerebrovascular disease.", "new": "- **Heart:** severe heart failure; diclofenac, celecoxib and etoricoxib also in ischaemic heart, peripheral arterial or cerebrovascular disease.", "why": "The celecoxib and etoricoxib SmPCs carry the same contraindication as diclofenac, and both drugs are on the page.", "src": [2, 3, 4]},
+  {"old": "Avoid | Active peptic ulcer or bleeding; severe heart failure; severe renal impairment; aspirin-exacerbated respiratory disease; third trimester of pregnancy; diclofenac in ischaemic heart, peripheral arterial or cerebrovascular disease; dehydration (renal injury); chickenpox (serious skin infection reported)", "new": "Avoid | Active peptic ulcer or bleeding; severe heart failure; severe renal impairment; aspirin-exacerbated respiratory disease; pregnancy from 20 weeks; diclofenac and COX-2 inhibitors in ischaemic heart, peripheral arterial or cerebrovascular disease; dehydration (renal injury); chickenpox (serious skin infection reported)", "why": "Same two corrections in the glance table.", "src": [2, 3, 4, 10]}
+ ],
+ "absorb": [],
+ "sources": [
+  {"title": "Ibuprofen 400 mg tablets, SmPC (Flamingo), emc", "url": "https://www.medicines.org.uk/emc/product/13541/smpc", "opened": true},
+  {"title": "Naproxen 250 mg tablets, SmPC (Strides), emc", "url": "https://www.medicines.org.uk/emc/product/14307/smpc", "opened": true},
+  {"title": "Diclofenac 75 mg prolonged-release tablets, SmPC (Strides), emc", "url": "https://www.medicines.org.uk/emc/product/14300/smpc", "opened": true},
+  {"title": "Celecoxib 200 mg capsules, SmPC (Milpharm), emc", "url": "https://www.medicines.org.uk/emc/product/2116/smpc", "opened": true},
+  {"title": "Etoricoxib 60 mg tablets, SmPC (Zentiva), emc", "url": "https://www.medicines.org.uk/emc/product/9316/smpc", "opened": true},
+  {"title": "Nurofen for Children 100 mg/5 ml, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/397/smpc", "opened": true},
+  {"title": "Ketorolac 30 mg/ml injection, SmPC (Baxter), emc", "url": "https://medicines.org.uk/emc/product/11547/smpc", "opened": true},
+  {"title": "Aadil et al., BMJ 2004", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah: injections and fasting (12661)", "url": "https://www.dar-alifta.org/ar/fatwa/details/12661", "opened": true},
+  {"title": "NHS Specialist Pharmacy Service: medicines during fasting", "url": "https://www.sps.nhs.uk/articles/optimising-medicines-during-fasting/", "opened": true},
+  {"title": "MHRA Drug Safety Update, June 2023: NSAIDs after 20 weeks of pregnancy", "url": "https://www.gov.uk/drug-safety-update/non-steroidal-anti-inflammatory-drugs-nsaids-potential-risks-following-prolonged-use-after-20-weeks-of-pregnancy", "opened": true},
+  {"title": "Drugs.com pregnancy: ibuprofen (TGA C)", "url": "https://www.drugs.com/pregnancy/ibuprofen.html", "opened": true},
+  {"title": "LactMed: ibuprofen (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/ibuprofen.html", "opened": true},
+  {"title": "LactMed: diclofenac (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/diclofenac.html", "opened": true},
+  {"title": "LactMed: naproxen (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/naproxen.html", "opened": true},
+  {"title": "LactMed: celecoxib (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/celecoxib.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Brufen film-coated tablets, SmPC, Swedish Medical Products Agency", "url": "https://docetp.mpa.se/LMF/Brufen%20film-coated%20tablet%20ENG%20SmPC_09001bee807a210d.pdf", "opened": true},
+  {"title": "Vezeeta Egypt: Brufen suspension", "url": "https://www.vezeeta.com/en-eg/pharmacy/brufen-100-mg-5-ml-susp-150-ml-1", "opened": true},
+  {"title": "Vezeeta Egypt: Brufen 400 mg", "url": "https://www.vezeeta.com/en-eg/pharmacy/brufen-400-mg-30-tablet", "opened": true},
+  {"title": "Vezeeta Egypt: Cataflam", "url": "https://www.vezeeta.com/en-eg/pharmacy/cataflam-50-mg-20-sugar-coated-tablet", "opened": true},
+  {"title": "Vezeeta Egypt: Voltaren", "url": "https://www.vezeeta.com/en-eg/pharmacy/voltaren-50-mg-20-tablet", "opened": true},
+  {"title": "Vezeeta Egypt: Naprosyn", "url": "https://www.vezeeta.com/en-eg/pharmacy/naprosyn-500-mg-10-tablet", "opened": true},
+  {"title": "Vezeeta Egypt: Ketolac", "url": "https://www.vezeeta.com/en-eg/pharmacy/ketolac-30-mg2-ml-5-ampoule-for-imiv-infusion", "opened": true},
+  {"title": "Vezeeta Egypt: Celebrex", "url": "https://www.vezeeta.com/en-eg/pharmacy/celebrex-200-mg-10-capsules", "opened": true},
+  {"title": "Vezeeta Egypt: Arcoxia", "url": "https://www.vezeeta.com/en-eg/pharmacy/arcoxia-90-mg-14-f-c-tablet", "opened": true}
+ ],
+ "unsure": [
+  "The page says COX-2 inhibitors are usually tolerated in aspirin-exacerbated respiratory disease, which the guidelines support, but the UK product information contraindicates them after any NSAID reaction. Both are stated; first dose under supervision is sensible but no source was opened for it.",
+  "The diclofenac 50 mg tablet SmPC was not opened; the 75 mg prolonged-release one was used."
+ ]
+}

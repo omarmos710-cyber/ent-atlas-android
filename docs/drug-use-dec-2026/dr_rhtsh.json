@@ -1,0 +1,51 @@
+{
+ "id": "dr_rhtsh",
+ "admin": [
+  {"t": "**Mixing:** add 1.2 ml of water for injections to the vial and draw up 1 ml (0.9 mg). One vial is one dose.", "src": [0]},
+  {"t": "**Injection:** into the buttock muscle only. Never into a vein.", "src": [0]},
+  {"t": "**Timing:** two injections 24 hours apart; radioiodine 24 hours after the second, and the thyroglobulin sample 72 hours after the second.", "src": [0]},
+  {"t": "**Storage once mixed:** use within 3 hours; it stays stable for up to 24 hours at 2 to 8 degrees, away from light.", "src": [0]},
+  {"t": "**Levothyroxine** continues; no interaction was seen in the trials.", "src": [0]}
+ ],
+ "ramadan": [
+  {"name": "", "v": "ok", "label": "Fast not broken", "note": "By the ruling of Dar al-Ifta al-Misriyyah, an injection into muscle does not break the fast. The course does not need to move.", "src": [1, 0]}
+ ],
+ "ramadan_more": [
+  {"t": "**The radioiodine capsule** the next day is swallowed and needs plenty of fluid, so that day is not a fasting day. This usually decides the date: after Ramadan if delay is safe.", "src": [2, 0, 3]},
+  {"t": "**Nausea or headache** after the injection is a reason to stop the fast that day if the patient feels unwell.", "src": [0, 4]}
+ ],
+ "preg": [
+  {"name": "", "v": "no", "label": "Contraindicated", "note": "There are no reproduction studies, and the radioiodine that follows would irradiate the fetus. Do a pregnancy test first. Australian category B2; old US letter C.", "src": [0, 5, 2]}
+ ],
+ "lact": [
+  {"name": "", "v": "no", "label": "Do not breastfeed", "note": "It is not known whether it reaches the milk. The radioiodine that follows needs breastfeeding to stop weeks before.", "src": [0, 2]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [6, 0]},
+  {"name": "High blood pressure", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [0]},
+  {"name": "Diabetes", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [0]},
+  {"name": "Kidney disease", "v": "care", "label": "Slower clearance", "note": "On dialysis TSH stays high for several days, with more headache and nausea. Choose the radioiodine activity with care.", "src": [0]},
+  {"name": "Liver disease", "v": "ok", "label": "No special steps", "note": "Poor liver function needs no change.", "src": [0]},
+  {"name": "Heart disease", "v": "care", "label": "Weigh in the elderly", "note": "If thyroid tissue remains, thyroid hormone can rise sharply for a short time. Atrial fibrillation is reported.", "src": [0]},
+  {"name": "Brain, spinal or neck metastases", "v": "care", "label": "Steroid cover first", "note": "Tumour can swell or bleed: paralysis, loss of vision and airway obstruction needing tracheostomy are reported.", "src": [0]}
+ ],
+ "egypt": [],
+ "egypt_note": "No brand on the Egyptian market could be confirmed. Thyrogreen, which appears in Egyptian price lists, is a multivitamin and not thyrotropin alfa (Thyrogen).",
+ "glance": {"Pregnancy": "Contraindicated", "Breastfeeding": "Do not breastfeed", "Ramadan": "The injection does not break the fast; the radioiodine capsule does"},
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {"title": "Thyrogen (thyrotropin alfa) 0.9 mg, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/235/smpc", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah, injections (12661)", "url": "https://www.dar-alifta.org/ar/fatwa/details/12661", "opened": true},
+  {"title": "Sodium iodide (I-131) capsule T, SmPC, Curium, 2024", "url": "https://www.curiumpharma.com/wp-content/uploads/IE_5302_38-APP_SPC-23042024.pdf", "opened": true},
+  {"title": "International Islamic Fiqh Academy, resolution 93, 1997", "url": "https://iifa-aifi.org/en/32535.html", "opened": true},
+  {"title": "Aadil et al., BMJ 2004", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001", "opened": true},
+  {"title": "Drugs.com pregnancy: thyrotropin alfa (TGA B2, old FDA C)", "url": "https://www.drugs.com/pregnancy/thyrotropin-alpha.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Dwaprices: Thyrogreen (a multivitamin)", "url": "https://www.dwaprices.com/med.php?id=2234", "opened": true}
+ ],
+ "unsure": [
+  "No Egyptian listing for Thyrogen was found; it may be imported by name for a patient, but no source says so.",
+  "The product information names no drug or dose for the steroid cover."
+ ]
+}

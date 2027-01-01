@@ -1,0 +1,63 @@
+{
+ "id": "dr_algin",
+ "admin": [
+  {"t": "**Timing:** after meals and at bedtime, not before food.", "src": [0, 1]},
+  {"t": "**Liquid:** measure it with a 5 ml spoon. **Tablets:** chew them thoroughly.", "src": [0, 2]},
+  {"t": "**Other medicines:** leave 2 hours between the alginate and tetracyclines, quinolones, iron, bisphosphonates or chloroquine. Leave at least 4 hours for levothyroxine, as its own product information asks.", "src": [0, 1, 3]},
+  {"t": "**No better after 7 days:** review the diagnosis; the raft can hide the symptoms of a more serious disease.", "src": [0, 1]}
+ ],
+ "ramadan": [
+  {"name": "", "v": "ok", "label": "After Iftar and at bedtime", "note": "It is swallowed, so it is taken only between sunset and dawn. The doses follow meals, so take one after Iftar, one at bedtime and one after Suhoor if needed.", "src": [4, 5, 0]}
+ ],
+ "ramadan_more": [
+  {"t": "**Levothyroxine at Iftar:** keep the alginate at least 4 hours away, for example at bedtime.", "src": [3]}
+ ],
+ "preg": [
+  {"name": "", "v": "ok", "label": "Suitable", "note": "No harm to the baby in more than 500 pregnancies with Gaviscon Advance and 281 with Double Action. Keep it 2 hours away from iron and folic acid.", "src": [0, 1, 6]}
+ ],
+ "lact": [
+  {"name": "", "v": "ok", "label": "Compatible", "note": "Very little is absorbed, no effect on breastfed infants is known, and NHS specialists list alginates among the preferred choices.", "src": [7, 0, 1]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [8, 0, 1, 2]},
+  {"name": "High blood pressure", "v": "care", "label": "High in sodium", "note": "Gaviscon Advance has 58 mg of sodium in 5 ml, and Double Action 128 mg in 10 ml. At the full daily dose that is 23% and 51% of the WHO daily limit, so count it in a low-salt diet.", "src": [0, 1]},
+  {"name": "Diabetes", "v": "ok", "label": "Suitable", "note": "The product information gives no caution; the liquids are sweetened with saccharin.", "src": [0, 1]},
+  {"name": "Kidney disease", "v": "care", "label": "Not in renal failure", "note": "The Advance tablets should not be used in renal failure. In milder disease count the sodium, the calcium and, in Advance, 1 mmol of potassium per 5 ml or per tablet.", "src": [2, 0, 1]},
+  {"name": "Liver disease", "v": "ok", "label": "No dose change", "note": "Double Action liquid contains a little benzyl alcohol, so avoid large amounts in liver disease.", "src": [0, 1, 2]},
+  {"name": "Heart disease", "v": "care", "label": "Count the sodium", "note": "The sodium load matters in congestive heart failure.", "src": [0, 1, 2]},
+  {"name": "Kidney stones or high calcium", "v": "care", "label": "Caution", "note": "The calcium carbonate in these products adds calcium: take care with hypercalcaemia, nephrocalcinosis or recurrent calcium stones.", "src": [0, 1, 2]},
+  {"name": "Phenylketonuria", "v": "care", "label": "Use the liquid", "note": "The Advance chewable tablets contain aspartame, a source of phenylalanine.", "src": [2]}
+ ],
+ "egypt": [
+  {"drug": "", "n": "Gaviscon Advance", "co": "Reckitt Benckiser", "form": "suspension 150 ml", "src": [9]},
+  {"drug": "", "n": "Gaviscon Double Action", "co": "Reckitt Benckiser", "form": "suspension 150 ml; sachets", "src": [10, 9]},
+  {"drug": "", "n": "Gaviscon Liquid", "co": "Reckitt Benckiser", "form": "sachets 10 ml", "src": [10]},
+  {"drug": "", "n": "Algicab", "co": "European Egyptian Pharmaceutical Industries", "form": "suspension 120 ml", "src": [11]},
+  {"drug": "", "n": "Debeskon", "co": "Debeiky", "form": "suspension 120 ml", "src": [12]}
+ ],
+ "egypt_note": "",
+ "glance": {"Pregnancy": "Suitable", "Breastfeeding": "Compatible", "Ramadan": "After Iftar, at bedtime and after Suhoor if needed"},
+ "fix": [
+  {"old": "Antacid components reduce absorption of some drugs (tetracyclines, quinolones, iron, levothyroxine, azoles): separate doses by about 2 hours.", "new": "Antacid components reduce absorption of some drugs (tetracyclines, quinolones, iron, levothyroxine, azoles): separate doses by about 2 hours, and levothyroxine by at least 4 hours.", "why": "The levothyroxine product information asks for 4 to 5 hours from antacids and calcium salts, and the app's levothyroxine page says 4 hours; the alginate product information says 2 hours for all drugs.", "src": [3, 0]}
+ ],
+ "absorb": [],
+ "sources": [
+  {"title": "Gaviscon Advance oral suspension, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/6715/smpc", "opened": true},
+  {"title": "Gaviscon Double Action oral suspension, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/685/smpc", "opened": true},
+  {"title": "Gaviscon Advance chewable tablets, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/73/smpc", "opened": true},
+  {"title": "Levothyroxine 100 microgram tablets, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/5682/smpc", "opened": true},
+  {"title": "International Islamic Fiqh Academy, resolution 93, 1997", "url": "https://iifa-aifi.org/en/32535.html", "opened": true},
+  {"title": "Aadil et al., BMJ 2004", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001", "opened": true},
+  {"title": "NHS: indigestion and heartburn in pregnancy", "url": "https://www.nhs.uk/pregnancy/common-symptoms/indigestion-and-heartburn/", "opened": true},
+  {"title": "NHS SPS: treating heartburn and dyspepsia during breastfeeding", "url": "https://sps.nhs.uk/articles/treating-heartburn-and-dyspepsia-during-breastfeeding/", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Dwaprices: Gaviscon Advance and its equivalents", "url": "https://dwaprices.com/med.php?id=5390", "opened": true},
+  {"title": "Dwaprices: Gaviscon liquid sachets and its equivalents", "url": "https://dwaprices.com/med.php?id=19625", "opened": true},
+  {"title": "Dwaprices: Algicab", "url": "https://dwaprices.com/med.php?id=333", "opened": true},
+  {"title": "Dwaprices: Debeskon", "url": "https://dwaprices.com/med.php?id=3336", "opened": true}
+ ],
+ "unsure": [
+  "The Egyptian listings do not show the strength of alginate in each product.",
+  "Gaviscon Advance: section 2 of the UK SmPC lists only alginate and potassium bicarbonate, but section 4.4 counts 200 mg of calcium carbonate per 10 ml."
+ ]
+}

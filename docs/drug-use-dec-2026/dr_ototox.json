@@ -1,0 +1,72 @@
+{
+ "id": "dr_ototox",
+ "admin": [
+  {"t": "**Before the first dose:** ask about deafness on the mother's side, present hearing loss, kidney disease, other ototoxic drugs and fluid intake. Genetic testing must not delay urgent treatment; a routine result takes about six weeks.", "src": [0, 1, 2]},
+  {"t": "**Fluids first:** correct dehydration before an aminoglycoside, cisplatin or furosemide. Cisplatin needs saline by vein before and after, and plenty to drink for the next 24 hours.", "src": [1, 3, 4]},
+  {"t": "**Furosemide by vein:** never faster than 4 mg a minute, and no faster than 2.5 mg a minute in severe renal impairment (creatinine above 5 mg/dl). Tinnitus and deafness follow faster rates.", "src": [4]},
+  {"t": "**Gentamicin levels:** the trough stays at or below 1 mg/l with once-daily dosing and 2 mg/l with divided doses. Normal levels do not protect a carrier of m.1555A>G.", "src": [1]},
+  {"t": "**Do not stack them:** avoid an aminoglycoside for 1 to 2 weeks after cisplatin, and do not force a diuresis with a loop diuretic as routine.", "src": [3]},
+  {"t": "**Erythromycin by vein:** infuse over 20 to 60 minutes, never as a bolus. Hearing loss is mostly reversible and follows high doses or kidney failure.", "src": [5]}
+ ],
+ "ramadan": [
+  {"name": "Aminoglycosides, cisplatin", "v": "care", "label": "Do not delay for the fast", "note": "Injections do not themselves break the fast, but dehydration adds to ear and kidney damage. These patients are ill, excused, and must keep drinking; the days are made up later.", "src": [6, 1, 3]},
+  {"name": "Loop diuretics", "v": "care", "label": "Review before fasting", "note": "They cause fluid loss, and dehydration is a contraindication. NHS guidance lists diuretics among the drugs that carry a dehydration risk in a fast.", "src": [4, 7]},
+  {"name": "Aspirin, macrolides, quinine", "v": "care", "label": "By the dosing interval", "note": "They are swallowed, so they are taken at night only. Aspirin needs care in a dehydrated patient. Do not press several daily doses into the night, because high levels bring on tinnitus.", "src": [8, 9, 10]}
+ ],
+ "ramadan_more": [{"t": "**New tinnitus, hearing loss or imbalance while fasting on any of these drugs:** stop the fast, give fluids, and check the drug level, kidney function and audiogram.", "src": [1, 3]}],
+ "preg": [
+  {"name": "Aminoglycosides", "v": "no", "label": "Avoid unless life-threatening", "note": "They cross the placenta and can damage the inner ear and kidneys of the fetus. Hearing problems have been reported in exposed babies, so test the newborn's hearing.", "src": [1, 11, 12]},
+  {"name": "Cisplatin", "v": "no", "label": "Avoid", "note": "It harms the embryo in animals. Contraception until at least 29 weeks after the last dose for women, and 17 weeks for men.", "src": [3]},
+  {"name": "Loop diuretics", "v": "care", "label": "Only for compelling reasons", "note": "Furosemide crosses the placenta; watch the growth of the fetus.", "src": [4]},
+  {"name": "Aspirin, high dose", "v": "no", "label": "Avoid", "note": "More than 100 mg a day is contraindicated in the third trimester, and should be avoided earlier unless clearly needed.", "src": [8]},
+  {"name": "Quinine", "v": "care", "label": "Life-threatening malaria only", "note": "Deafness has been reported in newborns after large doses. Do not use it for cramps in pregnancy.", "src": [10]},
+  {"name": "Erythromycin", "v": "care", "label": "Only if needed", "note": "Levels in the fetus are low. A small rise in heart defects after first-trimester use is possible but unproven.", "src": [5]}
+ ],
+ "lact": [
+  {"name": "Aminoglycosides", "v": "care", "label": "Usually acceptable", "note": "Small amounts reach the milk. Two expert bodies accept streptomycin; the gentamicin product information asks for a decision case by case. Watch for diarrhoea and thrush.", "src": [11, 1]},
+  {"name": "Cisplatin", "v": "no", "label": "Stop, then wait 4 weeks", "note": "Breastfeeding is contraindicated during treatment and for 4 weeks after the last dose.", "src": [3]},
+  {"name": "Loop diuretics", "v": "care", "label": "May reduce the milk", "note": "The furosemide product information forbids breastfeeding. It reaches the milk and can inhibit lactation.", "src": [4]},
+  {"name": "Aspirin, high dose", "v": "no", "label": "Avoid", "note": "There is a risk of Reye's syndrome, and of a platelet effect in the baby at high doses.", "src": [8]},
+  {"name": "Quinine, erythromycin", "v": "care", "label": "Caution", "note": "Both reach the milk. No harm is reported with quinine. With erythromycin, watch for projectile vomiting, because pyloric stenosis has been reported.", "src": [10, 5]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "care", "label": "Caution with aspirin and quinine", "note": "CPIC rates quinine, chloroquine, hydroxychloroquine and aspirin up to 1 g a day as low risk, and gives no advice on aspirin above that. The product information still warns of haemolysis with quinine and with high-dose aspirin.", "src": [13, 10, 8]},
+  {"name": "High blood pressure", "v": "care", "label": "Review the diuretic", "note": "A loop diuretic multiplies the harm of aminoglycosides and cisplatin. High-dose aspirin blunts ACE inhibitors.", "src": [4, 3, 8]},
+  {"name": "Diabetes", "v": "care", "label": "Watch the glucose", "note": "Quinine can cause hypoglycaemia, high-dose salicylates add to oral hypoglycaemics, and furosemide raises glucose.", "src": [10, 8, 4]},
+  {"name": "Kidney disease", "v": "no", "label": "The main risk factor", "note": "Drugs accumulate and the ear is exposed for longer. Cisplatin is contraindicated. Lengthen the gentamicin interval and measure levels, slow furosemide, and keep erythromycin by vein to moderate doses, because its hearing loss is seen mainly in kidney failure.", "src": [1, 3, 4, 5]},
+  {"name": "Liver disease", "v": "care", "label": "Caution", "note": "Erythromycin is cleared by the liver, and quinine needs a lower dose or longer interval. Avoid aspirin in severe disease.", "src": [5, 10, 8]},
+  {"name": "Hearing loss or tinnitus", "v": "no", "label": "Choose another drug", "note": "Existing hearing loss is a contraindication to cisplatin, and tinnitus to quinine. With a maternal history of aminoglycoside deafness, avoid aminoglycosides if there is an alternative.", "src": [3, 10, 0]},
+  {"name": "Low albumin", "v": "care", "label": "Slow the diuretic", "note": "Hypoproteinaemia, as in nephrotic syndrome, raises the ototoxicity of furosemide.", "src": [4]},
+  {"name": "Myasthenia gravis", "v": "no", "label": "Avoid several of them", "note": "Gentamicin and quinine are contraindicated, and erythromycin can worsen weakness.", "src": [1, 10, 5]},
+  {"name": "Long QT", "v": "no", "label": "Avoid erythromycin", "note": "It is contraindicated. Use quinine with caution.", "src": [5, 10]}
+ ],
+ "cond_more": [{"t": "**Details of each drug:** see [[t:dr_gent]], [[t:dr_itgent]], [[t:dr_topear]], [[t:dr_cis]], [[t:dr_carbo]], [[t:dr_diur]], [[t:dr_azi]], [[t:dr_clari]], [[t:dr_vanc]] and [[t:dr_nsaid]].", "src": [1, 3]}],
+ "egypt": [],
+ "egypt_note": "",
+ "glance": {"Pregnancy": "Aminoglycosides can deafen the fetus: avoid unless life-threatening; avoid cisplatin and high-dose aspirin", "Breastfeeding": "Stop for cisplatin and high-dose aspirin; aminoglycosides usually acceptable", "Ramadan": "Dehydration adds to the harm: patients on these drugs should drink, and not fast while ill"},
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {"title": "MHRA 2021: aminoglycosides and mitochondrial mutations", "url": "https://www.gov.uk/drug-safety-update/aminoglycosides-gentamicin-amikacin-tobramycin-and-neomycin-increased-risk-of-deafness-in-patients-with-mitochondrial-mutations", "opened": true},
+  {"title": "Gentamicin 40 mg/ml injection, SmPC (Panpharma), emc", "url": "https://www.medicines.org.uk/emc/product/12877/smpc", "opened": true},
+  {"title": "NHS SPS: genetic testing for aminoglycosides", "url": "https://sps.nhs.uk/articles/implementing-pharmacogenomic-testing-for-aminoglycosides/", "opened": true},
+  {"title": "Cisplatin 1 mg/ml, SmPC (Hospira), emc", "url": "https://www.medicines.org.uk/emc/product/3788/smpc", "opened": true},
+  {"title": "Furosemide injection, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/6275/smpc", "opened": true},
+  {"title": "Erythromycin lactobionate infusion, SmPC (Advanz), emc", "url": "https://www.medicines.org.uk/emc/product/405/smpc", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah: skin, muscle and vein injections (fatwa 12661)", "url": "https://www.dar-alifta.org/ar/fatwa/details/12661", "opened": true},
+  {"title": "NHS SPS: medicines during fasting", "url": "https://www.sps.nhs.uk/articles/optimising-medicines-during-fasting/", "opened": true},
+  {"title": "Aspirin 300 mg (Nu-Seals), SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/8627/smpc", "opened": true},
+  {"title": "Aadil et al., BMJ 2004", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001", "opened": true},
+  {"title": "Quinine bisulfate, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/14315/smpc", "opened": true},
+  {"title": "Drugs.com pregnancy: streptomycin", "url": "https://drugs.com/pregnancy/streptomycin.html", "opened": true},
+  {"title": "UKTIS bumps: gentamicin in pregnancy", "url": "https://medicinesinpregnancy.org/Medicine--pregnancy/Gentamicin/", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true}
+ ],
+ "unsure": [
+  "Deferoxamine, PDE5 inhibitors, bumetanide and hydroxychloroquine: no product information opened, so they have no rows of their own.",
+  "Vancomycin is covered on its own page and only linked.",
+  "No study of fasting and drug ototoxicity was found; the advice rests on the dehydration warnings in the product information.",
+  "The safety of ear drops through a perforation is left to the page dr_topear.",
+  "Links use [[t:dr_x]] without a label, because the checker rejects the pipe."
+ ]
+}

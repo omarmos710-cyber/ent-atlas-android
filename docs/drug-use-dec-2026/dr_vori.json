@@ -1,0 +1,81 @@
+{
+ "id": "dr_vori",
+ "admin": [
+  {"t": "**Voriconazole tablets:** at least 1 hour before or 1 hour after a meal. Fatty food lowers absorption.", "src": [0]},
+  {"t": "**Voriconazole infusion:** at most 3 mg/kg per hour, over 1 to 3 hours. Never as a bolus.", "src": [1]},
+  {"t": "**Posaconazole tablets:** swallow whole, with or without food. The **oral suspension** must go with a meal or a nutritional supplement. The doses differ, so never swap one for the other.", "src": [2, 3]},
+  {"t": "**Posaconazole infusion:** through a central line over about 90 minutes. A peripheral vein only once, over 30 minutes, if there is no central line.", "src": [4]},
+  {"t": "**Isavuconazole:** capsules whole, with or without food. Infusion over at least 1 hour, through an in-line filter.", "src": [5, 6]},
+  {"t": "**Voriconazole and daily life:** no driving while vision is disturbed. Cover up and use a high-factor sunscreen.", "src": [0, 1]}
+ ],
+ "ramadan": [
+  {"name": "", "v": "care", "label": "Do not delay for the fast", "note": "Infusions do not break the fast, according to Dar al-Ifta and the International Islamic Fiqh Academy. Invasive fungal infection is life-threatening: the patient is excused and makes up the days later.", "src": [7, 8]}
+ ],
+ "ramadan_more": [
+  {"t": "**Stable patient on long step-down treatment with voriconazole:** 1 hour after Iftar and 1 hour before Suhoor. Measure a level, because the gaps are uneven.", "src": [0, 9]},
+  {"t": "**Posaconazole tablets or isavuconazole capsules:** once a day after the loading doses, at Iftar.", "src": [2, 6, 9]},
+  {"t": "**Posaconazole suspension:** taken two to four times a day with food, so it does not suit fasting.", "src": [3, 9]}
+ ],
+ "preg": [
+  {"name": "Voriconazole", "v": "no", "label": "Avoid", "note": "Malformations in animals and no adequate human data. Only when the benefit to the mother clearly outweighs the risk. Effective contraception is needed. Australian category B3; old US letter D.", "src": [0, 1, 10]},
+  {"name": "Posaconazole", "v": "no", "label": "Avoid", "note": "Malformations in rats at exposures below the human one, and too few human data. Only when the benefit clearly outweighs the risk. Effective contraception is needed. Australian category B3; old US letter C.", "src": [2, 11]},
+  {"name": "Isavuconazole", "v": "no", "label": "Avoid", "note": "Harmful to the fetus in animals and no human data. Only for a severe or life-threatening infection. Effective contraception is needed. Australian category D; old US letter C.", "src": [5, 12]}
+ ],
+ "lact": [
+  {"name": "Voriconazole", "v": "care", "label": "Product label says stop", "note": "No data on milk levels. The product information says stop breastfeeding; LactMed does not insist on it but prefers another drug, above all with a newborn or preterm baby.", "src": [0, 13]},
+  {"name": "Posaconazole", "v": "care", "label": "Product label says stop", "note": "No data on milk levels. It is over 98% protein bound, so little is expected in milk. LactMed prefers another drug with a newborn or preterm baby.", "src": [2, 14]},
+  {"name": "Isavuconazole", "v": "care", "label": "Product label says stop", "note": "No data on milk levels. It is over 99% protein bound, so little is expected in milk. LactMed prefers another drug with a newborn or preterm baby.", "src": [5, 15]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "None of the three is among the drugs assessed in the CPIC guideline, and the product information gives no warning.", "src": [0, 2, 5, 16]},
+  {"name": "High blood pressure", "v": "care", "label": "Watch with posaconazole", "note": "Posaconazole commonly raises blood pressure, rarely with low potassium from pseudoaldosteronism. The product information for voriconazole and isavuconazole gives no caution.", "src": [0, 2, 3, 5]},
+  {"name": "Diabetes", "v": "care", "label": "Hypoglycaemia is possible", "note": "Voriconazole raises sulfonylurea levels, posaconazole can lower glucose with glipizide, and isavuconazole raises metformin levels. Check glucose more often.", "src": [0, 2, 5]},
+  {"name": "Kidney disease", "v": "care", "label": "Infusion or tablet matters", "note": "Below 50 ml/min the carrier in voriconazole and posaconazole infusions builds up, so prefer the oral form. Oral doses do not change. Isavuconazole needs no change by either route.", "src": [0, 1, 2, 4, 5]},
+  {"name": "Liver disease", "v": "care", "label": "Halve voriconazole", "note": "Voriconazole in mild to moderate cirrhosis: full loading dose, then half the maintenance dose. Posaconazole and, in mild to moderate disease, isavuconazole need no change. Follow liver tests in all three; severe cirrhosis is little studied.", "src": [0, 1, 2, 5]},
+  {"name": "Long QT", "v": "care", "label": "Correct electrolytes first", "note": "Voriconazole and posaconazole can prolong the QT interval: correct potassium, magnesium and calcium before and during treatment.", "src": [0, 1, 2]},
+  {"name": "Short QT", "v": "no", "label": "No isavuconazole", "note": "It shortens the QT interval and is contraindicated in familial short QT syndrome.", "src": [5]}
+ ],
+ "egypt": [
+  {"drug": "Voriconazole", "n": "Vfend", "co": "Pfizer", "form": "tablets 50 and 200 mg; vial 200 mg", "src": [17, 18]},
+  {"drug": "Voriconazole", "n": "Conazoglob", "co": "Global Napi Pharmaceuticals", "form": "tablets 200 mg; vial 200 mg", "src": [18, 19]},
+  {"drug": "Voriconazole", "n": "Vorifungin", "co": "EVA Pharma", "form": "vial 200 mg", "src": [20]},
+  {"drug": "Voriconazole", "n": "Fungilimit", "co": "Mash Premiere", "form": "tablets 200 mg", "src": [21]},
+  {"drug": "Voriconazole", "n": "Voriconazole Accord", "co": "Accord Healthcare", "form": "tablets 200 mg", "src": [22]},
+  {"drug": "Posaconazole", "n": "Noxafil", "co": "Merck Sharp & Dohme", "form": "oral suspension 40 mg/ml", "src": [23]},
+  {"drug": "Posaconazole", "n": "Posaconex", "co": "Global Pharmaceutical Industries", "form": "vial 300 mg", "src": [24]}
+ ],
+ "egypt_note": "Posaconazole tablets and isavuconazole could not be confirmed on the Egyptian market. The tablet dose above must not be used for the suspension. Stock changes from month to month.",
+ "glance": {"Pregnancy": "Avoid all three unless life-saving; effective contraception", "Breastfeeding": "Product information says stop; no data on milk levels", "Ramadan": "Never delay treatment for the fast; the patient is excused"},
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {"title": "VFEND 50 mg tablets, SmPC (Pfizer), emc", "url": "https://www.medicines.org.uk/emc/product/7977", "opened": true},
+  {"title": "VFEND 200 mg powder for infusion, SmPC (Pfizer), emc", "url": "https://www.medicines.org.uk/emc/product/7976/smpc", "opened": true},
+  {"title": "Noxafil 100 mg gastro-resistant tablets, SmPC (MSD), emc", "url": "https://www.medicines.org.uk/emc/product/5388/smpc", "opened": true},
+  {"title": "Noxafil product information (oral suspension and tablets), EMA", "url": "https://www.ema.europa.eu/en/documents/product-information/noxafil-epar-product-information_en.pdf", "opened": true},
+  {"title": "Noxafil 300 mg concentrate for infusion, SmPC (MSD), emc", "url": "https://www.medicines.org.uk/emc/product/3435/smpc", "opened": true},
+  {"title": "Cresemba 200 mg powder for infusion, SmPC (Pfizer), emc", "url": "https://www.medicines.org.uk/emc/product/5069/smpc", "opened": true},
+  {"title": "Cresemba product information (infusion and capsules), EMA", "url": "https://www.ema.europa.eu/en/documents/product-information/cresemba-epar-product-information_en.pdf", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah, fatwa 12661 (injections)", "url": "https://www.dar-alifta.org/ar/fatwa/details/12661", "opened": true},
+  {"title": "International Islamic Fiqh Academy, resolution 93, 1997", "url": "https://iifa-aifi.org/en/32535.html", "opened": true},
+  {"title": "Aadil et al., BMJ 2004", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001", "opened": true},
+  {"title": "Drugs.com pregnancy: voriconazole (TGA B3, old FDA D)", "url": "https://www.drugs.com/pregnancy/voriconazole.html", "opened": true},
+  {"title": "Drugs.com pregnancy: posaconazole (TGA B3, old FDA C)", "url": "https://www.drugs.com/pregnancy/posaconazole.html", "opened": true},
+  {"title": "Drugs.com pregnancy: isavuconazole (TGA D, old FDA C)", "url": "https://www.drugs.com/pregnancy/isavuconazonium.html", "opened": true},
+  {"title": "LactMed: voriconazole (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/voriconazole.html", "opened": true},
+  {"title": "LactMed: posaconazole (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/posaconazole.html", "opened": true},
+  {"title": "LactMed: isavuconazole (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/isavuconazole.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Dwaprices: Vfend 200 mg tablets, Pfizer, and its equivalents", "url": "https://www.dwaprices.com/med.php?id=29218", "opened": true},
+  {"title": "Dwaprices: Vfend 200 mg vial, Pfizer, and its equivalents", "url": "https://www.dwaprices.com/med.php?id=12260", "opened": true},
+  {"title": "Dwaprices: Conazoglob 200 mg, Global Napi", "url": "https://dwaprices.com/med.php?id=16702", "opened": true},
+  {"title": "Dwaprices: Vorifungin 200 mg vial, EVA Pharma", "url": "https://www.dwaprices.com/med.php?id=29593", "opened": true},
+  {"title": "Dwaprices: Fungilimit 200 mg, Mash Premiere", "url": "https://dwaprices.com/med.php?id=19469", "opened": true},
+  {"title": "Dwaprices: Voriconazole Accord 200 mg", "url": "https://www.dwaprices.com/med.php?id=29591", "opened": true},
+  {"title": "Dwaprices: Noxafil 40 mg/ml suspension, MSD", "url": "https://dwaprices.com/med.php?id=23820", "opened": true},
+  {"title": "Dwaprices: Posaconex 300 mg vial, Global Pharmaceutical Industries", "url": "https://dwaprices.com/med.php?id=31119", "opened": true}
+ ],
+ "unsure": [
+  "The infusion SmPC for voriconazole was read only in part (the page was cut before section 6), so incompatibilities are left out."
+ ]
+}

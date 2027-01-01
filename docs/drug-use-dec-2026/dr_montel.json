@@ -1,0 +1,61 @@
+{
+ "id": "dr_montel",
+ "admin": [
+  {"t": "**Food:** the 10 mg tablet with or without food. Chewable tablets one hour before or two hours after food.", "src": [0, 1]},
+  {"t": "**Chewable tablets:** the child chews them before swallowing, with an adult watching.", "src": [1]},
+  {"t": "**Granules:** straight into the mouth, or mixed with 5 ml of cold or room-temperature milk, or with a little soft food such as applesauce, rice or carrots. Use within 15 minutes of opening the sachet and discard the rest.", "src": [2]},
+  {"t": "**Not a rescue drug:** never use it for an acute asthma attack, and do not swap it abruptly for an inhaled or oral steroid.", "src": [1]},
+  {"t": "**Aspirin sensitivity:** the patient must still avoid aspirin and NSAIDs.", "src": [0]}
+ ],
+ "ramadan": [
+  {"name": "", "v": "ok", "label": "Once daily, after Iftar", "note": "It is already an evening drug. The 10 mg tablet can go with Iftar; a chewable tablet at least two hours after Iftar, for example at bedtime.", "src": [0, 1, 3]}
+ ],
+ "preg": [
+  {"name": "", "v": "ok", "label": "Can be used if needed", "note": "Data so far raise no concern, and good asthma control protects mother and baby. The product information keeps it for clear need. Australian category B1.", "src": [4, 5, 0, 6]}
+ ],
+ "lact": [
+  {"name": "", "v": "ok", "label": "Compatible", "note": "The baby receives under 1% of the mother's weight-adjusted dose. Watch for poor feeding, sleepiness, irritability or loose stools.", "src": [7, 5]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [8, 0]},
+  {"name": "High blood pressure", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [0]},
+  {"name": "Diabetes", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [0]},
+  {"name": "Kidney disease", "v": "ok", "label": "No dose change", "note": "It leaves the body in the bile, so no adjustment is needed.", "src": [0, 1]},
+  {"name": "Liver disease", "v": "care", "label": "No data if severe", "note": "No change in mild to moderate disease; severe disease has not been studied.", "src": [0, 1]},
+  {"name": "Depression or other mental illness", "v": "care", "label": "Weigh up, and warn", "note": "Behaviour change, depression and suicidal thoughts are reported at all ages. Stop it if they appear; some symptoms persist after stopping.", "src": [0, 1]},
+  {"name": "Asthma on steroids", "v": "care", "label": "Reduce steroids gradually", "note": "Watch for eosinophilia and vasculitis (EGPA), reported rarely.", "src": [1, 2]},
+  {"name": "Phenylketonuria", "v": "care", "label": "Check the chewable tablets", "note": "They may contain aspartame, a source of phenylalanine.", "src": [1, 2]},
+  {"name": "Epilepsy", "v": "care", "label": "Seizures are uncommon", "note": "Seizure is listed as an uncommon side effect, and phenobarbital lowers montelukast exposure by about 40%.", "src": [0]}
+ ],
+ "egypt": [
+  {"drug": "", "n": "Singulair", "co": "", "form": "tablets 10 mg", "src": [9, 10]},
+  {"drug": "", "n": "Montelosab", "co": "Vercure", "form": "tablets 5 and 10 mg; chewable tablets 4 mg", "src": [9]},
+  {"drug": "", "n": "Montelurama", "co": "Ramapharma", "form": "tablets 10 mg", "src": [10]},
+  {"drug": "", "n": "Montel", "co": "Pharopharma", "form": "tablets 10 mg", "src": [11]},
+  {"drug": "", "n": "Singukast", "co": "EPCI", "form": "chewable tablets 5 mg", "src": [12]},
+  {"drug": "", "n": "Kast", "co": "", "form": "tablets 10 mg; chewable tablets 5 mg; sachets 4 mg", "src": [9, 11]}
+ ],
+ "egypt_note": "",
+ "glance": {"Pregnancy": "Can be used if needed", "Breastfeeding": "Compatible", "Ramadan": "Once daily after Iftar; chewable tablets two hours after food"},
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {"title": "Montelukast 10 mg tablets, SmPC (Milpharm), emc", "url": "https://www.medicines.org.uk/emc/product/1222/smpc", "opened": true},
+  {"title": "Montelukast 4 mg chewable tablets, SmPC (Milpharm), emc", "url": "https://www.medicines.org.uk/emc/product/1224/smpc", "opened": true},
+  {"title": "Egyptian National Drug Formulary, respiratory medicines, 2026 (EDA)", "url": "https://www.edaegypt.gov.eg/media/pejljjxb/respiratory-medicines-formulary-2026_.pdf", "opened": true},
+  {"title": "Aadil et al., BMJ 2004", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001", "opened": true},
+  {"title": "UKTIS bumps: montelukast in pregnancy", "url": "https://www.medicinesinpregnancy.org/leaflets-a-z/montelukast", "opened": true},
+  {"title": "NHS: montelukast in pregnancy and breastfeeding", "url": "https://www.nhs.uk/medicines/montelukast/pregnancy-breastfeeding-and-fertility-while-taking-montelukast", "opened": true},
+  {"title": "Drugs.com pregnancy: montelukast (TGA B1)", "url": "https://www.drugs.com/pregnancy/montelukast.html", "opened": true},
+  {"title": "Transfer of montelukast into human milk, 2017 (PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/28002678/", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Dwaprices: Montelosab and equivalents", "url": "https://www.dwaprices.com/med.php?id=7460", "opened": true},
+  {"title": "Dwaprices: Montelurama and equivalents", "url": "https://dwaprices.com/med.php?id=22952", "opened": true},
+  {"title": "Dwaprices: Montel and equivalents", "url": "https://dwaprices.com/med.php?id=22944", "opened": true},
+  {"title": "Dwaprices: Singukast and equivalents", "url": "https://dwaprices.com/med.php?id=27039", "opened": true}
+ ],
+ "unsure": [
+  "The companies of Singulair and Kast in Egypt were not shown on the pages opened.",
+  "Drugs.com body text says the old US letter is not assigned while its page header says B, so no US letter is given."
+ ]
+}

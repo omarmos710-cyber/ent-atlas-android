@@ -1,0 +1,294 @@
+{
+ "id": "dr_cis",
+ "admin": [
+  {
+   "t": "**Route:** intravenous infusion only, diluted. The product information gives it in 2 litres of 0.9% saline over 6 to 8 hours.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Fluids:** start saline 2 to 12 hours before and continue at least 6 hours after. Aim for a urine output of 100 ml/hour or more, and ask the patient to drink freely for 24 hours.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**No aluminium:** needles, sets, catheters and syringes that touch the drug must be free of it.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Do not mix** with metoclopramide or anything containing sodium metabisulfite, which inactivates it. Do not refrigerate.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Before each course:** creatinine, magnesium, potassium, calcium and sodium, blood count, hearing symptoms and a check for neuropathy.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Handling:** cytotoxic. Trained staff only, with gloves, gown and eye protection; pregnant staff should not handle it.",
+   "src": [
+    0
+   ]
+  }
+ ],
+ "ramadan": [
+  {
+   "name": "",
+   "v": "care",
+   "label": "Do not delay for the fast",
+   "note": "An intravenous drug does not itself break the fast, but the patient is ill and excused. Keep to the chemoradiotherapy dates and make up the days later.",
+   "src": [
+    4,
+    5,
+    6
+   ]
+  }
+ ],
+ "ramadan_more": [
+  {
+   "t": "**Treatment day and the day after:** no fasting. The kidneys depend on heavy hydration, and the patient must drink large volumes for 24 hours.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Between cycles:** no fasting while vomiting, dehydrated or unable to swallow enough; dehydration is a contraindication to the next dose.",
+   "src": [
+    0,
+    6
+   ]
+  }
+ ],
+ "preg": [
+  {
+   "name": "",
+   "v": "no",
+   "label": "Avoid",
+   "note": "Can harm the fetus and crosses the placenta. Contraception during treatment and after the last dose: at least 7 months (29 weeks) for women, 4 months (17 weeks) for men. Australian category D.",
+   "src": [
+    0,
+    1
+   ]
+  }
+ ],
+ "preg_more": [
+  {
+   "t": "**US advice is longer:** 14 months for women and 11 months for men.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "**Fertility:** early ovarian failure and azoospermia are possible. Offer egg or sperm preservation before the first dose.",
+   "src": [
+    0
+   ]
+  }
+ ],
+ "lact": [
+  {
+   "name": "",
+   "v": "no",
+   "label": "Stop, then wait 4 weeks",
+   "note": "Contraindicated. Platinum passes into milk. The product information says not during treatment, nor for 4 weeks after the last dose.",
+   "src": [
+    0
+   ]
+  }
+ ],
+ "lact_more": [
+  {
+   "t": "**After repeated doses** excretion can last longer: one mother on weekly cisplatin still had platinum in her milk 159 days after the first dose. Stopping breastfeeding altogether is the safer advice.",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "cond": [
+  {
+   "name": "G6PD deficiency",
+   "v": "ok",
+   "label": "No warning",
+   "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.",
+   "src": [
+    0,
+    3
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "care",
+   "label": "Review diuretics",
+   "note": "No caution on blood pressure itself. Loop diuretics add to the ear damage, so review furosemide before treatment.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "care",
+   "label": "Antiemetic steroid",
+   "note": "No caution for cisplatin. The dexamethasone given against vomiting raises glucose: test more often and adjust insulin or tablets.",
+   "src": [
+    0,
+    7
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "no",
+   "label": "Contraindicated",
+   "note": "Existing renal impairment is a contraindication in the product information. Creatinine must be below 133 micromol/l (1.5 mg/dl) before a repeat course. Consider carboplatin.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "care",
+   "label": "Monitor",
+   "note": "No dose change is given. Check liver function regularly.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Hearing loss",
+   "v": "no",
+   "label": "Contraindicated",
+   "note": "Existing hearing impairment is a contraindication. Get an audiogram before treatment and whenever symptoms appear.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Neuropathy",
+   "v": "care",
+   "label": "Can become permanent",
+   "note": "Examine before each course and stop when signs of nerve damage appear.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Epilepsy",
+   "v": "care",
+   "label": "Check drug levels",
+   "note": "Phenytoin and other antiseizure drugs can fall during treatment. Monitor and adjust. Seizures are a rare side effect.",
+   "src": [
+    0
+   ]
+  }
+ ],
+ "egypt": [
+  {
+   "drug": "",
+   "n": "Unistin",
+   "co": "Hikma",
+   "form": "vials 10, 50 and 100 mg",
+   "src": [
+    8
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Cisplatine Mylan",
+   "co": "Mylan",
+   "form": "vials 10, 25, 50 and 100 mg",
+   "src": [
+    8
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Cytoplatin",
+   "co": "Cipla, Star International",
+   "form": "vials 10 and 50 mg",
+   "src": [
+    8,
+    9
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Cisplatin-Ebewe",
+   "co": "Ebewe",
+   "form": "vials 25 mg/50 ml",
+   "src": [
+    8
+   ]
+  }
+ ],
+ "egypt_note": "",
+ "glance": {
+  "Pregnancy": "Avoid; contraception for 7 months (women) or 4 months (men) after the last dose",
+  "Breastfeeding": "Contraindicated; wait at least 4 weeks after the last dose",
+  "Ramadan": "Do not delay treatment; no fasting on the treatment day and the day after, because hydration protects the kidneys"
+ },
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {
+   "title": "Cisplatin 1 mg/ml, SmPC (Hospira), emc",
+   "url": "https://www.medicines.org.uk/emc/product/3788/smpc",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: cisplatin",
+   "url": "https://www.drugs.com/pregnancy/cisplatin.html",
+   "opened": true
+  },
+  {
+   "title": "Lactation summary (Drugs.com): cisplatin",
+   "url": "https://www.drugs.com/breastfeeding/cisplatin.html",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta: injections and fasting (12661)",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/12661",
+   "opened": true
+  },
+  {
+   "title": "International Islamic Fiqh Academy, resolution 93, 1997",
+   "url": "https://iifa-aifi.org/en/32535.html",
+   "opened": true
+  },
+  {
+   "title": "Aadil et al., BMJ 2004",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001",
+   "opened": true
+  },
+  {
+   "title": "Dexamethasone 4 mg tablets, SmPC (Advanz), emc",
+   "url": "https://www.medicines.org.uk/emc/product/10720/smpc",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Unistin 50 mg and its equivalents, Hikma",
+   "url": "https://dwaprices.com/med.php?id=11914",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Cytoplatin, Cipla, Star International",
+   "url": "https://www.dwaprices.com/med.php?id=17038",
+   "opened": true
+  }
+ ],
+ "unsure": [
+  "Infusion over 6 to 8 hours in 2 litres is the SmPC figure; many centres use shorter protocols, which were not checked.",
+  "Existing renal impairment is a contraindication in the SmPC, while the page accepts an eGFR above 50 to 60 ml/min: usual oncology practice, so no fix proposed.",
+  "Drugs.com gives no old US letter for cisplatin."
+ ]
+}

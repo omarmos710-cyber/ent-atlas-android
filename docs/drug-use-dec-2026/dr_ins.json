@@ -1,0 +1,474 @@
+{
+ "id": "dr_ins",
+ "admin": [
+  {
+   "t": "**Before the first use:** shake, then prime until a fine mist appears. Mometasone needs 10 presses, and 2 more after 14 days without use; fluticasone furoate needs at least 6.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "t": "**Each dose:** blow the nose, close the other nostril, bend the head slightly forward, breathe in slowly through the nose while pressing once, and breathe out through the mouth. Wipe the nozzle.",
+   "src": [
+    5
+   ]
+  },
+  {
+   "t": "**Missed dose:** use it when remembered unless the next one is near; never add sprays to make up.",
+   "src": [
+    5
+   ]
+  },
+  {
+   "t": "**Keep it going:** relief can start within 12 hours, but the full effect takes days and needs regular use.",
+   "src": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "t": "**Stop and look** if there is no benefit after 2 weeks, and inspect the mucosa from time to time during long-term use.",
+   "src": [
+    0,
+    4
+   ]
+  }
+ ],
+ "ramadan": [
+  {
+   "name": "",
+   "v": "ok",
+   "label": "Spray after Iftar",
+   "note": "Dar al-Ifta: nasal drops void the fast if they reach the throat, and a spray can run back in the same way. A once-daily drug can move to the evening.",
+   "src": [
+    0,
+    2,
+    6,
+    7
+   ]
+  }
+ ],
+ "ramadan_more": [
+  {
+   "t": "**Twice-daily sprays** (beclometasone, or mometasone for polyps): after Iftar and before dawn.",
+   "src": [
+    3,
+    5,
+    6
+   ]
+  },
+  {
+   "t": "**The International Islamic Fiqh Academy** holds that nasal drops and sprays do not break the fast if nothing that reaches the throat is swallowed.",
+   "src": [
+    8
+   ]
+  }
+ ],
+ "preg": [
+  {
+   "name": "Budesonide",
+   "v": "ok",
+   "label": "First choice",
+   "note": "No increase in malformations with inhaled or nasal use in early pregnancy. Australian category A; old US letter B.",
+   "src": [
+    4,
+    9
+   ]
+  },
+  {
+   "name": "Fluticasone, mometasone",
+   "v": "ok",
+   "label": "Suitable at normal doses",
+   "note": "Very little is absorbed. A review rates mometasone and fluticasone furoate safe at the recommended dose, and the NHS allows fluticasone, but human data are fewer. Australian category B3.",
+   "src": [
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "name": "Beclometasone",
+   "v": "care",
+   "label": "Not first choice",
+   "note": "The product information asks to avoid it unless essential, though the risk is thought to be very small.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "name": "Triamcinolone",
+   "v": "care",
+   "label": "Choose another spray",
+   "note": "One review found a link with defects of the respiratory tract. Australian category B3.",
+   "src": [
+    11,
+    14
+   ]
+  }
+ ],
+ "lact": [
+  {
+   "name": "",
+   "v": "ok",
+   "label": "Compatible",
+   "note": "The amounts that reach the milk are thought too small to affect the baby. For triamcinolone there are no data on the milk, but no harm is expected from nasal use.",
+   "src": [
+    4,
+    10,
+    14,
+    15
+   ]
+  }
+ ],
+ "cond": [
+  {
+   "name": "G6PD deficiency",
+   "v": "ok",
+   "label": "No warning",
+   "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.",
+   "src": [
+    0,
+    1,
+    2,
+    3,
+    16
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information gives no caution.",
+   "src": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "care",
+   "label": "Prefer the least absorbed",
+   "note": "Budesonide spray sold without prescription asks people with diabetes to see a doctor first. The labels of mometasone and fluticasone, which are absorbed far less, give no caution.",
+   "src": [
+    0,
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "ok",
+   "label": "No dose change",
+   "note": "No adjustment for fluticasone furoate; the labels of the others give none.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "care",
+   "label": "Watch with budesonide",
+   "note": "Poor liver function slows the removal of budesonide and raises exposure. Fluticasone furoate needs no adjustment.",
+   "src": [
+    1,
+    4
+   ]
+  },
+  {
+   "name": "Glaucoma",
+   "v": "care",
+   "label": "Check the eye pressure",
+   "note": "Rises in eye pressure, glaucoma and cataract are reported. Refer if vision blurs.",
+   "src": [
+    0,
+    1,
+    4
+   ]
+  },
+  {
+   "name": "Tuberculosis, nasal infection",
+   "v": "care",
+   "label": "Treat the infection first",
+   "note": "Use with caution, if at all, in tuberculosis or an untreated fungal, bacterial or viral infection.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Fresh nasal wound, septal hole",
+   "v": "no",
+   "label": "Wait until healed",
+   "note": "Mometasone is contraindicated after recent nasal surgery or injury until the nose has healed, and is not recommended with a septal perforation.",
+   "src": [
+    0
+   ]
+  }
+ ],
+ "egypt": [
+  {
+   "drug": "Mometasone",
+   "n": "Nasonex",
+   "co": "MSD",
+   "form": "nasal spray 50 micrograms a dose, 120 doses",
+   "src": [
+    17,
+    18
+   ]
+  },
+  {
+   "drug": "Mometasone",
+   "n": "Norhinose",
+   "co": "European Egyptian Pharmaceutical Industries",
+   "form": "nasal spray 50 micrograms a dose, 120 doses",
+   "src": [
+    17,
+    19
+   ]
+  },
+  {
+   "drug": "Fluticasone furoate",
+   "n": "Avamys",
+   "co": "GlaxoSmithKline",
+   "form": "nasal spray 27.5 micrograms a dose, 120 doses",
+   "src": [
+    17,
+    24
+   ]
+  },
+  {
+   "drug": "Fluticasone furoate",
+   "n": "Nasoflutin",
+   "co": "",
+   "form": "nasal spray 27.5 micrograms a dose, 120 doses",
+   "src": [
+    17,
+    24
+   ]
+  },
+  {
+   "drug": "Fluticasone propionate",
+   "n": "Flixonase",
+   "co": "GlaxoSmithKline",
+   "form": "nasal spray 50 micrograms a dose, 120 doses",
+   "src": [
+    17,
+    20
+   ]
+  },
+  {
+   "drug": "Fluticasone propionate",
+   "n": "Ticanase",
+   "co": "European Egyptian Pharmaceutical Industries",
+   "form": "nasal spray 50 micrograms a dose",
+   "src": [
+    17,
+    25
+   ]
+  },
+  {
+   "drug": "Budesonide",
+   "n": "Rhinocort Aqua",
+   "co": "",
+   "form": "nasal spray 64 micrograms a dose, 120 doses",
+   "src": [
+    17,
+    21
+   ]
+  },
+  {
+   "drug": "Triamcinolone",
+   "n": "Nasacort AQ",
+   "co": "Sanofi",
+   "form": "nasal spray 55 micrograms a dose, 120 doses",
+   "src": [
+    17,
+    23
+   ]
+  },
+  {
+   "drug": "Triamcinolone",
+   "n": "Amcilonap",
+   "co": "",
+   "form": "nasal spray 55 micrograms a dose, 120 doses",
+   "src": [
+    17
+   ]
+  },
+  {
+   "drug": "Beclometasone",
+   "n": "Beclo",
+   "co": "Amoun",
+   "form": "nasal spray 50 micrograms a dose, 200 doses",
+   "src": [
+    22
+   ]
+  }
+ ],
+ "egypt_note": "Ticanase Plus also contains azelastine, an antihistamine. Stock changes from month to month: confirm the name and strength with the pharmacy.",
+ "glance": {
+  "Pregnancy": "Budesonide first; fluticasone or mometasone suitable; choose another spray than triamcinolone",
+  "Breastfeeding": "Compatible",
+  "Ramadan": "Once a day after Iftar; twice-daily sprays after Iftar and before dawn"
+ },
+ "fix": [
+  {
+   "old": "Acceptable when needed; budesonide and fluticasone have the most reassuring data.",
+   "new": "Acceptable when needed; budesonide and fluticasone have the most reassuring data. Choose another spray than triamcinolone, which one review linked to respiratory tract defects.",
+   "why": "The page lists triamcinolone among the agents and calls the class acceptable in pregnancy; a 2018 review reports an association of nasal triamcinolone with respiratory tract defects.",
+   "src": [
+    11
+   ]
+  }
+ ],
+ "absorb": [],
+ "sources": [
+  {
+   "title": "Mometasone 50 micrograms nasal spray (Clarinaze), SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/13697/smpc",
+   "opened": true
+  },
+  {
+   "title": "Avamys (fluticasone furoate), SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/6439/smpc",
+   "opened": true
+  },
+  {
+   "title": "Flixonase (fluticasone propionate), SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/845/smpc",
+   "opened": true
+  },
+  {
+   "title": "Beconase (beclometasone), SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/844/smpc",
+   "opened": true
+  },
+  {
+   "title": "Benacort 64 micrograms (budesonide), SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/10205/smpc",
+   "opened": true
+  },
+  {
+   "title": "NHS: how and when to use mometasone nasal spray",
+   "url": "https://www.nhs.uk/medicines/mometasone-nasal-spray/how-and-when-to-use-mometasone-nasal-spray",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta al-Misriyyah, nasal drops, fatwa 13031",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/13031",
+   "opened": true
+  },
+  {
+   "title": "Aadil et al., BMJ 2004",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001",
+   "opened": true
+  },
+  {
+   "title": "International Islamic Fiqh Academy, resolution 93",
+   "url": "https://iifa-aifi.org/en/32535.html",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: budesonide nasal (TGA A, old FDA B)",
+   "url": "https://drugs.com/pregnancy/budesonide-nasal.html",
+   "opened": true
+  },
+  {
+   "title": "NHS: fluticasone nasal spray and drops in pregnancy and breastfeeding",
+   "url": "https://www.nhs.uk/medicines/fluticasone-nasal-spray-and-drops/pregnancy-breastfeeding-and-fertility-while-using-fluticasone-nasal-spray-and-drops",
+   "opened": true
+  },
+  {
+   "title": "Intranasal corticosteroid sprays in pregnancy, updated review (PubMed abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29164323/",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: mometasone nasal (TGA B3)",
+   "url": "https://www.drugs.com/pregnancy/mometasone-nasal.html",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: fluticasone (TGA B3)",
+   "url": "https://www.drugs.com/pregnancy/fluticasone.html",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: triamcinolone nasal (TGA B3)",
+   "url": "https://drugs.com/pregnancy/triamcinolone-nasal.html",
+   "opened": true
+  },
+  {
+   "title": "LactMed: mometasone nasal (Drugs.com copy)",
+   "url": "https://www.drugs.com/breastfeeding/mometasone-nasal.html",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "Egyptian Drug Authority: list of non-prescription medicines (brands and contents)",
+   "url": "https://edaegypt.gov.eg/media/g3bpugfb/otc2.pdf",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Nasonex, MSD",
+   "url": "https://www.dwaprices.com/med.php?id=8587",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Norhinose, European Egyptian Pharmaceutical Industries",
+   "url": "https://www.dwaprices.com/med.php?id=23715",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Flixonase, GlaxoSmithKline",
+   "url": "https://www.dwaprices.com/med.php?id=19137",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Rhinocort Aqua",
+   "url": "https://www.dwaprices.com/med.php?id=26039",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Beclo nasal spray, Amoun",
+   "url": "https://www.dwaprices.com/med.php?id=1340",
+   "opened": true
+  },
+  {
+   "title": "Vezeeta Egypt: Nasacort AQ, Sanofi",
+   "url": "https://www.vezeeta.com/en-eg/pharmacy/nasacort-aq-55-mcg-nasal-spray-120-doses",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Avamys, GlaxoSmithKline, and equivalents",
+   "url": "https://dwaprices.com/med.php?id=1144",
+   "opened": true
+  },
+  {
+   "title": "Vezeeta Egypt: Ticanase",
+   "url": "https://www.vezeeta.com/en-eg/pharmacy/ticanase-0-05-nasal-spray-12-gm",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Ticanase Plus (azelastine with fluticasone)",
+   "url": "https://dwaprices.com/med.php?id=13007",
+   "opened": true
+  }
+ ],
+ "unsure": [
+  "Rhinocort Aqua is listed under AstraZeneca on one Egyptian site and Johnson & Johnson on another, so no company is given.",
+  "Companies of Nasoflutin and Amcilonap not seen.",
+  "The Australian category B3 for fluticasone comes from a page about inhaled fluticasone.",
+  "The note on triamcinolone rests on the abstract of one review."
+ ]
+}

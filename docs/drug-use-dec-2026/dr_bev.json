@@ -1,0 +1,314 @@
+{
+ "id": "dr_bev",
+ "admin": [
+  {
+   "t": "**Rate:** first infusion over 90 minutes, the second over 60, later ones over 30 if each is well tolerated. Never a push or bolus.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Dilution:** 0.9% saline only, to 1.4 to 16.5 mg/ml, usually 100 ml in all. Never glucose, which degrades it. Do not shake the vial.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Before starting and during treatment:** blood pressure and a urine dipstick for protein.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Teeth:** dental check before starting, because the jaw bone can die. Avoid extractions on treatment, above all with an intravenous bisphosphonate.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Reaction:** stop the infusion and treat. Routine premedication is not needed.",
+   "src": [
+    0
+   ]
+  }
+ ],
+ "ramadan": [
+  {
+   "name": "",
+   "v": "ok",
+   "label": "Fast not broken",
+   "note": "An intravenous infusion in saline does not break the fast. A stable patient may fast on the day; keep the interval between doses.",
+   "src": [
+    0,
+    4,
+    5
+   ]
+  }
+ ],
+ "ramadan_more": [
+  {
+   "t": "**Should not fast:** anyone who is bleeding, recovering from airway surgery or acutely ill. The days are made up later.",
+   "src": [
+    6
+   ]
+  }
+ ],
+ "preg": [
+  {
+   "name": "",
+   "v": "no",
+   "label": "Contraindicated",
+   "note": "Blocking new vessels may harm the pregnancy; teratogenic in animals. Contraception during treatment and for up to 6 months after the last dose. Old US letter C.",
+   "src": [
+    0,
+    1
+   ]
+  }
+ ],
+ "preg_more": [
+  {
+   "t": "**Fertility:** ovarian failure was more frequent in premenopausal women given it with chemotherapy. Discuss egg preservation before starting.",
+   "src": [
+    0,
+    1
+   ]
+  }
+ ],
+ "lact": [
+  {
+   "name": "",
+   "v": "no",
+   "label": "Stop, then wait 6 months",
+   "note": "No milk data after intravenous use. No breastfeeding during treatment, nor for at least 6 months after the last dose.",
+   "src": [
+    0,
+    2
+   ]
+  }
+ ],
+ "cond": [
+  {
+   "name": "G6PD deficiency",
+   "v": "ok",
+   "label": "No warning",
+   "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.",
+   "src": [
+    0,
+    3
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "care",
+   "label": "Control it first",
+   "note": "It raises blood pressure. Treat to target before the first dose and check during treatment. Stop for good if it cannot be controlled or a hypertensive crisis occurs.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "care",
+   "label": "Higher risk of clots",
+   "note": "Diabetes, age over 65 and an earlier arterial clot raise the risk of stroke and heart attack on this drug.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "care",
+   "label": "Watch urine protein",
+   "note": "Not studied in kidney impairment. Test the urine before and during treatment, and stop for nephrotic syndrome.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "info",
+   "label": "Not studied",
+   "note": "Safety in liver impairment has not been studied, and no dose is given.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Heart disease",
+   "v": "care",
+   "label": "Caution",
+   "note": "Heart failure can occur. Take care with coronary disease, existing heart failure or earlier anthracyclines.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Earlier stroke or arterial clot",
+   "v": "care",
+   "label": "High risk",
+   "note": "Stop for good after an arterial clot. Stop for a life-threatening venous clot, pulmonary embolism included.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Recent bleeding",
+   "v": "no",
+   "label": "Not after recent haemoptysis",
+   "note": "Do not treat after recent lung bleeding or haemoptysis of more than 2.5 ml of red blood. Stop for good after a severe bleed at any site, or any bleed in the brain.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Fistula or perforation",
+   "v": "no",
+   "label": "Stop for good",
+   "note": "Stop if a tracheo-oesophageal fistula or a bowel perforation develops.",
+   "src": [
+    0
+   ]
+  }
+ ],
+ "egypt": [
+  {
+   "drug": "",
+   "n": "Avastin",
+   "co": "Roche",
+   "form": "vials 100 and 400 mg",
+   "src": [
+    7
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Mvasi",
+   "co": "Amgen",
+   "form": "vials 100 and 400 mg",
+   "src": [
+    7,
+    8
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Alymsys",
+   "co": "mAbxience",
+   "form": "vials 100 and 400 mg",
+   "src": [
+    7,
+    10
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Krabeva",
+   "co": "Biocon Biologics",
+   "form": "vials 100 and 400 mg",
+   "src": [
+    7,
+    11
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Abevmy",
+   "co": "Biosimilar Collaborations Ireland",
+   "form": "vials 100 and 400 mg",
+   "src": [
+    7,
+    12
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Avasting",
+   "co": "Gypto Pharma",
+   "form": "vials 100 mg",
+   "src": [
+    9
+   ]
+  }
+ ],
+ "egypt_note": "",
+ "glance": {
+  "Pregnancy": "Contraindicated; contraception for up to 6 months after the last dose",
+  "Breastfeeding": "Stop; wait at least 6 months after the last dose",
+  "Ramadan": "The infusion does not break the fast; no fasting while bleeding or recovering from surgery"
+ },
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {
+   "title": "Avastin 25 mg/ml, SmPC (Roche), emc",
+   "url": "https://www.medicines.org.uk/emc/product/3885/smpc",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: bevacizumab (old FDA C)",
+   "url": "https://www.drugs.com/pregnancy/bevacizumab.html",
+   "opened": true
+  },
+  {
+   "title": "Lactation summary (Drugs.com): bevacizumab",
+   "url": "https://www.drugs.com/breastfeeding/bevacizumab.html",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta: injections and fasting (12661)",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/12661",
+   "opened": true
+  },
+  {
+   "title": "International Islamic Fiqh Academy, resolution 93, 1997",
+   "url": "https://iifa-aifi.org/en/32535.html",
+   "opened": true
+  },
+  {
+   "title": "Aadil et al., BMJ 2004",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Avastin, Roche, and its equivalents",
+   "url": "https://www.dwaprices.com/med.php?id=5266",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Mvasi, Amgen",
+   "url": "https://www.dwaprices.com/med.php?id=30962",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Avasting, Gypto Pharma",
+   "url": "https://www.dwaprices.com/med.php?id=14661",
+   "opened": true
+  },
+  {
+   "title": "Egyptian Drug Authority report: Alymsys",
+   "url": "https://edaegypt.gov.eg/media/o5mfnrw5/par-alymsys.pdf",
+   "opened": true
+  },
+  {
+   "title": "Egyptian Drug Authority report: Krabeva",
+   "url": "https://edaegypt.gov.eg/media/tupbhudy/par-krabeva.pdf",
+   "opened": true
+  },
+  {
+   "title": "Egyptian Drug Authority report: Abevmy",
+   "url": "https://edaegypt.gov.eg/media/jaobwqf5/par-abevmy.pdf",
+   "opened": true
+  }
+ ],
+ "unsure": [
+  "The SmPC says up to 6 months for contraception and at least 6 months for breastfeeding; both are quoted as written.",
+  "No Australian pregnancy category was seen on the page opened.",
+  "All product information is for cancer doses and uses; papillomatosis, HHT and NF2 are outside the licence, and safety under 18 is not established there.",
+  "The haemoptysis rule matters for lung papillomatosis and HHT with lung malformations, but no source opened says so, so the chapter does not."
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": "dr_ampho",
+ "admin": [
+  {"t": "**Prepare it:** add 12 ml of sterile water to the 50 mg vial and shake hard for 30 seconds (4 mg/ml). Draw up the dose, then pass it through the supplied 5 micron filter into glucose 5%, to a final 0.2 to 2 mg/ml.", "src": [0]},
+  {"t": "**Never mix it with saline** or with other drugs or electrolytes. Use a separate line, or flush the line with glucose 5% first.", "src": [0]},
+  {"t": "**Rate:** over 30 to 60 minutes; over 2 hours when the dose is above 5 mg/kg a day.", "src": [0]},
+  {"t": "**Infusion reactions:** a slower infusion over 2 hours, or premedication with paracetamol, an antihistamine or hydrocortisone, may help. After a severe allergic reaction, stop it and do not restart.", "src": [0]},
+  {"t": "**Fluids:** correct dehydration first. One suggested plan is 500 ml of saline split before and after each dose, away from the drug itself, with potassium and magnesium replaced as needed.", "src": [1]},
+  {"t": "**Check the product name:** liposomal and conventional amphotericin are not interchangeable, and their doses differ.", "src": [0]}
+ ],
+ "ramadan": [
+  {"name": "", "v": "no", "label": "Do not delay for the fast", "note": "It treats a rapidly fatal infection in an inpatient. Start it at once, by day or night. The patient is ill and is excused; the days are made up later.", "src": [2, 3, 4]}
+ ],
+ "ramadan_more": [
+  {"t": "**The ruling:** Dar al-Ifta and the International Islamic Fiqh Academy hold that injections do not break the fast; the Academy excepts nutritional fluids.", "src": [2, 3]}
+ ],
+ "preg": [
+  {"name": "", "v": "care", "label": "Use if clearly needed", "note": "Human data are few, and the product information asks that the benefit outweigh the risk, which it does in mucormycosis. The liposomal form stays the first choice. Australian category B2 (liposomal) and B3 (conventional); old US letter B.", "src": [0, 5, 6, 4]}
+ ],
+ "lact": [
+  {"name": "", "v": "ok", "label": "Probably compatible", "note": "No milk levels have been published, but it is a large, highly protein-bound molecule that is hardly absorbed by mouth, and most reviewers accept it. The product information is more cautious and asks for a case-by-case decision.", "src": [7, 0]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [8, 0]},
+  {"name": "High blood pressure", "v": "care", "label": "Watch the diuretics", "note": "The product information gives no caution for blood pressure itself, but thiazide and loop diuretics worsen the potassium loss.", "src": [0]},
+  {"name": "Diabetes", "v": "care", "label": "Count the sucrose", "note": "Each 50 mg vial holds about 900 mg of sucrose and it is diluted in glucose. Diabetes must be controlled as part of treating mucormycosis.", "src": [0, 4]},
+  {"name": "Kidney disease", "v": "care", "label": "Monitor closely", "note": "No dose change was needed in trials that began at 1 to 3 mg/kg a day. Reduce or stop it if function worsens. Dialysis does not remove it; give it outside the session.", "src": [0]},
+  {"name": "Liver disease", "v": "info", "label": "No data", "note": "There are no data to guide the dose. Check liver function at least weekly.", "src": [0, 9]},
+  {"name": "Heart disease", "v": "care", "label": "Watch the potassium", "note": "Low potassium adds to digoxin toxicity. High potassium with arrhythmia and cardiac arrest has also been reported, mostly with poor kidney function or potassium supplements.", "src": [0]}
+ ],
+ "egypt": [
+  {"drug": "Liposomal amphotericin B", "n": "AmBisome", "co": "Gilead, Ibis Pharma", "form": "vial 50 mg", "src": [10]},
+  {"drug": "Conventional amphotericin B", "n": "Fungizone", "co": "Cheplapharm", "form": "vial 50 mg", "src": [11]}
+ ],
+ "egypt_note": "The two are not interchangeable: check which one the pharmacy sends. Stock changes from month to month: confirm the name and strength with the pharmacy.",
+ "glance": {"Pregnancy": "Use if clearly needed; the liposomal form is preferred", "Breastfeeding": "Probably compatible", "Ramadan": "Do not delay for the fast; the patient is excused"},
+ "fix": [
+  {"old": "Dose | Liposomal amphotericin 5 to 10 mg/kg once daily intravenously for mucormycosis (3 mg/kg for other indications); conventional (deoxycholate) amphotericin is far more toxic and is avoided where possible", "new": "Dose | Liposomal amphotericin 5 to 10 mg/kg once daily intravenously for mucormycosis (3 to 5 mg/kg for other indications); conventional (deoxycholate) amphotericin is far more toxic and is avoided where possible", "why": "The product information gives 3 to 5 mg/kg a day for other deep fungal infection, not a fixed 3 mg/kg.", "src": [0]},
+  {"old": "- **Other indications:** 3 mg/kg once daily.", "new": "- **Other indications:** 3 to 5 mg/kg once daily.", "why": "Same correction as in the table.", "src": [0]}
+ ],
+ "absorb": [
+  "- **Pregnancy:** use it if needed; the liposomal form is preferred."
+ ],
+ "sources": [
+  {"title": "AmBisome liposomal amphotericin B 50 mg, SmPC (Gilead), emc", "url": "https://www.medicines.org.uk/emc/product/1022/smpc", "opened": true},
+  {"title": "Liposomal amphotericin B review, J Antimicrob Chemother 2026 (81:2)", "url": "https://academic.oup.com/jac/article/81/2/dkaf473/8429093", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah, injections and fasting (12661)", "url": "https://www.dar-alifta.org/ar/fatwa/details/12661", "opened": true},
+  {"title": "International Islamic Fiqh Academy, resolution 93, 1997", "url": "https://iifa-aifi.org/en/32535.html", "opened": true},
+  {"title": "Cornely et al., global mucormycosis guideline, 2019", "url": "https://escholarship.org/content/qt5d65602h/qt5d65602h.pdf?t=rvmt2z", "opened": true},
+  {"title": "Drugs.com pregnancy: liposomal amphotericin B (TGA B2, old FDA B)", "url": "https://www.drugs.com/pregnancy/amphotericin-b-liposomal.html", "opened": true},
+  {"title": "Drugs.com pregnancy: amphotericin B (TGA B3, old FDA B)", "url": "https://drugs.com/pregnancy/amphotericin-b.html", "opened": true},
+  {"title": "LactMed: amphotericin B (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/amphotericin-b.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "AmBisome data sheet, Medsafe New Zealand", "url": "https://www.medsafe.govt.nz/profs/Datasheet/a/AmBisomeinj.pdf", "opened": true},
+  {"title": "Dwaprices: AmBisome", "url": "https://www.dwaprices.com/med.php?id=13896", "opened": true},
+  {"title": "Dwaprices: Fungizone", "url": "https://dwaprices.com/med.php?id=5217", "opened": true}
+ ],
+ "unsure": [
+  "Australian letter for the liposomal form: Drugs.com gives B2, the New Zealand data sheet gives B3.",
+  "No source opened states a preference for the liposomal form in pregnancy specifically; the line rests on its first-line place in the global guideline."
+ ]
+}

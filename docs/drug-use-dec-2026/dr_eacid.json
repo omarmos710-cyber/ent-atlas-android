@@ -1,0 +1,53 @@
+{
+ "id": "dr_eacid",
+ "admin": [
+  {"t": "**Acetic acid spray:** press the pump 6 to 10 times before first use, then once into each affected ear. After a week without use, discharge 1 or 2 presses. Keep it away from the eyes.", "src": [0]},
+  {"t": "**Acetic acid drops on a wick:** remove wax and debris, insert a soaked wick for at least 24 hours, and moisten it with 3 to 5 drops every 4 to 6 hours. After that, drops alone.", "src": [1]},
+  {"t": "**Position for drops:** lying or with the head tilted, ear up, for at least 5 minutes. Wipe the dropper tip; do not rinse it.", "src": [2]},
+  {"t": "**Perforated drum:** the US label of the 2% drops contraindicates them; the UK label of the spray allows use only under medical supervision.", "src": [0, 1]},
+  {"t": "**Boric acid in an open ear or cavity:** prefer a watery to an alcoholic solution. In animals 4% in alcohol was toxic to the inner ear, while 4% in distilled water was no different from saline.", "src": [3]},
+  {"t": "**Tell the patient:** stinging or burning is common in the first days. Stop if it hurts, if hearing drops, or if there is no improvement in 48 hours (spray label).", "src": [0]}
+ ],
+ "ramadan": [{"name": "", "v": "ok", "label": "Fast not broken", "note": "Dar al-Ifta: ear drops do not break the fast while the drum is intact, even if a taste is noticed. With a perforation that lets them reach the throat directly, they do.", "src": [4]}],
+ "ramadan_more": [
+  {"t": "**Open ear or cavity:** clean it and treat it after sunset, or ask the patient to come in the evening.", "src": [4]}
+ ],
+ "preg": [
+  {"name": "Acetic acid", "v": "ok", "label": "Suitable", "note": "The product information of the 2% spray knows of no restriction in pregnancy.", "src": [0]},
+  {"name": "Aluminium acetate", "v": "info", "label": "No data", "note": "It is not known whether the ear drops with acetic acid and aluminium acetate affect the fetus.", "src": [2]},
+  {"name": "Boric acid", "v": "care", "label": "Keep the amount small", "note": "European guidance on boric acid in medicines warns that more than 10 mg of boron a day (57 mg of boric acid) may harm the unborn child. How much is absorbed from the ear is not known.", "src": [5]}
+ ],
+ "lact": [
+  {"name": "Acetic acid", "v": "ok", "label": "Compatible", "note": "The product information of the 2% spray knows of no restriction in breastfeeding.", "src": [0]},
+  {"name": "Aluminium acetate", "v": "info", "label": "No data", "note": "It is not known whether the ear drops pass into the milk.", "src": [2]},
+  {"name": "Boric acid", "v": "info", "label": "No data for the ear", "note": "The European daily limit for adults, 10 mg of boron, also covers breastfeeding women.", "src": [5]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and the acetic acid product information gives no warning.", "src": [0, 6]},
+  {"name": "High blood pressure", "v": "ok", "label": "Suitable", "note": "The acetic acid product information gives no caution.", "src": [0]},
+  {"name": "Diabetes", "v": "care", "label": "Look for deep infection", "note": "The product information gives no caution, but the American guideline asks you to check for diabetes in every otitis externa, because it changes the management.", "src": [0, 7]},
+  {"name": "Kidney disease", "v": "info", "label": "No specific advice", "note": "Acetic acid acts locally in the canal, and its product information gives no advice on kidney disease.", "src": [0]},
+  {"name": "Liver disease", "v": "info", "label": "No specific advice", "note": "Acetic acid acts locally in the canal, and its product information gives no advice on liver disease.", "src": [0]},
+  {"name": "Weakened immunity", "v": "care", "label": "Look for deep infection", "note": "A factor to check for in every otitis externa, as it changes the management.", "src": [7]}
+ ],
+ "egypt": [
+  {"drug": "", "n": "Otosol", "co": "Sepco", "form": "acetic acid ear drops 2%", "src": [8, 9]}
+ ],
+ "egypt_note": "No Egyptian brand of aluminium acetate or boric acid for the ear could be confirmed.",
+ "glance": {"Pregnancy": "Acetic acid suitable; aluminium acetate no data; keep the amount of boric acid small", "Breastfeeding": "Acetic acid compatible; no data for the others", "Ramadan": "Fast not broken while the drum is intact"},
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {"title": "EarCalm spray (acetic acid 2%), SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/16007/smpc", "opened": true},
+  {"title": "Acetic acid otic solution 2%, US prescribing information (Drugs.com copy)", "url": "https://drugs.com/pro/acetic-acid.html", "opened": true},
+  {"title": "Drugs.com: acetic acid and aluminium acetate otic", "url": "https://www.drugs.com/mtm/domeboro-otic.html", "opened": true},
+  {"title": "Boric acid in chronic suppurative otitis media and its ototoxicity, Korean J Fam Med 2018", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5788841", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah, ear drops, fatwa 14458", "url": "https://www.dar-alifta.org/ar/fatwa/details/14458", "opened": true},
+  {"title": "EMA: questions and answers on boric acid and borates in medicines", "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/questions-and-answers-boric-acid-and-borates-used-excipients-medicinal-products-human-use-rev1_en.pdf", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "AAFP summary of the AAO-HNSF acute otitis externa guideline, 2014", "url": "https://www.aafp.org/pubs/afp/issues/2014/1115/p731.html", "opened": true},
+  {"title": "Dwaprices: Otosol 2% ear drops, Sepco", "url": "https://dwaprices.com/med.php?id=24354", "opened": true},
+  {"title": "Vezeeta Egypt: Otosol 2% ear drops", "url": "https://www.vezeeta.com/en-eg/pharmacy/otosol-2-ear-drops", "opened": true}
+ ],
+ "unsure": ["Spirit (alcohol) ear drops: no product information found for pregnancy, breastfeeding or Ramadan beyond the general ear drop ruling.", "Aluminium acetate alone (Burow's solution): no product information found; the source covers the US combination with acetic acid.", "Absorption of boric acid from the ear or a mastoid cavity: no figure found."]
+}

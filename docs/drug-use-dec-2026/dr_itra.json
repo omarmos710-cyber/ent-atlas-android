@@ -1,0 +1,60 @@
+{
+ "id": "dr_itra",
+ "admin": [
+  {"t": "**Capsules:** swallow whole immediately after a meal, which gives the best absorption.", "src": [0]},
+  {"t": "**With a PPI, an H2 blocker or an antacid:** absorption falls. If one cannot be stopped, take the capsules with an acidic drink such as non-diet cola.", "src": [0]},
+  {"t": "**Oral solution:** on an empty stomach, with no food for 1 hour after. For oral thrush, swish it round the mouth for 20 seconds, swallow, and do not rinse.", "src": [1, 2]},
+  {"t": "**Do not swap capsules and solution** at the same dose: the solution gives higher levels.", "src": [0]},
+  {"t": "**Before starting:** ask about heart failure and read the full drug list. During treatment, follow blood pressure, potassium and liver tests.", "src": [0, 3]}
+ ],
+ "ramadan": [
+  {"name": "", "v": "ok", "label": "Right after Iftar", "note": "Capsules are swallowed, so they are taken after sunset. They are absorbed best after a meal, so one daily dose straight after Iftar suits them well; a second goes after Suhoor.", "src": [0, 4]}
+ ],
+ "ramadan_more": [
+  {"t": "**Oral solution:** it needs an empty stomach, so take it at least 1 hour before Suhoor.", "src": [1, 2]}
+ ],
+ "preg": [
+  {"name": "", "v": "no", "label": "Avoid", "note": "Contraindicated except for a life-threatening infection: it causes malformations in rats and mice. Short courses in the first trimester have not shown more birth defects. Contraception is needed until the next period after treatment. Australian category B3; old US letter C.", "src": [0, 1, 5]}
+ ],
+ "lact": [
+  {"name": "", "v": "care", "label": "Prefer another drug", "note": "Little seems to pass into milk, but there is no clinical experience. LactMed suggests fluconazole instead, above all with a newborn or preterm baby. On a long course, consider checking the baby's liver enzymes.", "src": [0, 6]}
+ ],
+ "lact_more": [
+  {"t": "**The product information** says not to breastfeed if in doubt (capsules) and not to use it at all while breastfeeding (solution).", "src": [0, 1]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [0, 7]},
+  {"name": "High blood pressure", "v": "care", "label": "Check pressure and potassium", "note": "It can itself cause hypertension with low potassium and oedema, even at 100 mg a day. It raises amlodipine and nifedipine levels; lercanidipine, eplerenone and aliskiren are contraindicated.", "src": [0, 3]},
+  {"name": "Diabetes", "v": "care", "label": "Check the other tablets", "note": "Use repaglinide and saxagliptin with caution, as their levels rise.", "src": [0]},
+  {"name": "Kidney disease", "v": "care", "label": "Caution", "note": "Few data. Levels can be lower than expected, and kidney failure adds to the risk of heart failure. Measure levels on long courses.", "src": [0, 1]},
+  {"name": "Liver disease", "v": "care", "label": "Only if serious infection", "note": "Fatal liver failure has occurred. Strongly discouraged with raised enzymes or active liver disease, unless the infection is serious or life-threatening.", "src": [0, 1]},
+  {"name": "Heart failure", "v": "no", "label": "Contraindicated", "note": "It weakens the heart muscle. Not with heart failure, past or present, except for a life-threatening infection. Calcium channel blockers add to the risk.", "src": [0]},
+  {"name": "Hearing loss", "v": "care", "label": "Stop if hearing falls", "note": "Temporary or permanent hearing loss has been reported.", "src": [0]},
+  {"name": "Neuropathy", "v": "care", "label": "Stop if it appears", "note": "Stop the drug if new neuropathy may be due to it.", "src": [0]}
+ ],
+ "egypt": [
+  {"drug": "", "n": "Sporanox", "co": "Janssen Cilag", "form": "capsules 100 mg", "src": [8]},
+  {"drug": "", "n": "Itrapex", "co": "Multi-Apex", "form": "capsules 100 mg", "src": [9]},
+  {"drug": "", "n": "Itranox", "co": "Adwia", "form": "capsules 100 mg", "src": [10]},
+  {"drug": "", "n": "Itrafungex", "co": "Future Pharmaceutical Industries", "form": "capsules 100 mg; oral liquid 10 mg/ml", "src": [9, 11]}
+ ],
+ "glance": {"Pregnancy": "Avoid except in a life-threatening infection", "Breastfeeding": "Prefer another drug such as fluconazole", "Ramadan": "Capsules straight after Iftar; the solution 1 hour before Suhoor"},
+ "egypt_note": "",
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {"title": "Sporanox 100 mg capsules, SmPC, HPRA", "url": "https://assets.hpra.ie/products/Human/20752/Licence_PA22612-012-002_03072025144727.pdf", "opened": true},
+  {"title": "Sporanox oral solution, SmPC, HPRA", "url": "https://assets.hpra.ie/products/Human/20751/Licence_PA22612-012-001_03072025144727.pdf", "opened": true},
+  {"title": "Itraconazole 10 mg/ml oral solution, SmPC (SyriMed), emc", "url": "https://www.medicines.org.uk/emc/product/10049/smpc", "opened": true},
+  {"title": "NPRA safety alert 2026: itraconazole and pseudoaldosteronism", "url": "https://npra.gov.my/index.php/en/component/content/article/475-english/safety-alerts-main/safety-alerts-2026/1527874-itraconazole-risk-of-pseudoaldosteronism.html", "opened": true},
+  {"title": "Aadil et al., BMJ 2004", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001", "opened": true},
+  {"title": "Drugs.com pregnancy: itraconazole (TGA B3, old FDA C)", "url": "https://www.drugs.com/pregnancy/itraconazole.html", "opened": true},
+  {"title": "LactMed: itraconazole (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/itraconazole.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Dwaprices: Sporanox 100 mg, Janssen Cilag", "url": "https://dwaprices.com/med.php?id=27421", "opened": true},
+  {"title": "Dwaprices: Itrapex 100 mg, Multi-Apex, and its equivalents", "url": "https://dwaprices.com/med.php?id=6678", "opened": true},
+  {"title": "Dwaprices: Itranox 100 mg, Adwia", "url": "https://dwaprices.com/med.php?id=6675", "opened": true},
+  {"title": "Dwaprices: Itrafungex 100 mg, Future Pharmaceutical Industries", "url": "https://dwaprices.com/med.php?id=6670", "opened": true}
+ ],
+ "unsure": []
+}

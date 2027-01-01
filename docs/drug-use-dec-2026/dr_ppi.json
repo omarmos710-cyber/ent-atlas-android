@@ -1,0 +1,90 @@
+{
+ "id": "dr_ppi",
+ "admin": [
+  {"t": "**Food:** before a meal. Lansoprazole at least 30 minutes before food, pantoprazole 1 hour before a meal, rabeprazole in the morning before eating.", "src": [0, 1, 2]},
+  {"t": "**Swallow whole** with water. Never crush or chew the tablets or the pellets inside the capsules.", "src": [3, 4, 1, 2, 0]},
+  {"t": "**Sore throat or dysphagia:** open an omeprazole capsule and swallow the pellets with water, or stir them into still water, fruit juice or apple sauce and take within 30 minutes. Pantoprazole and rabeprazole tablets must stay whole, so choose another PPI.", "src": [3, 1, 2]},
+  {"t": "**Feeding tube:** esomeprazole tablets can be dispersed in still water, taken within 30 minutes, and given down a gastric tube.", "src": [4]},
+  {"t": "**Tests:** stop the drug at least 5 days before a chromogranin A measurement.", "src": [3, 1, 2]}
+ ],
+ "ramadan": [
+  {"name": "", "v": "ok", "label": "At sunset, before the meal", "note": "It is swallowed, so it is taken only between sunset and dawn. Once daily: take it with water at sunset, 30 to 60 minutes before the main Iftar meal, or 30 to 60 minutes before Suhoor.", "src": [5, 0, 1]}
+ ],
+ "ramadan_more": [
+  {"t": "**Twice daily:** one dose before Iftar and one before Suhoor. The gap between them is shorter and longer in turn, which the product information does not address.", "src": [5, 1]},
+  {"t": "**Ulcer disease:** a 2024 review lists a history of duodenal ulcer among the reasons not to fast.", "src": [6]}
+ ],
+ "preg": [
+  {"name": "Omeprazole", "v": "ok", "label": "First choice", "note": "More than 1,000 exposed pregnancies show no adverse effect, and UKTIS prefers it because it has the most safety data. Australian category B3.", "src": [3, 7, 8]},
+  {"name": "Lansoprazole, esomeprazole, pantoprazole", "v": "care", "label": "Omeprazole preferred", "note": "UKTIS finds no good evidence of harm from the class, but the product information advises caution or avoidance because data are fewer. Australian category B3 for all three.", "src": [7, 0, 4, 1, 9, 10, 11]},
+  {"name": "Rabeprazole", "v": "no", "label": "Avoid", "note": "Contraindicated in the UK product information because there are no human safety data. Australian category B1.", "src": [2, 12]}
+ ],
+ "lact": [
+  {"name": "Omeprazole, pantoprazole", "v": "ok", "label": "Preferred choices", "note": "Very small amounts reach the milk, and no side effects have been seen in infants. Watch the baby for loose stools, constipation, vomiting or poor sleep.", "src": [13, 14, 3]},
+  {"name": "Esomeprazole, lansoprazole, rabeprazole", "v": "care", "label": "Change if possible", "note": "Little or no published breastfeeding evidence. Harm is not expected, but omeprazole or pantoprazole is preferred; the UK product information advises against esomeprazole and rabeprazole.", "src": [13, 4, 2]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [15, 3, 0, 4, 1, 2]},
+  {"name": "High blood pressure", "v": "ok", "label": "Suitable", "note": "The product information gives no caution. With a diuretic, check magnesium before and during long treatment.", "src": [3, 1, 2]},
+  {"name": "Diabetes", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [3, 0, 4, 1, 2]},
+  {"name": "Kidney disease", "v": "ok", "label": "No dose change", "note": "Use esomeprazole with caution in severe impairment. Stop any PPI if interstitial nephritis is suspected; it can progress to renal failure.", "src": [3, 0, 4, 1, 2]},
+  {"name": "Liver disease", "v": "care", "label": "Lower dose if severe", "note": "Omeprazole 10 to 20 mg a day; esomeprazole or pantoprazole at most 20 mg a day in severe disease; halve lansoprazole in moderate or severe disease. Rabeprazole: no change, but caution in severe disease.", "src": [3, 4, 1, 0, 2]},
+  {"name": "Heart disease", "v": "care", "label": "Check other drugs", "note": "Omeprazole is discouraged with clopidogrel. With digoxin, check magnesium, because a low level can cause ventricular arrhythmia.", "src": [3]},
+  {"name": "Osteoporosis", "v": "care", "label": "Limit the course", "note": "High doses for more than a year may raise fracture risk by 10 to 40%. Make sure vitamin D and calcium intake is adequate.", "src": [3, 1, 2]}
+ ],
+ "egypt": [
+  {"drug": "Omeprazole", "n": "Omez", "co": "Pharopharma", "form": "capsules 20 and 40 mg; vial 40 mg", "src": [16, 17]},
+  {"drug": "Omeprazole", "n": "Napizole", "co": "Global Napi", "form": "capsules 20 and 40 mg; vial 40 mg", "src": [17]},
+  {"drug": "Omeprazole", "n": "Pepzol", "co": "Hikma", "form": "capsules 20 and 40 mg", "src": [17]},
+  {"drug": "Omeprazole", "n": "Healsec", "co": "Borg", "form": "capsules 10, 20 and 40 mg", "src": [17, 16]},
+  {"drug": "Esomeprazole", "n": "Nexium", "co": "AstraZeneca", "form": "tablets 20 and 40 mg; sachets 10 mg", "src": [17]},
+  {"drug": "Esomeprazole", "n": "Nexicure", "co": "Zeta Pharma", "form": "tablets 20 and 40 mg; sachets 10 mg", "src": [17]},
+  {"drug": "Esomeprazole", "n": "Ezogast", "co": "Copad", "form": "capsules 20 and 40 mg", "src": [17, 18]},
+  {"drug": "Lansoprazole", "n": "Lanzofutal", "co": "Future Pharmaceutical Industries", "form": "capsules 15 and 30 mg", "src": [19]},
+  {"drug": "Lansoprazole", "n": "Zallanz", "co": "El-Obour", "form": "capsules 15 and 30 mg", "src": [20, 19]},
+  {"drug": "Lansoprazole", "n": "Lansopro", "co": "Pharmakon", "form": "orodispersible tablets 30 mg", "src": [21]},
+  {"drug": "Lansoprazole", "n": "Peptazol", "co": "EIMC", "form": "capsules 30 mg", "src": [22]},
+  {"drug": "Pantoprazole", "n": "Controloc", "co": "Takeda", "form": "tablets 20 and 40 mg; vial 40 mg", "src": [17]},
+  {"drug": "Pantoprazole", "n": "Pantoloc", "co": "Medical Union Pharmaceuticals", "form": "tablets 20 and 40 mg", "src": [17]},
+  {"drug": "Pantoprazole", "n": "Zurcal", "co": "AUG Pharma", "form": "tablets 20 and 40 mg; vial 40 mg", "src": [17]},
+  {"drug": "Pantoprazole", "n": "Antopral", "co": "Novartis", "form": "tablets 20 and 40 mg", "src": [17]},
+  {"drug": "Rabeprazole", "n": "Pariet", "co": "Janssen-Cilag", "form": "tablets 20 mg", "src": [17]},
+  {"drug": "Rabeprazole", "n": "Bepra", "co": "Global Napi", "form": "tablets 20 mg", "src": [17]},
+  {"drug": "Rabeprazole", "n": "Rabicid", "co": "Sigma", "form": "tablets 20 mg", "src": [23]}
+ ],
+ "egypt_note": "",
+ "glance": {"Pregnancy": "Omeprazole is the first choice; avoid rabeprazole", "Breastfeeding": "Omeprazole or pantoprazole preferred", "Ramadan": "At sunset, 30 to 60 minutes before eating, or before Suhoor; twice daily at both times"},
+ "fix": [],
+ "absorb": [],
+ "sources": [
+  {"title": "Lansoprazole 30 mg gastro-resistant capsules, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/14551/smpc", "opened": true},
+  {"title": "Pantoprazole 40 mg gastro-resistant tablets, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/7090/smpc", "opened": true},
+  {"title": "Rabeprazole 20 mg gastro-resistant tablets, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/14538/smpc", "opened": true},
+  {"title": "Omeprazole 20 mg gastro-resistant capsules, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/10340/smpc", "opened": true},
+  {"title": "Esomeprazole 40 mg gastro-resistant tablets, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/2326/smpc", "opened": true},
+  {"title": "Aadil et al., BMJ 2004", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001", "opened": true},
+  {"title": "Bhuiyan et al., Patient care during Ramadan, 2024", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11268016", "opened": true},
+  {"title": "UKTIS bumps: proton pump inhibitors", "url": "https://www.medicinesinpregnancy.org/leaflets-a-z/proton-pump-inhibitors/", "opened": true},
+  {"title": "Drugs.com pregnancy: omeprazole (TGA B3)", "url": "https://www.drugs.com/pregnancy/omeprazole.html", "opened": true},
+  {"title": "Drugs.com pregnancy: lansoprazole (TGA B3)", "url": "https://www.drugs.com/pregnancy/lansoprazole.html", "opened": true},
+  {"title": "Drugs.com pregnancy: esomeprazole (TGA B3)", "url": "https://www.drugs.com/pregnancy/esomeprazole.html", "opened": true},
+  {"title": "Drugs.com pregnancy: pantoprazole (TGA B3)", "url": "https://www.drugs.com/pregnancy/pantoprazole.html", "opened": true},
+  {"title": "Drugs.com pregnancy: rabeprazole (TGA B1)", "url": "https://www.drugs.com/pregnancy/rabeprazole.html", "opened": true},
+  {"title": "NHS SPS: treating heartburn and dyspepsia during breastfeeding", "url": "https://sps.nhs.uk/articles/treating-heartburn-and-dyspepsia-during-breastfeeding/", "opened": true},
+  {"title": "LactMed: pantoprazole (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/pantoprazole.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Dwaprices: Omez and its equivalents", "url": "https://dwaprices.com/med.php?id=9225", "opened": true},
+  {"title": "Dwaprices: medicines for gastric ulcer (brand, ingredient, company)", "url": "https://dwaprices.com/ause.php?id=55", "opened": true},
+  {"title": "Dwaprices: Ezogast, Copad, and its equivalents", "url": "https://dwaprices.com/med.php?id=18763", "opened": true},
+  {"title": "Dwaprices: Lanzofutal and its equivalents", "url": "https://dwaprices.com/med.php?id=21607", "opened": true},
+  {"title": "Dwaprices: Zallanz, El-Obour", "url": "https://dwaprices.com/med.php?id=31643", "opened": true},
+  {"title": "Dwaprices: Lansopro, Pharmakon", "url": "https://dwaprices.com/med.php?id=21590", "opened": true},
+  {"title": "Dwaprices: Peptazol", "url": "https://dwaprices.com/med.php?id=9757", "opened": true},
+  {"title": "Dwaprices: Rabicid, Sigma", "url": "https://dwaprices.com/med.php?id=12970", "opened": true}
+ ],
+ "unsure": [
+  "No trial comparing PPI timing before Iftar with before Suhoor was found; the timing follows the product information (before a meal).",
+  "The old US letters are no longer shown on the pregnancy pages opened for most PPIs and are left out.",
+  "Strength of Zonelock and some other esomeprazole brands is not shown, so they are not listed."
+ ]
+}

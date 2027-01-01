@@ -1,0 +1,74 @@
+{
+ "id": "dr_vanc",
+ "admin": [
+  {"t": "**Vancomycin, rate:** no faster than 10 mg/min and never in under 60 minutes, so 1 g takes about 100 minutes. Rapid injection can cause shock and cardiac arrest.", "src": [0]},
+  {"t": "**Vancomycin, dilution:** at least 100 ml for each 500 mg (5 mg/ml or weaker). Change the vein regularly, because it causes phlebitis. Never inject it into muscle: it causes necrosis.", "src": [0]},
+  {"t": "**Vancomycin, mixing:** it precipitates with beta-lactams, so flush the line between them, and avoid alkaline solutions.", "src": [0]},
+  {"t": "**Vancomycin by mouth, for C. difficile only:** swallow capsules whole with plenty of water, or dissolve the contents of a vial in 30 ml of water to drink or give by nasogastric tube.", "src": [0, 1]},
+  {"t": "**Teicoplanin:** into a vein over 3 to 5 minutes or as a 30-minute infusion, or into muscle. Newborns get the infusion only. Roll the vial gently; if it foams, let it stand for 15 minutes.", "src": [2]},
+  {"t": "**Teicoplanin after a vancomycin reaction:** simple flushing is not a bar, but true allergy can cross over and has been fatal.", "src": [2]}
+ ],
+ "ramadan": [
+  {"name": "", "v": "care", "label": "Do not delay for the fast", "note": "Injections into a vein or muscle do not break the fast, according to Dar al-Ifta and the International Islamic Fiqh Academy. A patient who needs these drugs is seriously ill, is excused from fasting and makes up the days later.", "src": [3, 4]}
+ ],
+ "ramadan_more": [
+  {"t": "**Vancomycin by mouth** is given four times a day for a diarrhoeal illness, so the patient should not fast until it is over.", "src": [1, 5, 6]}
+ ],
+ "preg": [
+  {"name": "Vancomycin", "v": "care", "label": "Only if clearly needed", "note": "Animal studies show no harm and human data are few. Measure levels with care, to protect the baby's hearing and kidneys; pregnant women may need higher doses. Australian category B2; old US letter C.", "src": [0, 7]},
+  {"name": "Teicoplanin", "v": "care", "label": "Only if clearly needed", "note": "Few human data, and harm in animals at high doses. A risk to the inner ear and kidney of the fetus cannot be excluded. Australian category B3.", "src": [2, 8]}
+ ],
+ "lact": [
+  {"name": "Vancomycin", "v": "ok", "label": "Compatible", "note": "Little reaches the milk and the baby absorbs almost none by mouth. LactMed asks for no special precautions; the product information says use with caution.", "src": [0, 9]},
+  {"name": "Teicoplanin", "v": "care", "label": "Probably safe", "note": "Little seems to pass into milk and it is not absorbed by mouth, but this rests on very few cases. Watch for loose stools, above all in newborn or preterm babies.", "src": [2, 10]}
+ ],
+ "cond": [
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Neither is among the drugs assessed in the CPIC guideline, and the product information of both gives no warning.", "src": [0, 2, 11]},
+  {"name": "High blood pressure", "v": "ok", "label": "Suitable", "note": "No caution for either. Vancomycin run in too fast lowers the blood pressure.", "src": [0, 2]},
+  {"name": "Diabetes", "v": "ok", "label": "Suitable", "note": "The product information of both gives no caution.", "src": [0, 2]},
+  {"name": "Kidney disease", "v": "care", "label": "Adjust by levels", "note": "Vancomycin: keep the loading dose; at 20 to 49 ml/min give 15 to 20 mg/kg every 24 hours, and below 20 dose by trough level. Teicoplanin, from day 4: half the dose at 30 to 80 ml/min, one third below 30.", "src": [0, 2]},
+  {"name": "Liver disease", "v": "ok", "label": "No dose change", "note": "Vancomycin needs no adjustment. Teicoplanin is hardly metabolised; its product information gives no liver advice.", "src": [0, 2]},
+  {"name": "Hearing loss", "v": "care", "label": "Caution", "note": "Deafness and tinnitus are reported with both. The risk rises with earlier deafness, high doses, kidney disease and aminoglycosides. Test hearing on long courses.", "src": [0, 2]},
+  {"name": "Inflamed bowel", "v": "care", "label": "Oral vancomycin is absorbed", "note": "With severe colitis or inflammatory bowel disease enough can be absorbed to matter, above all in kidney disease. Measure levels.", "src": [1]}
+ ],
+ "egypt": [
+  {"drug": "Vancomycin", "n": "Vancolon", "co": "Julphar", "form": "vials 500 mg and 1 g", "src": [12, 13]},
+  {"drug": "Vancomycin", "n": "Vancomix", "co": "Sigma Tec", "form": "vials 500 mg and 1 g", "src": [13]},
+  {"drug": "Vancomycin", "n": "Edicin", "co": "Global Pharmaceutical Industries", "form": "vials 500 mg and 1 g", "src": [13, 14]},
+  {"drug": "Vancomycin", "n": "Vancobact", "co": "Arabcomed", "form": "vials 500 mg and 1 g", "src": [13, 15]},
+  {"drug": "Teicoplanin", "n": "Targocid", "co": "Sanofi", "form": "vials 200 and 400 mg", "src": [16]},
+  {"drug": "Teicoplanin", "n": "Rotaplanin", "co": "Rameda", "form": "vials 100 and 200 mg", "src": [16, 17]}
+ ],
+ "egypt_note": "The vancomycin products found are vials; no oral capsule could be confirmed. Stock changes from month to month: confirm the name and strength with the pharmacy.",
+ "glance": {"Pregnancy": "Only if clearly needed, with levels", "Breastfeeding": "Vancomycin compatible; teicoplanin probably safe", "Ramadan": "Injections do not break the fast; never delay treatment for it"},
+ "fix": [
+  {"old": "- **Vancomycin flushing syndrome** (formerly red man syndrome): flushing, itch and hypotension when infused too fast; slow the rate (at least 60 minutes per gram).", "new": "- **Vancomycin flushing syndrome** (formerly red man syndrome): flushing, itch and hypotension when infused too fast; give it no faster than 10 mg/min and over at least 60 minutes (about 100 minutes for 1 g).", "why": "The SmPC limit is 10 mg/min or 60 minutes, whichever is longer. 1 g in 60 minutes is 17 mg/min, which is too fast.", "src": [0]}
+ ],
+ "absorb": [
+  "- **Pregnancy:** only if the benefit outweighs the risk."
+ ],
+ "sources": [
+  {"title": "Vancomycin 500 mg powder for infusion, SmPC (hameln), emc", "url": "https://www.medicines.org.uk/emc/product/15736/smpc", "opened": true},
+  {"title": "Vancomycin 125 mg capsules, SmPC (Strides), emc", "url": "https://www.medicines.org.uk/emc/product/14318/smpc", "opened": true},
+  {"title": "Targocid 200 mg, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/2926/smpc", "opened": true},
+  {"title": "Dar al-Ifta al-Misriyyah, fatwa 12661 (injections)", "url": "https://www.dar-alifta.org/ar/fatwa/details/12661", "opened": true},
+  {"title": "International Islamic Fiqh Academy, resolution 93, 1997", "url": "https://iifa-aifi.org/en/32535.html", "opened": true},
+  {"title": "Aadil et al., BMJ 2004", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001", "opened": true},
+  {"title": "NHS SPS: optimising medicines during fasting", "url": "https://www.sps.nhs.uk/articles/optimising-medicines-during-fasting/", "opened": true},
+  {"title": "Drugs.com pregnancy: vancomycin (TGA B2, old FDA C)", "url": "https://www.drugs.com/pregnancy/vancomycin.html", "opened": true},
+  {"title": "Targocid, Australian medicine finder (TGA B3)", "url": "https://www.safetyandquality.gov.au/medicine-finder/targocid-powder-for-injection", "opened": true},
+  {"title": "LactMed: vancomycin (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/vancomycin.html", "opened": true},
+  {"title": "LactMed: teicoplanin (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/teicoplanin.html", "opened": true},
+  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
+  {"title": "Dwaprices: Vancolon 500 mg, Julphar", "url": "https://dwaprices.com/med.php?id=12071", "opened": true},
+  {"title": "Dwaprices: Vancomix 500 mg, Sigma Tec, and its equivalents", "url": "https://www.dwaprices.com/med.php?id=12072", "opened": true},
+  {"title": "Vezeeta Egypt: Edicin 500 mg, Global Pharmaceutical Industries", "url": "https://www.vezeeta.com/en-eg/pharmacy/edicin-500-mg-pwd-i-v-vial", "opened": true},
+  {"title": "Dwaprices: Vancobact 500 mg, Arabcomed", "url": "https://www.dwaprices.com/med.php?id=28959", "opened": true},
+  {"title": "Dwaprices: Targocid 400 mg, Sanofi, and its equivalents", "url": "https://dwaprices.com/med.php?id=11187", "opened": true},
+  {"title": "Dwaprices: Rotaplanin 100 mg, Rameda", "url": "https://www.dwaprices.com/med.php?id=31909", "opened": true}
+ ],
+ "unsure": [
+  "The UK product information for vancomycin capsules advises stopping breastfeeding, while LactMed considers oral vancomycin safe because it is hardly absorbed.",
+  "No Egyptian brand of oral vancomycin capsules was found."
+ ]
+}
