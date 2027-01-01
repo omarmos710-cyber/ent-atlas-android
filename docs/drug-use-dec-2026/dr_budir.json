@@ -2,10 +2,10 @@
  "id": "dr_budir",
  "admin": [
   {
-   "t": "**Fluticasone nasule:** flick it, shake it several times, twist off the top, blow the nose, and squeeze once into each nostril until the sides touch: that is about half the dose, 6 drops. Throw the rest away.",
+   "t": "**Fluticasone nasule:** flick it, shake it several times, twist off the top, blow the nose, and squeeze once into each nostril until the sides touch: each squeeze is about half the dose, 6 drops.",
    "src": [
     0,
-    1
+    20
    ]
   },
   {
@@ -341,6 +341,11 @@
    "title": "Egyptian Drug Authority: national formulary, respiratory medicines, 2026",
    "url": "https://www.edaegypt.gov.eg/media/pejljjxb/respiratory-medicines-formulary-2026_.pdf",
    "opened": true
+  },
+  {
+   "title": "Flixonase nasule drops, patient leaflet, emc",
+   "url": "https://emc.medicines.org.uk/emc/files/pil.5503.pdf",
+   "opened": true
   }
  ],
  "unsure": [
@@ -349,5 +354,16 @@
   "No Egyptian brand of fluticasone nasules or plain betamethasone nose drops confirmed.",
   "Steroid-releasing sinus implants: not researched.",
   "The Australian category B3 for fluticasone comes from a page about inhaled fluticasone."
+ ],
+ "checked": [
+  {
+   "was": "**Fluticasone nasule:** flick it, shake it several times, twist off the top, blow the nose, and squeeze once into each nostril until the sides touch: that is about half the dose, 6 drops. Throw the rest away.",
+   "now": "**Fluticasone nasule:** flick it, shake it several times, twist off the top, blow the nose, and squeeze once into each nostril until the sides touch: each squeeze is about half the dose, 6 drops.",
+   "why": "The technique is confirmed by the patient leaflet, which the row did not cite. \"Throw the rest away\" is in none of the sources opened.",
+   "src": [
+    0,
+    20
+   ]
+  }
  ]
 }

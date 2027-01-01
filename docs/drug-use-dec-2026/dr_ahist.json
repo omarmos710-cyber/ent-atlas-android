@@ -35,7 +35,7 @@
   {"name": "High blood pressure", "v": "care", "label": "Caution with chlorphenamine", "note": "Chlorphenamine: care in severe hypertension or cardiovascular disease. Cetirizine, loratadine and bilastine: no caution for blood pressure.", "src": [5, 0, 1, 3]},
   {"name": "Diabetes", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [0, 1, 2, 3, 5]},
   {"name": "Kidney disease", "v": "care", "label": "Reduce cetirizine", "note": "Cetirizine by eGFR: 30 to under 60, 5 mg daily; 15 to under 30, 5 mg every 2 days; below 15, contraindicated. Loratadine: no change in the UK, but the Egyptian formulary gives 10 mg every 48 hours below 30 ml/min. Bilastine: avoid with P-glycoprotein inhibitors such as erythromycin or diltiazem.", "src": [0, 1, 20, 3]},
-  {"name": "Liver disease", "v": "care", "label": "Reduce loratadine if severe", "note": "Loratadine in severe disease: 10 mg every other day in adults. Cetirizine needs no change unless the kidneys are also impaired. Chlorphenamine: caution, and avoid in severe disease.", "src": [1, 0, 5, 20]},
+  {"name": "Liver disease", "v": "care", "label": "Reduce loratadine if severe", "note": "Loratadine in severe disease: 10 mg every other day in adults. Cetirizine needs no change unless the kidneys are also impaired. Chlorphenamine: caution, above all in severe disease.", "src": [1, 0, 5, 20]},
   {"name": "Epilepsy", "v": "care", "label": "Caution", "note": "Care with cetirizine and chlorphenamine; the Egyptian formulary lists epilepsy as a contraindication to chlorphenamine.", "src": [0, 5, 20]},
   {"name": "Enlarged prostate", "v": "care", "label": "Avoid chlorphenamine", "note": "Antimuscarinic effects can cause retention. Cetirizine also carries a caution for urinary retention.", "src": [5, 0]},
   {"name": "Glaucoma", "v": "care", "label": "Avoid chlorphenamine", "note": "The product information advises caution with raised eye pressure. Hydroxyzine carries the same caution.", "src": [5, 17]},
@@ -100,5 +100,8 @@
   "Loratadine: its product information advises against use in breastfeeding and prefers avoidance in pregnancy as a precaution; NHS and SPS allow both, and are followed.",
   "Promethazine, desloratadine and levocetirizine: product information not opened, so no separate rows (promethazine in breastfeeding: SPS advises caution).",
   "'Avoid chlorphenamine' in prostate and glaucoma follows the page's own contraindications; the UK product information says caution."
+ ],
+ "checked": [
+  {"was": "Chlorphenamine: caution, and avoid in severe disease.", "now": "Chlorphenamine: caution, above all in severe disease.", "why": "Neither source tells the reader to avoid it: the UK product information and the Egyptian formulary both say caution, the formulary especially in advanced disease.", "src": [5, 20]}
  ]
 }

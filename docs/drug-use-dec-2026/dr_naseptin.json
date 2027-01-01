@@ -23,10 +23,10 @@
   {"name": "Mupirocin (nasal)", "v": "ok", "label": "Compatible", "note": "No milk measurements exist, but absorption is minimal and a meaningful amount in milk is unlikely.", "src": [1, 9, 3]}
  ],
  "cond": [
-  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Neither product is among the drugs assessed in the CPIC guideline, and the product information gives no warning.", "src": [10, 0, 1]},
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Neither product is in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [10, 0, 1]},
   {"name": "High blood pressure", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [0, 1]},
   {"name": "Diabetes", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [0, 1]},
-  {"name": "Kidney disease", "v": "care", "label": "Short courses of Naseptin", "note": "Prolonged neomycin can harm the kidney and the ear, although little is absorbed. Mupirocin needs no dose change.", "src": [0, 3]},
+  {"name": "Kidney disease", "v": "care", "label": "Short courses of Naseptin", "note": "Prolonged neomycin can harm the kidney and the ear, although little is absorbed. Mupirocin needs no dose change, but the skin ointment contains polyethylene glycol: keep it off open wounds and damaged skin in moderate or severe kidney disease.", "src": [0, 3, 2]},
   {"name": "Liver disease", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [0, 1]},
   {"name": "Hearing loss", "v": "care", "label": "Caution with Naseptin", "note": "Prolonged neomycin is ototoxic; take care in children, older people and anyone with impaired hearing.", "src": [0]}
  ],
@@ -58,5 +58,9 @@
   "No fatwa was found that names a nasal cream or ointment; the rulings on nasal drops and sprays are used.",
   "The base of the Egyptian mupirocin ointments was not confirmed; only the UK skin ointment is stated to be unsuitable for the nose.",
   "The company of Bactroban in Egypt was not shown on the page opened."
+ ],
+ "checked": [
+  {"was": "Neither product is among the drugs assessed in the CPIC guideline", "now": "Neither product is in the risk table of the CPIC guideline", "why": "Agreed wording: the full drug list of the guideline is in a supplement that could not be opened.", "src": [10]},
+  {"was": "Mupirocin needs no dose change.", "now": "Mupirocin needs no dose change, but the skin ointment contains polyethylene glycol: keep it off open wounds and damaged skin in moderate or severe kidney disease.", "why": "Only skin ointments were found in Egypt, and the UK skin ointment carries this warning.", "src": [2]}
  ]
 }

@@ -58,10 +58,11 @@
    "name": "",
    "v": "no",
    "label": "Contraindicated",
-   "note": "Blocking new vessels may harm the pregnancy; teratogenic in animals. Contraception during treatment and for up to 6 months after the last dose. Old US letter C.",
+   "note": "Blocking new vessels may harm the pregnancy; teratogenic in animals. Contraception during treatment and for at least 6 months after the last dose. Australian category D.",
    "src": [
     0,
-    1
+    1,
+    13
    ]
   }
  ],
@@ -232,7 +233,7 @@
  ],
  "egypt_note": "",
  "glance": {
-  "Pregnancy": "Contraindicated; contraception for up to 6 months after the last dose",
+  "Pregnancy": "Contraindicated; contraception for at least 6 months after the last dose",
   "Breastfeeding": "Stop; wait at least 6 months after the last dose",
   "Ramadan": "The infusion does not break the fast; no fasting while bleeding or recovering from surgery"
  },
@@ -303,12 +304,38 @@
    "title": "Egyptian Drug Authority report: Abevmy",
    "url": "https://edaegypt.gov.eg/media/jaobwqf5/par-abevmy.pdf",
    "opened": true
+  },
+  {
+   "title": "Bevacizumab, Australian product information (TGA)",
+   "url": "https://www.tga.gov.au/sites/default/files/auspar-bevacizumab-200226-pi.pdf",
+   "opened": true
   }
  ],
  "unsure": [
-  "The SmPC says up to 6 months for contraception and at least 6 months for breastfeeding; both are quoted as written.",
-  "No Australian pregnancy category was seen on the page opened.",
   "All product information is for cancer doses and uses; papillomatosis, HHT and NF2 are outside the licence, and safety under 18 is not established there.",
-  "The haemoptysis rule matters for lung papillomatosis and HHT with lung malformations, but no source opened says so, so the chapter does not."
+  "The haemoptysis rule matters for lung papillomatosis and HHT with lung malformations, but no source opened says so, so the chapter does not.",
+  "The UK SmPC words the contraception interval as up to 6 months, the Australian text as at least 6 months; the safer wording is used.",
+  "Old US pregnancy letter: Drugs.com now shows none, so it was left out."
+ ],
+ "checked": [
+  {
+   "was": "preg, 0. note: Blocking new vessels may harm the pregnancy; teratogenic in animals. Contraception during treatment and for up to 6 months after the last dose. Old US letter C.",
+   "now": "note: Blocking new vessels may harm the pregnancy; teratogenic in animals. Contraception during treatment and for at least 6 months after the last dose. Australian category D.",
+   "why": "\"Up to 6 months\" reads as a maximum; the Australian text and Drugs.com say at least 6 months. The Australian category D was confirmed; the old US letter could not be seen again and is removed.",
+   "src": [
+    13,
+    1,
+    0
+   ]
+  },
+  {
+   "was": "glance, Pregnancy. Contraindicated; contraception for up to 6 months after the last dose",
+   "now": "Contraindicated; contraception for at least 6 months after the last dose",
+   "why": "Same reason.",
+   "src": [
+    13,
+    1
+   ]
+  }
  ]
 }

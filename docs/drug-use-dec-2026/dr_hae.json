@@ -17,7 +17,7 @@
  "preg": [
   {"name": "C1-esterase inhibitor", "v": "ok", "label": "First choice", "note": "The international guideline prefers the plasma-derived product in pregnancy. Limited data show no added risk. Old US letter C.", "src": [2, 1, 10]},
   {"name": "Icatibant", "v": "care", "label": "If the benefit outweighs the risk", "note": "Only isolated case reports exist, and they show no harm. It may be justified in a life-threatening throat attack. Australian category C.", "src": [0, 2, 11]},
-  {"name": "Tranexamic acid", "v": "care", "label": "Only without C1 inhibitor", "note": "The guideline allows it when C1 inhibitor is not available, although its effect is unproven. It crosses the placenta. Australian category B1.", "src": [2, 9, 12]},
+  {"name": "Tranexamic acid", "v": "care", "label": "Only without C1 inhibitor", "note": "The guideline allows it for long-term prevention when C1 inhibitor is not available, although its effect is unproven. It does not treat an attack. It crosses the placenta. Australian category B1.", "src": [2, 9, 12]},
   {"name": "Lanadelumab, berotralstat", "v": "care", "label": "Not recommended", "note": "Data are too limited. Berotralstat also needs effective contraception during treatment and for a month after it.", "src": [2, 3, 4]},
   {"name": "Danazol", "v": "no", "label": "Contraindicated", "note": "It can masculinise a female fetus. Test for pregnancy first and use non-hormonal contraception. Old US letter X.", "src": [5, 2]}
  ],
@@ -38,7 +38,7 @@
   {"name": "Heart disease", "v": "care", "label": "Caution with icatibant", "note": "Take care in acute ischaemia, unstable angina and the weeks after a stroke. Danazol is contraindicated in marked heart impairment.", "src": [0, 5]},
   {"name": "Past or active thrombosis", "v": "no", "label": "Not tranexamic acid or danazol", "note": "Both are contraindicated. Thrombosis is a rare reaction to C1-esterase inhibitor.", "src": [9, 5, 1]},
   {"name": "Epilepsy", "v": "no", "label": "Not tranexamic acid", "note": "A history of convulsions is a contraindication. Danazol needs close observation.", "src": [9, 5]},
-  {"name": "Long QT", "v": "care", "label": "Caution with berotralstat", "note": "High levels can prolong the QT interval; correct electrolytes and check other QT drugs.", "src": [4]}
+  {"name": "Long QT", "v": "care", "label": "Better to avoid berotralstat", "note": "High levels can prolong the QT interval. The product information prefers to avoid it with a prolonged QT, electrolyte disturbance or interacting drugs.", "src": [4]}
  ],
  "cond_more": [
   {"t": "**Oestrogen:** avoid combined contraceptives and oestrogen replacement, which can trigger attacks. Progesterone-only pills are acceptable.", "src": [2]}
@@ -85,5 +85,9 @@
   "G6PD was looked for in the product information of icatibant, C1 inhibitor, lanadelumab, berotralstat and tranexamic acid, not specifically in the danazol label.",
   "Allergic angioedema drugs (adrenaline, antihistamines, steroids) are left to their own pages.",
   "'Take danazol the same way each day' is a practical conclusion from the food effect in the label."
+ ],
+ "checked": [
+  {"was": "cond, Long QT: Caution with berotralstat / High levels can prolong the QT interval; correct electrolytes and check other QT drugs.", "now": "Better to avoid berotralstat / High levels can prolong the QT interval. The product information prefers to avoid it with a prolonged QT, electrolyte disturbance or interacting drugs.", "why": "The product information prefers to avoid berotralstat with existing QT prolongation or other QT risks; \"caution\" was too weak.", "src": [4]},
+  {"was": "preg, Tranexamic acid: The guideline allows it when C1 inhibitor is not available, although its effect is unproven. It crosses the placenta. Australian category B1.", "now": "The guideline allows it for long-term prevention when C1 inhibitor is not available, although its effect is unproven. It does not treat an attack. It crosses the placenta. Australian category B1.", "why": "The guideline allows it in pregnancy only as long-term prevention and advises against it for attacks; the row did not say so.", "src": [2]}
  ]
 }

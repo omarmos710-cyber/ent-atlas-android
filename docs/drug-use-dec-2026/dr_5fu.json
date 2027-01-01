@@ -60,7 +60,7 @@
    "name": "Systemic",
    "v": "no",
    "label": "Avoid",
-   "note": "Fetal harm and miscarriage are reported. Contraception during treatment and after it: at least 6 months for women, up to 3 months for men. Australian category D; old US letter D.",
+   "note": "Fetal harm and miscarriage are reported. Contraception during treatment and after it: at least 6 months for women and 3 months for men; other advice is 6 months for men too. Australian category D; old US letter D.",
    "src": [
     0,
     2
@@ -287,5 +287,16 @@
   "The page gives 2 to 4 weeks for the cream; the UK SmPC gives a usual first course of 3 to 4 weeks. Not contradictory enough for a fix.",
   "Efudix is listed on Dwaprices (Valeant) without an active ingredient or strength, so it is left out of the Egyptian names.",
   "No agreed interval for resuming breastfeeding after systemic fluorouracil was found."
+ ],
+ "checked": [
+  {
+   "was": "preg, Systemic. note: Fetal harm and miscarriage are reported. Contraception during treatment and after it: at least 6 months for women, up to 3 months for men. Australian category D; old US letter D.",
+   "now": "note: Fetal harm and miscarriage are reported. Contraception during treatment and after it: at least 6 months for women and 3 months for men; other advice is 6 months for men too. Australian category D; old US letter D.",
+   "why": "\"Up to 3 months\" reads as a maximum, and another source asks for 6 months in men too.",
+   "src": [
+    0,
+    2
+   ]
+  }
  ]
 }

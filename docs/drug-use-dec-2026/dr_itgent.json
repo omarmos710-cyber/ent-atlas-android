@@ -4,7 +4,7 @@
   {"t": "**Before the first injection:** ask about deafness in the mother's family or after antibiotics. With the mitochondrial variant m.1555A>G a single dose can deafen; test if in doubt.", "src": [0, 1]},
   {"t": "**Buffering:** 1.5 ml of gentamicin 40 mg/ml with 0.5 ml of sodium bicarbonate 8.4% gives about 27 mg/ml.", "src": [0]},
   {"t": "**Warm the solution** to body temperature, so that it does not cause a caloric response with vertigo.", "src": [0]},
-  {"t": "**Injection:** through the numbed posterior part of the drum, over the round window. About 0.3 to 0.5 ml is usually enough to cover it.", "src": [0, 2]},
+  {"t": "**Injection:** through the numbed posterior part of the drum, over the round window. Published volumes run from 0.3 to 0.8 ml; the aim is to cover the round window.", "src": [0, 2, 15]},
   {"t": "**Position:** supine, head turned to the opposite side, for 30 minutes, without swallowing or talking. Then suck the excess out of the ear canal.", "src": [2, 3]},
   {"t": "**Afterwards:** warn of brief pain and dizziness, and make sure someone goes home with the patient. The effect on balance begins after 2 to 3 days.", "src": [0, 4, 3]}
  ],
@@ -26,10 +26,10 @@
   {"name": "Diabetes", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [1]},
   {"name": "Kidney disease", "v": "care", "label": "Caution", "note": "Very little is expected in the blood by this route, but poor kidney function raises the risk of ear and kidney damage from any gentamicin that is absorbed.", "src": [4, 1]},
   {"name": "Liver disease", "v": "info", "label": "No data for this route", "note": "No dose change is given for liver disease in the product information.", "src": [1]},
-  {"name": "Inherited aminoglycoside deafness", "v": "no", "label": "Do not give", "note": "With a mitochondrial variant such as m.1555A>G, deafness can be complete and permanent.", "src": [0, 1]},
-  {"name": "Myasthenia gravis", "v": "care", "label": "Contraindicated by injection", "note": "The product information for the injection lists it as a contraindication. Choose a steroid through the drum instead.", "src": [1]},
+  {"name": "Inherited aminoglycoside deafness", "v": "no", "label": "Do not give", "note": "With a mitochondrial variant such as m.1555A>G, deafness can be complete and permanent.", "src": [0, 1, 16]},
+  {"name": "Myasthenia gravis", "v": "no", "label": "Contraindicated", "note": "The product information for gentamicin injection lists it as a contraindication. Choose a steroid through the drum instead.", "src": [1]},
   {"name": "Ear infection", "v": "no", "label": "Treat it first", "note": "Acute otitis externa is a contraindication to injection through the drum.", "src": [3]},
-  {"name": "Disease of both ears", "v": "care", "label": "Avoid where possible", "note": "Losing both labyrinths leaves lasting imbalance and oscillopsia.", "src": [0, 4]}
+  {"name": "Disease of both ears", "v": "no", "label": "Do not give as a rule", "note": "This is a contraindication on this page, as are an only hearing ear and a weak opposite labyrinth. Losing both labyrinths leaves lasting imbalance and oscillopsia.", "src": [0, 4]}
  ],
  "egypt": [
   {"drug": "", "n": "Garamycin", "co": "Memphis, for Schering Plough", "form": "ampoules 80 mg/2 ml (40 mg/ml)", "src": [13]},
@@ -54,13 +54,21 @@
   {"title": "LactMed: gentamicin (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/gentamicin.html", "opened": true},
   {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
   {"title": "Dwaprices: Garamycin and its equivalents", "url": "https://www.dwaprices.com/med.php?id=5330", "opened": true},
-  {"title": "Dwaprices: Gentamicin Memphis", "url": "https://dwaprices.com/med.php?id=19718", "opened": true}
+  {"title": "Dwaprices: Gentamicin Memphis", "url": "https://dwaprices.com/med.php?id=19718", "opened": true},
+  {"title": "Pilot study with head impulse testing after intratympanic gentamicin (0.6 to 0.8 ml)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6787480", "opened": true},
+  {"title": "CPIC guideline: aminoglycosides and MT-RNR1, table 2", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8613315/table/T2", "opened": true}
  ],
  "unsure": [
   "CPIC: the supplement with the full list of reviewed drugs could not be opened; the main table does not name gentamicin.",
   "No fatwa that names intratympanic injection was found.",
   "Two facts (letters for pregnancy, the Gentamicin Memphis ampoule) rest on pages opened this session by the agent who wrote dr_gent.json.",
   "The warning about swallowing comes from a source on steroid injection with the same technique; it agrees with the existing page.",
-  "Systemic absorption: one review says there are no significant systemic effects; no serum levels were found."
+  "Systemic absorption: one review says there are no significant systemic effects; no serum levels were found.",
+  "The contraindications of an only hearing ear, bilateral disease and a weak opposite labyrinth come from the existing page: none of the reviews opened, nor the part of the 2020 American guideline that could be read, lists them formally. One review says only to take care in bilateral disease."
+ ],
+ "checked": [
+  {"was": "cond, Myasthenia gravis: care / Contraindicated by injection / The product information for the injection lists it as a contraindication. Choose a steroid through the drum instead.", "now": "no / Contraindicated / The product information for gentamicin injection lists it as a contraindication. Choose a steroid through the drum instead.", "why": "The product information lists it as a contraindication, so amber did not match the words.", "src": [1]},
+  {"was": "**Injection:** through the numbed posterior part of the drum, over the round window. About 0.3 to 0.5 ml is usually enough to cover it.", "now": "**Injection:** through the numbed posterior part of the drum, over the round window. Published volumes run from 0.3 to 0.8 ml; the aim is to cover the round window.", "why": "\"0.3 to 0.5 ml is usually enough\" disagreed with the 0.5 to 0.8 ml on the page. Published volumes differ: 0.3 to 0.5, 0.4, and 0.6 to 0.8 ml.", "src": [0, 2, 15]},
+  {"was": "cond, Disease of both ears: care / Avoid where possible / Losing both labyrinths leaves lasting imbalance and oscillopsia.", "now": "no / Do not give as a rule / This is a contraindication on this page, as are an only hearing ear and a weak opposite labyrinth. Losing both labyrinths leaves lasting imbalance and oscillopsia.", "why": "Amber \"avoid where possible\" contradicted the page, which lists bilateral disease, an only hearing ear and a weak opposite labyrinth as contraindications.", "src": [0, 4]}
  ]
 }

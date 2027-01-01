@@ -1,7 +1,7 @@
 {
  "id": "dr_dupi",
  "admin": [
-  {"t": "**Warm it first:** take the 300 mg pen out of the fridge 45 minutes before the injection. Do not heat or shake it.", "src": [0]},
+  {"t": "**Warm it first:** take the 300 mg syringe or pen out of the fridge 45 minutes before the injection. Do not heat or shake it.", "src": [0, 9]},
   {"t": "**Site:** under the skin of the thigh or abdomen, at least 5 cm from the navel; the upper arm if someone else injects. Rotate the sites and avoid bruised, tender or scarred skin.", "src": [0]},
   {"t": "**Self-injection:** possible at home once a professional has judged and taught it.", "src": [0]},
   {"t": "**Missed dose (every 2 weeks):** give it within 7 days and keep the old schedule. If later than that, wait for the next planned dose.", "src": [0]},
@@ -46,10 +46,14 @@
   {"title": "LactMed: dupilumab (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/dupilumab.html", "opened": true},
   {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
   {"title": "Dwaprices: Dupixent 300 mg", "url": "https://dwaprices.com/med.php?id=30438", "opened": true},
-  {"title": "Dwaprices: Dupixent 200 mg", "url": "https://dwaprices.com/med.php?id=30437", "opened": true}
+  {"title": "Dwaprices: Dupixent 200 mg", "url": "https://dwaprices.com/med.php?id=30437", "opened": true},
+  {"title": "Dupixent, US label, 2023 (instructions for use)", "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/761055s050lbl.pdf", "opened": true}
  ],
  "unsure": [
   "No fatwa names biologic injections; the general rulings on injections are used.",
   "The licensed Egyptian indication for nasal polyps was not confirmed."
+ ],
+ "checked": [
+  {"was": "take the 300 mg pen out of the fridge 45 minutes before the injection.", "now": "take the 300 mg syringe or pen out of the fridge 45 minutes before the injection.", "why": "The product listed in Egypt is a pre-filled syringe; the 45 minutes apply to both.", "src": [9]}
  ]
 }

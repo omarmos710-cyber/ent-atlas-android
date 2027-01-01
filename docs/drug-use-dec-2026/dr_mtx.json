@@ -103,7 +103,7 @@
    ]
   },
   {
-   "t": "**British rheumatology guidance is shorter** for 25 mg a week or less: women stop at least 1 month before conception, and men need not stop.",
+   "t": "**British rheumatology guidance is shorter:** women stop at least 1 month before conception, and men on 25 mg a week or less need not stop.",
    "src": [
     4
    ]
@@ -404,6 +404,17 @@
  "unsure": [
   "Monitoring: the page says every 2 weeks at first, then every 2 to 3 months. The tablet SmPC says weekly until stable, then every 2 to 3 months; the Metoject SmPC says weekly for 2 weeks, every 2 weeks for a month, monthly to 6 months, then at least every 3 months. No fix proposed, but the monthly stage is missing on the page.",
   "The tablet SmPC opened is marked discontinued in the UK, though revised in September 2026; it was used because the facts agree with the two injection SmPCs.",
-  "Dwaprices names Novartis as the company for the Ebewe tablets."
+  "Dwaprices names Novartis as the company for the Ebewe tablets.",
+  "The tablet SmPC contradicts itself on men: 3 months in section 4.6, 6 months in section 4.3. The injection SmPCs and the US label say 3 months."
+ ],
+ "checked": [
+  {
+   "was": "preg_more, 1. t: **British rheumatology guidance is shorter** for 25 mg a week or less: women stop at least 1 month before conception, and men need not stop.",
+   "now": "t: **British rheumatology guidance is shorter:** women stop at least 1 month before conception, and men on 25 mg a week or less need not stop.",
+   "why": "The British guideline gives 1 month for women at any dose; the limit of 25 mg a week belongs to the men.",
+   "src": [
+    4
+   ]
+  }
  ]
 }

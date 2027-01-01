@@ -22,14 +22,14 @@
   {"name": "Intravenous calcium", "v": "care", "label": "When clearly needed", "note": "It crosses the placenta. Give it for real hypocalcaemia and check the calcium often. Exempt from the Australian categories.", "src": [0, 8]}
  ],
  "preg_more": [
-  {"t": "**Hypoparathyroidism in pregnancy:** check the corrected calcium every 3 to 4 weeks, and within a week of any dose change. Aim for low normal to mid normal.", "src": [9]}
+  {"t": "**Hypoparathyroidism in pregnancy:** check the corrected calcium every 3 to 4 weeks, and within a week of any dose change. Aim for low normal to mid normal.", "src": [9, 16]}
  ],
  "lact": [
   {"name": "Oral calcium", "v": "ok", "label": "Compatible", "note": "It passes into milk, but no effect on the baby is expected at normal doses.", "src": [1, 7]},
   {"name": "Intravenous calcium", "v": "care", "label": "Limited data", "note": "Calcium is a normal part of milk, but the injection has not been studied. Do not withhold it in an emergency.", "src": [8, 0]}
  ],
  "lact_more": [
-  {"t": "**After delivery:** needs can fall while breastfeeding, so check the calcium within a week of birth. Stopping breastfeeding suddenly can bring hypocalcaemia.", "src": [9]}
+  {"t": "**After delivery:** needs can fall while breastfeeding, so check the calcium within a week of birth. Stopping breastfeeding suddenly can bring hypocalcaemia.", "src": [9, 16]}
  ],
  "cond": [
   {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [10, 0, 1]},
@@ -47,7 +47,7 @@
   {"drug": "Calcium carbonate", "n": "Orcal", "co": "Debeiky", "form": "tablets", "src": [12, 11]},
   {"drug": "Calcium for injection", "n": "Calcionate", "co": "Memphis", "form": "ampoules; calcium gluconate with calcium levulinate", "src": [13]}
  ],
- "egypt_note": "Calcionate is a mixture of two calcium salts: read the calcium content (mmol) on the ampoule before using doses written for 10% calcium gluconate. Many Egyptian calcium tablets also contain vitamin D or other minerals: read the label.",
+ "egypt_note": "Calcionate, and the injection sold by Misr as calcium gluconate, are both listed as mixtures with calcium levulinate: read the calcium content (mmol) on the ampoule before using doses written for 10% calcium gluconate. Check the salt too: 10 ml of 10% calcium chloride holds as much calcium as 30 ml of 10% gluconate. Many Egyptian calcium tablets also contain vitamin D or other minerals: read the label.",
  "glance": {"Pregnancy": "Oral calcium suitable, up to 2,500 mg a day in total; intravenous when clearly needed", "Breastfeeding": "Oral calcium compatible", "Ramadan": "Emergency: never delay; stable patients take it at Iftar and Suhoor; caution in the first weeks after surgery"},
  "fix": [
   {"old": "Separate oral calcium from levothyroxine (4 hours), quinolones and tetracyclines (2 to 3 hours), iron and bisphosphonates; thiazides raise calcium; digoxin toxicity is increased by hypercalcaemia.", "new": "Separate oral calcium from levothyroxine (at least 4 hours), quinolones and iron (2 hours), tetracyclines (2 hours before the calcium or 4 to 6 hours after it) and bisphosphonates (3 hours before the calcium); thiazides raise calcium; digoxin toxicity is increased by hypercalcaemia, and intravenous calcium is contraindicated with digoxin unless the hypocalcaemia is life-threatening.", "why": "The product information for calcium carbonate asks for 4 to 6 hours when a tetracycline is taken after the calcium, longer than the 2 to 3 hours on the page; and the product information for calcium gluconate contraindicates it with digoxin except in life-threatening hypocalcaemia, which the page does not say.", "src": [1, 0]}
@@ -67,11 +67,17 @@
   {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
   {"title": "Dwaprices: Calcimate capsules, El Nasr", "url": "https://dwaprices.com/med.php?id=1877", "opened": true},
   {"title": "Dwaprices: calcium products (brand, ingredient, company)", "url": "https://dwaprices.com/ause.php?id=35", "opened": true},
-  {"title": "Dwaprices: Calcionate ampoules, Memphis", "url": "https://dwaprices.com/med.php?id=15650", "opened": true}
+  {"title": "Dwaprices: Calcionate ampoules, Memphis", "url": "https://dwaprices.com/med.php?id=15650", "opened": true},
+  {"title": "Dwaprices: calcium gluconate injection, Misr (gluconate with levulinate)", "url": "https://dwaprices.com/med.php?id=15681", "opened": true},
+  {"title": "Egyptian Drug Authority: safety letter on calcium gluconate, July 2023", "url": "https://edaegypt.gov.eg/media/xu5hu2a5/dhpc-ca-gluconate.pdf", "opened": true},
+  {"title": "Review: hypoparathyroidism in pregnancy and lactation", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10188304", "opened": true}
  ],
  "unsure": [
   "No study or guideline on oral calcium or hypoparathyroidism during Ramadan was found; the advice not to fast in the first weeks after surgery and to check calcium early in the month is clinical judgement, and the page says that no guideline covers it.",
   "The strengths of Calci-Plus and Orcal and the calcium content of Calcionate were not shown.",
   "No Egyptian brand of plain 10% calcium gluconate or of calcium citrate alone could be confirmed."
+ ],
+ "checked": [
+  {"was": "egypt_note: Calcionate is a mixture of two calcium salts: read the calcium content (mmol) on the ampoule before using doses written for 10% calcium gluconate. Many Egyptian calcium tablets also contain vitamin D or other minerals: read the label.", "now": "Calcionate, and the injection sold by Misr as calcium gluconate, are both listed as mixtures with calcium levulinate: read the calcium content (mmol) on the ampoule before using doses written for 10% calcium gluconate. Check the salt too: 10 ml of 10% calcium chloride holds as much calcium as 30 ml of 10% gluconate. Many Egyptian calcium tablets also contain vitamin D or other minerals: read the label.", "why": "The Misr ampoule is named calcium gluconate but is listed with a second salt, so the warning must cover it. The Egyptian Drug Authority warned in 2023 about confusing the gluconate with the chloride.", "src": [14, 15]}
  ]
 }

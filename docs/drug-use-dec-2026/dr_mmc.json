@@ -91,7 +91,7 @@
  ],
  "lact_more": [
   {
-   "t": "**A shorter wait has been proposed:** the drug leaves the blood within hours, and e-lactancia suggests about 9 hours, expressing and discarding the milk meanwhile.",
+   "t": "**A shorter wait has been proposed:** e-lactancia calculates about 9 hours from the blood levels after a dose into a vein, expressing and discarding the milk meanwhile. It was not worked out for topical use.",
    "src": [
     6
    ]
@@ -217,5 +217,15 @@
   "Pregnant staff: the mitomycin SmPCs do not mention them; the general advice is taken from the cisplatin SmPC.",
   "No blood levels after airway use were found. The page's statement that absorption is negligible is supported only by the absence of systemic side effects and by the US eye label.",
   "Egypt: no listing of mitomycin on Dwaprices, and it is not in the contents list of the Egyptian Drug Authority 2024 conventional anticancer formulary."
+ ],
+ "checked": [
+  {
+   "was": "lact_more, 0. t: **A shorter wait has been proposed:** the drug leaves the blood within hours, and e-lactancia suggests about 9 hours, expressing and discarding the milk meanwhile.",
+   "now": "t: **A shorter wait has been proposed:** e-lactancia calculates about 9 hours from the blood levels after a dose into a vein, expressing and discarding the milk meanwhile. It was not worked out for topical use.",
+   "why": "The 9 hours are calculated from blood levels after a dose into the vein, not from topical use.",
+   "src": [
+    6
+   ]
+  }
  ]
 }

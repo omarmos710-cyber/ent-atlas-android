@@ -27,7 +27,7 @@
    ]
   },
   {
-   "t": "**Subcutaneous pembrolizumab** is a different product with different doses (395 mg every 3 weeks). Never give one by the route of the other.",
+   "t": "**Subcutaneous pembrolizumab** is a different product with different doses (395 mg every 3 weeks or 790 mg every 6 weeks). Never give one by the route of the other.",
    "src": [
     0,
     2
@@ -121,7 +121,7 @@
    "name": "G6PD deficiency",
    "v": "ok",
    "label": "No warning",
-   "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning. Immune haemolytic anaemia is a separate, uncommon side effect of pembrolizumab.",
+   "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning. Immune haemolytic anaemia is a separate side effect of pembrolizumab: rare alone, uncommon with chemotherapy.",
    "src": [
     0,
     1,
@@ -317,5 +317,23 @@
   "Cemiplimab and toripalimab are named on the page but were not researched; the chapter covers pembrolizumab and nivolumab.",
   "The UK SmPCs give no breastfeeding interval; the 4 and 5 months are the US manufacturers' figures, quoted from Drugs.com.",
   "The fasting advice for adrenal failure is drawn from the SPS list (steroids, insulin) and the endocrine effects in the SmPC, not from a ruling on this drug."
+ ],
+ "checked": [
+  {
+   "was": "cond, G6PD deficiency. note: Not in the risk table of the CPIC guideline, and the product information gives no warning. Immune haemolytic anaemia is a separate, uncommon side effect of pembrolizumab.",
+   "now": "note: Not in the risk table of the CPIC guideline, and the product information gives no warning. Immune haemolytic anaemia is a separate side effect of pembrolizumab: rare alone, uncommon with chemotherapy.",
+   "why": "It is rare with the drug alone and uncommon only with chemotherapy.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "was": "admin, 4. t: **Subcutaneous pembrolizumab** is a different product with different doses (395 mg every 3 weeks). Never give one by the route of the other.",
+   "now": "t: **Subcutaneous pembrolizumab** is a different product with different doses (395 mg every 3 weeks or 790 mg every 6 weeks). Never give one by the route of the other.",
+   "why": "The second licensed schedule was missing.",
+   "src": [
+    2
+   ]
+  }
  ]
 }

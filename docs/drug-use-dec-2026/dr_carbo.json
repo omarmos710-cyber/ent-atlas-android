@@ -92,9 +92,8 @@
  ],
  "lact_more": [
   {
-   "t": "**In one mother** on weekly doses it was still measurable in milk about 13 days after a dose.",
+   "t": "**In one mother** on weekly doses it was still measurable in milk about 13 days after a dose. LactMed thinks breastfeeding should probably be given up after carboplatin.",
    "src": [
-    1,
     2
    ]
   }
@@ -142,7 +141,7 @@
    "name": "Liver disease",
    "v": "care",
    "label": "Monitor",
-   "note": "No dose change is given. Stop if liver function becomes abnormal: hepatic veno-occlusive disease has been reported.",
+   "note": "No dose change is given. Stop if liver function becomes abnormal: hepatic veno-occlusive disease, sometimes fatal, has been reported.",
    "src": [
     0
    ]
@@ -277,5 +276,23 @@
  "unsure": [
   "The SmPC interval of 4 weeks between courses belongs to the licensed single-agent dose; head and neck regimens repeat every 3 weeks, as the page says.",
   "The SmPC does not mention pregnant staff."
+ ],
+ "checked": [
+  {
+   "was": "lact_more, 0. t: **In one mother** on weekly doses it was still measurable in milk about 13 days after a dose.",
+   "now": "t: **In one mother** on weekly doses it was still measurable in milk about 13 days after a dose. LactMed thinks breastfeeding should probably be given up after carboplatin.",
+   "why": "LactMed doubts that breastfeeding should be resumed at all; the reader should know it beside the 1 month.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "was": "cond, Liver disease. hepatic veno-occlusive disease has been reported",
+   "now": "hepatic veno-occlusive disease, sometimes fatal, has been reported",
+   "why": "Fatal cases are named in the product information.",
+   "src": [
+    0
+   ]
+  }
  ]
 }

@@ -23,7 +23,7 @@
   {"name": "Reslizumab", "v": "care", "label": "Not in the first days after birth", "note": "Passage into human milk is unknown. A risk in the first few days cannot be excluded; later use may be appropriate.", "src": [2]}
  ],
  "cond": [
-  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "None is among the drugs assessed in the CPIC guideline, and the product information gives no warning.", "src": [9, 0, 1, 2]},
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "None is in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [9, 0, 1, 2, 8]},
   {"name": "High blood pressure", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [0, 1]},
   {"name": "Diabetes", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [0, 1]},
   {"name": "Kidney disease", "v": "ok", "label": "No dose change", "note": "No adjustment is needed for any of the three.", "src": [0, 1, 2]},
@@ -57,5 +57,8 @@
  "unsure": [
   "No fatwa names biologic injections; the general rulings on injections are used.",
   "The page lists only mepolizumab for EGPA; the UK product information of Fasenra also covers benralizumab 30 mg every 4 weeks for EGPA. Not proposed as a fix because the page is not wrong."
+ ],
+ "checked": [
+  {"was": "None is among the drugs assessed in the CPIC guideline", "now": "None is in the risk table of the CPIC guideline", "why": "Agreed wording: the full drug list of the guideline is in a supplement that could not be opened.", "src": [8]}
  ]
 }

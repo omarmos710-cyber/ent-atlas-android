@@ -1,71 +1,393 @@
 {
  "id": "dr_eqc",
  "admin": [
-  {"t": "**Clear the canal first,** then warm the bottle or vial in the hand for a few minutes: cold drops can make the patient dizzy. Shake a suspension with dexamethasone well.", "src": [0, 1, 2]},
-  {"t": "**Position:** lying with the affected ear up. Pull the auricle gently a few times after the drops go in, and stay in that position for about 5 minutes.", "src": [0, 1, 2]},
-  {"t": "**Perforation or grommet:** pump the tragus inwards 4 or 5 times so that the drops pass through into the middle ear.", "src": [2, 3]},
-  {"t": "**Wick:** when a wick is placed, double the first dose of the single-dose ciprofloxacin 0.2% drops (two ampoules instead of one).", "src": [1]},
-  {"t": "**Clean use:** do not touch the ear with the dropper tip, throw away an opened single-dose ampoule, and do not use another ear preparation at the same time.", "src": [0, 1]},
-  {"t": "**Licences differ:** ciprofloxacin 0.2% (UK) covers an intact drum only and asks for caution with a perforation; ofloxacin ear drops (US) are licensed for a chronically discharging perforated ear from 12 years.", "src": [1, 2]}
+  {
+   "t": "**Clear the canal first,** then warm the bottle or vial in the hand for a few minutes: cold drops can make the patient dizzy. Shake a suspension with dexamethasone well.",
+   "src": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "t": "**Position:** lying with the affected ear up. Pull the auricle gently a few times after the drops go in, and stay in that position for about 5 minutes.",
+   "src": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "t": "**Perforation or grommet:** pump the tragus inwards 4 or 5 times so that the drops pass through into the middle ear.",
+   "src": [
+    2,
+    3
+   ]
+  },
+  {
+   "t": "**Wick:** when a wick is placed, double the first dose of the single-dose ciprofloxacin 0.2% drops (two ampoules instead of one).",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "**Clean use:** do not touch the ear with the dropper tip, throw away an opened single-dose ampoule, and do not use another ear preparation at the same time.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "t": "**Licences differ:** ciprofloxacin 0.2% (UK) covers an intact drum only and asks for caution with a perforation; ofloxacin ear drops (US) are licensed for a chronically discharging perforated ear from 12 years.",
+   "src": [
+    1,
+    2
+   ]
+  }
  ],
- "ramadan": [{"name": "", "v": "care", "label": "Depends on the drum", "note": "Dar al-Ifta: ear drops do not break the fast while the drum is intact, even if a taste is noticed. With a perforation that lets them reach the throat directly, they do.", "src": [4]}],
+ "ramadan": [
+  {
+   "name": "",
+   "v": "care",
+   "label": "Depends on the drum",
+   "note": "Dar al-Ifta: ear drops do not break the fast while the drum is intact, even if a taste is noticed. With a perforation that lets them reach the throat directly, they do.",
+   "src": [
+    4
+   ]
+  }
+ ],
  "ramadan_more": [
-  {"t": "**Perforation or grommet:** give the two daily doses after sunset and before dawn. The same reasoning would apply to a grommet, which the fatwa does not mention.", "src": [0, 4]},
-  {"t": "**The International Islamic Fiqh Academy** also holds that ear drops do not break the fast if nothing that reaches the throat is swallowed.", "src": [5]}
+  {
+   "t": "**Perforation or grommet:** give the two daily doses after sunset and before dawn. The same reasoning would apply to a grommet, which the fatwa does not mention.",
+   "src": [
+    0,
+    4
+   ]
+  },
+  {
+   "t": "**The International Islamic Fiqh Academy** also holds that ear drops do not break the fast if nothing that reaches the throat is swallowed.",
+   "src": [
+    5
+   ]
+  }
  ],
  "preg": [
-  {"name": "Ciprofloxacin", "v": "ok", "label": "Suitable", "note": "There are no human data for the ear drops, but absorption is negligible and the product information allows use. Australian category B3; old US letter C for the ear solution.", "src": [1, 6]},
-  {"name": "Ofloxacin", "v": "care", "label": "If the benefit justifies it", "note": "No controlled human studies. Blood levels after ear use are low, and harm in animals was seen only at very high systemic doses. Old US letter C.", "src": [2]},
-  {"name": "Ciprofloxacin with dexamethasone", "v": "care", "label": "Only if clearly needed", "note": "The product information asks that the benefit outweigh the risk, because dexamethasone harmed animal fetuses. Absorption from the ear is minimal, so the risk is expected to be small.", "src": [0, 3]}
+  {
+   "name": "Ciprofloxacin",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "There are no human data for the ear drops, but absorption is negligible and the product information allows use. Australian category B3; old US letter C for the ear solution.",
+   "src": [
+    1,
+    6
+   ]
+  },
+  {
+   "name": "Ofloxacin",
+   "v": "care",
+   "label": "If the benefit justifies it",
+   "note": "No controlled human studies. Blood levels after ear use are low, and harm in animals was seen only at very high systemic doses. Old US letter C.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "name": "Ciprofloxacin with dexamethasone",
+   "v": "care",
+   "label": "Only if clearly needed",
+   "note": "The product information asks that the benefit outweigh the risk, because dexamethasone harmed animal fetuses. Absorption from the ear is minimal, so the risk is expected to be small.",
+   "src": [
+    0,
+    3
+   ]
+  }
  ],
  "lact": [
-  {"name": "Ciprofloxacin, ofloxacin", "v": "ok", "label": "Compatible", "note": "Ear drops used by the mother pose a negligible risk to the nursing infant.", "src": [7, 8]},
-  {"name": "Ciprofloxacin with dexamethasone", "v": "care", "label": "Caution advised", "note": "It is not known whether enough is absorbed from the ear to reach the milk; the measured blood levels are very low.", "src": [0]}
+  {
+   "name": "Ciprofloxacin, ofloxacin",
+   "v": "ok",
+   "label": "Compatible",
+   "note": "Ear drops used by the mother pose a negligible risk to the nursing infant.",
+   "src": [
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Ciprofloxacin with dexamethasone",
+   "v": "care",
+   "label": "Caution advised",
+   "note": "It is not known whether enough is absorbed from the ear to reach the milk; the measured blood levels are very low.",
+   "src": [
+    0
+   ]
+  }
  ],
  "cond": [
-  {"name": "G6PD deficiency", "v": "ok", "label": "Low to no risk", "note": "The CPIC guideline rates both ciprofloxacin and ofloxacin low to no risk, and the ear drop product information gives no warning.", "src": [0, 2, 9]},
-  {"name": "High blood pressure", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [0, 1]},
-  {"name": "Diabetes", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [0, 1]},
-  {"name": "Kidney disease", "v": "ok", "label": "No dose change", "note": "Blood levels stay very low, even in severe impairment.", "src": [0, 1]},
-  {"name": "Liver disease", "v": "ok", "label": "No dose change", "note": "Blood levels stay very low, so no adjustment is needed.", "src": [0, 1]},
-  {"name": "Tendon disease", "v": "care", "label": "Stop if a tendon hurts", "note": "Tendon rupture is a risk of systemic quinolones, above all in older patients and with steroids. The warning is carried over to the drops with dexamethasone.", "src": [0]}
+  {
+   "name": "G6PD deficiency",
+   "v": "ok",
+   "label": "Low to no risk",
+   "note": "The CPIC guideline rates both ciprofloxacin and ofloxacin low to no risk, and the ear drop product information gives no warning.",
+   "src": [
+    0,
+    2,
+    9
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information gives no caution.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information gives no caution.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "ok",
+   "label": "No dose change",
+   "note": "Blood levels stay very low, even in severe impairment.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "ok",
+   "label": "No dose change",
+   "note": "Blood levels stay very low, so no adjustment is needed.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "Tendon disease",
+   "v": "care",
+   "label": "Stop if a tendon hurts",
+   "note": "Tendon rupture is a risk of systemic quinolones, above all in older patients and with steroids. The warning is carried over to the drops with dexamethasone.",
+   "src": [
+    0
+   ]
+  }
  ],
  "egypt": [
-  {"drug": "Ciprofloxacin", "n": "Ciprocin", "co": "EIPICO", "form": "eye and ear drops 0.3%, 5 ml", "src": [10]},
-  {"drug": "Ciprofloxacin", "n": "Cipro", "co": "CID", "form": "ear drops, 10 ml, listed as 0.3% and as 3.5 mg/ml", "src": [11, 12]},
-  {"drug": "Ciprofloxacin", "n": "Ciloxan", "co": "", "form": "eye and ear drops 3 mg/ml, 5 ml", "src": [10, 11]},
-  {"drug": "Ofloxacin", "n": "Otoxin", "co": "SEDICO", "form": "ear drops 3 mg/ml", "src": [13]},
-  {"drug": "Ciprofloxacin with dexamethasone", "n": "Dropiflox", "co": "Concord", "form": "ear drops, 7.5 ml and 15 ml", "src": [14, 15]},
-  {"drug": "Ciprofloxacin with dexamethasone", "n": "Ciproxason", "co": "Delta Grand Pharma", "form": "ear suspension, 15 ml", "src": [16]},
-  {"drug": "Ciprofloxacin with dexamethasone", "n": "Dexaciparex", "co": "Marcyrl", "form": "ear suspension, 15 ml", "src": [17]},
-  {"drug": "Ciprofloxacin with dexamethasone", "n": "Peopo-Otic", "co": "Glenmark", "form": "ear drops, 15 ml", "src": [18]},
-  {"drug": "Ciprofloxacin with hydrocortisone", "n": "Ciprocort", "co": "European Egyptian Pharmaceutical Industries", "form": "ear drops, 10 ml", "src": [19]}
+  {
+   "drug": "Ciprofloxacin",
+   "n": "Ciprocin",
+   "co": "EIPICO",
+   "form": "eye and ear drops 0.3%, 5 ml",
+   "src": [
+    10
+   ]
+  },
+  {
+   "drug": "Ciprofloxacin",
+   "n": "Cipro",
+   "co": "CID",
+   "form": "ear drops, 10 ml, listed as 0.3% and as 3.5 mg/ml",
+   "src": [
+    11,
+    12
+   ]
+  },
+  {
+   "drug": "Ciprofloxacin",
+   "n": "Ciloxan",
+   "co": "",
+   "form": "eye and ear drops 3 mg/ml, 5 ml",
+   "src": [
+    10,
+    11
+   ]
+  },
+  {
+   "drug": "Ofloxacin",
+   "n": "Otoxin",
+   "co": "SEDICO",
+   "form": "ear drops 3 mg/ml",
+   "src": [
+    13
+   ]
+  },
+  {
+   "drug": "Ciprofloxacin with dexamethasone",
+   "n": "Dropiflox",
+   "co": "Concord",
+   "form": "ear drops, 7.5 ml and 15 ml",
+   "src": [
+    14,
+    15
+   ]
+  },
+  {
+   "drug": "Ciprofloxacin with dexamethasone",
+   "n": "Ciproxason",
+   "co": "Delta Grand Pharma",
+   "form": "ear suspension, 15 ml",
+   "src": [
+    16
+   ]
+  },
+  {
+   "drug": "Ciprofloxacin with dexamethasone",
+   "n": "Dexaciparex",
+   "co": "Marcyrl",
+   "form": "ear suspension, 15 ml",
+   "src": [
+    17
+   ]
+  },
+  {
+   "drug": "Ciprofloxacin with dexamethasone",
+   "n": "Peopo-Otic",
+   "co": "Glenmark",
+   "form": "ear drops, 15 ml",
+   "src": [
+    18
+   ]
+  },
+  {
+   "drug": "Ciprofloxacin with hydrocortisone",
+   "n": "Ciprocort",
+   "co": "European Egyptian Pharmaceutical Industries",
+   "form": "ear drops, 10 ml",
+   "src": [
+    19
+   ]
+  }
  ],
  "egypt_note": "The listings do not show the strengths of the combinations with a steroid: read them on the pack. Stock changes from month to month.",
- "glance": {"Pregnancy": "Ciprofloxacin drops suitable, with negligible absorption; ofloxacin or a steroid combination only if the benefit justifies it", "Breastfeeding": "Compatible; caution with a dexamethasone combination", "Ramadan": "Fast not broken if the drum is intact; with a perforation give both doses at night"},
+ "glance": {
+  "Pregnancy": "Ciprofloxacin drops suitable, with negligible absorption; ofloxacin or a steroid combination only if the benefit justifies it",
+  "Breastfeeding": "Compatible; caution with a dexamethasone combination",
+  "Ramadan": "Fast not broken if the drum is intact; with a perforation give both doses at night"
+ },
  "fix": [],
- "absorb": ["- **Pregnancy:** systemic absorption is negligible, so they are generally acceptable."],
- "sources": [
-  {"title": "Ciprofloxacin and dexamethasone 3 mg/ml and 1 mg/ml ear drops, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/101381/smpc", "opened": true},
-  {"title": "Cetraxal 2 mg/ml ear drops (ciprofloxacin), SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/8847/smpc", "opened": true},
-  {"title": "Ofloxacin ear drops, US prescribing information (Drugs.com copy)", "url": "https://www.drugs.com/pro/ofloxacin-ear-drops.html", "opened": true},
-  {"title": "Ciprodex, US prescribing information (Drugs.com copy)", "url": "https://drugs.com/pro/ciprodex.html", "opened": true},
-  {"title": "Dar al-Ifta al-Misriyyah, ear drops, fatwa 14458", "url": "https://www.dar-alifta.org/ar/fatwa/details/14458", "opened": true},
-  {"title": "International Islamic Fiqh Academy, resolution 93", "url": "https://iifa-aifi.org/en/32535.html", "opened": true},
-  {"title": "Drugs.com pregnancy: ciprofloxacin otic (TGA B3, old FDA C)", "url": "https://www.drugs.com/pregnancy/ciprofloxacin-otic.html", "opened": true},
-  {"title": "LactMed: ciprofloxacin (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/ciprofloxacin.html", "opened": true},
-  {"title": "LactMed: ofloxacin (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/ofloxacin.html", "opened": true},
-  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
-  {"title": "Dwaprices: Ciprocin eye/ear drops, EIPICO, and equivalents", "url": "https://dwaprices.com/med.php?id=2627", "opened": true},
-  {"title": "Dwaprices: Cipro ear drops, CID, and equivalents", "url": "https://dwaprices.com/med.php?id=2621", "opened": true},
-  {"title": "Vezeeta Egypt: Cipro 3.5 mg/ml ear drops", "url": "https://www.vezeeta.com/en-eg/pharmacy/cipro-3-5-mg-ml-ear-drops-10-ml", "opened": true},
-  {"title": "Vezeeta Egypt: Otoxin 3 mg/ml ear drops, SEDICO", "url": "https://www.vezeeta.com/en-eg/pharmacy/otoxin-3-mg-ml-ear-drops", "opened": true},
-  {"title": "Dwaprices: Dropiflox 7.5 ml", "url": "https://www.dwaprices.com/med.php?id=30433", "opened": true},
-  {"title": "Dwaprices: Dropiflox 15 ml", "url": "https://www.dwaprices.com/med.php?id=17913", "opened": true},
-  {"title": "Dwaprices: Ciproxason", "url": "https://www.dwaprices.com/med.php?id=16401", "opened": true},
-  {"title": "Dwaprices: Dexaciparex", "url": "https://www.dwaprices.com/med.php?id=17412", "opened": true},
-  {"title": "Dwaprices: Peopo-Otic", "url": "https://dwaprices.com/med.php?id=9749", "opened": true},
-  {"title": "Dwaprices: Ciprocort", "url": "https://dwaprices.com/med.php?id=2635", "opened": true}
+ "absorb": [
+  "- **Pregnancy:** systemic absorption is negligible, so they are generally acceptable."
  ],
- "unsure": ["Strengths of the Egyptian ciprofloxacin and steroid combinations are not shown on the listings.", "Cipro ear drops (CID) are listed both as 0.3% and as 3.5 mg/ml.", "Company of Ciloxan in Egypt not shown on the pages opened.", "No Australian category seen for ofloxacin ear drops."]
+ "sources": [
+  {
+   "title": "Ciprofloxacin and dexamethasone 3 mg/ml and 1 mg/ml ear drops, SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/101381/smpc",
+   "opened": true
+  },
+  {
+   "title": "Cetraxal 2 mg/ml ear drops (ciprofloxacin), SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/8847/smpc",
+   "opened": true
+  },
+  {
+   "title": "Ofloxacin ear drops, US prescribing information (Drugs.com copy)",
+   "url": "https://www.drugs.com/pro/ofloxacin-ear-drops.html",
+   "opened": true
+  },
+  {
+   "title": "Ciprodex, US prescribing information (Drugs.com copy)",
+   "url": "https://drugs.com/pro/ciprodex.html",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta al-Misriyyah, ear drops, fatwa 14458",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/14458",
+   "opened": true
+  },
+  {
+   "title": "International Islamic Fiqh Academy, resolution 93",
+   "url": "https://iifa-aifi.org/en/32535.html",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: ciprofloxacin otic (TGA B3, old FDA C)",
+   "url": "https://www.drugs.com/pregnancy/ciprofloxacin-otic.html",
+   "opened": true
+  },
+  {
+   "title": "LactMed: ciprofloxacin (Drugs.com copy)",
+   "url": "https://www.drugs.com/breastfeeding/ciprofloxacin.html",
+   "opened": true
+  },
+  {
+   "title": "LactMed: ofloxacin (Drugs.com copy)",
+   "url": "https://www.drugs.com/breastfeeding/ofloxacin.html",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Ciprocin eye/ear drops, EIPICO, and equivalents",
+   "url": "https://dwaprices.com/med.php?id=2627",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Cipro ear drops, CID, and equivalents",
+   "url": "https://dwaprices.com/med.php?id=2621",
+   "opened": true
+  },
+  {
+   "title": "Vezeeta Egypt: Cipro 3.5 mg/ml ear drops",
+   "url": "https://www.vezeeta.com/en-eg/pharmacy/cipro-3-5-mg-ml-ear-drops-10-ml",
+   "opened": true
+  },
+  {
+   "title": "Vezeeta Egypt: Otoxin 3 mg/ml ear drops, SEDICO",
+   "url": "https://www.vezeeta.com/en-eg/pharmacy/otoxin-3-mg-ml-ear-drops",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Dropiflox 7.5 ml",
+   "url": "https://www.dwaprices.com/med.php?id=30433",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Dropiflox 15 ml",
+   "url": "https://www.dwaprices.com/med.php?id=17913",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Ciproxason",
+   "url": "https://www.dwaprices.com/med.php?id=16401",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Dexaciparex",
+   "url": "https://www.dwaprices.com/med.php?id=17412",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Peopo-Otic",
+   "url": "https://dwaprices.com/med.php?id=9749",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Ciprocort",
+   "url": "https://dwaprices.com/med.php?id=2635",
+   "opened": true
+  }
+ ],
+ "unsure": [
+  "Strengths of the Egyptian ciprofloxacin and steroid combinations are not shown on the listings.",
+  "Cipro ear drops (CID) are listed both as 0.3% and as 3.5 mg/ml.",
+  "Company of Ciloxan in Egypt not shown on the pages opened.",
+  "No Australian category seen for ofloxacin ear drops."
+ ],
+ "checked": []
 }

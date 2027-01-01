@@ -15,7 +15,7 @@
   {"name": "", "v": "no", "label": "Avoid", "note": "High doses (400 to 800 mg a day) in early pregnancy are linked to a pattern of face, skull, bone and heart defects, and miscarriage may be more frequent. Australian category D.", "src": [0, 2]}
  ],
  "preg_more": [
-  {"t": "**A single 150 mg dose** has not raised the overall rate of birth defects, so a woman who took one before knowing can be reassured.", "src": [0, 2]},
+  {"t": "**A single 150 mg dose** has not raised the overall rate of birth defects, which can reassure a woman who took one before knowing. Studies do link fluconazole in early pregnancy with more miscarriages, and with about 1 extra bone or muscle defect per 1,000 (about 4 above 450 mg in total).", "src": [0, 2]},
   {"t": "**Oral thrush in pregnancy:** a local antifungal comes first. A short fluconazole course only if clearly needed, a long or high-dose one only for a life-threatening infection.", "src": [0, 3]}
  ],
  "lact": [
@@ -38,7 +38,7 @@
   {"drug": "", "n": "Flucoral", "co": "SEDICO", "form": "capsules 150 mg", "src": [7, 8]},
   {"drug": "", "n": "Flocazole", "co": "SPIMACO", "form": "capsules 150 mg", "src": [9]}
  ],
- "egypt_note": "Most packs hold only one to four capsules of 150 mg. A pack of seven 50 mg capsules is listed too: check that it is in stock before prescribing 50 or 100 mg a day.",
+ "egypt_note": "Most packs hold only one or two capsules of 150 mg. Capsules of 50 mg (Diflucan, Naviluca) are listed too: check that they are in stock before prescribing 50 or 100 mg a day.",
  "glance": {"Pregnancy": "Avoid; high doses are linked to birth defects", "Breastfeeding": "Compatible; the product information accepts only a single 150 mg dose", "Ramadan": "Once daily at Iftar, with or without food"},
  "fix": [],
  "absorb": [],
@@ -54,5 +54,9 @@
   {"title": "Dwaprices: Flucoral 150 mg, SEDICO", "url": "https://dwaprices.com/med.php?id=4993", "opened": true},
   {"title": "Dwaprices: Flocazole 150 mg, SPIMACO", "url": "https://www.dwaprices.com/med.php?id=4960", "opened": true}
  ],
- "unsure": []
+ "unsure": [],
+ "checked": [
+  {"was": "has not raised the overall rate of birth defects, so a woman who took one before knowing can be reassured.", "now": "has not raised the overall rate of birth defects, which can reassure a woman who took one before knowing. Studies do link fluconazole in early pregnancy with more miscarriages, and with about 1 extra bone or muscle defect per 1,000 (about 4 above 450 mg in total).", "why": "The reassurance left out the miscarriage and musculoskeletal signals stated in the SmPC.", "src": [0]},
+  {"was": "Most packs hold only one to four capsules of 150 mg. A pack of seven 50 mg capsules is listed too: check that it is in stock before prescribing 50 or 100 mg a day.", "now": "Most packs hold only one or two capsules of 150 mg. Capsules of 50 mg (Diflucan, Naviluca) are listed too: check that they are in stock before prescribing 50 or 100 mg a day.", "why": "The equivalents list shows one or two capsules in most packs and two brands of 50 mg capsules.", "src": [6]}
+ ]
 }

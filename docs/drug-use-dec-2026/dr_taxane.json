@@ -101,10 +101,11 @@
    ]
   },
   {
-   "t": "**With cisplatin or 5-FU** the longest interval of the regimen applies. Men should be offered sperm storage before the first dose.",
+   "t": "**With cisplatin or 5-FU** the longest interval of the regimen applies: after TPF at least 7 months for women and 4 months for men. Men should be offered sperm storage before the first dose.",
    "src": [
     0,
-    1
+    1,
+    17
    ]
   }
  ],
@@ -113,10 +114,11 @@
    "name": "Docetaxel",
    "v": "no",
    "label": "Do not breastfeed",
-   "note": "No milk data. Stop during treatment; the UK product information gives no interval, and the US manufacturer advises 1 week after the last dose.",
+   "note": "No milk data. Stop during treatment; the UK product information gives no interval, and the US manufacturer advises 1 week after the last dose. After TPF wait at least 4 weeks, because of the cisplatin.",
    "src": [
     0,
-    5
+    5,
+    17
    ]
   },
   {
@@ -235,7 +237,7 @@
    "drug": "docetaxel",
    "n": "Docetax",
    "co": "Cipla, Star International",
-   "form": "vials 20, 80 and 120 mg",
+   "form": "vials 20, 80 and 120 mg (20 mg in 0.5 ml, not 20 mg in 1 ml)",
    "src": [
     11,
     12
@@ -291,8 +293,8 @@
  ],
  "egypt_note": "",
  "glance": {
-  "Pregnancy": "Avoid; contraception for 2 months (docetaxel) or 7 months (paclitaxel) in women, 4 months in men",
-  "Breastfeeding": "Stop; wait 2 weeks after paclitaxel, 1 week after docetaxel (US advice)",
+  "Pregnancy": "Avoid; afterwards women wait 2 months (docetaxel alone) or 7 months (paclitaxel, TPF), men 4 months",
+  "Breastfeeding": "Stop; wait 1 week after docetaxel alone (US advice), 2 weeks after paclitaxel, 4 weeks after TPF",
   "Ramadan": "Do not delay treatment; the infusion does not break the fast, steroid tablets do"
  },
  "fix": [],
@@ -382,6 +384,11 @@
    "title": "Dwaprices: Paclitax, Star International",
    "url": "https://www.dwaprices.com/med.php?id=9545",
    "opened": true
+  },
+  {
+   "title": "Cisplatin 1 mg/ml, SmPC (Hospira), emc",
+   "url": "https://www.medicines.org.uk/emc/product/3788/smpc",
+   "opened": true
   }
  ],
  "unsure": [
@@ -389,5 +396,54 @@
   "Docetaxel: the hepatic thresholds come from data at 100 mg/m2 as a single agent.",
   "Drugs.com gives no old US letter for either drug.",
   "Other strengths of Unitaxel are probably sold but were not confirmed."
+ ],
+ "checked": [
+  {
+   "was": "preg_more, 1. t: **With cisplatin or 5-FU** the longest interval of the regimen applies. Men should be offered sperm storage before the first dose.",
+   "now": "t: **With cisplatin or 5-FU** the longest interval of the regimen applies: after TPF at least 7 months for women and 4 months for men. Men should be offered sperm storage before the first dose.",
+   "why": "In ENT docetaxel is given mostly as TPF, where the cisplatin interval is longer; the figure is now stated.",
+   "src": [
+    17,
+    0
+   ]
+  },
+  {
+   "was": "lact, Docetaxel. note: No milk data. Stop during treatment; the UK product information gives no interval, and the US manufacturer advises 1 week after the last dose.",
+   "now": "note: No milk data. Stop during treatment; the UK product information gives no interval, and the US manufacturer advises 1 week after the last dose. After TPF wait at least 4 weeks, because of the cisplatin.",
+   "why": "After TPF the 1 week for docetaxel would be too short, because cisplatin needs 4 weeks.",
+   "src": [
+    17,
+    5
+   ]
+  },
+  {
+   "was": "glance, Pregnancy. Avoid; contraception for 2 months (docetaxel) or 7 months (paclitaxel) in women, 4 months in men",
+   "now": "Avoid; afterwards women wait 2 months (docetaxel alone) or 7 months (paclitaxel, TPF), men 4 months",
+   "why": "The glance row could be read as 2 months after TPF.",
+   "src": [
+    17,
+    0,
+    1
+   ]
+  },
+  {
+   "was": "glance, Breastfeeding. Stop; wait 2 weeks after paclitaxel, 1 week after docetaxel (US advice)",
+   "now": "Stop; wait 1 week after docetaxel alone (US advice), 2 weeks after paclitaxel, 4 weeks after TPF",
+   "why": "Same reason.",
+   "src": [
+    17,
+    1,
+    5
+   ]
+  },
+  {
+   "was": "egypt, Docetax. vials 20, 80 and 120 mg",
+   "now": "vials 20, 80 and 120 mg (20 mg in 0.5 ml, not 20 mg in 1 ml)",
+   "why": "Docetaxel concentrates differ in strength: Taxotere is listed as 20 mg in 1 ml and Docetax as 20 mg in 0.5 ml, so equal volumes are not equal doses.",
+   "src": [
+    11,
+    12
+   ]
+  }
  ]
 }

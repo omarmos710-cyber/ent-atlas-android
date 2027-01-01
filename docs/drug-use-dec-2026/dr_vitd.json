@@ -16,19 +16,19 @@
   {"t": "**Injections** of colecalciferol into muscle do not break the fast, by the ruling of Dar al-Ifta al-Misriyyah.", "src": [5]}
  ],
  "preg": [
-  {"name": "Alfacalcidol, calcitriol", "v": "care", "label": "Continue if truly needed", "note": "A 2021 review of hypoparathyroidism regards active vitamin D as safe in pregnancy, and the aim is to avoid both low and high calcium. The product information is more cautious, because human data are few. Calcitriol: Australian category B3.", "src": [6, 0, 1, 7]},
+  {"name": "Alfacalcidol, calcitriol", "v": "care", "label": "Continue if truly needed", "note": "A 2021 review of hypoparathyroidism regards active vitamin D as safe in pregnancy, and the aim is to avoid both low and high calcium. The alfacalcidol product information does not recommend it in pregnancy or without contraception; that of calcitriol allows it if the benefit outweighs the risk. Calcitriol: Australian category B3.", "src": [6, 0, 1, 7]},
   {"name": "Colecalciferol", "v": "ok", "label": "Suitable, correct deficiency", "note": "Up to 4,000 IU a day. Avoid high loading doses, because lasting hypercalcaemia can harm the baby. Exempt from the Australian categories.", "src": [2, 8]}
  ],
  "preg_more": [
-  {"t": "**Hypoparathyroidism:** about half of pregnancies need a change of dose. Check the corrected calcium every 3 to 4 weeks, and within a week of each change.", "src": [6]},
-  {"t": "**After birth:** check the baby's calcium too.", "src": [6]}
+  {"t": "**Hypoparathyroidism:** about half of pregnancies need a change of dose. Check the corrected calcium every 3 to 4 weeks, and within a week of each change.", "src": [6, 14]},
+  {"t": "**After birth:** check the baby's calcium too.", "src": [6, 14]}
  ],
  "lact": [
   {"name": "Alfacalcidol, calcitriol", "v": "care", "label": "Possible, check calcium", "note": "Some probably passes into milk. Breastfeeding is possible if the calcium of mother and baby is followed.", "src": [1, 0]},
   {"name": "Colecalciferol", "v": "ok", "label": "Compatible", "note": "Up to 4,000 IU a day needs no monitoring. During a loading course watch the baby for sleepiness, poor feeding or many wet nappies. The baby still needs its own 340 to 400 IU a day.", "src": [9, 2]}
  ],
  "lact_more": [
-  {"t": "**Mother with hypoparathyroidism:** needs can fall while breastfeeding, so check her calcium within a week of birth.", "src": [6]}
+  {"t": "**Mother with hypoparathyroidism:** needs can fall while breastfeeding, so check her calcium within a week of birth.", "src": [6, 14]}
  ],
  "cond": [
   {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [10, 0, 1, 2]},
@@ -54,7 +54,7 @@
   {"drug": "Colecalciferol", "n": "Davalindi", "co": "Medical Union Pharmaceuticals", "form": "tablets 1,000, 5,000 and 10,000 IU; ampoules 200,000 IU", "src": [11]},
   {"drug": "Colecalciferol", "n": "Vidrop", "co": "Medical Union Pharmaceuticals", "form": "drops 2,800 IU/ml", "src": [11]}
  ],
- "egypt_note": "Calcidol contains alfacalcidol, not calcitriol, in spite of its name. Check the unit as well: alfacalcidol is in micrograms and colecalciferol in international units.",
+ "egypt_note": "Calcidol capsules contain alfacalcidol, not calcitriol, in spite of the name. Calcidol Calcium is a different product: tablets of calcium, vitamin D, magnesium and zinc. Check the unit as well: alfacalcidol is in micrograms and colecalciferol in international units.",
  "glance": {"Pregnancy": "Active forms if truly needed, with calcium checks; colecalciferol up to 4,000 IU a day", "Breastfeeding": "Colecalciferol compatible; with active forms follow the calcium of mother and baby", "Ramadan": "Once daily at Iftar; drink well between Iftar and Suhoor"},
  "fix": [],
  "absorb": [],
@@ -72,12 +72,17 @@
   {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
   {"title": "Dwaprices: vitamin D products (brand, ingredient, company)", "url": "https://dwaprices.com/ause.php?id=36", "opened": true},
   {"title": "Dwaprices: Calcidol, Kahira", "url": "https://dwaprices.com/med.php?id=15635", "opened": true},
-  {"title": "Dwaprices: Rocaltrol and its equivalents", "url": "https://dwaprices.com/med.php?id=9937", "opened": true}
+  {"title": "Dwaprices: Rocaltrol and its equivalents", "url": "https://dwaprices.com/med.php?id=9937", "opened": true},
+  {"title": "Review: hypoparathyroidism in pregnancy and lactation", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10188304", "opened": true}
  ],
  "unsure": [
   "No study of active vitamin D during Ramadan was found; the caution in hypoparathyroidism is clinical judgement and is worded so.",
   "The colecalciferol product information gives two limits in pregnancy, 2,000 IU a day (section 4.2) and 4,000 IU a day (section 4.6).",
   "Rocaltrol's listing has no date for its last price, so it may be out of stock.",
   "No letter category for alfacalcidol was seen."
+ ],
+ "checked": [
+  {"was": "preg, Alfacalcidol, calcitriol: A 2021 review of hypoparathyroidism regards active vitamin D as safe in pregnancy, and the aim is to avoid both low and high calcium. The product information is more cautious, because human data are few. Calcitriol: Australian category B3.", "now": "A 2021 review of hypoparathyroidism regards active vitamin D as safe in pregnancy, and the aim is to avoid both low and high calcium. The alfacalcidol product information does not recommend it in pregnancy or without contraception; that of calcitriol allows it if the benefit outweighs the risk. Calcitriol: Australian category B3.", "why": "The current One-Alpha product information does not recommend it in pregnancy or in women who could become pregnant without contraception; \"more cautious\" hid this.", "src": [0, 1]},
+  {"was": "egypt_note: Calcidol contains alfacalcidol, not calcitriol, in spite of its name. Check the unit as well: alfacalcidol is in micrograms and colecalciferol in international units.", "now": "Calcidol capsules contain alfacalcidol, not calcitriol, in spite of the name. Calcidol Calcium is a different product: tablets of calcium, vitamin D, magnesium and zinc. Check the unit as well: alfacalcidol is in micrograms and colecalciferol in international units.", "why": "A look-alike brand, Calcidol Calcium, is on the same Egyptian list and contains no alfacalcidol.", "src": [11, 12]}
  ]
 }

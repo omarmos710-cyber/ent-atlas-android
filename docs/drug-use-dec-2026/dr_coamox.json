@@ -172,7 +172,7 @@
    "drug": "",
    "n": "Augmentin",
    "co": "GlaxoSmithKline, made by Medical Union Pharmaceuticals",
-   "form": "tablets 1 g; suspension 457 mg/5 ml and ES-600; infant drops 62.5 mg/ml",
+   "form": "tablets 625 mg and 1 g; suspension 156, 228, 312 and 457 mg/5 ml and ES-600; infant drops 62.5 mg/ml; vials 600 mg and 1.2 g",
    "src": [
     13,
     14
@@ -182,7 +182,7 @@
    "drug": "",
    "n": "Hibiotic",
    "co": "Amoun",
-   "form": "tablets 1 g",
+   "form": "tablets 375 mg, 625 mg and 1 g; suspension 228, 312, 457 and 600 mg/5 ml",
    "src": [
     15,
     14
@@ -192,7 +192,7 @@
    "drug": "",
    "n": "Megamox",
    "co": "Al Jazeera Pharmaceutical",
-   "form": "tablets 625 mg and 1 g; ES suspension 642.9 mg/5 ml",
+   "form": "tablets 625 mg and 1 g; suspension 228 and 457 mg/5 ml and ES 642.9 mg/5 ml",
    "src": [
     16,
     14,
@@ -338,5 +338,32 @@
    "opened": true
   }
  ],
- "unsure": []
+ "unsure": [],
+ "checked": [
+  {
+   "was": "tablets 1 g; suspension 457 mg/5 ml and ES-600; infant drops 62.5 mg/ml",
+   "now": "tablets 625 mg and 1 g; suspension 156, 228, 312 and 457 mg/5 ml and ES-600; infant drops 62.5 mg/ml; vials 600 mg and 1.2 g",
+   "why": "Augmentin: fuller list of forms, seen on the brand list; the vial matters in ENT.",
+   "src": [
+    13,
+    14
+   ]
+  },
+  {
+   "was": "tablets 1 g",
+   "now": "tablets 375 mg, 625 mg and 1 g; suspension 228, 312, 457 and 600 mg/5 ml",
+   "why": "Hibiotic: only the 1 g tablet was given; the brand list shows the others.",
+   "src": [
+    14
+   ]
+  },
+  {
+   "was": "tablets 625 mg and 1 g; ES suspension 642.9 mg/5 ml",
+   "now": "tablets 625 mg and 1 g; suspension 228 and 457 mg/5 ml and ES 642.9 mg/5 ml",
+   "why": "Megamox: same reason.",
+   "src": [
+    14
+   ]
+  }
+ ]
 }

@@ -1,62 +1,305 @@
 {
  "id": "dr_cophen",
  "admin": [
-  {"t": "**Ready the bottle:** press the pump 3 times before the first dose. One bottle is for one patient; throw away the rest.", "src": [0]},
-  {"t": "**Position:** head tilted slightly forward, nozzle just inside the nostril and pointed away from the septum. The patient breathes in gently, without sniffing.", "src": [1]},
-  {"t": "**Count the sprays:** 8 in all is the limit for both nostrils together.", "src": [0]},
-  {"t": "**Ask first** about other decongestants by any route, including drops for the nose or eyes and cold remedies.", "src": [0]},
-  {"t": "**Afterwards:** nothing to eat or drink for 1 hour. Warn about biting a numb tongue or cheek.", "src": [2, 0]}
+  {
+   "t": "**Ready the bottle:** press the pump 3 times before the first dose. One bottle is for one patient; throw away the rest.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Position:** head tilted slightly forward, nozzle just inside the nostril and pointed away from the septum. The patient breathes in gently, without sniffing.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "**Count the sprays:** 8 in all is the limit for both nostrils together.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Ask first** about other decongestants by any route, including drops for the nose or eyes and cold remedies. Use with another sympathomimetic is a contraindication.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Afterwards:** nothing to eat or drink for 1 hour. Warn about biting a numb tongue or cheek.",
+   "src": [
+    2,
+    0
+   ]
+  }
  ],
  "ramadan": [
-  {"name": "", "v": "care", "label": "Broken if it reaches the throat", "note": "That is Dar al-Ifta's ruling on nasal drops. The International Islamic Fiqh Academy allows nasal sprays if what reaches the throat is not swallowed. Book a non-urgent examination after Iftar.", "src": [3, 4]}
+  {
+   "name": "",
+   "v": "care",
+   "label": "Broken if it reaches the throat",
+   "note": "That is Dar al-Ifta's ruling on nasal drops. The International Islamic Fiqh Academy allows nasal sprays if what reaches the throat is not swallowed. Book a non-urgent examination after Iftar.",
+   "src": [
+    3,
+    4
+   ]
+  }
  ],
  "ramadan_more": [
-  {"t": "**Nosebleed or foreign body:** treat at once. If the day is broken, it is made up later.", "src": [3, 4]}
+  {
+   "t": "**Nosebleed or foreign body:** treat at once. If the day is broken, it is made up later.",
+   "src": [
+    3,
+    4
+   ]
+  }
  ],
  "preg": [
-  {"name": "", "v": "no", "label": "Avoid", "note": "The UK product information contraindicates it, mainly for want of data. Lidocaine alone is Australian category A and old US letter B; phenylephrine is category B2 and letter C.", "src": [0, 5, 6]}
+  {
+   "name": "",
+   "v": "no",
+   "label": "Avoid",
+   "note": "The UK product information contraindicates it, mainly for want of data. Lidocaine alone is Australian category A and old US letter B; phenylephrine is category B2 and letter C.",
+   "src": [
+    0,
+    5,
+    6
+   ]
+  }
  ],
  "lact": [
-  {"name": "", "v": "care", "label": "Label advises against", "note": "The UK product information contraindicates it. LactMed is less strict: lidocaine is compatible, and nasal phenylephrine is unlikely to reach the baby or cut the milk supply much.", "src": [0, 7, 8]}
+  {
+   "name": "",
+   "v": "care",
+   "label": "UK label contraindicates it",
+   "note": "The UK product information contraindicates it. LactMed is less strict: lidocaine is compatible, and nasal phenylephrine is unlikely to reach the baby or cut the milk supply much.",
+   "src": [
+    0,
+    7,
+    8
+   ]
+  }
  ],
  "cond": [
-  {"name": "G6PD deficiency", "v": "care", "label": "Watch for methaemoglobinaemia", "note": "The US product information for lidocaine says these patients are more prone to it. The product information for the mixture names the effect but not G6PD, and CPIC has not assessed either drug.", "src": [9, 0, 10]},
-  {"name": "High blood pressure", "v": "no", "label": "Avoid", "note": "Hypertension is listed as a contraindication, because phenylephrine constricts the vessels.", "src": [0]},
-  {"name": "Diabetes", "v": "care", "label": "Caution", "note": "The product information asks for caution.", "src": [0]},
-  {"name": "Kidney disease", "v": "info", "label": "Not mentioned", "note": "The product information gives no advice for kidney disease.", "src": [0]},
-  {"name": "Liver disease", "v": "care", "label": "Caution", "note": "The product information asks for caution when liver function is poor.", "src": [0]},
-  {"name": "Heart disease", "v": "no", "label": "Avoid", "note": "Contraindicated in acute ischaemic heart disease and complete heart block. Caution in other heart disease, angina and bradycardia.", "src": [0]},
-  {"name": "Thyroid disease", "v": "no", "label": "Avoid if overactive", "note": "Thyrotoxicosis is a contraindication.", "src": [0]},
-  {"name": "Glaucoma", "v": "no", "label": "Avoid", "note": "Glaucoma is listed as a contraindication.", "src": [0]},
-  {"name": "Enlarged prostate", "v": "no", "label": "Avoid if in retention", "note": "Urinary retention is a contraindication; sympathomimetics can make passing urine harder.", "src": [0]}
+  {
+   "name": "G6PD deficiency",
+   "v": "care",
+   "label": "Watch for methaemoglobinaemia",
+   "note": "The US product information for lidocaine says these patients are more prone to it. The product information for the mixture names the effect but not G6PD, and neither drug is in the risk table of the CPIC guideline.",
+   "src": [
+    9,
+    0,
+    10
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "no",
+   "label": "Avoid",
+   "note": "Hypertension is listed as a contraindication, because phenylephrine constricts the vessels.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "care",
+   "label": "Caution",
+   "note": "The product information asks for caution.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "info",
+   "label": "Not mentioned",
+   "note": "The product information gives no advice for kidney disease.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "care",
+   "label": "Caution",
+   "note": "The product information asks for caution when liver function is poor.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Heart disease",
+   "v": "no",
+   "label": "Avoid",
+   "note": "Contraindicated in acute ischaemic heart disease and complete heart block. Caution in other heart disease, angina and bradycardia.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Thyroid disease",
+   "v": "no",
+   "label": "Avoid if overactive",
+   "note": "Thyrotoxicosis is a contraindication.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Glaucoma",
+   "v": "no",
+   "label": "Avoid",
+   "note": "Glaucoma is listed as a contraindication.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Enlarged prostate",
+   "v": "no",
+   "label": "Avoid if in retention",
+   "note": "Urinary retention is a contraindication; sympathomimetics can make passing urine harder.",
+   "src": [
+    0
+   ]
+  }
  ],
  "cond_more": [
-  {"t": "**Epilepsy, porphyria and broken or infected mucosa:** use with caution.", "src": [0]}
+  {
+   "t": "**Epilepsy, porphyria and broken or infected mucosa:** use with caution.",
+   "src": [
+    0
+   ]
+  }
  ],
  "egypt": [],
  "egypt_note": "No brand on the Egyptian market could be confirmed.",
- "glance": {"Pregnancy": "Avoid (contraindicated in the UK product information)", "Breastfeeding": "Product information advises against; LactMed is less strict", "Ramadan": "Breaks the fast if it reaches the throat; book after Iftar"},
+ "glance": {
+  "Pregnancy": "Avoid (contraindicated in the UK product information)",
+  "Breastfeeding": "Contraindicated in the UK product information; LactMed is less strict",
+  "Ramadan": "Breaks the fast if it reaches the throat; book after Iftar"
+ },
  "fix": [
-  {"old": "Avoid | Under 12 years; MAOIs within 2 weeks; severe hypertension or ischaemic heart disease (caution); hyperthyroidism", "new": "Avoid | Under 12 years; pregnancy and breastfeeding; hypertension, acute ischaemic heart disease, complete heart block; thyrotoxicosis; glaucoma; urinary retention; MAOIs within 2 weeks", "why": "The UK product information lists these as contraindications; the page gave hypertension and ischaemic heart disease only as cautions and missed glaucoma, urinary retention, pregnancy and breastfeeding.", "src": [0]},
-  {"old": "- **Avoid** under 12 years, within 2 weeks of an MAOI, and in hyperthyroidism.", "new": "- **Avoid** under 12 years, in pregnancy and breastfeeding, within 2 weeks of an MAOI, and in hypertension, acute ischaemic heart disease, complete heart block, thyrotoxicosis, glaucoma or urinary retention.", "why": "Same correction in the text.", "src": [0]},
-  {"old": "- **Caution** in severe hypertension or ischaemic heart disease.", "new": "- **Caution** in other heart disease, bradycardia, diabetes, epilepsy, porphyria and liver disease, and on broken or infected mucosa.", "why": "Hypertension and acute ischaemic heart disease are contraindications, not cautions; the listed cautions were missing.", "src": [0]}
+  {
+   "old": "Avoid | Under 12 years; MAOIs within 2 weeks; severe hypertension or ischaemic heart disease (caution); hyperthyroidism",
+   "new": "Avoid | Under 12 years; pregnancy and breastfeeding; hypertension, acute ischaemic heart disease, complete heart block; thyrotoxicosis; glaucoma; urinary retention; MAOIs within 2 weeks",
+   "why": "The UK product information lists these as contraindications; the page gave hypertension and ischaemic heart disease only as cautions and missed glaucoma, urinary retention, pregnancy and breastfeeding.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "old": "- **Avoid** under 12 years, within 2 weeks of an MAOI, and in hyperthyroidism.",
+   "new": "- **Avoid** under 12 years, in pregnancy and breastfeeding, within 2 weeks of an MAOI, and in hypertension, acute ischaemic heart disease, complete heart block, thyrotoxicosis, glaucoma or urinary retention.",
+   "why": "Same correction in the text.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "old": "- **Caution** in severe hypertension or ischaemic heart disease.",
+   "new": "- **Caution** in other heart disease, bradycardia, diabetes, epilepsy, porphyria and liver disease, and on broken or infected mucosa.",
+   "why": "Hypertension and acute ischaemic heart disease are contraindications, not cautions; the listed cautions were missing.",
+   "src": [
+    0
+   ]
+  }
  ],
  "absorb": [],
  "sources": [
-  {"title": "Lidocaine 5% with phenylephrine 0.5% solution, SmPC (Martindale), emc", "url": "https://www.medicines.org.uk/emc/product/3592/smpc", "opened": true},
-  {"title": "BSACI: how to use a nasal spray", "url": "https://www.bsaci.org/wp-content/uploads/2024/03/How-to-use-a-Nasal-spray-PIL.pdf", "opened": true},
-  {"title": "Guy's and St Thomas': flexible nasendoscopy", "url": "https://guysandstthomas.nhs.uk/health-information/vocal-cords-and-larynx-examination-flexible-nasendoscopy", "opened": true},
-  {"title": "Dar al-Ifta al-Misriyyah, nasal drops and fasting (13031)", "url": "https://www.dar-alifta.org/ar/fatwa/details/13031", "opened": true},
-  {"title": "International Islamic Fiqh Academy, resolution 93, 1997", "url": "https://iifa-aifi.org/en/32535.html", "opened": true},
-  {"title": "Drugs.com pregnancy: lidocaine (TGA A, old FDA B)", "url": "https://www.drugs.com/pregnancy/lidocaine.html", "opened": true},
-  {"title": "Drugs.com pregnancy: phenylephrine (TGA B2, old FDA C)", "url": "https://www.drugs.com/pregnancy/phenylephrine.html", "opened": true},
-  {"title": "LactMed: lidocaine (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/lidocaine.html", "opened": true},
-  {"title": "LactMed: phenylephrine (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/phenylephrine.html", "opened": true},
-  {"title": "Lidocaine injection, US prescribing information", "url": "https://www.drugs.com/pro/lidocaine.html", "opened": true},
-  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true}
+  {
+   "title": "Lidocaine 5% with phenylephrine 0.5% solution, SmPC (Martindale), emc",
+   "url": "https://www.medicines.org.uk/emc/product/3592/smpc",
+   "opened": true
+  },
+  {
+   "title": "BSACI: how to use a nasal spray",
+   "url": "https://www.bsaci.org/wp-content/uploads/2024/03/How-to-use-a-Nasal-spray-PIL.pdf",
+   "opened": true
+  },
+  {
+   "title": "Guy's and St Thomas': flexible nasendoscopy",
+   "url": "https://guysandstthomas.nhs.uk/health-information/vocal-cords-and-larynx-examination-flexible-nasendoscopy",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta al-Misriyyah, nasal drops and fasting (13031)",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/13031",
+   "opened": true
+  },
+  {
+   "title": "International Islamic Fiqh Academy, resolution 93, 1997",
+   "url": "https://iifa-aifi.org/en/32535.html",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: lidocaine (TGA A, old FDA B)",
+   "url": "https://www.drugs.com/pregnancy/lidocaine.html",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: phenylephrine (TGA B2, old FDA C)",
+   "url": "https://www.drugs.com/pregnancy/phenylephrine.html",
+   "opened": true
+  },
+  {
+   "title": "LactMed: lidocaine (Drugs.com copy)",
+   "url": "https://www.drugs.com/breastfeeding/lidocaine.html",
+   "opened": true
+  },
+  {
+   "title": "LactMed: phenylephrine (Drugs.com copy)",
+   "url": "https://www.drugs.com/breastfeeding/phenylephrine.html",
+   "opened": true
+  },
+  {
+   "title": "Lidocaine injection, US prescribing information",
+   "url": "https://www.drugs.com/pro/lidocaine.html",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  }
  ],
  "unsure": [
   "The UK product information contradicts itself on MAOIs: 2 weeks in section 4.3, 3 weeks after irreversible MAOIs in section 4.5. The page keeps 2 weeks.",
   "No Australian category for the combined product was found; letters are for each ingredient."
+ ],
+ "checked": [
+  {
+   "was": "and CPIC has not assessed either drug.",
+   "now": "and neither drug is in the risk table of the CPIC guideline.",
+   "why": "Agreed wording: absence from the risk table is not the same as not assessed",
+   "src": [
+    10
+   ]
+  },
+  {
+   "was": "drops for the nose or eyes and cold remedies.",
+   "now": "drops for the nose or eyes and cold remedies. Use with another sympathomimetic is a contraindication.",
+   "why": "The product information contraindicates the combination; the line only said to ask",
+   "src": [
+    0
+   ]
+  },
+  {
+   "was": "Label advises against",
+   "now": "UK label contraindicates it",
+   "why": "The product information lists breastfeeding under contraindications; advises against was too weak",
+   "src": [
+    0
+   ]
+  },
+  {
+   "was": "Product information advises against; LactMed is less strict",
+   "now": "Contraindicated in the UK product information; LactMed is less strict",
+   "why": "Kept in step with the chapter",
+   "src": [
+    0
+   ]
+  }
  ]
 }

@@ -218,6 +218,15 @@
    "src": [
     0
    ]
+  },
+  {
+   "old": "Avoid | QT prolongation, hypokalaemia; with simvastatin, lomitapide, colchicine, ergotamine, ticagrelor, ivabradine",
+   "new": "Avoid | QT prolongation, hypokalaemia; with domperidone, simvastatin, lomitapide, colchicine, ergotamine, ticagrelor, ivabradine, ranolazine, pimozide, oral midazolam",
+   "why": "The row at the top of the page must carry the same list as the corrected line in Safety.",
+   "src": [
+    0,
+    3
+   ]
   }
  ],
  "absorb": [
@@ -294,5 +303,16 @@
   "UK product information says safety in breastfeeding is not established; the green level rests on NHS SPS, NHS and LactMed, which accept it.",
   "Company of Clarikan not shown on the pages opened.",
   "The Egyptian formulary also calls it contraindicated after earlier clarithromycin jaundice."
+ ],
+ "checked": [
+  {
+   "was": "(no fix for the Avoid row of the table)",
+   "now": "Avoid | QT prolongation, hypokalaemia; with domperidone, simvastatin, lomitapide, colchicine, ergotamine, ticagrelor, ivabradine, ranolazine, pimozide, oral midazolam",
+   "why": "A reader who sees only the table would miss domperidone. Two product informations list these contraindications.",
+   "src": [
+    0,
+    3
+   ]
+  }
  ]
 }

@@ -23,12 +23,12 @@
   {"name": "Teicoplanin", "v": "care", "label": "Probably safe", "note": "Little seems to pass into milk and it is not absorbed by mouth, but this rests on very few cases. Watch for loose stools, above all in newborn or preterm babies.", "src": [2, 10]}
  ],
  "cond": [
-  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Neither is among the drugs assessed in the CPIC guideline, and the product information of both gives no warning.", "src": [0, 2, 11]},
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Neither is in the risk table of the CPIC guideline, and the product information of both gives no warning.", "src": [0, 2, 11]},
   {"name": "High blood pressure", "v": "ok", "label": "Suitable", "note": "No caution for either. Vancomycin run in too fast lowers the blood pressure.", "src": [0, 2]},
   {"name": "Diabetes", "v": "ok", "label": "Suitable", "note": "The product information of both gives no caution.", "src": [0, 2]},
   {"name": "Kidney disease", "v": "care", "label": "Adjust by levels", "note": "Vancomycin: keep the loading dose; at 20 to 49 ml/min give 15 to 20 mg/kg every 24 hours, and below 20 dose by trough level. Teicoplanin, from day 4: half the dose at 30 to 80 ml/min, one third below 30.", "src": [0, 2]},
   {"name": "Liver disease", "v": "ok", "label": "No dose change", "note": "Vancomycin needs no adjustment. Teicoplanin is hardly metabolised; its product information gives no liver advice.", "src": [0, 2]},
-  {"name": "Hearing loss", "v": "care", "label": "Caution", "note": "Deafness and tinnitus are reported with both. The risk rises with earlier deafness, high doses, kidney disease and aminoglycosides. Test hearing on long courses.", "src": [0, 2]},
+  {"name": "Hearing loss", "v": "care", "label": "Avoid vancomycin if possible", "note": "The product information says to avoid vancomycin after previous hearing loss. Deafness and tinnitus are reported with both; high doses, kidney disease and aminoglycosides add to the risk. If it must be given, follow levels and hearing, and stop if tinnitus starts.", "src": [0, 2]},
   {"name": "Inflamed bowel", "v": "care", "label": "Oral vancomycin is absorbed", "note": "With severe colitis or inflammatory bowel disease enough can be absorbed to matter, above all in kidney disease. Measure levels.", "src": [1]}
  ],
  "egypt": [
@@ -70,5 +70,10 @@
  "unsure": [
   "The UK product information for vancomycin capsules advises stopping breastfeeding, while LactMed considers oral vancomycin safe because it is hardly absorbed.",
   "No Egyptian brand of oral vancomycin capsules was found."
+ ],
+ "checked": [
+  {"was": "Neither is among the drugs assessed in the CPIC guideline", "now": "Neither is in the risk table of the CPIC guideline", "why": "Agreed wording: the full CPIC drug list is in a supplement that was not opened.", "src": [11]},
+  {"was": "Deafness and tinnitus are reported with both. The risk rises with earlier deafness, high doses, kidney disease and aminoglycosides. Test hearing on long courses.", "now": "The product information says to avoid vancomycin after previous hearing loss. Deafness and tinnitus are reported with both; high doses, kidney disease and aminoglycosides add to the risk. If it must be given, follow levels and hearing, and stop if tinnitus starts.", "why": "The SmPC advice to avoid vancomycin with previous hearing loss, and to stop at tinnitus, was missing.", "src": [0, 2]},
+  {"was": "Hearing loss: Caution", "now": "Avoid vancomycin if possible", "why": "The label must match the SmPC advice.", "src": [0]}
  ]
 }

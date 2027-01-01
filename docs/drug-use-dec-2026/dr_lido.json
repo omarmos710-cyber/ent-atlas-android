@@ -1,73 +1,373 @@
 {
  "id": "dr_lido",
  "admin": [
-  {"t": "**Injection:** aspirate, then inject slowly in small amounts while talking to the patient. A clear aspirate does not rule out a needle in a vessel.", "src": [0, 1]},
-  {"t": "**With adrenaline:** never into a vein. The UK product information still rules it out in the ears, tip of the nose, fingers and toes.", "src": [0]},
-  {"t": "**10% spray:** count the sprays (10 mg each); no more than 20 in an adult. One nozzle for one patient. It is not sterile.", "src": [2]},
-  {"t": "**Tracheal tubes:** keep the spray off plastic cuffs, because it can make pinholes and the cuff leaks.", "src": [2]},
-  {"t": "**2% viscous solution:** for the mouth, swish and spit out; for the throat, gargle, and it may be swallowed. Leave at least 3 hours between doses.", "src": [3]},
-  {"t": "**After the mouth or throat is numb:** no food for 60 minutes, and no chewing while numbness lasts (choking, bitten tongue or cheek).", "src": [3, 2]}
+  {
+   "t": "**Injection:** aspirate, then inject slowly in small amounts while talking to the patient. A clear aspirate does not rule out a needle in a vessel.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "t": "**With adrenaline:** never into a vein. The UK product information still rules it out in the ears, tip of the nose, fingers and toes.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**10% spray:** count the sprays (10 mg each); no more than 20 in an adult (200 mg, and fewer in a light patient). One nozzle for one patient. It is not sterile.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "**Tracheal tubes:** keep the spray off plastic cuffs, because it can make pinholes and the cuff leaks.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "**2% viscous solution:** for the mouth, swish and spit out; for the throat, gargle, and it may be swallowed. Leave at least 3 hours between doses.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "t": "**After the mouth or throat is numb:** no food for 60 minutes, and no chewing while numbness lasts (choking, bitten tongue or cheek).",
+   "src": [
+    3,
+    2
+   ]
+  }
  ],
  "ramadan": [
-  {"name": "Injection", "v": "ok", "label": "Fast not broken", "note": "Dar al-Ifta and the International Islamic Fiqh Academy hold that injections under the skin, into muscle or into a vein do not break the fast.", "src": [4, 5]},
-  {"name": "Mouth or throat spray, gel", "v": "care", "label": "Fast not broken if not swallowed", "note": "Dar al-Ifta holds that a mouth spray for local treatment does not break the fast. The Academy adds that nothing reaching the throat may be swallowed.", "src": [6, 5]},
-  {"name": "Nasal spray", "v": "care", "label": "Broken if it reaches the throat", "note": "That is Dar al-Ifta's ruling on nasal drops. The Academy allows them if what reaches the throat is not swallowed. Book a non-urgent examination after Iftar.", "src": [7, 5]}
+  {
+   "name": "Injection",
+   "v": "ok",
+   "label": "Fast not broken",
+   "note": "Dar al-Ifta and the International Islamic Fiqh Academy hold that injections under the skin, into muscle or into a vein do not break the fast.",
+   "src": [
+    4,
+    5
+   ]
+  },
+  {
+   "name": "Mouth or throat spray, gel",
+   "v": "care",
+   "label": "Fast not broken if not swallowed",
+   "note": "Dar al-Ifta holds that a mouth spray for local treatment does not break the fast. The Academy adds that nothing reaching the throat may be swallowed.",
+   "src": [
+    6,
+    5
+   ]
+  },
+  {
+   "name": "Nasal spray",
+   "v": "care",
+   "label": "Broken if it reaches the throat",
+   "note": "That is Dar al-Ifta's ruling on nasal drops. The Academy allows them if what reaches the throat is not swallowed. Book a non-urgent examination after Iftar.",
+   "src": [
+    7,
+    5
+   ]
+  }
  ],
  "ramadan_more": [
-  {"t": "**Near Iftar or Suhoor:** a numbed throat needs 60 minutes before food, so plan the time.", "src": [3]}
+  {
+   "t": "**Near Iftar or Suhoor:** a numbed throat needs 60 minutes before food, so plan the time.",
+   "src": [
+    3
+   ]
+  }
  ],
  "preg": [
-  {"name": "", "v": "ok", "label": "Suitable", "note": "Safe in normal doses, and widely used. The UK product information asks for a clear need in early pregnancy. Adrenaline may reduce uterine blood flow. Australian category A; old US letter B.", "src": [8, 9, 0, 2]}
+  {
+   "name": "",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "Safe in normal doses, and widely used. The UK product information asks for a clear need in early pregnancy. Adrenaline may reduce uterine blood flow. Australian category A; old US letter B.",
+   "src": [
+    8,
+    9,
+    0,
+    2
+   ]
+  }
  ],
  "lact": [
-  {"name": "", "v": "ok", "label": "Compatible", "note": "Little reaches the milk and the baby absorbs little of it. No special precautions are needed.", "src": [10, 2]}
+  {
+   "name": "",
+   "v": "ok",
+   "label": "Compatible",
+   "note": "Little reaches the milk and the baby absorbs little of it. No special precautions are needed.",
+   "src": [
+    10,
+    2
+   ]
+  }
  ],
  "cond": [
-  {"name": "G6PD deficiency", "v": "care", "label": "Watch for methaemoglobinaemia", "note": "The US product information says these patients are more prone to it and should be monitored closely. The UK documents give no warning, and CPIC has not assessed lidocaine.", "src": [1, 0, 11]},
-  {"name": "High blood pressure", "v": "care", "label": "Plain is suitable", "note": "The product information gives no caution for plain lidocaine. Use adrenaline mixtures with caution, above all with propranolol-type beta blockers, tricyclics or MAOIs.", "src": [9, 0]},
-  {"name": "Diabetes", "v": "care", "label": "Plain is suitable", "note": "The product information gives no caution for plain lidocaine. Adrenaline mixtures need caution in advanced diabetes.", "src": [9, 0]},
-  {"name": "Kidney disease", "v": "care", "label": "Caution if severe", "note": "Breakdown products can build up in severe kidney failure.", "src": [9, 1]},
-  {"name": "Liver disease", "v": "care", "label": "Caution, lower repeat doses", "note": "It is cleared by the liver: the half-life can double or more, so toxicity comes at smaller doses.", "src": [1, 9]},
-  {"name": "Heart disease", "v": "care", "label": "Avoid in complete heart block", "note": "Complete heart block is a contraindication. Take care in bradycardia and heart failure, and monitor the ECG with amiodarone.", "src": [9, 2]},
-  {"name": "Epilepsy", "v": "care", "label": "Caution", "note": "The product information lists epilepsy as a reason for extra care.", "src": [9, 0, 2]},
-  {"name": "Asthma", "v": "care", "label": "Check for sulphite", "note": "The adrenaline mixture contains metabisulphite, which can provoke an asthma attack.", "src": [0]},
-  {"name": "Myasthenia gravis", "v": "care", "label": "Caution", "note": "Use with caution.", "src": [9]}
+  {
+   "name": "G6PD deficiency",
+   "v": "care",
+   "label": "Watch for methaemoglobinaemia",
+   "note": "The US product information says these patients are more prone to it and should be monitored closely. The UK documents give no warning, and lidocaine is not in the risk table of the CPIC guideline.",
+   "src": [
+    1,
+    0,
+    11
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "care",
+   "label": "Plain is suitable",
+   "note": "The product information gives no caution for plain lidocaine. Use adrenaline mixtures with caution, above all with propranolol-type beta blockers, tricyclics or MAOIs.",
+   "src": [
+    9,
+    0
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "care",
+   "label": "Plain is suitable",
+   "note": "The product information gives no caution for plain lidocaine. Adrenaline mixtures need caution in advanced diabetes.",
+   "src": [
+    9,
+    0
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "care",
+   "label": "Caution if severe",
+   "note": "Breakdown products can build up in severe kidney failure.",
+   "src": [
+    9,
+    1
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "care",
+   "label": "Caution, lower repeat doses",
+   "note": "It is cleared by the liver: the half-life can double or more, so toxicity comes at smaller doses.",
+   "src": [
+    1,
+    9
+   ]
+  },
+  {
+   "name": "Heart disease",
+   "v": "care",
+   "label": "Avoid in complete heart block",
+   "note": "Complete heart block is a contraindication. Take care in bradycardia and heart failure, and monitor the ECG with amiodarone.",
+   "src": [
+    9,
+    2
+   ]
+  },
+  {
+   "name": "Epilepsy",
+   "v": "care",
+   "label": "Caution",
+   "note": "The product information lists epilepsy as a reason for extra care.",
+   "src": [
+    9,
+    0,
+    2
+   ]
+  },
+  {
+   "name": "Asthma",
+   "v": "care",
+   "label": "Check for sulphite",
+   "note": "The adrenaline mixture contains metabisulphite, which can provoke an asthma attack.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Myasthenia gravis",
+   "v": "care",
+   "label": "Caution",
+   "note": "Use with caution.",
+   "src": [
+    9
+   ]
+  }
  ],
  "egypt": [
-  {"drug": "", "n": "Xylocaine", "co": "AstraZeneca, Phoenix Egypt", "form": "pump spray 10%, 50 ml", "src": [12]},
-  {"drug": "", "n": "Lidocaine", "co": "Arab Drug Company", "form": "topical spray 10%, 15 and 55 g", "src": [13, 14]},
-  {"drug": "", "n": "Lignocaine", "co": "Arab Drug Company", "form": "spray 10%, 15 ml", "src": [15]},
-  {"drug": "", "n": "Lidocaine HCl", "co": "Alexandria", "form": "vial 2%, 50 ml; ampoules 2%", "src": [16, 17]}
+  {
+   "drug": "",
+   "n": "Xylocaine",
+   "co": "AstraZeneca, Phoenix Egypt",
+   "form": "pump spray 10%, 50 ml",
+   "src": [
+    12
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Lidocaine",
+   "co": "Arab Drug Company",
+   "form": "topical spray 10%, 15 and 55 g",
+   "src": [
+    13,
+    14
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Lignocaine",
+   "co": "Arab Drug Company",
+   "form": "spray 10%, 15 ml",
+   "src": [
+    15
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Lidocaine HCl",
+   "co": "Alexandria",
+   "form": "vial 2%, 50 ml; ampoules 2%",
+   "src": [
+    16,
+    17
+   ]
+  }
  ],
  "egypt_note": "",
- "glance": {"Pregnancy": "Suitable in normal doses", "Breastfeeding": "Compatible", "Ramadan": "Injection does not break the fast; a nasal spray does if it reaches the throat"},
+ "glance": {
+  "Pregnancy": "Suitable in normal doses",
+  "Breastfeeding": "Compatible",
+  "Ramadan": "Injection does not break the fast; a nasal spray does if it reaches the throat"
+ },
  "fix": [
-  {"old": "Inject slowly through a fine needle, aspirating before each injection in vascular areas, and wait 7 to 10 minutes for adrenaline's vasoconstriction. Adrenaline in the ear, nose and digits is safe in healthy tissue; avoid it in compromised flaps and use with care in patients with severe cardiovascular disease.", "new": "Inject slowly through a fine needle, aspirating before each injection in vascular areas, and wait 7 to 10 minutes for adrenaline's vasoconstriction. Adrenaline in the ear, nose and digits is widely used in healthy tissue, although the UK product information still lists it as contraindicated there; avoid it in compromised flaps and use with care in patients with severe cardiovascular disease.", "why": "The page states it as simply safe, while the UK product information for lidocaine with adrenaline contraindicates it in the ears, tip of the nose, fingers and toes.", "src": [0]}
+  {
+   "old": "Inject slowly through a fine needle, aspirating before each injection in vascular areas, and wait 7 to 10 minutes for adrenaline's vasoconstriction. Adrenaline in the ear, nose and digits is safe in healthy tissue; avoid it in compromised flaps and use with care in patients with severe cardiovascular disease.",
+   "new": "Inject slowly through a fine needle, aspirating before each injection in vascular areas, and wait 7 to 10 minutes for adrenaline's vasoconstriction. Adrenaline in the ear, nose and digits is widely used in healthy tissue, although the UK product information still lists it as contraindicated there; avoid it in compromised flaps and use with care in patients with severe cardiovascular disease.",
+   "why": "The page states it as simply safe, while the UK product information for lidocaine with adrenaline contraindicates it in the ears, tip of the nose, fingers and toes.",
+   "src": [
+    0
+   ]
+  }
  ],
  "absorb": [
   "- **Pregnancy:** safe in normal doses."
  ],
  "sources": [
-  {"title": "Lidocaine 2% with adrenaline 1:200,000, SmPC (Aspen), emc", "url": "https://www.medicines.org.uk/emc/product/2396/smpc", "opened": true},
-  {"title": "Lidocaine injection, US prescribing information", "url": "https://www.drugs.com/pro/lidocaine.html", "opened": true},
-  {"title": "Xylocaine 10 mg spray, SmPC (Aspen), emc", "url": "https://www.medicines.org.uk/emc/product/882/smpc", "opened": true},
-  {"title": "Lidocaine viscous 2%, US label, DailyMed", "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5a41d694-4628-4911-e053-2991aa0a91e5", "opened": true},
-  {"title": "Dar al-Ifta al-Misriyyah, injections and fasting (12661)", "url": "https://www.dar-alifta.org/ar/fatwa/details/12661", "opened": true},
-  {"title": "International Islamic Fiqh Academy, resolution 93, 1997", "url": "https://iifa-aifi.org/en/32535.html", "opened": true},
-  {"title": "Dar al-Ifta al-Misriyyah, mouth spray and fasting (20058)", "url": "https://www.dar-alifta.org/ar/fatwa/details/20058", "opened": true},
-  {"title": "Dar al-Ifta al-Misriyyah, nasal drops and fasting (13031)", "url": "https://www.dar-alifta.org/ar/fatwa/details/13031", "opened": true},
-  {"title": "Drugs.com pregnancy: lidocaine (TGA A, old FDA B)", "url": "https://www.drugs.com/pregnancy/lidocaine.html", "opened": true},
-  {"title": "Lidocaine 2% injection, SmPC (Advanz), emc", "url": "https://www.medicines.org.uk/emc/product/12800/smpc", "opened": true},
-  {"title": "LactMed: lidocaine (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/lidocaine.html", "opened": true},
-  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
-  {"title": "Dwaprices: Xylocaine 10% pump spray", "url": "https://www.dwaprices.com/med.php?id=12724", "opened": true},
-  {"title": "Dwaprices: Lidocaine 10% spray 55 g", "url": "https://www.dwaprices.com/med.php?id=21803", "opened": true},
-  {"title": "Dwaprices: Lidocaine 10% spray 15 g", "url": "https://www.dwaprices.com/med.php?id=7294", "opened": true},
-  {"title": "Dwaprices: Lignocaine 10% spray", "url": "https://www.dwaprices.com/med.php?id=7308", "opened": true},
-  {"title": "Dwaprices: Lidocaine 2% vial", "url": "https://dwaprices.com/med.php?id=7297", "opened": true},
-  {"title": "Dwaprices: Lidocaine 2% ampoules", "url": "https://www.dwaprices.com/med.php?id=21805", "opened": true}
+  {
+   "title": "Lidocaine 2% with adrenaline 1:200,000, SmPC (Aspen), emc",
+   "url": "https://www.medicines.org.uk/emc/product/2396/smpc",
+   "opened": true
+  },
+  {
+   "title": "Lidocaine injection, US prescribing information",
+   "url": "https://www.drugs.com/pro/lidocaine.html",
+   "opened": true
+  },
+  {
+   "title": "Xylocaine 10 mg spray, SmPC (Aspen), emc",
+   "url": "https://www.medicines.org.uk/emc/product/882/smpc",
+   "opened": true
+  },
+  {
+   "title": "Lidocaine viscous 2%, US label, DailyMed",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5a41d694-4628-4911-e053-2991aa0a91e5",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta al-Misriyyah, injections and fasting (12661)",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/12661",
+   "opened": true
+  },
+  {
+   "title": "International Islamic Fiqh Academy, resolution 93, 1997",
+   "url": "https://iifa-aifi.org/en/32535.html",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta al-Misriyyah, mouth spray and fasting (20058)",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/20058",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta al-Misriyyah, nasal drops and fasting (13031)",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/13031",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: lidocaine (TGA A, old FDA B)",
+   "url": "https://www.drugs.com/pregnancy/lidocaine.html",
+   "opened": true
+  },
+  {
+   "title": "Lidocaine 2% injection, SmPC (Advanz), emc",
+   "url": "https://www.medicines.org.uk/emc/product/12800/smpc",
+   "opened": true
+  },
+  {
+   "title": "LactMed: lidocaine (Drugs.com copy)",
+   "url": "https://www.drugs.com/breastfeeding/lidocaine.html",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Xylocaine 10% pump spray",
+   "url": "https://www.dwaprices.com/med.php?id=12724",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Lidocaine 10% spray 55 g",
+   "url": "https://www.dwaprices.com/med.php?id=21803",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Lidocaine 10% spray 15 g",
+   "url": "https://www.dwaprices.com/med.php?id=7294",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Lignocaine 10% spray",
+   "url": "https://www.dwaprices.com/med.php?id=7308",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Lidocaine 2% vial",
+   "url": "https://dwaprices.com/med.php?id=7297",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Lidocaine 2% ampoules",
+   "url": "https://www.dwaprices.com/med.php?id=21805",
+   "opened": true
+  }
  ],
  "unsure": [
   "Whether adrenaline in the ear and nose is safe in healthy tissue was not checked against studies in this session; only the product information was opened."
+ ],
+ "checked": [
+  {
+   "was": "and CPIC has not assessed lidocaine.",
+   "now": "and lidocaine is not in the risk table of the CPIC guideline.",
+   "why": "Agreed wording: absence from the risk table is not the same as not assessed",
+   "src": [
+    11
+   ]
+  },
+  {
+   "was": "no more than 20 in an adult.",
+   "now": "no more than 20 in an adult (200 mg, and fewer in a light patient).",
+   "why": "20 sprays is the 200 mg ceiling of the page, which is above 3 mg/kg in a light adult",
+   "src": [
+    2
+   ]
+  }
  ]
 }

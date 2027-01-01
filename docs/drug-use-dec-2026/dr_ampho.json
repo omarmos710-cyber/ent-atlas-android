@@ -18,7 +18,7 @@
   {"name": "", "v": "care", "label": "Use if clearly needed", "note": "Human data are few, and the product information asks that the benefit outweigh the risk, which it does in mucormycosis. The liposomal form stays the first choice. Australian category B2 (liposomal) and B3 (conventional); old US letter B.", "src": [0, 5, 6, 4]}
  ],
  "lact": [
-  {"name": "", "v": "ok", "label": "Probably compatible", "note": "No milk levels have been published, but it is a large, highly protein-bound molecule that is hardly absorbed by mouth, and most reviewers accept it. The product information is more cautious and asks for a case-by-case decision.", "src": [7, 0]}
+  {"name": "", "v": "ok", "label": "Probably compatible", "note": "No milk levels have been published, but it is a large, highly protein-bound molecule that is hardly absorbed by mouth, and most reviewers accept it. Product information is more cautious: the UK text asks for a case-by-case decision, the New Zealand one advises stopping breastfeeding.", "src": [7, 0, 9]}
  ],
  "cond": [
   {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [8, 0]},
@@ -58,5 +58,8 @@
  "unsure": [
   "Australian letter for the liposomal form: Drugs.com gives B2, the New Zealand data sheet gives B3.",
   "No source opened states a preference for the liposomal form in pregnancy specifically; the line rests on its first-line place in the global guideline."
+ ],
+ "checked": [
+  {"was": "The product information is more cautious and asks for a case-by-case decision.", "now": "Product information is more cautious: the UK text asks for a case-by-case decision, the New Zealand one advises stopping breastfeeding.", "why": "The New Zealand data sheet, already cited on this page, advises stopping; that was not shown.", "src": [0, 9]}
  ]
 }

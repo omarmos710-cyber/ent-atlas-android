@@ -18,7 +18,7 @@
   {"name": "", "v": "no", "label": "Contraindicated", "note": "There are no reproduction studies, and the radioiodine that follows would irradiate the fetus. Do a pregnancy test first. Australian category B2; old US letter C.", "src": [0, 5, 2]}
  ],
  "lact": [
-  {"name": "", "v": "no", "label": "Do not breastfeed", "note": "It is not known whether it reaches the milk. The radioiodine that follows needs breastfeeding to stop weeks before.", "src": [0, 2]}
+  {"name": "", "v": "no", "label": "Do not breastfeed", "note": "It is not known whether it reaches the milk. For the radioiodine that follows, breastfeeding must stop at least 8 weeks before and is not resumed for that baby.", "src": [0, 2]}
  ],
  "cond": [
   {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [6, 0]},
@@ -47,5 +47,8 @@
  "unsure": [
   "No Egyptian listing for Thyrogen was found; it may be imported by name for a patient, but no source says so.",
   "The product information names no drug or dose for the steroid cover."
+ ],
+ "checked": [
+  {"was": "lact, : It is not known whether it reaches the milk. The radioiodine that follows needs breastfeeding to stop weeks before.", "now": "It is not known whether it reaches the milk. For the radioiodine that follows, breastfeeding must stop at least 8 weeks before and is not resumed for that baby.", "why": "The interval is known from the radioiodine product information: at least 8 weeks, and breastfeeding is not resumed. \"Weeks before\" was vague.", "src": [2]}
  ]
 }

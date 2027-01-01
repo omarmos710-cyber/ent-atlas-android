@@ -40,9 +40,9 @@
  ],
  "egypt": [
   {"drug": "Vitamin K", "n": "Konakion MM", "co": "", "form": "ampoules 10 mg/ml, for the vein or by mouth", "src": [4]},
-  {"drug": "Vitamin K", "n": "Amri-K", "co": "Amriya", "form": "ampoules 10 mg/ml, listed for the muscle", "src": [3]},
+  {"drug": "Vitamin K", "n": "Amri-K", "co": "Amriya", "form": "ampoules 10 mg/ml; listed for the muscle, so check the label", "src": [3]},
   {"drug": "Vitamin K", "n": "Haemokion", "co": "", "form": "ampoules 10 mg/ml", "src": [14]},
-  {"drug": "Protamine", "n": "Protam", "co": "EIPICO", "form": "injection 10 mg/ml", "src": [15]}
+  {"drug": "Protamine", "n": "Protam", "co": "EIPICO", "form": "injection 10 mg and 20 mg", "src": [15]}
  ],
  "egypt_note": "No Egyptian brand of four-factor PCC or idarucizumab could be confirmed: ask the blood bank or haematology unit in advance what is available.",
  "glance": {"Pregnancy": "When clearly needed; do not withhold in life-threatening bleeding", "Breastfeeding": "Vitamin K is compatible; no data for the others", "Ramadan": "Emergency treatment, never delayed for the fast"},
@@ -68,7 +68,11 @@
  ],
  "unsure": [
   "The route of Amri-K is taken from the name of the product page (i.m.); its leaflet was not opened.",
-  "Protam: the EIPICO listing gives 10 mg and 20 mg; 10 mg/ml is from the Vezeeta listing title.",
-  "Andexanet alfa and platelets were not covered: the page says andexanet is not for ENT bleeding."
+  "Andexanet alfa and platelets were not covered: the page says andexanet is not for ENT bleeding.",
+  "Protam: volume of the 10 mg and 20 mg sizes, so the strength per ml, was not confirmed."
+ ],
+ "checked": [
+  {"was": "Amri-K: ampoules 10 mg/ml, listed for the muscle", "now": "Amri-K: ampoules 10 mg/ml; listed for the muscle, so check the label", "why": "The route appears only in the address of the listing, not in its text.", "src": [3]},
+  {"was": "Protam: injection 10 mg/ml", "now": "Protam: injection 10 mg and 20 mg", "why": "The cited page gives 10 mg and 20 mg and no volume; \"per ml\" was not in it.", "src": [15]}
  ]
 }

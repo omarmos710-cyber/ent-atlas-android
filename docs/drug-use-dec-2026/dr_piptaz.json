@@ -9,7 +9,7 @@
    ]
   },
   {
-   "t": "**Mixing:** dissolve 4.5 g in 20 ml of water for injections, saline or 5% glucose, then dilute to at least 50 ml. Shake the dry powder loose first.",
+   "t": "**Mixing:** dissolve 4.5 g in 20 ml of water for injections or saline, then dilute to at least 50 ml with saline. Shake the dry powder loose first.",
    "src": [
     0
    ]
@@ -69,12 +69,13 @@
  "lact": [
   {
    "name": "",
-   "v": "ok",
-   "label": "Acceptable",
+   "v": "care",
+   "label": "Acceptable, watch the baby",
    "note": "Piperacillin reaches the milk in low amounts. Tazobactam has not been studied. Watch the baby for loose stools or thrush.",
    "src": [
     4,
-    0
+    0,
+    5
    ]
   }
  ],
@@ -204,7 +205,7 @@
  "egypt_note": "",
  "glance": {
   "Pregnancy": "Use if clearly needed; no harm shown, few data",
-  "Breastfeeding": "Acceptable",
+  "Breastfeeding": "Acceptable, but few data; watch the baby",
   "Ramadan": "Infusions do not break the fast; do not delay a dose, and the patient should not fast"
  },
  "fix": [],
@@ -265,5 +266,34 @@
  ],
  "unsure": [
   "The 3 to 4 hour extended infusion on the page is not in the UK product information opened (30 minutes); the page text on it was left alone."
+ ],
+ "checked": [
+  {
+   "was": "in 20 ml of water for injections, saline or 5% glucose, then dilute to at least 50 ml.",
+   "now": "in 20 ml of water for injections or saline, then dilute to at least 50 ml with saline.",
+   "why": "The product information gives other dilution volumes after glucose, so the one line was wrong for it.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "was": "ok",
+   "now": "care",
+   "why": "No data exist on tazobactam in milk, and the Irish guide reports that the UK breastfeeding service advises caution; LactMed accepts it.",
+   "src": [
+    0,
+    4,
+    5
+   ]
+  },
+  {
+   "was": "Acceptable",
+   "now": "Acceptable, watch the baby",
+   "why": "Label matched to the new colour.",
+   "src": [
+    4,
+    5
+   ]
+  }
  ]
 }

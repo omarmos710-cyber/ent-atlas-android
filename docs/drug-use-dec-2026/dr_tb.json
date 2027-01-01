@@ -32,8 +32,8 @@
   {"t": "**The UK product information is stricter:** it advises against breastfeeding on rifampicin and isoniazid unless the benefit is greater, and contraindicates it on pyrazinamide.", "src": [1, 21]}
  ],
  "cond": [
-  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "None of the four is among the drugs assessed in the CPIC guideline, and the product information gives no G6PD warning. Rifampicin can rarely cause haemolysis by itself.", "src": [0, 1, 2, 21, 22, 23]},
-  {"name": "High blood pressure", "v": "care", "label": "Drug levels fall", "note": "Rifampicin weakens amlodipine, nifedipine, verapamil, bisoprolol, propranolol and losartan. Recheck the pressure after starting and after stopping it.", "src": [0, 1]},
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "None of the four is in the risk table of the CPIC guideline, and the product information gives no G6PD warning. Rifampicin can rarely cause haemolysis by itself.", "src": [0, 1, 2, 21, 22, 23]},
+  {"name": "High blood pressure", "v": "care", "label": "Drug levels fall", "note": "Rifampicin weakens amlodipine, nifedipine, bisoprolol, propranolol and losartan. Do not combine it with oral verapamil. Recheck the pressure after starting and after stopping it.", "src": [0, 1]},
   {"name": "Diabetes", "v": "care", "label": "Glucose harder to control", "note": "Rifampicin lowers sulfonylurea and repaglinide levels, and isoniazid can upset control. Give pyridoxine. Avoid ethambutol in diabetic retinopathy.", "src": [0, 2, 5, 10]},
   {"name": "Kidney disease", "v": "care", "label": "Change below 50 ml/min", "note": "Do not use the four-drug tablet below 30 ml/min, and prefer separate drugs below 50. Below 30, WHO gives pyrazinamide and ethambutol three times a week. Rifampicin up to 600 mg needs no change.", "src": [0, 1, 9]},
   {"name": "Liver disease", "v": "care", "label": "Liver tests and specialist", "note": "Do not use the combination after acute liver disease or drug-induced hepatitis. Pyrazinamide is the most toxic to the liver; ethambutol is considered safe.", "src": [0, 9]},
@@ -45,8 +45,8 @@
   {"drug": "Rifampicin, isoniazid, pyrazinamide and ethambutol", "n": "TB Cure", "co": "Saja", "form": "tablets, 30", "src": [24]},
   {"drug": "Rifampicin, isoniazid, pyrazinamide and ethambutol", "n": "Quadrostar", "co": "International Drug Agency", "form": "tablets, 10", "src": [25]},
   {"drug": "Rifampicin with isoniazid", "n": "Rimactazide", "co": "Novartis", "form": "tablets, rifampicin 300 mg strength", "src": [26]},
-  {"drug": "Rifampicin with isoniazid", "n": "Rifampson", "co": "Memphis", "form": "capsules, isoniazid 150 mg with rifampicin 300 mg", "src": [27]},
-  {"drug": "Rifampicin with isoniazid", "n": "Isorifa", "co": "Jedco", "form": "capsules, isoniazid 150 mg with rifampicin 300 mg", "src": [28]},
+  {"drug": "Rifampicin with isoniazid", "n": "Rifampson", "co": "Memphis", "form": "capsules 150/300 mg", "src": [27]},
+  {"drug": "Rifampicin with isoniazid", "n": "Isorifa", "co": "Jedco", "form": "capsules 150/300 mg", "src": [28]},
   {"drug": "Rifampicin", "n": "Rimactane", "co": "Novartis", "form": "capsules 300 mg; syrup 2%", "src": [29, 30]},
   {"drug": "Rifampicin", "n": "Rifampin Debeiky", "co": "Debeiky", "form": "capsules 150 and 300 mg", "src": [31]},
   {"drug": "Isoniazid", "n": "Isocid", "co": "CID", "form": "tablets 100 mg; Forte tablets 200 mg", "src": [32]},
@@ -55,7 +55,7 @@
   {"drug": "Ethambutol", "n": "Etibi", "co": "Memphis", "form": "tablets 500 mg", "src": [35]},
   {"drug": "Ethambutol", "n": "Ethambutol El Nile", "co": "El Nile", "form": "tablets 500 mg", "src": [36]}
  ],
- "egypt_note": "The price guide does not show the strength of each drug in TB Cure and Quadrostar: read it on the pack before working out the dose. Stock changes from month to month.",
+ "egypt_note": "The price guide does not show the strength of each drug in TB Cure and Quadrostar: read it on the pack before working out the dose. It lists Rifampson and Isorifa only as 150/300 mg: confirm on the pack that the 300 mg is rifampicin. Stock changes from month to month.",
  "glance": {"Pregnancy": "First-line drugs are used, with pyridoxine; streptomycin and amikacin are contraindicated", "Breastfeeding": "Continue; pyridoxine for the mother and watch the baby", "Ramadan": "Once daily, 2 hours after Iftar or 1 hour before Suhoor; never miss a dose"},
  "fix": [],
  "absorb": [],
@@ -101,5 +101,10 @@
  "unsure": [
   "The strengths inside TB Cure and Quadrostar are not stated on the page opened.",
   "The page line under \"## Pregnancy\" in Safety repeats the new chapter but cannot be put in \"absorb\", because the check accepts only lines that contain the word pregnancy, breast, G6PD or food."
+ ],
+ "checked": [
+  {"was": "None of the four is among the drugs assessed in the CPIC guideline", "now": "None of the four is in the risk table of the CPIC guideline", "why": "Agreed wording: the full CPIC drug list is in a supplement that was not opened.", "src": [23]},
+  {"was": "Rifampicin weakens amlodipine, nifedipine, verapamil, bisoprolol, propranolol and losartan.", "now": "Rifampicin weakens amlodipine, nifedipine, bisoprolol, propranolol and losartan. Do not combine it with oral verapamil.", "why": "The WHO product information says oral verapamil should not be given with rifampicin; a weakened effect alone understates it.", "src": [0, 1]},
+  {"was": "capsules, isoniazid 150 mg with rifampicin 300 mg (Rifampson, Isorifa)", "now": "capsules 150/300 mg, with a note to confirm on the pack which drug is the 300 mg", "why": "The price guide does not say which figure belongs to which drug; a mistake would double the isoniazid and halve the rifampicin.", "src": [27, 28]}
  ]
 }

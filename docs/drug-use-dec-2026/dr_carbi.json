@@ -16,8 +16,8 @@
   {"t": "**Sore throat or fever while fasting:** do not wait for sunset; have the blood count at once.", "src": [0, 1]}
  ],
  "preg": [
-  {"name": "Propylthiouracil", "v": "care", "label": "First trimester choice", "note": "Preferred to about week 16, then change to carbimazole because of the liver risk. High doses can cause fetal goitre and hypothyroidism. Australian category C; old US letter D.", "src": [6, 1, 7]},
-  {"name": "Carbimazole", "v": "no", "label": "Avoid in the first trimester", "note": "It can cause an embryopathy: aplasia cutis, choanal atresia, oesophageal atresia, abdominal wall and heart defects, mostly at 15 mg a day or more. It is used after the first trimester.", "src": [8, 0, 6]}
+  {"name": "Propylthiouracil", "v": "care", "label": "First trimester choice", "note": "Preferred up to about week 16. A later change to carbimazole lowers the liver risk but can unsettle thyroid control, so decide case by case. High doses can cause fetal goitre and hypothyroidism. Australian category C; old US letter D.", "src": [6, 1, 7]},
+  {"name": "Carbimazole", "v": "no", "label": "Avoid in the first trimester", "note": "It can cause an embryopathy: aplasia cutis, choanal atresia, oesophageal atresia, abdominal wall and heart defects, mostly at 15 mg a day or more. If a drug is still needed after about week 16, it can be used at the lowest dose.", "src": [8, 0, 6]}
  ],
  "preg_more": [
   {"t": "**Contraception:** effective contraception for every woman who could become pregnant and takes carbimazole.", "src": [8, 9]},
@@ -36,7 +36,7 @@
   {"name": "High blood pressure", "v": "ok", "label": "Suitable", "note": "The product information gives no caution. Doses of beta-blockers may need to fall as the thyroid settles.", "src": [0, 1]},
   {"name": "Diabetes", "v": "care", "label": "Rare low glucose", "note": "Carbimazole can rarely cause insulin autoimmune syndrome with a marked fall in glucose. Propylthiouracil: no caution given.", "src": [0, 1]},
   {"name": "Kidney disease", "v": "care", "label": "Reduce propylthiouracil", "note": "GFR 10 to 50 ml/min: 75% of the dose. Below 10: 50%. Carbimazole has no set reduction, but its half-life may be longer.", "src": [1, 0]},
-  {"name": "Liver disease", "v": "care", "label": "Avoid if severe", "note": "Carbimazole is contraindicated in severe liver failure and needs caution in milder disease. Propylthiouracil has caused fatal liver injury, mostly in the first 6 months.", "src": [0, 1]},
+  {"name": "Liver disease", "v": "care", "label": "Avoid if severe", "note": "Carbimazole is contraindicated in severe liver failure and needs caution in milder disease. Propylthiouracil: lower the dose in liver disease; it has caused fatal liver injury, mostly in the first 6 months.", "src": [0, 1]},
   {"name": "Blood disorders", "v": "no", "label": "Avoid", "note": "Carbimazole is contraindicated in serious blood disease. A past agranulocytosis on propylthiouracil rules it out, and the two drugs can cross-react.", "src": [0, 1]},
   {"name": "Previous pancreatitis", "v": "no", "label": "Never restart carbimazole", "note": "If pancreatitis followed carbimazole or methimazole, use another treatment; a second exposure brings it back sooner.", "src": [0, 9]},
   {"name": "Warfarin or bleeding", "v": "care", "label": "Monitor clotting", "note": "Check the INR more often, especially before surgery.", "src": [0, 1]}
@@ -47,7 +47,7 @@
   {"drug": "Propylthiouracil", "n": "Thyrocil", "co": "Amoun", "form": "tablets 50 mg", "src": [14]}
  ],
  "egypt_note": "",
- "glance": {"Pregnancy": "Propylthiouracil in the first trimester (carbimazole embryopathy), carbimazole thereafter", "Breastfeeding": "Both possible at low dose; watch the baby", "Ramadan": "Carbimazole once daily at Iftar; propylthiouracil is hard to fit, so change it if possible"},
+ "glance": {"Pregnancy": "Propylthiouracil first, up to about week 16; no carbimazole in the first trimester", "Breastfeeding": "Both possible at low dose; watch the baby", "Ramadan": "Carbimazole once daily at Iftar; propylthiouracil is hard to fit, so change it if possible"},
  "fix": [],
  "absorb": [],
  "sources": [
@@ -71,5 +71,11 @@
   "LactMed's propylthiouracil page showed a robot check; the 450 mg limit comes from a 2023 guideline review.",
   "No letter category for carbimazole was shown on the pages opened.",
   "Neither product information says whether to take the tablets with food."
+ ],
+ "checked": [
+  {"was": "Preferred to about week 16, then change to carbimazole because of the liver risk.", "now": "Preferred up to about week 16. A later change to carbimazole lowers the liver risk but can unsettle thyroid control, so decide case by case.", "why": "The guideline review allows the change after week 16 but warns of loss of control; it does not make it automatic.", "src": [6]},
+  {"was": "It is used after the first trimester.", "now": "If a drug is still needed after about week 16, it can be used at the lowest dose.", "why": "Agrees with the propylthiouracil row (week 16); the UK product information keeps it for when propylthiouracil is unsuitable.", "src": [6, 0]},
+  {"was": "glance Pregnancy: Propylthiouracil in the first trimester (carbimazole embryopathy), carbimazole thereafter", "now": "Propylthiouracil first, up to about week 16; no carbimazole in the first trimester", "why": "Same change as in the chapter.", "src": [6, 8]},
+  {"was": "Propylthiouracil has caused fatal liver injury, mostly in the first 6 months.", "now": "Propylthiouracil: lower the dose in liver disease; it has caused fatal liver injury, mostly in the first 6 months.", "why": "The dose advice of its product information for liver impairment was missing.", "src": [1]}
  ]
 }

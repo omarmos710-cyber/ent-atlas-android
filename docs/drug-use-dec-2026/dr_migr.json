@@ -23,7 +23,7 @@
  "preg": [
   {"name": "Propranolol", "v": "care", "label": "First choice if one is needed", "note": "A 2025 review puts beta blockers first for migraine in pregnancy. No malformations are proven, but growth can slow, and the newborn can have a slow pulse or low glucose. Australian category C; old US letter C.", "src": [12, 6, 13]},
   {"name": "Amitriptyline", "v": "care", "label": "Second choice", "note": "Preferred when a beta blocker is unsuitable. Withdrawal symptoms can occur in the newborn after late use. Australian category C.", "src": [12, 0, 14]},
-  {"name": "Topiramate", "v": "no", "label": "Contraindicated", "note": "It raises major malformations about threefold, including cleft lip and palate, slows growth and may affect development. A woman who could become pregnant needs highly effective contraception during treatment and for 4 weeks after. Australian category D.", "src": [4, 15]},
+  {"name": "Topiramate", "v": "no", "label": "Contraindicated", "note": "It raises major malformations about threefold, including cleft lip and palate, slows growth and may affect development. A woman who could become pregnant needs highly effective contraception during treatment and for 4 weeks after. Australian category D.", "src": [4, 15, 36]},
   {"name": "Candesartan", "v": "no", "label": "Contraindicated", "note": "It can damage the kidneys of the fetus and cause death in the second and third trimesters, and is not recommended in the first. Stop it as soon as pregnancy is known. Australian category D.", "src": [8, 16]},
   {"name": "Venlafaxine", "v": "care", "label": "Avoid for migraine", "note": "Late use can cause breathing and feeding problems in the newborn. Australian category B2.", "src": [12, 3, 17]},
   {"name": "Pizotifen", "v": "care", "label": "Only if nothing else works", "note": "Fewer than 50 exposed pregnancies have been studied; no concern has been raised.", "src": [18, 1]},
@@ -31,7 +31,7 @@
  ],
  "lact": [
   {"name": "Propranolol", "v": "ok", "label": "Low risk", "note": "Very little reaches the milk. Watch for poor feeding and sleepiness. The product information advises against use.", "src": [19, 6]},
-  {"name": "Amitriptyline", "v": "ok", "label": "Compatible at low doses", "note": "Milk levels are low and growth has been normal. One newborn was heavily sedated, so watch for sleepiness.", "src": [20, 14]},
+  {"name": "Amitriptyline", "v": "ok", "label": "Compatible at low doses", "note": "Milk levels are low and growth has been normal. One newborn was heavily sedated, so watch for sleepiness. The product information is more cautious.", "src": [20, 14, 0]},
   {"name": "Candesartan", "v": "care", "label": "Acceptable in older babies", "note": "It hardly reaches the milk. Take care with a newborn or preterm baby. The product information advises against use.", "src": [21, 8]},
   {"name": "Topiramate", "v": "care", "label": "Only with monitoring", "note": "The baby can receive a fair share of the dose. Watch for diarrhoea, drowsiness and poor weight gain.", "src": [22, 4]},
   {"name": "Venlafaxine", "v": "care", "label": "Only with monitoring", "note": "The active metabolite is found in most breastfed babies. Watch for drowsiness, poor feeding and poor weight gain.", "src": [23, 3]},
@@ -44,7 +44,7 @@
   {"name": "High blood pressure", "v": "care", "label": "Venlafaxine can raise it", "note": "Check blood pressure before and during venlafaxine. Candesartan is the natural choice, as it also treats hypertension.", "src": [3, 8]},
   {"name": "Diabetes", "v": "care", "label": "Propranolol hides low glucose", "note": "It masks the fast pulse and prolongs the effect of insulin. Amitriptyline and venlafaxine can change glucose control, and pizotifen causes weight gain.", "src": [6, 0, 3, 1]},
   {"name": "Kidney disease", "v": "care", "label": "Adjust the dose", "note": "Topiramate: half the dose at a clearance of 70 ml/min or less. Venlafaxine: half below 30. Candesartan: start at 4 mg. Pizotifen and propranolol: caution. Amitriptyline: usual dose.", "src": [4, 3, 8, 1, 6, 0]},
-  {"name": "Liver disease", "v": "care", "label": "Avoid some if severe", "note": "Amitriptyline and candesartan are contraindicated in severe disease, and candesartan in cholestasis. Halve venlafaxine. Use propranolol, topiramate and pizotifen with caution.", "src": [0, 8, 3, 6, 4, 1]},
+  {"name": "Liver disease", "v": "care", "label": "Avoid some if severe", "note": "Amitriptyline and candesartan are contraindicated in severe disease, and candesartan in cholestasis. In milder disease start candesartan at 4 mg and halve venlafaxine; cut it by more than half if the disease is severe. Use propranolol, topiramate and pizotifen with caution.", "src": [0, 8, 3, 6, 4, 1]},
   {"name": "Asthma", "v": "no", "label": "Never propranolol", "note": "Asthma or any past bronchospasm is a contraindication.", "src": [6]},
   {"name": "Heart disease", "v": "care", "label": "Check before prescribing", "note": "Propranolol: not in heart block, slow pulse or uncontrolled failure. Amitriptyline: not in any block, arrhythmia, coronary insufficiency or recent infarction. Venlafaxine: caution.", "src": [6, 0, 3]},
   {"name": "Glaucoma", "v": "care", "label": "Caution with four of them", "note": "Amitriptyline, pizotifen and venlafaxine need care with a narrow angle. Topiramate can cause acute angle closure, mostly in the first month.", "src": [0, 1, 3, 4]},
@@ -111,7 +111,8 @@
   {"title": "Dwaprices: Efexor XR", "url": "https://www.dwaprices.com/med.php?id=4005", "opened": true},
   {"title": "Dwaprices: Sibelium", "url": "https://www.dwaprices.com/med.php?id=10413", "opened": true},
   {"title": "Dwaprices: Aimovig", "url": "https://dwaprices.com/med.php?id=13594", "opened": true},
-  {"title": "Dwaprices: Emgality", "url": "https://dwaprices.com/med.php?id=18245", "opened": true}
+  {"title": "Dwaprices: Emgality", "url": "https://dwaprices.com/med.php?id=18245", "opened": true},
+  {"title": "MHRA Drug Safety Update: topiramate, pregnancy prevention programme", "url": "https://www.gov.uk/drug-safety-update/topiramate-topamax-introduction-of-new-safety-measures-including-a-pregnancy-prevention-programme", "opened": true}
  ],
  "unsure": [
   "CPIC: the supplement with the full list of reviewed drugs could not be opened; the main table does not name any of these drugs.",
@@ -121,5 +122,9 @@
   "No fremanezumab brand was confirmed in Egypt.",
   "The Migraine Trust advises taking prevention before dawn; for the sedating drugs the chapter keeps the evening dose of the product information.",
   "Advising against fasting on topiramate after a kidney stone or in great heat is drawn from the hydration warning in the product information."
+ ],
+ "checked": [
+  {"was": "cond, Liver disease: Amitriptyline and candesartan are contraindicated in severe disease, and candesartan in cholestasis. Halve venlafaxine. Use propranolol, topiramate and pizotifen with caution.", "now": "Amitriptyline and candesartan are contraindicated in severe disease, and candesartan in cholestasis. In milder disease start candesartan at 4 mg and halve venlafaxine; cut it by more than half if the disease is severe. Use propranolol, topiramate and pizotifen with caution.", "why": "The venlafaxine product information asks for a cut of more than half in severe disease, and candesartan starts at 4 mg in mild to moderate disease; \"halve venlafaxine\" understated the first.", "src": [3, 8]},
+  {"was": "lact, Amitriptyline: Milk levels are low and growth has been normal. One newborn was heavily sedated, so watch for sleepiness.", "now": "Milk levels are low and growth has been normal. One newborn was heavily sedated, so watch for sleepiness. The product information is more cautious.", "why": "The amitriptyline product information says a risk to the baby cannot be excluded; the row showed only the favourable source.", "src": [0]}
  ]
 }

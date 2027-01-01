@@ -20,7 +20,7 @@
    ]
   },
   {
-   "t": "**Observation:** watch closely during the infusion and for at least 1 hour after it. A reaction in the first 15 minutes means stop. A severe one means never again.",
+   "t": "**Observation:** watch closely during the infusion and for at least 1 hour after it; with the first dose monitor vital signs for at least 2 hours. A reaction in the first 15 minutes means stop. A severe one means never again.",
    "src": [
     0
    ]
@@ -240,5 +240,15 @@
   "The UK SmPC names no contraception interval; the 2 months comes from the Drugs.com pregnancy page (advice of some authorities).",
   "Dwaprices lists the company as Boehringer Ingelheim, Serono Scientific Office; the maker in the SmPC is Merck.",
   "The page says premedicate the first infusions; the SmPC also recommends it before all later ones. Said in the new chapter, no fix proposed."
+ ],
+ "checked": [
+  {
+   "was": "admin, 3. t: **Observation:** watch closely during the infusion and for at least 1 hour after it. A reaction in the first 15 minutes means stop. A severe one means never again.",
+   "now": "t: **Observation:** watch closely during the infusion and for at least 1 hour after it; with the first dose monitor vital signs for at least 2 hours. A reaction in the first 15 minutes means stop. A severe one means never again.",
+   "why": "The product information asks for 2 hours of vital signs with the first dose; 1 hour applies to the later ones.",
+   "src": [
+    0
+   ]
+  }
  ]
 }

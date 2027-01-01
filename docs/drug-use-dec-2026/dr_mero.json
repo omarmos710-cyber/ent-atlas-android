@@ -52,11 +52,12 @@
    "name": "",
    "v": "care",
    "label": "Only if clearly needed",
-   "note": "Few human data. Animal studies show no harm, but the product information prefers to avoid it as a precaution. Use it if a severe infection leaves no safer choice. Australian category B2; the Egyptian formulary lists letter C.",
+   "note": "Few human data. Animal studies show no harm, but the product information prefers to avoid it as a precaution. Use it if a severe infection leaves no safer choice. Australian category B2; old US letter B, although the Egyptian formulary lists C.",
    "src": [
     0,
     4,
-    1
+    1,
+    9
    ]
   }
  ],
@@ -123,7 +124,7 @@
    "name": "Epilepsy",
    "v": "care",
    "label": "Not with valproate",
-   "note": "It lowers valproate levels sharply, and seizures can follow. Choose another antibiotic or another antiseizure drug. Meropenem itself causes seizures now and then.",
+   "note": "It lowers valproate levels sharply, and seizures can follow. Choose another antibiotic or another antiseizure drug. Meropenem itself can cause seizures, but rarely.",
    "src": [
     0,
     1
@@ -232,10 +233,33 @@
    "title": "Dwaprices: Meropenem Mirola",
    "url": "https://dwaprices.com/med.php?id=6970",
    "opened": true
+  },
+  {
+   "title": "Merrem (meropenem), US label 2008 (category B)",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/Label/2008/050706s022lbl.pdf",
+   "opened": true
   }
  ],
  "unsure": [
-  "The old US pregnancy letter for meropenem was not seen on an opened page; the Egyptian formulary gives C.",
   "Companies of Merostarkyl and Winpenem were not shown on the pages opened."
+ ],
+ "checked": [
+  {
+   "was": "Australian category B2; the Egyptian formulary lists letter C.",
+   "now": "Australian category B2; old US letter B, although the Egyptian formulary lists C.",
+   "why": "The old US label says B; the formulary letter alone would mislead in an examination.",
+   "src": [
+    9,
+    1
+   ]
+  },
+  {
+   "was": "Meropenem itself causes seizures now and then.",
+   "now": "Meropenem itself can cause seizures, but rarely.",
+   "why": "The product information lists convulsions as rare.",
+   "src": [
+    0
+   ]
+  }
  ]
 }

@@ -1,48 +1,274 @@
 {
  "id": "dr_amox",
  "admin": [
-  {"t": "**Food:** with or without; food does not change absorption.", "src": [0]},
-  {"t": "**Capsules:** swallow whole with water. For a child or anyone who cannot swallow them, use the suspension.", "src": [0]},
-  {"t": "**High doses:** keep up fluids and urine output, because amoxicillin crystals can form in the urine.", "src": [0]}
+  {
+   "t": "**Food:** with or without; food does not change absorption.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Capsules:** swallow whole with water. For a child or anyone who cannot swallow them, use the suspension.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**High doses:** keep up fluids and urine output, because amoxicillin crystals can form in the urine.",
+   "src": [
+    0
+   ]
+  }
  ],
- "ramadan": [{"name": "", "v": "care", "label": "Change the timing first", "note": "It is swallowed, so it is taken only between sunset and dawn. Three daily doses cannot be spaced evenly across that window.", "src": [0, 5]}],
+ "ramadan": [
+  {
+   "name": "",
+   "v": "care",
+   "label": "Change the timing first",
+   "note": "It is swallowed, so it is taken only between sunset and dawn. Three daily doses cannot be spaced evenly across that window.",
+   "src": [
+    0,
+    5
+   ]
+  }
+ ],
  "ramadan_more": [
-  {"t": "**Adults who are well enough to fast:** the product information also allows 750 mg to 1 g every 12 hours for sinusitis and otitis media, which fits Iftar and Suhoor.", "src": [0]},
-  {"t": "**Children:** a twice-daily regimen only when the daily dose is in the upper range.", "src": [0]},
-  {"t": "**Severe infection:** keep three doses a day; the patient should not fast until better.", "src": [0, 5]}
+  {
+   "t": "**Adults who are well enough to fast:** the product information also allows 750 mg to 1 g every 12 hours for sinusitis and otitis media, which fits Iftar and Suhoor.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Children:** a twice-daily regimen only when the daily dose is in the upper range.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Severe infection:** keep three doses a day; the patient should not fast until better.",
+   "src": [
+    0,
+    5
+   ]
+  }
  ],
- "preg": [{"name": "", "v": "ok", "label": "Suitable", "note": "Limited human data show no increase in birth defects. Australian category A; old US letter B.", "src": [0, 1, 2]}],
- "lact": [{"name": "", "v": "ok", "label": "Compatible", "note": "Only small amounts reach the milk. Watch the baby for loose stools, thrush or a rash.", "src": [1, 3]}],
+ "preg": [
+  {
+   "name": "",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "Limited human data show no increase in birth defects. Australian category A; old US letter B.",
+   "src": [
+    0,
+    1,
+    2
+   ]
+  }
+ ],
+ "lact": [
+  {
+   "name": "",
+   "v": "ok",
+   "label": "Compatible",
+   "note": "Only small amounts reach the milk. Watch the baby for loose stools, thrush or a rash.",
+   "src": [
+    1,
+    3
+   ]
+  }
+ ],
  "cond": [
-  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [0, 4]},
-  {"name": "High blood pressure", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [0]},
-  {"name": "Diabetes", "v": "ok", "label": "Suitable", "note": "High urine levels can give a false positive for glucose with chemical strips; use a glucose oxidase test.", "src": [0]},
-  {"name": "Kidney disease", "v": "care", "label": "Reduce below GFR 30", "note": "GFR 10 to 30 ml/min: at most 500 mg twice daily. Below 10: at most 500 mg a day. Seizures are possible if the dose is not reduced.", "src": [0]},
-  {"name": "Liver disease", "v": "care", "label": "Monitor", "note": "Dose with caution and check liver function at intervals.", "src": [0]},
-  {"name": "Epilepsy", "v": "care", "label": "Caution at high dose", "note": "Convulsions are very rare, and likelier with high doses, poor kidney function or a history of seizures.", "src": [0]}
+  {
+   "name": "G6PD deficiency",
+   "v": "ok",
+   "label": "No warning",
+   "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.",
+   "src": [
+    0,
+    4
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information gives no caution.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "High urine levels can give a false positive for glucose with chemical strips; use a glucose oxidase test.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "care",
+   "label": "Reduce below GFR 30",
+   "note": "GFR 10 to 30 ml/min: at most 500 mg twice daily. Below 10: at most 500 mg a day. Seizures are possible if the dose is not reduced.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "care",
+   "label": "Monitor",
+   "note": "Dose with caution and check liver function at intervals.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Epilepsy",
+   "v": "care",
+   "label": "Caution at high dose",
+   "note": "Convulsions are very rare, and likelier with high doses, poor kidney function or a history of seizures.",
+   "src": [
+    0
+   ]
+  }
  ],
  "egypt": [
-  {"drug": "", "n": "E-Mox", "co": "EIPICO", "form": "capsules 500 mg; suspension 125 and 250 mg/5 ml; vials", "src": [6, 7]},
-  {"drug": "", "n": "Amoxil", "co": "Medical Union Pharmaceuticals", "form": "capsules 500 mg; suspension 125 and 250 mg/5 ml; vials", "src": [7, 8]},
-  {"drug": "", "n": "Hiconcil", "co": "Pharco", "form": "capsules 250 and 500 mg; suspension 125 and 250 mg/5 ml; drops 100 mg/ml", "src": [9]},
-  {"drug": "", "n": "Ibiamox", "co": "Amoun", "form": "capsules 250 and 500 mg", "src": [10]}
+  {
+   "drug": "",
+   "n": "E-Mox",
+   "co": "EIPICO",
+   "form": "capsules 500 mg; suspension 125 and 250 mg/5 ml; vials",
+   "src": [
+    6,
+    7
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Amoxil",
+   "co": "Medical Union Pharmaceuticals",
+   "form": "capsules 500 mg; suspension 125 and 250 mg/5 ml; vials",
+   "src": [
+    7,
+    8
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Hiconcil",
+   "co": "Pharco",
+   "form": "capsules 500 mg; suspension 125 mg/5 ml",
+   "src": [
+    9
+   ]
+  },
+  {
+   "drug": "",
+   "n": "Ibiamox",
+   "co": "Amoun",
+   "form": "capsules 500 mg; suspension 400 mg/5 ml",
+   "src": [
+    10,
+    11
+   ]
+  }
  ],
  "egypt_note": "",
- "glance": {"Pregnancy": "Suitable", "Breastfeeding": "Compatible", "Ramadan": "Three daily doses do not fit the night; adults with sinusitis or otitis media may use 750 mg to 1 g every 12 hours"},
+ "glance": {
+  "Pregnancy": "Suitable",
+  "Breastfeeding": "Compatible",
+  "Ramadan": "Three daily doses do not fit the night; adults with sinusitis or otitis media may use 750 mg to 1 g every 12 hours"
+ },
  "fix": [],
- "absorb": ["- **Pregnancy and breastfeeding:** safe, and compatible with breastfeeding."],
- "sources": [
-  {"title": "Amoxicillin 500 mg capsules, SmPC (Milpharm), emc", "url": "https://www.medicines.org.uk/emc/product/526/smpc", "opened": true},
-  {"title": "NHS: amoxicillin in pregnancy and breastfeeding", "url": "https://www.nhs.uk/medicines/amoxicillin/pregnancy-breastfeeding-and-fertility-while-taking-amoxicillin/", "opened": true},
-  {"title": "Drugs.com pregnancy: amoxicillin (TGA A, old FDA B)", "url": "https://www.drugs.com/pregnancy/amoxicillin.html", "opened": true},
-  {"title": "LactMed: amoxicillin (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/amoxicillin.html", "opened": true},
-  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
-  {"title": "Aadil et al., BMJ 2004", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001", "opened": true},
-  {"title": "E-Mox, EIPICO", "url": "https://www.cphi-online.com/product/e-mox-amoxycillin/", "opened": true},
-  {"title": "Dwaprices: E-Mox vial and its equivalents", "url": "https://www.dwaprices.com/med.php?id=18267", "opened": true},
-  {"title": "Vademecum Egypt: Amoxil, Medical Union Pharmaceuticals", "url": "https://www.vademecum.es/egipto/medicamento/24004826/amoxil-powder-for-oral-suspension-125-mg-5-ml", "opened": true},
-  {"title": "Dwaprices: Hiconcil, Pharco", "url": "https://dwaprices.com/med.php?id=6112", "opened": true},
-  {"title": "Dwaprices: Ibiamox, Amoun", "url": "https://dwaprices.com/med.php?id=6350", "opened": true}
+ "absorb": [
+  "- **Pregnancy and breastfeeding:** safe, and compatible with breastfeeding."
  ],
- "unsure": []
+ "sources": [
+  {
+   "title": "Amoxicillin 500 mg capsules, SmPC (Milpharm), emc",
+   "url": "https://www.medicines.org.uk/emc/product/526/smpc",
+   "opened": true
+  },
+  {
+   "title": "NHS: amoxicillin in pregnancy and breastfeeding",
+   "url": "https://www.nhs.uk/medicines/amoxicillin/pregnancy-breastfeeding-and-fertility-while-taking-amoxicillin/",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: amoxicillin (TGA A, old FDA B)",
+   "url": "https://www.drugs.com/pregnancy/amoxicillin.html",
+   "opened": true
+  },
+  {
+   "title": "LactMed: amoxicillin (Drugs.com copy)",
+   "url": "https://www.drugs.com/breastfeeding/amoxicillin.html",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "Aadil et al., BMJ 2004",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001",
+   "opened": true
+  },
+  {
+   "title": "E-Mox, EIPICO",
+   "url": "https://www.cphi-online.com/product/e-mox-amoxycillin/",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: E-Mox vial and its equivalents",
+   "url": "https://www.dwaprices.com/med.php?id=18267",
+   "opened": true
+  },
+  {
+   "title": "Vademecum Egypt: Amoxil, Medical Union Pharmaceuticals",
+   "url": "https://www.vademecum.es/egipto/medicamento/24004826/amoxil-powder-for-oral-suspension-125-mg-5-ml",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Hiconcil, Pharco",
+   "url": "https://dwaprices.com/med.php?id=6112",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: Ibiamox, Amoun",
+   "url": "https://dwaprices.com/med.php?id=6350",
+   "opened": true
+  },
+  {
+   "title": "Dwaprices: list of penicillin brands and companies",
+   "url": "https://dwaprices.com/ause.php?id=26",
+   "opened": true
+  }
+ ],
+ "unsure": [
+  "Other strengths of Hiconcil and Ibiamox (250 mg capsules, drops) were not seen on the pages opened at the second check."
+ ],
+ "checked": [
+  {
+   "was": "capsules 250 and 500 mg; suspension 125 and 250 mg/5 ml; drops 100 mg/ml",
+   "now": "capsules 500 mg; suspension 125 mg/5 ml",
+   "why": "Hiconcil: only these two appear on the pages opened; the 250 mg capsule, 250 mg suspension and drops could not be confirmed.",
+   "src": [
+    9,
+    7
+   ]
+  },
+  {
+   "was": "capsules 250 and 500 mg",
+   "now": "capsules 500 mg; suspension 400 mg/5 ml",
+   "why": "Ibiamox: the 250 mg capsule was not on any page opened; the suspension was.",
+   "src": [
+    10,
+    11
+   ]
+  }
+ ]
 }

@@ -14,7 +14,7 @@
  "ramadan_more": [
   {"t": "**Stable patient on long step-down treatment with voriconazole:** 1 hour after Iftar and 1 hour before Suhoor. Measure a level, because the gaps are uneven.", "src": [0, 9]},
   {"t": "**Posaconazole tablets or isavuconazole capsules:** once a day after the loading doses, at Iftar.", "src": [2, 6, 9]},
-  {"t": "**Posaconazole suspension:** taken two to four times a day with food, so it does not suit fasting.", "src": [3, 9]}
+  {"t": "**Posaconazole suspension:** each dose needs a meal. Three or four doses a day do not fit the night. Only for refractory infection is 400 mg twice daily with a meal licensed, which could go with Iftar and Suhoor.", "src": [3, 9]}
  ],
  "preg": [
   {"name": "Voriconazole", "v": "no", "label": "Avoid", "note": "Malformations in animals and no adequate human data. Only when the benefit to the mother clearly outweighs the risk. Effective contraception is needed. Australian category B3; old US letter D.", "src": [0, 1, 10]},
@@ -27,11 +27,11 @@
   {"name": "Isavuconazole", "v": "care", "label": "Product label says stop", "note": "No data on milk levels. It is over 99% protein bound, so little is expected in milk. LactMed prefers another drug with a newborn or preterm baby.", "src": [5, 15]}
  ],
  "cond": [
-  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "None of the three is among the drugs assessed in the CPIC guideline, and the product information gives no warning.", "src": [0, 2, 5, 16]},
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "None of the three is in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [0, 2, 5, 16]},
   {"name": "High blood pressure", "v": "care", "label": "Watch with posaconazole", "note": "Posaconazole commonly raises blood pressure, rarely with low potassium from pseudoaldosteronism. The product information for voriconazole and isavuconazole gives no caution.", "src": [0, 2, 3, 5]},
   {"name": "Diabetes", "v": "care", "label": "Hypoglycaemia is possible", "note": "Voriconazole raises sulfonylurea levels, posaconazole can lower glucose with glipizide, and isavuconazole raises metformin levels. Check glucose more often.", "src": [0, 2, 5]},
   {"name": "Kidney disease", "v": "care", "label": "Infusion or tablet matters", "note": "Below 50 ml/min the carrier in voriconazole and posaconazole infusions builds up, so prefer the oral form. Oral doses do not change. Isavuconazole needs no change by either route.", "src": [0, 1, 2, 4, 5]},
-  {"name": "Liver disease", "v": "care", "label": "Halve voriconazole", "note": "Voriconazole in mild to moderate cirrhosis: full loading dose, then half the maintenance dose. Posaconazole and, in mild to moderate disease, isavuconazole need no change. Follow liver tests in all three; severe cirrhosis is little studied.", "src": [0, 1, 2, 5]},
+  {"name": "Liver disease", "v": "care", "label": "Halve voriconazole", "note": "Voriconazole in mild to moderate cirrhosis: full loading dose, then half the maintenance dose. Posaconazole has no set dose change but needs caution, because levels can rise. Isavuconazole needs no change in mild to moderate disease. Follow liver tests in all three; severe cirrhosis is little studied.", "src": [0, 1, 2, 5, 4]},
   {"name": "Long QT", "v": "care", "label": "Correct electrolytes first", "note": "Voriconazole and posaconazole can prolong the QT interval: correct potassium, magnesium and calcium before and during treatment.", "src": [0, 1, 2]},
   {"name": "Short QT", "v": "no", "label": "No isavuconazole", "note": "It shortens the QT interval and is contraindicated in familial short QT syndrome.", "src": [5]}
  ],
@@ -77,5 +77,10 @@
  ],
  "unsure": [
   "The infusion SmPC for voriconazole was read only in part (the page was cut before section 6), so incompatibilities are left out."
+ ],
+ "checked": [
+  {"was": "None of the three is among the drugs assessed in the CPIC guideline", "now": "None of the three is in the risk table of the CPIC guideline", "why": "Agreed wording: the full CPIC drug list is in a supplement that was not opened.", "src": [16]},
+  {"was": "Posaconazole and, in mild to moderate disease, isavuconazole need no change.", "now": "Posaconazole has no set dose change but needs caution, because levels can rise. Isavuconazole needs no change in mild to moderate disease.", "why": "The SmPC asks for caution with posaconazole in liver disease because exposure may be higher; \"need no change\" was too reassuring.", "src": [2, 4, 5]},
+  {"was": "taken two to four times a day with food, so it does not suit fasting.", "now": "each dose needs a meal. Three or four doses a day do not fit the night. Only for refractory infection is 400 mg twice daily with a meal licensed, which could go with Iftar and Suhoor.", "why": "The product information has a twice-daily schedule with meals, so \"does not suit fasting\" was wrong for it.", "src": [3]}
  ]
 }

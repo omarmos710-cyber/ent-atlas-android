@@ -2,14 +2,14 @@
  "id": "dr_neuro",
  "admin": [
   {"t": "**Food:** none of them needs it. Carbamazepine, gabapentin, pregabalin and duloxetine can be taken with or without a meal. Avoid grapefruit juice with carbamazepine.", "src": [0, 1, 2, 3]},
-  {"t": "**Carbamazepine, prolonged-release:** two doses a day; swallow the tablet, or half of a scored one, without chewing.", "src": [4]},
-  {"t": "**Gabapentin:** three doses a day, swallowed whole with water, and at least 2 hours after an antacid that contains aluminium or magnesium.", "src": [1]},
+  {"t": "**Swallow whole:** prolonged-release carbamazepine, two doses a day (a scored tablet may be halved), and gabapentin, three doses a day, at least 2 hours after an antacid that contains aluminium or magnesium.", "src": [1, 4]},
+  {"t": "**Do not combine:** duloxetine with ciprofloxacin or fluvoxamine; carbamazepine, amitriptyline or duloxetine with an MAO inhibitor.", "src": [0, 3, 5]},
   {"t": "**Amitriptyline:** in the evening, because it makes the patient sleepy. Raise it by 10 to 25 mg every 3 to 7 days, and no single dose above 75 mg.", "src": [5]},
   {"t": "**Clonazepam for burning mouth:** in the trial, a 1 mg tablet was held in the mouth for 3 minutes and then spat out, three times a day for 14 days.", "src": [6]},
-  {"t": "**Never stop suddenly:** taper gabapentin over at least 1 week, pregabalin over 1 to 3 weeks, duloxetine over 1 to 2 weeks and amitriptyline over several weeks.", "src": [1, 2, 3, 5]}
+  {"t": "**Never stop suddenly:** taper gabapentin over at least 1 week, pregabalin over at least 1 to 3 weeks by dose, duloxetine over at least 2 weeks and amitriptyline over several weeks.", "src": [1, 2, 3, 5]}
  ],
  "ramadan": [
-  {"name": "Carbamazepine", "v": "care", "label": "Long-acting, Iftar and Suhoor", "note": "Three or four daily doses do not fit. The prolonged-release tablet is licensed as two doses with the same daily total. Levels stayed steady in 40 patients who took it twice daily in Ramadan.", "src": [4, 7, 8]},
+  {"name": "Carbamazepine", "v": "care", "label": "Long-acting, Iftar and Suhoor", "note": "Three or four daily doses do not fit. The prolonged-release tablet is licensed as two doses, usually with the same daily total. In one study, 40 patients who changed from three to two doses a day for Ramadan kept steady blood levels.", "src": [4, 7, 8]},
   {"name": "Pregabalin", "v": "care", "label": "Iftar and Suhoor", "note": "It is licensed in two or three doses a day, so two fit the night.", "src": [2, 9]},
   {"name": "Gabapentin", "v": "care", "label": "Three doses do not fit", "note": "It has to be given three times a day. Change to pregabalin or amitriptyline before Ramadan, or advise not to fast.", "src": [1, 2, 5, 9]},
   {"name": "Amitriptyline", "v": "ok", "label": "Once, in the evening", "note": "Take it after Iftar or at bedtime. Dry mouth may make the fast harder.", "src": [5, 9]},
@@ -21,8 +21,8 @@
  ],
  "preg": [
   {"name": "Carbamazepine, oxcarbazepine", "v": "no", "label": "Avoid", "note": "Carbamazepine raises the risk of major malformations, more so at higher doses. Oxcarbazepine is closely related. If it cannot be stopped: lowest dose, folic acid before and during pregnancy, and vitamin K late on. Australian category D for both.", "src": [0, 12, 13, 14]},
-  {"name": "Gabapentin", "v": "care", "label": "Only if clearly needed", "note": "A study of over 1700 early exposures found no rise in major malformations, but there may be more preterm and small babies. Australian category B3; old US letter C.", "src": [1, 12, 15]},
-  {"name": "Pregabalin", "v": "care", "label": "Avoid if possible", "note": "Major malformations 5.9% against 4.1% without it. Effective contraception is needed during treatment. Australian category B3; old US letter C.", "src": [2, 16, 17]},
+  {"name": "Gabapentin", "v": "care", "label": "Only if clearly needed", "note": "A study of over 1700 early exposures found no rise in major malformations, but there may be more preterm and small babies. Withdrawal in the newborn is reported. Australian category B3; old US letter C.", "src": [1, 12, 15]},
+  {"name": "Pregabalin", "v": "care", "label": "Avoid if possible", "note": "Major malformations 5.9% against 4.1% without it. Effective contraception is needed during treatment. Australian category D (raised from B3); old US letter C.", "src": [2, 16, 17, 37, 38]},
   {"name": "Amitriptyline", "v": "care", "label": "Only if clearly needed", "note": "Limited data. The newborn can have withdrawal signs after use late in pregnancy. Australian category C; old US letter C.", "src": [5, 18]},
   {"name": "Duloxetine", "v": "care", "label": "When benefit outweighs risk", "note": "Possible links with preterm birth and bleeding after delivery. Australian category B3; old US letter C.", "src": [3, 19]},
   {"name": "Clonazepam", "v": "care", "label": "Only if clearly needed", "note": "Late use can leave the newborn floppy, sleepy and slow to feed. Australian category B3; old US letter D.", "src": [20]}
@@ -33,16 +33,16 @@
   {"name": "Pregabalin", "v": "care", "label": "Another drug first", "note": "Small amounts reach the milk. The manufacturer advises choosing between the drug and breastfeeding.", "src": [2, 23]},
   {"name": "Amitriptyline", "v": "care", "label": "Usually acceptable", "note": "About 1% of the mother's dose. Take care with a newborn or preterm baby, or with high doses.", "src": [5, 24]},
   {"name": "Duloxetine", "v": "care", "label": "Another drug first", "note": "The dose in milk is low, but data are few and the product information advises against it.", "src": [3, 25]},
-  {"name": "Oxcarbazepine", "v": "care", "label": "Not generally advised", "note": "It reaches the milk; little information.", "src": [14]},
+  {"name": "Oxcarbazepine", "v": "care", "label": "Possible, watch the baby", "note": "Levels in the milk are low. Watch for sleepiness and poor weight gain, above all in a baby under 2 months or with other antiseizure drugs.", "src": [39]},
   {"name": "Clonazepam", "v": "care", "label": "Watch for sleepiness", "note": "It stays long in the body. Worse with other sedatives.", "src": [20, 26]}
  ],
  "cond": [
-  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "None of them is among the drugs assessed in the CPIC guideline, and the product information of carbamazepine gives no warning.", "src": [4, 27]},
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and the product information of carbamazepine gives no warning.", "src": [4, 27]},
   {"name": "High blood pressure", "v": "care", "label": "Not duloxetine", "note": "Duloxetine raises the pressure and must not be started while it is uncontrolled. The others carry no such caution.", "src": [3, 5]},
   {"name": "Diabetes", "v": "care", "label": "Check glucose", "note": "Amitriptyline can change the response to insulin. Weight gain on pregabalin may mean adjusting the diabetes drugs.", "src": [2, 5]},
   {"name": "Kidney disease", "v": "care", "label": "Reduce by clearance", "note": "Gabapentin: 300 to 900 mg a day at 30 to 49 ml/min, 150 to 600 mg at 15 to 29. Pregabalin: at most 300 mg a day at 30 to 59, 150 mg at 15 to 29. Duloxetine: contraindicated below 30. Amitriptyline: usual dose.", "src": [1, 2, 3, 5]},
   {"name": "Liver disease", "v": "no", "label": "No duloxetine", "note": "Duloxetine is contraindicated in liver impairment, amitriptyline in severe disease. Carbamazepine only after weighing the risk, with liver tests.", "src": [0, 3, 5]},
-  {"name": "Heart disease", "v": "no", "label": "No amitriptyline", "note": "Amitriptyline is contraindicated after a recent heart attack, in heart block and rhythm disorders. Carbamazepine is contraindicated in atrioventricular block. Pregabalin needs care in heart failure.", "src": [0, 2, 5]},
+  {"name": "Heart disease", "v": "no", "label": "No amitriptyline", "note": "Amitriptyline is contraindicated in coronary insufficiency, after a recent heart attack, and in heart block or rhythm disorders. Carbamazepine is contraindicated in atrioventricular block. Pregabalin needs care in heart failure.", "src": [0, 2, 5]},
   {"name": "Glaucoma", "v": "care", "label": "Caution", "note": "Amitriptyline and duloxetine can trigger acute glaucoma in a narrow angle. Watch the eye pressure on carbamazepine.", "src": [0, 3, 5]},
   {"name": "Enlarged prostate", "v": "care", "label": "Caution with amitriptyline", "note": "It can cause retention of urine.", "src": [5]},
   {"name": "Epilepsy", "v": "care", "label": "Lower the seizure threshold", "note": "Amitriptyline and duloxetine need caution. Stopping gabapentin or pregabalin suddenly can cause seizures.", "src": [1, 2, 3, 5]}
@@ -62,7 +62,7 @@
   {"drug": "Pregabalin", "n": "Neuragabalin", "co": "Delta Grand Pharma", "form": "capsules 150 mg", "src": [36]}
  ],
  "egypt_note": "",
- "glance": {"Pregnancy": "Avoid carbamazepine; the others only if clearly needed", "Breastfeeding": "Most are possible while watching the baby for sleepiness", "Ramadan": "Long-acting carbamazepine or pregabalin at Iftar and Suhoor; amitriptyline or duloxetine once in the evening"},
+ "glance": {"Pregnancy": "Avoid carbamazepine, and pregabalin if possible; the others only if clearly needed", "Breastfeeding": "Most are possible while watching the baby for sleepiness", "Ramadan": "Long-acting carbamazepine or pregabalin at Iftar and Suhoor; amitriptyline or duloxetine once in the evening"},
  "fix": [],
  "absorb": [],
  "sources": [
@@ -83,7 +83,7 @@
   {"title": "Drugs.com pregnancy: oxcarbazepine (TGA D, old FDA C)", "url": "https://www.drugs.com/pregnancy/oxcarbazepine.html", "opened": true},
   {"title": "Drugs.com pregnancy: gabapentin (TGA B3, old FDA C)", "url": "https://www.drugs.com/pregnancy/gabapentin.html", "opened": true},
   {"title": "MHRA: pregabalin, findings of a safety study in pregnancy", "url": "https://www.gov.uk/drug-safety-update/pregabalin-lyrica-findings-of-safety-study-on-risks-during-pregnancy", "opened": true},
-  {"title": "Drugs.com pregnancy: pregabalin (TGA B3, old FDA C)", "url": "https://www.drugs.com/pregnancy/pregabalin.html", "opened": true},
+  {"title": "Drugs.com pregnancy: pregabalin (still shows the former TGA letter B3; old FDA C)", "url": "https://www.drugs.com/pregnancy/pregabalin.html", "opened": true},
   {"title": "Drugs.com pregnancy: amitriptyline (TGA C, old FDA C)", "url": "https://www.drugs.com/pregnancy/amitriptyline.html", "opened": true},
   {"title": "Drugs.com pregnancy: duloxetine (TGA B3, old FDA C)", "url": "https://www.drugs.com/pregnancy/duloxetine.html", "opened": true},
   {"title": "Drugs.com pregnancy: clonazepam (TGA B3, old FDA D)", "url": "https://www.drugs.com/pregnancy/clonazepam.html", "opened": true},
@@ -102,12 +102,27 @@
   {"title": "Vezeeta Egypt: Tryptizol 25 mg", "url": "https://www.vezeeta.com/en-eg/pharmacy/tryptizol-25-mg-30-tablet", "opened": true},
   {"title": "Vezeeta Egypt: Cymbalta", "url": "https://www.vezeeta.com/en-eg/pharmacy/cymbalta-60-mg-28-capsules", "opened": true},
   {"title": "Dwaprices: Lyrica", "url": "https://dwaprices.com/med.php?id=22150", "opened": true},
-  {"title": "Vezeeta Egypt: Neuragabalin", "url": "https://www.vezeeta.com/en-eg/pharmacy/neuragabalin-150-mg-10-capsules", "opened": true}
+  {"title": "Vezeeta Egypt: Neuragabalin", "url": "https://www.vezeeta.com/en-eg/pharmacy/neuragabalin-150-mg-10-capsules", "opened": true},
+  {"title": "TGA safety update: avoid prescribing pregabalin in pregnancy if possible", "url": "https://www.tga.gov.au/news/safety-updates/avoid-prescribing-pregabalin-pregnancy-if-possible", "opened": true},
+  {"title": "Lyrica, Australian product information (category D)", "url": "https://www.safetyandquality.gov.au/medicine-finder/lyrica", "opened": true},
+  {"title": "LactMed: oxcarbazepine (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/oxcarbazepine.html", "opened": true}
  ],
  "unsure": [
   "Carbamazepine, maximum dose in trigeminal neuralgia: the page gives 1.6 g a day. The Tegretol UK SmPC recommends at most 1200 mg a day and says 1600 mg may occasionally be needed. Not wrong enough for a fix; the reader may prefer both figures.",
   "Alpha-lipoic acid (burning mouth): no pregnancy, breastfeeding or product source was opened.",
   "Swallowing duloxetine capsules whole was not confirmed in the product information read.",
   "Clonazepam brands in Egypt are left to the benzodiazepine page."
+ ],
+ "checked": [
+  {"was": "Pregabalin [care] Avoid if possible: Major malformations 5.9% against 4.1% without it. Effective contraception is needed during treatment. Australian category B3; old US letter C.", "now": "Pregabalin [care] Avoid if possible: Major malformations 5.9% against 4.1% without it. Effective contraception is needed during treatment. Australian category D (raised from B3); old US letter C.", "why": "The Australian category was changed from B3 to D; the Drugs.com page still shows the old letter.", "src": [37, 38]},
+  {"was": "Gabapentin [care] Only if clearly needed: A study of over 1700 early exposures found no rise in major malformations, but there may be more preterm and small babies. Australian category B3; old US letter C.", "now": "Gabapentin [care] Only if clearly needed: A study of over 1700 early exposures found no rise in major malformations, but there may be more preterm and small babies. Withdrawal in the newborn is reported. Australian category B3; old US letter C.", "why": "Withdrawal in the newborn is now in the product information.", "src": [1]},
+  {"was": "Oxcarbazepine [care] Not generally advised: It reaches the milk; little information.", "now": "Oxcarbazepine [care] Possible, watch the baby: Levels in the milk are low. Watch for sleepiness and poor weight gain, above all in a baby under 2 months or with other antiseizure drugs.", "why": "LactMed finds low levels and no expected harm, above all after 2 months of age, so \"not generally advised\" was too strict.", "src": [39]},
+  {"was": "Heart disease [no] No amitriptyline: Amitriptyline is contraindicated after a recent heart attack, in heart block and rhythm disorders. Carbamazepine is contraindicated in atrioventricular block. Pregabalin needs care in heart failure.", "now": "Heart disease [no] No amitriptyline: Amitriptyline is contraindicated in coronary insufficiency, after a recent heart attack, and in heart block or rhythm disorders. Carbamazepine is contraindicated in atrioventricular block. Pregabalin needs care in heart failure.", "why": "Coronary artery insufficiency is also a contraindication.", "src": [5]},
+  {"was": "G6PD deficiency [ok] No warning: None of them is among the drugs assessed in the CPIC guideline, and the product information of carbamazepine gives no warning.", "now": "G6PD deficiency [ok] No warning: Not in the risk table of the CPIC guideline, and the product information of carbamazepine gives no warning.", "why": "Agreed wording.", "src": [27, 4]},
+  {"was": "Carbamazepine [care] Long-acting, Iftar and Suhoor: Three or four daily doses do not fit. The prolonged-release tablet is licensed as two doses with the same daily total. Levels stayed steady in 40 patients who took it twice daily in Ramadan.", "now": "Carbamazepine [care] Long-acting, Iftar and Suhoor: Three or four daily doses do not fit. The prolonged-release tablet is licensed as two doses, usually with the same daily total. In one study, 40 patients who changed from three to two doses a day for Ramadan kept steady blood levels.", "why": "The study page does not say that the prolonged-release tablet was used: patients went from three to two doses a day.", "src": [7]},
+  {"was": "**Carbamazepine, prolonged-release:** two doses a day; swallow the tablet, or half of a scored one, without chewing. / **Gabapentin:** three doses a day, swallowed whole with water, and at least 2 hours after an antacid that contains aluminium or magnesium.", "now": "**Swallow whole:** prolonged-release carbamazepine, two doses a day (a scored tablet may be halved), and gabapentin, three doses a day, at least 2 hours after an antacid that contains aluminium or magnesium.", "why": "Joined to make room for the next line; no fact lost.", "src": [1, 4]},
+  {"was": "(absent)", "now": "**Do not combine:** duloxetine with ciprofloxacin or fluvoxamine; carbamazepine, amitriptyline or duloxetine with an MAO inhibitor.", "why": "Contraindications in section 4.3. Ciprofloxacin is an everyday ENT drug, so its absence was dangerous.", "src": [0, 3, 5]},
+  {"was": "**Never stop suddenly:** taper gabapentin over at least 1 week, pregabalin over 1 to 3 weeks, duloxetine over 1 to 2 weeks and amitriptyline over several weeks.", "now": "**Never stop suddenly:** taper gabapentin over at least 1 week, pregabalin over at least 1 to 3 weeks by dose, duloxetine over at least 2 weeks and amitriptyline over several weeks.", "why": "These are minimum times; section 4.4 of the duloxetine information says no less than 2 weeks.", "src": [2, 3]},
+  {"was": "Avoid carbamazepine; the others only if clearly needed", "now": "Avoid carbamazepine, and pregabalin if possible; the others only if clearly needed", "why": "Pregabalin is now Australian category D and its row says avoid if possible.", "src": [37]}
  ]
 }

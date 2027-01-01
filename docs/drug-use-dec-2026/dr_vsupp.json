@@ -18,7 +18,7 @@
  ],
  "preg": [
   {"name": "Cyclizine", "v": "care", "label": "Can be used if needed", "note": "One of the first choices for sickness in pregnancy in UK guidance, and UKTIS regards these medicines as safe overall. Its own product information does not advise it. Australian category B3.", "src": [9, 10, 2, 11]},
-  {"name": "Promethazine", "v": "care", "label": "Can be used if needed", "note": "Also a first choice for sickness in UK guidance, and the NHS finds no evidence of harm. Avoid it in the last 2 weeks, because the newborn may be irritable. Australian category C; old US letter C (syrup, injection).", "src": [9, 12, 4, 13]},
+  {"name": "Promethazine", "v": "care", "label": "Can be used if needed", "note": "Also a first choice for sickness in UK guidance, and the NHS finds no evidence of harm. High doses late in pregnancy have caused lasting neurological disturbance in the baby. Australian category C; old US letter C (syrup, injection).", "src": [9, 12, 4, 13]},
   {"name": "Prochlorperazine", "v": "care", "label": "Can be used if needed", "note": "Tablets are a first choice for sickness in UK guidance. The buccal tablet is contraindicated in pregnancy by its product information. Use in the third trimester can cause tremor, stiffness or drowsiness in the newborn. Australian category C.", "src": [9, 0, 14, 15]},
   {"name": "Cinnarizine", "v": "care", "label": "Not recommended", "note": "Safety in human pregnancy is not established. Choose one of the others.", "src": [3, 16]}
  ],
@@ -38,7 +38,7 @@
   {"name": "Long QT", "v": "care", "label": "Check the ECG and potassium", "note": "Prochlorperazine and promethazine can prolong the QT interval, more so with a slow pulse or low potassium.", "src": [14, 4]}
  ],
  "cond_more": [
-  {"t": "**Myasthenia gravis:** avoid prochlorperazine and promethazine; cyclizine into a vein has caused paralysis in patients with neuromuscular disease.", "src": [14, 4, 2]},
+  {"t": "**Myasthenia gravis, hypothyroidism, phaeochromocytoma:** avoid prochlorperazine and promethazine; cyclizine into a vein has caused paralysis in patients with neuromuscular disease.", "src": [14, 4, 2]},
   {"t": "**Heart failure:** avoid prochlorperazine and promethazine; use cyclizine with caution if it is severe.", "src": [14, 4, 2]},
   {"t": "**Asthma:** use promethazine with caution.", "src": [4]}
  ],
@@ -81,12 +81,17 @@
   {"title": "Dwaprices: Emedrotec", "url": "https://dwaprices.com/med.php?id=18223", "opened": true},
   {"title": "Dwaprices: Stugeron and its equivalents", "url": "https://dwaprices.com/med.php?id=10950", "opened": true},
   {"title": "Dwaprices: Cinnarizine ADCO and its equivalents", "url": "https://www.dwaprices.com/med.php?id=2601", "opened": true},
-  {"title": "Dwaprices: Emetrex-N", "url": "https://dwaprices.com/med.php?id=18239", "opened": true}
+  {"title": "Dwaprices: Emetrex-N", "url": "https://dwaprices.com/med.php?id=18239", "opened": true},
+  {"title": "Tdawi pharmacy: Emetrex tablets (composition)", "url": "https://tdawi.com/en_eg/emetrex-20-tablets", "opened": true}
  ],
  "unsure": [
   "CPIC: the supplement with the full list of reviewed drugs could not be opened; the main table does not name any of the four drugs.",
   "Phenergan is listed for Egypt (Alexandria Co.) on the Drugs.com international list, but no page showed a current pack, form or strength, so it is left out.",
   "The page gives promethazine 25 mg up to three times daily; the UK product information for the 25 mg tablet gives at most 25 mg twice daily for allergy, and for sickness 25 mg at night repeated after 6 to 8 hours. No fix proposed; worth a check against the BNF.",
   "The UK licence of the buccal tablet is for nausea and vomiting in migraine; its use in vertigo follows ENT practice as on the page."
+ ],
+ "checked": [
+  {"was": "Avoid it in the last 2 weeks, because the newborn may be irritable.", "now": "High doses late in pregnancy have caused lasting neurological disturbance in the baby.", "why": "The \"last 2 weeks\" rule is not in the product information or NHS page cited; this is what the product information says.", "src": [4]},
+  {"was": "**Myasthenia gravis:** avoid prochlorperazine and promethazine;", "now": "**Myasthenia gravis, hypothyroidism, phaeochromocytoma:** avoid prochlorperazine and promethazine;", "why": "Both product informations put the three conditions in the same list of patients who should not have the drug; two were missing.", "src": [14, 4]}
  ]
 }

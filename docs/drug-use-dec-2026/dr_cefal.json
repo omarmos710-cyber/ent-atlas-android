@@ -33,10 +33,11 @@
    ]
   },
   {
-   "t": "**Before the first injection:** ask about reactions to penicillins and cephalosporins.",
+   "t": "**Before the first injection:** ask about reactions to penicillins and cephalosporins. The Egyptian national formulary requires a hypersensitivity test.",
    "src": [
     3,
-    0
+    0,
+    1
    ]
   }
  ],
@@ -336,5 +337,15 @@
   "The kidney doses of cefalexin come from the Egyptian formulary; the UK product information only says to reduce the dose if kidney function is markedly impaired.",
   "Companies of Neocef, Ceroxim and Cefumax were not shown on the pages opened.",
   "Cefazolin, named on the page for prophylaxis, was not researched."
+ ],
+ "checked": [
+  {
+   "was": "ask about reactions to penicillins and cephalosporins.",
+   "now": "ask about reactions to penicillins and cephalosporins. The Egyptian national formulary requires a hypersensitivity test.",
+   "why": "The formulary asks for it for every injectable cephalosporin, as the penicillin pages already say.",
+   "src": [
+    1
+   ]
+  }
  ]
 }

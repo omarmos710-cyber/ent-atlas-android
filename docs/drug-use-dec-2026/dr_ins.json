@@ -81,12 +81,14 @@
    "name": "Fluticasone, mometasone",
    "v": "ok",
    "label": "Suitable at normal doses",
-   "note": "Very little is absorbed. A review rates mometasone and fluticasone furoate safe at the recommended dose, and the NHS allows fluticasone, but human data are fewer. Australian category B3.",
+   "note": "Very little is absorbed. A 2018 review rates mometasone and fluticasone furoate safe at the recommended dose and puts fluticasone propionate behind them; the NHS allows all fluticasone sprays. The product information is more cautious. Australian category B3.",
    "src": [
     10,
     11,
     12,
-    13
+    13,
+    0,
+    1
    ]
   },
   {
@@ -470,5 +472,17 @@
   "Companies of Nasoflutin and Amcilonap not seen.",
   "The Australian category B3 for fluticasone comes from a page about inhaled fluticasone.",
   "The note on triamcinolone rests on the abstract of one review."
+ ],
+ "checked": [
+  {
+   "was": "preg, Fluticasone, mometasone: Very little is absorbed. A review rates mometasone and fluticasone furoate safe at the recommended dose, and the NHS allows fluticasone, but human data are fewer. Australian category B3.",
+   "now": "Very little is absorbed. A 2018 review rates mometasone and fluticasone furoate safe at the recommended dose and puts fluticasone propionate behind them; the NHS allows all fluticasone sprays. The product information is more cautious. Australian category B3.",
+   "why": "The review cited here rates fluticasone furoate and mometasone safe but puts fluticasone propionate behind them, and the product information of the class asks that the benefit outweighs the risk. Neither was stated.",
+   "src": [
+    11,
+    0,
+    1
+   ]
+  }
  ]
 }

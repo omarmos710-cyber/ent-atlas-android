@@ -72,11 +72,12 @@
    "name": "",
    "v": "ok",
    "label": "Suitable",
-   "note": "It is safe to use: the penicillin group is not known to harm the baby, although flucloxacillin itself is less well studied. Category B1 in the New Zealand data sheet.",
+   "note": "It can be used: the penicillin group is not known to harm the baby, although flucloxacillin itself is less well studied. Australian category B1.",
    "src": [
     8,
     9,
-    10
+    10,
+    16
    ]
   }
  ],
@@ -253,10 +254,33 @@
    "title": "Drugs.com international: flucloxacillin brands",
    "url": "https://drugs.com/international/flucloxacillin.html",
    "opened": true
+  },
+  {
+   "title": "Flopen (flucloxacillin) product information, Australia (category B1)",
+   "url": "https://www.medsinfo.com.au/api/documents/Flopen_Viatris_PI?format=pdf",
+   "opened": true
   }
  ],
  "unsure": [
-  "The Egyptian formulary lists flucloxacillin forms \"mainly in combinations\"; a single-ingredient Egyptian product may exist but none was found.",
-  "No Australian TGA page for flucloxacillin was opened; category B1 comes from the New Zealand data sheet."
+  "The Egyptian formulary lists flucloxacillin forms \"mainly in combinations\"; a single-ingredient Egyptian product may exist but none was found."
+ ],
+ "checked": [
+  {
+   "was": "Category B1 in the New Zealand data sheet.",
+   "now": "Australian category B1.",
+   "why": "Confirmed in an Australian product information.",
+   "src": [
+    16
+   ]
+  },
+  {
+   "was": "It is safe to use: the penicillin group",
+   "now": "It can be used: the penicillin group",
+   "why": "\"Safe\" was too strong: UKTIS says it has not been well studied, and the product information keeps it for cases where the benefit outweighs the risk.",
+   "src": [
+    8,
+    0
+   ]
+  }
  ]
 }

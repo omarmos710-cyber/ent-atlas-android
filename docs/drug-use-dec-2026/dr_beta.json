@@ -2,7 +2,7 @@
  "id": "dr_beta",
  "admin": [
   {"t": "**Food:** with or after a meal, with a glass of water. Food eases indigestion; it slows absorption but does not reduce it.", "src": [0, 1]},
-  {"t": "**Antihistamines:** avoid giving one regularly with it, because in theory they oppose its effect.", "src": [0]},
+  {"t": "**Antihistamines:** avoid giving one regularly with it, because in theory the two work against each other.", "src": [0]},
   {"t": "**Not an acute drug:** it is for prevention in Ménière's disease, not for benign positional vertigo or central dizziness.", "src": [1]}
  ],
  "ramadan": [
@@ -61,5 +61,8 @@
   "CPIC: the supplement with the full list of reviewed drugs could not be opened; the main table does not name betahistine.",
   "No pregnancy letter was seen in an opened source.",
   "High doses above 48 mg a day are beyond the UK product information (the page says specialist advice only)."
+ ],
+ "checked": [
+  {"was": "because in theory they oppose its effect.", "now": "because in theory the two work against each other.", "why": "The UK product information says that betahistine may weaken the antihistamine; the drug page gives the reverse. The new wording covers both.", "src": [0]}
  ]
 }

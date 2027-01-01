@@ -36,12 +36,16 @@
    ]
   },
   {
-   "t": "**Before surgery:** stop cabozantinib at least 28 days before, dental extractions included. Consider at least 4 weeks for vandetanib. Pause lenvatinib and sorafenib too; no fixed interval is given. Restart only when the wound has healed.",
+   "t": "**Before elective surgery:** stop cabozantinib at least 28 days before, dental extractions included, and vandetanib at least 4 weeks. By the US labels, stop sorafenib at least 10 days, and lenvatinib and selpercatinib at least 1 week before. Restart only when the wound has healed, and not within 2 weeks of major surgery.",
    "src": [
     0,
     1,
     2,
-    4
+    4,
+    29,
+    27,
+    28,
+    30
    ]
   }
  ],
@@ -133,9 +137,10 @@
    "name": "Sorafenib",
    "v": "no",
    "label": "Avoid",
-   "note": "Harmful to the fetus in animals. Effective contraception during treatment; the UK product information gives no interval afterwards, and US advice is at least 2 weeks for women and men. Australian category D.",
+   "note": "Harmful to the fetus in animals. The UK product information asks for contraception during treatment and gives no interval afterwards; the US label says 6 months after the last dose for women and 3 months for men. Australian category D.",
    "src": [
     1,
+    27,
     14
    ]
   },
@@ -162,9 +167,10 @@
    "name": "Vandetanib",
    "v": "no",
    "label": "Avoid",
-   "note": "Toxic to the embryo in rats. Contraception for women during treatment and for at least 4 months after. Australian category D.",
+   "note": "Toxic to the embryo in rats. Contraception during treatment and for at least 4 months after for women; the US label asks the same of men. Australian category D.",
    "src": [
     4,
+    28,
     16
    ]
   },
@@ -244,10 +250,11 @@
   {
    "name": "Vandetanib",
    "v": "no",
-   "label": "Contraindicated",
-   "note": "The product information gives no interval after the last dose.",
+   "label": "Stop, then wait 4 months",
+   "note": "Contraindicated during treatment. The UK product information gives no interval; the US label says 4 months after the last dose.",
    "src": [
-    4
+    4,
+    28
    ]
   },
   {
@@ -280,7 +287,7 @@
    "name": "G6PD deficiency",
    "v": "care",
    "label": "Care with dabrafenib",
-   "note": "Dabrafenib carries a sulfonamide group, and its US label asks for monitoring for haemolytic anaemia. CPIC makes no recommendation for dabrafenib or trametinib. The others are not assessed there, and their product information gives no warning.",
+   "note": "Dabrafenib carries a sulfonamide group, and its US label asks for monitoring for haemolytic anaemia. CPIC makes no recommendation for dabrafenib or trametinib. The others are not in its risk table, and their product information gives no warning.",
    "src": [
     0,
     1,
@@ -423,7 +430,7 @@
  ],
  "egypt_note": "Being listed is no proof of stock: confirm with the oncology pharmacy. No Egyptian listing was found for vandetanib, dabrafenib, trametinib, larotrectinib or entrectinib.",
  "glance": {
-  "Pregnancy": "Avoid all; contraception from 1 week (selpercatinib) to 16 weeks (trametinib) after the last dose",
+  "Pregnancy": "Avoid all; contraception after the last dose runs from 1 week (selpercatinib) to 6 months (women on sorafenib, US label)",
   "Breastfeeding": "Do not breastfeed; the wait after the last dose depends on the drug",
   "Ramadan": "Once-daily drugs fit the night; dabrafenib fits poorly, and patients who are unwell should not fast"
  },
@@ -564,15 +571,96 @@
    "title": "Dwaprices: Retevmo, Lilly",
    "url": "https://dwaprices.com/med.php?id=4577",
    "opened": true
+  },
+  {
+   "title": "Nexavar, US prescribing information (Drugs.com)",
+   "url": "https://www.drugs.com/pro/nexavar.html",
+   "opened": true
+  },
+  {
+   "title": "Caprelsa, US prescribing information (Drugs.com)",
+   "url": "https://drugs.com/pro/caprelsa.html",
+   "opened": true
+  },
+  {
+   "title": "Lenvima, US prescribing information (Drugs.com)",
+   "url": "https://drugs.com/pro/lenvima.html",
+   "opened": true
+  },
+  {
+   "title": "Retevmo, US prescribing information, 2026",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/213246s017lbl.pdf",
+   "opened": true
   }
  ],
  "unsure": [
   "Dabrafenib and G6PD: the warning is in the US label; the part of the UK SmPC that could be read did not show one.",
-  "Sorafenib, vandetanib, entrectinib, dabrafenib and trametinib: the UK SmPC gives no breastfeeding interval after the last dose; the US figure is shown where a source gave it.",
-  "Vandetanib: the UK SmPC asks for contraception in women only; Drugs.com adds men, 4 months.",
   "No Australian category was seen for selpercatinib, larotrectinib or entrectinib.",
   "Generic sorafenib (Soranib) is marked as an illegal import on Dwaprices, so it is left out.",
   "Dwaprices names Takeda for Cabometyx and shows no real price for it.",
-  "How many days to stop lenvatinib or sorafenib before surgery: the UK SmPCs give no number."
+  "Surgery: the intervals for lenvatinib, sorafenib and selpercatinib, and the 2 weeks after major surgery, come from the US labels; the UK SmPCs opened give no number for them.",
+  "Sorafenib: the Drugs.com pregnancy page still shows an older interval of 2 weeks for both sexes; the current US label was followed.",
+  "Sorafenib, vandetanib, entrectinib, dabrafenib and trametinib: the UK SmPC gives no breastfeeding interval after the last dose; the US figure is shown."
+ ],
+ "checked": [
+  {
+   "was": "preg, Sorafenib. note: Harmful to the fetus in animals. Effective contraception during treatment; the UK product information gives no interval afterwards, and US advice is at least 2 weeks for women and men. Australian category D.",
+   "now": "note: Harmful to the fetus in animals. The UK product information asks for contraception during treatment and gives no interval afterwards; the US label says 6 months after the last dose for women and 3 months for men. Australian category D.",
+   "why": "The US interval of 2 weeks was wrong for women and men: the current US label says 6 months and 3 months. Two weeks is the breastfeeding interval.",
+   "src": [
+    27,
+    1
+   ]
+  },
+  {
+   "was": "preg, Vandetanib. note: Toxic to the embryo in rats. Contraception for women during treatment and for at least 4 months after. Australian category D.",
+   "now": "note: Toxic to the embryo in rats. Contraception during treatment and for at least 4 months after for women; the US label asks the same of men. Australian category D.",
+   "why": "The US label asks the same interval of men; the UK text names women only.",
+   "src": [
+    4,
+    28,
+    16
+   ]
+  },
+  {
+   "was": "lact, Vandetanib. label: Contraindicated; note: The product information gives no interval after the last dose.",
+   "now": "label: Stop, then wait 4 months; note: Contraindicated during treatment. The UK product information gives no interval; the US label says 4 months after the last dose.",
+   "why": "An interval does exist: the US label says 4 months after the last dose.",
+   "src": [
+    28,
+    4
+   ]
+  },
+  {
+   "was": "admin, 5. t: **Before surgery:** stop cabozantinib at least 28 days before, dental extractions included. Consider at least 4 weeks for vandetanib. Pause lenvatinib and sorafenib too; no fixed interval is given. Restart only when the wound has healed.",
+   "now": "t: **Before elective surgery:** stop cabozantinib at least 28 days before, dental extractions included, and vandetanib at least 4 weeks. By the US labels, stop sorafenib at least 10 days, and lenvatinib and selpercatinib at least 1 week before. Restart only when the wound has healed, and not within 2 weeks of major surgery.",
+   "why": "The US labels do give intervals for lenvatinib, sorafenib and selpercatinib, and the page warns against operating without stopping lenvatinib.",
+   "src": [
+    29,
+    27,
+    28,
+    2,
+    4,
+    30
+   ]
+  },
+  {
+   "was": "glance, Pregnancy. Avoid all; contraception from 1 week (selpercatinib) to 16 weeks (trametinib) after the last dose",
+   "now": "Avoid all; contraception after the last dose runs from 1 week (selpercatinib) to 6 months (women on sorafenib, US label)",
+   "why": "16 weeks was not the longest: cabozantinib and vandetanib need 4 months, sorafenib 6 months in the US label.",
+   "src": [
+    27,
+    2,
+    4
+   ]
+  },
+  {
+   "was": "cond, G6PD deficiency. note: Dabrafenib carries a sulfonamide group, and its US label asks for monitoring for haemolytic anaemia. CPIC makes no recommendation for dabrafenib or trametinib. The others are not assessed there, and their product information gives no warning.",
+   "now": "note: Dabrafenib carries a sulfonamide group, and its US label asks for monitoring for haemolytic anaemia. CPIC makes no recommendation for dabrafenib or trametinib. The others are not in its risk table, and their product information gives no warning.",
+   "why": "Agreed wording for drugs missing from the CPIC table.",
+   "src": [
+    10
+   ]
+  }
  ]
 }

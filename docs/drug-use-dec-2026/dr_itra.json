@@ -14,7 +14,7 @@
   {"t": "**Oral solution:** it needs an empty stomach, so take it at least 1 hour before Suhoor.", "src": [1, 2]}
  ],
  "preg": [
-  {"name": "", "v": "no", "label": "Avoid", "note": "Contraindicated except for a life-threatening infection: it causes malformations in rats and mice. Short courses in the first trimester have not shown more birth defects. Contraception is needed until the next period after treatment. Australian category B3; old US letter C.", "src": [0, 1, 5]}
+  {"name": "", "v": "no", "label": "Avoid", "note": "Contraindicated except for a life-threatening infection: it causes malformations in rats and mice. Short courses in the first trimester have not shown more birth defects. Contraception is needed until the next period after treatment; American advice is 2 months. Australian category B3; old US letter C.", "src": [0, 1, 5]}
  ],
  "lact": [
   {"name": "", "v": "care", "label": "Prefer another drug", "note": "Little seems to pass into milk, but there is no clinical experience. LactMed suggests fluconazole instead, above all with a newborn or preterm baby. On a long course, consider checking the baby's liver enzymes.", "src": [0, 6]}
@@ -36,7 +36,7 @@
   {"drug": "", "n": "Sporanox", "co": "Janssen Cilag", "form": "capsules 100 mg", "src": [8]},
   {"drug": "", "n": "Itrapex", "co": "Multi-Apex", "form": "capsules 100 mg", "src": [9]},
   {"drug": "", "n": "Itranox", "co": "Adwia", "form": "capsules 100 mg", "src": [10]},
-  {"drug": "", "n": "Itrafungex", "co": "Future Pharmaceutical Industries", "form": "capsules 100 mg; oral liquid 10 mg/ml", "src": [9, 11]}
+  {"drug": "", "n": "Itrafungex", "co": "Future Pharmaceutical Industries", "form": "capsules 100 mg; oral liquid (read the strength on the pack)", "src": [9, 11]}
  ],
  "glance": {"Pregnancy": "Avoid except in a life-threatening infection", "Breastfeeding": "Prefer another drug such as fluconazole", "Ramadan": "Capsules straight after Iftar; the solution 1 hour before Suhoor"},
  "egypt_note": "",
@@ -56,5 +56,11 @@
   {"title": "Dwaprices: Itranox 100 mg, Adwia", "url": "https://dwaprices.com/med.php?id=6675", "opened": true},
   {"title": "Dwaprices: Itrafungex 100 mg, Future Pharmaceutical Industries", "url": "https://dwaprices.com/med.php?id=6670", "opened": true}
  ],
- "unsure": []
+ "unsure": [
+  "Itrafungex liquid: 10 mg/ml is the usual strength of this form, but the price guide contradicts itself, so no figure is given."
+ ],
+ "checked": [
+  {"was": "Contraception is needed until the next period after treatment.", "now": "Contraception is needed until the next period after treatment; American advice is 2 months.", "why": "Irish SmPC interval confirmed (capsules and solution); the American source gives a longer one, so both are shown.", "src": [0, 1, 5]},
+  {"was": "capsules 100 mg; oral liquid 10 mg/ml", "now": "capsules 100 mg; oral liquid (read the strength on the pack)", "why": "The price guide shows the liquid as 10 mg/ml in one place and 100 mg/ml in another.", "src": [9]}
+ ]
 }

@@ -2,10 +2,12 @@
  "id": "dr_ceftaz",
  "admin": [
   {
-   "t": "**By vein:** infuse over 15 to 30 minutes in at least 50 ml, or inject slowly over 3 to 5 minutes.",
+   "t": "**By vein:** infuse over 20 to 30 minutes in at least 50 ml, or inject slowly over 3 to 5 minutes.",
    "src": [
     0,
-    1
+    1,
+    4,
+    14
    ]
   },
   {
@@ -29,9 +31,10 @@
    ]
   },
   {
-   "t": "**Before the first dose:** ask about reactions to any beta-lactam, above all anaphylaxis.",
+   "t": "**Before the first dose:** ask about reactions to any beta-lactam, above all anaphylaxis. The Egyptian national formulary requires a hypersensitivity test.",
    "src": [
-    4
+    4,
+    1
    ]
   }
  ],
@@ -270,10 +273,33 @@
    "title": "Dwaprices: Ceftidin",
    "url": "https://www.dwaprices.com/med.php?id=2284",
    "opened": true
+  },
+  {
+   "title": "Ceftazidime for injection, US label (Pfizer)",
+   "url": "https://labeling.pfizer.com/ShowLabeling.aspx?id=10736",
+   "opened": true
   }
  ],
  "unsure": [
-  "The slow injection time of 3 to 5 minutes comes from the Egyptian formulary; the UK and Irish product information opened give no time.",
   "Company of Cefzim not shown on the pages opened."
+ ],
+ "checked": [
+  {
+   "was": "infuse over 15 to 30 minutes",
+   "now": "infuse over 20 to 30 minutes",
+   "why": "The UK product information says 20 to 30 minutes; the Egyptian formulary 15 to 30. The range that satisfies both is given.",
+   "src": [
+    4,
+    1
+   ]
+  },
+  {
+   "was": "above all anaphylaxis.",
+   "now": "above all anaphylaxis. The Egyptian national formulary requires a hypersensitivity test.",
+   "why": "The formulary asks for it for this drug too; the other injectable beta-lactam pages say so.",
+   "src": [
+    1
+   ]
+  }
  ]
 }

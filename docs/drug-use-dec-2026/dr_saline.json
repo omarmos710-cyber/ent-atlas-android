@@ -71,7 +71,7 @@
    "name": "",
    "v": "ok",
    "label": "Suitable, a first step",
-   "note": "The UK teratology service advises frequent saline rinsing in pregnancy. In a small randomised trial, hypertonic rinses three times a day improved rhinitis, with less antihistamine and no adverse effect.",
+   "note": "The UK teratology service advises frequent saline rinsing in pregnancy, with a ready-made powder or solution rather than a home mixture unless the recipe is followed exactly. In a small randomised trial, hypertonic rinses three times a day improved rhinitis, with less antihistamine and no adverse effect.",
    "src": [
     6,
     7
@@ -296,5 +296,15 @@
   "Amount of borax in a Nasal Clean sachet not published on the listing.",
   "The UKTIS leaflet prefers ready-made pharmacy saline to homemade solutions in pregnancy.",
   "Strength of Physiomer Hypertonic and Otrivin Baby Saline not shown."
+ ],
+ "checked": [
+  {
+   "was": "preg, : The UK teratology service advises frequent saline rinsing in pregnancy. In a small randomised trial, hypertonic rinses three times a day improved rhinitis, with less antihistamine and no adverse effect.",
+   "now": "The UK teratology service advises frequent saline rinsing in pregnancy, with a ready-made powder or solution rather than a home mixture unless the recipe is followed exactly. In a small randomised trial, hypertonic rinses three times a day improved rhinitis, with less antihistamine and no adverse effect.",
+   "why": "The cited leaflet prefers ready-made powders or solutions to home mixtures; this stood only in the uncertain points, while the chapter offers a home recipe.",
+   "src": [
+    6
+   ]
+  }
  ]
 }

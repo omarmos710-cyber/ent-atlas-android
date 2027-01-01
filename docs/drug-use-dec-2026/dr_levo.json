@@ -21,7 +21,7 @@
   {"name": "Liothyronine", "v": "care", "label": "Use levothyroxine instead", "note": "NHS guidance is to use only levothyroxine in pregnancy. Australian category A; old US letter A.", "src": [10, 11, 2]}
  ],
  "preg_more": [
-  {"t": "**Follow-up:** check TSH as soon as pregnancy is confirmed, 4 weeks after each dose change, and then every 6 to 8 weeks in the first half. After delivery, return to the earlier dose and check TSH at 6 weeks.", "src": [10]},
+  {"t": "**Follow-up:** check TSH as soon as pregnancy is confirmed, 4 weeks after each dose change, and then every 6 to 8 weeks in the first half and again at about 28 weeks. After delivery, return to the earlier dose and check TSH at 6 weeks.", "src": [10]},
   {"t": "**Pregnancy vitamins** contain iron or calcium: do not take them at the same time.", "src": [10, 1]}
  ],
  "lact": [
@@ -34,7 +34,7 @@
   {"name": "Diabetes", "v": "care", "label": "Recheck glucose", "note": "Thyroid hormone raises blood glucose, so insulin or tablets may need a higher dose.", "src": [1, 2]},
   {"name": "Kidney disease", "v": "info", "label": "No dose advice", "note": "The product information gives no dose change. Calcium salts taken as phosphate binders reduce absorption: 4 to 5 hours apart.", "src": [1]},
   {"name": "Liver disease", "v": "info", "label": "No dose advice", "note": "The product information gives no dose change; follow the TSH.", "src": [1]},
-  {"name": "Heart disease", "v": "care", "label": "Start low, go slowly", "note": "Excess dose causes atrial fibrillation. Levothyroxine is contraindicated in acute myocardial infarction, and liothyronine in established ischaemia.", "src": [1, 2]},
+  {"name": "Heart disease", "v": "care", "label": "Start low, go slowly", "note": "Excess dose causes atrial fibrillation. Levothyroxine is contraindicated in acute myocardial infarction, and liothyronine in angina or cardiovascular disease.", "src": [1, 2]},
   {"name": "Adrenal insufficiency", "v": "no", "label": "Steroid first", "note": "Give the corticosteroid before thyroid hormone, or an adrenal crisis can follow. Think of it in pituitary disease.", "src": [1, 2]},
   {"name": "Epilepsy", "v": "care", "label": "Caution", "note": "Seizures are reported rarely. Carbamazepine and phenytoin change the dose needed.", "src": [1]},
   {"name": "Osteoporosis", "v": "care", "label": "Lowest effective dose", "note": "Too high a dose raises fracture risk; watch the TSH over the years.", "src": [1]}
@@ -74,5 +74,9 @@
  "unsure": [
   "The Basrah THYRAM study of timing (PubMed 32636883) could not be opened.",
   "No Egyptian liothyronine brand was found."
+ ],
+ "checked": [
+  {"was": "and liothyronine in established ischaemia.", "now": "and liothyronine in angina or cardiovascular disease.", "why": "Wording of the contraindication in the liothyronine product information (section 4.3).", "src": [2]},
+  {"was": "every 6 to 8 weeks in the first half.", "now": "every 6 to 8 weeks in the first half and again at about 28 weeks.", "why": "The source has one more check, at about 28 weeks.", "src": [10]}
  ]
 }

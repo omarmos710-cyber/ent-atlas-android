@@ -15,7 +15,7 @@
   {"t": "**Advise against fasting** with kidney disease, or when it is taken with an ACE inhibitor, an ARB or a diuretic. These patients are at risk from dehydration, and co-trimoxazole can raise their potassium.", "src": [0, 1, 3]}
  ],
  "preg": [
-  {"name": "", "v": "no", "label": "Avoid", "note": "Contraindicated in the first trimester: it blocks folate, and birth defects and miscarriage have been reported. Later, only if clearly necessary, with folic acid. Near delivery it may cause neonatal jaundice and kernicterus. Australian category C; old US letter D.", "src": [0, 4]}
+  {"name": "", "v": "no", "label": "Avoid", "note": "Contraindicated in the first trimester: it blocks folate, and several studies link early use with birth defects. Later, only if clearly necessary, with folic acid. Near delivery it may cause neonatal jaundice and kernicterus. Australian category C; old US letter D.", "src": [0, 4]}
  ],
  "lact": [
   {"name": "", "v": "care", "label": "Not for young or ill babies", "note": "Acceptable when the baby is healthy, born at term and past the newborn period. The product information sets the limit at 8 weeks.", "src": [0, 5]}
@@ -64,5 +64,8 @@
  ],
  "unsure": [
   "Septrin and Sutrim suspensions are listed by Dwaprices only as \"200/40\"; written here as 200/40 mg per 5 ml, the usual concentration."
+ ],
+ "checked": [
+  {"was": "Contraindicated in the first trimester: it blocks folate, and birth defects and miscarriage have been reported.", "now": "Contraindicated in the first trimester: it blocks folate, and several studies link early use with birth defects.", "why": "Miscarriage: the page cited reports fetal loss in rabbits only, not in women. Birth defects: some studies show a link, others do not.", "src": [0, 4]}
  ]
 }

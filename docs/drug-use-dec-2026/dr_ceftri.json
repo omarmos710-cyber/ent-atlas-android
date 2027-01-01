@@ -2,7 +2,7 @@
  "id": "dr_ceftri",
  "admin": [
   {
-   "t": "**Before the injection:** ask about reactions to any beta-lactam. The Egyptian Drug Authority advises a sensitivity test before each dose, given in a hospital. A negative test does not exclude a reaction.",
+   "t": "**Before the injection:** ask about reactions to any beta-lactam. The Egyptian Drug Authority asks for a sensitivity test before each dose of either drug, and for cefotaxime to be given in a hospital. A negative test does not exclude a reaction.",
    "src": [
     0,
     1
@@ -348,8 +348,19 @@
   }
  ],
  "unsure": [
-  "The UK product information opened for cefotaxime has a garbled sentence on kidney impairment (limit 5 ml/min); the Egyptian formulary limit of 20 ml/min is given beside it.",
+  "The Egyptian formulary halves cefotaxime below 20 ml/min and the UK product information at 5 ml/min or less: both are quoted.",
   "The Egyptian Drug Authority newsletter advises a sensitivity test before each dose; UK product information does not ask for one.",
   "Claforan: only the 250 mg vial was seen on an opened page; larger vials probably exist."
+ ],
+ "checked": [
+  {
+   "was": "**Before the injection:** ask about reactions to any beta-lactam. The Egyptian Drug Authority advises a sensitivity test before each dose, given in a hospital. A negative test does not exclude a reaction.",
+   "now": "**Before the injection:** ask about reactions to any beta-lactam. The Egyptian Drug Authority asks for a sensitivity test before each dose of either drug, and for cefotaxime to be given in a hospital. A negative test does not exclude a reaction.",
+   "why": "The hospital advice is in the cefotaxime letter only, not in the ceftriaxone newsletters.",
+   "src": [
+    0,
+    1
+   ]
+  }
  ]
 }

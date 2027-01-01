@@ -40,7 +40,10 @@
  ],
  "egypt_note": "",
  "glance": {"Pregnancy": "First-choice painkiller, at the lowest dose for the shortest time", "Breastfeeding": "Compatible; usually the best painkiller", "Ramadan": "By mouth between Iftar and Suhoor, at least 4 hours apart; a suppository does not break the fast"},
- "fix": [],
+ "fix": [
+  {"old": "- **Children, intravenously:** 15 mg/kg; 10 mg/kg in neonates and infants under 10 kg; daily maxima by age.", "new": "- **Children, intravenously:** over 10 kg, 15 mg/kg (maximum 60 mg/kg a day); term neonates and infants up to 10 kg, 10 mg/kg (7.5 mg/kg in the product information), maximum 30 mg/kg a day; preterm babies less, with the neonatal team.", "why": "The page gives no daily maximum for the smallest patients: four doses of 10 mg/kg would exceed 30 mg/kg a day. The UK product information gives 7.5 mg/kg (maximum 30 mg/kg a day) up to 10 kg; SPS shows the BNFc dose for a term neonate as 10 mg/kg, maximum 30 mg/kg a day, and a lower dose for a preterm baby.", "src": [6, 29]},
+  {"old": "Child dose | Oral by age band or 15 mg/kg every 4 to 6 hours (maximum 4 doses in 24 hours); intravenous 15 mg/kg (10 mg/kg in neonates and infants under 10 kg) with daily maxima by age", "new": "Child dose | Oral by age band or 15 mg/kg every 4 to 6 hours (maximum 4 doses in 24 hours); intravenous 15 mg/kg (maximum 60 mg/kg a day); term neonates and infants up to 10 kg, 10 mg/kg (7.5 mg/kg in the product information), maximum 30 mg/kg a day", "why": "The page gives no daily maximum for the smallest patients: four doses of 10 mg/kg would exceed 30 mg/kg a day. The UK product information gives 7.5 mg/kg (maximum 30 mg/kg a day) up to 10 kg; SPS shows the BNFc dose for a term neonate as 10 mg/kg, maximum 30 mg/kg a day, and a lower dose for a preterm baby.", "src": [6, 29]}
+ ],
  "absorb": [],
  "sources": [
   {"title": "Paracetamol 120 mg/5 ml oral suspension, SmPC (Pinewood), emc", "url": "https://www.medicines.org.uk/emc/product/4108/smpc", "opened": true},
@@ -71,10 +74,15 @@
   {"title": "Dwaprices: Paramol 500 mg tablets", "url": "https://www.dwaprices.com/med.php?id=24567", "opened": true},
   {"title": "Dwaprices: Paramol syrup", "url": "https://dwaprices.com/med.php?id=9634", "opened": true},
   {"title": "Dwaprices: Paramol suppositories", "url": "https://dwaprices.com/med.php?id=24566", "opened": true},
-  {"title": "Dwaprices: Perfalgan", "url": "https://www.dwaprices.com/med.php?id=24734", "opened": true}
+  {"title": "Dwaprices: Perfalgan", "url": "https://www.dwaprices.com/med.php?id=24734", "opened": true},
+  {"title": "NHS SPS: intravenous paracetamol in paediatrics (BNFc doses, worked examples)", "url": "https://www.sps.nhs.uk/articles/using-intravenous-paracetamol-preparations-safely-in-paediatrics/", "opened": true}
  ],
  "unsure": [
-  "Infants up to 10 kg, infusion: the page gives 10 mg/kg a dose; the B. Braun UK SmPC gives 7.5 mg/kg (maximum 30 mg/kg a day). The BNF for Children could not be opened, so the page was left as it is.",
-  "The names Extra, Cold and Flu, Night and Joint are combinations or modified-release forms and were left out."
+  "The names Extra, Cold and Flu, Night and Joint are combinations or modified-release forms and were left out.",
+  "Infusion up to 10 kg: 10 mg/kg (BNFc, unlicensed) was confirmed only through the SPS worked example for a term neonate; the product information gives 7.5 mg/kg. Both have the same daily maximum."
+ ],
+ "checked": [
+  {"was": "- **Children, intravenously:** 15 mg/kg; 10 mg/kg in neonates and infants under 10 kg; daily maxima by age.", "now": "- **Children, intravenously:** over 10 kg, 15 mg/kg (maximum 60 mg/kg a day); term neonates and infants up to 10 kg, 10 mg/kg (7.5 mg/kg in the product information), maximum 30 mg/kg a day; preterm babies less, with the neonatal team.", "why": "The page gives no daily maximum for the smallest patients: four doses of 10 mg/kg would exceed 30 mg/kg a day. The UK product information gives 7.5 mg/kg (maximum 30 mg/kg a day) up to 10 kg; SPS shows the BNFc dose for a term neonate as 10 mg/kg, maximum 30 mg/kg a day, and a lower dose for a preterm baby.", "src": [6, 29]},
+  {"was": "Child dose | Oral by age band or 15 mg/kg every 4 to 6 hours (maximum 4 doses in 24 hours); intravenous 15 mg/kg (10 mg/kg in neonates and infants under 10 kg) with daily maxima by age", "now": "Child dose | Oral by age band or 15 mg/kg every 4 to 6 hours (maximum 4 doses in 24 hours); intravenous 15 mg/kg (maximum 60 mg/kg a day); term neonates and infants up to 10 kg, 10 mg/kg (7.5 mg/kg in the product information), maximum 30 mg/kg a day", "why": "The page gives no daily maximum for the smallest patients: four doses of 10 mg/kg would exceed 30 mg/kg a day. The UK product information gives 7.5 mg/kg (maximum 30 mg/kg a day) up to 10 kg; SPS shows the BNFc dose for a term neonate as 10 mg/kg, maximum 30 mg/kg a day, and a lower dose for a preterm baby.", "src": [6, 29]}
  ]
 }

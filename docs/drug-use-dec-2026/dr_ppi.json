@@ -21,7 +21,7 @@
  ],
  "lact": [
   {"name": "Omeprazole, pantoprazole", "v": "ok", "label": "Preferred choices", "note": "Very small amounts reach the milk, and no side effects have been seen in infants. Watch the baby for loose stools, constipation, vomiting or poor sleep.", "src": [13, 14, 3]},
-  {"name": "Esomeprazole, lansoprazole, rabeprazole", "v": "care", "label": "Change if possible", "note": "Little or no published breastfeeding evidence. Harm is not expected, but omeprazole or pantoprazole is preferred; the UK product information advises against esomeprazole and rabeprazole.", "src": [13, 4, 2]}
+  {"name": "Esomeprazole, lansoprazole, rabeprazole", "v": "care", "label": "Change if possible", "note": "Little or no published breastfeeding evidence. Harm is not expected, but omeprazole or pantoprazole is preferred; the UK product information advises against esomeprazole and contraindicates rabeprazole.", "src": [13, 4, 2]}
  ],
  "cond": [
   {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [15, 3, 0, 4, 1, 2]},
@@ -29,7 +29,7 @@
   {"name": "Diabetes", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [3, 0, 4, 1, 2]},
   {"name": "Kidney disease", "v": "ok", "label": "No dose change", "note": "Use esomeprazole with caution in severe impairment. Stop any PPI if interstitial nephritis is suspected; it can progress to renal failure.", "src": [3, 0, 4, 1, 2]},
   {"name": "Liver disease", "v": "care", "label": "Lower dose if severe", "note": "Omeprazole 10 to 20 mg a day; esomeprazole or pantoprazole at most 20 mg a day in severe disease; halve lansoprazole in moderate or severe disease. Rabeprazole: no change, but caution in severe disease.", "src": [3, 4, 1, 0, 2]},
-  {"name": "Heart disease", "v": "care", "label": "Check other drugs", "note": "Omeprazole is discouraged with clopidogrel. With digoxin, check magnesium, because a low level can cause ventricular arrhythmia.", "src": [3]},
+  {"name": "Heart disease", "v": "care", "label": "Check other drugs", "note": "Omeprazole and esomeprazole are discouraged with clopidogrel; pantoprazole is the usual choice. With digoxin, check magnesium, because a low level can cause ventricular arrhythmia.", "src": [3, 4]},
   {"name": "Osteoporosis", "v": "care", "label": "Limit the course", "note": "High doses for more than a year may raise fracture risk by 10 to 40%. Make sure vitamin D and calcium intake is adequate.", "src": [3, 1, 2]}
  ],
  "egypt": [
@@ -86,5 +86,9 @@
   "No trial comparing PPI timing before Iftar with before Suhoor was found; the timing follows the product information (before a meal).",
   "The old US letters are no longer shown on the pregnancy pages opened for most PPIs and are left out.",
   "Strength of Zonelock and some other esomeprazole brands is not shown, so they are not listed."
+ ],
+ "checked": [
+  {"was": "Omeprazole is discouraged with clopidogrel.", "now": "Omeprazole and esomeprazole are discouraged with clopidogrel; pantoprazole is the usual choice.", "why": "The esomeprazole product information has the same warning; naming only omeprazole would suggest that esomeprazole is safe. The choice of pantoprazole is the page's own advice.", "src": [4]},
+  {"was": "the UK product information advises against esomeprazole and rabeprazole", "now": "the UK product information advises against esomeprazole and contraindicates rabeprazole", "why": "Lactation is a listed contraindication (section 4.3) for rabeprazole.", "src": [2]}
  ]
 }

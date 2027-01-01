@@ -17,6 +17,8 @@ DAT = os.path.join(ROOT, 'docs', 'drug-use-dec-2026')
 LEVELS = ('ok', 'care', 'no', 'info')
 CORE = ['G6PD deficiency', 'High blood pressure', 'Diabetes', 'Kidney disease', 'Liver disease']
 NOBRAND = ('dr_ototox', 'dr_rhinmed')
+# pages whose short "## Pregnancy" section (one or two lines under Safety) is fully covered by the new chapter: compared by hand
+DROP_PREG = ('dr_carbi', 'dr_dexa', 'dr_dupi', 'dr_eaf', 'dr_fluc', 'dr_ins', 'dr_mepo', 'dr_montel', 'dr_omal', 'dr_tb')
 BAD = re.compile(r'[\u2013\u2014]|\s;|\|')
 
 
@@ -116,6 +118,10 @@ def apply(j, tid):
         i = ls.index(x['old']) if x['old'] in ls else -1
         if i >= 0: ls[i] = x['new']
     ls = [l for l in ls if l not in set(j.get('absorb') or [])]
+    if tid in DROP_PREG:
+        a = ls.index('## Pregnancy'); b = next(i for i in range(a + 1, len(ls)) if ls[i].startswith('#'))
+        if b - a > 4: raise SystemExit(tid + ': the Pregnancy section is longer than expected')
+        del ls[a:b]
     # a heading left with nothing under it goes too
     out = []
     for i, l in enumerate(ls):

@@ -25,7 +25,7 @@
   {"name": "Depression or other mental illness", "v": "care", "label": "Weigh up, and warn", "note": "Behaviour change, depression and suicidal thoughts are reported at all ages. Stop it if they appear; some symptoms persist after stopping.", "src": [0, 1]},
   {"name": "Asthma on steroids", "v": "care", "label": "Reduce steroids gradually", "note": "Watch for eosinophilia and vasculitis (EGPA), reported rarely.", "src": [1, 2]},
   {"name": "Phenylketonuria", "v": "care", "label": "Check the chewable tablets", "note": "They may contain aspartame, a source of phenylalanine.", "src": [1, 2]},
-  {"name": "Epilepsy", "v": "care", "label": "Seizures are uncommon", "note": "Seizure is listed as an uncommon side effect, and phenobarbital lowers montelukast exposure by about 40%.", "src": [0]}
+  {"name": "Epilepsy", "v": "care", "label": "Caution", "note": "Seizure is listed as an uncommon side effect, and phenobarbital lowers montelukast exposure by about 40%.", "src": [0]}
  ],
  "egypt": [
   {"drug": "", "n": "Singulair", "co": "", "form": "tablets 10 mg", "src": [9, 10]},
@@ -57,5 +57,8 @@
  "unsure": [
   "The companies of Singulair and Kast in Egypt were not shown on the pages opened.",
   "Drugs.com body text says the old US letter is not assigned while its page header says B, so no US letter is given."
+ ],
+ "checked": [
+  {"was": "cond Epilepsy, label: Seizures are uncommon", "now": "label: Caution", "why": "\"Seizures are uncommon\" can be misread as reassurance.", "src": [0]}
  ]
 }

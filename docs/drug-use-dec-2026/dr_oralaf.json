@@ -25,7 +25,7 @@
   {"name": "Miconazole gel", "v": "ok", "label": "Probably compatible", "note": "Milk levels are unknown, but little is absorbed by mouth, so harm to the baby is unlikely. The product information advises caution.", "src": [10, 0]}
  ],
  "cond": [
-  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Neither is among the drugs assessed in the CPIC guideline, and the product information gives no warning.", "src": [11, 2, 0]},
+  {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Neither is in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [11, 2, 0]},
   {"name": "High blood pressure", "v": "care", "label": "Check the tablets", "note": "Miconazole gel can raise the level of amlodipine-type drugs (dihydropyridines) and verapamil. Nystatin has no such effect, because it is not absorbed.", "src": [0, 2]},
   {"name": "Diabetes", "v": "care", "label": "Watch for low glucose", "note": "Miconazole gel can strengthen sulfonylureas and cause hypoglycaemia. Nystatin suspension contains sucrose.", "src": [0, 2]},
   {"name": "Kidney disease", "v": "ok", "label": "No dose change", "note": "The half-life of miconazole does not change in kidney impairment, and nystatin is not absorbed.", "src": [0, 2]},
@@ -71,5 +71,8 @@
   {"title": "Dwaprices: Micazole oral gel", "url": "https://dwaprices.com/med.php?id=8128", "opened": true},
   {"title": "Dwaprices: Mico Oral", "url": "https://www.dwaprices.com/med.php?id=22702", "opened": true}
  ],
- "unsure": []
+ "unsure": [],
+ "checked": [
+  {"was": "Neither is among the drugs assessed in the CPIC guideline", "now": "Neither is in the risk table of the CPIC guideline", "why": "Agreed wording: the full CPIC drug list is in a supplement that was not opened.", "src": [11]}
+ ]
 }

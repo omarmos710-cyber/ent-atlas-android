@@ -153,8 +153,8 @@
   {
    "name": "Kidney disease",
    "v": "care",
-   "label": "Reduce if severe",
-   "note": "Penicillin V: lengthen the interval to 8 to 12 hours. Benzylpenicillin in adults: 3 to 6 g a day at a clearance of 10 to 30 ml/min, 1.2 to 3 g a day below 10. High levels cause encephalopathy and seizures.",
+   "label": "Reduce the dose",
+   "note": "Penicillin V: lengthen the interval to 8 to 12 hours. Benzylpenicillin in adults: 6 to 12 g a day at a clearance of 40 to 50 ml/min, 3 to 6 g at 10 to 30, 1.2 to 3 g below 10. High levels cause encephalopathy and seizures.",
    "src": [
     0,
     5
@@ -174,7 +174,7 @@
    "name": "Epilepsy",
    "v": "care",
    "label": "Caution at high dose",
-   "note": "Benzylpenicillin can cause seizures, above all at 12 g a day or more or with poor kidney function.",
+   "note": "Benzylpenicillin can cause seizures, above all above 12 g a day or with poor kidney function.",
    "src": [
     5,
     0
@@ -345,5 +345,31 @@
   "UK product information gives 30 minutes before food for penicillin V, the Egyptian formulary 1 hour: both are quoted.",
   "Suhoor and sunset timing of the 1 g twice-daily dose is worked out from the food rule; no source tested it in Ramadan.",
   "Company of Solupen not shown on the pages opened. Dwaprices lists Aqua-pen as \"Misr > cid\"."
+ ],
+ "checked": [
+  {
+   "was": "above all at 12 g a day or more",
+   "now": "above all above 12 g a day",
+   "why": "The product information says more than 12 g a day in adults.",
+   "src": [
+    5
+   ]
+  },
+  {
+   "was": "Benzylpenicillin in adults: 3 to 6 g a day at a clearance of 10 to 30 ml/min, 1.2 to 3 g a day below 10.",
+   "now": "Benzylpenicillin in adults: 6 to 12 g a day at a clearance of 40 to 50 ml/min, 3 to 6 g at 10 to 30, 1.2 to 3 g below 10.",
+   "why": "The top band was missing, and the severe dose on the page (2.4 g every 4 hours) is above it.",
+   "src": [
+    5
+   ]
+  },
+  {
+   "was": "Reduce if severe",
+   "now": "Reduce the dose",
+   "why": "The benzylpenicillin limit starts at 50 ml/min, so \"if severe\" was not true of both drugs.",
+   "src": [
+    5
+   ]
+  }
  ]
 }

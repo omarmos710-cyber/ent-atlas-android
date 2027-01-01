@@ -34,7 +34,7 @@
   {"name": "Heart disease", "v": "no", "label": "Contraindicated", "note": "Includes ischaemic heart disease and occlusive vascular disease.", "src": [1, 0]},
   {"name": "Thyroid disease", "v": "no", "label": "Not in hyperthyroidism", "note": "Also not for a patient on thyroid hormone unless a doctor decides so.", "src": [0]},
   {"name": "Glaucoma", "v": "no", "label": "Not in closed-angle glaucoma", "note": "Contraindicated for both drugs.", "src": [0, 1, 9]},
-  {"name": "Enlarged prostate", "v": "care", "label": "Risk of retention", "note": "Urinary retention is reported. The phenylephrine product information advises against use.", "src": [1, 9]}
+  {"name": "Enlarged prostate", "v": "no", "label": "Avoid", "note": "Phenylephrine is contraindicated. Pseudoephedrine can cause urinary retention and is not for these patients unless there is a clear reason.", "src": [1, 9, 0]}
  ],
  "egypt": [
   {"drug": "", "n": "Sudophine", "co": "Eva Pharma", "form": "syrup 10 mg/5 ml, 120 ml", "src": [12]},
@@ -69,5 +69,10 @@
  ],
  "unsure": [
   "Decongess and Sudophine were last updated on Dwaprices in 2022 and undated, so they may no longer be stocked."
+ ],
+ "checked": [
+  {"was": "cond Enlarged prostate, v: care", "now": "v: no", "why": "Prostatic enlargement is a contraindication in the phenylephrine product information, not only a caution; the pseudoephedrine one says not to take it unless a physician decides so.", "src": [9, 0, 1]},
+  {"was": "cond Enlarged prostate, label: Risk of retention", "now": "label: Avoid", "why": "Prostatic enlargement is a contraindication in the phenylephrine product information, not only a caution; the pseudoephedrine one says not to take it unless a physician decides so.", "src": [9, 0, 1]},
+  {"was": "cond Enlarged prostate, note: Urinary retention is reported. The phenylephrine product information advises against use.", "now": "note: Phenylephrine is contraindicated. Pseudoephedrine can cause urinary retention and is not for these patients unless there is a clear reason.", "why": "Prostatic enlargement is a contraindication in the phenylephrine product information, not only a caution; the pseudoephedrine one says not to take it unless a physician decides so.", "src": [9, 0, 1]}
  ]
 }

@@ -2,11 +2,11 @@
  "id": "dr_ponv",
  "admin": [
   {"t": "**Ondansetron:** into a vein over at least 30 seconds. Correct low potassium and magnesium first. It can hide bleeding after tonsillectomy or adenoidectomy, so watch these patients closely.", "src": [0]},
-  {"t": "**Metoclopramide:** into a vein over at least 3 minutes, with at least 6 hours between doses, even if a dose was vomited.", "src": [1]},
+  {"t": "**Metoclopramide:** into a vein over at least 3 minutes, with at least 6 hours between doses, even if a dose was vomited. For established vomiting after surgery, 48 hours at most.", "src": [1]},
   {"t": "**Cyclizine:** slowly into a vein, 20 minutes before the expected end of surgery. It can be diluted to 5 mg/ml in sodium chloride 0.9%, glucose 5% or water.", "src": [2]},
   {"t": "**Dexamethasone:** neat, or in sodium chloride or glucose. A fast injection in an awake patient can burn or tingle around the perineum.", "src": [3]},
   {"t": "**Prochlorperazine buccal tablet:** high between the upper lip and gum, and left to dissolve.", "src": [4]},
-  {"t": "**Hyoscine patch:** on dry hairless skin behind the ear, 5 to 6 hours before it is needed, for up to 3 days. Do not cut it. Wash the hands afterwards, and take it off before MRI.", "src": [5]}
+  {"t": "**Hyoscine patch:** on dry hairless skin behind the ear, 5 to 6 hours before it is needed, for up to 3 days. Do not cut it. Wash the hands afterwards, and take it off before a scan such as MRI, because one layer is aluminium.", "src": [5]}
  ],
  "ramadan": [
   {"name": "Injections in theatre", "v": "info", "label": "Do not delay for the fast", "note": "Dar al-Ifta rules that injections do not break the fast. A patient who has just had an operation is ill and makes up the day later.", "src": [6, 7]},
@@ -18,9 +18,9 @@
   {"t": "**Vomiting, or not drinking after surgery:** advise not to fast, because of dehydration.", "src": [7]}
  ],
  "preg": [
-  {"name": "Ondansetron", "v": "care", "label": "Avoid in the first trimester", "note": "It is suspected of causing cleft lip and palate when used early. Australian category B1; old US letter B.", "src": [0, 10]},
+  {"name": "Ondansetron", "v": "care", "label": "Avoid in the first trimester", "note": "It is suspected of causing cleft lip and palate when used early, about 3 extra cases in 10 000 women treated. Australian category B1; old US letter B.", "src": [0, 10]},
   {"name": "Metoclopramide", "v": "ok", "label": "Can be used", "note": "More than 1000 pregnancies show no harm. Avoid it at the very end, because the newborn can have extrapyramidal signs. Australian category A; old US letter B.", "src": [1, 11]},
-  {"name": "Dexamethasone", "v": "care", "label": "When benefit outweighs risk", "note": "It crosses the placenta readily. Australian category C by injection; old US letter C.", "src": [3, 12]},
+  {"name": "Dexamethasone", "v": "care", "label": "When benefit outweighs risk", "note": "It crosses the placenta readily. Australian category A by mouth, C by injection; old US letter C.", "src": [3, 12]},
   {"name": "Cyclizine, prochlorperazine", "v": "care", "label": "Not advised", "note": "Too few human data. Prochlorperazine: avoid the first trimester above all, and watch the newborn after late use.", "src": [2, 4]},
   {"name": "Droperidol, aprepitant, hyoscine", "v": "care", "label": "Only if clearly needed", "note": "Few or no human data.", "src": [5, 9, 13]}
  ],
@@ -33,7 +33,7 @@
   {"name": "Prochlorperazine", "v": "no", "label": "Avoid", "note": "The product information says not to use it.", "src": [4]}
  ],
  "cond": [
-  {"name": "G6PD deficiency", "v": "info", "label": "Not assessed", "note": "None of them is among the drugs assessed in the CPIC guideline. Metoclopramide is contraindicated in another enzyme defect, NADH cytochrome b5 reductase deficiency, and after methaemoglobinaemia.", "src": [1, 17]},
+  {"name": "G6PD deficiency", "v": "info", "label": "Not assessed", "note": "Not in the risk table of the CPIC guideline. Metoclopramide is contraindicated in another enzyme defect, NADH cytochrome b5 reductase deficiency, and after methaemoglobinaemia.", "src": [1, 17]},
   {"name": "High blood pressure", "v": "care", "label": "Caution", "note": "Metoclopramide, cyclizine and dexamethasone ask for caution. In phaeochromocytoma metoclopramide and droperidol are contraindicated.", "src": [1, 2, 3, 13]},
   {"name": "Diabetes", "v": "care", "label": "Check glucose after steroid", "note": "Dexamethasone can raise the glucose, so monitor closely. Ondansetron carries no caution.", "src": [0, 3]},
   {"name": "Kidney disease", "v": "care", "label": "Reduce two of them", "note": "Metoclopramide: half the daily dose at 15 to 60 ml/min, a quarter at 15 or below. Droperidol: 0.625 mg. Ondansetron and aprepitant: no change.", "src": [0, 1, 9, 13]},
@@ -59,7 +59,9 @@
  ],
  "egypt_note": "No Egyptian brand of droperidol, aprepitant or the hyoscine patch could be confirmed.",
  "glance": {"Pregnancy": "Metoclopramide can be used; avoid ondansetron in the first trimester", "Breastfeeding": "Ondansetron is acceptable; avoid prochlorperazine", "Ramadan": "Theatre drugs, never delayed for the fast; injections and patches do not break it"},
- "fix": [],
+ "fix": [
+  {"old": "- **Dose:** 10 mg up to three times daily, for up to 5 days.", "new": "- **Dose:** 10 mg up to three times daily, for up to 5 days (48 hours at most for established vomiting after surgery).", "why": "The UK injection information limits treatment of established postoperative vomiting to 48 hours.", "src": [1]}
+ ],
  "absorb": [],
  "sources": [
   {"title": "Ondansetron 2 mg/ml injection, SmPC (hameln), emc", "url": "https://www.medicines.org.uk/emc/product/101465/smpc", "opened": true},
@@ -91,5 +93,13 @@
  "unsure": [
   "Prochlorperazine injection: only the buccal tablet information was opened, so nothing is said on the intramuscular technique.",
   "The Scopoderm page gave patient leaflet text, not numbered sections."
+ ],
+ "checked": [
+  {"was": "**Metoclopramide:** into a vein over at least 3 minutes, with at least 6 hours between doses, even if a dose was vomited.", "now": "**Metoclopramide:** into a vein over at least 3 minutes, with at least 6 hours between doses, even if a dose was vomited. For established vomiting after surgery, 48 hours at most.", "why": "The product information sets 48 hours for this use; the page gives only the general 5 days.", "src": [1]},
+  {"was": "**Hyoscine patch:** on dry hairless skin behind the ear, 5 to 6 hours before it is needed, for up to 3 days. Do not cut it. Wash the hands afterwards, and take it off before MRI.", "now": "**Hyoscine patch:** on dry hairless skin behind the ear, 5 to 6 hours before it is needed, for up to 3 days. Do not cut it. Wash the hands afterwards, and take it off before a scan such as MRI, because one layer is aluminium.", "why": "The source speaks of any medical scan and gives the reason.", "src": [5]},
+  {"was": "Ondansetron [care] Avoid in the first trimester: It is suspected of causing cleft lip and palate when used early. Australian category B1; old US letter B.", "now": "Ondansetron [care] Avoid in the first trimester: It is suspected of causing cleft lip and palate when used early, about 3 extra cases in 10 000 women treated. Australian category B1; old US letter B.", "why": "Add the size of the risk, which was confirmed.", "src": [0]},
+  {"was": "Dexamethasone [care] When benefit outweighs risk: It crosses the placenta readily. Australian category C by injection; old US letter C.", "now": "Dexamethasone [care] When benefit outweighs risk: It crosses the placenta readily. Australian category A by mouth, C by injection; old US letter C.", "why": "The source gives two letters by route.", "src": [12]},
+  {"was": "G6PD deficiency [info] Not assessed: None of them is among the drugs assessed in the CPIC guideline. Metoclopramide is contraindicated in another enzyme defect, NADH cytochrome b5 reductase deficiency, and after methaemoglobinaemia.", "now": "G6PD deficiency [info] Not assessed: Not in the risk table of the CPIC guideline. Metoclopramide is contraindicated in another enzyme defect, NADH cytochrome b5 reductase deficiency, and after methaemoglobinaemia.", "why": "Agreed wording.", "src": [1, 17]},
+  {"was": "- **Dose:** 10 mg up to three times daily, for up to 5 days.", "now": "- **Dose:** 10 mg up to three times daily, for up to 5 days (48 hours at most for established vomiting after surgery).", "why": "New fix.", "src": [1]}
  ]
 }

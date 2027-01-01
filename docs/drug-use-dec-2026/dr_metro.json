@@ -5,7 +5,7 @@
   {"t": "**Infusion:** run in 500 mg (100 ml) at about 5 ml/min, over 20 to 60 minutes, and change to tablets as soon as the patient can swallow.", "src": [2]},
   {"t": "**Do not mix the infusion with** penicillin G, cefoxitin or aztreonam, and keep it away from aluminium equipment. Each 100 ml carries 310 mg of sodium.", "src": [2]},
   {"t": "**Suppositories:** 1 g every 8 hours for 3 days, then oral treatment. If the rectal route must go on longer, give it every 12 hours.", "src": [3]},
-  {"t": "**Alcohol:** none during the course and for 48 hours after the last dose.", "src": [0, 1]},
+  {"t": "**Alcohol:** none during the course and for at least 48 hours after the last dose.", "src": [0, 1]},
   {"t": "**Warn the patient:** urine may turn dark. No driving if dizzy, drowsy, confused or seeing abnormally.", "src": [0, 1]}
  ],
  "ramadan": [
@@ -23,7 +23,7 @@
   {"name": "", "v": "ok", "label": "Compatible for short courses", "note": "The baby receives less than a treatment dose for an infant. Watch for loose stools, thrush, a rash or poor feeding; ask for advice if treatment goes beyond a few weeks.", "src": [12, 13, 14]}
  ],
  "lact_more": [
-  {"t": "**The product information is stricter:** it advises stopping breastfeeding for 12 to 24 hours after a dose. The NHS specialist service does not consider this necessary, even after a single 2 g dose.", "src": [0, 12]}
+  {"t": "**The product information is stricter:** it advises stopping breastfeeding during treatment and for 12 to 24 hours after it ends. The NHS specialist service considers this unnecessary, even with 2 g doses.", "src": [0, 12]}
  ],
  "cond": [
   {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "Not in the risk table of the CPIC guideline, and the product information gives no warning.", "src": [0, 15]},
@@ -70,5 +70,9 @@
  ],
  "unsure": [
   "No licensed twice-daily oral metronidazole regimen for ENT anaerobic infection was found. The licensed twice-daily regimens are for bacterial vaginosis, trichomoniasis, giardiasis and H. pylori."
+ ],
+ "checked": [
+  {"was": "**Alcohol:** none during the course and for 48 hours after the last dose.", "now": "**Alcohol:** none during the course and for at least 48 hours after the last dose.", "why": "The SmPC says at least 48 hours.", "src": [0]},
+  {"was": "it advises stopping breastfeeding for 12 to 24 hours after a dose. The NHS specialist service does not consider this necessary, even after a single 2 g dose.", "now": "it advises stopping breastfeeding during treatment and for 12 to 24 hours after it ends. The NHS specialist service considers this unnecessary, even with 2 g doses.", "why": "The SmPC interval runs from the end of treatment; after each dose it applies only to a single high dose.", "src": [0, 12]}
  ]
 }

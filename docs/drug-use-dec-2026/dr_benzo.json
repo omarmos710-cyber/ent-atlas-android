@@ -14,7 +14,7 @@
   {"t": "**Clonazepam taken for epilepsy:** never miss or delay a dose for the fast.", "src": [4]}
  ],
  "preg": [
-  {"name": "", "v": "care", "label": "Only for a compelling reason", "note": "The UK product information contraindicates diazepam and lorazepam in pregnancy unless there is a compelling reason, and the Egyptian formulary advises against diazepam, mainly in the first and third trimesters. Late use can leave the newborn floppy, sleepy or in withdrawal. Australian category C for diazepam and lorazepam, B3 for clonazepam.", "src": [0, 1, 2, 6, 7, 8, 9]}
+  {"name": "", "v": "no", "label": "Avoid unless compelling reason", "note": "The UK product information contraindicates diazepam and lorazepam in pregnancy unless there is a compelling reason, and the Egyptian formulary advises against diazepam, mainly in the first and third trimesters. Late use can leave the newborn floppy, sleepy or in withdrawal. Australian category C for diazepam and lorazepam, B3 for clonazepam.", "src": [0, 1, 2, 6, 7, 8, 9]}
  ],
  "preg_more": [
   {"t": "**A patient already taking one regularly:** do not stop it suddenly; weigh the risk and plan the change.", "src": [10, 0]}
@@ -28,7 +28,7 @@
   {"name": "G6PD deficiency", "v": "ok", "label": "No warning", "note": "None of the three is in the risk table of the CPIC guideline, and none of the product information gives a warning.", "src": [14, 0, 1, 2]},
   {"name": "High blood pressure", "v": "ok", "label": "Suitable", "note": "The product information gives no caution for the condition. Blood pressure drugs may act more strongly with lorazepam or clonazepam.", "src": [0, 1, 2]},
   {"name": "Diabetes", "v": "ok", "label": "Suitable", "note": "The product information gives no caution.", "src": [0, 1, 2]},
-  {"name": "Kidney disease", "v": "care", "label": "Use a lower dose", "note": "Diazepam: reduce the dose, above all in severe disease. Lorazepam: a lower dose may be enough. Clonazepam: caution.", "src": [0, 1, 2]},
+  {"name": "Kidney disease", "v": "care", "label": "Use a lower dose", "note": "Diazepam: reduce the dose, above all in severe disease. Lorazepam: a lower dose may be enough. Clonazepam: no set reduction, but use it with caution.", "src": [0, 1, 2, 6]},
   {"name": "Liver disease", "v": "no", "label": "Never in severe disease", "note": "All three are contraindicated in severe liver disease because they can bring on encephalopathy. Reduce the dose in milder disease.", "src": [0, 1, 2]},
   {"name": "Sleep apnoea", "v": "no", "label": "Contraindicated", "note": "A contraindication for all three.", "src": [0, 1, 2]},
   {"name": "Myasthenia gravis", "v": "no", "label": "Contraindicated", "note": "A contraindication for all three.", "src": [0, 1, 2]},
@@ -36,7 +36,7 @@
   {"name": "Epilepsy", "v": "care", "label": "Never stop suddenly", "note": "Sudden withdrawal can cause convulsions.", "src": [0, 2]}
  ],
  "cond_more": [
-  {"t": "**Narrow-angle glaucoma:** caution with lorazepam in an acute attack.", "src": [1]},
+  {"t": "**Acute narrow-angle glaucoma:** avoid diazepam and clonazepam, which the Egyptian formulary contraindicates; caution with lorazepam.", "src": [1, 6]},
   {"t": "**Acute porphyria:** diazepam is contraindicated.", "src": [0]}
  ],
  "egypt": [
@@ -49,7 +49,7 @@
   {"drug": "Lorazepam", "n": "Apo-lorazepam", "co": "Apotex", "form": "tablets 2 mg", "src": [19]}
  ],
  "egypt_note": "",
- "glance": {"Pregnancy": "Only for a compelling reason", "Breastfeeding": "One or two doses at most; lorazepam preferred if one is needed", "Ramadan": "One dose after Iftar; do not fast during a violent attack"},
+ "glance": {"Pregnancy": "Avoid; only for a compelling reason", "Breastfeeding": "One or two doses at most; lorazepam preferred if one is needed", "Ramadan": "One dose after Iftar; do not fast during a violent attack"},
  "fix": [],
  "absorb": [],
  "sources": [
@@ -77,5 +77,13 @@
  "unsure": [
   "CPIC: the supplement with the full list of reviewed drugs could not be opened; the main table does not name diazepam, lorazepam or clonazepam.",
   "Whether to take the tablets with food: the product information opened says nothing, so nothing is stated."
+ ],
+ "checked": [
+  {"was": "preg , v: care", "now": "v: no", "why": "The UK product information of diazepam and lorazepam contraindicates them in pregnancy; short-term vertigo is not a compelling reason, so amber was too mild.", "src": [0, 1, 2]},
+  {"was": "preg , label: Only for a compelling reason", "now": "label: Avoid unless compelling reason", "why": "The UK product information of diazepam and lorazepam contraindicates them in pregnancy; short-term vertigo is not a compelling reason, so amber was too mild.", "src": [0, 1, 2]},
+  {"was": "glance Pregnancy: Only for a compelling reason", "now": "Avoid; only for a compelling reason", "why": "Same change as in the chapter.", "src": [0, 1, 2]},
+  {"was": "Clonazepam: caution.", "now": "Clonazepam: no set reduction.", "why": "Its product information says that no dose change is required in renal failure.", "src": [2]},
+  {"was": "**Narrow-angle glaucoma:** caution with lorazepam in an acute attack.", "now": "**Acute narrow-angle glaucoma:** avoid diazepam and clonazepam, which the Egyptian formulary contraindicates; caution with lorazepam.", "why": "The line named lorazepam only. The Egyptian National Formulary (2025) lists acute narrow-angle glaucoma as a contraindication for diazepam and clonazepam.", "src": [6]},
+  {"was": "Clonazepam: no set reduction.", "now": "Clonazepam: no set reduction, but use it with caution.", "why": "Same point, with the caution of the Egyptian formulary.", "src": [6]}
  ]
 }

@@ -13,7 +13,9 @@
   {"name": "Loop diuretics", "v": "care", "label": "Review before fasting", "note": "They cause fluid loss, and dehydration is a contraindication. NHS guidance lists diuretics among the drugs that carry a dehydration risk in a fast.", "src": [4, 7]},
   {"name": "Aspirin, macrolides, quinine", "v": "care", "label": "By the dosing interval", "note": "They are swallowed, so they are taken at night only. Aspirin needs care in a dehydrated patient. Do not press several daily doses into the night, because high levels bring on tinnitus.", "src": [8, 9, 10]}
  ],
- "ramadan_more": [{"t": "**New tinnitus, hearing loss or imbalance while fasting on any of these drugs:** stop the fast, give fluids, and check the drug level, kidney function and audiogram.", "src": [1, 3]}],
+ "ramadan_more": [
+  {"t": "**New tinnitus, hearing loss or imbalance while fasting on any of these drugs:** stop the fast, give fluids, and check the drug level, kidney function and audiogram.", "src": [1, 3]}
+ ],
  "preg": [
   {"name": "Aminoglycosides", "v": "no", "label": "Avoid unless life-threatening", "note": "They cross the placenta and can damage the inner ear and kidneys of the fetus. Hearing problems have been reported in exposed babies, so test the newborn's hearing.", "src": [1, 11, 12]},
   {"name": "Cisplatin", "v": "no", "label": "Avoid", "note": "It harms the embryo in animals. Contraception until at least 29 weeks after the last dose for women, and 17 weeks for men.", "src": [3]},
@@ -25,7 +27,7 @@
  "lact": [
   {"name": "Aminoglycosides", "v": "care", "label": "Usually acceptable", "note": "Small amounts reach the milk. Two expert bodies accept streptomycin; the gentamicin product information asks for a decision case by case. Watch for diarrhoea and thrush.", "src": [11, 1]},
   {"name": "Cisplatin", "v": "no", "label": "Stop, then wait 4 weeks", "note": "Breastfeeding is contraindicated during treatment and for 4 weeks after the last dose.", "src": [3]},
-  {"name": "Loop diuretics", "v": "care", "label": "May reduce the milk", "note": "The furosemide product information forbids breastfeeding. It reaches the milk and can inhibit lactation.", "src": [4]},
+  {"name": "Loop diuretics", "v": "care", "label": "Avoid if possible", "note": "The furosemide product information contraindicates breastfeeding: it reaches the milk and can inhibit lactation.", "src": [4]},
   {"name": "Aspirin, high dose", "v": "no", "label": "Avoid", "note": "There is a risk of Reye's syndrome, and of a platelet effect in the baby at high doses.", "src": [8]},
   {"name": "Quinine, erythromycin", "v": "care", "label": "Caution", "note": "Both reach the milk. No harm is reported with quinine. With erythromycin, watch for projectile vomiting, because pyloric stenosis has been reported.", "src": [10, 5]}
  ],
@@ -33,14 +35,16 @@
   {"name": "G6PD deficiency", "v": "care", "label": "Caution with aspirin and quinine", "note": "CPIC rates quinine, chloroquine, hydroxychloroquine and aspirin up to 1 g a day as low risk, and gives no advice on aspirin above that. The product information still warns of haemolysis with quinine and with high-dose aspirin.", "src": [13, 10, 8]},
   {"name": "High blood pressure", "v": "care", "label": "Review the diuretic", "note": "A loop diuretic multiplies the harm of aminoglycosides and cisplatin. High-dose aspirin blunts ACE inhibitors.", "src": [4, 3, 8]},
   {"name": "Diabetes", "v": "care", "label": "Watch the glucose", "note": "Quinine can cause hypoglycaemia, high-dose salicylates add to oral hypoglycaemics, and furosemide raises glucose.", "src": [10, 8, 4]},
-  {"name": "Kidney disease", "v": "no", "label": "The main risk factor", "note": "Drugs accumulate and the ear is exposed for longer. Cisplatin is contraindicated. Lengthen the gentamicin interval and measure levels, slow furosemide, and keep erythromycin by vein to moderate doses, because its hearing loss is seen mainly in kidney failure.", "src": [1, 3, 4, 5]},
+  {"name": "Kidney disease", "v": "no", "label": "The main risk factor", "note": "Drugs accumulate and the ear is exposed for longer. Cisplatin is contraindicated. Lengthen the gentamicin interval and measure levels, slow furosemide, and avoid high doses of erythromycin by vein, because its hearing loss is seen mainly in kidney failure.", "src": [1, 3, 4, 5]},
   {"name": "Liver disease", "v": "care", "label": "Caution", "note": "Erythromycin is cleared by the liver, and quinine needs a lower dose or longer interval. Avoid aspirin in severe disease.", "src": [5, 10, 8]},
   {"name": "Hearing loss or tinnitus", "v": "no", "label": "Choose another drug", "note": "Existing hearing loss is a contraindication to cisplatin, and tinnitus to quinine. With a maternal history of aminoglycoside deafness, avoid aminoglycosides if there is an alternative.", "src": [3, 10, 0]},
   {"name": "Low albumin", "v": "care", "label": "Slow the diuretic", "note": "Hypoproteinaemia, as in nephrotic syndrome, raises the ototoxicity of furosemide.", "src": [4]},
   {"name": "Myasthenia gravis", "v": "no", "label": "Avoid several of them", "note": "Gentamicin and quinine are contraindicated, and erythromycin can worsen weakness.", "src": [1, 10, 5]},
   {"name": "Long QT", "v": "no", "label": "Avoid erythromycin", "note": "It is contraindicated. Use quinine with caution.", "src": [5, 10]}
  ],
- "cond_more": [{"t": "**Details of each drug:** see [[t:dr_gent]], [[t:dr_itgent]], [[t:dr_topear]], [[t:dr_cis]], [[t:dr_carbo]], [[t:dr_diur]], [[t:dr_azi]], [[t:dr_clari]], [[t:dr_vanc]] and [[t:dr_nsaid]].", "src": [1, 3]}],
+ "cond_more": [
+  {"t": "**Details of each drug:** see [[t:dr_gent]], [[t:dr_itgent]], [[t:dr_topear]], [[t:dr_cis]], [[t:dr_carbo]], [[t:dr_diur]], [[t:dr_azi]], [[t:dr_clari]], [[t:dr_vanc]] and [[t:dr_nsaid]].", "src": [1, 3]}
+ ],
  "egypt": [],
  "egypt_note": "",
  "glance": {"Pregnancy": "Aminoglycosides can deafen the fetus: avoid unless life-threatening; avoid cisplatin and high-dose aspirin", "Breastfeeding": "Stop for cisplatin and high-dose aspirin; aminoglycosides usually acceptable", "Ramadan": "Dehydration adds to the harm: patients on these drugs should drink, and not fast while ill"},
@@ -68,5 +72,9 @@
   "No study of fasting and drug ototoxicity was found; the advice rests on the dehydration warnings in the product information.",
   "The safety of ear drops through a perforation is left to the page dr_topear.",
   "Links use [[t:dr_x]] without a label, because the checker rejects the pipe."
+ ],
+ "checked": [
+  {"was": "Loop diuretics [care] May reduce the milk: The furosemide product information forbids breastfeeding. It reaches the milk and can inhibit lactation.", "now": "Loop diuretics [care] Avoid if possible: The furosemide product information contraindicates breastfeeding: it reaches the milk and can inhibit lactation.", "why": "The label hid that the product information contraindicates it.", "src": [4]},
+  {"was": "Kidney disease [no] The main risk factor: Drugs accumulate and the ear is exposed for longer. Cisplatin is contraindicated. Lengthen the gentamicin interval and measure levels, slow furosemide, and keep erythromycin by vein to moderate doses, because its hearing loss is seen mainly in kidney failure.", "now": "Kidney disease [no] The main risk factor: Drugs accumulate and the ear is exposed for longer. Cisplatin is contraindicated. Lengthen the gentamicin interval and measure levels, slow furosemide, and avoid high doses of erythromycin by vein, because its hearing loss is seen mainly in kidney failure.", "why": "No source gives a \"moderate dose\" of erythromycin in kidney disease.", "src": [5]}
  ]
 }

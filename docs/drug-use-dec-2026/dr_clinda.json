@@ -55,9 +55,10 @@
  ],
  "ramadan_more": [
   {
-   "t": "**Sore throat in penicillin allergy:** clarithromycin twice daily for 5 days fits Iftar and Suhoor.",
+   "t": "**Sore throat in penicillin allergy:** clarithromycin twice daily fits Iftar and Suhoor, but not in pregnancy. NICE gives 5 days and the CDC 10 days; choose 10 where rheumatic fever is common.",
    "src": [
-    5
+    5,
+    15
    ]
   },
   {
@@ -290,10 +291,26 @@
    "title": "Dwaprices: Clinacyn",
    "url": "https://dwaprices.com/med.php?id=2759",
    "opened": true
+  },
+  {
+   "title": "CDC: clinical guidance for group A streptococcal pharyngitis",
+   "url": "https://cdc.gov/group-a-strep/hcp/clinical-guidance/strep-throat.html",
+   "opened": true
   }
  ],
  "unsure": [
   "The page does not list warfarin under interactions; the UK product information reports a raised INR and bleeding and asks for monitoring. Not wrong, so no fix proposed.",
   "Company of Mepaclind not shown on the pages opened."
+ ],
+ "checked": [
+  {
+   "was": "**Sore throat in penicillin allergy:** clarithromycin twice daily for 5 days fits Iftar and Suhoor.",
+   "now": "**Sore throat in penicillin allergy:** clarithromycin twice daily fits Iftar and Suhoor, but not in pregnancy. NICE gives 5 days and the CDC 10 days; choose 10 where rheumatic fever is common.",
+   "why": "Five days alone contradicted the penicillin V page, which advises ten days in Egypt, and NICE excludes pregnancy.",
+   "src": [
+    5,
+    15
+   ]
+  }
  ]
 }

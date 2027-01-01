@@ -31,7 +31,7 @@
  ],
  "cond": [
   {"name": "G6PD deficiency", "v": "care", "label": "Sources disagree", "note": "CPIC rates it low to no risk. The product information reports haemolysis and advises avoiding it unless the benefit is greater, then watching for haemolysis.", "src": [0, 9]},
-  {"name": "High blood pressure", "v": "care", "label": "Aortic risk", "note": "Hypertension is one of the listed risk factors for aortic aneurysm and dissection. Use only when no other antibiotic will do.", "src": [0]},
+  {"name": "High blood pressure", "v": "care", "label": "Aortic risk", "note": "Hypertension is one of the listed risk factors for aortic aneurysm and dissection. Weigh benefit and risk, and think of another antibiotic first.", "src": [0]},
   {"name": "Diabetes", "v": "care", "label": "Check glucose closely", "note": "Both low and high glucose occur, mostly with insulin or a sulfonylurea; hypoglycaemic coma has been reported.", "src": [0]},
   {"name": "Kidney disease", "v": "care", "label": "Reduce below 60 ml/min", "note": "Clearance 30 to 60 ml/min: 250 to 500 mg every 12 hours. Below 30 or on dialysis: 250 to 500 mg every 24 hours, after the session.", "src": [0]},
   {"name": "Liver disease", "v": "ok", "label": "No dose change", "note": "No adjustment is needed.", "src": [0]},
@@ -69,5 +69,8 @@
  ],
  "unsure": [
   "Old US pregnancy letter: Drugs.com gives C only for the extended-release tablets and \"not assigned\" for the others, so it is left out."
+ ],
+ "checked": [
+  {"was": "Use only when no other antibiotic will do.", "now": "Weigh benefit and risk, and think of another antibiotic first.", "why": "The SmPC asks for a careful benefit and risk assessment after other options are considered, not a ban.", "src": [0]}
  ]
 }
