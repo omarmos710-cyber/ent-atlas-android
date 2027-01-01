@@ -32,9 +32,25 @@ const RULES=[
   rule:"30 mg/kg per dose (maximum 1 g) three times daily."},
  {id:"coamox_iv",g:"Antibiotics",d:"Co-amoxiclav",art:"dr_coamox",ind:"Intravenous",k:"kg",per:30,u:"mg",max:1200,freq:"every 8 hours",minAge:3,
   rule:"30 mg/kg of co-amoxiclav (combined) per dose (maximum 1.2 g) every 8 hours."},
- {id:"coamox_po",g:"Antibiotics",d:"Co-amoxiclav",art:"dr_coamox",ind:"Oral suspension",k:"fn",minAge:1,
-  rule:"1 month to 5 years: 0.25 ml/kg of 125/31 suspension three times daily (doubled in severe infection). 6 to 11 years: 5 ml of 250/62 suspension three times daily (doubled in severe infection). 12 years and over: 625 mg (500/125) tablet three times daily.",
-  fn:(kg,m)=>m<72?{lines:[["Dose",rm(0.25*kg)+" ml of 125/31 suspension"],["Severe infection",rm(0.5*kg)+" ml of 125/31 suspension"],["Frequency","three times daily"]]}:m<144?{lines:[["Dose","5 ml of 250/62 suspension"],["Severe infection","10 ml of 250/62 suspension"],["Frequency","three times daily"]]}:{lines:[["Dose","625 mg (500/125) tablet"],["Frequency","three times daily"]]}},
+ {id:"coamox_po",g:"Antibiotics",d:"Co-amoxiclav",art:"dr_coamox",ind:"Oral, every Egyptian strength",k:"fn",minAge:1,
+  rule:"Doses count the amoxicillin part. 156 mg/5 ml (125/31), 312 mg/5 ml (250/62) and drops 62.5 mg/ml (50/12.5), three times daily: 1 month to 5 years 0.25 ml/kg of 125/31 (or 0.125 ml/kg of 250/62 or of the drops), 6 to 11 years 5 ml of 250/62 (or 10 ml of 125/31), doubled in severe infection. 228 mg/5 ml (200/28.5) and 457 mg/5 ml (400/57), twice daily, from 2 months and under 40 kg: 25 mg/kg a day, 45 mg/kg a day for ear, sinus or severe infection, at most 70 mg/kg a day and only from 2 years. 642.9 mg/5 ml (ES-600, 600/42.9), twice daily, 3 months to 12 years and up to 40 kg: 90 mg/kg a day. 12 years and over, or 40 kg and over: 625 mg (500/125) three times daily or 1 g (875/125) twice daily; 375 mg (250/125) three times daily only for mild infection and only from 40 kg. The strengths hold different amounts of clavulanate, so one never replaces another by weight.",
+  fn:(kg,m)=>{const f=[],big=m>=144||kg>=40,Y="three times daily",T="twice daily",v=x=>rm(x)+" ml";
+   if(kg<40&&m<144){const q=m<72?0.25*kg:10; /* ml of 125/31 */
+    const four=(s,sub,k,b)=>f.push({s,sub,freq:Y,b,rows:[["Standard",v(q*k)],["Severe infection",v(2*q*k)]]});
+    if(m<24)four("62.5 mg/ml drops","50/12.5 mg in 1 ml",.5,["Augmentin infant drops"]);
+    four("156 mg/5 ml","125/31 mg in 5 ml",1,["Augmentin","E-Moxclav"]);
+    four("312 mg/5 ml","250/62 mg in 5 ml",.5,["Augmentin","Hibiotic","E-Moxclav","Curam"])}
+   if(kg<40){
+    const seven=(s,sub,c,b)=>f.push(m<2?{s,sub,b,no:"Not under 2 months: no dose can be recommended."}:{s,sub,freq:T,b,rows:[["Standard",v(25*kg/2/c)],["Ear, sinus or severe",v(45*kg/2/c)],...(m>=24?[["Highest dose",v(70*kg/2/c)]]:[])]});
+    seven("228 mg/5 ml","200/28.5 mg in 5 ml",40,["Augmentin Duo","Hibiotic N","Megamox","E-Moxclav","Clavimox","Curam","Augram"]);
+    seven("457 mg/5 ml","400/57 mg in 5 ml",80,["Augmentin","Hibiotic N","Megamox","E-Moxclav","Clavimox","Curam","Augram"])}
+   if(kg<=40&&m<156)f.push(m<3?{s:"642.9 mg/5 ml (ES-600)",sub:"600/42.9 mg in 5 ml",b:["Augmentin ES-600"],no:"Not under 3 months."}:{s:"642.9 mg/5 ml (ES-600)",sub:"600/42.9 mg in 5 ml",freq:T,b:["Augmentin ES-600","Hibiotic N 600","Megamox ES","E-Moxclav","Clavimox","Curam","Augram"],rows:[["High dose",v(45*kg/120)]],hint:"For otitis media after a recent antibiotic or with resistant pneumococcus."});
+   if(big){f.push({s:"625 mg tablet",sub:"500/125 mg",freq:Y,b:["Augmentin","Hibiotic","Megamox","E-Moxclav","Curam","Clavimox"],rows:[["Dose","1 tablet"]]},
+     {s:"1 g tablet",sub:"875/125 mg",freq:T,b:["Augmentin","Hibiotic","Megamox","E-Moxclav","Curam","Clavimox","Augram"],rows:[["Dose","1 tablet"]]},
+     ...(kg<40?[]:[{s:"375 mg tablet",sub:"250/125 mg",freq:Y,b:["Hibiotic"],rows:[["Mild infection only","1 tablet"]],hint:"Two of these are not one 625 mg tablet: the clavulanate would be doubled."}]));
+    if(kg>=40)f.push({s:"312 mg/5 ml",sub:"250/62 mg in 5 ml",freq:Y,b:["Augmentin","Hibiotic","E-Moxclav","Curam"],rows:[["If tablets cannot be swallowed","10 ml"]]})}
+   return{lines:[],forms:f,warn:big&&kg<40?["12 years or over but under 40 kg: NICE doses by age (tablets), the product information by weight (suspensions). Both are shown."]:[],
+    note:"The number on an Egyptian pack adds the two drugs together. Use the line of the bottle in your hand, and do not swap strengths by weight. Below a creatinine clearance of 30 ml/min use only the 156, 312 or 625 mg strengths, at a reduced dose."}}},
  {id:"penv",g:"Antibiotics",d:"Phenoxymethylpenicillin",art:"dr_penv",ind:"Oral (age bands)",k:"band",u:"mg",bands:[[1,12,62.5],[12,72,125],[72,144,250],[144,1800,500]],freq:"four times daily",conc:[["125 mg/5 ml",25],["250 mg/5 ml",50]],
   rule:"1 to 11 months 62.5 mg; 1 to 5 years 125 mg; 6 to 11 years 250 mg; 12 years and over 500 mg; four times daily."},
  {id:"benpen",g:"Antibiotics",d:"Benzylpenicillin",art:"dr_penv",ind:"Intravenous",k:"kg",per:25,u:"mg",max:2400,freq:"every 6 hours (50 mg/kg in severe infection, maximum 2.4 g)",minAge:1,
@@ -64,7 +80,7 @@ const RULES=[
 
  {id:"dex_croup",g:"Steroids",d:"Dexamethasone",art:"dr_dexa",ind:"Croup, single oral dose",k:"fn",minAge:1,
   rule:"150 micrograms/kg as a single dose; up to 600 micrograms/kg in severe croup (maximum 12 mg).",
-  fn:kg=>({lines:[["Standard",r1(Math.min(0.15*kg,12))+" mg"],["Severe croup",r1(Math.min(0.6*kg,12))+" mg"+(0.6*kg>12?" (capped at 12 mg)":"")],["Frequency","single dose"]]})},
+  fn:kg=>({lines:[["Standard",r1(Math.min(0.15*kg,12))+" mg"],["Severe croup",r1(Math.min(0.6*kg,12))+" mg"+(0.6*kg>12?" (capped at 12 mg)":"")],["Frequency","single dose"]],amt:[["Standard",Math.min(0.15*kg,12)],["Severe croup",Math.min(0.6*kg,12)]]})},
  {id:"dex_tons",g:"Steroids",d:"Dexamethasone",art:"dr_dexa",ind:"Tonsillectomy, intravenous at induction",k:"kg",per:0.15,u:"mg",max:8,freq:"single dose",minAge:1,
   rule:"150 micrograms/kg intravenously at induction (maximum 8 mg)."},
  {id:"dex_men",g:"Steroids",d:"Dexamethasone",art:"dr_dexa",ind:"Bacterial meningitis, with first antibiotic",k:"kg",per:0.15,u:"mg",max:10,freq:"every 6 hours for 4 days",minAge:3,
@@ -101,6 +117,46 @@ const RULES=[
  {id:"la",g:"Local anaesthetic",d:"Local anaesthetic maximum dose",art:"dr_lido",ind:"Lidocaine, bupivacaine, levobupivacaine, prilocaine, cocaine; combined use",k:"la",
   rule:"Lidocaine plain 3 mg/kg (maximum 200 mg), with adrenaline 7 mg/kg (maximum 500 mg); bupivacaine 2 mg/kg (maximum 150 mg); levobupivacaine 2 mg/kg (maximum 150 mg); prilocaine 6 mg/kg (maximum 400 mg); cocaine topical 1.5 mg/kg (maximum 100 mg). Doses of different agents are additive as fractions of each maximum."},
 ];
+/* Egyptian products, by rule. liq: [strength, amount per ml, brands]; sol: [name, amount in one, brands, unit]; vial: [name, amount, brands].
+   Strengths were read on Egyptian price listings (Dwaprices, Vezeeta, company lists), October 2026 to January 2027.
+   They add volumes to a dose; they are not part of the dose rule, so changing them does not undo a verification. */
+const AMOX={liq:[["125 mg/5 ml",25,["E-Mox","Amoxil","Hiconcil"]],["250 mg/5 ml",50,["E-Mox","Amoxil"]],["400 mg/5 ml",80,["Ibiamox"]]],sol:[["500 mg capsule",500,["E-Mox","Amoxil","Ibiamox","Hiconcil"],"capsule"],["1 g tablet",1000,["Amoxicillin Stada"],"tablet"]]};
+const CEFT={vial:[["250 mg vial",250,["Epicephin"]],["500 mg vial",500,["Epicephin","Ceftriaxone Sandoz","Cefaxone"]],["1 g vial",1000,["Rocephin","Epicephin","Ceftriaxone Sandoz","Cefaxone"]],["2 g vial",2000,["Epicephin","Cefaxone"]]],note:"Packs for the vein and for the muscle are sold separately: use the one labelled for the vein."};
+const DEXA={liq:[["8 mg/2 ml ampoule",4,["Fortecortin","Epidron","Dexamethasone Amriya","Dexamethasone-MUP","Dexamethasone EIPICO"]]],note:"Some labels count dexamethasone phosphate: 4 mg of phosphate is about 3.3 mg of dexamethasone."};
+const EG={
+ para_po:{liq:[["120 mg/5 ml",24,["Panadol Baby and Infant","Paramol","Cetamol","Pyral"]],["150 mg/5 ml",30,["Abimol"]],["250 mg/5 ml",50,["Cetal","Temporal"]],["100 mg/ml drops",100,["Cetal drops"]]],sol:[["500 mg tablet",500,["Cetal","Panadol Advance","Abimol","Paramol"],"tablet"],["1 g tablet",1000,["Cetal","Temporal"],"tablet"]],note:"The drops are at least twice as strong as any of the syrups: never measure them as syrup. Suppositories (Cetal 120 and 300 mg, Paramol 125 mg, Abimol 300 mg) are not calculated here."},
+ para_iv:{liq:[["1 g/100 ml vial",10,["Perfalgan","Paracpimol","Gampyrcetal"]]]},
+ ibu_po:{liq:[["100 mg/5 ml",20,["Brufen","Marcofen","Ultrafen","Mafo","Ibucalmin","Nova-profen"]],["200 mg/5 ml",40,["Contafever N"]]],sol:[["400 mg tablet",400,["Brufen"],"tablet"]]},
+ morph_po:{note:"No oral morphine could be confirmed on the Egyptian market. The Misr ampoule (10 mg/ml) is for injection: this is an oral dose, so do not inject it."},
+ ondan:{liq:[["4 mg/2 ml ampoule",2,["Zofran","Danset"]]]},
+ amox_band:AMOX,amox_kg:AMOX,
+ coamox_iv:{vial:[["600 mg vial",600,["Augmentin"]],["1.2 g vial",1200,["Augmentin","Curam"]]]},
+ penv:{liq:[["400,000 units/5 ml (250 mg)",50,["Ospen"]]],note:"Ospen tablets hold 1 and 1.5 million units (about 625 and 940 mg), so they do not match these doses."},
+ benpen:{vial:[["1 million unit vial (600 mg)",600,["Aqua-pen","Solupen","Benzyl penicillin Misr"]]]},
+ clari:{liq:[["125 mg/5 ml",25,["Klacid","Klarimix"]],["250 mg/5 ml",50,["Klacid","Klarimix","Clarikan","Bedrevida"]]],sol:[["250 mg tablet",250,["Klacid","Klarimix","Clarithro"],"tablet"],["500 mg tablet",500,["Klacid","Clarithro","Clarimycin"],"tablet"]],note:"SR and XL tablets have their own once-daily dose and are not shown."},
+ cefalex:{liq:[["250 mg/5 ml",50,["Ceporex","Keflex","Neocef"]]],sol:[["250 mg capsule",250,["Keflex"],"capsule"],["500 mg capsule or tablet",500,["Keflex","Neocef","Ceporex"],"capsule or tablet"]]},
+ fluclox:{note:"No flucloxacillin alone could be confirmed in Egypt. Flumox, Floxamo and Flucamox also contain amoxicillin: a Flumox 500 mg capsule holds only 250 mg of flucloxacillin, so do not use these doses for them."},
+ clinda:{sol:[["150 mg capsule",150,["Dalacin C","Clindam","Clinacyn","Mepaclind"],"capsule"],["300 mg capsule",300,["Dalacin C","Clindam","Clinacyn","Mepaclind"],"capsule"]],note:"No oral liquid could be confirmed in Egypt."},
+ metro_po:{liq:[["125 mg/5 ml",25,["Flagyl","Amrizole","Dumozol","Entophar"]],["200 mg/5 ml",40,["Flagellat Forte"]]],sol:[["250 mg tablet",250,["Flagyl","Amrizole"],"tablet"],["500 mg tablet",500,["Flagyl","Amrizole","Dumozol"],"tablet"]],note:"Egyptian tablets are 250 and 500 mg, not the 400 mg of this rule."},
+ metro_iv:{liq:[["500 mg/100 ml bottle",5,["Flagyl","Amrizole","Flazol"]]]},
+ ceftri:CEFT,ceftri_men:CEFT,
+ ceftaz:{vial:[["250 mg vial",250,["Cefidime","Fortazedim","Cefzim"]],["500 mg vial",500,["Fortum","Cefidime","Fortazedim","Ceftidin"]],["1 g vial",1000,["Fortum","Cefidime","Fortazedim","Ceftidin"]],["2 g vial",2000,["Cefidime","Cefzim"]]]},
+ cipro_po:{sol:[["250 mg tablet",250,["Ciprobay","Ciprofar"],"tablet"],["500 mg tablet",500,["Ciprobay","Ciprofar","Ciprocin"],"tablet"],["750 mg tablet",750,["Ciprobay","Ciprofar","Ciprocin"],"tablet"]],note:"No oral liquid could be confirmed in Egypt."},
+ gent:{liq:[["80 mg/2 ml ampoule",40,["Garamycin","Gentamicin Memphis"]]]},
+ dex_croup:{liq:[["0.5 mg/5 ml syrup",0.1,["Orazone"]]],sol:[["0.5 mg tablet",0.5,["Dexazone","Orazone"],"tablet"]]},
+ dex_tons:DEXA,dex_men:DEXA,
+ pred:{liq:[["5 mg/5 ml syrup",1,["Predsol","Pedicort"]],["15 mg/5 ml syrup",3,["Predsol Forte"]]],sol:[["5 mg tablet",5,["Hostacortin H","Solupred Oro","Disprelone"],"tablet"],["20 mg tablet",20,["Solupred Oro","Epicopred","Disprelone"],"tablet"]]},
+ adr_im:{liq:[["1 mg/ml ampoule",1000,["Adrenaline-CID","Epinephrine-Misr","Adrenamax","Epinephrine-Memphis"]],["0.25 mg/ml ampoule",250,["Epinephrine-Misr"]]],note:"Two strengths are sold under the same Misr name: read the ampoule before drawing up."},
+ adr_neb:{liq:[["1 mg/ml ampoule",1000,["Adrenaline-CID","Epinephrine-Misr","Adrenamax","Epinephrine-Memphis"]]],note:"Epinephrine-Misr is also sold as 0.25 mg/ml: do not use that one for this dose."},
+ cagluc:{note:"Calcionate and the Misr \"calcium gluconate\" ampoule are listed as mixtures with calcium levulinate. Match the calcium (mmol) printed on the ampoule, not the volume. Never use 10% calcium chloride by this volume: it holds about three times as much calcium."},
+ txa_iv:{liq:[["500 mg/5 ml ampoule",100,["Kapron","Hemoxamine","Hemokapron"]]]},
+ txa_po:{sol:[["500 mg tablet",500,["Kapron","Hemoxamine","Hemokapron"],"tablet"],["650 mg tablet",650,["Kapron"],"tablet"]]},
+ ddavp:{liq:[["4 micrograms/ml ampoule",4,["Minirin"]]],note:"The Egyptian nasal sprays (10 micrograms a dose) are not for bleeding."},
+ pcc:{note:"No four-factor product could be confirmed on the Egyptian market: ask the blood bank what is available."},
+ protam:{note:"Protam (EIPICO) is listed as 10 mg and 20 mg. Read the volume on the label."},
+ propr:{note:"No infant oral solution could be confirmed in Egypt. Inderal, Indolol and Prolol are adult tablets of 10 and 40 mg: a pharmacist has to prepare this dose."},
+ la:{note:"In Egypt: lidocaine 2% (Alexandria) = 20 mg/ml; lidocaine 10% spray (Xylocaine) = 10 mg a puff; bupivacaine 0.5% (Markyrene, Bucain) = 5 mg/ml; levobupivacaine (Chirocaine) 2.5, 5 and 7.5 mg/ml."}
+};
 const LA=[["lido","Lidocaine plain",3,200],["lidoa","Lidocaine with adrenaline",7,500],["bupi","Bupivacaine",2,150],["levo","Levobupivacaine",2,150],["prilo","Prilocaine",6,400],["coc","Cocaine (topical)",1.5,100]];
 const BY={};RULES.forEach(r=>BY[r.id]=r);
 const fp=r=>{let h=0;const s=r.rule;for(let i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))|0;return (h>>>0).toString(36)};
@@ -119,15 +175,29 @@ function checks(kg,m,r){const w=[];
  if(r.minWt&&kg<r.minWt)w.push("Below the minimum weight for this rule ("+r.minWt+" kg).");
  if(m==null&&(r.k==="band"||r.minAge!=null))w.push("Enter the age.");
  return w}
-function vols(dose,r){if(!r.conc||typeof dose!=="number")return [];return r.conc.map(([l,c])=>["Volume of "+l,fmt(dose/c,"ml")])}
+function vols(dose,r){if(!r.conc||(EG[r.id]&&EG[r.id].liq)||typeof dose!=="number")return [];return r.conc.map(([l,c])=>["Volume of "+l,fmt(dose/c,"ml")])}
 function compute(r,kg,m,x){
  if(r.k==="kg"){const raw=r.per*kg,d=r.max!=null?Math.min(raw,r.max):raw;const L=[["Dose",fmt(d,r.u)+(r.max!=null&&raw>r.max?" (capped at the "+fmt(r.max,r.u)+" maximum)":"")+" "+"("+r.per+" "+(r.u==="microgram"?"micrograms":r.u)+"/kg)"],...vols(d,r),["Frequency",r.freq]];
-  if(r.maxday){const md=Math.min(r.maxday.per*kg,r.maxday.max);L.push(["Maximum in 24 hours",fmt(md,r.u)])}return {lines:L}}
+  if(r.maxday){const md=Math.min(r.maxday.per*kg,r.maxday.max);L.push(["Maximum in 24 hours",fmt(md,r.u)])}return {lines:L,amt:[["Dose",d]]}}
  if(r.k==="band"){if(m==null)return{lines:[]};const b=r.bands.find(b=>m>=b[0]&&m<b[1]);if(!b)return{lines:[["No band","Age is outside the bands of this rule"]]};
-  const d=b[2];return {lines:[["Dose",typeof d==="number"?fmt(d,r.u):d+" "+(r.u==="microgram"?"micrograms":r.u)],...(typeof d==="number"?vols(d,r):[]),["Frequency",r.freq],...(r.concTxt?[["Volume",r.concTxt]]:[])]}}
- if(r.k==="wb"){const b=r.bands.find(b=>kg>=b[0]&&kg<b[1]);const d=b[2].per?b[2].per*kg:b[2].dose;const L=[["Dose",fmt(d,r.u)+(b[2].per?" ("+b[2].per+" mg/kg)":"")],...vols(d,r),["Frequency",r.freq]];if(b[3])L.push(["Maximum in 24 hours",fmt(b[3]*kg,r.u)+" ("+b[3]+" mg/kg)"]);return {lines:L}}
+  const d=b[2];return {lines:[["Dose",typeof d==="number"?fmt(d,r.u):d+" "+(r.u==="microgram"?"micrograms":r.u)],...(typeof d==="number"?vols(d,r):[]),["Frequency",r.freq],...(r.concTxt?[["Volume",r.concTxt]]:[])],amt:[["Dose",typeof d==="number"?d:d.split(" to ").map(Number)]]}}
+ if(r.k==="wb"){const b=r.bands.find(b=>kg>=b[0]&&kg<b[1]);const d=b[2].per?b[2].per*kg:b[2].dose;const L=[["Dose",fmt(d,r.u)+(b[2].per?" ("+b[2].per+" mg/kg)":"")],...vols(d,r),["Frequency",r.freq]];if(b[3])L.push(["Maximum in 24 hours",fmt(b[3]*kg,r.u)+" ("+b[3]+" mg/kg)"]);return {lines:L,amt:[["Dose",d]]}}
  if(r.k==="fn")return r.fn(kg,m,x);
  return {lines:[]}}
+
+/* Egyptian products for a computed dose: one card per strength */
+function forms(r,res){const e=EG[r.id]||{},F=[...(res.forms||[])],A=res.amt||[];
+ const each=f=>A.map(([l,d])=>[l,Array.isArray(d)?d.map(f).join(" to "):f(d)]);
+ if(A.length){for(const [s,c,b] of e.liq||[])F.push({s,b,rows:each(d=>rm(d/c)).map(([l,v])=>[l,v+" ml"]),hint:e.sol&&A.some(a=>a[1]/c>20.05)?"Large volume: a stronger product is easier to give.":""});
+  const whole=(d,n)=>{const q=d/n,k=Math.round(q);return k>=1&&k<=4&&Math.abs(q-k)<0.005?k:0};
+  for(const [s,n,b,w] of e.sol||[]){const rows=A.filter(a=>!Array.isArray(a[1])&&whole(a[1],n)).map(([l,d])=>{const k=whole(d,n);return [l,k+" "+w+(k>1&&!/ or /.test(w)?"s":"")]});F.push(rows.length?{s,b,rows}:{s,b,no:A.every(a=>a[1]/n<.25)?"Too strong for this dose.":"Not a whole number for this dose."})}
+  for(const [s,n,b] of e.vial||[]){const d=A[0][1],k=Math.ceil(d/n-1e-9);if(k<=3)F.push({s,b,rows:[["Open",k+(k>1?" vials":" vial")]],hint:d<k*n-1e-9?"Give "+fmt(d,r.u)+" of the "+fmt(k*n,r.u)+".":""})}}
+ return {F,note:res.note||e.note||""}}
+function formsHTML(r,res){const {F,note}=forms(r,res);if(!F.length&&!note)return "";
+ const pick=P.eg&&P.eg.r===r.id&&F.some(f=>f.s===P.eg.s)?P.eg.s:"",S=pick?F.filter(f=>f.s===pick):F;
+ const chips=F.length>2?`<div class="dcchips" role="group" aria-label="Product in your hand"><button class="dcchip${pick?"":" on"}" data-dceg="" aria-pressed="${!pick}">All</button>${F.map(f=>`<button class="dcchip${pick===f.s?" on":""}" data-dceg="${esc(f.s)}" aria-pressed="${pick===f.s}">${esc(f.s)}</button>`).join("")}</div>`:"";
+ return `<div class="dceg"><span class="cle">Egyptian products</span>${chips}${S.length?`<ul>${S.map(f=>`<li><div class="dcegh"><b>${esc(f.s)}</b>${f.freq?`<i>${esc(f.freq)}</i>`:""}</div>${f.sub?`<small>${esc(f.sub)}</small>`:""}${f.no?`<p class="dcno">${esc(f.no)}</p>`:`<dl>${f.rows.map(([a,b])=>`<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join("")}</dl>`}${f.hint?`<p>${esc(f.hint)}</p>`:""}<p class="dcbr">${f.b.map(esc).join(", ")}</p></li>`).join("")}</ul>`:""}
+ ${note?`<p class="dcnote">${esc(note)}</p>`:""}${F.length?`<p class="dcnote">Strengths come from Egyptian price listings. Stock and labels change: read the strength on the pack before you measure.</p>`:""}</div>`}
 
 function inputs(){return `<div class="dcin"><label>Weight<span><input id="dckg" inputmode="decimal" value="${esc(P.kg)}" placeholder="kg"><i>kg</i></span></label>
  <label>Age<span><input id="dcy" inputmode="numeric" value="${esc(P.y)}" placeholder="0"><i>years</i></span></label>
@@ -148,9 +218,10 @@ function result(){const kg=parseFloat(P.kg),y=parseFloat(P.y),mo=parseFloat(P.mo
  const head=`<div class="dchd"><span class="cle">${esc(r.g)}</span><h2>${esc(r.d)}</h2><p>${esc(r.ind)}</p></div>`;
  const ruleBox=`<div class="dcrule"><b>Rule used</b><p>${esc(r.rule)}</p>${v?`<small>Verified against ${esc(v.s)} on ${esc(v.d)}</small>`:""}</div>`;
  if(!v)return head+`<div class="dcres lock"><div><b>Not verified yet</b><span>This rule is shown below. Check it against the BNF, BNF for Children or your formulary, then mark it verified to use it.</span></div></div>`+ruleBox+verifyForm(r)+`<button class="btn" data-go="cl:t-${r.art}">Read the drug article</button>`;
- const w=checks(kg,m,r);const block=!(kg>0)||(r.k==="band"&&m==null);
+ const w=checks(kg,m,r);const block=!(kg>0)||((r.k==="band"||r.id==="coamox_po")&&m==null);
  let out="";if(!block){const x={inr:parseFloat(P.inr),hep:parseFloat(P.hep)};
-  out=r.k==="la"?laHTML(kg):`<div class="dcres">${compute(r,kg,m,x).lines.map(([a,b])=>`<div><b>${esc(a)}</b><span>${esc(b)}</span></div>`).join("")}</div>`}
+  const c=r.k==="la"?{lines:[]}:compute(r,kg,m||0,x);if(c.warn)w.push(...c.warn);
+  out=(r.k==="la"?laHTML(kg):c.lines.length?`<div class="dcres">${c.lines.map(([a,b])=>`<div><b>${esc(a)}</b><span>${esc(b)}</span></div>`).join("")}</div>`:"")+formsHTML(r,c)}
  return head+(w.length?`<div class="dcwarn">${w.map(x=>`<p>${esc(x)}</p>`).join("")}</div>`:"")+
   (r.inr?`<div class="dcin one"><label>INR<span><input id="dcinr" inputmode="decimal" value="${esc(P.inr)}"></span></label></div>`:"")+
   (r.hep?`<div class="dcin one"><label>Heparin given in last 2 to 3 hours<span><input id="dchep" inputmode="numeric" value="${esc(P.hep)}"><i>units</i></span></label></div>`:"")+
@@ -175,11 +246,12 @@ function arm(v){v.oninput=ev=>{const t=ev.target;if(t.id==="dckg")P.kg=t.value;e
   const a=document.activeElement,id=a&&a.id,la=a&&a.dataset.la,pos=a&&a.selectionStart;redraw();
   const b=id?document.getElementById(id):la?document.querySelector(`[data-la="${la}"]`):null;if(b&&b!==a){b.focus();try{b.setSelectionRange(pos,pos)}catch(e){globalThis.logErr?.(e)}}};
  v.onchange=ev=>{if(ev.target.id==="dcsel"){P.sel=ev.target.value;redraw()}}}
-document.addEventListener("click",ev=>{const b=ev.target.closest("[data-dcver],[data-dcun],[data-dcpick]");if(!b)return;
+document.addEventListener("click",ev=>{const b=ev.target.closest("[data-dcver],[data-dcun],[data-dcpick],[data-dceg]");if(!b)return;
+ if("dceg" in b.dataset){P.eg=b.dataset.dceg?{r:P.sel,s:b.dataset.dceg}:null;redraw();return}
  if(b.dataset.dcpick){P.sel=b.dataset.dcpick;go("cl:calc");return}
  if(b.dataset.dcun){delete DV()[b.dataset.dcun];(typeof save==="function"&&save());render("rules");return}
  const r=BY[b.dataset.dcver];const ok=document.getElementById("dcok");if(!ok||!ok.checked){ok&&ok.closest("label").classList.add("need");return}
  DV()[r.id]={f:fp(r),s:document.getElementById("dcsrc").value,d:new Date().toISOString().slice(0,10)};(typeof save==="function"&&save());
  const s=document.getElementById("view");s.innerHTML=vCalc();arm(s)});
-window.DOSECALC={render,RULES,compute,fp};
+window.DOSECALC={render,RULES,compute,fp,forms,EG};
 })();
