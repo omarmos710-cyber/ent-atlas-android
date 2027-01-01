@@ -452,7 +452,7 @@ mark.amhit.on{background:var(--accent);color:var(--on-accent,#fff)}
 .iml .artw.cards .arx{text-align:left}}
 /* drug pages, chapter "In practice": what it is, a coloured label, and why */
 .aruse{list-style:none;margin:12px 0 16px;padding:0;border:1px solid var(--line);border-radius:14px;background:var(--surface);overflow:hidden}
-.aruse li{--uc:var(--muted);--us:var(--soft);display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px;row-gap:5px;align-items:start;padding:12px 14px 13px;border-bottom:1px solid var(--line)}
+.aruse li{--uc:var(--muted);--us:var(--soft);display:grid;grid-template-columns:minmax(min-content,1fr) fit-content(13.5em);column-gap:12px;row-gap:5px;align-items:start;padding:12px 14px 13px;border-bottom:1px solid var(--line)}
 .aruse li:last-child{border-bottom:0}
 .aruse .u-ok{--uc:var(--arok);--us:var(--arok-soft)}
 .aruse .u-care{--uc:var(--arbr);--us:color-mix(in srgb,var(--arbr) 13%,var(--surface))}

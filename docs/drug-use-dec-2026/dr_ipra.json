@@ -153,8 +153,19 @@
   "Breastfeeding": "Compatible",
   "Ramadan": "Twice daily at night, after Iftar and before dawn"
  },
- "fix": [],
- "absorb": [],
+ "fix": [
+  {
+   "old": "## Cautions and pregnancy",
+   "new": "## Cautions",
+   "why": "The pregnancy line has moved to the new chapter.",
+   "src": [
+    0
+   ]
+  }
+ ],
+ "absorb": [
+  "- **Pregnancy:** limited data; use it if needed."
+ ],
  "sources": [
   {
    "title": "Ipratropium bromide 21 micrograms nasal spray (Clonmel), SmPC, HPRA",

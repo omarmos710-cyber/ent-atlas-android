@@ -8,7 +8,8 @@ Existing lines are touched only by the entries "fix" (old -> new) and "absorb" (
 
   python3 tools/drug_use.py --check          validate every file, write nothing
   python3 tools/drug_use.py [id ...]         apply
-After applying, edit the .txt files directly: they are the source of the app, and running this again overwrites the chapter.
+After applying, edit the .txt files directly: they are the source of the app. Running this again would overwrite the chapter, and
+--check then reports the corrected lines as missing, because it compares with the pages as they were before.
 """
 import json, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -119,7 +120,7 @@ def apply(j, tid):
         if i >= 0: ls[i] = x['new']
     ls = [l for l in ls if l not in set(j.get('absorb') or [])]
     if tid in DROP_PREG:
-        a = ls.index('## Pregnancy'); b = next(i for i in range(a + 1, len(ls)) if ls[i].startswith('#'))
+        a = ls.index('## Pregnancy'); b = next(i for i in range(a + 1, len(ls)) if ls[i].startswith(('#', '!')))
         if b - a > 4: raise SystemExit(tid + ': the Pregnancy section is longer than expected')
         del ls[a:b]
     # a heading left with nothing under it goes too

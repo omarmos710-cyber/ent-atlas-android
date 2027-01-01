@@ -1,105 +1,682 @@
 {
  "id": "dr_ponv",
  "admin": [
-  {"t": "**Ondansetron:** into a vein over at least 30 seconds. Correct low potassium and magnesium first. It can hide bleeding after tonsillectomy or adenoidectomy, so watch these patients closely.", "src": [0]},
-  {"t": "**Metoclopramide:** into a vein over at least 3 minutes, with at least 6 hours between doses, even if a dose was vomited. For established vomiting after surgery, 48 hours at most.", "src": [1]},
-  {"t": "**Cyclizine:** slowly into a vein, 20 minutes before the expected end of surgery. It can be diluted to 5 mg/ml in sodium chloride 0.9%, glucose 5% or water.", "src": [2]},
-  {"t": "**Dexamethasone:** neat, or in sodium chloride or glucose. A fast injection in an awake patient can burn or tingle around the perineum.", "src": [3]},
-  {"t": "**Prochlorperazine buccal tablet:** high between the upper lip and gum, and left to dissolve.", "src": [4]},
-  {"t": "**Hyoscine patch:** on dry hairless skin behind the ear, 5 to 6 hours before it is needed, for up to 3 days. Do not cut it. Wash the hands afterwards, and take it off before a scan such as MRI, because one layer is aluminium.", "src": [5]}
+  {
+   "t": "**Ondansetron:** into a vein over at least 30 seconds. Correct low potassium and magnesium first. It can hide bleeding after tonsillectomy or adenoidectomy, so watch these patients closely.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "t": "**Metoclopramide:** into a vein over at least 3 minutes, with at least 6 hours between doses, even if a dose was vomited. For established vomiting after surgery, 48 hours at most.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "**Cyclizine:** slowly into a vein, 20 minutes before the expected end of surgery. It can be diluted to 5 mg/ml in sodium chloride 0.9%, glucose 5% or water.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "**Dexamethasone:** neat, or in sodium chloride or glucose. A fast injection in an awake patient can burn or tingle around the perineum.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "t": "**Prochlorperazine buccal tablet:** high between the upper lip and gum, and left to dissolve.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "t": "**Hyoscine patch:** on dry hairless skin behind the ear, 5 to 6 hours before it is needed, for up to 3 days. Do not cut it. Wash the hands afterwards, and take it off before a scan such as MRI, because one layer is aluminium.",
+   "src": [
+    5
+   ]
+  }
  ],
  "ramadan": [
-  {"name": "Injections in theatre", "v": "info", "label": "Do not delay for the fast", "note": "Dar al-Ifta rules that injections do not break the fast. A patient who has just had an operation is ill and makes up the day later.", "src": [6, 7]},
-  {"name": "Buccal prochlorperazine", "v": "care", "label": "Iftar and Suhoor", "note": "It is licensed twice a day, so it fits the night.", "src": [4, 7]},
-  {"name": "Hyoscine patch", "v": "ok", "label": "Fast not broken", "note": "The International Islamic Fiqh Academy rules that medicated patches do not break the fast.", "src": [8]},
-  {"name": "Aprepitant", "v": "care", "label": "After sunset only", "note": "It is swallowed, with or without food. Before surgery it is given when it is needed.", "src": [7, 9]}
+  {
+   "name": "Injections in theatre",
+   "v": "info",
+   "label": "Do not delay for the fast",
+   "note": "Dar al-Ifta rules that injections do not break the fast. A patient who has just had an operation is ill and makes up the day later.",
+   "src": [
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Buccal prochlorperazine",
+   "v": "ok",
+   "label": "Fast not broken if not swallowed",
+   "note": "The Islamic Fiqh Academy accepts sublingual tablets if nothing that reaches the throat is swallowed, and the same reasoning would apply to a buccal tablet. It is licensed twice a day, so it also fits Iftar and Suhoor.",
+   "src": [
+    4,
+    8
+   ]
+  },
+  {
+   "name": "Hyoscine patch",
+   "v": "ok",
+   "label": "Fast not broken",
+   "note": "The International Islamic Fiqh Academy rules that medicated patches do not break the fast.",
+   "src": [
+    8
+   ]
+  },
+  {
+   "name": "Aprepitant",
+   "v": "care",
+   "label": "After sunset only",
+   "note": "It is swallowed, with or without food. Before surgery it is given when it is needed.",
+   "src": [
+    7,
+    9
+   ]
+  }
  ],
  "ramadan_more": [
-  {"t": "**Vomiting, or not drinking after surgery:** advise not to fast, because of dehydration.", "src": [7]}
+  {
+   "t": "**Vomiting, or not drinking after surgery:** advise not to fast, because of dehydration.",
+   "src": [
+    7
+   ]
+  }
  ],
  "preg": [
-  {"name": "Ondansetron", "v": "care", "label": "Avoid in the first trimester", "note": "It is suspected of causing cleft lip and palate when used early, about 3 extra cases in 10 000 women treated. Australian category B1; old US letter B.", "src": [0, 10]},
-  {"name": "Metoclopramide", "v": "ok", "label": "Can be used", "note": "More than 1000 pregnancies show no harm. Avoid it at the very end, because the newborn can have extrapyramidal signs. Australian category A; old US letter B.", "src": [1, 11]},
-  {"name": "Dexamethasone", "v": "care", "label": "When benefit outweighs risk", "note": "It crosses the placenta readily. Australian category A by mouth, C by injection; old US letter C.", "src": [3, 12]},
-  {"name": "Cyclizine, prochlorperazine", "v": "care", "label": "Not advised", "note": "Too few human data. Prochlorperazine: avoid the first trimester above all, and watch the newborn after late use.", "src": [2, 4]},
-  {"name": "Droperidol, aprepitant, hyoscine", "v": "care", "label": "Only if clearly needed", "note": "Few or no human data.", "src": [5, 9, 13]}
+  {
+   "name": "Ondansetron",
+   "v": "care",
+   "label": "Avoid in the first trimester",
+   "note": "It is suspected of causing cleft lip and palate when used early, about 3 extra cases in 10 000 women treated. Australian category B1; old US letter B.",
+   "src": [
+    0,
+    10
+   ]
+  },
+  {
+   "name": "Metoclopramide",
+   "v": "ok",
+   "label": "Can be used",
+   "note": "More than 1000 pregnancies show no harm. Avoid it at the very end, because the newborn can have extrapyramidal signs. Australian category A; old US letter B.",
+   "src": [
+    1,
+    11
+   ]
+  },
+  {
+   "name": "Dexamethasone",
+   "v": "care",
+   "label": "When benefit outweighs risk",
+   "note": "It crosses the placenta readily. Australian category A by mouth, C by injection; old US letter C.",
+   "src": [
+    3,
+    12
+   ]
+  },
+  {
+   "name": "Cyclizine",
+   "v": "care",
+   "label": "Can be used if needed",
+   "note": "One of the first choices for sickness in pregnancy in UK guidance, and UKTIS regards these medicines as safe overall. Its own product information does not advise it. Australian category B3.",
+   "src": [
+    25,
+    26,
+    2,
+    27
+   ]
+  },
+  {
+   "name": "Prochlorperazine",
+   "v": "care",
+   "label": "Can be used if needed",
+   "note": "Tablets are a first choice for sickness in UK guidance. The buccal tablet is contraindicated in pregnancy by its product information. Use in the third trimester can cause tremor, stiffness or drowsiness in the newborn. Australian category C.",
+   "src": [
+    25,
+    28,
+    29,
+    30
+   ]
+  },
+  {
+   "name": "Droperidol, aprepitant, hyoscine",
+   "v": "care",
+   "label": "Only if clearly needed",
+   "note": "Few or no human data.",
+   "src": [
+    5,
+    9,
+    13
+   ]
+  }
  ],
  "lact": [
-  {"name": "Ondansetron", "v": "ok", "label": "Acceptable", "note": "Given at caesarean section it harmed neither babies nor milk supply. The product information still advises against breastfeeding.", "src": [0, 14]},
-  {"name": "Metoclopramide", "v": "care", "label": "Short course at most", "note": "The product information contraindicates it. Most babies receive under 10% of the mother's dose, and most studies saw no harm.", "src": [1, 15]},
-  {"name": "Dexamethasone", "v": "care", "label": "Little information", "note": "Large doses can lower the milk supply for a time. For repeated doses prednisolone is preferred.", "src": [3, 16]},
-  {"name": "Droperidol", "v": "care", "label": "Single dose only", "note": "Do not repeat it.", "src": [13]},
-  {"name": "Cyclizine, hyoscine, aprepitant", "v": "care", "label": "Another drug first", "note": "Cyclizine reaches the milk in an unknown amount. For the other two there are no useful data.", "src": [2, 5, 9]},
-  {"name": "Prochlorperazine", "v": "no", "label": "Avoid", "note": "The product information says not to use it.", "src": [4]}
+  {
+   "name": "Ondansetron",
+   "v": "ok",
+   "label": "Acceptable",
+   "note": "Given at caesarean section it harmed neither babies nor milk supply. The product information still advises against breastfeeding.",
+   "src": [
+    0,
+    14
+   ]
+  },
+  {
+   "name": "Metoclopramide",
+   "v": "care",
+   "label": "Short course at most",
+   "note": "The product information contraindicates it. Most babies receive under 10% of the mother's dose, and most studies saw no harm.",
+   "src": [
+    1,
+    15
+   ]
+  },
+  {
+   "name": "Dexamethasone",
+   "v": "care",
+   "label": "Single dose acceptable",
+   "note": "No milk levels are published, but a single dose is generally compatible. For repeated doses prednisolone is preferred. Large doses can lower the milk supply for a time.",
+   "src": [
+    3,
+    12,
+    16
+   ]
+  },
+  {
+   "name": "Droperidol",
+   "v": "care",
+   "label": "Single dose only",
+   "note": "Do not repeat it.",
+   "src": [
+    13
+   ]
+  },
+  {
+   "name": "Hyoscine patch, aprepitant",
+   "v": "care",
+   "label": "Another drug first",
+   "note": "There are no useful data for either.",
+   "src": [
+    5,
+    9
+   ]
+  },
+  {
+   "name": "Cyclizine, prochlorperazine",
+   "v": "care",
+   "label": "Occasional doses only",
+   "note": "UK guidance accepts short use with care for a healthy baby born at term. Watch for drowsiness and poor feeding. The product information is stricter and advises against use.",
+   "src": [
+    31,
+    29,
+    32
+   ]
+  }
  ],
  "cond": [
-  {"name": "G6PD deficiency", "v": "info", "label": "Not assessed", "note": "Not in the risk table of the CPIC guideline. Metoclopramide is contraindicated in another enzyme defect, NADH cytochrome b5 reductase deficiency, and after methaemoglobinaemia.", "src": [1, 17]},
-  {"name": "High blood pressure", "v": "care", "label": "Caution", "note": "Metoclopramide, cyclizine and dexamethasone ask for caution. In phaeochromocytoma metoclopramide and droperidol are contraindicated.", "src": [1, 2, 3, 13]},
-  {"name": "Diabetes", "v": "care", "label": "Check glucose after steroid", "note": "Dexamethasone can raise the glucose, so monitor closely. Ondansetron carries no caution.", "src": [0, 3]},
-  {"name": "Kidney disease", "v": "care", "label": "Reduce two of them", "note": "Metoclopramide: half the daily dose at 15 to 60 ml/min, a quarter at 15 or below. Droperidol: 0.625 mg. Ondansetron and aprepitant: no change.", "src": [0, 1, 9, 13]},
-  {"name": "Liver disease", "v": "care", "label": "Reduce or change the drug", "note": "Ondansetron: at most 8 mg a day in moderate or severe disease. Metoclopramide: half the dose in severe disease. Droperidol: 0.625 mg. Prochlorperazine is contraindicated.", "src": [0, 1, 4, 13]},
-  {"name": "Long QT", "v": "no", "label": "No droperidol, no ondansetron", "note": "Droperidol is contraindicated, as it is with low potassium, low magnesium or a pulse below 55. Avoid ondansetron in congenital long QT. Prochlorperazine and metoclopramide can also lengthen it.", "src": [0, 1, 4, 13]},
-  {"name": "Parkinson's disease", "v": "no", "label": "No dopamine blockers", "note": "Metoclopramide, prochlorperazine and droperidol are contraindicated.", "src": [1, 4, 13]},
-  {"name": "Epilepsy", "v": "no", "label": "Two are contraindicated", "note": "Metoclopramide and prochlorperazine are contraindicated. Cyclizine, droperidol and hyoscine need caution.", "src": [1, 2, 4, 5, 13]},
-  {"name": "Glaucoma", "v": "no", "label": "Two are contraindicated", "note": "Hyoscine in any glaucoma, prochlorperazine in narrow-angle glaucoma. Cyclizine and dexamethasone need caution.", "src": [2, 3, 4, 5]}
+  {
+   "name": "G6PD deficiency",
+   "v": "info",
+   "label": "Not assessed",
+   "note": "Not in the risk table of the CPIC guideline. Metoclopramide is contraindicated in another enzyme defect, NADH cytochrome b5 reductase deficiency, and after methaemoglobinaemia.",
+   "src": [
+    1,
+    17
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "care",
+   "label": "Caution",
+   "note": "Metoclopramide, cyclizine and dexamethasone ask for caution. In phaeochromocytoma metoclopramide and droperidol are contraindicated.",
+   "src": [
+    1,
+    2,
+    3,
+    13
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "care",
+   "label": "Check glucose after steroid",
+   "note": "Dexamethasone can raise the glucose, so monitor closely. Ondansetron carries no caution.",
+   "src": [
+    0,
+    3
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "care",
+   "label": "Reduce two of them",
+   "note": "Metoclopramide: half the daily dose at 15 to 60 ml/min, a quarter at 15 or below. Droperidol: 0.625 mg. Ondansetron and aprepitant: no change.",
+   "src": [
+    0,
+    1,
+    9,
+    13
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "care",
+   "label": "Reduce or change the drug",
+   "note": "Ondansetron: at most 8 mg a day in moderate or severe disease. Metoclopramide: half the dose in severe disease. Droperidol: 0.625 mg. Prochlorperazine is contraindicated.",
+   "src": [
+    0,
+    1,
+    4,
+    13
+   ]
+  },
+  {
+   "name": "Long QT",
+   "v": "no",
+   "label": "No droperidol, no ondansetron",
+   "note": "Droperidol is contraindicated, as it is with low potassium, low magnesium or a pulse below 55. Avoid ondansetron in congenital long QT. Prochlorperazine and metoclopramide can also lengthen it.",
+   "src": [
+    0,
+    1,
+    4,
+    13
+   ]
+  },
+  {
+   "name": "Parkinson's disease",
+   "v": "no",
+   "label": "No dopamine blockers",
+   "note": "Metoclopramide, prochlorperazine and droperidol are contraindicated.",
+   "src": [
+    1,
+    4,
+    13
+   ]
+  },
+  {
+   "name": "Epilepsy",
+   "v": "no",
+   "label": "Two are contraindicated",
+   "note": "Metoclopramide and prochlorperazine are contraindicated. Cyclizine, droperidol and hyoscine need caution.",
+   "src": [
+    1,
+    2,
+    4,
+    5,
+    13
+   ]
+  },
+  {
+   "name": "Glaucoma",
+   "v": "no",
+   "label": "Two are contraindicated",
+   "note": "Hyoscine in any glaucoma, prochlorperazine in narrow-angle glaucoma. Cyclizine and dexamethasone need caution.",
+   "src": [
+    2,
+    3,
+    4,
+    5
+   ]
+  }
  ],
  "cond_more": [
-  {"t": "**Enlarged prostate:** prochlorperazine is contraindicated; cyclizine and hyoscine can cause retention.", "src": [2, 4, 5]},
-  {"t": "**Severe heart failure:** caution with cyclizine.", "src": [2]},
-  {"t": "**On the contraceptive pill:** aprepitant weakens it. Use another method during treatment and for 2 months after.", "src": [9]}
+  {
+   "t": "**Enlarged prostate:** prochlorperazine is contraindicated; cyclizine and hyoscine can cause retention.",
+   "src": [
+    2,
+    4,
+    5
+   ]
+  },
+  {
+   "t": "**Severe heart failure:** caution with cyclizine.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "**On the contraceptive pill:** aprepitant weakens it. Use another method during treatment and for 2 months after.",
+   "src": [
+    9
+   ]
+  }
  ],
  "egypt": [
-  {"drug": "Ondansetron", "n": "Zofran", "co": "GlaxoSmithKline", "form": "ampoules 4 mg/2 ml", "src": [18]},
-  {"drug": "Ondansetron", "n": "Danset", "co": "Adwia", "form": "ampoules 4 mg/2 ml", "src": [19]},
-  {"drug": "Dexamethasone", "n": "Dexamethasone-MUP", "co": "Medical Union Pharmaceuticals", "form": "ampoules 8 mg/2 ml", "src": [20]},
-  {"drug": "Dexamethasone", "n": "Fortecortin", "co": "", "form": "ampoules 8 mg/2 ml", "src": [21]},
-  {"drug": "Cyclizine", "n": "Emetrex Adult", "co": "", "form": "ampoules 50 mg/ml", "src": [22]},
-  {"drug": "Prochlorperazine", "n": "Emedrotec", "co": "Eva Pharma", "form": "buccal tablets 3 mg", "src": [23]},
-  {"drug": "Metoclopramide", "n": "Primperan", "co": "Sanofi", "form": "ampoules 10 mg/2 ml", "src": [24]}
+  {
+   "drug": "Ondansetron",
+   "n": "Zofran",
+   "co": "GlaxoSmithKline",
+   "form": "ampoules 4 mg/2 ml",
+   "src": [
+    18
+   ]
+  },
+  {
+   "drug": "Ondansetron",
+   "n": "Danset",
+   "co": "Adwia",
+   "form": "ampoules 4 mg/2 ml",
+   "src": [
+    19
+   ]
+  },
+  {
+   "drug": "Dexamethasone",
+   "n": "Dexamethasone-MUP",
+   "co": "Medical Union Pharmaceuticals",
+   "form": "ampoules 8 mg/2 ml",
+   "src": [
+    20
+   ]
+  },
+  {
+   "drug": "Dexamethasone",
+   "n": "Fortecortin",
+   "co": "",
+   "form": "ampoules 8 mg/2 ml",
+   "src": [
+    21
+   ]
+  },
+  {
+   "drug": "Cyclizine",
+   "n": "Emetrex Adult",
+   "co": "",
+   "form": "ampoules 50 mg/ml",
+   "src": [
+    22
+   ]
+  },
+  {
+   "drug": "Prochlorperazine",
+   "n": "Emedrotec",
+   "co": "Eva Pharma",
+   "form": "buccal tablets 3 mg",
+   "src": [
+    23
+   ]
+  },
+  {
+   "drug": "Metoclopramide",
+   "n": "Primperan",
+   "co": "Sanofi",
+   "form": "ampoules 10 mg/2 ml",
+   "src": [
+    24
+   ]
+  }
  ],
- "egypt_note": "No Egyptian brand of droperidol, aprepitant or the hyoscine patch could be confirmed.",
- "glance": {"Pregnancy": "Metoclopramide can be used; avoid ondansetron in the first trimester", "Breastfeeding": "Ondansetron is acceptable; avoid prochlorperazine", "Ramadan": "Theatre drugs, never delayed for the fast; injections and patches do not break it"},
+ "egypt_note": "No Egyptian brand of droperidol, aprepitant or the hyoscine patch could be confirmed. Cyclizine ampoules are listed both as 50 mg/ml (Emetrex Adult) and as 37.55 mg/ml (Emetrex-N): read the label before working out the dose.",
+ "glance": {
+  "Pregnancy": "Metoclopramide can be used; avoid ondansetron in the first trimester",
+  "Breastfeeding": "Ondansetron is acceptable; cyclizine or prochlorperazine for occasional doses only",
+  "Ramadan": "Theatre drugs, never delayed for the fast; injections, patches and a buccal tablet do not break it"
+ },
  "fix": [
-  {"old": "- **Dose:** 10 mg up to three times daily, for up to 5 days.", "new": "- **Dose:** 10 mg up to three times daily, for up to 5 days (48 hours at most for established vomiting after surgery).", "why": "The UK injection information limits treatment of established postoperative vomiting to 48 hours.", "src": [1]}
+  {
+   "old": "- **Dose:** 10 mg up to three times daily, for up to 5 days.",
+   "new": "- **Dose:** 10 mg up to three times daily, for up to 5 days (48 hours at most for established vomiting after surgery).",
+   "why": "The UK injection information limits treatment of established postoperative vomiting to 48 hours.",
+   "src": [
+    1
+   ]
+  }
  ],
  "absorb": [],
  "sources": [
-  {"title": "Ondansetron 2 mg/ml injection, SmPC (hameln), emc", "url": "https://www.medicines.org.uk/emc/product/101465/smpc", "opened": true},
-  {"title": "Metoclopramide 5 mg/ml injection, SmPC (Advanz), emc", "url": "https://medicines.org.uk/emc/product/6594/smpc", "opened": true},
-  {"title": "Cyclizine 50 mg/ml injection, SmPC (hameln), emc", "url": "https://www.medicines.org.uk/emc/product/9275/smpc", "opened": true},
-  {"title": "Dexamethasone 3.3 mg/ml injection, SmPC (hameln), emc", "url": "https://www.medicines.org.uk/emc/product/4659/smpc", "opened": true},
-  {"title": "Prochlorperazine 3 mg buccal tablets (Buccastem), SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/5227/smpc", "opened": true},
-  {"title": "Scopoderm 1.5 mg patch, product information (Baxter), emc", "url": "https://www.medicines.org.uk/emc/product/13379/smpc", "opened": true},
-  {"title": "Dar al-Ifta al-Misriyyah: injections and fasting (12661)", "url": "https://www.dar-alifta.org/ar/fatwa/details/12661", "opened": true},
-  {"title": "Aadil et al., BMJ 2004", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001", "opened": true},
-  {"title": "International Islamic Fiqh Academy, resolution 93 (1997)", "url": "https://iifa-aifi.org/en/32535.html", "opened": true},
-  {"title": "Aprepitant 125 mg and 80 mg capsules, SmPC (Zentiva), emc", "url": "https://www.medicines.org.uk/emc/product/10289/smpc", "opened": true},
-  {"title": "Drugs.com pregnancy: ondansetron (TGA B1, old FDA B)", "url": "https://www.drugs.com/pregnancy/ondansetron.html", "opened": true},
-  {"title": "Drugs.com pregnancy: metoclopramide (TGA A, old FDA B)", "url": "https://www.drugs.com/pregnancy/metoclopramide.html", "opened": true},
-  {"title": "Drugs.com pregnancy: dexamethasone (TGA C by injection, old FDA C)", "url": "https://www.drugs.com/pregnancy/dexamethasone.html", "opened": true},
-  {"title": "Droperidol 2.5 mg/ml injection, SmPC (Panpharma), emc", "url": "https://www.medicines.org.uk/emc/product/7310/smpc", "opened": true},
-  {"title": "LactMed: ondansetron (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/ondansetron.html", "opened": true},
-  {"title": "LactMed: metoclopramide (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/metoclopramide.html", "opened": true},
-  {"title": "LactMed: dexamethasone (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/dexamethasone.html", "opened": true},
-  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
-  {"title": "Vezeeta Egypt: Zofran", "url": "https://www.vezeeta.com/en-eg/pharmacy/zofran-4-mg-2-ml-5-ampoule-for-i-v-i-m-injection", "opened": true},
-  {"title": "Vezeeta Egypt: Danset", "url": "https://www.vezeeta.com/en-eg/pharmacy/danset-4-mg-2-ml-3-ampoule", "opened": true},
-  {"title": "Vezeeta Egypt: Dexamethasone-MUP", "url": "https://www.vezeeta.com/en-eg/pharmacy/dexamethasone-mup-8-mg-2-ml-5-ampoule", "opened": true},
-  {"title": "Vezeeta Egypt: Fortecortin", "url": "https://www.vezeeta.com/en-eg/pharmacy/fortecortin-8-mg-2-ml-3-ampoule-for-i-v-i-m-injection", "opened": true},
-  {"title": "Vezeeta Egypt: Emetrex Adult", "url": "https://www.vezeeta.com/en-eg/pharmacy/emetrex-adult-50-mg-ml-3-ampoule", "opened": true},
-  {"title": "Vezeeta Egypt: Emedrotec", "url": "https://www.vezeeta.com/en-eg/pharmacy/emedrotec-3-mg-20-buccal-bioadhesive-tablet", "opened": true},
-  {"title": "Vezeeta Egypt: Primperan", "url": "https://www.vezeeta.com/en-eg/pharmacy/primperan-10-mg-2-ml-12-ampoule", "opened": true}
+  {
+   "title": "Ondansetron 2 mg/ml injection, SmPC (hameln), emc",
+   "url": "https://www.medicines.org.uk/emc/product/101465/smpc",
+   "opened": true
+  },
+  {
+   "title": "Metoclopramide 5 mg/ml injection, SmPC (Advanz), emc",
+   "url": "https://medicines.org.uk/emc/product/6594/smpc",
+   "opened": true
+  },
+  {
+   "title": "Cyclizine 50 mg/ml injection, SmPC (hameln), emc",
+   "url": "https://www.medicines.org.uk/emc/product/9275/smpc",
+   "opened": true
+  },
+  {
+   "title": "Dexamethasone 3.3 mg/ml injection, SmPC (hameln), emc",
+   "url": "https://www.medicines.org.uk/emc/product/4659/smpc",
+   "opened": true
+  },
+  {
+   "title": "Prochlorperazine 3 mg buccal tablets (Buccastem), SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/5227/smpc",
+   "opened": true
+  },
+  {
+   "title": "Scopoderm 1.5 mg patch, product information (Baxter), emc",
+   "url": "https://www.medicines.org.uk/emc/product/13379/smpc",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta al-Misriyyah: injections and fasting (12661)",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/12661",
+   "opened": true
+  },
+  {
+   "title": "Aadil et al., BMJ 2004",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001",
+   "opened": true
+  },
+  {
+   "title": "International Islamic Fiqh Academy, resolution 93 (1997)",
+   "url": "https://iifa-aifi.org/en/32535.html",
+   "opened": true
+  },
+  {
+   "title": "Aprepitant 125 mg and 80 mg capsules, SmPC (Zentiva), emc",
+   "url": "https://www.medicines.org.uk/emc/product/10289/smpc",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: ondansetron (TGA B1, old FDA B)",
+   "url": "https://www.drugs.com/pregnancy/ondansetron.html",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: metoclopramide (TGA A, old FDA B)",
+   "url": "https://www.drugs.com/pregnancy/metoclopramide.html",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: dexamethasone (TGA C by injection, old FDA C)",
+   "url": "https://www.drugs.com/pregnancy/dexamethasone.html",
+   "opened": true
+  },
+  {
+   "title": "Droperidol 2.5 mg/ml injection, SmPC (Panpharma), emc",
+   "url": "https://www.medicines.org.uk/emc/product/7310/smpc",
+   "opened": true
+  },
+  {
+   "title": "LactMed: ondansetron (Drugs.com copy)",
+   "url": "https://www.drugs.com/breastfeeding/ondansetron.html",
+   "opened": true
+  },
+  {
+   "title": "LactMed: metoclopramide (Drugs.com copy)",
+   "url": "https://www.drugs.com/breastfeeding/metoclopramide.html",
+   "opened": true
+  },
+  {
+   "title": "LactMed: dexamethasone (Drugs.com copy)",
+   "url": "https://www.drugs.com/breastfeeding/dexamethasone.html",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "Vezeeta Egypt: Zofran",
+   "url": "https://www.vezeeta.com/en-eg/pharmacy/zofran-4-mg-2-ml-5-ampoule-for-i-v-i-m-injection",
+   "opened": true
+  },
+  {
+   "title": "Vezeeta Egypt: Danset",
+   "url": "https://www.vezeeta.com/en-eg/pharmacy/danset-4-mg-2-ml-3-ampoule",
+   "opened": true
+  },
+  {
+   "title": "Vezeeta Egypt: Dexamethasone-MUP",
+   "url": "https://www.vezeeta.com/en-eg/pharmacy/dexamethasone-mup-8-mg-2-ml-5-ampoule",
+   "opened": true
+  },
+  {
+   "title": "Vezeeta Egypt: Fortecortin",
+   "url": "https://www.vezeeta.com/en-eg/pharmacy/fortecortin-8-mg-2-ml-3-ampoule-for-i-v-i-m-injection",
+   "opened": true
+  },
+  {
+   "title": "Vezeeta Egypt: Emetrex Adult",
+   "url": "https://www.vezeeta.com/en-eg/pharmacy/emetrex-adult-50-mg-ml-3-ampoule",
+   "opened": true
+  },
+  {
+   "title": "Vezeeta Egypt: Emedrotec",
+   "url": "https://www.vezeeta.com/en-eg/pharmacy/emedrotec-3-mg-20-buccal-bioadhesive-tablet",
+   "opened": true
+  },
+  {
+   "title": "Vezeeta Egypt: Primperan",
+   "url": "https://www.vezeeta.com/en-eg/pharmacy/primperan-10-mg-2-ml-12-ampoule",
+   "opened": true
+  },
+  {
+   "title": "NHS SPS: nausea and vomiting, treatment during pregnancy",
+   "url": "https://sps.nhs.uk/?p=71620",
+   "opened": true
+  },
+  {
+   "title": "UKTIS bumps: medicines for nausea and vomiting, including cyclizine",
+   "url": "https://www.medicinesinpregnancy.org/leaflets-a-z/cyclizine/",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: cyclizine (TGA B3)",
+   "url": "https://www.drugs.com/pregnancy/cyclizine.html",
+   "opened": true
+  },
+  {
+   "title": "Prochlorperazine 3 mg buccal tablets, SmPC (Alliance), emc",
+   "url": "https://www.medicines.org.uk/emc/product/478/smpc",
+   "opened": true
+  },
+  {
+   "title": "Stemetil (prochlorperazine) 5 mg tablets, SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/101210/smpc",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: prochlorperazine (TGA C)",
+   "url": "https://www.drugs.com/pregnancy/prochlorperazine.html",
+   "opened": true
+  },
+  {
+   "title": "NHS SPS: treating nausea during breastfeeding",
+   "url": "https://sps.nhs.uk/articles/treating-nausea-during-breastfeeding/",
+   "opened": true
+  },
+  {
+   "title": "Phenergan (promethazine) 25 mg tablets, SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/5588/smpc",
+   "opened": true
+  }
  ],
  "unsure": [
   "Prochlorperazine injection: only the buccal tablet information was opened, so nothing is said on the intramuscular technique.",
   "The Scopoderm page gave patient leaflet text, not numbered sections."
  ],
  "checked": [
-  {"was": "**Metoclopramide:** into a vein over at least 3 minutes, with at least 6 hours between doses, even if a dose was vomited.", "now": "**Metoclopramide:** into a vein over at least 3 minutes, with at least 6 hours between doses, even if a dose was vomited. For established vomiting after surgery, 48 hours at most.", "why": "The product information sets 48 hours for this use; the page gives only the general 5 days.", "src": [1]},
-  {"was": "**Hyoscine patch:** on dry hairless skin behind the ear, 5 to 6 hours before it is needed, for up to 3 days. Do not cut it. Wash the hands afterwards, and take it off before MRI.", "now": "**Hyoscine patch:** on dry hairless skin behind the ear, 5 to 6 hours before it is needed, for up to 3 days. Do not cut it. Wash the hands afterwards, and take it off before a scan such as MRI, because one layer is aluminium.", "why": "The source speaks of any medical scan and gives the reason.", "src": [5]},
-  {"was": "Ondansetron [care] Avoid in the first trimester: It is suspected of causing cleft lip and palate when used early. Australian category B1; old US letter B.", "now": "Ondansetron [care] Avoid in the first trimester: It is suspected of causing cleft lip and palate when used early, about 3 extra cases in 10 000 women treated. Australian category B1; old US letter B.", "why": "Add the size of the risk, which was confirmed.", "src": [0]},
-  {"was": "Dexamethasone [care] When benefit outweighs risk: It crosses the placenta readily. Australian category C by injection; old US letter C.", "now": "Dexamethasone [care] When benefit outweighs risk: It crosses the placenta readily. Australian category A by mouth, C by injection; old US letter C.", "why": "The source gives two letters by route.", "src": [12]},
-  {"was": "G6PD deficiency [info] Not assessed: None of them is among the drugs assessed in the CPIC guideline. Metoclopramide is contraindicated in another enzyme defect, NADH cytochrome b5 reductase deficiency, and after methaemoglobinaemia.", "now": "G6PD deficiency [info] Not assessed: Not in the risk table of the CPIC guideline. Metoclopramide is contraindicated in another enzyme defect, NADH cytochrome b5 reductase deficiency, and after methaemoglobinaemia.", "why": "Agreed wording.", "src": [1, 17]},
-  {"was": "- **Dose:** 10 mg up to three times daily, for up to 5 days.", "now": "- **Dose:** 10 mg up to three times daily, for up to 5 days (48 hours at most for established vomiting after surgery).", "why": "New fix.", "src": [1]}
+  {
+   "was": "**Metoclopramide:** into a vein over at least 3 minutes, with at least 6 hours between doses, even if a dose was vomited.",
+   "now": "**Metoclopramide:** into a vein over at least 3 minutes, with at least 6 hours between doses, even if a dose was vomited. For established vomiting after surgery, 48 hours at most.",
+   "why": "The product information sets 48 hours for this use; the page gives only the general 5 days.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "was": "**Hyoscine patch:** on dry hairless skin behind the ear, 5 to 6 hours before it is needed, for up to 3 days. Do not cut it. Wash the hands afterwards, and take it off before MRI.",
+   "now": "**Hyoscine patch:** on dry hairless skin behind the ear, 5 to 6 hours before it is needed, for up to 3 days. Do not cut it. Wash the hands afterwards, and take it off before a scan such as MRI, because one layer is aluminium.",
+   "why": "The source speaks of any medical scan and gives the reason.",
+   "src": [
+    5
+   ]
+  },
+  {
+   "was": "Ondansetron [care] Avoid in the first trimester: It is suspected of causing cleft lip and palate when used early. Australian category B1; old US letter B.",
+   "now": "Ondansetron [care] Avoid in the first trimester: It is suspected of causing cleft lip and palate when used early, about 3 extra cases in 10 000 women treated. Australian category B1; old US letter B.",
+   "why": "Add the size of the risk, which was confirmed.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "was": "Dexamethasone [care] When benefit outweighs risk: It crosses the placenta readily. Australian category C by injection; old US letter C.",
+   "now": "Dexamethasone [care] When benefit outweighs risk: It crosses the placenta readily. Australian category A by mouth, C by injection; old US letter C.",
+   "why": "The source gives two letters by route.",
+   "src": [
+    12
+   ]
+  },
+  {
+   "was": "G6PD deficiency [info] Not assessed: None of them is among the drugs assessed in the CPIC guideline. Metoclopramide is contraindicated in another enzyme defect, NADH cytochrome b5 reductase deficiency, and after methaemoglobinaemia.",
+   "now": "G6PD deficiency [info] Not assessed: Not in the risk table of the CPIC guideline. Metoclopramide is contraindicated in another enzyme defect, NADH cytochrome b5 reductase deficiency, and after methaemoglobinaemia.",
+   "why": "Agreed wording.",
+   "src": [
+    1,
+    17
+   ]
+  },
+  {
+   "was": "- **Dose:** 10 mg up to three times daily, for up to 5 days.",
+   "now": "- **Dose:** 10 mg up to three times daily, for up to 5 days (48 hours at most for established vomiting after surgery).",
+   "why": "New fix.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "was": "Iftar and Suhoor",
+   "now": "Fast not broken if not swallowed",
+   "why": "agrees with dr_vsupp",
+   "src": [
+    4,
+    8
+   ]
+  },
+  {
+   "was": "Cyclizine, prochlorperazine: Not advised",
+   "now": "Can be used if needed (one row each)",
+   "why": "dr_vsupp, with the NHS SPS and UKTIS sources",
+   "src": [
+    25,
+    26,
+    2,
+    27
+   ]
+  },
+  {
+   "was": "Prochlorperazine: Avoid; cyclizine: another drug first",
+   "now": "Occasional doses only",
+   "why": "dr_vsupp, NHS SPS",
+   "src": [
+    31,
+    29,
+    32
+   ]
+  }
  ]
 }

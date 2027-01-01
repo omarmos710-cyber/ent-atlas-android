@@ -1,70 +1,365 @@
 {
  "id": "dr_rev",
  "admin": [
-  {"t": "**PCC:** make it up with the solvent supplied, at room temperature. Start at 1 ml a minute and do not exceed 8 ml a minute (0.12 ml/kg a minute). Count the pulse, and slow down or stop if it rises sharply.", "src": [0, 1]},
-  {"t": "**Vitamin K into a vein:** dilute in 5% glucose and give it slowly (one NHS guideline: 20 ml over 3 to 5 minutes). Never into a muscle in an anticoagulated patient, because of haematoma. Read the route on the ampoule: some sold in Egypt are labelled for the muscle.", "src": [1, 2, 3]},
-  {"t": "**Vitamin K by mouth:** draw the dose from an ampoule marked for oral use into an oral syringe and dilute it in juice or water.", "src": [1, 4]},
-  {"t": "**Idarucizumab:** two vials one after the other, each over 5 to 10 minutes or as a bolus. Flush the line with sodium chloride 0.9% before and after, and run nothing else through it.", "src": [5]},
-  {"t": "**Protamine:** slowly over about 10 minutes, at most 50 mg a dose, with resuscitation equipment ready. Fast injection causes severe hypotension. Repeat the aPTT or ACT after 5 to 15 minutes; rebound bleeding can come up to 18 hours later.", "src": [6]},
-  {"t": "**Repeat the INR** straight after PCC and again at 4 to 6 hours.", "src": [1]}
+  {
+   "t": "**PCC:** make it up with the solvent supplied, at room temperature. Start at 1 ml a minute and do not exceed 8 ml a minute (0.12 ml/kg a minute). Count the pulse, and slow down or stop if it rises sharply.",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "t": "**Vitamin K into a vein:** dilute in 5% glucose and give it slowly (one NHS guideline: 20 ml over 3 to 5 minutes). Never into a muscle in an anticoagulated patient, because of haematoma. Read the route on the ampoule: some sold in Egypt are labelled for the muscle.",
+   "src": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "t": "**Vitamin K by mouth:** draw the dose from an ampoule marked for oral use into an oral syringe and dilute it in juice or water.",
+   "src": [
+    1,
+    4
+   ]
+  },
+  {
+   "t": "**Idarucizumab:** two vials one after the other, each over 5 to 10 minutes or as a bolus. Flush the line with sodium chloride 0.9% before and after, and run nothing else through it.",
+   "src": [
+    5
+   ]
+  },
+  {
+   "t": "**Protamine:** slowly over about 10 minutes, at most 50 mg a dose, with resuscitation equipment ready. Fast injection causes severe hypotension. Repeat the aPTT or ACT after 5 to 15 minutes; rebound bleeding can come up to 18 hours later.",
+   "src": [
+    6
+   ]
+  },
+  {
+   "t": "**Repeat the INR** straight after PCC and again at 4 to 6 hours.",
+   "src": [
+    1
+   ]
+  }
  ],
  "ramadan": [
-  {"name": "", "v": "info", "label": "Do not delay for the fast", "note": "Major bleeding is an emergency: treat at once. Injections into a vein do not themselves break the fast, but the patient is ill, should not fast, and makes up the days later.", "src": [7, 8]}
+  {
+   "name": "",
+   "v": "info",
+   "label": "Do not delay for the fast",
+   "note": "Major bleeding is an emergency: treat at once. Injections into a vein do not themselves break the fast, but the patient is ill, should not fast, and makes up the days later.",
+   "src": [
+    7,
+    8
+   ]
+  }
  ],
  "ramadan_more": [
-  {"t": "**Oral vitamin K for a high INR without bleeding:** it is swallowed, so it breaks the fast. Do not hold back a needed dose until sunset without a plan for the INR.", "src": [1, 8]}
+  {
+   "t": "**Oral vitamin K for a high INR without bleeding:** it is swallowed, so it breaks the fast. Do not hold back a needed dose until sunset without a plan for the INR.",
+   "src": [
+    1,
+    8
+   ]
+  }
  ],
  "preg": [
-  {"name": "PCC", "v": "care", "label": "Only if clearly needed", "note": "Safety in pregnancy is not established.", "src": [0]},
-  {"name": "Vitamin K", "v": "care", "label": "When benefit outweighs risk", "note": "No controlled data. Avoid ampoules that contain benzyl alcohol. Old US letter C.", "src": [2, 9]},
-  {"name": "Idarucizumab", "v": "care", "label": "When benefit outweighs risk", "note": "No data in pregnancy. Australian category B2.", "src": [5, 10]},
-  {"name": "Protamine", "v": "care", "label": "Only if clearly needed", "note": "No controlled data. Old US letter C.", "src": [6, 11]}
+  {
+   "name": "PCC",
+   "v": "care",
+   "label": "Only if clearly needed",
+   "note": "Safety in pregnancy is not established.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Vitamin K",
+   "v": "care",
+   "label": "When benefit outweighs risk",
+   "note": "No controlled data. Avoid ampoules that contain benzyl alcohol. Old US letter C.",
+   "src": [
+    2,
+    9
+   ]
+  },
+  {
+   "name": "Idarucizumab",
+   "v": "care",
+   "label": "When benefit outweighs risk",
+   "note": "No data in pregnancy. Australian category B2.",
+   "src": [
+    5,
+    10
+   ]
+  },
+  {
+   "name": "Protamine",
+   "v": "care",
+   "label": "Only if clearly needed",
+   "note": "No controlled data. Old US letter C.",
+   "src": [
+    6,
+    11
+   ]
+  }
  ],
  "lact": [
-  {"name": "Vitamin K", "v": "ok", "label": "Compatible", "note": "It is a normal part of milk. The newborn still needs its own dose at birth.", "src": [9, 12]},
-  {"name": "PCC, idarucizumab, protamine", "v": "info", "label": "No data", "note": "It is not known whether they reach the milk. Use them when the mother needs them.", "src": [0, 5, 6, 10, 11]}
+  {
+   "name": "Vitamin K",
+   "v": "ok",
+   "label": "Compatible",
+   "note": "It is a normal part of milk. The newborn still needs its own dose at birth.",
+   "src": [
+    9,
+    12
+   ]
+  },
+  {
+   "name": "PCC, idarucizumab, protamine",
+   "v": "info",
+   "label": "No data",
+   "note": "It is not known whether they reach the milk. Use them when the mother needs them.",
+   "src": [
+    0,
+    5,
+    6,
+    10,
+    11
+   ]
+  }
  ],
  "cond": [
-  {"name": "G6PD deficiency", "v": "ok", "label": "Low risk", "note": "CPIC rates vitamin K as low to no risk. The others were not assessed, and their product information gives no warning.", "src": [0, 5, 6, 13]},
-  {"name": "High blood pressure", "v": "ok", "label": "Suitable", "note": "The product information gives no caution. A rise in pressure is an uncommon reaction to PCC.", "src": [0, 2, 5, 6]},
-  {"name": "Diabetes", "v": "care", "label": "Ask about protamine insulin", "note": "Patients on insulin that contains protamine are more likely to react to protamine. The others carry no caution.", "src": [0, 2, 5, 6]},
-  {"name": "Kidney disease", "v": "ok", "label": "No dose change", "note": "Idarucizumab needs no adjustment. The product information of the others gives none.", "src": [0, 2, 5, 6]},
-  {"name": "Liver disease", "v": "care", "label": "Watch for clots and INR", "note": "PCC carries a higher risk of thrombosis in liver disease. After vitamin K in severe disease, follow the INR closely.", "src": [0, 2]},
-  {"name": "Past heparin thrombocytopenia", "v": "no", "label": "Octaplex contraindicated", "note": "A history of heparin-induced thrombocytopenia rules it out, and so does heparin allergy.", "src": [0]},
-  {"name": "Coronary heart disease", "v": "care", "label": "Risk of clots", "note": "Watch closely for thrombosis and disseminated intravascular coagulation after PCC.", "src": [0]},
-  {"name": "Fish allergy or vasectomy", "v": "care", "label": "Be ready for anaphylaxis", "note": "Both make a reaction to protamine more likely, and so does earlier protamine exposure at heart surgery.", "src": [6]},
-  {"name": "Hereditary fructose intolerance", "v": "care", "label": "Weigh the risk", "note": "A dose of idarucizumab holds 4 g of sorbitol. Watch closely for 24 hours.", "src": [5]}
+  {
+   "name": "G6PD deficiency",
+   "v": "ok",
+   "label": "Low risk",
+   "note": "CPIC rates vitamin K as low to no risk. The others are not in its risk table, and their product information gives no warning.",
+   "src": [
+    0,
+    5,
+    6,
+    13
+   ]
+  },
+  {
+   "name": "High blood pressure",
+   "v": "ok",
+   "label": "Suitable",
+   "note": "The product information gives no caution. A rise in pressure is an uncommon reaction to PCC.",
+   "src": [
+    0,
+    2,
+    5,
+    6
+   ]
+  },
+  {
+   "name": "Diabetes",
+   "v": "care",
+   "label": "Ask about protamine insulin",
+   "note": "Patients on insulin that contains protamine are more likely to react to protamine. The others carry no caution.",
+   "src": [
+    0,
+    2,
+    5,
+    6
+   ]
+  },
+  {
+   "name": "Kidney disease",
+   "v": "ok",
+   "label": "No dose change",
+   "note": "Idarucizumab needs no adjustment. The product information of the others gives none.",
+   "src": [
+    0,
+    2,
+    5,
+    6
+   ]
+  },
+  {
+   "name": "Liver disease",
+   "v": "care",
+   "label": "Watch for clots and INR",
+   "note": "PCC carries a higher risk of thrombosis in liver disease. After vitamin K in severe disease, follow the INR closely.",
+   "src": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "Past heparin thrombocytopenia",
+   "v": "no",
+   "label": "Octaplex contraindicated",
+   "note": "A history of heparin-induced thrombocytopenia rules it out, and so does heparin allergy.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Coronary heart disease",
+   "v": "care",
+   "label": "Risk of clots",
+   "note": "Watch closely for thrombosis and disseminated intravascular coagulation after PCC.",
+   "src": [
+    0
+   ]
+  },
+  {
+   "name": "Fish allergy or vasectomy",
+   "v": "care",
+   "label": "Be ready for anaphylaxis",
+   "note": "Both make a reaction to protamine more likely, and so does earlier protamine exposure at heart surgery.",
+   "src": [
+    6
+   ]
+  },
+  {
+   "name": "Hereditary fructose intolerance",
+   "v": "care",
+   "label": "Weigh the risk",
+   "note": "A dose of idarucizumab holds 4 g of sorbitol. Watch closely for 24 hours.",
+   "src": [
+    5
+   ]
+  }
  ],
  "cond_more": [
-  {"t": "**Mechanical heart valve:** avoid vitamin K unless the bleeding is major, because the valve may clot.", "src": [2]}
+  {
+   "t": "**Mechanical heart valve:** avoid vitamin K unless the bleeding is major, because the valve may clot.",
+   "src": [
+    2
+   ]
+  }
  ],
  "egypt": [
-  {"drug": "Vitamin K", "n": "Konakion MM", "co": "", "form": "ampoules 10 mg/ml, for the vein or by mouth", "src": [4]},
-  {"drug": "Vitamin K", "n": "Amri-K", "co": "Amriya", "form": "ampoules 10 mg/ml; listed for the muscle, so check the label", "src": [3]},
-  {"drug": "Vitamin K", "n": "Haemokion", "co": "", "form": "ampoules 10 mg/ml", "src": [14]},
-  {"drug": "Protamine", "n": "Protam", "co": "EIPICO", "form": "injection 10 mg and 20 mg", "src": [15]}
+  {
+   "drug": "Vitamin K",
+   "n": "Konakion MM",
+   "co": "",
+   "form": "ampoules 10 mg/ml, for the vein or by mouth",
+   "src": [
+    4
+   ]
+  },
+  {
+   "drug": "Vitamin K",
+   "n": "Amri-K",
+   "co": "Amriya",
+   "form": "ampoules 10 mg/ml; listed for the muscle, so check the label",
+   "src": [
+    3
+   ]
+  },
+  {
+   "drug": "Vitamin K",
+   "n": "Haemokion",
+   "co": "",
+   "form": "ampoules 10 mg/ml",
+   "src": [
+    14
+   ]
+  },
+  {
+   "drug": "Protamine",
+   "n": "Protam",
+   "co": "EIPICO",
+   "form": "injection 10 mg and 20 mg",
+   "src": [
+    15
+   ]
+  }
  ],
  "egypt_note": "No Egyptian brand of four-factor PCC or idarucizumab could be confirmed: ask the blood bank or haematology unit in advance what is available.",
- "glance": {"Pregnancy": "When clearly needed; do not withhold in life-threatening bleeding", "Breastfeeding": "Vitamin K is compatible; no data for the others", "Ramadan": "Emergency treatment, never delayed for the fast"},
+ "glance": {
+  "Pregnancy": "When clearly needed; do not withhold in life-threatening bleeding",
+  "Breastfeeding": "Vitamin K is compatible; no data for the others",
+  "Ramadan": "Emergency treatment, never delayed for the fast"
+ },
  "fix": [],
  "absorb": [],
  "sources": [
-  {"title": "Octaplex (four-factor PCC), SmPC (Octapharma), emc", "url": "https://www.medicines.org.uk/emc/product/6566/smpc", "opened": true},
-  {"title": "HSC Northern Ireland, Southern Trust: warfarin reversal guideline", "url": "https://southernguidelines.hscni.net/download/85/haemotology/2032/anticoagulation-warfarin-reversal-guidelines.pdf", "opened": true},
-  {"title": "Konakion MM 10 mg/ml, SmPC (Neon), emc", "url": "https://www.medicines.org.uk/emc/product/9755/smpc", "opened": true},
-  {"title": "Vezeeta Egypt: Amri-K ampoules", "url": "https://www.vezeeta.com/en-eg/pharmacy/amri-k-10-mg-ml-5-ampoule-i-m", "opened": true},
-  {"title": "Vezeeta Egypt: Konakion MM ampoules", "url": "https://www.vezeeta.com/en-eg/pharmacy/konakion-mm-10-mg-ml-5-ampoule-i-v-oral", "opened": true},
-  {"title": "Idarucizumab (Praxbind), SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/5073/smpc", "opened": true},
-  {"title": "Protamine sulfate (Prosulf) 10 mg/ml, SmPC, emc", "url": "https://www.medicines.org.uk/emc/product/8/smpc", "opened": true},
-  {"title": "Dar al-Ifta al-Misriyyah: injections and fasting (12661)", "url": "https://www.dar-alifta.org/ar/fatwa/details/12661", "opened": true},
-  {"title": "Aadil et al., BMJ 2004", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001", "opened": true},
-  {"title": "Drugs.com pregnancy: phytonadione (old FDA C)", "url": "https://www.drugs.com/pregnancy/phytonadione.html", "opened": true},
-  {"title": "Drugs.com pregnancy: idarucizumab (TGA B2)", "url": "https://www.drugs.com/pregnancy/idarucizumab.html", "opened": true},
-  {"title": "Drugs.com pregnancy: protamine (old FDA C)", "url": "https://www.drugs.com/pregnancy/protamine.html", "opened": true},
-  {"title": "LactMed: vitamin K (Drugs.com copy)", "url": "https://www.drugs.com/breastfeeding/vitamin-k.html", "opened": true},
-  {"title": "CPIC guideline, G6PD, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211", "opened": true},
-  {"title": "Vezeeta Egypt: Haemokion ampoules", "url": "https://www.vezeeta.com/en-eg/pharmacy/haemokion-10-mg-ml-3-ampoule", "opened": true},
-  {"title": "Protam, EIPICO", "url": "https://www.cphi-online.com/product/protamprotamine-sulphate/", "opened": true}
+  {
+   "title": "Octaplex (four-factor PCC), SmPC (Octapharma), emc",
+   "url": "https://www.medicines.org.uk/emc/product/6566/smpc",
+   "opened": true
+  },
+  {
+   "title": "HSC Northern Ireland, Southern Trust: warfarin reversal guideline",
+   "url": "https://southernguidelines.hscni.net/download/85/haemotology/2032/anticoagulation-warfarin-reversal-guidelines.pdf",
+   "opened": true
+  },
+  {
+   "title": "Konakion MM 10 mg/ml, SmPC (Neon), emc",
+   "url": "https://www.medicines.org.uk/emc/product/9755/smpc",
+   "opened": true
+  },
+  {
+   "title": "Vezeeta Egypt: Amri-K ampoules",
+   "url": "https://www.vezeeta.com/en-eg/pharmacy/amri-k-10-mg-ml-5-ampoule-i-m",
+   "opened": true
+  },
+  {
+   "title": "Vezeeta Egypt: Konakion MM ampoules",
+   "url": "https://www.vezeeta.com/en-eg/pharmacy/konakion-mm-10-mg-ml-5-ampoule-i-v-oral",
+   "opened": true
+  },
+  {
+   "title": "Idarucizumab (Praxbind), SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/5073/smpc",
+   "opened": true
+  },
+  {
+   "title": "Protamine sulfate (Prosulf) 10 mg/ml, SmPC, emc",
+   "url": "https://www.medicines.org.uk/emc/product/8/smpc",
+   "opened": true
+  },
+  {
+   "title": "Dar al-Ifta al-Misriyyah: injections and fasting (12661)",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/12661",
+   "opened": true
+  },
+  {
+   "title": "Aadil et al., BMJ 2004",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC521001",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: phytonadione (old FDA C)",
+   "url": "https://www.drugs.com/pregnancy/phytonadione.html",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: idarucizumab (TGA B2)",
+   "url": "https://www.drugs.com/pregnancy/idarucizumab.html",
+   "opened": true
+  },
+  {
+   "title": "Drugs.com pregnancy: protamine (old FDA C)",
+   "url": "https://www.drugs.com/pregnancy/protamine.html",
+   "opened": true
+  },
+  {
+   "title": "LactMed: vitamin K (Drugs.com copy)",
+   "url": "https://www.drugs.com/breastfeeding/vitamin-k.html",
+   "opened": true
+  },
+  {
+   "title": "CPIC guideline, G6PD, 2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211",
+   "opened": true
+  },
+  {
+   "title": "Vezeeta Egypt: Haemokion ampoules",
+   "url": "https://www.vezeeta.com/en-eg/pharmacy/haemokion-10-mg-ml-3-ampoule",
+   "opened": true
+  },
+  {
+   "title": "Protam, EIPICO",
+   "url": "https://www.cphi-online.com/product/protamprotamine-sulphate/",
+   "opened": true
+  }
  ],
  "unsure": [
   "The route of Amri-K is taken from the name of the product page (i.m.); its leaflet was not opened.",
@@ -72,7 +367,21 @@
   "Protam: volume of the 10 mg and 20 mg sizes, so the strength per ml, was not confirmed."
  ],
  "checked": [
-  {"was": "Amri-K: ampoules 10 mg/ml, listed for the muscle", "now": "Amri-K: ampoules 10 mg/ml; listed for the muscle, so check the label", "why": "The route appears only in the address of the listing, not in its text.", "src": [3]},
-  {"was": "Protam: injection 10 mg/ml", "now": "Protam: injection 10 mg and 20 mg", "why": "The cited page gives 10 mg and 20 mg and no volume; \"per ml\" was not in it.", "src": [15]}
+  {
+   "was": "Amri-K: ampoules 10 mg/ml, listed for the muscle",
+   "now": "Amri-K: ampoules 10 mg/ml; listed for the muscle, so check the label",
+   "why": "The route appears only in the address of the listing, not in its text.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "was": "Protam: injection 10 mg/ml",
+   "now": "Protam: injection 10 mg and 20 mg",
+   "why": "The cited page gives 10 mg and 20 mg and no volume; \"per ml\" was not in it.",
+   "src": [
+    15
+   ]
+  }
  ]
 }
