@@ -1,105 +1,337 @@
-@stand External ethmoidectomy reaches the ethmoid labyrinth through a small incision between the nose and the inner corner of the eye, by lifting the periorbita off the lamina papyracea. Endoscopic surgery has replaced it for routine sinus disease, but the approach remains valuable: for ligating the anterior and posterior ethmoidal arteries in epistaxis, draining a subperiosteal orbital abscess, as part of tumour resections, and where endoscopes are not available. Its landmarks are a fixed sequence along the medial orbital wall that leads, if ignored, to the optic nerve.
+@src Myers, Operative Otolaryngology; Cummings Otolaryngology, 8th ed.
+@stand External ethmoidectomy enters the ethmoid sinus from the side, through a short cut between the nose and the inner corner of the eye and a window in the lamina papyracea. Endoscopic surgery has replaced it for ordinary sinus disease, but you still need it: where there is no endoscope, when a swollen, bleeding nose hides an orbital abscess, when an endoscopic drainage has failed, and as part of a bigger tumour or skull base operation. One line keeps it safe. The **frontoethmoidal suture** carries the ethmoidal arteries, marks the floor of the anterior cranial fossa and leads straight back to the optic nerve. Stay below it, and stop at the posterior ethmoidal artery. The chapter covers the ethmoidectomy, the extensions to sphenoid and frontal sinus, and drainage of a subperiosteal orbital abscess by the same route.
 
 # Operating note | The case on one page.
 ## The case at a glance
-!table External ethmoidectomy and ethmoidal artery ligation
+!table External ethmoidectomy
  | Summary
-Indications | Ethmoidal artery ligation for epistaxis not controlled by sphenopalatine ligation or from the upper nose; subperiosteal orbital abscess; access for sinonasal tumours, orbital decompression or trauma; ethmoid disease where endoscopy is unavailable
-Contraindications | Disease better treated endoscopically
-Anaesthesia | General
-Position | Supine, head up; protect the cornea (temporary tarsorrhaphy or shield)
-Tray | Lynch incision set, Freer and Cottle elevators, malleable retractors, bipolar and clips, Kerrison rongeurs, sinus forceps, endoscope
+Indications: infection | Subperiosteal orbital abscess lying medially or superiorly, above all when endoscopic drainage has failed or the nose is too swollen to see; ethmoid disease where endoscopes are not available
+Indications: tumour | Osteoma of the ethmoid blocking the frontal sinus; ethmoid neoplasm; very vascular tumours that want early control of the arteries; extra exposure with a transnasal or transcranial operation
+Indications: skull base and bleeding | traumatic CSF leak through the frontal sinus, cribriform plate or ethmoid roof; brain and dura herniating into the nose or frontal sinus (meningoencephalocele); ethmoidal artery ligation for epistaxis (operation 99); medial orbital decompression
+Contraindications | Biopsy of a suspected cancer: do it through the nose, because an external cut can seed the skin. Bilateral disease. Disease that can be treated endoscopically by someone trained to do it
+Anaesthesia | General with an oral tube. Local with sedation only for a biopsy or a simple abscess in a cooperative adult
+Position | Supine, head up. Cornea protected by a tarsorrhaphy stitch or a lubricated protective lens
+Antibiotics | Second-generation cephalosporin or a penicillin; treat active sinusitis fully. Change to a third-generation cephalosporin that reaches the CSF if the dura leaks
+Tray | Headlight, size 15 blade, needle-tip diathermy, bipolar, Cottle elevator, narrow malleable ribbon retractors, Kerrison rongeurs, Takahashi and other sinus forceps, drill with a 4 mm coarse diamond burr, clips, expanding nasal sponge; endoscope and navigation if you have them
 !!
 ## Consent
 !consent What to tell the patient
-- A small **scar** beside the nose (webbing is uncommon with a straight incision).
-- **Double vision** from medial rectus or trochlea injury, usually temporary.
-- **Watering eye** if the lacrimal sac is injured.
-- **Vision loss,** rare, from orbital haematoma or optic nerve injury.
-- **CSF leak** if the skull base is breached.
+- A short **scar** beside the nose. It can tighten into a web; a short cut or a small Z-plasty makes this less likely.
+- **Bleeding behind the eye** that can threaten sight. The eye is checked closely for the first hours and may need an urgent small cut at its outer corner.
+- **Double vision** from injury to the medial rectus or the trochlea.
+- **Watering eye** if the tear sac is injured; a rounded inner corner of the eye if the tendon does not reattach.
+- **CSF leak** and meningitis if the skull base is opened, needing repair.
+- **Loss of vision:** rare and may be permanent.
+- The disease can **come back**, and a second operation, usually endoscopic, may be needed.
 !!
 ## Before you start
-Measure on CT the position of the ethmoidal foramina along the frontoethmoidal suture and their distance from the anterior lacrimal crest.
+### The history
+Ask about swelling around the eye, double vision, watering, blocked nose, pressure or pain over the sinuses and nosebleeds. Ask about anticoagulants and antiplatelets: stop them only with the prescriber's agreement.
+### The examination
+- **Nose:** widened nasal bones, a mass, pus in the middle meatus.
+- **Eye:** acuity, colour vision, pupils, eye movements, proptosis, both eyes, written down before surgery. This is your baseline.
+- **Skin:** tumour already through the skin changes the incision.
+### Imaging
+1. **CT** of the sinuses in three planes, on a navigation protocol if you have it. Add **contrast** for tumour or abscess; add MRI if the skull base or brain may be involved.
+2. **Read the roof.** Is the cribriform plate lower than the ethmoid roof? How does the roof slope at the back?
+3. **Read the lamina:** intact, eroded, or dehiscent.
+4. **Find the anterior ethmoidal notch** in the medial orbital wall on the coronal cuts. Above it is brain or a supraorbital cell.
+!im ia285_2 | Coronal CT. The small notch high in the inner wall of each orbit is where the anterior ethmoidal artery leaves the orbit. Bone removal stays below this level.
+!im bk7_22a | Coronal CT of a large ethmoid osteoma (1) pushing through the lamina papyracea (2) and blocking the frontal recess (3): a dense, accessible lesion for which the open route may still be chosen.
+!im dk743_2 | Coronal CT of an ethmoid mucocele. The arrows outline the thinned, bowed wall; the lamina is eroded and the globe pushed aside. Expect periorbita, not bone, under your elevator.
+
+# Anatomy you must see | Three landmarks and a line.
+## The medial orbital wall
+From front to back you meet the frontal process of the maxilla, the **anterior lacrimal crest**, the lacrimal fossa with its sac, the **posterior lacrimal crest**, the paper-thin **lamina papyracea**, and the optic canal.
+- **Posterior lacrimal crest:** the front limit of the ethmoid and of your bone removal. In front of it lies the lacrimal sac.
+- **Frontoethmoidal suture:** the upper limit. It is the level of the ethmoid roof, and the ethmoidal foramina lie along it.
+- **Posterior ethmoidal artery:** the back limit in the orbit. The optic nerve is next.
+!mf 152:1 | The medial wall of the orbit from the side. Follow the line from the lacrimal bone back through the anterior and posterior ethmoidal foramina: it ends at the optic canal.
 !table The medial orbital wall in millimetres (average adult)
 From | To | Distance
-Anterior lacrimal crest | Anterior ethmoidal foramen | About 24 mm
-Anterior ethmoidal foramen | Posterior ethmoidal foramen | About 12 mm
-Posterior ethmoidal foramen | Optic canal | About 6 mm
+Anterior lacrimal crest | Anterior ethmoidal foramen | About 24 mm (20 to 24)
+Anterior ethmoidal foramen | Posterior ethmoidal foramen | About 12 mm (9 to 16)
+Posterior ethmoidal foramen | Optic canal | About 6 mm (4 to 7)
 !!
+!mf 99:3 | The same distances seen from above. Both arteries run from the orbit towards the nose, so the orbital end is the one that bleeds.
+!anat nd104_14 | The ophthalmic artery and its branches. The ethmoidal arteries come off it inside the orbit: a cut end that slips back fills a closed space with blood.
+!danger The distances are averages
+Extra foramina are common and children are smaller. Use the numbers to know when to slow down, never to cut blindly.
+!!
+## The roof and the middle turbinate
+- The **ethmoid roof** is thick bone laterally. The **cribriform plate** lies medial to the middle turbinate and may hang well **below** the suture line.
+- The thin **lateral lamella**, where the turbinate joins the skull base, is the commonest place to make a CSF leak.
+- The roof **slopes down** as you go back towards the sphenoid.
+!anat s140_22 | Coronal CT. The fovea (ethmoid roof) is higher than the cribriform plate; the thin lateral lamella joins the two.
+!anat s140_24 | The ethmoid roof in three dimensions, with the anterior ethmoidal artery crossing it from the orbit to the cribriform plate.
+!mf 108:1 | Sagittal CT. The arrows follow the roof sloping down from front to back over the posterior cells (P). Working straight back at one level would take you into the skull base.
+## What is attached at the inner corner
+- **Medial canthal tendon:** in front of the lacrimal sac, on the frontal process of the maxilla. Lifted in one sheet with the periosteum it heals back; with its bone removed it does not.
+- **Lacrimal sac:** in its fossa between the two crests, draining down into the nasolacrimal duct.
+- **Trochlea:** the pulley of the superior oblique, at the upper inner corner of the orbit.
+!anat nd96_4 | The tear sac lies just behind the inner corner of the eye, directly below the lower part of your incision.
 
-# The operation, stage by stage | The Lynch approach.
-## Incise
-Inject the site. Make a straight incision halfway between the nasal dorsum and the medial canthus, from about 1 cm above to 1 cm below the canthus. Control the angular vessels with bipolar.
-!mf 1 | The incision halfway between the nasal dorsum and the medial canthus.
+# The operation: external ethmoidectomy | Skin to sinus in eight stages.
+## Protect the eye and infiltrate
+1. **Supine, head up,** oral tube to the opposite side. Decongest the nose with vasoconstrictor pledgets.
+2. **Close the lids.** Put one temporary fine stitch (6-0 silk) through the grey line of both lids near the middle, with the lashes turned outwards. The alternative is a lubricated protective lens, which lets you see the pupil.
+3. **Mark the incision** before you inject, while the landmarks are clear.
+4. **Inject** 1% lidocaine with adrenaline 1:200,000 along the line, down to bone.
+5. **Prepare** the face with aqueous povidone-iodine made for the eye, and drape with both eyes in view.
 !see What you should see
-- Periosteum over the frontal process of the maxilla and nasal bones.
-!!
-## Elevate the periorbita
-Incise and elevate the periosteum backwards off the medial orbital wall. Find the frontoethmoidal suture line, which marks the level of the skull base, and follow it back. Inferiorly elevate to the top of the lacrimal fossa and medial canthal tendon; keep the sac in the orbit.
-!see What you should see
-- The lamina papyracea with the frontoethmoidal suture running backwards above it.
-!!
-## Control the ethmoidal arteries
-Retract the orbital contents gently with a malleable retractor and find the anterior ethmoidal artery crossing from the orbit into its foramen on the suture line, about 24 mm behind the lacrimal crest. Coagulate it with bipolar (more secure than a clip) and divide it to continue. The posterior ethmoidal artery lies about 12 mm further back; the optic nerve about 6 mm behind that.
-!mf 2 | The periorbita elevated from the lamina papyracea with the ethmoidal arteries in view.
-!see What you should see
-- The anterior ethmoidal artery tented between the periorbita and its foramen, then coagulated.
-!!
-!danger Never beyond the posterior ethmoidal artery
-The optic nerve is only a few millimetres behind the posterior ethmoidal foramen. For epistaxis, ligating the anterior artery is usually enough; if the posterior must be controlled, coagulate it without dissecting past it.
-!!
-## Open the ethmoid
-Fracture the lamina papyracea with an elevator below the suture line and widen the opening with Kerrison rongeurs up to the suture and forward to the posterior lacrimal crest. Remove the ethmoid cells medially and backwards to the basal lamella or the sphenoid face, keeping the middle turbinate as the medial limit and its skull base attachment intact.
-!mf 3 | Removing the lamina papyracea to open the ethmoid.
-!see What you should see
-- The ethmoid cleared and communicating with the nose, the skull base above untouched.
+- Both eyes visible in the field, lashes away from the cornea, and a mark midway between the bridge of the nose and the inner corner of the eye.
 !!
 !senior Senior's pearl
-The frontoethmoidal suture is the skull base. Stay below it when removing bone and you will not enter the anterior cranial fossa.
+Feel the globe through the lid now, and again before you close. It is the quickest way to recognise a tight orbit.
 !!
-## Close
-Release the retractor, check the eye moves freely, and close periosteum and skin in layers.
+## Make the incision
+1. **Cut a straight line** with a size 15 blade, halfway between the nasal dorsum and the medial canthus, from about 1 cm above to 1 cm below the level of the canthus. Here two facial units meet and the scar hides.
+2. **Keep it short and low.** Its centre is at the canthus, not at the brow.
+3. **Or break the line:** a gull-wing shape, or a small Z-plasty at closure, prevents a web.
+4. **Deepen** through fat with the needle-tip diathermy.
+5. **Seal the angular vessels** with bipolar as they cross the lower half of the wound.
+6. **Cut the periosteum** in the same line, down to the nasal bone and the frontal process of the maxilla.
+!mf 1 | The straight incision midway between the dorsum and the medial canthus.
+!fig cu43-30 | First, the gull-wing incision, an alternative that breaks up the scar. Second, the exposure with the foramen of the anterior ethmoidal artery at its upper limit.
 !see What you should see
-- A soft orbit, normal pupil, and a fine straight wound.
+- Clean bone of the nose, with a dry wound edge on both sides.
 !!
+!danger Too high
+A cut that runs above the level of the suture line leads you to the orbital roof and the nerves of the forehead instead of the ethmoid.
+!!
+## Raise the periosteum
+1. **Start on the nasal bone** with a Cottle elevator and sweep laterally, keeping the elevator on bone.
+2. **Above:** lift the periosteum with the trochlea in one sheet. Do not cut across it.
+3. **Below:** stop at the top of the lacrimal fossa, where the medial canthal tendon is attached. Roll the sac sideways with the orbit if you need room; do not strip it out.
+4. **Behind the posterior lacrimal crest** the periosteum becomes periorbita and peels easily off the lamina papyracea. Go slowly: both are thin.
+5. **Find the frontoethmoidal suture** high on the wall and follow it backwards.
+!mf 2 | The periorbita lifted off the lamina papyracea and held aside with a ribbon retractor. The ethmoidal arteries cross at the suture line.
+!see What you should see
+- White lamina papyracea below, frontal bone above, a fine line between them, and the periorbita unbroken like a sheet over the orbital fat.
+!!
+!danger The medial rectus lies just behind the sheet
+It is the muscle most easily injured once the periorbita is torn. If yellow fat appears, stop, move the retractor, and work above or below the hole. Shrink the bulging fat with gentle bipolar; never pull, suck or cut it.
+!!
+## Control the anterior ethmoidal artery
+1. **Retract the orbit** sideways with a narrow malleable ribbon. Use light pressure and release it every few minutes.
+2. **Expect the artery** on the suture line, about 24 mm behind the anterior lacrimal crest: a small cone of tissue passing from periorbita into bone.
+3. **Clear it above and below** so that you can see its whole width.
+4. **Coagulate the full width** with bipolar, starting at the orbital side. Here this holds better than a clip, which the retractor can knock off.
+5. **Divide it** only when it is white and flat. The plane behind it now opens.
+!mf 99:4 | The arteries and the optic nerve in one line, seen from in front. The incision drawn here is the longer one used for ligation.
+!see What you should see
+- A sealed stump on the orbital side that stays in view, and no blood coming from behind the periorbita.
+!!
+!danger An artery torn before it is sealed
+The orbital end slips back into the fat and keeps bleeding in a closed space. This is how a small operation costs an eye. Seal first, then cut.
+!!
+## Stop at the posterior ethmoidal artery
+1. **Continue backwards** along the suture, under the periorbita, only as far as the disease needs.
+2. **At about 12 mm** behind the first artery look for the second, smaller one.
+3. **Leave it alone.** It marks the end of the orbital dissection.
+4. **If it bleeds or must be closed,** use a small clip on its orbital side. No monopolar, and no heat against the optic nerve.
+!see What you should see
+- The second artery intact, with the periorbita still attached behind it.
+!!
+!danger The optic canal is about 6 mm further
+Do not dissect, retract or coagulate behind this vessel. A pupil that changes while you retract means the retractor comes out at once.
+!!
+## Open the lamina and clear the anterior ethmoid
+1. **Crack the lamina** with the Cottle elevator just behind the posterior lacrimal crest, well below the suture. It gives way like eggshell.
+2. **Enlarge the window** with Kerrison rongeurs: **up** to the suture, **forwards** to the posterior lacrimal crest. Make it only as large as you need, because orbital fat falls into a big hole.
+3. **Remove the cells** with Takahashi or through-cutting forceps, working **medially and downwards**, until you break through into the nasal cavity under the middle turbinate.
+4. **Keep the middle turbinate as the inner wall** for inflammatory disease. Cut partitions; do not twist them.
+5. **Leave its roof attachment alone.** Medial to it is the cribriform plate.
+6. **Remove polyps and tumour piece by piece** and send everything for histology. Send pus for culture.
+!mf 3 | The lamina papyracea removed: suture line above, posterior lacrimal crest in front. The cells lie open behind the retracted orbit.
+!see What you should see
+- One cavity open into the nose, the middle turbinate standing firm, and a smooth roof above.
+!!
+!senior Senior's pearl
+Aim every bite down and towards the midline. Bites that go up find the skull base, and the cribriform plate may be lower than the suture you are trusting.
+!!
+## Extend to the posterior ethmoid and sphenoid
+Needed only if disease is there.
+1. **Identify the basal lamella,** the plate where the middle turbinate crosses to the lamina. This is the end of the anterior ethmoid.
+2. **Go through its lower, inner part** and open the posterior cells one by one.
+3. **Follow the roof down.** It slopes lower as you go back, so check its level after each bite.
+4. **Stop at the front wall of the sphenoid.** Open it only low and close to the midline (operation 110).
+5. **Use an endoscope through the wound or the nose** if you have one. With a headlight alone the view back here is poor, and this is where accidents happen.
+!see What you should see
+- The pale, upright face of the sphenoid, and the roof still covered by mucosa.
+!!
+!danger The last cell
+A posterior cell can extend beside and above the sphenoid with the optic nerve in its wall. Look for it on the CT before you open anything lateral.
+!!
+## Open the frontal recess if needed
+1. **Follow the nasofrontal recess upwards** from the front of the ethmoid with a Kerrison rongeur, staying against the front wall.
+2. **Drill thick bone** with a 4 mm coarse diamond burr under irrigation, only as far as the exposure demands.
+3. **Keep mucosa on at least one side** of the new channel.
+4. **Keep the orbital wall** beside the recess if you can. When too much is taken, orbital tissue falls in and blocks the channel you have just made.
+!see What you should see
+- A probe passing easily into the frontal sinus, with no fat bulging across the opening.
+!!
+!senior Senior's pearl
+If the frontal sinus is the real problem, plan a frontal operation: a trephine (operation 111), an endoscopic opening (operation 112) or an osteoplastic flap (operation 114). The old external frontoethmoidectomy often closed again.
+!!
+## Haemostasis and closure
+1. **Take out the retractor and wait** a few minutes. Look again at the arterial stump and the cavity.
+2. **Feel the globe and lift the lid:** soft orbit, round equal pupils.
+3. **Pack only if it oozes:** one expanding sponge through the nostril, under no pressure against the orbit, with its thread taped to the cheek.
+4. **Close tears** in the periorbita with a fine absorbable stitch if fat is bulging.
+5. **Resuture the periosteum,** absorbable, especially above near the trochlea and at the canthal tendon, so that both go back where they were.
+6. **Close the soft tissue** in two layers with absorbable suture. Add a small central Z-plasty if the line is long or tight.
+7. **Lay adhesive strips along the wound,** not across it. Remove the lid stitch before the patient wakes.
+!see What you should see
+- A flat, straight wound, a soft eye, and a pupil that reacts before the patient leaves theatre.
+!!
+!danger A hidden eye
+No eye pad. Nobody can see proptosis or a dilated pupil under a dressing.
+!!
+
+# The operation: external drainage of a subperiosteal orbital abscess | The same road, a shorter journey.
+## Check the eye and choose the route
+1. **Test again under anaesthesia:** pupils, proptosis, forced duction.
+2. **Read the CT for position.** A **medial** pocket suits this incision or the endoscope. A **superior** pocket suits an upper lid crease or sub-brow cut (operation 152). A transcaruncular cut through the conjunctiva reaches the medial wall with no skin scar.
+3. **Decide the sinus too.** The abscess comes from the ethmoid, so plan to open the ethmoid in the same sitting.
+4. **Prepare, protect the eye and infiltrate** as for ethmoidectomy.
+!im dk837_1 | How it happens. Pus passes from the ethmoid cells (black arrows) through the lamina and lifts the periorbita (open arrow), pushing the medial rectus aside.
+!im dk837_2 | Axial CT with contrast. Opaque ethmoid cells on the left of the picture, and a collection between the lamina and the displaced medial rectus (open arrow).
+!see What you should see
+- The pocket on the CT matched to a point on the orbital wall: how far back, how high, and which sinus lies beside it.
+!!
+## Reach the pocket under the periosteum
+1. **Make the same short incision** midway between dorsum and canthus. The tissues are swollen and bleed: use bipolar and wait for the adrenaline.
+2. **Raise the periosteum** backwards over the posterior lacrimal crest, keeping on bone.
+3. **Advance the elevator gently** along the lamina. Pus appears as soon as the plane meets the pocket.
+4. **Aspirate first** with a syringe if you can, then send pus and tissue for aerobic and anaerobic culture.
+!see What you should see
+- Pus under the periorbita, which falls back towards its normal place as the pocket empties.
+!!
+!danger Do not open the periorbita
+The abscess is outside it. Cutting through carries infection into the fat around the medial rectus. Open it only for a proven abscess inside the orbit, with an ophthalmologist.
+!!
+## Open the whole cavity and the sinus
+1. **Sweep the pocket** from front to back so that no loculus is left. Stay in front of the posterior ethmoidal artery.
+2. **Irrigate** with warm saline until it runs clear, without pressure.
+3. **Remove the soft, infected lamina** next to the pocket and open the ethmoid cells into the nose, as in the ethmoidectomy above. The abscess now drains downwards.
+4. **Keep the frontal sinus in mind.** If it is full of pus, drain it too (operation 111).
+!see What you should see
+- One clean space joined to the nasal cavity, and an orbit that has softened under your finger.
+!!
+!senior Senior's pearl
+Infected bone bleeds and everything looks alike. Return to the posterior lacrimal crest whenever you are lost. It is the one landmark you can always feel.
+!!
+## Drain and close
+1. **Bring a soft drain** out of the lower end of the wound when the cavity is large, superior, or not widely open to the nose. Surgeons differ: drains were used in about half of external drainages in one series, without a clear effect on reoperation.
+2. **Close loosely** around the drain in two layers. No tight suture line over pus.
+3. **Look at the pupil** and feel the globe before the patient wakes.
+4. **Take the drain out** when it has nearly stopped and the eye is clearly better.
+!see What you should see
+- A soft orbit, a reacting pupil and a drain that runs.
+!!
+!danger Not better in 24 to 48 hours
+Scan again. Look for a pocket that was missed, usually superior, pus inside the orbit, or spread to the brain or cavernous sinus.
+!!
+
+# Other techniques | The same incision, other jobs.
+## Ligating the ethmoidal arteries for epistaxis
+The approach is the same up to the arteries, and the ethmoid is not opened. The steps, clips and the endoscopic alternative are in operation 99.
+## Combined with other routes
+- **With a transnasal endoscopic operation,** the external wound gives a second instrument and early control of the arteries.
+- **With a craniotomy** (operation 118), it gives access from below to a tumour or a defect of the ethmoid roof.
+- **As a lateral rhinotomy:** extended along the side of the nose, the same line opens the way to a medial maxillectomy (operation 106).
+## Instead of a skin incision
+Endoscopic ethmoidectomy (operation 108) is the first choice for most ethmoid disease. Upper lid crease and transcaruncular cuts reach the orbit with less scar.
 
 # When it goes wrong | Drills.
 ## Crisis drills
-!path Retracted, bleeding anterior ethmoidal artery
-Act | bipolar the stump ; pressure ; do not pack the orbit blindly
-Tight orbit afterwards | lateral canthotomy and cantholysis ; ophthalmology
+!path Tight, bulging eye during or after surgery
+Recognise | proptosis, hard globe, pain ; dilated pupil or afferent defect ; falling vision
+At once | take out every nasal pack ; open the wound and let blood out ; call ophthalmology
+Cut | if vision or pupil is affected, or the eye is tight and getting worse: lateral canthotomy **and** inferior cantholysis now (operation 153)
+Add | measure eye pressure ; mannitol, acetazolamide ; gentle massage over the closed lids only while you prepare
+Then | back to theatre, find the arterial stump and seal it with bipolar
 !!
-!path Orbital fat herniates
-Act | shrink gently with bipolar ; do not pull on it
+!path The artery is cut and has slipped back
+Stop | remove the retractor for a moment and watch the globe
+Find it | open the periorbita a little at the foramen ; look for the bleeding point in the fat ; bipolar with low power
+If not found | do not pack the orbit ; leave the wound open ; treat as a tight eye
+!!
+!path Clear fluid from the roof
+Think | is there an injured vessel inside the skull as well?
+Expose | remove bone around the hole until you see healthy dural edge ; strip the mucosa around it
+Repair | fascia or fat graft laid over or under the edges ; support with a pack ; antibiotic that reaches the CSF
+Afterwards | neurosurgical opinion ; CT head for bleeding or tension air ; no nose blowing
+!!
+!path Orbital fat in the wound
+Protect | move the retractor ; cover the hole with a moist patty
+Shrink | light bipolar on the surface of the fat
+Avoid | suction, microdebrider, pulling or cutting
+!!
+!path The lacrimal sac is torn
+Confirm | probe the canaliculi, or flush with saline
+Repair | pass silicone stents through both canaliculi into the nose and leave them several weeks
+Review | watering that persists: dacryocystorhinostomy (operation 149)
 !!
 
-# Aftercare | Watch the eye.
-## After surgery
-Eye observations (vision, pupils, proptosis, pain) for the first night. Ice packs. Remove skin sutures at about 5 days.
+# Aftercare | Watch the eye first.
+## After the operation
+1. **Eye checks** start in recovery: vision, colour, pupils, proptosis, pain. Repeat them closely over the first minutes and hours, then through the first night.
+2. **Nurse head up** with cold compresses. No eye pad.
+3. **Nasal sponge** comes out in the recovery room if there is no bleeding.
+4. **Saline spray** from the first day, then saline rinses.
+5. **No nose blowing** and no heavy exertion for at least a week; sneeze with the mouth open.
+6. **Skin sutures,** if used, out at about 5 days.
+7. **Infection:** antibiotics by culture, and the sinus reviewed endoscopically once the swelling settles.
 ## Complications
-Orbital haematoma, diplopia, epiphora, scar webbing, CSF leak, vision loss.
-!update Current evidence
-The 24-12-6 relationship (lacrimal crest to anterior ethmoidal foramen, to posterior foramen, to optic canal) is a standard guide to the medial orbital wall (Oxford Specialist Handbook of Otolaryngology). In refractory epistaxis without an obvious source, septal branches of the anterior ethmoidal artery may bleed and can be controlled endoscopically (Turri-Zanoni et al., *Eur Arch Otorhinolaryngol* 2018); the anterior ethmoidal artery can also be ligated by a transethmoidal endoscopic route after partial removal of the lamina (Araujo Filho et al., *Braz J Otorhinolaryngol* 2011).
+!table Complications
+Complication | Cause and prevention | What to do
+Orbital haematoma | Anterior ethmoidal artery not sealed before it was cut; torn periorbita | Packs out, canthotomy with cantholysis when sight is threatened, then find the vessel
+Loss of vision | Haematoma, retraction, heat or dissection behind the posterior artery | Decompress at once; ophthalmology; CT
+Diplopia | Medial rectus injured through torn periorbita; trochlea detached | Ophthalmology; early imaging if a muscle is caught or cut; most trochlear weakness recovers with time
+CSF leak | Bone removed above the suture; middle turbinate pulled off the roof | Repair at the same operation; CT head; neurosurgical review
+Watering eye | Dissection in front of the posterior lacrimal crest | Silicone stents for several weeks; dacryocystorhinostomy if it closes
+Rounded inner corner | Canthal tendon fails to reattach, above all if its bone was removed or is loose | Refix the tendon to bone at closure
+Scar web | Long straight incision | Short cut, gull-wing or Z-plasty; revise later
+Blocked frontal recess | Too much bone taken, orbital fat in the recess | Revise endoscopically
 !!
+## Alternatives
+- Endoscopic ethmoidectomy for most disease.
+- Antibiotics with close eye checks for a small medial abscess in a young child with normal vision.
+- Endoscopic, lid crease or transcaruncular drainage for other abscesses.
+!update Current evidence
+**External or endoscopic drainage.** In 38 children with a subperiosteal abscess, a second drainage was needed in 25% after an endoscopic and 14.3% after an external approach, not a significant difference (Rubin et al., *Int J Pediatr Otorhinolaryngol* 2013, as reported in Myers). In a later series of 64 patients the trend ran the other way: reoperation in 15% after endoscopic and 34% after external drainage, again not significant, with a shorter stay for medial abscesses drained endoscopically and no difference in vision (Luthra et al., *J Clin Med* 2024). Choose by position and by what you do well. **Technique.** The open atlas of Fagan, Sutherland and Holbrook describes the same operation, a lid stitch of 6-0 silk, entry behind the posterior lacrimal crest and the smallest possible window in the lamina (*Open Access Atlas of Otolaryngology, Head and Neck Operative Surgery*). **Epistaxis.** Septal branches of the anterior ethmoidal artery can be controlled endoscopically (Turri-Zanoni et al., *Eur Arch Otorhinolaryngol* 2018), and the artery can be ligated through the ethmoid after partial removal of the lamina (Araujo Filho et al., *Braz J Otorhinolaryngol* 2011).
+!!
+- **See also:** [[t:sinussurg|sinus surgery]], [[t:orbit|the orbit in ENT]], [[t:epistaxis|epistaxis]], [[t:csf|CSF leak]].
 
 # For the examination | What the examiner wants to hear.
 ## Where the books differ
-!differ
-Myers: the external route for epistaxis, orbital infection, tumours and where endoscopy is unavailable, with bipolar control of the anterior ethmoidal artery and no dissection beyond the posterior one.
-Dhingra: external ethmoidectomy for ethmoid disease and orbital abscess, and ethmoidal artery ligation in the epistaxis ladder.
-The literature: endoscopic routes can reach the anterior ethmoidal artery but the external approach remains the reliable fallback.
+!differ How to seal the anterior ethmoidal artery
+Myers, external ethmoidectomy: bipolar, more secure than a clip.
+Myers, epistaxis chapter: two medium clips or bipolar.
+Dhingra: lists ethmoidal artery ligation through this incision in the treatment of severe epistaxis.
+Current practice: either, across the whole width and at the orbital end, before you cut. For the posterior artery use a clip or leave it; no heat near the optic nerve.
 !!
 ## Viva essentials
 !exam What the examiner is looking for
-- The **incision** and the plane.
-- The **24-12-6 rule.**
-- The **frontoethmoidal suture** as the skull base.
-- Ethmoidal artery ligation in **epistaxis** management.
+- **The incision:** midway between dorsum and medial canthus, 1 cm above to 1 cm below it.
+- **The limits:** suture above, posterior lacrimal crest in front, middle turbinate medially, posterior ethmoidal artery behind.
+- **The 24-12-6 rule** and why it is only a guide.
+- **The cribriform plate can lie below the suture.**
+- **Why the anterior artery is sealed before it is cut,** and what happens if it is not.
+- **Indications that survive** in the endoscopic era.
+- **Why a suspected cancer is not biopsied** through this cut.
+- **Orbital haematoma:** packs out, canthotomy with cantholysis.
 !!
 ## Common pitfalls
 !pit
-- Dissecting past the posterior ethmoidal artery.
-- Removing bone above the frontoethmoidal suture.
-- Injuring the lacrimal sac by elevating below the canthal tendon carelessly.
-- Not protecting the cornea.
+- Starting the incision too high.
+- Avulsing the anterior ethmoidal artery.
+- Dissecting, or using heat, behind the posterior ethmoidal artery.
+- Tearing the periorbita and then pulling on the fat.
+- Twisting the middle turbinate off the skull base.
+- Taking so much bone beside the frontal recess that fat blocks it.
+- Forgetting to put the trochlea and canthal tendon back.
+- Covering the eye after surgery.
 !!

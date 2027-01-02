@@ -1,149 +1,561 @@
-@src Cummings Otolaryngology, 8th ed.; figures from Myers, Operative Otolaryngology
-@stand The mandible is a hinged arch that carries the lower teeth, and every repair has two goals: the patient's own bite and a fracture that does not move when they chew. The bite comes first, with arch bars and maxillomandibular fixation; then each fracture is fixed to resist the forces of chewing, with small plates where the bone can share the load and a strong reconstruction plate where it cannot. The angle causes the most trouble, the subcondylar fracture the most debate, and the atrophic edentulous jaw the most failures when the plate is too small.
+@src Myers, Operative Otolaryngology; Cummings Otolaryngology, 8th ed.
+@stand The mandible is a hinged arch that carries the lower teeth, and every repair has two goals: the patient's own bite, and a fracture that does not move when they chew. The bite comes first, with arch bars and maxillomandibular fixation (MMF, "wiring the jaws"). Then each fracture is fixed: small plates where the bone can share the load, a strong reconstruction plate where it cannot. This chapter takes you through wiring, then site by site: front, body, angle, condyle, several fractures at once, the thin toothless jaw, and the knocked-out tooth.
 
 # Operating note | The case on one page.
 ## The case at a glance
 !table Repair of mandibular fractures
  | Summary
-Indications | Displaced or mobile fractures, malocclusion, open fractures through tooth-bearing bone; closed treatment for undisplaced fractures and most subcondylar fractures
-Timing | Soon, once the patient is stable; antibiotics from presentation make delay less risky; in children within 48 hours
-Assessment | Bite (against the pre-injury bite), teeth, lower lip sensation, trismus; orthopantomogram and CT (cone-beam if available)
-Approaches | Transoral (vestibular) for symphysis, body, angle and ramus; submental, submandibular, retromandibular or preauricular when bicortical fixation, more exposure or the condyle are needed; endoscope-assisted transoral for subcondylar fractures
-Fixation | Arch bars (or MMF screws or hybrid bars) and maxillomandibular fixation; miniplates and lag screws (load sharing); reconstruction plates 2.5 to 3.0 mm with locking screws (load bearing)
-Antibiotics | Against oral flora (penicillin, cephalosporin or clindamycin), from admission if the fracture is open into the mouth or skin, and for no more than 24 hours after surgery
-Tray | Arch bars, 24- and 26-gauge wires, wire cutters and twisters, mandibular plating set (2.0 mm miniplates, locking reconstruction plates), lag screw drills, reduction forceps, depth gauge, nerve stimulator for external approaches
+Indications | Displaced or mobile fractures, a changed bite, open fractures through tooth-bearing bone, bleeding from the fracture. Goals: form, bite, movement
+No operation | Undisplaced fracture, normal bite, and a patient who will truly keep to a strict liquid diet
+Contraindications | Unstable patient or brain injury (stabilise first); acute infection (drain and treat, then fix)
+Timing | As soon as the patient is fit. Repair after 3 days had no more complications than repair within 3 days in one study. Children: within 48 hours
+Assessment | Bite compared with the bite before injury, every tooth, lower lip feeling, mouth opening; orthopantomogram plus a PA view, or CT
+Anaesthesia | General, **nasal tube**, so that the teeth can close. Submental tube or tracheostomy if the nose or skull base is broken. No muscle relaxant after induction when the facial nerve must be tested
+Position | Supine; lower face and neck prepared and draped; mouth rinsed with chlorhexidine
+Antibiotics | From presentation if the fracture is open into the mouth or skin: cefazolin, ampicillin-sulbactam or co-amoxiclav (clindamycin for severe penicillin allergy). Repeat within the hour before incision. Stop by 24 hours after surgery
+Fixation | Arch bars, MMF screws or hybrid bars; 2.0 mm miniplates and lag screws (load sharing); 2.4 to 3.0 mm locking reconstruction plate (load bearing)
+Tray | Erich arch bars, 24-, 25- and 26-gauge wire, wire drivers and cutters, periosteal elevators, reduction forceps, bone clamps, plating set with drill stop, depth gauge and cheek trocar, lag screw drills, curettes, fine mosquito forceps, nerve stimulator
 !!
 ## Consent
 !consent What to tell the patient
-- **Numb lower lip and chin** (inferior alveolar and mental nerves): may already be present from the injury; may be new or worse after surgery.
-- **Bite** may not be perfect; minor problems are treated with elastics or tooth adjustment, larger ones with further surgery.
-- **Infection**, plate exposure or removal; **non-union** needing further surgery.
-- **Teeth** in the fracture line may need removal; screws can damage tooth roots.
-- **Wired jaws** for a period if fixation is used; a liquid then soft diet.
-- **External incisions**: a neck scar and risk to the **marginal mandibular** branch of the facial nerve (weak lower lip); the preauricular and retromandibular approaches risk the main facial nerve.
+- **Numb lower lip and chin:** may be there already from the injury. It can be new or worse afterwards.
+- **The bite** may not be perfect. Small faults are treated with elastics or tooth adjustment, larger ones with another operation.
+- **Infection, a wound that opens over the plate,** plate removal.
+- **Non-union** needing further surgery.
+- **Teeth** in the fracture may be lost. Screws can damage roots.
+- **Wired jaws** if needed, for 1 to 6 weeks; liquid food, weight loss, wire cutters always with you.
+- **Soft, no-chew diet for 6 weeks** even with plates.
+- **With an outside incision:** a neck scar and weakness of the lower lip (marginal mandibular nerve). Cuts behind or in front of the ear put the whole facial nerve at some risk.
 !!
 ## Before you start
-Clear the airway, cervical spine and head injury. A free anterior segment (bilateral parasymphyseal fractures) can let the tongue fall back: pull it forward while the airway is secured. Record lower lip sensation, every tooth (and account for missing ones, which may have been inhaled), and the pre-injury bite (wear facets, old photographs, the patient's own description). Nasal intubation (or submental, if there is a midface or skull base fracture) leaves the teeth free to close.
-!mf 1 | Fracture sites: condyle 29%, angle 26%, symphysis 22%, body 16%, alveolus 3.5%, ramus 2%, coronoid 1.5%.
-!mf 4 | A typical case: malocclusion, imaging, orthopantomograms before and after plating, and the restored bite.
+### Make the patient safe
+1. **Airway and neck first.** Two fractures at the front leave the chin piece loose. The genial muscles drag it and the tongue backwards, and chin lift or jaw thrust does not work on a broken arch. Pull the front piece forward.
+2. **Look for other injuries.** In one series about two thirds had a life-threatening injury elsewhere. Cervical spine injury accompanies about 5% to 8% of facial fractures.
+3. **Account for every missing tooth.** If you cannot find it, X-ray the chest and the soft tissues.
+### Read the mechanism
+- **Blow to the chin:** symphysis, often with one or both condyles.
+- **Blow from the side:** body or angle. A fist usually breaks the angle.
+- **A fall** causes about a quarter of mandibular fractures in women. Ask in private about violence at home.
+- **Ring rule:** the jaw behaves like a ring, so look for a second break on the other side.
+### The examination
+1. **Outside:** symmetry and height of the lower face, steps along the lower border, crepitus, wounds and what lies under them, feeling of the lip and chin.
+2. **Opening:** measure between the front teeth and watch the chin. It swings **towards** a broken condyle.
+3. **Inside:** tears in the gum (this is an open fracture), a bruise under the tongue, broken or loose teeth, mobility across a suspected line.
+4. **Bite:** ask "do your teeth meet as they used to?" A bilateral condylar fracture leaves the front teeth apart because the back teeth touch early. A single subcondylar fracture opens the bite on the other side.
+5. **Record lip sensation before surgery.** The inferior alveolar nerve is injured in over half of fractures behind the mental foramen, about four times as often as in front of it, and most with more than 5 mm of displacement.
+6. **Learn the old bite:** a photograph of the smile, wear facets on the teeth, earlier dental records.
+!table The bite: Angle classes, judged at the first molars
+Class | What you see
+I (normal) | The front outer cusp of the upper first molar sits in the outer groove of the lower one
+II | The lower groove lies **behind** that cusp: a small or backward jaw
+III | The lower groove lies **in front of** that cusp: a forward jaw
+Any class | Crowding, crossbite and tilt are also possible. Restore the patient's bite, not the textbook's
+!!
+### Imaging and tests
+- **Two planes at least.** An orthopantomogram with a posteroanterior view of the mandible is the minimum. The spine shadow hides fractures at the back.
+- **Extra views:** PA for the symphysis, open-mouth reverse Towne for the condyles, lateral oblique for body and angle.
+- **CT** finds nearly all fractures, against about 86% on the panoramic film. Use it when available, with 3D views for comminuted or whole-face injuries.
+!mf 1 | Where the adult jaw breaks: condyle 29%, angle 26%, symphysis 22%, body 16%, alveolus 3.5%, ramus 2%, coronoid 1.5%.
+!im dk4_1021_1 | Axial CT. Two breaks, as the ring rule predicts: the angle on one side (small arrow) and the parasymphysis on the other (open arrow). Curved arrows mark gas: these fractures are open into the mouth.
 
 # Anatomy you must see | Nerve, teeth, muscles.
-## The landmarks
-- **Muscles:** masseter on the outer angle, medial pterygoid on the inner angle, temporalis on the coronoid, lateral pterygoid on the condyle; they splint the ramus but pull the fragments of angle and body fractures.
-- **Inferior alveolar nerve:** enters at the lingula, runs below the tooth roots and leaves at the mental foramen (near the first premolar), with an incisive branch forward. Just behind the foramen the canal can lie 5 mm or more below it: keep screws low in the body only below the canal.
-- **Teeth:** roots occupy the upper half of the body; the third molar thins the angle.
-- **Edentulous jaw:** resorbs from the top, bringing the nerve to the crest; thin bone with a poor blood supply.
-- **Biomechanics:** biting in front puts the upper border in tension and the lower in compression; at the angle the zones shift with where the patient bites and can even reverse; the symphysis twists.
-!mf 2 | Unfavourable and favourable angle fractures: in the first the muscle pull separates the fragments; in the second the fracture line resists it. This matters less now that fractures are rigidly fixed.
-!fig cu19-25 | The tension zone along the upper border and the compression zone along the lower border when biting in front.
+## The bone
+- **Symphysis:** everything in front of a vertical line behind the lower canines. It twists when the jaw works.
+- **Body, angle, ramus:** the angle is thick above and thin behind, and the third molar weakens it.
+- **Condyle and subcondylar neck:** thin, easy to break, covered by parotid and facial nerve.
+- **Coronoid:** under 2% of fractures, usually from a side blow to the cheekbone. It rarely needs treatment.
+!mf 183:2 | The bone you will expose. First, the outer face: condyle, coronoid, mandibular canal and mental foramen. Second, from behind: the mylohyoid line and the genial spines that pull a loose chin backwards.
+## Nerve and roots
+- **Inferior alveolar nerve:** enters at the lingula, runs below the roots and leaves through the **mental foramen,** near the premolars. Behind the foramen the canal can lie 5 mm or more below it.
+- **Roots** fill the upper half of the body.
+- **The safe zones:** short screws between roots and canal; long screws below the canal.
+- **Marginal mandibular and cervical branches:** in the neck, up to 2 cm below the lower border. They lie on the fascia deep to platysma and cross over the facial vessels.
+!anat nd59_31 | The mandibular nerve. Follow the inferior alveolar branch into the mandibular foramen.
+!anat s191_64 | The marginal mandibular branch crossing the facial artery and vein just below the jaw. This is the nerve at risk in a submandibular incision.
+## Muscles: favourable and unfavourable lines
+- **Masseter, medial pterygoid and temporalis** lift the back piece. **Digastric, geniohyoid and mylohyoid** pull the front piece down and back.
+- **Favourable:** the line runs so that these pulls press the pieces together.
+- **Unfavourable:** the same pulls open a gap at the upper border and tip the back piece up. You can feel this step inside the mouth.
+- **Lateral pterygoid** drags a broken condyle inwards and forwards.
+!mf 2 | Angle fractures. In the first the line resists the muscle pull (arrows) and stays shut: favourable. In the second the back piece is lifted and a gap opens at the upper border: unfavourable.
+## Tension above, compression below
+Biting on the front teeth pulls the upper border apart and squeezes the lower border together. So a small plate near the teeth (a **tension band**) works well in the body. At the angle these zones change with where the patient bites, and at the symphysis the bone also twists, so one small plate is not enough there.
+!fig cu19-25 | Tension along the upper border, compression along the lower border, when biting in front of the fracture.
 
-# The operation, stage by stage | Bite first, then bone.
-## Restore the bite
-Apply arch bars to both arches, starting at the fracture and wiring alternately on each side so the bar acts as a tension band; a badly displaced fracture may need exposing and a provisional reduction first. Wire the loops so they turn towards the gum, then place the patient in maxillomandibular fixation in the pre-injury bite. If the fixation opens the fracture, loosen it, reduce, and tighten again. MMF screws and hybrid bars are quicker but can drill into roots, and all bars tip the teeth inwards. Ivy loops and Ernst ligatures hold only a few teeth and give no tension band. Some surgeons repair simple fractures without fixation, holding the reduction by hand or with reduction forceps.
-!mf 3 | Arch bars: (A) the bar placed across the fracture as a tension band; (B) bending to the arch; (C) wired to each tooth; (D) the wire twisted correctly; (E) maxillomandibular fixation in occlusion.
-!see What you should see
-- The patient's own bite, with the condyles seated in their fossae.
+# Approaches | Which fracture, which repair.
+## Closed or open
+!table Choosing by site
+Site | Closed treatment | Open reduction
+Symphysis | Muscles hold the line shut; MMF about 4 to 6 weeks | Anything displaced
+Body | Undisplaced: MMF 6 weeks | Displaced, or the patient wants early movement
+Angle | Favourable, undisplaced, sound teeth | Displaced, unfavourable or no molar behind the line
+Ramus | MMF 4 weeks | Changed bite or a short, asymmetrical face
+Condylar head (inside the capsule) | MMF for at most 3 weeks, then movement | Rarely; consider if the head is out of the fossa
+Subcondylar | MMF 7 to 14 days, then elastics and exercises | See the indications under the condyle
+Comminuted | Possible if the bite can be set and the pieces stay in place | Load-bearing plate
 !!
-## Expose
-- **Transoral:** for the symphysis and body, an incision 5 to 10 mm below the gingival margin so there is cuff to close; find and protect the mental nerve. For the angle, start at the lower anterior ramus, run over the oblique line and below the gingival margin of the molars; extend up the anterior ramus for ramus and subcondylar fractures (endoscope-assisted). Infection rates are no higher than with external approaches.
-- **External:** cleaner and wider (including the lingual cortex) and safer for the mental nerve in anterior body fractures, at the cost of a scar and the facial nerve. Submental for the symphysis; submandibular for the posterior body, angle and subcondylar region, with the skin incision a fingerbreadth below the jaw and the platysma divided two fingerbreadths below to protect the marginal mandibular branch; a Z joining submental and submandibular incisions for the mid-body; retromandibular for the ramus and condylar neck (elevating between masseter and bone); preauricular, with the facial nerve dissected, for high condylar fractures.
-!fig cu19-21 | The mid-body is hard to reach from outside, because the submental and submandibular incisions run in different directions; they can be joined as a Z.
-!fig cu19-22 | The retromandibular approach: a vertical incision behind the mandible through skin and fat to the platysma.
-!danger Screws and the nerve
-Miniplate screws are monocortical and placed between the roots and the canal; bicortical screws go below the canal, measured so they pass the inner cortex by no more than 1 mm.
-!!
-## Choose the fixation
-- **Load sharing** needs solid bone in contact: miniplates (mandibular miniplates are thicker and stronger than midface plates with the same footprint) and lag screws.
-- **Load bearing** for comminution, bone loss, atrophic jaws or when the other fractures demand more stability: a reconstruction plate (2.5 to 3.0 mm), at least three and preferably four bicortical screws each side. It works for any fracture, but needs longer exposure, more bending and often an external incision. Locking screws forgive imperfect bending (like an internal external fixator) but lose plate-to-bone compression.
-- **External fixation** (biphasic pin systems) is less stable than a plate and leaves pin scars.
-## Symphysis and parasymphysis
-The symphysis twists, so use two points: two lag screws (best entering from opposite sides; they load the fracture along its axis, add little metal and are barely exposed if the wound breaks down), two heavy miniplates with at least two monocortical screws (2 mm diameter, 4 to 6 mm long) each side of the fracture, or a tension band plus a bicortical inferior border plate.
-!fig cu19-35 | An anterior mandibular fracture fixed with two lag screws.
-## Body
-One miniplate below the roots is enough if the patient does not chew on that side while it heals; or a tension band (arch bar or upper miniplate) with a bicortical compression plate along the lower border.
-## Lag screws
-For oblique fractures where the fragments overlap: drill the near cortex to the screw's outer diameter (so the thread glides) but not so wide that the head sinks in, and the far cortex to the core diameter, so tightening squeezes the two together. Two screws stop rotation; three are better.
-## Angle
-The angle has the most complications: thick bone above, thin behind, often a tooth in the line, and no teeth behind it for an arch bar to act as a tension band. Options: a single miniplate along the oblique line through the mouth (no chewing on that side for 6 weeks), two miniplates (heavier ones), or a reconstruction plate (the most dependable). Use more than one oblique line plate if compliance is doubtful or there are other fractures.
-!differ
-Single plate: one 2-mm miniplate on the oblique line (the Champy school), or even a 1.3-mm plate, with few returns to theatre in one large series (though failures managed in clinic were not counted as major).
-Two plates: complications 3.1% with two plates against 26.3% with one in one comparison, and 2.9% in a series with two four-hole 2-mm plates; another small prospective study found no difference.
-Current practice: a single oblique line plate in a cooperative patient with an isolated angle fracture; two plates or a reconstruction plate when compliance, other fractures or comminution add risk.
-!!
-## Ramus and condyle
-Ramus fractures: two 2-mm miniplates to stop rotation. Subcondylar fractures are mostly treated closed: maxillomandibular fixation released after 7 to 10 days for physiotherapy (or no fixation), training elastics for malocclusion; this retrains the bite rather than reducing the fragment, yet most patients do well. Open reduction (retromandibular, transparotid, preauricular or endoscope-assisted transoral) is indicated when the condyle is in the middle cranial fossa, the bite cannot be restored, the condyle is displaced laterally outside the capsule or a foreign body is present; relatively, for bilateral fractures with an edentulous jaw or comminuted midface, and in panfacial fractures to set facial height. Recent prospective studies favour open reduction; the facial nerve is the price.
-!senior Height comes from the rami
-When the midface is shattered, the rami are the only guide to facial height and width: fix them (including the condyles) before rebuilding the maxilla on top.
-!!
+- **Teeth on one side of the fracture only:** wires cannot control the other piece. Open and plate it.
+- **Greenstick fractures** are easy to miss. Trust the force and the story, and scan.
+## Load sharing or load bearing
+- **Load sharing** (miniplates, compression plates, lag screws) needs solid bone in contact that carries most of the force.
+- **Load bearing** (reconstruction plate) carries everything. Use it for comminution, missing bone, infected fractures and the thin toothless jaw. Put at least three, better four, bicortical screws on each side.
+- **Locking screws** forgive imperfect bending, because the screw head locks into the plate. With ordinary screws a badly bent plate pulls the fracture out of place.
+- **External pin fixation** is less stable and leaves pin scars. Keep it for gross loss of tissue or infection.
 ## Teeth in the line
-Leave a healthy tooth that does not block reduction; extraction does not reduce infection. Remove infected, abscessed or loose teeth. At the angle, plate first (load bearing), then extract the third molar if it must go.
-## Closed treatment
-Maxillomandibular fixation alone for 4 to 6 weeks (depending on age and health) suits undisplaced fractures with teeth sound enough to hold arch bars and a patient who will cooperate; review regularly and open if the fragments move or infection appears.
-## The edentulous and atrophic mandible
-Use the patient's denture (or a splint) to set the jaw relationship, because position still matters for later dentures and the joints. The thin bone cannot share load, so use a long, strong load-bearing plate with multiple bicortical screws; small plates fail. The nerve may need transposing, and primary bone grafting may be needed to rebuild an arch for dental rehabilitation.
-## Children
-Healing is fast, so repair within 48 hours. Most condylar fractures (the commonest site under 12; intracapsular under 6) need only a soft diet or a dental appliance. Fixation depends on the dentition: stable primary teeth (2 to 5 years), mixed dentition with two or three stable teeth per quadrant (6 to 12) or permanent teeth will hold wires; under 2, an acrylic lingual splint made from impressions, wired around the mandible, or screwed in avoiding tooth buds; Risdon cables are an alternative. Resorbable plates are not approved for the load-bearing mandible; keep screws clear of tooth buds.
-!fig cu190-1 | A lingual splint for a 3-year-old: (A) made from dental impressions; (B) in place behind the lower teeth, secured with circumdental wires.
+1. **Leave** a sound tooth that does not block the reduction. Taking out a third molar during the repair raises the risk of infection.
+2. **Remove** a tooth that is loose, split, infected or in the way.
+3. **At the angle,** reduce and plate first if you can, then extract. Without the tooth there is less bone to line up.
+
+# The operation: arch bars and wired jaws (MMF) | The bite first. Every other repair in this chapter starts here.
+## Position and control the loose piece
+1. **Supine, nasal tube** stitched or taped over the forehead. Lubricate the lips and protect the eyes.
+2. **Inject** 1% lidocaine with 1:100,000 adrenaline into the sulcus of both jaws. Keep it away from nerves you mean to stimulate.
+3. **Brush and rinse** the teeth with chlorhexidine. Suck out clot and loose fragments. Check the throat.
+4. **Put a bridle wire on a mobile or bleeding fracture first.** Loop it round the two teeth on each side of the line (for a body fracture, the first and second premolars), line up the biting edges by hand and twist it tight.
+!mf 3 | Five lessons. (A) Bridle wire pulling a body fracture together. (B) Bending the bar to the arch. (C) The bar wired to the teeth. (D) Wire must pass under the contact point without strangling the gum papilla: wrong, then right. (E) MMF pulled too tight across a broken symphysis: the lower border splays and the teeth lean inwards.
 !see What you should see
-- The bite holds when the fixation is released and the jaw is opened and closed; plates lie flat, screws clear of roots and canal.
+- The teeth level across the fracture and the bleeding slower.
 !!
+!senior Why the bridle wire comes first
+A bar wired to unreduced teeth holds the fracture open. The bridle wire sets the pieces, and the bar then keeps them.
+!!
+## Fit and wire the arch bars
+1. **Cut the bar** to run from first molar to first molar, or further back if a fracture lies there. Smooth the ends.
+2. **Bend it** to lie flat against the necks of the teeth, hooks pointing **up on the upper bar and down on the lower bar.**
+3. **Use 24-gauge wire on back teeth** and 26-gauge on front teeth. Skip loose teeth and, if you can, the incisors, which wires pull out.
+4. **Pass the wire round each tooth,** one end above the bar and the other end below it. Slide it between tooth and papilla, never through the papilla.
+5. **Twist clockwise,** always the same way, while you pull the wire away from the tooth. Push it below the widest part of the tooth with a fine instrument as it tightens.
+6. **Cut the tail** to a few millimetres and turn it towards the gum, flat.
+7. **Work outwards from the fracture,** one tooth on each side in turn, so that the bar closes the gap as a tension band.
+8. **If a big displacement blocks you,** expose the fracture, reduce it roughly, and then finish the bar.
+!see What you should see
+- A bar you cannot move with forceps, pink papillae and no sharp ends.
+!!
+!danger Screws and hybrid bars
+MMF screws and hybrid bars are quicker, and the sharp wires are fewer. But a screw can go into a root, and they control a tilting piece less well. Place them between roots, below the lower or above the upper apices.
+!!
+## Close the bite and wire the jaws
+1. **Take out any throat pack** and say so aloud. It cannot be reached afterwards.
+2. **Push the chin up and back gently** so that both condyles sit in their fossae, then close the teeth into the wear facets.
+3. **Loop 24- or 25-gauge wire** over opposite hooks, at least two at the back and one at the front on each side, or use elastics.
+4. **Tighten evenly, left and right in turn.** Stop when the teeth touch.
+5. **Look at the fracture, not only at the teeth.** If tightening opens the lower border, slacken the wires, reduce again and retighten.
+6. **Simple fractures** can also be held by hand or with reduction forceps while plating, without wires. Ivy loops and Ernst ligatures hold only a few teeth and give no tension band.
+!see What you should see
+- The patient's own bite on both sides, and a midline that matches the old photograph.
+!!
+!danger Too tight across the chin
+With a broken symphysis, hard MMF rolls the teeth inwards, opens the lower border and widens the angles. The bite looks perfect and the face is too wide.
+!!
+## Finish: closed treatment, or release after plating
+1. **If this is the whole treatment,** leave the jaws wired: 3 to 6 weeks by site, at most 3 weeks for a condylar head.
+2. **If you plated,** cut the wires now. Open and close the jaw yourself and check that the teeth drop into the same bite without force.
+3. **If they do not,** the plate is wrong. Take it off and start again. Elastics cannot correct a plated error.
+4. **Empty the stomach,** suck out the pharynx and wake the patient fully before extubation.
+5. **Tape wire cutters to the bed** and show the nurses and the patient which wires to cut.
+!see What you should see
+- An awake patient breathing through nose and mouth, with the cutters in sight.
+!!
+
+# The operation: symphysis and parasymphysis | Two points of fixation, because this bone twists.
+## Cut through the lip vestibule
+1. **Set the bite** as above.
+2. **Infiltrate** the vestibule with local anaesthetic and adrenaline.
+3. **Turn the lip out** and cut the mucosa **8 to 10 mm below the mucogingival junction,** on the lip side. This leaves a cuff to sew to.
+4. **Angle the blade to the bone** through the mentalis, leaving a stump of muscle on the jaw. Go down to periosteum.
+5. **At the premolars cut mucosa only,** then spread to find the mental nerve.
+6. **Strip the periosteum** down to the lower border with an elevator.
+!see What you should see
+- The whole fracture line down to the lower border, and both mental nerves if the line runs sideways.
+!!
+!danger A cut too close to the gum
+A high incision leaves nothing to stitch, shortens the sulcus and heals with bands between lip and gum.
+!!
+## Reduce and hold
+1. **Clean the line:** lift out clot and small loose chips with a curette.
+2. **Drill a small hole** in the outer cortex on each side, a short way from the fracture, and close it with pointed reduction forceps.
+3. **Have an assistant press inwards on both angles** the whole time you are fixing. This closes the inner side of the fracture and stops the angles flaring.
+4. **Check the bite again.**
+!see What you should see
+- A hairline at the front and no gap at the lower border when you look from below.
+!!
+!senior Look from behind
+You see only the front cortex. If the front is closed but the angles feel wide, the inner cortex is open. Press the angles in and bend the plate slightly more than the bone needs.
+!!
+## Fix with plates
+1. **Upper (tension) plate:** lay a 2.0 miniplate in the shallow groove where the tooth-bearing bone meets the basal bone, **2 to 2.5 cm below the edges of the incisors.** This clears the roots.
+2. **Put at least two monocortical screws on each side,** 2 mm wide and 4 to 6 mm long. Drill under irrigation, at right angles to the bone.
+3. **Lower plate:** along the lower border, with at least two bicortical screws on each side; or a second heavy miniplate.
+4. **If the arch bar is solid,** it can stand in for the upper plate.
+5. **Comminuted chin:** use a reconstruction plate.
+!see What you should see
+- Two flat plates with the nerve and the roots clear of every screw.
+!!
+## Or fix with lag screws
+1. **Choose this** for an oblique line, or for a straight one in the curved chin, where a screw can cross from side to side.
+2. **Drill the near bone** to the outer diameter of the thread, so that the thread slides (gliding hole).
+3. **Pass the drill guide through it** and drill the far bone to the core diameter.
+4. **Countersink** the near hole slightly so that the head sits flat. Do not drill so wide that it sinks through the cortex.
+5. **Measure** with the depth gauge, then tighten. The head pulls the two pieces together.
+6. **Place two screws at least,** best from opposite sides. One screw lets the bone rotate. Use three in a long oblique break.
+!fig cu19-35 | A front fracture held by two lag screws. Little metal shows if the wound opens.
+!see What you should see
+- The line disappearing as the screw head seats.
+!!
+!danger No lag screw in crushed bone
+The screw works by squeezing. In comminuted bone it shortens the arch and pulls the bite out.
+!!
+## Close the chin
+1. **Release the MMF and check the bite.**
+2. **Wash out** and look for bleeding from the floor of the mouth side.
+3. **Stitch the mentalis and deep layer back** to its stump with strong absorbable sutures, two or three of them.
+4. **Close mucosa** with a running absorbable suture, watertight.
+5. **Support the chin** with an elastic tape dressing for a few days.
+!see What you should see
+- The lower lip at its old height, covering the same amount of tooth.
+!!
+!danger A dropped chin
+If the mentalis and the submental platysma are not put back, the chin slides down and the lower teeth show for life.
+!!
+
+# The operation: body | Protect the mental nerve, plate above and below it.
+## Expose and free the mental nerve
+1. **Set the bite.**
+2. **Turn the lip out firmly.** The fine branches of the mental nerve often show through the stretched mucosa.
+3. **Cut the mucosa 8 to 10 mm below the mucogingival junction,** through mucosa only near the premolars.
+4. **Follow the branches back with fine-tipped mosquito forceps,** spreading along them, until you reach the foramen.
+5. **Free the nerve all round** so that it moves with the lip and not with the retractor.
+6. **Strip periosteum** above and below the foramen, to the lower border.
+!see What you should see
+- The nerve trunk leaving the foramen, slack, with bone showing on both sides of it.
+!!
+!danger Traction on the nerve
+Most numb lips after plating come from pulling, not cutting. Rest the retractor on bone, and let it go between steps.
+!!
+## Plate the body
+1. **Reduce and clamp** the lower border. Check the bite.
+2. **Upper plate:** miniplate **above the foramen and below the root tips,** two monocortical screws on each side.
+3. **Lower plate:** just above the lower border, below the canal. Use at least two bicortical screws on each side, three when the break is complex.
+4. **Put the tension band on first.** A compression plate placed alone at the lower border opens the upper one.
+5. **Choose the length with the gauge.** A bicortical screw should pass the inner cortex by no more than 1 mm.
+6. **The lighter option:** a single miniplate below the roots, if the patient will not chew on that side while it heals.
+!see What you should see
+- The bite unchanged, upper and lower borders closed, and no screw through the canal.
+!!
+!danger The canal dips behind the foramen
+Just behind the mental foramen the nerve runs at least 5 mm lower than you expect. Keep long screws right at the lower border there.
+!!
+## Close
+1. **Release, check the bite,** wash.
+2. **Lay the nerve back** without tension over the plate.
+3. **Close** muscle, then mucosa, with absorbable sutures, watertight. A leak of saliva on to the plate is how infection starts.
+!see What you should see
+- No plate visible through the wound and no pull on the nerve.
+!!
+
+# The operation: angle, through the mouth | One small plate on the oblique line.
+## Expose the oblique line
+1. **Set the front teeth in the right bite,** but reduce the angle before you lock the jaws.
+2. **Cut from the lower front edge of the ramus,** down along the oblique ridge and forward in the cheek side of the molars. Leave a cuff of 5 to 10 mm beside the gum.
+3. **Strip** buccinator and periosteum off the outer face. Keep a retractor on the ramus.
+4. **Deal with the third molar** as described under "Teeth in the line". If it came out, slide a cheek flap over the socket when you close.
+!see What you should see
+- The external oblique ridge running into the ramus, and the fracture crossing it.
+!!
+## Bend and fix the plate
+1. **Take a four-hole 2.0 miniplate,** or six holes if there is a socket or gap to cross.
+2. **Twist it about 90 degrees** so that the back two holes sit on the ridge, on its inner side, and the front two on the outer face.
+3. **First screw: just behind the fracture.** Drill a 1.5 mm hole through the outer cortex and put in a 6 mm screw, not quite tight.
+4. **Hook the ramus forward** through the plate with an elevator until the fracture closes.
+5. **Second screw: just in front of the fracture.** Tighten it, then tighten the first. Look again: if the line has opened, take the plate off and bend it better.
+6. **Third screw in the front hole, last screw in the back hole.** Open the jaw if the teeth block your driver.
+7. **The plate can also lie on the outer face** near the upper border. Its screws go in through a small cheek stab with a trocar, spread bluntly so that no branch of the facial nerve is cut.
+8. **Use a second plate** lower down, through the trocar, if the lower border still moves, if there is another fracture, or if you doubt the patient will keep off solid food.
+!see What you should see
+- The fracture shut at the top and at the lower border as the jaw opens and closes.
+!!
+!danger The weakest corner
+The angle has the most complications of all sites: thin bone, a tooth in the line, and no teeth behind it for a bar to hold.
+!!
+## Close
+1. **Release the MMF and check the bite.**
+2. **Wash,** then close the mucosa with absorbable sutures. Slide the cheek flap over an empty tooth socket and stitch it without tension.
+3. **Tell the patient:** no chewing on that side for 6 weeks.
+!see What you should see
+- A covered plate and a bite that closes without guidance.
+!!
+
+# The operation: outside approach to the angle and back of the body | For strong plates and bad breaks.
+## Mark and cut
+1. **Ask for no muscle relaxant.** Turn the head away, with a roll under the shoulder.
+2. **Draw the lower border.** Mark a skin crease **2 to 2.5 cm below it,** as long as the plate needs.
+3. **Avoid local anaesthetic deep to platysma,** because it silences the nerve you need to test.
+4. **Cut skin and fat to platysma.** Undermine a little, then divide platysma at the same low level.
+!fig cu19-21 | The mid-body is hard to reach from outside because submental and submandibular creases run in different directions. They can be joined as a Z.
+!see What you should see
+- Thin fascia over the submandibular gland, with the facial vein showing through.
+!!
+## Protect the nerve and reach the bone
+1. **Find the facial artery and vein** at the front edge of the masseter. The marginal branch crosses over them.
+2. **Test with the stimulator** before you divide anything in the fascia.
+3. **Open the fascia low, over the gland,** and lift it with the nerve inside it.
+4. **Tie the facial vessels low and turn the upper ends up.** The nerve rises with them.
+5. **Cut the periosteum and the pterygomasseteric sling** exactly along the lower border.
+6. **Strip the masseter** off the outer face, up to the fracture and beyond it on both sides.
+!mf 91:3 | The same trick at submandibular surgery: the facial vein is divided low and turned up, and the marginal nerve goes with it. Arrows mark the nodes in front of and behind the vessels.
+!see What you should see
+- Lip twitching when you stimulate the lifted flap, and nothing when you stimulate the line you are about to cut.
+!!
+!danger Two centimetres below the jaw
+The marginal and cervical branches can hang 2 cm below the border. An incision close to the jaw meets them.
+!!
+## Reduce, plate and close
+1. **Reduce through the wound,** with a clamp on the lower border of each piece. Look at the inner cortex too.
+2. **Lock the bite.**
+3. **Upper plate:** two monocortical screws on each side.
+4. **Lower plate:** two or three bicortical screws on each side. Or use one reconstruction plate, with three to four screws on each side.
+5. **Release and check the bite.** Change gloves if they have been in the mouth.
+6. **Close any hole into the mouth** first, watertight.
+7. **Suture the sling** round the lower border, then platysma, then fat and skin. Add a small suction drain if the wound oozes.
+!mf 182:3 | A reconstruction plate (A) and how it follows the arch in the neck (C). Here it holds a fibula graft; for a comminuted fracture the same plate spans the broken pieces.
+!see What you should see
+- A plate flat on the lower border and a layered wound without tension.
+!!
+
+# The operation: ramus and condylar neck | Open only when the gain is worth the nerve.
+## Decide and choose the way in
+1. **Open it without argument** if:
+  - the condyle is in the middle cranial fossa;
+  - the bite cannot be restored closed;
+  - the condyle has gone outwards, out of its capsule;
+  - a foreign body lies in the joint;
+  - it is an open fracture that is likely to scar stiff.
+2. **Consider it** for two condylar fractures with no teeth or with a shattered midface, and in whole-face injuries, where the ramus sets the height.
+3. **Low fracture, or ramus:** submandibular or retromandibular incision.
+4. **High neck:** retromandibular, or add a preauricular cut to see the head sit back in the fossa.
+5. **Endoscope through the mouth:** an incision up the front of the ramus. Needs training; avoids a scar.
+!im dk4_1021_2 | Coronal CT. Both condyles are broken. On one side the pieces are far apart, pulled inwards by the lateral pterygoid. The front teeth will not meet.
+!im dk4_1021_3 | The empty joint. On one side the condyle is missing from its fossa (arrow); on the other it sits in place (curved arrow).
+!see What you should see
+- A named reason for opening, in the notes, and the facial nerve tested awake.
+!!
+## The retromandibular route
+1. **Cut vertically** from just below the ear lobe towards the angle, parallel to the back edge of the ramus.
+2. **Divide fat and the superficial fascia (SMAS)** to reach the parotid.
+3. **Through the gland:** open its capsule, then spread **in the direction of the nerve branches,** in front of the retromandibular vein. Test with the stimulator and move each branch aside.
+4. **Or behind the gland:** lift the parotid off the masseter and pull it forwards. This is a little safer and shows less.
+5. **Cut the sling** on the back border of the ramus and strip the masseter upwards to the condylar neck.
+!fig cu19-22 | The retromandibular incision stands behind the back edge of the ramus.
+!anat s184_47 | The branches fan out through the parotid. You pass between the buccal and marginal branches.
+!see What you should see
+- The back edge of the ramus and the sigmoid notch, with any nerve branch on one side of your retractor.
+!!
+!danger Spread, never cut, in the gland
+Scissors go in closed and open along the line of the branches. Pull gently. Most weakness is from traction and recovers.
+!!
+## Reduce and plate the condyle
+1. **Ask for full muscle relaxation now,** once the nerve is found.
+2. **Pull the angle down** with a clamp or a wire through its edge, with the jaws not yet locked. This opens the space.
+3. **Find the condylar piece.** If it lies inwards, bring it out to the lateral side of the ramus with a hook.
+4. **Screw a small plate to the condylar piece first** and use it as a handle.
+5. **Line up the back border,** let the angle rise, and lock the bite.
+6. **Fix with two plates if they fit:** one thicker plate along the back border and one below the sigmoid notch. Put at least two screws on each side of the break. A very high neck may take only one plate.
+7. **Ramus fractures:** two 2.0 miniplates, so that the bone cannot rotate.
+8. **Release, check the bite,** and move the jaw: both heads must slide.
+!anat nd203_0 | The joint you are restoring: head, disc and fossa, with the lateral pterygoid pulling on the neck.
+!see What you should see
+- A smooth back border, equal ramus heights and the chin opening straight.
+!!
+!senior Height comes from the rami
+When the midface is shattered, the rami are the only guide to facial height and width. Fix them, condyles included, before you rebuild the maxilla on top (operation 186).
+!!
+## Close
+1. **Suture the sling** with two or three strong absorbable stitches.
+2. **Close the parotid capsule tightly,** or saliva will collect or leak.
+3. **Close** SMAS, fat and skin; small drain if needed.
+4. **No rigid wiring afterwards.** Use light guiding elastics and start opening exercises early.
+!see What you should see
+- All facial movements in recovery.
+!!
+
+# The operation: several fractures at once | The order matters more than the metal.
+## Set the bite, then fix from big to small
+1. **Bridle wires and arch bars** on every tooth-bearing piece. Set the bite before any plate.
+2. **Expose all the fractures** before you fix one.
+3. **Begin with the two largest, steadiest pieces.** Build the small ones on to them.
+4. **Fix at least one side rigidly.** Two weak plates fail together.
+5. **Press both angles inwards** whenever the front is fixed, so that the face does not widen.
+6. **Use locking plates** where pieces want to drift apart.
+7. **The condyle** can often stay closed once the other side is rigid. Then keep MMF for about 2 weeks and guide the bite with elastics.
+!mf 4 | Body fracture on one side, subcondylar on the other. (A) The jaw is shifted and the back teeth meet early. (B, C) Reverse Towne view and panoramic film before. (D) The body plated through the mouth at the lower border; the condyle left closed, 2 weeks of MMF. (E) The bite at 6 weeks, after guiding elastics in weeks 2 to 4.
+!see What you should see
+- The old bite, the old width between the angles, and one side that cannot be moved by hand.
+!!
+!danger Plating in the wrong order
+An error of a millimetre in the first fracture becomes an open bite at the last. Recheck the bite after every plate.
+!!
+## Release and close
+1. **Cut the wires** and run the jaw through its full range.
+2. **Look for a midline shift** or early contact at the back. Correct it now.
+3. **Close each approach** as in its own section.
+!see What you should see
+- The jaw closing into the same bite three times running.
+!!
+
+# The operation: the thin toothless jaw | The smaller the jaw, the bigger the plate.
+## Plan and expose
+1. **Measure the height of the bone.** Class I is 15 to 20 mm, class II 10 to 15 mm, class III under 10 mm. Below 15 mm the bone cannot share the load.
+2. **Use the denture** (repaired if broken) or an acrylic splint to set the distance between the jaws. Even without teeth, position matters for the joints and for later dentures.
+3. **Choose the outside approach for most.** You see both sides and can bend a long plate. The mouth route spares the facial nerve, but the inferior alveolar nerve lies on top of the thin bone, just under your incision.
+4. **Strip only the surface the plate needs.** This bone lives mainly on its periosteum. Some surgeons treat well-placed fractures closed for that reason.
+!fig cu92-13 | First, the shrunken toothless jaw: the mental foramen opens on the crest itself. (The second drawing shows jaw resections and does not belong to this operation.)
+!see What you should see
+- Two thin ends with their soft tissue still attached on the tongue side.
+!!
+## Plate, graft and close
+1. **Reduce** with a small plate or wire for temporary hold.
+2. **Bend a 2.4 mm or stronger locking reconstruction plate** along the lower border. For fractures on both sides run it from angle to angle.
+3. **Put in at least three bicortical screws on each side,** better four, in the thicker bone of the chin and the angles.
+4. **Move the nerve** out of the way if it crosses the plate.
+5. **Add cancellous bone** (iliac crest or tibia) across a gap or a very thin jaw.
+6. **Close in layers.** Leave the plate in for good unless it causes trouble.
+!see What you should see
+- No movement at the fracture when you lift one end of the plate.
+!!
+!danger A miniplate here will break
+Two thin plates on a pencil-thin jaw are the classic cause of non-union.
+!!
+
+# The operation: broken alveolus and the knocked-out tooth | Minutes count.
+## Save the tooth
+1. **Milk tooth: do not put it back.** You could damage the adult tooth below. Rinse the socket gently and arrange a dental review to keep the space.
+2. **Adult tooth: replant at once,** on the spot if possible. Within 15 minutes is best and within 1 hour is the aim. After that the root lining is mostly dead, but replanting still keeps bone and space.
+3. **Hold the crown only.** Never rub, scrape or dry the root.
+4. **If you cannot replant now,** keep it in cold milk, a balanced salt solution (Hank's), the patient's saliva or saline. Not dry, and water only if there is nothing else.
+!see What you should see
+- A wet root with its lining intact and the time of injury written down.
+!!
+## Replant and splint
+1. **Local anaesthetic** without adrenaline if possible.
+2. **Rinse the socket** with saline. Look for glass or broken bone without scraping out the clot.
+3. **Lift a collapsed socket wall** back with a blunt instrument.
+4. **Push the tooth in slowly** with finger pressure until it is level. Then squeeze the cheek-side and tongue-side plates together between finger and thumb.
+5. **For a broken block of alveolus:** free it, move teeth and bone together into the right bite, and suture the gum.
+6. **Splint** to the neighbours: a thin flexible wire with composite for **2 weeks** for a tooth alone; a stiffer splint or arch bar for about **4 weeks** when bone is broken.
+7. **Check the bite and take a film.**
+8. **Antibiotic** (amoxicillin), tetanus check, soft food, soft brush and chlorhexidine.
+9. **Dentist within 2 weeks:** a tooth with a closed root tip needs root canal treatment in that time.
+!see What you should see
+- The tooth level with its neighbours and not the first to touch on closing.
+!!
+!danger Look down as well as up
+A tooth that is missing may be in the lip, in the sinus or in a bronchus.
+!!
+
+# Other techniques | Children.
+## Children
+- **Healing is fast:** repair within 48 hours.
+- **Condyle:** the commonest site under 12, and inside the capsule under 6. Most need only soft food or a dental appliance, and early movement, because a child's joint can fuse.
+- **Choose the splint by the teeth:**
+  - *under 2:* an acrylic splint made from impressions, wired round the mandible, or screwed clear of tooth buds;
+  - *2 to 5:* milk teeth are stable enough for wires;
+  - *6 to 12:* mixed teeth; wires need two or three firm teeth in each quadrant;
+  - *over 12:* as adults.
+- **Risdon cables** (twisted wire along the arch) are an alternative to a bar.
+- **How a lingual splint is made:** take impressions, cut the plaster model at the fracture, set it in the right bite, make the acrylic on it, then wire it round the teeth or the jaw.
+- **Plates:** only when needed, at the lower border, short screws clear of tooth buds. Resorbable plates are not approved for the load-bearing mandible.
+!fig cu190-1 | A lingual splint for a 3-year-old: (A) made from dental impressions; (B) in place behind the lower teeth, held with wires round the teeth.
 
 # When it goes wrong | Drills.
 ## Crisis drills
-!path Airway obstruction after bilateral anterior fractures
-Act | pull the anterior segment and tongue forward (towel clip or suture through the tongue) ; secure the airway (intubation or tracheostomy) ; then fix the segment
+!path The tongue falls back after a double fracture at the front
+Now | sit the patient up or forward if the neck allows ; pull the chin piece and tongue forward (fingers, towel clip or a stitch through the tongue) ; suction
+Airway | awake nasal fibreoptic tube if calm ; surgical airway if not
+Then | bridle wire across the fracture, and fix it
 !!
-!path Vomiting or airway compromise in maxillomandibular fixation
-Act | wire cutters at the bedside always ; cut the vertical wires or elastics ; suction ; antiemetics prophylactically
+!path Vomiting or choking in wired jaws
+Act | lean forward, suction through the cheek ; **cut the vertical wires** with the cutters at the bedside ; open the mouth and clear it
+After | oxygen, listen to the chest ; rewire later or change to elastics
+Prevent | antiemetics, empty stomach before waking, no alcohol
 !!
-!path Malocclusion after plating
-Minor | elastics, occlusal adjustment or orthodontics
-Major | return to theatre, remove plates, reduce and re-plate (fixation cannot correct a plated malreduction)
+!path The bite is wrong after plating
+On the table | take the plate off, set the bite, plate again
+In the ward: minor | swelling or spasm: light elastics, tooth adjustment
+In the ward: major | CT ; back to theatre ; elastics cannot move a plated bone
 !!
-!path Infection or mobile fracture
-Act | drain, antibiotics, remove infected teeth and loose hardware, debride dead bone ; restabilise with a load-bearing plate (or prolonged fixation) ; bone graft later for a defect
+!path Pus or a moving fracture
+Act | drain and culture ; antibiotics ; remove dead teeth, loose screws and dead bone
+Stabilise | load-bearing plate, or external pins if the tissue is poor
+Later | bone graft for a gap once it is clean
 !!
 
 # Aftercare | Diet, hygiene, follow-up.
-## After surgery
-- Antibiotics for no more than 24 hours after surgery; chlorhexidine mouthwash and careful hygiene.
-- Liquid then soft diet; no chewing on the side of a single miniplate for 6 weeks.
-- Wire cutters with the patient while in maxillomandibular fixation; physiotherapy for condylar fractures after 7 to 10 days.
-- Leave arch bars for training elastics until healing is secure, then remove.
-- Orthopantomogram after surgery; cone-beam CT for symphyseal and bilateral subcondylar repairs to see the lingual cortex.
+## After the operation
+1. **Airway:** sit up, suction and cutters at the bedside. The wires are cut only for choking or loss of the airway.
+2. **Antibiotics:** stop by 24 hours. A longer course has no proven benefit. Some give it to poorly controlled diabetics or heavy smokers.
+3. **Mouth care:** soft brush from day 1 and chlorhexidine rinse at least three times a day.
+4. **Food:** liquid first, then soft. **No chewing for 6 weeks** after plating.
+5. **MMF time if treated closed:** 3 to 6 weeks by site; condyles come free earliest to avoid a stiff joint.
+6. **Guiding elastics** in weeks 2 to 4 pull a lazy bite into place, mainly after condylar fractures.
+7. **Exercises:** start early. Aim for about 40 mm of opening by 4 weeks.
+8. **Film:** a panoramic view after surgery while your own complication rate is above about 18%. After that a careful examination finds most problems. Cone-beam CT shows the inner cortex after symphyseal and double condylar repairs.
+9. **Review** at 1 week, then every 2 to 3 weeks. Arch bars come off when the bite holds without elastics.
 ## Complications
 !table Complications of mandibular fracture repair
-Complication | Notes
-Malocclusion | From malreduction; elastics or re-plating
-Infection | Highest at the angle; teeth in the line, mobility, poor compliance
-Non-union | Movement or infected teeth; osteomyelitis with bone loss gives an infected non-union, a fibrous false joint; stabilise and graft
-Malunion | Healed in the wrong place; osteotomy
-Nerve injury | Inferior alveolar and mental (record before surgery); marginal mandibular and facial nerve with external approaches
-Dental injury | Roots hit by screws, especially MMF screws
-Plate problems | Exposure, palpability, loosening; removal after healing
-Temporomandibular joint | Stiffness, ankylosis (especially in children after intracapsular fractures), reduced ramus height
+Complication | Cause and prevention | What to do
+Wrong bite | Plated before the bite was set; flared angles | Elastics if minor; re-plate if not
+Infection | Angle, movement, bad teeth, smoking, alcohol, poor hygiene | Drain, remove the cause, rigid fixation
+Wound opens over the plate | Irritation by the metal, incision too high | Rinses; most granulate; remove the plate once healed
+Non-union | Movement, infection, small plate on thin bone | Debride, load-bearing plate, bone graft
+Malunion | Healed in the wrong place | Osteotomy
+Numb lip | Injury over 5 mm displacement, traction, screws in the canal | Record before surgery; remove an offending screw; most improve over months
+Weak lower lip | Marginal nerve in outside approaches | Usually traction; observe
+Dead or damaged teeth | Injury, MMF screws | Dental follow-up, root canal treatment
+Stiff or fused joint | Long fixation, injury inside the capsule, children | Early movement; later release
+Wide face, dropped chin | No pressure on the angles; mentalis not repaired | Prevent; late revision
 !!
+## Alternatives
+- **Soft or liquid diet and watching** for an undisplaced fracture with a normal bite.
+- **Closed treatment** with MMF when teeth are sound on both sides.
+- **External pins** in infected or destroyed tissue.
 !update Current evidence
-Antibiotics continued beyond 24 hours after surgery do not reduce infection in randomised studies of mandible fractures. Prospective studies suggest better function after open reduction of displaced subcondylar fractures than after closed treatment, with facial nerve injury the main risk. For isolated angle fractures, a meta-analysis of 10 studies favoured one miniplate on the oblique line over two, with fewer wound problems and hardware failures (Al-Moraissi, *Br J Oral Maxillofac Surg* 2015).
+**Antibiotics.** In a pooled analysis of 13 studies, giving antibiotics after the operation did not lower the infection rate (relative risk 1.11; mandible alone 1.22, neither significant) (Habib et al., *Laryngoscope* 2019). **Condyle.** A pooled analysis of 14 studies of one-sided fractures found wider opening and fewer bite problems after open repair, with no difference in joint pain (*J Craniomaxillofac Surg* 2019). **Angle.** A meta-analysis of 10 studies favoured one miniplate on the oblique line over two, with fewer wound problems and hardware failures (Al-Moraissi, *Br J Oral Maxillofac Surg* 2015). **Technique.** Screw order, plate twist, condylar reduction and the 2.4 mm plate with at least three screws on each side for the atrophic jaw follow the AO Surgery Reference (mandible). **Avulsed teeth.** Replant at once, store in milk if you cannot, flexible splint 2 weeks, 4 weeks with a broken alveolus (Fouad et al., IADT guideline, *Dent Traumatol* 2020).
 !!
+- **See also:** [[t:facefx|facial fractures]], [[t:tmj|the temporomandibular joint]], [[t:im_trauma|imaging of trauma]].
 
 # For the examination | What the examiner wants to hear.
+## Where the books differ
+!differ
+Angle plates: Myers describes an upper tension plate and a lower plate. Cummings quotes one series with 3.1% complications with two plates against 26.3% with one, and others with no difference. Later pooled data favour one.
+Current practice for the angle: one oblique-line plate for an isolated fracture in a cooperative patient; two plates or a reconstruction plate for comminution, other fractures or doubtful compliance.
+Condyle treated closed: Myers wires a condylar head fracture for 3 weeks; Cummings releases at 7 to 10 days.
+Current practice for the condyle: the shortest time that controls the bite, never beyond 3 weeks, then elastics and exercises.
+Atrophic jaw: Myers fixes it with a 2.0 mm or a compression plate. Cummings and the AO Foundation want a load-bearing reconstruction plate.
+Current practice for the atrophic jaw: a long locking reconstruction plate.
+Alveolar splint: Myers 2 to 3 weeks. Current practice: 2 weeks for a tooth alone, about 4 weeks with broken bone.
+!!
 ## Viva essentials
 !exam What the examiner is looking for
-- **Sites** and their frequencies; the angle as the weak point.
-- **Tension and compression** zones; Champy and AO approaches.
-- **Load sharing versus load bearing**, and why the atrophic jaw needs the bigger plate.
-- **Arch bars** and maxillomandibular fixation; the bite first.
-- **Subcondylar fractures**: closed treatment and the indications for open reduction.
-- **Teeth in the line** of fracture.
-- The inferior alveolar nerve below the mental foramen.
+- **Sites** in order: condyle, angle, symphysis, body. A second fracture until proven otherwise.
+- **Favourable and unfavourable,** with the muscles that decide.
+- **Bite first.** How you wire a bar: gauge, above and below, clockwise, spare the papilla.
+- **Tension above, compression below;** one plate on the oblique line (Champy).
+- **Load sharing versus load bearing,** and why the thin jaw needs the big plate.
+- **Incision distances:** 8 to 10 mm below the mucogingival junction inside; 2 to 2.5 cm below the jaw outside, and why.
+- **Absolute reasons to open a condyle:** middle fossa, no bite, lateral displacement, foreign body, open fracture likely to scar.
+- **Signs of one broken condyle:** chin swings to that side, open bite on the other.
+- **The knocked-out tooth:** crown only, milk, within the hour.
 !!
 ## Common pitfalls
 !pit
 - Plating before the bite is right.
-- A compression plate on the lower border without a tension band first.
+- Overtightening the wires across a broken chin.
+- Forgetting to press the angles in, so that the face widens.
+- A compression plate on the lower border with no tension band.
 - One small plate on an atrophic jaw.
-- Screws through the canal just behind the mental foramen.
-- Extracting the third molar before fixing an angle fracture.
-- Forgetting wire cutters at the bedside.
+- Long screws through the canal just behind the mental foramen.
+- Cutting too close to the gum.
+- Not repairing the mentalis.
+- Keeping a condylar fracture wired too long.
+- No wire cutters with the patient.
 !!

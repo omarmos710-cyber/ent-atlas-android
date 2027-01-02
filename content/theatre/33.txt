@@ -1,138 +1,386 @@
-@src Cummings Otolaryngology, 8th ed.; figures from Myers, Operative Otolaryngology
-@stand Most oropharyngeal cancers can now be removed through the mouth: with a headlamp and a gag for small tonsil, palate and posterior wall tumours, with the laser and a laryngoscope, or with the robot. The operation stands or falls on three decisions made before the first cut: whether the tumour can be seen and cleared through the mouth at all, how the airway will be kept safe from fire and blood, and how the vessels in the neck will be controlled so that a bleed a week later does not kill. This chapter covers the shared principles and the soft palate, posterior wall and unknown primary operations; the tonsil and tongue base resections have their own chapters.
+@src Myers, Operative Otolaryngology; Cummings Otolaryngology, 8th ed.
+@stand Most early oropharyngeal cancers can now be removed through the mouth: with a headlamp and a gag for small tonsil, palate and posterior wall tumours, with the laser and a microscope, or with the robot. The operation stands or falls on three decisions made before the first cut: whether the tumour can be seen and cleared through the mouth at all, how the airway will be kept safe from fire and blood, and how the vessels in the neck will be controlled so that a bleed a week later does not kill. This chapter gives the steps that every transoral resection shares, then the cuts for each site: posterior wall, tonsil region, tongue base, soft palate and the unknown primary. The tongue base by laser (operation 34), the tonsil (35), the tongue base by robot (36) and the soft palate (37) also have chapters of their own.
 
 # Operating note | The case on one page.
 ## The case at a glance
 !table Transoral excision of oropharyngeal malignancy
  | Summary
-Indications | T1–T2 (selected T3) oropharyngeal cancers that are exposable, mobile and clearable; the unknown primary with a p16-positive node; selected salvage after radiotherapy
-Absolute contraindications | Skull base, great vessel or mandibular invasion; primary confluent with neck disease; tumour the surgeon cannot confidently clear (no debulking)
-Relative contraindications | Resection of over 50% of the tongue base or 75% of the soft palate; anterior extension beyond the hyoid; poor exposure (trismus, large tongue, small arch, prominent incisors, high BMI)
-Approaches | Direct transoral resection (headlamp, gag), transoral laser microsurgery (laryngoscope, microscope, CO2 laser), transoral robotic surgery (multiport or single-port robot)
-Position | Supine, table turned 90 or 180 degrees; nasotracheal tube (or oral tube taped to the opposite side); teeth guarded with a moulded thermoplastic splint; eyes protected
-Neck | Neck dissection at the same sitting or 1 to 3 weeks later; ligation of the lingual, facial and superior thyroid (or superior laryngeal) arteries
-Tray | Mouth gags and retractors (Jennings, Crowe-Davis, McIvor, Dingman, FK), laryngoscopes and holder, insulated suctions, suction and bipolar cautery, clip appliers, graspers, laser set or robot
+Indications | T1 and T2 cancers, selected T3, of the tonsil and pillars, tongue base, soft palate, uvula and posterior wall that can be **seen, moved and cleared**; the unknown primary with a p16-positive node; selected recurrence after radiotherapy
+Absolute contraindications | Skull base, mandible, great vessel or prevertebral invasion; primary fused with the neck disease; nodes that cannot be removed; tumour that cannot be confidently cleared (no debulking); no way to convert to an open operation
+Relative contraindications | More than 50% of the tongue base or of the posterior wall, or 75% of the soft palate; spread forward of the hyoid or into the parapharyngeal space; carotid close to the tumour; trismus, small jaw, large tongue, stiff neck, prominent teeth, high body mass index
+Distant spread | Normally rules surgery out. Adenoid cystic carcinoma with a few slow lung deposits can be an exception
+Ways in | Headlamp and gag; laser with laryngoscope or retractor and microscope; robot (several arms or single port)
+Anaesthesia | General. Nasal tube, or oral tube fixed to the side away from the tumour; tracheostomy first for a bulky friable tumour. Oxygen **below 30%**, no nitrous oxide
+Position | Supine, shoulder roll and neck extended for the gag; table turned 90 or 180 degrees; moulded tooth guard; eyes padded
+Antibiotics | Ampicillin-sulbactam at induction, for no more than 24 hours
+Neck | One or both sides, same sitting or 1 to 3 weeks later, with ligation of the lingual and facial arteries, and the superior thyroid or superior laryngeal for the tongue base
+Blood | Group and screen, and red cells available
+Tray | Crowe-Davis, McIvor, Dingman, Jennings and FK (Feyh-Kastenbauer) retractors; laryngoscopes and holder; tonsil set, insulated suctions, long graspers, needle-tip monopolar, bipolar, clip appliers; laser or robot; neck dissection set
 !!
-!fig cu96-10 | Endotracheal tubes: two laser-safe tubes (one with an air and a saline cuff, one with methylene blue in the cuff), a wire-reinforced tube, a standard tube and a preformed south-facing tube.
 ## Consent
 !consent What to tell the patient
-- **Bleeding,** usually at 9 to 14 days: about 3% to 8%, occasionally severe enough to need an operation or embolisation; what to do if it happens (head down and forward, press on the neck, call for help).
-- **Pain** for 2 to 3 weeks; swallowing difficulty, usually short-lived; a feeding tube for some.
-- **A tracheostomy** rarely (under 5%).
-- **Nasal speech and regurgitation** after palate resection, usually improving over 3 to 4 months; an obturator or repair if large.
-- **Damaged teeth,** tongue numbness or altered taste, usually temporary.
-- **Conversion** to an open operation if the tumour cannot be cleared safely; further treatment (radiotherapy, chemotherapy) depending on the pathology.
+- **Bleeding** in about 1 in 14, from the first days to two weeks or so after surgery. Now and then it needs an operation or a radiologist to block the vessel, and rarely it kills. What to do at home: sit forward and spit out, press on the neck, call an ambulance.
+- **Pain** for 2 to 3 weeks; difficult swallowing, usually short-lived; a feeding tube for some.
+- **Swelling,** mostly in the first 24 hours. A tracheostomy rarely (under 5%).
+- **Nasal speech and food in the nose** after palate resection, usually improving over 3 to 4 months; a plate or repair if the gap is large.
+- **Damaged teeth;** a numb or weak tongue, or altered taste, from the retractor: usually temporary.
+- **A leak into the neck** if the neck is opened at the same time.
+- **The neck operation** is part of the treatment, even when no node is felt.
+- **Change of plan:** an open operation if the tumour cannot be cleared safely; radiotherapy, with or without chemotherapy, depending on the pathology.
 !!
 ## Before you start
-- **Is it transoral?** Examine in clinic (mobility, exophytic or endophytic), check mouth opening, tongue, arch, incisors and Mallampati; study sagittal imaging for anterior extent and axial imaging for the carotid (medialised or tortuous in 5% to 6%).
-- **The airway plan** with the anaesthetist, with a backup: fibreoptic intubation is preferred for difficult airways; awake tracheostomy for bulky friable tumours that may bleed; nasal intubation moves the tube out of the field.
-- **Fitness and healing:** anticoagulation plan, clotting, nutrition (weight loss over 10% needs a dietitian first), alcohol withdrawal risk, diabetes, tobacco.
-- **Fire safety:** see below; a laser-safe tube if the laser is used.
+### The history
+- Sore throat, pain on swallowing, one-sided earache, neck lump, weight loss, bleeding, tongue that moves badly, trismus.
+- Tobacco, alcohol, betel quid, HPV risk, earlier radiotherapy.
+- Anticoagulants, antiplatelets and herbal products: change them only with the prescriber. Bleeding disorders, diabetes, weight loss over 10% (dietitian first), alcohol withdrawal risk.
+### The examination
+- **Look, then feel.** Take dentures out. Palpate for size, depth, and whether the tumour slides on what lies beneath it.
+- Nerves IX, X and XII. Both sides of the neck, by level.
+- Mouth opening, tongue size, arch, incisors, neck extension: this is the exposure test.
+- Flexible endoscopy, including hypopharynx and larynx, for a second cancer.
+- **Examination under anaesthesia before the day of treatment:** place the gag you plan to use. If you cannot see the whole edge, plan something else.
+### Imaging and tests
+- **CT with contrast:** bone, skull base and neck nodes, and the **retropharyngeal nodes**, which are at risk above all in posterior wall and palate cancer. They lie outside a standard neck dissection. If they are involved, radiotherapy is needed anyway and may be the better single treatment.
+- **MRI:** depth, nerve spread, the fat round the carotid. **Sagittal** views for the tongue base.
+- **PET-CT** for advanced disease or an unknown primary.
+- **Carotid:** look on every axial slice. It is medialised or tortuous in 5% to 6%.
+- **Biopsy** with p16; review outside slides. Lymphoma is not treated by resection.
+- **Dentist** before any radiotherapy, and a **prosthodontist** if the palate will be cut.
+!mf 2 | Sagittal MRI: a tongue base tumour (arrow) that stands out into the airway and stays above the hyoid. This one can be reached through the mouth.
+!mf 3 | Axial MRI: this tumour fills more than half of the tongue base. Too much to remove through the mouth and still swallow.
+!im es31 | Three CT slices of carotids that run behind the pharynx (arrows), almost touching in the midline. Here a posterior wall or tonsil resection would cut onto the artery.
+### Surgery or radiotherapy?
+Survival is excellent with both in early disease, and no large randomised trial shows one to be better. Surgery makes most sense when it is likely to be the **only** treatment: a small tumour, clear margins and few nodes. If radiotherapy will be needed anyway, ask what the operation adds.
 
 # Anatomy you must see | The carotid is two fingers away.
 ## The landmarks
-- **Internal carotid artery:** posterolateral to the lateral pharyngeal wall, separated only by the superior constrictor and buccopharyngeal fascia, about 2.5 cm from the tonsillar fossa in adults.
-- **Buccopharyngeal fascia:** the deep plane of a lateral resection; kept intact it preserves the parapharyngeal fat round the carotid and seals off the neck.
-- **Lingual artery** along the greater cornu of the hyoid between the middle constrictor and hyoglossus, giving the dorsal lingual branches to the tongue base.
-- **Glossopharyngeal nerve** just deep to the glossotonsillar sulcus; **hypoglossal nerve** lateral to the hyoglossus.
-- **Prevertebral fascia:** the deep plane of a posterior wall resection; beyond it the danger space and the spine.
-- **Greater and lesser palatine foramina:** the nerves and vessels of the palate, sampled as a margin when palate cancer approaches them.
-!mf 2 3 4 | MRI of an oropharyngeal tumour: its relation to the prevertebral muscles and the parapharyngeal space and carotid decides whether it can be removed through the mouth.
+- **Internal carotid artery:** posterolateral to the side wall of the pharynx, behind only the superior constrictor and its fascia, about 2.5 cm from the tonsillar fossa in adults.
+- **Buccopharyngeal fascia:** the deep plane of a side-wall resection. Kept whole, it holds the parapharyngeal fat round the carotid and seals off the neck.
+- **Prevertebral fascia:** the deep plane of a posterior wall resection. Beyond it lie longus colli and the spine.
+- **Lingual artery:** along the greater horn of the hyoid, between middle constrictor and hyoglossus. It gives the dorsal lingual branches to the tongue base.
+- **Glossopharyngeal nerve:** just deep to the glossotonsillar sulcus. **Hypoglossal nerve:** lateral to hyoglossus.
+- **Greater and lesser palatine foramina:** nerves and vessels of the palate. Send them as a margin when palate cancer comes near.
+!fig d47-7 | The sites through the open mouth: soft palate, two pillars with the tonsil between, posterior wall, and the vallate papillae that mark the front of the tongue base.
+!anat s199_5 | A slice through the side wall. From inside outward: tonsil, superior constrictor, buccopharyngeal fascia, parapharyngeal fat, and the internal carotid behind.
+!mf 4 | Axial MRI. The arrow marks a thin line of fat and fascia between the tumour and the carotid. If this line is gone, do not operate through the mouth.
 
-# The operation, stage by stage | Expose, palpate, cut, map.
-## Fire and laser safety
-The triad of ignition (cautery, laser), oxidiser (oxygen, nitrous oxide) and fuel (tube, swabs, suction tubing, char, sutures) is all present in the mouth; a quarter of ENT theatre fires occur during oropharyngeal surgery. Across all ENT fires, electrocautery is the commonest source (59%), then the laser (32%).
-- **Oxidiser:** the lowest possible inspired oxygen (30% or less where possible; cautery at 15 W ignites when FiO2 exceeds 50%), no nitrous oxide, minimal cuff leak, smoke evacuation.
-- **Fuel:** a laser-safe tube, cuff filled with saline (and methylene blue), wet swabs over the cuff; eyes, skin and hair under wet towels kept moist.
-- **Ignition:** laser at 8 W or less, intermittent mode, on standby or holstered when not in use; ebonised instruments; laser signs and eyewear for all staff.
-- **Water** in a basin with a syringe ready on the field.
-## Exposure
-Turn the table, guard the teeth, and *palpate* the tumour with a gloved finger to feel its extent and mobility. Place the gag or retractor; a tongue stitch or gauze traction on the tongue helps reach the tongue base. Exposure must show normal tissue beyond the tumour edge; take time, and re-site the retractor as often as needed. For the robot, suspend the retractor, dock three arms (camera central, grasper on the side opposite the tumour, cautery on the tumour side), with the assistant at the head with suction, clips and bipolar.
-!mf 1 5 | First, a small oropharyngeal tumour (circled) exposed with a mouth gag. Second, exposure with a mouth gag and tongue blade.
-!see What you should see
-- The whole tumour and a rim of normal mucosa beyond every edge, without forcing the gag.
-!!
+# Approaches | Choose the tool, then make it safe.
 ## Choosing the instrument
-- **Direct transoral resection:** headlamp, gag and cautery for small tonsil, palate and posterior wall tumours; limited if the tumour runs further down than expected.
-- **Transoral laser microsurgery:** laryngoscope in a holder, microscope with CO2 laser; small tumours en bloc, larger ones divided through the tumour to map the deep front, bulky ones cored and then cleared rind by rind; a margin of about 1 to 1.5 cm where possible. Needs expertise; clips and cautery for haemostasis.
-- **Transoral robotic surgery:** 0-degree camera for the tonsil, 30-degree upward camera for the tongue base, wristed instruments, three-dimensional view; side cart at the left hip, console 8 to 10 feet away.
-!mf 7 8 | Excision of a posterior pharyngeal wall or tongue-base tumour: the planned margin marked round the tumour, then the cut deepened with the laser or cautery.
-## Soft palate resection
-Early, well-defined palate tumours are ideal. Very early (premalignant) lesions: excise with the fascia of the underlying muscle and close with lateral relaxing incisions as in cleft repair. Cancer: cut through oral mucosa, muscle and nasal mucosa with a margin; hard palate periosteum and bone (rongeur, diamond burr) and the pterygoid hamulus can be taken through the mouth. Sample the greater and lesser palatine neurovascular bundles as margins; clip or coagulate the vessels if clear. Resection of over half the palate needs reconstruction or an obturator, or favours non-surgical treatment; extension to maxilla, skull base or infratemporal fossa needs an open operation.
-## Posterior pharyngeal wall resection
-Confirm on imaging and by palpation that the carotids are not medialised. Cut through mucosa and constrictor *below* the tumour first to see the lower extent, then above, and deepen both to the **prevertebral fascia**, the deep plane; then the side cuts, lifting the specimen off the fascia. Close small defects primarily or by suturing the edges to the fascia; cover moderate ones with a split skin graft. Any bone invasion is an absolute contraindication; lateral or hypopharyngeal spread threatening IX to XII, the sympathetic chain and prevertebral muscles needs an open approach.
-## The unknown primary
-A p16-positive squamous node with no primary after examination and PET-CT is almost certainly oropharyngeal (if p16-negative, test for EBV; p16-positive but HPV-negative suggests a skin or lung primary). Traditional examination under anaesthesia with tonsillectomy and directed biopsies found the primary in only 17% to 40%.
-1. **Look and feel:** all mucosal sites under direct laryngoscopy, then with the microscope or telescope for pallor, new vessels, corkscrew capillaries, papillary or raised areas, firmness or friability.
-2. **Laser incision:** a 3 to 5 mm cut into any suspicious area shows the submucosa; tumour is paler and drier than normal.
-3. **Frozen section** of anything suspicious; if positive, resect to clear margins.
-4. **If nothing is seen:** ipsilateral palatine tonsillectomy in the capsular plane and ipsilateral lingual tonsillectomy (with TORS: wide-field tonsillectomy and tongue base resection including the glossotonsillar sulcus to just past the midline), staged while frozen sections are read. Contralateral tonsils, nasopharyngeal biopsies and the piriform sinuses as findings suggest.
-5. **Then the neck dissection,** and permanent serial sections of all tissue.
-These protocols raised detection from 25% to 94% (laser) and from 50% to 86% (Nagel), and TORS finds the primary in 80% to 90%, with bleeding no worse than tonsillectomy and swallowing recovered in all.
-## Margins
-Map the tumour bed: take margins from the *patient side* all round, or from the specimen on the back table, each clearly labelled so a positive one can be re-excised exactly; continue until all are clear or no more tissue can safely be taken. A positive margin is invasive carcinoma at the edge; deep tonsillar margins of about 2 mm are acceptable because wider ones reach the carotid.
-!see What you should see
-- A labelled margin map with every frozen section clear, and the buccopharyngeal or prevertebral fascia intact as the floor of the wound.
+!table Three ways to work through the mouth
+Method | Best for | What you need to know
+Headlamp, gag and diathermy | Small tonsil, palate and posterior wall tumours | Cheap and available everywhere. Your finger can feel the depth. Poor if the tumour runs further down than expected
+Laser microsurgery | Tongue base and lower extension; also small side-wall tumours | Small tumours in one piece; larger ones cut through to see the depth; very bulky ones cored and then cleared in layers. Mucosal margin 1 to 1.5 cm where possible. Straight line of sight; slow
+Robot | Tonsil, tongue base, unknown primary | 0-degree camera for the tonsil, 30-degree up for the tongue base; wristed arms and a view in depth, but **no feeling**. Needs training and a good assistant
 !!
-## Haemostasis and the neck
-Clip every vessel of 2 mm or more with two or three clips on the patient side (large clips or ligatures above 5 mm), and coagulate vessels in spasm before they retract. At the neck dissection ligate the lingual and facial arteries (and the superior thyroid or superior laryngeal artery for tongue base defects); for large defects with exposed named arteries tie the external carotid system, even when no oncological neck dissection is needed. Do the neck *first* if the tumour's relation to the carotid is uncertain, and lay a cotton patty on the internal carotid. At the end flood the pharynx with saline and look for a leak in the neck: close communications under 1 cm and add fibrin glue; larger ones are closed and covered with submandibular gland, mylohyoid, digastric or sternomastoid, with a nasogastric tube and 24 to 48 hours nil by mouth.
-!mf 9 10 | First, the resection margin marked with cautery points around the tumour. Second, the tumour bed after resection, left to heal by secondary intention.
-## Closing the wound
-Most transoral defects heal by secondary intention; pass a nasogastric tube under vision if swallowing will be slow or a flap or neck repair was needed.
+## Fire and laser safety
+Spark, oxygen and fuel are all in the mouth. A quarter of ENT theatre fires occur in oropharyngeal surgery. Across ENT fires, diathermy starts more (59%) than the laser (32%).
+- **Oxygen:** below 30%, no nitrous oxide, minimal cuff leak, smoke evacuation. Tissue can ignite with diathermy at 15 W when oxygen is above 50%.
+- **Fuel:** a laser-safe tube if the laser is used, cuff filled with saline (with methylene blue), wet swabs over it; wet towels over eyes, skin and hair.
+- **Spark:** lowest power that cuts, short bursts, standby or holster when not in use; matt instruments; laser signs and goggles for everybody. Near the tube keep the laser at 8 W or less. The 10 to 15 W superpulse used to cut tongue muscle (operation 34) belongs away from the tube.
+- **Water:** a basin and a full syringe on the field.
+!fig cu96-10 | Endotracheal tubes: two laser-safe tubes (one with an air and a saline cuff, one with methylene blue in the cuff), a wire-reinforced tube, a standard tube and a preformed south-facing tube.
+## When the mouth is not enough
+Open routes, if the tumour cannot be seen or cleared: **mandibulotomy or mandibular swing** (operation 183), **transhyoid or lateral pharyngotomy** (operation 39). Consent and drape for one of them every time.
+
+# The operation: shared stages | What every transoral resection begins and ends with.
+## Tube, position and fire check
+1. **Agree the airway plan** and its backup. Fibreoptic intubation for a difficult airway; awake tracheostomy for a bulky tumour that bleeds when touched.
+2. **Nasal tube,** or an oral tube stitched to the corner of the mouth on the healthy side.
+3. **Supine,** shoulder roll, neck extended, table turned. Cover the eyes.
+4. **Say the oxygen level aloud:** below 30%. Water and suction on the field.
+5. **Give** the antibiotic and intravenous dexamethasone.
+6. **Prepare the neck** as well, for the dissection or for an emergency.
+!see What you should see
+- A tube out of the way, a neck in the sterile field, and a team that knows the fire drill.
+!!
+## Gag and exposure
+1. **Seat the tooth guard.** Remove very loose teeth first.
+2. **Put a silk traction stitch** through the tongue if the tongue base or lower tonsil must be seen.
+3. **Open the gag** with the blade that holds the whole tongue: Crowe-Davis for the palate, tonsil and posterior wall, FK for the tongue base and the robot.
+4. **Check ventilation** once it is open.
+5. **Re-site it** as often as needed. Normal mucosa must show beyond every edge.
+6. **Robot:** suspend the retractor, then dock with the camera in the middle, the grasper on the healthy side and diathermy on the tumour side. The assistant sits at the head with suction and clips. Arms that collide now will collide all day.
+!mf 5 | A standard gag showing the whole of a right tonsil cancer, with normal palate above it and pillar in front.
+!mf 6 | The FK retractor open for a robotic resection: wide cheek blades and a flat tongue blade keep the middle free for three arms.
+!see What you should see
+- The whole tumour and a rim of normal mucosa on every side, without forcing the gag.
+!!
+!danger Time under the blade
+Long pressure makes the tongue numb, weak and swollen. Let the gag down for a few minutes during every wait for a frozen section.
+!!
+## Feel it, then mark it
+1. **Palpate** with a gloved finger. The tumour must slide on the deep plane. A fixed one ends the operation here.
+2. **Mark the whole line first,** with dots of monopolar coagulation, **at least 1 cm** outside the tumour you can see and feel.
+3. **Mark the lowest and deepest edge** with special care: it is the one you will lose sight of.
+4. **Plan the order:** make the part that is hardest to see **first**, before blood and swelling hide it.
+5. **Put a stitch** in the normal rim, for traction now and orientation later.
+!see What you should see
+- A closed ring of dots that you can follow when the tissue has moved.
+!!
+!danger Front first, then lost
+Cutting the front edge before the lower one is marked lets the tumour roll. You lose your bearings at the back, where the margin matters most.
+!!
+## Resect by site
+Go to the operation for your site: posterior wall, tonsil region, tongue base, soft palate or unknown primary. Three rules hold for all of them.
+1. **Pull the specimen towards the middle** and away from the carotid.
+2. **Look for carotid pulsation** posterolaterally, under fat and fascia, whenever you work on the side wall.
+3. **Take it in one piece** if you can, and keep feeling the depth with a finger. The robot can't do that for you.
+!see What you should see
+- Muscle that is soft and pink behind the specimen, never white or hard.
+!!
+## Map the margins
+1. **Mark the specimen** with a stitch or ink before it leaves the table, and walk it to the pathologist if you can.
+2. **Send frozen sections** from every side and from the deep surface, each with a label that lets you find the place again.
+3. **Go back** wherever it is positive, until clear or until no more can safely be taken.
+4. **Know what is enough:** on mucosa you planned 1 to 1.5 cm. At the deep face of the tonsil about **2 mm** is accepted, because more would reach the carotid. Invasive cancer at the edge is positive.
+!see What you should see
+- A drawn map with every result clear, and fascia whole in the floor of the wound.
+!!
+## Stop every vessel
+1. **Coagulate** the small ones with bipolar before they retract.
+2. **Clip** anything of 2 mm or more: two or three clips on the patient side. Large clips or ties above 5 mm.
+3. **Raise the pressure** in the chest with a Valsalva, flood the throat with saline, and look again.
+4. **Let the gag down,** wait, reopen and look once more.
+!see What you should see
+- A dry bed after the gag has been released and opened again.
+!!
+## Neck dissection and the leak test
+1. **Levels** as for the site (operation 64): one side for a lateral tumour, both for the midline, tongue base near the middle, and palate.
+2. **Tie in the neck** the lingual and facial arteries, and the superior thyroid or superior laryngeal for the tongue base. For a large raw area with a named artery in it, tie the external carotid branches even if no dissection is needed.
+3. **Neck first** if the tumour's relation to the carotid is in doubt. Lay a cotton patty on the internal carotid as a flag for the surgeon inside.
+4. **Flood the throat with saline** and watch the neck for a leak.
+5. **Hole under 1 cm:** close it and add fibrin glue. **Larger:** close and cover with submandibular gland, mylohyoid, digastric or sternomastoid; nasogastric tube and nothing by mouth for 24 to 48 hours.
+6. **Drain** the neck away from the closure.
+!see What you should see
+- Bubbles and saline that stay in the throat, and a dry neck.
+!!
+!danger The hole nobody looked for
+A missed opening puts saliva on the carotid. Staging the neck by 1 to 3 weeks avoids most of them, above all after radiotherapy.
+!!
+## Leave it open, feed and wake
+1. **Leave the bed raw.** It heals by itself in most patients.
+2. **Pass a feeding tube** under vision if swallowing will be slow, or if the neck was opened or a flap used.
+3. **Count** swabs, patties and any pack.
+4. **Judge the airway:** tongue, epiglottis and larynx not swollen: extubate awake. Swollen: steroid and a night or more on the tube, or a short-term tracheostomy.
+!see What you should see
+- A soft tongue, a dry throat and quiet breathing before you leave the table.
+!!
+
+# The operation: posterior pharyngeal wall | Down to the prevertebral fascia, no further.
+## Prove that nothing is fixed
+1. **Start** with the first three stages above.
+2. **Look at the scan again** for carotids behind the wall and for retropharyngeal nodes.
+3. **Push the tumour** from side to side on the spine. It must slide.
+4. **Lift the palate** out of the way with a soft catheter through the nose if the tumour reaches high.
+!anat s278_76 | The layers behind the pharynx. The prevertebral fascia is your floor. Between it and the pharynx lie the retropharyngeal and danger spaces, which run down to the chest.
+!see What you should see
+- A tumour that moves on the spine, in the middle of a field without pulsation.
+!!
+!danger Bone or fascia
+Fixation to the prevertebral fascia or spine means no operation. So does a wall that needs more than half of its width removed.
+!!
+## Mark and cut below first
+1. **Dot a circle** 1 cm outside the tumour.
+2. **Cut the lower edge first,** through mucosa and constrictor. It shows the true lower extent and keeps blood from covering it later.
+3. **Then cut above.**
+4. **Deepen both** to the prevertebral fascia.
+!mf 7 | The line marked with diathermy dots round a posterior wall tumour. The part that is hardest to see, below, is cut first.
+!see What you should see
+- White, smooth fascia in the depth of both cuts.
+!!
+## Lift and deliver
+1. **Put a stitch** in the edge of the specimen and pull it up and forwards.
+2. **Lift it off** the fascia with the diathermy tip or scissors. For a superficial tumour the plane is submucosal; for most cancers take the constrictor.
+3. **Make the side cuts last,** close to the specimen, and watch for pulsation.
+4. **Keep the stitch in:** it tells the pathologist which end is up.
+!mf 8 | The specimen drawn down by a stitch while the cut follows the plane beneath it. The same stitch orients it for the pathologist.
+!see What you should see
+- Fascia whole in the floor, and no muscle of the spine exposed.
+!!
+!danger Going lateral
+The carotids lie at the two ends of your cut. Stay under direct vision, and use bipolar there.
+!!
+## Close, tack or graft
+1. **Small gap:** close it, or stitch its edges down to the fascia, so that the throat cannot strip off.
+2. **Medium gap:** a split skin graft, quilted to the fascia.
+3. **Larger:** a thin free flap, and a reason to ask again whether this was the right operation.
+4. **Finish** as in the shared stages: margins, haemostasis, neck on **both** sides, feeding tube.
+!see What you should see
+- No loose edge that food could lift.
+!!
+
+# The operation: tonsil region | From the retromolar trigone, above down.
+## Open the side wall
+This is the short version, with the headlamp. Operation 35 gives every cut.
+1. **Start** with the first three stages above, and a tongue stitch to the other side.
+2. **First cut at the retromolar trigone,** following the **pterygomandibular raphe**: this is the outer and upper limit of the block.
+3. **Work from above downward.** Pull the tonsil to the middle.
+4. **Stay on the fascia,** deep to the constrictor. Push the thin layer of fat outwards and leave it on the carotid.
+5. **Look for pulsation** behind and lateral before each deeper cut.
+6. **Below,** free the styloid muscles bluntly before you cut them, and clip the vessels at the tongue base.
+!mf 9 | Dots along the retromolar trigone and pillar in a robotic resection: the outer line of the block.
+!see What you should see
+- Glistening fascia with yellow fat behind it, and the tonsil, both pillars and the constrictor hanging together.
+!!
+!danger The fat is the fence
+If you see bare fat with a pulse in it, you are one layer from the carotid. Stop, and go back to the plane on the constrictor.
+!!
+
+# The operation: tongue base | Save the lower margin first.
+## Cut, control and clear
+The laser version is operation 34, the robotic one operation 36.
+1. **Start** with the first three stages above. Feel the tumour: on the tongue base the depth can't be seen.
+2. **Dot the whole outline,** above all the **deep lower limit** towards the vallecula.
+3. **Choose one of two first cuts.** *In front:* cut ahead of the tumour and pull it back towards you. *Below:* make the deep horizontal cut first, which secures the lower margin.
+4. **Keep a finger on the depth** as you go, unless you work with the robot.
+5. **Expect the lingual branches** in the lateral depth near the hyoid. Dissect, put clips on both ends, then cut.
+6. **Stop at the midline** unless the tumour crosses it. Never lose both lingual arteries.
+7. **Finish** as in the shared stages, with both necks if the tumour nears the midline.
+!mf 10 | Clips on the lingual artery in the depth of a robotic tongue base resection, placed before the vessel is cut.
+!see What you should see
+- A bed of soft pink muscle, clips on a visible vessel, and the epiglottis free behind.
+!!
+!danger Artery cut before it was seen
+It retracts into muscle. The assistant presses on the neck at the greater horn of the hyoid while you suck and clip. If you can't, tie it in the neck.
+!!
+
+# The operation: soft palate | Clear both faces, then think about the voice.
+## Remove the lesion through the thickness it needs
+T1 and T2, well defined. Operation 37 gives each cut and all repairs.
+1. **Start** with the first three stages above. Draw the palate forwards with a catheter through the nose.
+2. **Dot 1 cm** of normal mucosa all round, and look at the nasal face with a mirror or angled telescope.
+3. **Premalignant or very early:** take mucosa with the fascia over the muscle, and close with relaxing cuts at the sides, as for a cleft.
+4. **Cancer:** cut oral mucosa, muscle and nasal mucosa. Hard palate periosteum, bone edge and the hamulus can come too, with a rongeur or diamond burr.
+5. **Take the palatine bundles** as a margin, then clip or coagulate the vessels.
+!mf 1 | A small flat cancer of the soft palate (circled), well seen with a gag.
+!see What you should see
+- Clear mucosa on the oral **and** the nasal face of the specimen.
+!!
+## Give the palate something to close against
+1. **Under half the palate lost:** leave it, or stitch the two pillars together on that side to narrow the gap (pharyngoplasty).
+2. **Over half:** a plate made by the prosthodontist, or a flap (operation 37).
+3. **Spread to maxilla, skull base or infratemporal fossa** needs an open operation.
+!see What you should see
+- A back edge that still reaches the pharyngeal wall on at least one side.
+!!
+
+# The operation: the unknown primary | Look, feel, biopsy, then remove the likeliest tissue.
+## Search in order
+A p16-positive squamous node with no primary after examination and PET-CT almost always comes from the oropharynx. If it is p16 negative, test for EBV; if p16 positive but HPV negative, think of skin or lung. Operation 61 gives every step.
+1. **Look and feel** at all sites under direct laryngoscopy, then with telescope or microscope: pale patches, corkscrew vessels, raised or friable areas.
+2. **Cut 3 to 5 mm** into anything suspicious with the laser. Tumour is paler and drier than normal tissue.
+3. **Frozen section.** If positive, resect to clear margins as above.
+4. **Nothing found:** palatine tonsillectomy on the side of the node, in the capsular plane. Still nothing: lingual tonsillectomy on the same side.
+5. **Other tonsil, nasopharynx and piriform sinuses** only as the findings suggest. Don't take all four tonsils in one patient: a ring of scar follows.
+6. **Neck dissection,** and serial sections of everything removed.
+!see What you should see
+- Every specimen labelled with its site and side, and each frozen result known before the next piece is taken.
+!!
+!senior What to expect
+Random biopsies found 17% to 40%. Laser mapping raised detection from 25% to 94% and another protocol from 50% to 86% in single centres. Pooled robotic data give about 66%: 82% when HPV is positive and only 2% when it is not.
+!!
 
 # When it goes wrong | Drills.
 ## Crisis drills
 !path Airway fire
-Act | stop the gas flow and laser ; remove the burning tube ; pour saline into the airway ; ventilate by mask with air
-Then | reintubate ; bronchoscopy to assess the burn and remove debris ; steroids and observation
-!!
-!path Major bleeding from the tumour bed after discharge
-Act | head down and to the side, mouth dependent, even if unconscious ; press on the neck on the operated side ; suction ; cuffed tube through any tracheostome
-Then | theatre: careful intubation (tube large enough for a therapeutic bronchoscope), clip or cauterise the source ; ligate the external carotid branches or embolise ; bronchoscopy for aspirated clot (iced saline, cryoprobe)
+Act | stop all gas flow and the laser ; take out the burning tube ; pour saline into the throat ; mask ventilate with air
+Then | reintubate ; bronchoscopy for burns and debris ; steroid and observation
 !!
 !path Lingual artery bleeds during resection
-Act | the assistant presses on the neck at the greater cornu of the hyoid ; suction, identify, clip
-Then | ligate the lingual artery in the neck if it cannot be controlled from inside
+Act | assistant presses on the neck at the greater horn of the hyoid ; suck, see, clip
+Then | tie it in the neck if it cannot be controlled from inside
 !!
-!path Neck swelling and erythema a week later
-Act | open dependently ; culture ; broad-spectrum antibiotics ; debride, wash with half-strength peroxide, pack with iodoform gauze twice daily
-Then | fistula: nasogastric tube and nil by mouth for 10 to 14 days until a swallow study shows closure
+!path Major bleeding after discharge
+At home | awake: sit forward, spit, press on the neck on that side ; drowsy: on the side, head down ; ambulance
+In hospital | suction ; oxygen ; two lines and blood ; the most senior airway person ; cuffed tube through any tracheostome
+Theatre | clip or coagulate the source ; tie the external carotid branches, or embolise ; bronchoscopy for clot
+Remember | the small warning bleed comes before the big one: admit everybody who bleeds
 !!
-## Complications
-- **Bleeding:** 3% to 8% (13.2% in one TORS series, 4.6% needing an operation); minor bleeds at 9 to 14 days from mucosa (ice water, pressure, bedside cautery); major bleeds from eroded or reopened vessels. Hinni grades: 0 none, 1 blood-tinged mucus, 2 bright blood or clot settling without intervention, 3 needing cautery, 4 needing ligation or embolisation, 5 life-threatening, 6 death.
-- **Neck abscess or pharyngocutaneous fistula** from an unrecognised communication.
-- **Dental injury and tongue paraesthesia** from gags (long operations, large tongues, narrow arches): use splints, remove very loose teeth beforehand, release the retractor while waiting for frozen sections.
-- **Velopharyngeal insufficiency and nasal speech** after palatal or superior resections: conservative if under half the palate (improves in 3 to 4 months); obturator or reconstruction if more; worse after salvage surgery.
-- **Delayed healing** (radiotherapy, malnutrition, immunodeficiency, residual tumour): biopsy persistent ulcers; if clear, debride, nutrition, check thyroid function, pentoxifylline and tocopherol, consider hyperbaric oxygen.
-- **Osteomyelitis of the cervical spine** and danger-space infection after posterior wall resection; **oronasal fistula** after palate resection.
-- **Aspiration pneumonia:** chest physiotherapy, aspiration precautions, antibiotics.
+!path Tongue or throat swells in the first night
+Recognise | noisy breathing, muffled voice, tongue that fills the mouth
+Act | sit up ; oxygen ; intravenous dexamethasone ; call anaesthetics early
+Not settling | intubate over a fibrescope, or tracheostomy
+!!
+!path Neck swollen and red a week later
+Act | open at the lowest point ; culture ; antibiotics ; clean, wash and pack twice a day
+Then | fistula: feeding tube, nothing by mouth for 10 to 14 days until a swallow study is clear ; guide the saliva away from the carotid
+If it stays | close it with a muscle flap
+!!
 
-# Aftercare | Airway, mouth, swallow, clots and bleeding.
+# Aftercare | Airway, mouth, swallow and bleeding.
 ## After the operation
-- **Airway:** extubate at the end if there is no epiglottic, laryngeal or tongue oedema; otherwise steroids and intubation for 1 to 3 days or a short-term tracheostomy (preferred over prolonged intubation). No positive-pressure mask ventilation (surgical emphysema). Cuffed tracheostomy tubes are changed to uncuffed at 24 hours, then capped for 24 to 48 hours before decannulation.
-- **Drains:** keep until under 10 mL in 24 hours if a fistula is possible (otherwise under 30 mL); antibiotics for 24 hours if the pharynx was opened into the neck.
-- **Mouth care:** saline, chlorhexidine 0.12% or sodium bicarbonate 1.5% swabs, then rinses four times a day for 2 weeks; brushing and flossing.
-- **Diet:** most swallow at once: clear fluids then soft food; nasogastric feeding when pain, dysphagia or aspiration is expected; bedside swallow assessment; a contrast swallow at 10 to 14 days after reconstruction. Watch for malnutrition and alcohol withdrawal (HPV-negative patients).
-- **Pain:** scheduled paracetamol and NSAIDs, opioids for breakthrough, short steroids; early walking; low-dose anxiolytics or trazodone or mirtazapine for anxiety, with continuous oximetry.
-- **Anticoagulation:** chemical thromboprophylaxis increased bleeding (3.5% against 1.2%) without a clear overall fall in venous thrombosis, but the highest-risk patients may benefit. Weigh both risks in each patient: low molecular weight heparin if the clot risk is greater, intermittent compression alone if the bleeding risk is high. Avoid full-dose anticoagulants for about 3 weeks after an open transoral wound where that is safe; start walking early. After open closure or flaps the bleeding risk is lower.
-- Most go home the day after surgery; adjuvant radiotherapy should start within 6 weeks.
+- **Airway:** head up, oximetry, a monitored bed the first night. No positive pressure by mask: air may enter the neck. A cuffed tracheostomy tube is changed to an uncuffed one at 24 hours, then capped for 24 to 48 hours before it comes out. Take out the feeding tube after the tracheostomy tube, not before.
+- **Antibiotics:** stop at 24 hours. Five to seven days adds nothing.
+- **Drains:** under 30 ml in 24 hours; under 10 ml if a leak is possible. Units vary.
+- **Mouth:** saline, chlorhexidine 0.12% or bicarbonate 1.5%, then rinses four times a day for 2 weeks. Brush and floss.
+- **Food:** fluids then soft food from day 1 for most. Tube feeding if pain or aspiration is expected. See a swallow therapist early. Contrast swallow at 10 to 14 days after reconstruction.
+- **Pain:** regular paracetamol with a non-steroidal, opioid for what breaks through, a short steroid course. See "Where the books differ".
+- **Proton pump inhibitor** while the bed is raw.
+- **Clot prevention:** walking and compression for all. Heparin prophylaxis raised bleeding (3.5% against 1.2%) without a clear fall in clots, but the highest-risk patients may gain. Weigh it with the patient. Keep full-dose anticoagulants away from an open throat wound for about 3 weeks where that is safe, and agree the date with the prescriber.
+- **Home:** the next day to day 4. **Radiotherapy,** if needed, starts within 6 weeks.
+## Complications
+!table Complications of transoral resection
+Complication | Cause and prevention | What to do
+Bleeding (about 7% in pooled series, 3% to 13%) | Lingual and facial branches, mucosal slough, radiotherapy, large tumours; clips and ligation in the neck | Minor: observe, ice water, bedside cautery. Major: drill above
+Swelling | Long time under the blade, large resections | Steroid; tracheostomy
+Numb, weak or swollen tongue | Retractor on lingual and hypoglossal nerves | Recovers in most; let the gag down in pauses
+Leak, fistula, neck abscess | Hole not seen; radiotherapy | Drill above
+Neck wound breakdown | Radiotherapy with neck dissection at the same time | Dressings, antibiotics, flap if the carotid is bare
+Nasal speech, regurgitation | Too much palate | Therapy for 3 to 4 months, plate or flap
+Aspiration, pneumonia | Poor tongue base, numb throat | Swallow therapy, feeding tube, physiotherapy
+Ulcer that won't heal | Radiotherapy, poor nutrition, tumour left | Biopsy; then nutrition, thyroid test, pentoxifylline with tocopherol, hyperbaric oxygen in some
+Infection of the spine | Posterior wall down to fascia | Neck pain and fever: MRI and long antibiotics
+Teeth | Gag | Splint, dentist
+!!
+!table Hinni grades of bleeding
+Grade | Meaning
+0 to 1 | None; blood-tinged mucus
+2 | Bright blood or clot that stops by itself
+3 | Needs cautery
+4 | Needs ligation or embolisation
+5 to 6 | Life-threatening; death
+!!
+## Alternatives
+Radiotherapy alone for small tumours; chemoradiotherapy for more; open surgery by mandibulotomy, transhyoid or lateral pharyngotomy.
+!update Current evidence
+**Surgery against radiotherapy.** ORATOR gave 68 patients with T1 to T2 cancer either radiotherapy or robotic surgery with neck dissection. At 5 years swallowing scores were the same. Radiotherapy left a drier mouth and more hearing loss; surgery left more pain and dysphagia. Survival did not differ (Nichols et al., *J Clin Oncol* 2024).
+**Lower doses in HPV disease.** ORATOR2 stopped early after two deaths related to treatment in the surgical arm. Two-year survival was 100% with radiotherapy and 90% with surgery (Palma et al., *Eur J Cancer* 2025).
+**Bleeding.** Pooled from 28 studies of robotic cancer surgery: 7.2%, first bleed on day 6 as the median (Pinhorn et al., *J Robot Surg* 2025). Ligation in the neck cut **severe** bleeding to about a third, but not the total number of bleeds; radiotherapy and large tumours double the risk (Sharbel et al., *Head Neck* 2021).
+**Painkillers.** In 3,639 matched pairs after robotic surgery, non-steroidals did not raise bleeding (Seliger et al., *Otolaryngol Head Neck Surg* 2026).
+**Posterior wall.** In 25 patients treated by laser, disease-specific survival at 5 years was 88% in stages I and II, and 56% in III and IV (Canis et al., *Head Neck* 2015).
+**Antibiotics.** One day was as good as five in trials of contaminated head and neck surgery (Vila et al., *Otolaryngol Head Neck Surg* 2017).
+!!
+- **See also:** [[t:tonsil_ca|oropharyngeal cancer]], [[t:hnrt|radiotherapy]], [[t:hncprinc|principles of head and neck cancer]]; operations 34 to 37, 39, 61 and 64.
 
 # For the examination | What the examiner wants to hear.
+## Where the books differ
+!differ
+**When to do the neck.** Myers does both in one sitting, and quotes others who wait some weeks to avoid a fistula. Cummings: transoral part first, neck next under the same anaesthetic, or 1 to 3 weeks later. Current practice: both are accepted. Stage it after radiotherapy or when a wide opening is likely.
+**Non-steroidals.** This chapter and Cummings use them; the Myers chapter on robotic tongue base surgery (operation 36) avoids them for 2 weeks. Current practice: part of routine pain relief, left out in patients at high risk of bleeding.
+**Antibiotics.** Myers gives 5 to 7 days. Current practice: 24 hours.
+!!
 ## Viva essentials
 !exam What the examiner is looking for
-- **Candidacy:** physiological, anatomical and oncological limits; the absolute contraindications.
-- **The fire triad** and four precautions (FiO2 30% or less, saline-filled cuff, low-power intermittent laser, laser-safe tube).
-- **The deep planes:** buccopharyngeal fascia laterally, prevertebral fascia posteriorly.
-- **Unknown primary protocol** and its yield.
-- **Margins:** what "positive" means; why the deep tonsil margin is narrow.
-- **Bleeding:** prevention (clips, neck ligation), grading, and first aid that keeps the airway clear.
+- **Who is suitable:** seen, moved, cleared, and able to be converted. The absolute stops.
+- **Why examine under anaesthesia first?** To prove the exposure.
+- **Retropharyngeal nodes** in posterior wall and palate cancer: outside the neck dissection.
+- **The fire triad** and four precautions.
+- **Deep planes:** buccopharyngeal fascia at the side, prevertebral fascia behind.
+- **Order of cuts:** mark everything, hardest edge first.
+- **Margins:** 1 cm or more on mucosa, about 2 mm at the deep face of the tonsil, and why.
+- **Which arteries to tie,** and what that prevents.
+- **Unknown primary:** the order of the search.
+- **First aid for a late bleed.**
 !!
 ## Common pitfalls
 !pit
-- Starting transorally on a tumour that cannot be exposed or cleared, and leaving gross tumour.
-- High oxygen with the laser or cautery near the tube.
-- Unlabelled margins that cannot be re-excised.
-- Breaching the buccopharyngeal fascia without need.
-- Missing an orocervical leak at the end of a simultaneous neck dissection.
-- Restarting anticoagulants early.
+- Starting on a tumour that can't be exposed or cleared, and leaving gross disease.
+- Cutting in front before the lower limit is marked.
+- High oxygen with diathermy or laser near the tube.
+- Forgetting retropharyngeal nodes or a medial carotid on the scan.
+- Badly placed robot arms.
+- Margins without labels.
+- Opening the fascia without need, or missing a leak into the neck.
+- Keeping the gag open for hours.
+- Sending home a patient after a "small" bleed.
 !!
