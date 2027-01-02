@@ -1,126 +1,458 @@
-@stand A tumour of the facial nerve, usually a schwannoma, grows slowly along the nerve and often leaves the face moving surprisingly well for years. That is the dilemma: removing it almost always means cutting and grafting the nerve, and a graft never gives better than a House-Brackmann grade III face. So most are watched, decompressed or irradiated while the face is good, and resection with grafting is kept for the face that is already failing, the tumour that is growing fast, or the diagnosis that is in doubt.
+@src Myers, Operative Otolaryngology; Cummings Otolaryngology, 8th ed.
+@stand A tumour of the facial nerve, usually a schwannoma, grows slowly and often leaves the face moving surprisingly well for years. That is the dilemma: removing it usually means cutting and grafting the nerve, and a grafted face rarely does better than House-Brackmann grade III. So most tumours are watched, decompressed or irradiated while the face is good. Resection is kept for the face that is already failing, the tumour that presses on the brain, or the diagnosis that is in doubt. This chapter gives you each route to the nerve (transmastoid, middle fossa, combined, translabyrinthine), the operations that keep the nerve, and the graft that bridges the gap.
 
 # Operating note | The case on one page.
 ## The case at a glance
 !table Surgery for facial nerve tumours
  | Summary
-Tumours | Schwannoma (commonest, any segment, often the geniculate); haemangioma (geniculate, causes palsy while small); also neurofibroma, malignant invasion from parotid or skin cancer
-Indications | Facial function of House-Brackmann grade IV or worse, progressive weakness, rapid growth, brainstem compression, or doubt about the diagnosis
-Options | Observation with serial MRI; bony decompression; stereotactic radiosurgery; debulking; resection with nerve grafting
-Approach | Transmastoid (tympanic and mastoid segments); middle fossa (internal auditory canal, labyrinthine, geniculate) with hearing; translabyrinthine without hearing; parotidectomy for extratemporal tumours; combined as needed
-Anaesthesia | General; mannitol, furosemide and steroids for the middle fossa
-Monitoring | Facial nerve monitoring
-Tray | Mastoid and middle fossa sets, drill and diamond burrs, microsurgical instruments, nerve graft harvest set, fibrin glue
+Tumours | **Schwannoma** (commonest, any segment, often several); **haemangioma** (venous malformation) at the geniculate, which weakens the face while still small; paraganglioma; granular cell tumour; cancer spreading from parotid, skin or elsewhere
+When to operate | Face **worse than House-Brackmann III**; growth or a failing face in spite of watching; hearing loss, vertigo or brainstem pressure from the tumour; doubt about the diagnosis
+When not to | Normal or nearly normal face with a small tumour; an **only hearing ear**; a patient unfit for surgery
+Options | Serial MRI; bony decompression; debulking; stereotactic radiosurgery; resection with repair or graft
+Route | **Transmastoid:** tympanic and mastoid segments. **Middle fossa:** internal auditory canal, labyrinthine segment and geniculate, hearing kept. **Combined:** both. **Translabyrinthine:** hearing already worse than 50 dB and 50%. **Parotidectomy:** outside the skull
+Anaesthesia | General. **No muscle relaxant** once the nerve is to be monitored: agree this before induction. For the middle fossa: mannitol, furosemide and one dose of steroid
+Position | Supine, head turned away. Prepare the **neck** (great auricular nerve), a **leg** (sural nerve) and the **abdomen** (fat)
+Antibiotics | Before the incision and for 24 hours. Cephalosporin for a purely transmastoid case, clindamycin if allergic; ceftriaxone when the dura will be opened, vancomycin if allergic
+Monitoring | Facial nerve monitor with a stimulating probe; auditory brainstem responses or direct cochlear nerve recording when hearing is to be saved
+Tray | Mastoid and middle ear set, high-speed drill with diamond burrs, middle fossa retractor, retractors for sinus and posterior fossa dura, microsurgical nerve set with 9-0 and 10-0 nylon, fibrin glue, graft and fat harvest sets
 !!
 ## Consent
 !consent What to tell the patient
-- If the nerve has to be cut and grafted, the face will be **weak for 6 to 12 months** and recover at best to a **grade III** (good tone, movement with some synkinesis).
-- **Decompression** and **radiosurgery** aim to keep current function longer, not to remove the tumour.
-- **Hearing loss** and **imbalance** depending on the route; total deafness with the translabyrinthine approach.
-- **CSF leak, meningitis,** and the risks of a craniotomy.
-- **Eye care** for life if eye closure is poor: drops, taping, perhaps a gold weight.
+- **If the nerve has to be cut,** the face is completely still for **6 to 12 months.** With a graft it recovers at best to about grade III: good tone, closing eye and moving mouth, but with unwanted linked movements and no forehead.
+- **We may not know until we are inside** whether the nerve can be kept. Agree now what may be done.
+- **Decompression and radiosurgery** aim to keep the present face longer. They do not remove the tumour.
+- **Hearing loss and imbalance,** depending on the route. The translabyrinthine route makes the ear completely deaf.
+- **Leak of brain fluid, meningitis, bleeding in the head,** and with the middle fossa route a risk to the temporal lobe.
+- **The eye:** drops, ointment and tape, perhaps a weight in the upper lid.
+- **A numb ear lobe** or a numb outer foot where the graft is taken.
+- **More surgery** may be needed: further growth, or an operation to reanimate the face.
 !!
 ## Before you start
-Document facial function (House-Brackmann), hearing and balance. Get MRI with gadolinium for the extent along the nerve (a "tubular" enhancing lesion following the canal, or a dumbbell through the facial hiatus), and CT for the bony canal and middle ear. Electrophysiology helps when the face looks normal. Discuss the options openly: in many, observation is right.
-!mf 1 | Segments of the facial nerve involved by schwannomas and their frequency.
-
-# The operation, stage by stage | Resection and grafting.
-## Choose the strategy
-**Decompression** removes the bone of the Fallopian canal over the tumour to give it room and delay nerve failure. **Debulking** removes the part of the tumour outside the nerve's fibres, accepting regrowth. **Resection** removes the tumour with the involved nerve and grafts the gap. Size, site, hearing and the face decide the route.
-!see What you should see
-- A plan that reaches the whole involved segment with healthy nerve at both ends.
+### The history
+- **Slow weakness over months** means a tumour until shown otherwise. Bell's palsy comes in days.
+- **"Recurrent Bell's palsy"** on the same side, never recovering fully between attacks, is the classic trap.
+- **Twitching** of the face.
+- **Half of the patients** with a schwannoma have no facial symptom at all. They come with hearing loss, tinnitus or dizziness.
+- **Conductive loss:** tumour on the ossicles. **Sensorineural loss:** cochlear nerve or otic capsule. **Vertigo:** nerve compression or a fistula.
+- **Pain** suggests malignancy.
+### The examination
+1. **Grade the face** (House-Brackmann) and look for synkinesis. Take photographs and video: they are your baseline.
+2. **Tuning forks, audiogram, stapedial reflexes.** Know the hearing of **both** ears.
+3. **Ear:** usually normal. A mass behind the drum comes from the tympanic segment, a bulge in the canal wall from the mastoid segment.
+4. **Parotid, neck and skin** for a primary cancer.
+5. **Other nerves:** corneal reflex, voice, cough, swallow, vocal cords.
+6. **Balance,** with a fistula test if the labyrinth may be open.
+7. **Eye:** Bell's phenomenon and lid position. A cornea that is not covered needs a lid weight, and a sagging lower lid a tightening operation (operation 179).
+!table House-Brackmann scale
+Grade | At rest | Forehead | Eye | Mouth
+I | Normal | Normal | Normal | Normal
+II | Normal | Moderate to good | Closes with little effort | Slight asymmetry
+III | Normal | Slight to moderate | Closes **with full effort** | Slightly weak
+IV | Normal tone, but obvious weakness | None | **Does not close** | Asymmetric with full effort
+V | Asymmetric | None | Does not close | Slight movement
+VI | No tone | None | None | None
 !!
-## An algorithm for facial schwannoma
+### Tests
+- **Electroneuronography:** a fall in amplitude shows nerve fibres failing even in a good face.
+- **EMG:** fibrillation **and** polyphasic units together mean loss and repair at the same time. That is a slow process: think tumour.
+- **MRI with gadolinium** for the whole nerve from brainstem to parotid, and **high-resolution CT** for the bony canal.
+!table Reading the scan
+Tumour | MRI | CT
+Schwannoma | Enhances; a tube along the nerve, or separate beads with normal nerve between | Smoothly widened facial canal
+Haemangioma | At the geniculate; bright on T2 with dark dots | Irregular edge, honeycomb or bone spicules
+Paraganglioma | Salt and pepper on T1 with contrast, bright on T2 | Ragged bone loss
+!!
+!im bk3_29b bk3_29c | A facial schwannoma. First, CT: the horizontal part of the canal is grossly widened (1), with the bone towards the middle fossa missing (2) and possible extension into the vestibule (3). Second, MRI with contrast: the same segment as a sharply defined enhancing mass.
+!im bk3_28a bk3_28b | A haemangioma at the geniculate. First, CT: spicules of bone within the lesion (1), just beyond the exit from the internal auditory canal. Second, MRI with contrast: a small, ill-defined enhancing spot at the same place.
+!mf 1 | Where schwannomas lie. The percentages add up to more than 100 because one tumour often involves several segments. The tympanic segment and geniculate region lead.
+## Choose: watch, decompress, irradiate or resect
 !table Facial nerve schwannoma: what to do
 Situation | Action
-Stable size, not confined by bone, HB III or better | Observe with serial MRI (one patient followed over 20 years at HB I)
-Confined in bone and growing, or facial function or ENoG worsening | Bony decompression
-Growing in the angle or middle fossa without bony confinement, HB III or better | Consider stereotactic radiotherapy
-Growing with HB IV or worse, pressure on neighbouring structures, or failed radiotherapy | Resection with grafting
+Stable, not confined by bone, grade III or better | Observe with serial MRI. One patient was followed for over 20 years at grade I
+Confined in bone and growing, or face or electroneuronography worsening | **Bony decompression**
+Growing in the angle or middle fossa, grade III or better | Consider **stereotactic radiosurgery**
+Grade IV or worse, pressure on neighbouring structures, or radiosurgery has failed | **Resection with grafting**
+Tumour in the only hearing ear | Do not operate unless life or brainstem is at risk; observe or irradiate
 !!
-- **Debulking** found unexpectedly at surgery: removing 67 to 99% of the tumour under monitoring left 9 of 10 patients at HB I or II.
-- **Grafting results:** after resection and great auricular grafting, the best result was about HB III (grade C on the repaired nerve scale: strong eye and mouth closure, some mass movement, no forehead), and several did worse; a grafted nerve almost never moves the forehead, which is why a scale designed for repaired nerves is used.
-- **Infiltrating cancer** (retrograde spread from the stylomastoid foramen): decompress from the mastoid segment backwards, take frozen sections until clear, and graft in the fallopian canal.
-- **Rerouting:** total anterior rerouting (Fisch type A) gives access to the jugular foramen and infratemporal fossa with normal function in most; partial rerouting of the mastoid segment, keeping a cuff of tissue at the stylomastoid foramen and the canal skin anchored to drill holes, preserves the middle ear (no canal stenosis in over 30 cases).
-- Plan reanimation with the facial plastic surgeon before resecting.
-## Transmastoid exposure
-Through a postauricular incision, perform a wide cortical mastoidectomy, identify the lateral canal and sinodural angle, thin the posterior canal wall and open the facial recess widely. Remove the incus (and the malleus head if the proximal tympanic segment is involved) to expose the tympanic segment. Sacrifice the chorda if the tumour extends to the lower vertical segment.
-!mf 2 | A complete mastoidectomy with facial recess exposes the tympanic and mastoid segments.
-!see What you should see
-- The nerve skeletonised to translucent bone over the whole tumour.
+- **Compare honestly:** the face today against the best face a graft can give. If today is better, wait.
+- **Do not wait too long either.** A nerve that has been paralysed for a long time takes a graft poorly, and a short palsy before surgery gives a better face.
+- **Haemangioma is different.** It sits beside the fibres rather than within them. Operate at the first symptoms while the face still moves: it can often be peeled off and the nerve saved.
+- **Good other ear:** all routes are open. **Poor other ear:** avoid any route that puts the cochlea or its nerve at risk, and prefer decompression.
+- **Plan the reanimation** with the facial plastic surgeon before the resection.
+
+# Anatomy you must see | Four segments and their neighbours.
+## The nerve through the temporal bone
+!table Segments of the intratemporal facial nerve
+Segment | From and to | What guides you
+Meatal | Porus to fundus of the internal auditory canal | In front and above: over the **transverse crest**, in front of **Bill's bar**
+Labyrinthine | Fundus to geniculate ganglion | The narrowest part; **cochlea** just in front, **superior canal** just behind
+Tympanic | Geniculate to pyramid (second genu) | Above the **cochleariform process** and the **oval window**
+Mastoid | Pyramid to stylomastoid foramen | Below the short process of the incus and lateral canal; gives the **chorda tympani**
 !!
-## Middle fossa exposure
-Turn a 5 by 5 cm craniotomy two-thirds in front of and one-third behind the ear canal, as low as possible. Raise the dura from behind forwards, identify the middle meningeal artery, the greater superficial petrosal nerve and the arcuate eminence, place the retractor, blue-line the superior canal and open the internal auditory canal, labyrinthine segment and geniculate ganglion.
-!mf 3 | Middle fossa approach to a tumour at the geniculate ganglion.
-!mf 5 | Incision for a combined middle fossa and transmastoid approach.
+!anat d153_43 | The course of the nerve as a diagram: pons, internal meatus, medial and posterior walls of the middle ear, stylomastoid foramen.
+!mf 138:4 | The top of the internal auditory canal from above. The nerve squeezes through the meatal foramen, with the basal turn of the cochlea beside it, then turns at the geniculate ganglion.
+## The floor of the middle fossa
+- **Middle meningeal artery:** the front limit of dissection.
+- **Greater superficial petrosal nerve:** runs forward from the geniculate ganglion. Pull on it and you pull the facial nerve. The ganglion may have no bony cover at all.
+- **Arcuate eminence:** roughly over the superior semicircular canal.
+- **Internal auditory canal:** halves the angle between the two.
+!mf 146:12 | The middle fossa floor with the deeper structures drawn through the bone: middle meningeal artery, petrosal nerve, facial nerve, cochlear and vestibular nerves.
+
+# The operation: transmastoid removal | For tumours of the tympanic and mastoid segments.
+## Open the mastoid
+1. **Position** supine, head turned away. Facial electrodes in; no relaxant; neck prepared for the graft.
+2. **Inject and cut** behind the ear, **1 cm behind the sulcus,** through skin, fat and the fibroperiosteal layer.
+3. **Do a wide cortical mastoidectomy.** Find the **lateral semicircular canal,** open the **sinodural angle** and thin the posterior canal wall.
+4. **Find the short process of the incus** and open the **facial recess** widely, as far as the tumour asks.
+!mf 134:4 | The open facial recess. Widen it downward for a mastoid tumour, and upward past the incus for a tympanic one.
 !see What you should see
-- The nerve from the internal auditory canal to the geniculate, with the cochlea and superior canal untouched.
+- Lateral canal, incus and a thin canal wall, with the line of the facial nerve between them.
 !!
-## Translabyrinthine exposure
-When the ear does not hear usefully, a translabyrinthine approach reaches the nerve from the cerebellopontine angle to the stylomastoid foramen without brain retraction, allowing the horizontal and vertical segments to be mobilised for a longer reach.
-!mf 6 7 | Translabyrinthine exposure and mobilisation of the horizontal and vertical segments.
-!see What you should see
-- Healthy nerve proximal to the tumour, usually in the internal auditory canal or cerebellopontine angle.
+!danger Two traps
+The nerve is not where you expect it: a tumour pushes or widens the canal. The tumour may also have opened the labyrinth, silently and unseen on the scan. Go slowly near the lateral canal.
 !!
-## Remove and test the margins
-Try to separate the tumour from the nerve; if it cannot be separated, transect sharply proximal and distal to it, remove it, and send the nerve ends for frozen section to confirm clear margins.
+## Expose the tumour
+1. **Thin the bone over the nerve** with a diamond burr along its length, with constant irrigation, until you see it through the bone.
+2. **Tympanic segment:** separate the incudostapedial joint and **take out the incus.**
+3. **Proximal tympanic segment and geniculate:** cut off and remove the **head of the malleus** too.
+4. **Lower mastoid segment:** divide the chorda tympani and extend the recess down to the stylomastoid foramen.
+5. **Lift the last shell of bone** off the tumour with a fine pick, and go on until **healthy nerve** shows at both ends.
+!mf 2 | The view after mastoidectomy and facial recess. The incus is out, and the tumour is seen on the nerve in the middle ear. The head of the malleus is still in place.
+!mf 145:1 | How far this route reaches, seen in a trauma case: with the incus out, the nerve is bare up to the geniculate, in front of the superior (SSC) and lateral (LSC) canals.
 !see What you should see
-- Two clean, fascicular nerve ends with tumour-free frozen sections.
+- Tumour in the middle, a nerve of normal width and colour on each side of it.
+!!
+!senior Joint first, drill later
+Separate the incudostapedial joint before you drill near the chain, or the vibration goes straight to the cochlea.
+!!
+## Remove the tumour and prove the margins
+1. **Stimulate** the nerve at both ends and record the threshold.
+2. **Look for a plane.** A haemangioma or an eccentric schwannoma may peel off with fibres intact. Open the sheath along the nerve, not across it.
+3. **If there is no plane, stop and think.** Is the face now worse than a graft would be? Does the consent cover division? If not, leave the tumour, decompressed.
+4. **To resect,** cut the nerve sharply beyond the tumour at each end and lift it out.
+5. **Send a slice from each end** for **frozen section.** Schwannoma runs on inside a nerve that looks normal. Cut back until both are clear.
+!see What you should see
+- Two clean cut ends with bulging fascicles, and two negative frozen sections.
 !!
 !danger Cutting the nerve is final
-Once the nerve is transected the face will be paralysed for months and will never be normal. Make that decision before the operation with the patient, not on the table, unless the patient has agreed to it.
+From that moment the face is paralysed for months and will never be normal. It is a decision for the clinic, not for the microscope.
 !!
-## Graft the gap
-Harvest the greater auricular nerve (it runs across the sternomastoid, halfway between the mastoid tip and the angle of the jaw, parallel to the external jugular vein) or the sural nerve for a long graft. Lay it between the ends without tension and hold it with fascia or fibrin glue rather than sutures in the bony canal. Reconstruct the ossicles if the chain was disrupted.
-!mf 4 | Interposition cable graft from the internal auditory canal.
-!mf 8 9 | Greater auricular nerve graft and how to find the nerve.
+## Bridge, rebuild and close
+1. **Lay in the graft** (see the graft operation below). The canal is a gutter that holds it. There must be **no tension.**
+2. **Fix it** with a little fascia or fibrin glue.
+3. **Rebuild the chain** between malleus or drum and stapes if the incus was removed (operation 132).
+4. **Close** periosteum, subcutaneous tissue and skin in layers, and apply a mastoid dressing.
 !see What you should see
-- A graft lying in the bony canal touching both ends, without tension or twisting.
+- A slack graft lying in the facial canal, touching healthy nerve at each end.
 !!
-!senior Senior's pearl
-Tension is what kills a nerve repair. A slightly long graft lying loose does better than a short one pulled tight. Fibrin glue in the fallopian canal is enough; avoid crowding fascicles with sutures.
+
+# The operation: decompression and debulking | Keep the nerve, keep the tumour.
+## Decompress the canal
+1. **Expose** exactly as above for the tympanic and mastoid segments. Add the middle fossa route if the geniculate or labyrinthine segment is tight.
+2. **Uncover the nerve along the whole tumour** and a little beyond, over about half of its circumference.
+3. **Keep the incus** if the recess and attic give enough room.
+4. **Leave the tumour alone.** You have given it space to grow without strangling the fibres.
+5. **Close,** and repeat the MRI and the facial grading yearly.
+!mf 145:2 | The combined route for total decompression: middle fossa floor open above, mastoid open below.
+!see What you should see
+- A tumour that bulges out through the window in the bone, and an unchanged stimulation threshold.
 !!
+!senior What you gain
+Time. The tumour will probably go on growing, but the decision to cut the nerve may be put off for years.
+!!
+## Debulk inside the nerve
+1. **Use it** mainly when a supposed vestibular schwannoma turns out at operation to be a facial one.
+2. **Map the surface** with the stimulator and find a silent area.
+3. **Enter there, along the line of the fibres,** and empty the tumour from inside.
+4. **Leave a shell** wherever the probe gives a response. Between 67% and 99% of the tumour can be taken out in this way.
+5. **Stop when the monitor trains** or the threshold rises.
+!mf 140:2 | The usual anatomy for comparison: a vestibular schwannoma lies behind the facial nerve. If instead the nerve splays into the tumour itself, think facial schwannoma and do not go on with a full resection.
+!see What you should see
+- A collapsed shell with a normal response at the brainstem end.
+!!
+!danger Fibres run through the tumour
+Normal nerve fibres have been found inside these tumours. That is why debulking is disputed, and why continuous monitoring is a condition for it.
+!!
+
+# The operation: middle fossa removal | Canal, labyrinthine segment and geniculate, with hearing kept.
+## Relax the brain and turn the flap
+1. **Choose the patient.** Over about 65 years the dura tears easily and the temporal lobe tolerates a retractor badly: prefer another route.
+2. **Ask for** mannitol (0.25 to 0.5 g per kg is usual: agree the dose), furosemide and one dose of steroid.
+3. **Cut** from just in front of the tragus upward in a gentle curve.
+4. **Raise a U-shaped flap of temporalis muscle and fascia, based below,** and turn it down. (Operation 138 bases it in front. Both work.)
+!mf 138:5 | A middle fossa incision, starting just in front of the tragus.
+!see What you should see
+- Bare squamous bone down to the root of the zygoma.
+!!
+## Craniotomy and dura
+1. **Mark a 5 by 5 cm window,** two thirds in front of the ear canal and one third behind, its lower edge at the **root of the zygoma.**
+2. **Cut it** with the drill all round, or make four corner holes and join them with the footplate drill. Keep the bone moist for later.
+3. **Lower the edge** until it is flush with the floor of the middle fossa.
+4. **Lift the dura from back to front.** From front to back you would pull on the petrosal nerve and tear a bare geniculate ganglion.
+5. **Stop in front at the middle meningeal artery.**
+6. **Find** the greater superficial petrosal nerve and the arcuate eminence.
+7. **Set the retractor** under the temporal lobe on the petrous ridge.
+!mf 138:6 | Cutting the window, freeing the bone from the dura, lowering the lower edge and lifting the dura, in that order.
+!see What you should see
+- Petrosal nerve, arcuate eminence and petrous ridge, with a slack temporal lobe.
+!!
+!danger The temporal lobe
+Pressure causes contusion, seizures and, on the dominant side, speech trouble. Retract extradurally, as little and as briefly as possible, and release now and then.
+!!
+## Find the internal auditory canal
+1. **Blue-line the superior semicircular canal** with a diamond burr and plenty of irrigation.
+2. **Draw the line** that halves the angle between petrosal nerve and superior canal. The internal auditory canal lies under it.
+3. **Drill medially first,** near the porus, where nothing can be harmed. Find the dura of the canal there and follow it **laterally.**
+4. **Uncover the porus through 270 degrees.**
+5. **Narrow your opening to 90 degrees** as you near the fundus: cochlea in front, superior canal behind.
+6. **Open the tegmen** over the geniculate ganglion and follow the nerve into the tympanic segment.
+!mf 146:13 | The canal uncovered from above, with the geniculate ganglion, petrosal nerve and arcuate eminence round it.
+!fig cu170-13 | The same view as a diagram. Note how close the blue line of the superior canal is to the meatal foramen.
+!see What you should see
+- The blue dura of the canal, Bill's bar at its lateral end, and the facial nerve in front of the bar.
+!!
+!danger Two blue lines
+At the lateral end a blue shadow in front is the cochlea, one behind is the superior canal. Either one opened means a deaf ear. Seal a breach with bone wax at once, without suction.
+!!
+## Remove the tumour
+1. **Open the dura of the canal along its back edge,** away from the facial nerve, which lies in front.
+2. **Identify both ends of the tumour** and stimulate.
+3. **A tumour sitting to one side** is dissected off with the nerve left whole.
+4. **If the nerve is lost,** take frozen sections and lay a cable graft from the internal auditory canal to the tympanic segment.
+!mf 3 | Tumour at the geniculate ganglion seen through the middle fossa. The labyrinthine and first tympanic segments are exposed. GSPN is the greater superficial petrosal nerve.
+!mf 4 | The gap bridged: a graft from the facial nerve in the lateral internal auditory canal to the tympanic segment.
+!see What you should see
+- Either an unbroken nerve that still responds to a low current, or a slack graft touching two clean ends.
+!!
+## Seal and close
+1. **Fill the defect in the canal** with a small piece of temporalis fascia or fat.
+2. **Wax any open air cells.** Cover the opened tegmen with bone and fascia, so that brain cannot sink into the attic.
+3. **Take out the retractor** and let the temporal lobe come back up. Ask the anaesthetist to normalise the carbon dioxide.
+4. **Check that the field is dry** and hitch the dura if it strips.
+5. **Put the bone back** with miniplates.
+6. **Close** temporalis, subcutaneous tissue and skin, watertight.
+!see What you should see
+- A brain that fills the space, no clear fluid, and a fixed bone plate.
+!!
+
+# The operation: combined middle fossa and transmastoid | For a big geniculate tumour running both ways, hearing kept.
+## Open above and below
+1. **Use one incision.** Start with the postauricular cut. Carry its upper limb over the root of the helix into the preauricular area, parallel to the hairline, then up and **back along the superior temporal line.**
+2. **Do the mastoid part** (transmastoid stages 1 and 2) down to healthy nerve below the tumour.
+3. **Do the middle fossa part** (stages 1 to 3 above) up to healthy nerve above it.
+!mf 5 | The incision for the combined route: behind the ear, over it, and back in a curve through the hairline.
+!see What you should see
+- The same tumour from two sides, with the tegmen as a bony bridge between the two fields.
+!!
+## Join the two fields and rebuild
+1. **Remove the tegmen tympani.** Now the whole nerve, from internal auditory canal to stylomastoid foramen, lies in one field.
+2. **Remove the tumour** and graft as above. Both stumps can be reached for the repair, and the inner ear can still be intact.
+3. **Rebuild the tegmen** with a thin piece of bone split from the craniotomy plate, with fascia over it. Without it the brain herniates into the ear.
+4. **Close** both wounds as described for each.
+!fig cu146-12 | The region between the two fields, seen from the mastoid: geniculate ganglion (GG) and labyrinthine segment (LS) between the middle fossa dura (MFD) and the lateral canal (LSCC). TS is the tympanic segment, M and I the ossicles.
+!see What you should see
+- A rigid new roof over the attic, touching neither the ossicles nor the graft.
+!!
+
+# The operation: translabyrinthine removal | The widest view when hearing is already lost.
+## Incision and bone work
+1. **Check the 50/50 rule:** threshold worse than 50 dB **and** discrimination below 50%. Only then give up the ear.
+2. **Cut a curve 3 to 4 cm behind the sulcus,** with long upper and lower limbs, so that the pinna turns well forward. Keep this cut superficial to the temporalis fascia and the mastoid periosteum.
+3. **Cut the deep layer further forward.** The two lines must not lie over each other: this is your first defence against a leak.
+4. **Do a complete mastoidectomy.** Uncover the sigmoid sinus and **2 cm of posterior fossa dura behind it.**
+5. **Find the facial nerve** in its vertical part and skeletonise it down to just above the stylomastoid foramen.
+6. **Take the bone** off the middle fossa dura at the sinodural angle and off the posterior fossa dura.
+!see What you should see
+- Dura above and behind, sinus decompressed, and the nerve in a thin bony tube.
+!!
+!danger The sigmoid sinus
+Leave a thin island of bone on it. If it tears, press with a finger, then lay on oxidised cellulose and gelatin sponge. Do not push packing into the lumen, and lower the head to avoid air being sucked in.
+!!
+## Labyrinthectomy and internal auditory canal
+1. **Drill out the three semicircular canals** and open the vestibule.
+2. **Remove the bone behind the internal auditory canal,** then above and below it, until **270 degrees** are free.
+3. **Leave bone as thin as eggshell** on the canal dura until all drilling is finished. It protects the nerves from the burr.
+4. **Lift the shell off,** and find the facial nerve at the fundus, in front of Bill's bar.
+!mf 140:1 | The burr uncovering the internal auditory canal through the labyrinth, with a tumour in the angle behind. In that case it is a vestibular schwannoma, but the exposure is the same.
+!mf 145:3 | The same route in a fracture case. With the labyrinth gone, the nerve is bare from the internal canal to the mastoid.
+!see What you should see
+- The internal canal standing free like a finger, and the facial nerve identified at its end before any dura is opened.
+!!
+!danger Above and below the canal
+Below lies the jugular bulb. Above, near the fundus, the facial nerve itself is under the burr.
+!!
+## Open the dura and remove the tumour
+1. **Open the posterior fossa dura and the middle of the canal dura** sharply, only after the nerve has been found.
+2. **Protect the anterior inferior cerebellar artery:** it may loop into the canal.
+3. **Find healthy nerve near the brainstem** and healthy nerve beyond the tumour.
+4. **Remove the tumour** under high magnification, with frozen sections of both ends.
+!mf 6 | Translabyrinthine view. The tumour runs from the fundus of the internal canal to the second genu. An island of bone is left on the sigmoid sinus and the dura of the canal is still closed.
+!see What you should see
+- A nerve stump at the brainstem that you can reach with a needle holder, and a clean distal stump.
+!!
+## Repair the nerve
+1. **Short gap: join it directly.** Lift the tympanic and mastoid segments out of their canal. The straighter path gives extra length.
+2. **Support the proximal stump on gelatin sponge,** because it floats in the angle.
+3. **One 9-0 or 10-0 nylon stitch** is enough there, if it can be placed at all.
+4. **Long gap: use a cable graft,** as below. Never stretch the ends to avoid one.
+!mf 7 | Direct repair. The tympanic and mastoid segments have been lifted out and swung to the brainstem stump, which rests on gelatin sponge.
+!mf 8 | Cable graft of great auricular nerve from the porus to the lower mastoid segment.
+!see What you should see
+- Ends lying together by themselves, before any stitch.
+!!
+!senior The test for tension
+Let go. If the ends move apart when you release them, it needs a graft.
+!!
+## Fat and closure
+1. **Plug the aditus** to the middle ear with fascia or muscle, and wax the open cells.
+2. **Change gloves and use separate instruments** to take abdominal fat. Soak it in antibiotic solution (the book uses bacitracin) and wash the wound.
+3. **Fill the cavity** with strips of fat. They seal the dura and support the repair: lay them, do not push.
+4. **Close the deep layer, then the skin,** in their two staggered lines, watertight.
+5. **Compression dressing** for 3 to 5 days.
+!see What you should see
+- Fat level with the cortex and no fluid rising between the strips.
+!!
+
+# The operation: cable graft | Great auricular first, sural for length.
+## Find and take the great auricular nerve
+1. **Two ways to find it.** Halfway along the line from **mastoid tip to angle of the mandible;** or at the **back edge of sternocleidomastoid where the upper and middle thirds meet.** It runs up beside the external jugular vein.
+2. **Cut in a skin crease** over that point, through skin, fat and platysma.
+3. **Find the nerve** on the surface of the muscle.
+4. **Follow it backward** round the edge of the muscle, which is pulled forward, towards the cervical plexus. This gives the length. Follow it forward to where it splits.
+5. **Take more than the gap,** and cut it with a fresh blade, not with diathermy.
+6. **Keep it in a moist swab** and close the neck in layers.
+!mf 9 | The two ways to find the nerve: behind the muscle at the junction of its upper and middle thirds, and on the line between mastoid tip and mandibular angle.
+!mf 178:3 | The same line marked on a patient, with the external jugular vein.
+!mf 178:4 | The nerve (arrow) running up on the sternocleidomastoid.
+!see What you should see
+- A white cord about the width of the facial nerve, lying on the muscle.
+!!
+!senior The price
+A small numb area over the lobe and angle of the jaw. Tell the patient before, not after.
+!!
+## If you need more length: the sural nerve
+1. **Cut behind the lateral malleolus** and separate the nerve from the short saphenous vein.
+2. **Follow it up the calf** through several short stepped incisions, or one long one. About 35 cm can be taken.
+3. **The patient loses feeling** on the outer side of the foot. The full harvest is in operation 178.
+!mf 178:7 178:8 | The sural harvest. First, through short stepped incisions; second, through one long incision behind the calf.
+!see What you should see
+- The nerve slung at each incision, with the vein lying separate beside it.
+!!
+## Join the graft
+1. **Freshen both stumps** with a new blade at about 45 degrees and trim the epineurium back a little.
+2. **Cut the graft longer than the gap,** so that it lies in a gentle curve.
+3. **In the facial canal:** lay it in the gutter so that the faces touch. Fibrin glue or fascia holds it. Stitches are often not needed.
+4. **In soft tissue:** three or four **10-0 nylon** stitches through the epineurium at each end.
+5. **At the brainstem:** one or two stitches, or glue.
+6. **Cover it** with healthy tissue and move nothing over it again.
+!mf 178:2 | A great auricular graft bridging a gap in the facial nerve. The coloured card behind shows up the fascicles.
+!see What you should see
+- Face to face contact at both ends, no twist, no pull, no blood clot between.
+!!
+!danger Tension kills the repair
+Stretch scars the join and blocks the growing axons. A longer graft without tension beats a direct repair that pulls.
+!!
+
+# Other techniques | Special situations.
+## Haemangioma of the geniculate
+Approach it through the middle fossa, or combined. It lies outside the nerve, so look for a plane, peel it off and try to keep the fibres. If the face is already at grade V or VI, resect and graft.
+## Cancer running up the nerve
+It enters through the stylomastoid foramen from the parotid or skin. Uncover the mastoid segment and work backward with frozen sections until the nerve is clear. Graft in the facial canal.
+## Moving the nerve out of the way
+- **Total anterior rerouting** (Fisch type A) opens the jugular foramen and infratemporal fossa. Most faces recover.
+- **Partial rerouting** of the mastoid segment keeps a cuff of tissue at the stylomastoid foramen and the middle ear intact. One published series of more than 30 cases had no canal stenosis when the canal skin was anchored to drill holes.
+## Tumour outside the skull
+Find the trunk through a parotidectomy. If a parotid lump turns out to be a schwannoma and the face works, take a biopsy at most and close: it behaves like its relatives in the temporal bone.
 
 # When it goes wrong | Drills.
 ## Crisis drills
-!path Clear fluid from the nose or wound
-Act | head up, avoid straining, consider a lumbar drain
-Persisting | re-explore and seal ; watch for meningitis
+!path Nerve divided without warning
+In theatre | say so ; do not pull on the ends ; frozen section if tumour ; repair now, directly or with a graft
+After | tell the patient the same day ; eye care from the first hour ; expect movement after 6 to 12 months
 !!
-!path Poor eye closure after surgery
-Act | lubricants day and night, taping, moisture chamber
-Longer term | gold or platinum eyelid weight ; ophthalmology review
+!path Clear fluid from the nose, ear or wound
+Act | head up, no straining, no nose blowing, mouth open to sneeze ; pressure dressing ; stitch a leaking wound
+If it goes on | lumbar drain and bed rest
+If it still goes on | explore ; new fat ; close the Eustachian tube
+Watch for | fever, headache, stiff neck: treat as meningitis at once, before imaging
+!!
+!path Drowsy or weak after a middle fossa operation
+Think | extradural haematoma, temporal lobe swelling, seizure
+Act | airway ; CT now ; call neurosurgery ; open the wound if the patient is dying in front of you
+!!
+!path Venous bleeding in the field
+Small tear | pressure and patience ; oxidised cellulose ; bone wax on emissary veins
+Large tear | finger on it ; head down ; tell anaesthesia (blood loss, air embolus) ; cover with muscle or cellulose
+!!
+!path The eye does not close
+Today | artificial tears by day, ointment and moisture chamber at night, tape
+Within days | ophthalmologist ; upper lid weight of gold or platinum ; lower lid tightening if it sags
 !!
 
 # Aftercare | Patience for the face.
-## After surgery
-Protect the cornea. Expect no movement for 6 to 12 months after grafting, then gradual return of tone and movement with synkinesis; facial physiotherapy helps. Follow with MRI for regrowth after decompression, debulking or radiosurgery.
+## After the operation
+- **Intensive care for the first day** after any intracranial route, with neurological checks for 24 hours.
+- **Eye protection** from the recovery room on.
+- **Dressing** stays on for 3 to 5 days. **Stitches** out at 7 to 10 days.
+- **Balance:** start physiotherapy early, with a walking frame if the labyrinth is gone.
+- **Audiogram** once the packing is out, if hearing was saved.
+- **Face after a graft:** nothing for 6 to 12 months. Tone comes first, then movement, then synkinesis. Facial physiotherapy helps.
+- **MRI** yearly at first after decompression, debulking or radiosurgery.
+- **No movement at 12 months** or a poor result: reanimation (operation 180). Do not wait longer, because the muscles waste.
 ## Complications
-Facial paralysis, CSF leak, meningitis, hearing loss, vestibular loss, intracranial bleeding, corneal exposure.
-!update Current evidence
-**Management has shifted away from routine resection.** In 79 patients over 30 years, resection fell from 85% of cases before 1995 to 27% afterwards, replaced by decompression, observation and radiotherapy; facial grade was maintained or improved in 79% after decompression and 100% with observation or radiation, against 55% after resection and grafting (Wilkinson et al., *Laryngoscope* 2011).
-**Surgery or radiosurgery.** A meta-analysis of 519 patients with intracranial facial schwannoma found facial function worsened in 30% after surgery against 9% after stereotactic radiosurgery, and stayed stable in 41% against 66%; radiosurgery is recommended when treatment is needed and surgery kept for other indications such as brainstem compression (Rotter et al., *J Neurosurg* 2021).
+!table Complications of surgery for facial nerve tumours
+Complication | Cause and prevention | What to do
+Facial weakness | Division, heat, traction; can worsen even with a whole nerve | Eye care; graft at the time; later reanimation
+Cerebrospinal fluid leak | Open cells, skin and deep cuts in one line | Drill above
+Meningitis | Leak | Antibiotics at once; then close the leak
+Hearing loss | Cochlea or its nerve; fistula made by the tumour | Seal at once; aid or bone conduction device
+Vertigo, imbalance | Loss of the labyrinth | Early physiotherapy
+Extradural haematoma, seizure | Middle fossa route | CT; neurosurgery
+Vascular injury | Sinus and bulb; carotid only if eroded; cerebellar artery in the angle | Pressure; protect the artery
+Recurrence | Tumour beyond the visible edge | Frozen section; MRI
 !!
+## Alternatives
+- **Watching** with examination and MRI: right for most patients with a good face.
+- **Stereotactic radiosurgery** (operation 148): for growth with a good face, higher operative risk or an only hearing ear.
+- **Static or dynamic reanimation** without touching the tumour, in an old or frail patient with a dead face.
+!update Current evidence
+**Resection has become rare.** In 79 patients over 30 years it fell from 85% of cases before 1995 to 27% afterwards. The face was kept or improved in 79% after decompression and in 100% with observation or radiation, against 55% after resection and grafting (Wilkinson et al., *Laryngoscope* 2011).
+**Surgery or radiosurgery.** In a pooled review of 519 patients with intracranial tumours, the face became worse in 30% after surgery and in 9% after radiosurgery. It was stable in 41% and 66%. The authors advise radiosurgery when treatment is needed, and surgery for other reasons such as brainstem compression (Rotter et al., *J Neurosurg* 2021).
+**Debulking.** When a facial schwannoma was found by surprise in the internal auditory canal, 11 patients had 67% to 99% of it removed. Nine of the 10 followed up had grade I or II; one tumour came back (Mowry et al., *Otol Neurotol* 2012).
+**Grafting.** In 21 patients with a cable graft, 12 reached grade III or better. The shorter the palsy before surgery, the better the face (Kang et al., *J Int Adv Otol* 2019).
+**Haemangioma.** Of 116 geniculate haemangiomas, 47 of 56 had a good face after fibre-sparing removal, and 18 of 60 after grafting. The authors advise surgery at the first symptoms (Giotta Lucifero et al., *Neurosurg Rev* 2023).
+!!
+- **See also:** [[t:facial|facial palsy]], [[t:vs|vestibular schwannoma]], [[t:para|parotid tumours]].
 
 # For the examination | What the examiner wants to hear.
 ## Where the books differ
 !differ
-Myers: treat only progressive tumours or failing nerves; decompression, debulking or resection with grafting through transmastoid, middle fossa, translabyrinthine or combined routes.
-K. J. Lee: the imaging (tubular enhancement, scalloped canal, dumbbell at the geniculate) and the haemangioma at the geniculate that causes early palsy.
-The literature: observation, decompression and radiosurgery preserve facial function better than resection for most schwannomas.
+**When to treat.** Myers operates only for progressive tumours or a face worse than grade III, by decompression, debulking or resection. Older teaching was resection and graft at diagnosis. Current practice: observe first, then decompression or radiosurgery while the face is good, resection when it is not.
+**Haemangioma.** K. J. Lee stresses that it causes early palsy at the geniculate. Current practice: operate early and keep the fibres if you can.
 !!
 ## Viva essentials
 !exam What the examiner is looking for
-- **When to treat** and why watching is often right.
-- The **options** and what each achieves.
-- **Approaches** by segment and hearing.
-- **Nerve grafting:** donors, technique, expected outcome (grade III at best).
-- **Eye protection.**
+- **Slow or recurrent palsy that never clears fully:** scan the whole nerve, brainstem to parotid.
+- **Half** of facial schwannomas have a normal face.
+- **Best result of a graft is grade III.** So operate when the face is worse than that.
+- **Route by segment and hearing:** transmastoid, middle fossa, combined, translabyrinthine.
+- **50/50 rule** for giving up hearing.
+- **Middle fossa:** lift dura back to front; internal canal halves the angle between petrosal nerve and superior canal; 270 degrees at the porus, 90 at the fundus.
+- **Frozen section** at both ends, because tumour runs beyond what you see.
+- **Great auricular nerve:** midpoint from mastoid tip to mandibular angle.
+- **Schwannoma or haemangioma on CT?** Smooth wide canal; spicules at the geniculate.
+- **EMG in a tumour:** fibrillation and polyphasic units together.
+- **Ideal repair:** ends meeting without tension.
 !!
 ## Common pitfalls
 !pit
-- Resecting a tumour in a patient with a normal face who was not warned of paralysis.
-- Grafting under tension.
-- Forgetting frozen sections of the margins.
-- Neglecting the cornea.
+- Calling a slowly growing weakness Bell's palsy.
+- Resecting a tumour in a patient with a normal face who was not warned.
+- Operating on the only hearing ear.
+- Believing the eye about the margins instead of the frozen section.
+- Stretching the nerve ends to avoid a graft.
+- Lifting the middle fossa dura from front to back.
+- Opening the dura before the facial nerve has been found.
+- Leaving the tegmen open after a combined route.
+- Forgetting the cornea.
 !!

@@ -1,81 +1,334 @@
-@src Cummings Otolaryngology, 8th ed.; figures from Myers, Operative Otolaryngology
-@stand A superselective neck dissection removes the lymphatic tissue of only one or two neighbouring levels. It suits two situations. One is a node-negative neck whose occult disease is confined to known levels, such as levels IIA and III in supraglottic cancer. The other is a single residual node after chemoradiotherapy. The smaller field means less fibrosis, less shoulder trouble and a smaller scar, but only if the indication is right: finding nodes during the operation means extending it.
+@src Myers, Operative Otolaryngology; Cummings Otolaryngology, 8th ed.
+@stand A superselective neck dissection clears only one or two neighbouring levels and keeps every structure that is not lymphatic. It rests on one fact: cancer spreads through the neck in an orderly way, so for some tumours the first one or two levels are all that need to come out. It suits a node-negative neck at risk in predictable levels, and a single persistent node after chemoradiotherapy. The small field means less fibrosis and a better shoulder, but only if you take the whole compartment and only if you are ready to extend the operation the moment you find more disease.
 
 # Operating note | The case on one page.
 ## The case at a glance
 !table Superselective neck dissection
  | Summary
-Indications | N0 neck at risk in one or two predictable levels (supraglottic cancer: IIA and III); residual or persistent disease confined to one level after radiotherapy or chemoradiotherapy
-Contraindications | Disease in several levels, extranodal spread into nerve, vein or muscle, or residual disease outside the planned levels on PET-CT
-Alternatives | Selective dissection of the conventional levels; radiotherapy to the neck; observation with imaging
-Imaging | CT or MRI; after chemoradiotherapy, PET-CT at about 12 weeks
-Position | Supine, shoulder roll, head turned away
-Incision | Short transverse skin-crease incision over the levels to be cleared
+Indications | N0 neck with one or two levels at risk: levels IIA and III for supraglottic cancer, levels I and II for selected early mouth cancer; one persistent node, in one level, after radiotherapy or chemoradiotherapy; suspicious lateral nodes in papillary thyroid cancer that a needle cannot reach or cannot settle (levels III and IV)
+Contraindications | Known nodal metastasis in a neck that has not been treated; disease in several levels; extranodal spread into nerve, vein or muscle; distant metastasis; a patient who will not come for follow-up
+Alternatives | Selective dissection of the usual levels (operation 64); sentinel node biopsy (operation 62); radiotherapy; imaging surveillance
+Imaging | Ultrasound, contrast CT or MRI; after chemoradiotherapy, PET-CT at about 12 weeks
+Anaesthesia | General, tube taped to the opposite side, **no long-acting muscle relaxant** so that nerves can be stimulated
+Position | Supine, shoulder roll (gently in the elderly or a fused neck), head turned away, table turned 180 degrees
+Antibiotics | Clean case: opinions differ; a single dose of cefazolin before the incision is reasonable in a patient with risk factors, and always if the pharynx is opened. Nothing afterwards
+Tray | Standard neck set, hand-held nerve stimulator, bipolar, fine right-angled forceps, 15 blade, vessel loops, ties and clips; an ultrasonic or bipolar sealer is optional
+Incision | Short skin-crease incision over the levels, in the line of a longer one
 !!
 ## Consent
 !consent What to tell the patient
-- **Purpose:** to remove the lymph glands most likely to hold cancer, or the one area left after radiotherapy.
-- **Extension:** if more disease is found, a wider dissection may be needed then, or radiotherapy afterwards.
-- **Nerves:** temporary shoulder weakness (accessory nerve), numbness of the ear and neck skin, rarely weakness of the lower lip, tongue or voice.
+- **Purpose:** to remove the glands most likely to hold cancer, or the one area left after radiotherapy.
+- **Extension:** if more disease is found, a wider dissection is done at the same operation, or radiotherapy follows.
+- **Nerves:** shoulder stiffness or weakness, usually temporary; numbness of the ear and neck skin; rarely weakness of the lower lip, tongue or voice.
 - **Wound:** bleeding, haematoma, seroma, infection and, after radiotherapy, slow healing.
 - **Chyle leak** when level IV is cleared, especially on the left.
+- **Follow-up** matters more after a small operation than after a big one.
 !!
 ## Before you start
-- Review the imaging with the radiologist and mark the target level.
-- After chemoradiotherapy, wait for the 12-week PET-CT unless disease is clearly progressing.
-- Plan the incision so that it can be extended into a full apron or hockey stick if needed.
-!mf 1 | The neck levels: the superselective dissection clears only one or two neighbouring levels.
+### The history and examination
+- Ask about breathing, swallowing, voice, ear pain and weight loss; earlier cancer and how it was treated; earlier neck operations (spine, thyroid, carotid, open biopsy).
+- Ask about bleeding, steroids, hypothyroidism and anaesthetic reactions. **Antiplatelets and anticoagulants are changed only with the prescriber's agreement.**
+- **Is the primary near the midline?** Tongue base, floor of mouth and supraglottis drain to both sides: plan both sides.
+- Feel every level. A node stuck to skin or deep structures is not a case for this operation.
+- **Write down the baseline:** shoulder movement, lower lip, tongue, vocal folds and neck stiffness, above all after radiotherapy.
+### Imaging
+1. About 3 in 10 head and neck squamous cancers have occult nodes, so never rely on fingers alone.
+2. Read the scan with the radiologist and name the target level, and look at every other level.
+3. After chemoradiotherapy wait for the PET-CT at 12 weeks unless the disease is clearly growing.
+4. Keep the scan on the screen: you will look at it once more before you close.
+!mf 1 | The neck levels. This operation clears one or two that touch each other. (The central compartment over the larynx is level VI, although the drawing labels it II.)
+!table Names of the neck dissections
+Operation | What is removed
+Radical | Levels I to V, internal jugular vein, sternocleidomastoid, accessory nerve
+Extended radical | The same plus another structure: skin, nerve, artery or muscle
+Modified radical | Levels I to V, keeping at least one of the three structures
+Selective | Fewer than five levels, all other structures kept
+Superselective | One or two levels that touch each other, all other structures kept
+!!
+!differ
+Myers offers levels I and II as the superselective operation for the N0 mouth cancer, and quotes skip spread from tongue cancer: isolated disease in level III in 3.8% and level IV in 1.9%, with one series reporting up to 10% in level IV.
+Current practice: for an N0 mouth cancer the standard is levels I to III, or sentinel node biopsy. Use levels I and II alone only in a selected small tumour, after team discussion.
+!!
 
-# Anatomy you must see | The boundaries of one level.
-## Levels IIA and III
-- **Level IIA:** from the skull base to the hyoid, in front of the accessory nerve, between the stylohyoid (or posterior edge of the submandibular gland) and the posterior border of sternomastoid.
-- **Level III:** from the hyoid to the cricoid (omohyoid surgically), from the lateral border of sternohyoid to the posterior border of sternomastoid.
-- **Structures to keep:** the accessory nerve entering sternomastoid, the jugular vein, the vagus and carotid, the hypoglossal nerve under the digastric, and the cervical plexus sensory branches forming the floor of the dissection.
+# Anatomy you must see | The walls of one level.
+## The levels you will clear
+- **Level I:** IA between the anterior bellies of the digastrics; IB between the mandible and the two bellies, with the submandibular gland.
+- **Level IIA:** from the skull base to the hyoid, **in front of** the accessory nerve, behind the back edge of the submandibular gland.
+- **Level III:** from the hyoid to the cricoid. In the wound the **omohyoid** crossing the vein is the lower limit.
+- **Level IV:** from there to the clavicle.
+!anat s286_80 | The node groups and their levels. The accessory nerve separates IIA from IIB, and the hyoid separates II from III.
+## Landmarks, from the surface inwards
+- **Platysma,** then the **external jugular vein** with the **great auricular nerve** just above it on the sternocleidomastoid.
+- **Marginal mandibular nerve:** crosses the facial vessels at the notch of the mandible, or look about 1 cm in front of and 1 cm below the angle.
+- **Posterior belly of the digastric:** the friend of the neck surgeon. Its surface is safe. The **facial vein** crosses over it; the accessory and hypoglossal nerves run under it.
+- **Accessory nerve:** most often passes in front of the jugular vein (96% in one series, about 70% in others), otherwise behind it, and in about 1% to 3% through it. It enters the sternocleidomastoid, leaves it about 1 cm above Erb's point, and reaches the trapezius about two finger breadths above the clavicle.
+- **Hypoglossal nerve:** in IIA just in front of the vein, then under the digastric, among the ranine veins.
+- **Omohyoid:** while you stay on its surface, the carotid sheath is protected.
+!anat s266_55 | The nerves at the back edge of the sternocleidomastoid. The great auricular nerve climbs over the muscle; the accessory nerve comes out just above it and runs to the trapezius.
 ## After chemoradiotherapy
-Planes are fibrotic and the vessels lie hidden in scar; identify the carotid sheath early and work from normal tissue towards the node.
+Planes are fibrotic and the vessels lie in scar. Find the carotid sheath early, in the softest part of the neck, and work from normal tissue towards the node.
 
-# The operation, stage by stage | Small field, same principles.
-## Incision and flaps
-A transverse skin-crease incision over the target levels; raise subplatysmal flaps only as far as needed.
-!mf 2 | Exposure through a short skin-crease incision with retractors.
-## Clear the level
-- Incise the investing fascia along the anterior border of sternomastoid and retract the muscle back.
-- Find the accessory nerve where it enters the muscle (for IIA), and the omohyoid at the lower limit (for III).
-- Remove the fibrofatty tissue of the level as one compartment, off the cervical plexus branches and the jugular vein, dividing small tributaries.
-- Do not pick out a single node: take the whole fascial compartment.
-!mf 3 | The cleared level with the jugular vein and nerves preserved.
-## Check and extend
-Inspect and palpate neighbouring levels. Send suspicious nodes for frozen section; if positive, extend the dissection to the conventional levels.
-## Close
-Haemostasis, a suction drain, closure in two layers.
+# The operation: levels IIA and III | For the N0 neck in supraglottic cancer; the basic pattern.
+## Position, incision and flaps
+1. **Turn the table** 180 degrees, place the shoulder roll, turn the head away and drape so that the lower lip and the shoulder are visible.
+2. **Choose a skin crease** over the hyoid. A short cut is enough. Draw the longer line on each side in case you must extend.
+3. **Infiltrate** the crease with 1% lidocaine and adrenaline 1:100,000.
+4. **Cut through skin and fat to platysma,** then divide the platysma along the whole length.
+5. **Raise flaps all round,** keeping the blade against the deep surface of the platysma: upwards to the lower border of the submandibular gland, downwards to the omohyoid.
+6. **Keep** the external jugular vein and the great auricular nerve on the muscle.
+!see What you should see
+- The front half of the sternocleidomastoid with the vein and the nerve lying on it, untouched.
+!!
+!danger Thin necks
+With little fat under the platysma the marginal nerve is a millimetre away from the upper flap. Stay on the muscle.
+!!
+## Open the front of the sternocleidomastoid
+1. **Cut the fascia** along the front edge of the muscle from the digastric down to the omohyoid.
+2. **Retract the muscle** back and out while the assistant draws the fat forward with swabs.
+3. **Peel the fascia off the deep surface** of the muscle, sealing the small vessels that enter it.
+4. **Slow down in the upper third:** this is where the accessory nerve goes in.
+!mf 64:2 | The same view in a selective dissection: the muscle held back, the accessory nerve, the jugular vein and the omohyoid in their places.
+!see What you should see
+- Bare red muscle behind and a sheet of fat in front, under tension between you and the assistant.
+!!
+## Find and follow the accessory nerve
+1. **Find it where it enters the muscle.** Stimulate to confirm: the shoulder moves.
+2. **Look for an early branch to the trapezius.** It can leave the nerve before the muscle. Do not take it for a vessel.
+3. **Trace the nerve** upwards and inwards, in the line of the nerve, with fine forceps and bipolar.
+4. **Lift the posterior belly of the digastric** with a retractor and follow the nerve to where it meets the jugular vein.
+5. **Leave level IIB alone** in an N0 neck. Disease there without disease in IIA is rare, and working behind the nerve is what hurts the shoulder.
+!mf 2 | A right neck: the accessory nerve fully freed, and no fat left to the outer side of the jugular vein.
+!see What you should see
+- The whole nerve from the vein to the muscle, lying loose and pink, with IIA in front of it.
+!!
+!danger The accessory nerve
+Pulling and heat damage it as surely as a knife. No sling hanging from it, no monopolar close to it.
+!!
+## Reach the floor and turn forward
+1. **Deepen the cut** along the back edge of the sternocleidomastoid down to the sensory roots of the cervical plexus.
+2. **Turn the blade** so that you now work from behind forwards.
+3. **Lift the fat off the roots** and leave them lying on the deep fascia. Never go through that fascia: the phrenic nerve is under it.
+4. **Define the lower limit:** the omohyoid. Do not go deep to it into level IV; you would meet the transverse cervical vessels, the thoracic duct and the phrenic nerve for no gain.
+!see What you should see
+- White cervical roots crossing a clean muscular floor, and the omohyoid crossing below.
+!!
+!senior Senior's pearl
+The roots of the cervical plexus are your depth gauge. Keep them all and you have kept the phrenic nerve too.
+!!
+## Clean the carotid sheath
+1. **Put the tissue on tension:** assistant pulls the specimen forward, you hold the vein back with a swab.
+2. **Use a 15 blade** along the wall of the jugular vein, cutting the fascia, then the fascia over the vagus and the carotid.
+3. **Tie each small branch** of the vein, a few millimetres from its wall. A branch torn flush needs a stitch in the vein.
+4. **Work all round the vein** until it is almost free.
+5. **Never pass behind the carotid.** The sympathetic chain is there, and injury gives a Horner's syndrome.
+6. **Keep the ansa cervicalis** if it is easy; it is not essential.
+!see What you should see
+- Vein, vagus and carotid lying clean and parallel, all bare of fat on their outer side.
+!!
+!danger A branch off the jugular vein
+Most bleeding in this operation comes from a small side branch cut too short. Press with a finger, suck, then put in a fine stitch. Do not clip blindly: the vagus is beside it.
+!!
+## Finish at the front and deliver the specimen
+1. **Go over the descending branch of the ansa** and carry the tissue forward to the edge of the sternohyoid: that completes level III.
+2. **In IIA, find the hypoglossal nerve** in front of the vein. Remove the fat superficial to it and leave the veins that run with it alone.
+3. **Deliver one block,** and mark IIA and III with stitches or send them in separate pots.
+!mf 3 | Levels IIA and III completely cleared. The hypoglossal nerve crosses the external carotid artery with no fat left around it.
+!see What you should see
+- The hypoglossal nerve crossing the external carotid, and both levels empty from the muscle to the strap muscles.
+!!
+!danger Node picking
+Taking out the one node you can see is not this operation. The level comes out as a packet, with its fascia.
+!!
+## Check, extend if needed, and close
+1. **Look at the scan again** and feel the levels above, below and behind.
+2. **Send any firm node for frozen section.** If it is positive in an untreated neck, extend to a selective dissection of the usual levels; if it has spread through its capsule into a structure, do a modified radical dissection that takes what is involved.
+3. **Ask for a Valsalva** and look for venous bleeding and for clear or milky fluid.
+4. **Wash and dry.** A drain is often unnecessary in so small a field; use one suction drain if the neck is irradiated, oozing, or level IV was cleared.
+5. **Close** the platysma with 3-0 absorbable sutures and the skin with a fine suture or clips.
+6. **Supraglottic cancer:** repeat everything on the other side.
+!see What you should see
+- A dry field under Valsalva, and the nerves still responding to the stimulator.
+!!
+
+# The operation: levels I and II | For selected early mouth cancer with a clear neck.
+## Save the marginal mandibular nerve first
+Position, incision, and flaps are as in the first operation, but the crease is two finger breadths below the mandible and the upper flap goes to the bone.
+1. **Look for the nerve** in a 1 cm square at the notch where the facial vessels cross the mandible, or about 1 cm in front of and below the angle.
+2. **Open the fascia of the submandibular gland low,** and lift it with the nerve in it.
+3. **Free the nerve** along its course and sweep it up over the mandible, where it stays behind a retractor.
+4. **Tie the facial vein and artery** below the nerve, at the edge of the mandible.
+!mf 91:3 | The facial vein divided low on the gland and lifted, carrying the marginal nerve up with it. Arrows show the nodes in front of and behind the vessels: they must come with the specimen.
+!see What you should see
+- The nerve above the mandible, and the lower lip pulling down when you stimulate it.
+!!
+!danger The facial nodes
+In mouth cancer the nodes beside the facial vessels are first-line nodes. Save the nerve by dissecting it, not by leaving the nodes with it.
+!!
+## Clear levels IA and IB
+1. **Level IA:** lift the fat off the mylohyoid between the two anterior bellies, from chin to hyoid, including the far edge of the triangle.
+2. **Free the upper border:** work along the lower edge of the mandible and let the gland and fat fall.
+3. **Follow the anterior, then the posterior belly** of the digastric and clear their surfaces. Tie the facial vein again where it crosses the posterior belly.
+4. **Peel the fat backwards off the mylohyoid.** Tie its small nerve and the **submental vessels** before you cut them: they retract under the muscle and bleed out of reach.
+5. **Retract the free back edge of the mylohyoid** forwards with an Army-Navy (Langenbeck) retractor.
+6. **Push the loose tissue away** from around the gland until it hangs on the lingual nerve and the duct.
+!mf 66:6 | The mylohyoid pulled forward. The lingual nerve dips to the ganglion, and the duct runs forward below it. Nothing is cut until both are seen.
+!see What you should see
+- Lingual nerve above, duct in the middle, hypoglossal nerve below, on a bare hyoglossus.
+!!
+!senior Senior's pearl
+Pull the gland down: the lingual nerve is dragged into a V with the ganglion at its point. Cut between the ganglion and the gland, and the nerve springs back up.
+!!
+## Free the gland
+1. **Divide the ganglion** below the lingual nerve.
+2. **Tie the duct** as far forward as you can reach, close to the floor of the mouth.
+3. **Tie the facial artery a second time** where it comes from behind the posterior belly of the digastric.
+4. **Leave level I attached** to level II and turn it downwards.
+!mf 64:1 | Level IB cleared: the marginal nerve up with the facial vessels, and the lingual nerve, ganglion, duct and hypoglossal nerve displayed.
+!see What you should see
+- The gland free in your hand, hanging only on level II fat.
+!!
+!danger The second facial artery tie
+The artery crosses the gland twice. A stump that slips behind the digastric bleeds into the parapharyngeal space and may show itself only in the recovery room. Tie it, do not rely on heat.
+!!
+## Clear level II and close
+1. **Open the front of the sternocleidomastoid,** find and follow the accessory nerve, and clear IIA exactly as in the first operation.
+2. **Stop at the hyoid** and the bifurcation of the carotid. Feel level III: a firm node means you go on.
+3. **Level IIB** stays, unless IIA holds a suspicious node.
+4. **Send IA, IB and IIA** in separate labelled pots.
+5. **Both sides** for a tumour that reaches the midline of the tongue or the floor of the mouth.
+6. **Check and close** as before.
+!see What you should see
+- A clean floor from the chin to the jugular vein, with four nerves in view: marginal, lingual, hypoglossal and accessory.
+!!
+
+# The operation: levels III and IV | For an undecided lateral node in papillary thyroid cancer.
+## Approach through the thyroid incision
+1. **Be sure it is needed.** Have ultrasound-guided needle cytology with thyroglobulin in the washout been tried? If they are positive, the operation is a full lateral dissection of levels II to V (operation 64), not this one.
+2. **Use the thyroidectomy incision,** extended sideways by a few centimetres, and raise the flap to the hyoid.
+3. **Open the front of the sternocleidomastoid** and retract it. Divide or retract the omohyoid.
+4. **Find the jugular vein** low in the neck and free its outer wall first.
+!see What you should see
+- The jugular vein bare from the cricoid level to the clavicle, and the omohyoid out of the way.
+!!
+## Clear the compartment and avoid the chyle leak
+1. **Work on the surface of the deep cervical fascia.** The phrenic nerve runs down the front of the scalenus anterior under it.
+2. **Find the transverse cervical artery and vein** and keep them. Tie the small branches that feed the fat.
+3. **At the lower inner corner,** beside the vein, **clamp, cut and tie** the fat in small bites. The thoracic duct (left) and the right lymphatic duct have many thin channels here; heat alone does not seal them.
+4. **Lift the packet** up and forwards off the roots, then off the vein, vagus and carotid.
+5. **Frozen section.** If positive, extend to levels II to V.
+6. **Valsalva, held for some seconds,** with your eyes on that lower corner. Any clear or milky bead gets a non-absorbable stitch.
+7. **Drain and close.**
+!mf 64:4 | The floor of the lower neck: phrenic nerve on the scalene muscle, transverse cervical artery, and the thoracic duct at the lower corner beside the vein.
+!see What you should see
+- The phrenic nerve through its glassy fascia, and a dry corner behind the vein under pressure.
+!!
+!danger The corner behind the jugular vein
+Thoracic duct, phrenic nerve, vagus and subclavian vessels lie close together here. Small bites, each one tied.
+!!
+
+# The operation: one level after chemoradiotherapy | A persistent node in an irradiated neck.
+## Enter through soft tissue and control the vessels
+1. **Place the incision** in the softest skin, not across the middle of the irradiated field if you can avoid it, and make flaps thick, with platysma.
+2. **Expect no planes.** Cut sharply. Blunt pushing tears the vein.
+3. **Start where tissue is normal,** usually low. Find the jugular vein and carotid there, and pass slings.
+4. **Follow the vessels up** towards the node.
+5. **Identify the accessory, hypoglossal and vagus nerves** with the stimulator as they enter the scar.
+!see What you should see
+- Vein and artery held in slings below the node before you touch it.
+!!
+!danger The carotid in scar
+If the node will not lift off the carotid, stop and think. Shaving it thin invites a later blowout. This is a decision for a senior, and it may mean a different operation.
+!!
+## Remove the level, and cover the vessels
+1. **Take the whole level** that holds the node, not the node alone.
+2. **Accept what is stuck.** If muscle, vein or nerve is invaded, it comes out with the node, and the operation is no longer superselective.
+3. **Frozen section** of the edges and of any firm node next door.
+4. **Extend** to the neighbouring levels if a second level is involved.
+5. **Close without tension,** with a suction drain. If skin or muscle cover over the carotid is poor, bring in healthy muscle (operations 169 and 170).
+!see What you should see
+- One level empty, the vessels covered with healthy tissue, and a drain that does not lie on the carotid.
+!!
+!senior Senior's pearl
+On a PET-CT at 12 weeks with disease in one level, the pathology agreed in 52 of 54 patients. The scan can be trusted to choose the level, but not to replace your fingers.
+!!
 
 # When it goes wrong | Drills.
 ## Crisis drills
-!danger Bleeding from the jugular vein
-- Pressure with a finger or a swab on a stick above and below the tear; head-down tilt to prevent air embolism.
-- Get help and exposure, then repair with fine non-absorbable sutures or ligate above and below.
+!path Bleeding from the jugular vein
+Press | one finger on the hole ; suction ; tell the anaesthetist ; table head down, to stop air being drawn in
+Expose | free the vein above and below the finger ; sling or sponge-stick on each side
+Repair | fine non-absorbable running stitch ; if it cannot be repaired, tie above and below, when the other side is open
+If both sides are operated on | keep at least one jugular vein
 !!
-!danger Chyle in the wound
-Look at level IV under positive pressure (Valsalva) before closing; tie or clip the leaking channel. A postoperative milky drain needs a medium-chain triglyceride diet first, then surgery or embolisation if output stays high.
+!path Chyle
+During surgery | Valsalva ; non-absorbable stitch or clip round each leaking point ; cover with fat or muscle and fibrin sealant
+After surgery, milky drain | send fluid for triglycerides ; medium-chain triglyceride or fat-free diet ; pressure ; octreotide
+Still high (500 to 1,000 ml a day) or not settling | explore, or lymphangiography with embolisation
 !!
-## Complications
-- Accessory nerve weakness, usually temporary.
-- Haematoma, seroma, infection; poor healing after radiotherapy.
-- Recurrence in undissected levels.
+!path More disease than the scan showed
+Suspicious node next door | frozen section
+Positive, untreated neck | selective dissection of the usual levels, or comprehensive if several are positive
+Spread through the capsule | modified radical dissection with the involved structure ; adjuvant treatment at the meeting
+!!
+!path Neck swelling in recovery
+Airway first | sit up, oxygen, call ; **open the wound at the bedside** if breathing is threatened ; lift out the clot
+Then | theatre, find the vessel, wash, drain
+!!
 
 # Aftercare | Drain, shoulder, pathology.
 ## After the operation
-Remove the drain once output falls (under about 25 mL in 24 hours). Shoulder physiotherapy early. Pathology by level: in a neck not yet irradiated, multiple positive nodes or extranodal extension mean adjuvant radiotherapy.
-
-- **See also:** [[t:neckmass|the neck mass]], and the neck after treatment.
-## Evidence
-Supraglottic cancers staged N0 rarely have nodes outside IIA and III on pathology, which supports superselective dissection there. After chemoradiotherapy, residual disease is usually confined to one level, and no prospective comparison with wider dissection exists; less fibrosis and shoulder dysfunction are the expected benefits.
+- **Going home:** often the same day, if the neck was not irradiated and there is no drain.
+- **Eating:** fluids first, then a normal diet.
+- **Drain,** if there is one: usually out the next morning, once it gives less than about 25 ml in 24 hours. Units vary.
+- **No antibiotics** after surgery.
+- **Shoulder:** start gentle movement on the first day and physiotherapy early, even if the nerve was never in danger.
+- **Examine and record** the lip, tongue, shoulder and voice before discharge.
+- **Pathology by level.** In an unirradiated neck, several positive nodes or extranodal extension mean radiotherapy, with cisplatin for extranodal extension.
+- **Follow-up** with examination and ultrasound or CT: the levels you left are still there.
+## Complications
+!table Complications
+Complication | Cause and prevention | What to do
+Haematoma | Side branch of the vein, facial artery stump | See the drill
+Seroma | No drain, wide flap | Aspirate, press
+Infection, wound breakdown | Radiotherapy, diabetes, malnutrition | Antibiotics, wash out; cover an exposed carotid at once
+Shoulder weakness | Traction or heat on the accessory nerve | Physiotherapy; explore early if the nerve was not seen whole
+Lower lip weakness | Marginal nerve, level I | Usually recovers in weeks to months
+Tongue weakness, tongue numbness | Hypoglossal, lingual nerve | Swallowing therapy
+Horner's syndrome | Dissection behind the carotid | Usually permanent if the chain is cut
+Raised diaphragm | Phrenic nerve, level IV | Chest film; usually tolerated
+Chyle leak | Level IV | See the drill
+Recurrence in a level left behind | Wrong selection | Salvage surgery or radiotherapy
+!!
+## Alternatives
+- **Selective neck dissection** of the usual levels: the standard, and the one to fall back on.
+- **Sentinel node biopsy** for an early N0 mouth cancer.
+- **Watching** after chemoradiotherapy when the 12-week PET-CT is clear.
+!update Current evidence
+**After chemoradiotherapy.** In one review, when imaging showed residual disease in one level, pathology agreed in 52 of 54 necks; 35 superselective dissections in 30 patients had no recurrence in the neck at a median of 33 months; 13% had shoulder symptoms that affected work or hobbies (Verma and Chen, *Laryngoscope Investig Otolaryngol* 2020). The studies are small and retrospective. **Who needs surgery at all.** PET-CT at 12 weeks allowed most patients to avoid a planned neck dissection, with the same survival (Mehanna et al., *N Engl J Med* 2016, PET-NECK). **Larynx.** In salvage laryngectomy with an N0 neck, occult nodes were found in 8% on the side of the tumour, all in levels IIA and III, and in none on the other side, in IIB or in IV (Youssef et al., *J Laryngol Otol* 2024). In untreated N0 laryngeal cancer the same review reports occult disease in IIA in 7%, III in 4%, IIB in 2% and IV in 3%. **Thyroid.** About 38% of undecided lateral nodes were positive at superselective dissection, but current practice is to prove the node with a needle first.
+!!
+- **See also:** [[t:neckmass|the neck mass]], and the neck after treatment in [[t:hncprinc|principles of head and neck cancer]].
 
 # For the examination | What the examiner wants to hear.
 ## Viva essentials
-- Definition: removal of one or two contiguous levels as a compartment.
-- Main uses: N0 supraglottic cancer (IIA and III); single-level residual disease after chemoradiotherapy.
-- Any unexpected node means extending the dissection or adjuvant radiotherapy.
+!exam What the examiner is looking for
+- **Definition:** one or two contiguous levels, as a compartment, all non-lymphatic structures kept. Levels II and IV together do not qualify: they do not touch.
+- **Three uses:** IIA and III for N0 supraglottic cancer; one level after chemoradiotherapy; III and IV for the undecided thyroid node.
+- **Not for** an untreated N+ neck, or extranodal extension.
+- **Why leave IIB** in the N0 neck: little disease there, and the shoulder.
+- **Where is the accessory nerve?** Its relation to the vein, 1 cm above Erb's point, two fingers above the clavicle.
+- **Digastric:** what lies over it (facial vein) and under it (nerves XI and XII, the carotids and the jugular vein).
+- **Which structure guards the carotid sheath?** The omohyoid.
+- **You find a node with extranodal extension:** convert to the operation that removes what is involved.
+- **Midline primaries:** both sides.
+!!
 ## Common pitfalls
+!pit
+- Choosing the operation because it is small, not because the disease is.
 - "Node picking" instead of removing the compartment.
 - Using it when PET-CT shows disease in more than one level.
+- Not looking at the scan again before closing.
+- Mistaking the trapezius branch of the accessory nerve for a vessel.
+- Going deep to the omohyoid without meaning to enter level IV.
+- Sealing the lower corner of level IV with heat only.
+- One side only for a supraglottic cancer.
+!!

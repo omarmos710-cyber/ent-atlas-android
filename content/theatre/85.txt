@@ -1,79 +1,371 @@
-@src Cummings Otolaryngology, 8th ed.; figures from Myers, Operative Otolaryngology
-@stand In kidney failure all four parathyroid glands enlarge, driven by low calcium, low vitamin D and high phosphate. Most patients are controlled with calcimimetics and vitamin D analogues. Surgery is for those whose PTH cannot be held down or who cannot tolerate the drugs. Because every gland is abnormal, the operation removes almost all parathyroid tissue and leaves or reimplants a small, measured amount. The thymus is taken as well, because that is where extra glands hide.
+@src Myers, Operative Otolaryngology; Cummings Otolaryngology, 8th ed.
+@stand In kidney failure all four parathyroid glands enlarge, driven by low calcium, low active vitamin D and high phosphate. Most patients are controlled with diet, binders, vitamin D analogues and calcimimetics; surgery is for those who are not, or who cannot take the drugs. Because every gland is abnormal there is no single culprit to find. You must see all four, leave or reimplant a small measured amount, and take the thymus, where extra glands hide. The anaesthetic risk (potassium, heart) comes before the operation and the calcium risk after it. This chapter covers the shared exposure, subtotal parathyroidectomy, total parathyroidectomy with and without a graft, cervical thymectomy, the ending, and removal of a graft that overgrows.
 
 # Operating note | The case on one page.
 ## The case at a glance
 !table Parathyroidectomy for secondary hyperparathyroidism
  | Summary
-Indications | Secondary hyperparathyroidism of renal failure not controlled by, or intolerant of, calcimimetics and vitamin D analogues; tertiary hyperparathyroidism (autonomous glands after a successful transplant)
-Options | Subtotal (three-and-a-half gland) parathyroidectomy leaving 30 to 50 mg of vascularised tissue, preferred when transplantation is expected and for tertiary disease; total parathyroidectomy with autotransplantation of 30 to 50 mg (forearm, sternomastoid, strap or pectoralis muscle) when no transplant is expected
-Adjuncts | Cervical thymectomy in both options; intraoperative PTH; frozen section to confirm tissue; cryopreservation of tissue where available
-Imaging | Debated: all glands are abnormal, but ultrasound and sestamibi or 4D CT can reveal ectopic or mediastinal glands that change the plan
-Medical preparation | Dialysis the day before; correct potassium; plan postoperative calcium and vitamin D with the renal team
+Indications | Severe renal hyperparathyroidism that drugs do not control or the patient cannot take: as a working rule, PTH above 500 pg/ml with symptoms or calcification outside bone, or above 800 pg/ml with a phosphate that will not come down; severe bone disease; intractable itching; calciphylaxis after medical treatment fails; anaemia resistant to erythropoietin or worsening cardiomyopathy; large nodular glands. Tertiary disease: autonomous glands after a successful transplant
+Contraindications | Too unfit for the operation; a paralysed recurrent nerve already; earlier neck surgery is relative (send to an expert)
+Options | **Subtotal** (three and a half glands), often chosen when a transplant is expected and in tertiary disease; **total with autotransplantation**, often chosen when it is not; **total without a graft** in selected patients. Cervical thymectomy is added to any of them
+Anaesthesia | General is preferred: both sides, traction on the trachea, a long case. Local anaesthesia for a few who are too frail. Potassium below **5.5 mmol/l** before you start. Ask the anaesthetist to avoid suxamethonium if the potassium is raised
+Position | Supine, small shoulder roll, slight extension; arms at the sides with the elbows padded for the ulnar nerve; **no cuff, cannula or pressure on the fistula arm**
+Antibiotics | Not required for clean surgery; a single dose may be given
+Monitoring | PTH before and 10, 15 and 20 minutes after; nerve monitoring tube for reoperation, optional otherwise
+Tray | Thyroid set; bipolar and monopolar diathermy; McCabe dissector; peanut swabs, Freer elevator; clips and a permanent marking suture; number 15 or 11 blade, fine scissors and a cold sterile dish for the graft; frozen section and the PTH assay booked
+Before theatre | Dialysis 12 to 24 hours before (36 at most); plan for calcium afterwards agreed with the renal team; bed for at least one night
 !!
 ## Consent
 !consent What to tell the patient
-- **Hungry bone syndrome:** a large, prolonged fall in calcium needing intravenous calcium and high-dose vitamin D; the commonest serious problem.
-- **Persistent or recurrent hyperparathyroidism** from a missed fifth gland or regrowth of the remnant or graft.
-- **Permanent hypoparathyroidism**, especially after total parathyroidectomy.
-- **Voice change** from recurrent laryngeal nerve injury; bleeding.
+- **The aim** is to lower the hormone that is damaging bones, vessels and skin. It does not treat the kidneys.
+- **Low calcium is almost expected:** up to 85 in 100 have it, and about 28 in 100 a severe, prolonged fall ("hungry bones") needing a drip and a longer stay. You will take large doses of calcium and vitamin D for weeks.
+- **The disease can persist or come back** in 2 to 30 in 100, from a missed gland or regrowth of what was left or grafted. It may need another operation.
+- **Too little hormone for life**, especially after total removal.
+- **Voice change:** temporary in fewer than 5 in 100, sometimes for up to 6 months; permanent in fewer than 1 in 100.
+- **Bleeding in the neck** in fewer than 1 in 100, mostly in the first 4 hours, needing a return to theatre.
+- **A second wound in the forearm** if a graft is placed there.
 !!
 ## Before you start
-Laryngoscopy; vitamin D levels; review any imaging for ectopic glands; check clotting and the timing of dialysis.
+### The disease in one paragraph
+Low ionised calcium stimulates the glands. At first all the cells multiply evenly (**diffuse hyperplasia**); later single clones form nodules (**nodular hyperplasia**) that lose their calcium-sensing and vitamin D receptors. From then on drugs work poorly, and the glands may go on secreting even after a transplant has corrected the calcium: **tertiary hyperparathyroidism**, which threatens the new kidney.
+- PTH starts to rise when the filtration rate drops below about **60 ml/min**.
+- **Other causes of secondary disease:** vitamin D deficiency, rickets and osteomalacia, coeliac and Crohn disease, other malabsorption, bariatric surgery, and long-term lithium or diuretics. Treat these first; they seldom need this operation.
+### Who should be referred
+- Bone or joint pain, muscle weakness, itching, fatigue, irritability, fractures, falling bone density.
+- A high level carries its own risk: in one cohort PTH above **495 pg/ml** went with a 25% higher mortality, and above **750 pg/ml** the response to vitamin D is about halved.
+- Up to a third of patients with long-standing kidney failure come to surgery. Too early is unnecessary; too late means a sicker patient and a harder operation. Decide with the nephrologist.
+!table Targets in dialysis patients
+Measure | Older American target (KDOQI) | Current approach (KDIGO 2017)
+PTH | 150 to 300 pg/ml | About 2 to 9 times the upper limit of the assay; act on the trend
+Corrected calcium | 8.4 to 9.5 mg/dl (2.1 to 2.4 mmol/l) | Avoid a high calcium
+Phosphate | 3.5 to 5.5 mg/dl (1.1 to 1.8 mmol/l) | Lower toward normal
+!!
+!flag Painful purple skin
+Calciphylaxis starts as tender pink or purple nodules or plaques with a net-like rash on the thighs, abdomen or buttocks, then deep ulcers under black eschar. It favours women, diabetes, obesity, low albumin, liver disease and **warfarin**. Sepsis from the ulcers kills up to 80%. Call the renal and wound teams the same day, review the warfarin with its prescriber, and treat medically first. Surgery is second line for those with a high PTH that will not come down.
+!!
+### History and examination
+- On dialysis? By what route, how long, and through which arm? Earlier hospital stays, transplant plans.
+- Heart disease, hypertension, diabetes (about 80% have one of these): ask for a cardiac opinion.
+- Previous neck surgery: get the operation note and have the old slides reviewed.
+- Anticoagulants and antiplatelets: change only with the prescriber. Remember the heparin given on dialysis.
+- Examine the thyroid and nodes, and **look at the vocal folds**.
+### Imaging
+- All the glands are abnormal, so a scan does not choose the gland. It looks for the one in the wrong place, which is about **four times** commoner here than in primary disease.
+- **Ultrasound** is routine: glands, thyroid nodules, and a gland inside the thyroid. **Sestamibi SPECT** adds the ectopic ones.
+- **4D CT** before reoperation; **MRI** for the mediastinum, where glands are bright on fat-suppressed T2. Methionine or FDG PET and venous sampling are for special cases.
+!im dk4_264_3 | CT of an overactive gland below the thyroid, in the fat of the upper mediastinum (open arrow), with the artery that feeds it (arrow). A gland here is found by opening the thymic fat, not by looking harder behind the thyroid.
+### The last 24 hours
+- **Dialysis 12 to 24 hours before**, so that heparin has worn off and potassium is down.
+- **Check potassium on the morning.** Over 5.5 mmol/l, postpone a planned case. On the ECG look for tall T waves, a long PR interval and a wide QRS.
+- **Magnesium:** a high level causes drowsiness, low blood pressure and weak breathing.
+- Start calcitriol and calcium early if the renal team advises.
 
 # Anatomy you must see | Four glands, sometimes more.
 ## Where to look
-- **Superior glands** (fourth pouch): on the back of the upper thyroid at the level of the cricoid, deep (dorsal) to the recurrent laryngeal nerve.
-- **Inferior glands** (third pouch): more variable, near the lower pole or in the thyrothymic ligament, superficial (ventral) to the nerve; they may descend into the thymus.
-- **Supernumerary glands** are found in at least 10% of people, most often in the thymus; this is why a cervical thymectomy is part of the operation.
-!mf 1 | Histology: a hyperplastic parathyroid gland.
-!mf 2 | Four enlarged hyperplastic glands removed in secondary hyperparathyroidism.
+- **Superior glands** (fourth pouch): on the back of the upper thyroid near the cricoid, **deep to** the recurrent nerve and above where it crosses the inferior thyroid artery.
+- **Inferior glands** (third pouch): more variable; near the lower pole or in the thyrothymic ligament, **in front of** the nerve; they can follow the thymus into the chest.
+- **Extra glands** exist in at least 10% of people, and ectopic or extra tissue is found in up to 37% of these operations, most often in the thymus.
+- **The limits of your field:** a carotid on each side, the cricoid above, the innominate vessels below. The recurrent nerve enters the larynx just below the cricoid, under the inferior constrictor.
+!anat d158_52 | The recurrent nerves crossing the inferior thyroid arteries. Each crossing is the centre of your search: one gland above and behind, one below and in front.
+!mf 84:4 | Ectopic sites. Superior glands (B, D, G) fall backward beside the oesophagus; inferior glands (A, C, E, F, H) lie anywhere from the carotid bifurcation to the front of the chest, often in the thymus.
+!mf 1 | Histology: a rounded parathyroid lying **inside** the thyroid, with thyroid follicles along its edge. A missing gland can be here; feel the lobe and check the ultrasound before you give up.
 
-# The operation, stage by stage | Find all four, then decide.
-## Exposure
-A low collar incision, strap muscles separated, thyroid lobes rotated forwards, middle veins divided. Keep a bloodless field to see the glands.
-## Find every gland before removing any
-Explore both sides, identify the recurrent laryngeal nerves, and find all four glands. Search for a missing gland in the thymus, behind the oesophagus, above the superior pole, in the carotid sheath and inside the thyroid.
-!mf 3 | Exposure of the parathyroid glands (P), thyroid (T) and recurrent laryngeal nerve (RLN).
-## Subtotal parathyroidectomy
-Choose the smallest, most normal-looking gland, ideally an inferior one away from the nerve. Divide it so that a 30 to 50 mg remnant keeps its blood supply, and mark it with a clip or non-absorbable suture for any future operation. Only then remove the other three glands. Confirm viability of the remnant before closing.
-!mf 4 | Intraoperative views and the excised glands.
-## Total parathyroidectomy with autotransplantation
-Remove all four glands. Slice 30 to 50 mg of the most normal tissue into small fragments (about 1 mm) and place them in separate pockets in a muscle (forearm brachioradialis away from a fistula arm, sternomastoid, strap or pectoralis), marking the site. A forearm graft can later be reduced under local anaesthesia if hyperparathyroidism recurs from the graft.
-!mf 5 | Parathyroid tissue prepared as small fragments for autotransplantation.
-## Thymectomy
-Deliver the cervical thymus from the superior mediastinum with gentle traction and remove it, taking care of the innominate vein.
-## Confirm and close
-Send tissue for frozen section; intraoperative PTH should fall sharply. Haemostasis, close without a drain unless the field is oozing.
-!mf 6 | Histology: parathyroid tissue among skeletal muscle (a graft or parathyromatosis).
+# The operation, stage by stage | The shared exposure: see all four before you remove any.
+## Position, protect and take the baseline
+1. **Position** supine with a small shoulder roll. Pad the elbows; wrap and mark the fistula arm.
+2. **Feel the fistula** for a thrill now, and again at the end.
+3. **Draw the baseline PTH** after intubation, before anyone handles the neck.
+4. **Mark** a skin crease about **two fingerbreadths above the sternal notch**, and infiltrate local anaesthetic with adrenaline.
+!see What you should see
+- A baseline tube timed and sent, a buzzing fistula, and both arms free of pressure.
+!!
+!danger The fistula arm
+A tight drape or a cuff can clot the patient's dialysis access. Losing it may matter more to the patient than losing a parathyroid.
+!!
+## Incise and open the midline
+1. **Cut 3 to 4 cm** along the mark, longer if the glands or thyroid are large, through platysma.
+2. **Raise subplatysmal flaps** to the thyroid cartilage and the sternal notch.
+3. **Split the strap muscles** in the midline and lift them off the first lobe.
+4. **Stop every small bleed** with bipolar as you go. Uraemic platelets work poorly.
+!see What you should see
+- A dry front surface of the thyroid, white raphe edges on each side.
+!!
+!danger Blood hides glands
+Blood stains fat, nodes and parathyroid the same colour, and it leads to blind diathermy near the nerve.
+!!
+## Roll the lobe forward
+1. **Tie and divide the middle thyroid vein** on the lateral edge.
+2. **Roll the lobe forward and medially** with a gauze or a stitch.
+3. **Sweep the loose tissue** off the back of the capsule with a peanut swab and a Freer elevator.
+4. **Need more room?** Tie the superior thyroid artery where it enters the pole, close to the gland to spare the external laryngeal nerve, and rotate further.
+!see What you should see
+- The back of the lobe, the inferior thyroid artery coming in from the side, and the carotid as your lateral wall.
+!!
+## Find the recurrent nerve first
+1. **Follow the inferior thyroid artery** medially.
+2. **Find the nerve** where it crosses the artery, lower and more oblique on the right.
+3. **Trace it up** to the cricoid on its surface with the McCabe dissector, spreading along the nerve and never across it.
+4. **Do the same on the other side** before you touch a gland there.
+!mf 78:4 | The nerve followed along its own surface with a McCabe dissector.
+!see What you should see
+- A white cord with a fine vessel on it. Every gland is now either behind it or in front of it.
+!!
+!danger Taking a gland before you see the nerve
+An upper gland touches the nerve from behind. Lifting it with forceps lifts the nerve too.
+!!
+## Find the upper glands
+1. **Look behind the plane of the nerve**, on the back and side of the upper pole, above the crossing.
+2. **Open the thin fascia** and let the gland float out of its fat: tan to red-brown, and softer than a node.
+3. **Not there?** Go backward and down: beside and behind the oesophagus, toward the posterior mediastinum.
+4. **Leave it attached.** Do not hold its capsule.
+!see What you should see
+- A gland sliding on a small pedicle that comes from below.
+!!
+## Find the lower glands
+1. **Look in front of the nerve**, near the lower pole and over the side of the trachea.
+2. **Follow the thyrothymic fat** downward to the top of the thymus.
+3. **Then follow the nerve and oesophagus** down toward the chest.
+4. **Repeat the whole search on the other side.**
+!see What you should see
+- Two glands on each side, all still attached and bleeding at a touch.
+!!
+!senior Senior's pearl
+Keep a drawing on the board. Write in each gland as you find it, with its size, colour and distance from the nerve. The remnant is chosen from that drawing.
+!!
+## Search for a missing gland
+1. **Upper gland missing:** behind the oesophagus, along the groove, in the carotid sheath, above the upper pole.
+2. **Lower gland missing:** take out the thymus (below), then look up toward the carotid bifurcation.
+3. **Still missing:** feel the lobe, look again at the ultrasound, and open or remove it if there is a real suspicion.
+4. **Found four but the PTH will not fall:** expect a fifth gland, most often in the thymus.
+!see What you should see
+- Four names on the drawing, or a written list of every place you searched.
+!!
+!danger A torn gland
+Cells spilled from a torn capsule seed the whole neck (**parathyromatosis**), which is almost impossible to clear later. Handle the fat around the gland, not the gland.
+!!
+## Decide
+1. **Transplant likely, or tertiary disease:** subtotal is the usual choice, because the remnant works at once.
+2. **No transplant expected:** total with a graft, or total alone.
+3. **Every gland large and nodular:** avoid leaving nodular tissue; choose the least nodular piece.
+4. **Add the thymectomy** whichever you choose.
+!see What you should see
+- All four glands exposed, and a decision made before the first clip.
+!!
+
+# The operation: subtotal parathyroidectomy | Three and a half glands out, one well-fed piece left.
+## Make the remnant first
+1. **Choose the gland** that looks most normal and is easiest to reach again: toward the front, **away from the recurrent nerve** and preferably in front of it. Inferior glands usually suit best.
+2. **Keep its pedicle.** Cut across the far end with a sharp blade and leave **one quarter to one half** of the gland, about **50 to 70 mg** (Cummings says 30 to 50 mg), roughly the size of one normal gland.
+3. **Mark it** with a clip or a permanent stitch across the cut edge, not across the pedicle.
+4. **Watch it** while you remove the others. It should stay pink or tan and ooze a little at the cut edge.
+5. **If it turns dusky**, its supply has gone. Remove it, prove that it is parathyroid on frozen section, and graft it; then make the remnant from another gland.
+!mf 3 | Panels A and B: the two glands (P) on each side with the nerve (RLN) between them, all four still attached. Panel C: what is left of one upper gland, a quarter to a half, marked with a clip and lying clear of the nerve.
+!see What you should see
+- A clipped, pink stump of gland well away from the nerve.
+!!
+!danger Remnant made last
+If you take three glands first and then kill the fourth, the patient has none. Prove the remnant is alive before you clip anything else.
+!!
+!senior Senior's pearl
+Leave it where you would be happy to come back. Recurrence after this operation comes from this piece of tissue, and the clip is what the next surgeon will look for.
+!!
+## Remove the other glands
+1. **Free each gland** all round within its fat.
+2. **Clip the pedicle** close to the gland, and keep the nerve in sight.
+3. **Lift it out by its fat**, never by its capsule, and check that no piece stayed behind.
+4. **Lay the glands out** in the position they came from, label them and send them.
+!mf 2 | The result on the table: three whole glands and the small excised half of the fourth. Compare the sizes with the drawing before you close.
+!see What you should see
+- Three glands and a half on the swab, in order, with intact capsules.
+!!
+
+# The operation: total parathyroidectomy with autotransplantation | All four out, a measured graft placed where you can reach it.
+## Remove all four and choose the graft
+1. **Clip and remove** the four glands one at a time, nerve in view.
+2. **Put the most normal-looking gland** in cold saline at once. Avoid nodular glands: they regrow.
+3. **Send a sliver for frozen section.** Graft only tissue proved to be parathyroid.
+4. **Wait for the PTH result** before you graft, if you can.
+5. **Store some tissue frozen** if your hospital offers cryopreservation, for a late graft if the patient is left with none. Most units no longer do.
+!mf 4 | Four glands removed at a total parathyroidectomy. They differ in size and shape; the graft comes from the smoothest and least nodular.
+!see What you should see
+- Four specimens, one in cold saline, and a report that says "parathyroid".
+!!
+## Cut the graft
+1. **Weigh or judge about 50 mg** (30 to 50 mg in Cummings), the size of one normal gland.
+2. **Mince it** with a sharp blade or fine scissors into pieces **under 1 mm**. They must be that small to live by diffusion until vessels grow in.
+3. **Keep them cold and wet.** Thin slices or a paste are alternatives.
+!mf 5 | The graft cut into small pieces, ready to go into muscle.
+!see What you should see
+- A dozen or more fine pieces, moist, none drying on the swab.
+!!
+## Plant it in the neck or the forearm
+1. **Forearm:** use the arm **without** a fistula or any plan for one. Make a short cut over the **brachioradialis** just below the elbow and split the fascia.
+2. **Neck:** use the sternocleidomastoid, away from the thyroid bed. Strap or pectoralis muscle will also do.
+3. **Make small pockets** by spreading fine forceps along the fibres. Stop any bleeding: a clot kills the graft.
+4. **Put a few pieces in each pocket** and close it with a fine stitch.
+5. **Mark each site** with a clip or a permanent suture, and draw the map in the notes.
+6. **Close the fascia and skin.**
+!mf 6 | Histology months later: living parathyroid cells on one side, striated muscle on the other. This is what a graft that has taken looks like.
+!see What you should see
+- Dry pockets, closed and marked, and a count of pieces written down.
+!!
+!danger It will not help tonight
+A graft makes no useful hormone for weeks. In one study of healthy glands grafted into the forearm, about 2% worked on day 1, 40% at one week and 85% at one month. Plan calcium as if there were no graft.
+!!
+!senior Senior's pearl
+The forearm has two advantages. Blood from each arm tells you whether the graft is working, and overgrowth is trimmed under local anaesthetic instead of through a scarred neck.
+!!
+
+# The operation: total parathyroidectomy without a graft | All four out and the thymus too, nothing replanted.
+## Remove all four and stop
+The exposure, the removal of the four glands and the thymectomy are as above. What differs:
+1. **No remnant and no graft.** Microscopic nests in the neck usually give some PTH later.
+2. **Choose the patient:** not expected to have a transplant, able to take calcium and active vitamin D for life, and living near blood tests.
+3. **Expect a deeper fall** in calcium, so have the infusion ready before the patient wakes.
+!see What you should see
+- Four glands and the thymus on the table, and a calcium plan signed by the renal team.
+!!
+
+# The operation: bilateral cervical thymectomy | The commonest home of the fifth gland.
+## Draw the thymus up and remove it
+1. **Find the thyrothymic ligament** below each lower pole: a tongue of yellow, lobulated fat running into the chest in front of the trachea.
+2. **Grasp it with a broad, soft clamp** and pull gently upward.
+3. **Sweep the loose tissue off** with a peanut swab. Clip the small veins that run to the innominate vein and the twigs from the internal thoracic artery.
+4. **Walk the clamps down** hand over hand until the upper horn comes up into the neck.
+5. **Know the limits:** the trachea behind, a carotid on each side, and the innominate artery and vein below.
+6. **Divide it between clips** as low as you can see safely. Repeat on the other side.
+7. **Send all the fat** between the horns as well, and ask the pathologist to look for parathyroid.
+!anat dl_trachea | Thyroid, trachea and manubrium: the thymic horns are drawn up from behind the manubrium, in front of the trachea, between the two carotid sheaths.
+!see What you should see
+- Both horns out with their fat, and a bare front of trachea down to the innominate vessels.
+!!
+!danger The vein you cannot see
+Traction can tear a thymic vein off the innominate vein behind the sternum. Pull gently, clip under vision, and stop when you cannot see the lower end. If it bleeds, pack, ask for blood and call for help with the sternum.
+!!
+
+# The operation: prove the result and close | The same ending for every version.
+## Check the PTH
+1. **Draw at 10, 15 and 20 minutes** after the last gland is out. Each result takes 10 to 40 minutes; the patient stays asleep in theatre.
+2. **Aim for two things:** a fall of more than half, and a 20-minute level **below 300 pg/ml**.
+3. **Read it with the kidneys in mind.** Hormone and its fragments clear slowly in renal failure, so some surgeons ask for a fall of 70% or more, or a later sample.
+4. **Not falling:** recount the glands, take the thymus if you have not, and search the ectopic sites.
+!see What you should see
+- Four glands on the drawing, and a level that keeps falling.
+!!
+## Haemostasis and closure
+1. **Fill the field with saline** and ask for a held breath; stop every ooze. These patients bleed later than others.
+2. **Look once more** at the remnant and both nerves.
+3. **Leave a drain** only if the bed oozes.
+4. **Close the strap muscles** in the midline and then **the platysma**, as two layers. This stops the skin sticking to the trachea and moving with every swallow.
+5. **Close the skin with a subcuticular stitch**, which leaves no cross-marks.
+6. **Feel the fistula** again before the patient leaves the table.
+!see What you should see
+- A dry neck, a flat wound, a thrill in the fistula, and a cannula ready for calcium.
+!!
+
+# The operation: trimming a graft that overgrows | For high PTH that comes from the forearm.
+## Prove the graft is the source
+1. **Take PTH from both arms.** A much higher level from the grafted side points to the graft.
+2. **Image both:** ultrasound of the forearm, and sestamibi of the neck, chest and arm, because a missed gland in the neck can coexist.
+3. **Read the old map** of the pockets and clips.
+!see What you should see
+- A clear difference between the arms and nodules at the marked site.
+!!
+## Remove part or all of it
+1. **Infiltrate local anaesthetic** and reopen the scar.
+2. **Find the clips** and cut out the nodules **with a cuff of muscle**. Peeling them out leaves cells behind.
+3. **Leave a small piece** only if it is the patient's last parathyroid tissue and it looks normal.
+4. **Close the fascia and skin**, and repeat the PTH.
+!see What you should see
+- Nodules removed inside muscle, not shelled out of it, and a falling PTH.
+!!
 
 # When it goes wrong | Drills.
 ## Crisis drills
-!danger Severe hypocalcaemia after surgery
-- Tingling around the mouth and fingers, cramps, carpopedal spasm, then tetany, seizures and arrhythmia, usually peaking around 48 hours.
-- **Act:** intravenous calcium gluconate, then oral calcium and active vitamin D (calcitriol or alfacalcidol) in high doses; involve the renal team (calcium-rich dialysate); check magnesium.
+!path Severe low calcium after surgery
+Recognise | tingling round the mouth and fingers, cramps, carpopedal spasm ; then tetany, stridor, seizures, long QT
+Now | calcium gluconate 10%, 10 to 20 ml in 50 to 100 ml of glucose 5% over 10 minutes, with ECG monitoring ; check magnesium and potassium
+Then | infusion at 1 to 2 mg of elemental calcium per kg per hour ; ionised calcium every 12 hours or more often
+With it | oral calcium and calcitriol as soon as the patient swallows ; high-calcium dialysis without heparin
 !!
-!danger Neck haematoma
-Open the wound at the bedside and return to theatre; dialysis patients bleed more because of uraemic platelet dysfunction and heparin.
+!path Neck haematoma
+Signs | swelling, tightness, stridor, a restless patient, most often in the first 4 hours
+Act | sit up, oxygen ; open all layers at the bedside if the airway is threatened ; senior anaesthetist, return to theatre
+Remember | uraemic platelets and dialysis heparin ; desmopressin and heparin-free dialysis with the renal team
 !!
-## Complications
-- Hungry bone syndrome, prolonged hypocalcaemia, permanent hypoparathyroidism.
-- Persistent or recurrent disease (missed gland, remnant or graft overgrowth, parathyromatosis from a ruptured gland).
-- Recurrent laryngeal nerve injury.
+!path Arrhythmia under anaesthesia
+Suspect | potassium: tall T waves, long PR, wide QRS
+Act | calcium gluconate to protect the heart ; insulin with glucose, salbutamol ; stop any potassium ; urgent dialysis
+Prevent | morning potassium under 5.5 ; no suxamethonium if it is raised
+!!
+!path PTH stays high
+Early | missed fifth or ectopic gland: image with sestamibi and 4D CT
+Late | remnant or graft regrowth, or parathyromatosis ; compare the two arms
+Before you go back | cinacalcet may be enough ; see operation 86
+!!
 
-# Aftercare | Calcium and the long term.
+# Aftercare | Calcium by the clock, then the long term.
 ## After the operation
-Measure calcium twice daily at first; start calcium and vitamin D early. Long-term follow-up with PTH; recurrence may need localisation (sestamibi, 4D CT) and removal of the remnant or graft tissue.
-
-- **See also:** [[t:para|hyperparathyroidism]]: secondary and tertiary disease.
+- **Never a day case.** Keep the patient in for at least a night, most for several days.
+- **Calcium:** measure ionised calcium every **12 hours for 48 to 72 hours**, then twice daily until it is steady. The fall usually starts within about 18 hours and is often deepest at about 48 hours.
+- **Start oral calcium and calcitriol straight away**, before symptoms.
+!ladder
+Oral from day one | Calcium carbonate 1 to 2 g three times a day with calcitriol, up to 2 micrograms a day.
+Infusion if ionised calcium is under 0.9 mmol/l | This matches a corrected total under 1.8 mmol/l (7.2 mg/dl). Give calcium gluconate at 1 to 2 mg of elemental calcium per kg per hour. Ten ml of the 10% solution holds about 90 mg, so a 70 kg patient needs about 8 to 16 ml of it an hour, diluted, through a good vein.
+Target and wean | Ionised calcium 1.15 to 1.36 mmol/l (4.6 to 5.4 mg/dl). Then bring the drip down slowly while the tablets go up.
+Reduce the tablets | Over weeks, as bone pain settles and alkaline phosphatase falls.
+!!
+- **Potassium** can rise quickly after surgery: check it the same evening and the next morning.
+- **Dialysis** resumes by the renal team's plan, without heparin at first, with a higher-calcium bath.
+- **Pain:** paracetamol first, a small dose of opioid for a day or two. Avoid anti-inflammatory drugs if there is any kidney function to save, or bleeding to fear.
+- **Follow PTH for life.** Ideally it stays under 300 pg/ml without falling to nothing, because bone with no PTH is brittle too.
+## Complications
+!table Complications
+Complication | Cause and prevention | What to do
+Low calcium, hungry bones | Bone takes up calcium when PTH drops; worst with severe bone disease | Protocol above; the most preventable cause of death after this operation
+Persistent disease | Missed fifth or ectopic gland | Image, cinacalcet, reoperation
+Recurrent disease | Remnant or graft regrowth | Trim the forearm graft, or reoperate on the neck
+Lasting low PTH | Remnant or graft died | Calcium and active vitamin D; stored tissue if any
+Recurrent nerve palsy | Dissection round an upper gland | Laryngoscopy; most recover within months
+Haematoma | Uraemia, heparin; also late, up to a week | Open and return to theatre
+Infection | Rare: think of a tracheal or oesophageal injury | Open and drain, look for the cause
+Loss of the fistula | Pressure, low blood pressure | Vascular team the same day
+!!
+## Alternatives
+- **Medical:** phosphate control, active vitamin D analogues, calcimimetics (cinacalcet by mouth, etelcalcetide on dialysis). Months of a calcimimetic can cost more than the operation.
+- **Ablation:** ethanol injection or embolisation gives a short-lived effect and is not generally advised.
+!update Current evidence
+**When to operate.** KDIGO suggests parathyroidectomy for severe hyperparathyroidism that does not respond to drugs, and a PTH on dialysis of about 2 to 9 times the upper limit of normal (KDIGO, *Kidney Int Suppl* 2017). The American endocrine surgeons published their first renal guideline in 2022 (Dream et al., *Ann Surg* 2022). **Which operation.** In a meta-analysis of 18 studies, subtotal and total with a graft had similar recurrence (9% and 7%) and reoperation; the graft operation took longer and needed more vitamin D afterwards (Yuan et al., *Langenbecks Arch Surg* 2019). In a randomised pilot of 100 patients, total removal alone had no recurrence at 3 years against 4 with thymectomy and a graft, and nobody needed a later graft (Schlosser et al., *Ann Surg* 2016). **Survival.** Long-term mortality after surgery and on drugs alone has been compared only in cohort studies (13 studies, 22,053 patients; Chen et al., *Ren Fail* 2016), never in a randomised trial. **Calciphylaxis.** In the EVOLVE trial cinacalcet lowered the number of new cases (6 against 18 patients; Floege et al., *Clin J Am Soc Nephrol* 2015); for established disease no single treatment clearly lowers mortality (Udomkarnjananun et al., *Kidney Int Rep* 2019). **Calcium.** Starting intravenous calcium before the fall was linked to less severe hypocalcaemia in two non-randomised studies (Hu et al., *Gland Surg* 2026). **Graft function over time:** Bai et al., *Ann Surg Treat Res* 2026. **A 70% fall** as the sign of success, and a Brazilian renal calcium protocol: Rocha et al., *J Bras Nefrol* 2021.
+!!
+- **See also:** [[t:para|hyperparathyroidism]]: secondary and tertiary disease; [[t:hypoca|low calcium after neck surgery]]; [[t:dr_cina|cinacalcet]]; [[t:dr_calc|calcium]].
 
 # For the examination | What the examiner wants to hear.
+## Where the books differ
+!differ
+Size of the remnant or graft: Myers leaves 50 to 70 mg in the neck and grafts about 50 mg; Cummings uses 30 to 50 mg for both.
+Which operation: Cummings ties the choice to transplantation (subtotal if one is expected, total with a graft if not). Myers says the best operation is not settled: total without a graft recurs least, and subtotal more than total with a graft; an old randomised trial found 20% recurrence after subtotal and none after a graft.
+Current practice: leave or graft an amount close to one normal gland, always with a live pedicle or a proven frozen section, and let the transplant plan, the surgeon's experience and the patient's access to calcium decide.
+!!
 ## Viva essentials
-- Indication: failure or intolerance of calcimimetics and vitamin D analogues.
-- Subtotal (leave 30 to 50 mg in the neck) when a transplant is expected and in tertiary disease; total with autotransplantation when no transplant is expected.
-- Always do a cervical thymectomy.
-- Hungry bone syndrome is the main early danger.
+!exam What the examiner is looking for
+- **Why all four glands** are abnormal; diffuse, then nodular hyperplasia; what **tertiary** means.
+- **Indications:** failure or intolerance of medical treatment, with numbers.
+- Preparing a renal patient: **dialysis, potassium, heparin, fistula arm, heart**.
+- **See four glands before removing any**, and fashion the remnant first.
+- **Subtotal or total with a graft:** how, how much, where, and who gets which.
+- **Why thymectomy** is part of the operation, and its limits.
+- **Hungry bone syndrome:** definition, timing and calcium doses.
+- **Calciphylaxis:** recognise it and treat medically first.
+- Finding whether recurrence comes from the **neck or the forearm**.
+!!
 ## Common pitfalls
+!pit
+- Operating without a same-day potassium.
+- A cuff or a graft in the fistula arm.
 - Removing glands before all four have been found.
-- Leaving an unmarked remnant, making reoperation hazardous.
-- Rupturing a gland and seeding parathyromatosis.
+- Leaving an unmarked or oversized remnant beside the nerve.
+- Grafting tissue that was never proved to be parathyroid.
+- Rupturing a gland and seeding the neck.
+- Skipping the thymectomy.
+- Sending the patient home the same day.
+!!
