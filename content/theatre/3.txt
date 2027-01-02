@@ -1,114 +1,421 @@
-@stand Recurrent respiratory papillomatosis is a benign but relentless growth of HPV 6 and 11 papillomas in the airway, worst in children, where it can block the larynx. Surgery cannot cure it because the virus lives in normal-looking mucosa too; the aim is to remove enough to keep the airway open and the voice useful while doing no harm to the vocal folds, so that dozens of operations over the years do not leave a scarred, webbed larynx. Adjuvants such as the HPV vaccine and bevacizumab now lengthen the intervals between operations.
+@src Myers, Operative Otolaryngology; Cummings Otolaryngology, 8th ed.
+@stand Recurrent respiratory papillomatosis is a benign but relentless growth of HPV 6 and 11 papillomas in the airway, worst in children, where it can block the larynx. Surgery cannot cure it, because the virus also lives in mucosa that looks normal. The aim is to remove enough to keep the airway open and the voice useful, and to harm nothing else, so that years of operations do not end in a scarred, webbed larynx. This chapter takes you through the set-up and mapping that open every session, then each way of clearing papilloma (microdebrider, KTP laser from the surface or from the base, cold steel, CO2 laser), the trachea, the anterior commissure, injected drugs, and the awake KTP session in clinic.
 
 # Operating note | The case on one page.
 ## The case at a glance
 !table Surgery for recurrent respiratory papillomatosis
  | Summary
-Presentation | Progressive hoarseness, stridor and breathlessness (children often misdiagnosed as asthma or croup); adult-onset disease is usually milder
-Aim | A safe airway and the best voice, preserving normal tissue; not complete removal at all costs
-Methods | Cold steel microsurgery, microdebrider (common in children), KTP or other angiolytic laser (also in clinic for adults), CO2 laser
-Adjuvants | HPV vaccination; intralesional or systemic bevacizumab for aggressive disease; cidofovir (less used now); treat reflux
-Avoid | Tracheostomy where possible (may seed disease into the trachea)
-Anaesthesia | General with a small laser-safe tube, or tubeless (jet or apnoeic) techniques; office procedures under topical anaesthesia in adults
-Tray | Laryngoscopes, telescopes (0, 30, 70 degree), microscope, microlaryngeal instruments, microdebrider with laryngeal blades, laser with safety equipment, wet towels and pledgets
+Indications | Breathlessness or stridor, hoarseness, a lump-in-the-throat feeling from visible papilloma; tissue for diagnosis
+Contraindications | None absolute; operate for the airway whenever it is threatened. Do not chase small, silent disease at the price of a scar
+Aim | A safe airway and the best voice with normal tissue preserved; not complete removal at all costs
+Methods | Microdebrider for bulk (the commonest tool in children), KTP or another angiolytic laser (theatre, or clinic in adults), cold steel, CO2 laser with a pattern generator
+Anaesthesia | General with a 5.0 microlaryngoscopy tube in an adult, laser-safe from the start if a laser may be used; or tubeless (spontaneous, apnoeic, jet). Clinic: topical 4% lidocaine
+Position | Supine, small round headrest, no shoulder roll; flex the neck more if the larynx is very anterior. Clinic: sitting in the sniffing posture
+Antibiotics | None
+Tray | Largest laryngoscopes that will fit, suspension, telescopes (0, 30, 70 degree), microscope with a 400 mm lens, microlaryngeal instruments, 5 and 7 French suctions, microdebrider with laryngeal blades, KTP laser or CO2 laser with pattern generator, laser eyewear, wet towels, pledgets, laryngotracheal local anaesthetic spray, chair with arm support; a channel flexible laryngoscope for the clinic
+Adjuvants | HPV vaccination; systemic bevacizumab for aggressive or distal disease; local bevacizumab or cidofovir less often; treat reflux
+Avoid | Tracheostomy where possible (it may seed the trachea)
+Time | About 5 minutes of laser work in clinic for limited disease; an hour or more in theatre
 !!
 ## Consent
 !consent What to tell the patient or family
-- **Repeated operations** are likely; the disease recurs.
-- **Scarring and webbing,** especially at the front of the vocal folds, which can worsen voice and airway.
-- **Airway fire** (rare) when a laser is used.
-- Dental and mucosal injury, sore throat, temporary tongue numbness or taste change from the laryngoscope.
-- Rarely, spread to the lungs or malignant change (more in adults and smokers).
+- **Repeated operations** are likely: the disease comes back. In American figures an affected child has more than 4 operations a year and nearly 20 in a lifetime; adults usually have a milder course.
+- **The voice may get worse** or the breathing stay limited, from scarring, webbing at the front of the vocal folds, or narrowing at or below the glottis.
+- **Airway fire or burns** (rare) when a laser is used.
+- **From the laryngoscope:** chipped teeth, mucosal tears, sore throat, a metallic taste, or a numb tongue that usually recovers over 2 to 6 weeks.
+- **Infection and bleeding,** both uncommon.
+- **A night in hospital,** sometimes in intensive care, for a child or an adult with an obstructed airway; very rarely a **tracheostomy**.
+- Rarely, spread to the lungs or malignant change (HPV 16 and 18, smokers, adults).
+- If a drug is to be injected or infused, separate consent: these uses are **off-label**.
 !!
 ## Before you start
-Look at the whole airway in clinic with a flexible scope and stroboscopy if possible. Score the disease (for example the Derkay staging) to track it over time. Send tissue for HPV typing at the first operation. Plan the anaesthetic airway together, especially with obstructing disease.
-A child in distress (tachypnoea, fatigue, flaring, accessory muscles, a hyperextended neck) is examined only in theatre, the emergency department or intensive care with intubation, endoscopy and tracheostomy at hand. The operation needs a team (surgeon, anaesthetist and theatre staff) used to difficult paediatric airways.
+### The history
+- **Hoarseness without clear spells.** A voice that is never normal suggests a lesion; one that comes and goes suggests reflux or misuse.
+- **Progressive stridor, cough, breathlessness.** In children it is often mislabelled asthma or croup.
+- **Recurrent pneumonia** may mean papilloma in the bronchi or lung.
+- Genital warts in either parent, mode of delivery, the patient's HPV vaccination, smoking, and how long the last operation held.
+### The examination
+1. **Listen to the chest** as well as the neck.
+2. **Scope the whole way down.** With the flexible scope look at the back of the soft palate, where papillomas are easily missed, then the larynx; a 70 degree rigid telescope or a chip-tip scope with light filters shows the vessels and the surface better.
+3. **Stroboscopy** picks up sessile disease and early recurrence.
+4. **Tracheoscopy in clinic** in a cooperative adult: if there is papilloma below the folds, a tube passed blindly may shear or push it, so plan for a tubeless technique.
+5. **Voice baseline** from a speech and language therapist. Therapy helps between and after operations, not while bulky disease is on the folds.
+!flag The child in distress
+A child with tachypnoea, fatigue, flaring, accessory muscle use or a hyperextended neck is examined only in theatre, the emergency department or intensive care, with intubation, endoscopy and tracheostomy at hand. The operation needs a team (surgeon, anaesthetist, theatre staff) used to difficult paediatric airways.
+!!
+### Imaging and tests
+- **Chest film or CT** only when lung or distal airway disease is suspected.
+- **Lung function with a flow-volume loop** when there is stridor or breathlessness that the larynx does not explain, or extensive distal disease.
+- **Score the disease** (Derkay and colleagues) at every session so that you can compare. Send tissue for histology, and for HPV typing at the first operation.
+- Anticoagulants and antiplatelet drugs are changed only with the prescriber's agreement.
+!mf 196:2 | The Derkay scoring sheet. Voice, stridor, urgency and distress are scored first; then each site from 0 (none) to 3 (bulky), from the epiglottis to the bronchi.
+!fig cu209-6 | Lung papillomatosis on CT: thin-walled cavities. This is what you are looking for when a patient has repeated chest infections.
 !table Choosing the anaesthetic technique
 Technique | For | Against
-Spontaneous ventilation (propofol with sevoflurane and oxygen via the laryngoscope side port, a tube or a nasopharyngeal airway) | An unobstructed field | Laryngospasm, waking or movement can lose the airway; needs an expert team
-Intermittent apnoea (intubate, then withdraw the tube while operating; reintubate under vision when saturation falls or CO2 rises) | Any anaesthetic; clear view | Short working periods; repeated tube passage may spread virus
-Laser-safe or foil-wrapped tube, cuff under wet pledgets | No change to the anaesthetic | Hides the posterior glottis and subglottis; wide outside, narrow inside
-Jet ventilation, cannula above the folds and proximal to the laryngoscope tip | No combustible tube | Pneumothorax with obstructing or ball-valve lesions or poor relaxation; mucosal drying; gastric distension in small children; may blow papilloma, blood and virus distally
+Small laser-safe tube (5.0 microlaryngoscopy size in adults), cuff under wet pledgets | Secure airway; any anaesthetic | Hides the posterior glottis and subglottis; wide outside, narrow inside; fuel for a fire
+Spontaneous ventilation (propofol with sevoflurane, oxygen through the laryngoscope side port, a tube or a nasopharyngeal airway) | An unobstructed field | Laryngospasm, waking or movement can lose the airway; needs an expert team
+Intermittent apnoea (intubate, withdraw the tube while operating, reintubate under vision) | Clear, still view | Short working periods; swelling from repeated tubes; may spread virus
+Jet ventilation, cannula above the folds and proximal to the laryngoscope tip | No combustible tube; useful when subglottic papilloma makes a tube unwise | Pneumothorax with obstructing or ball-valve lesions or poor relaxation; mucosal drying; gastric distension in small children; may blow papilloma and virus distally
 !!
-!mf 1 | Papillomas of the larynx.
-!mf 2 | A staging form for recording the extent of disease at each site.
 
-# The operation, stage by stage | Map, sample, remove, protect.
-## Expose and map
-Suspend the largest laryngoscope that fits. Examine the oral cavity, pharynx, larynx, subglottis and trachea with 0, 30 and 70 degree telescopes, map and photograph every site (the ventricles, undersurface of the folds and commissures are best seen with angled scopes), and score the disease.
+# Anatomy you must see | Where papilloma grows and what lies under it.
+## The sites to search
+- Papillomas favour the places where ciliated and squamous epithelium meet: the **edge of the vestibular fold, the ventricle, the undersurface of the vocal folds**, the laryngeal surface of the epiglottis, the upper and lower tracheal margins and the nasal side of the soft palate.
+- Disease outside the larynx is found in about **30% of children and 16% of adults**, mostly in the mouth, trachea and bronchi.
+!anat s240_17 | The three levels you must each search and score: supraglottis, glottis and subglottis.
+!anat s241_18 | Look in the ventricle and piriform sinuses, which the straight view through the laryngoscope hides.
+!mf 1 | Frond-like papillomas on the supraglottis and true folds, around a laser-wrapped tube.
+!fig cu209-2 | Papillomas above and below the folds. The dark dot in each frond is its fibrovascular core, the target of an angiolytic laser.
+## The layer you must not enter
+Papilloma is a disease of the **epithelium**. Under it lie the superficial lamina propria (Reinke's space), which makes the voice, and then the vocal ligament. Every technique in this chapter stops at the epithelium. Wounded ciliated mucosa also heals as squamous epithelium, which makes a **new junction for papilloma to settle on**: one more reason not to touch what is healthy.
+!anat s247_29 | The layers of the vocal fold. Papilloma sits on the outermost line; the voice depends on the pale layer directly beneath it.
+## The anterior commissure
+Here the two folds meet with almost no space between them. **Two raw surfaces facing each other heal together as a web.** See it clearly before you start and again before you finish.
+
+# The operation, stage by stage | Every session: airway, exposure, map, protection, biopsy.
+## Agree the airway and intubate
+1. **Agree the plan aloud** with the anaesthetist: tube or tubeless, who reintubates, what happens if the airway is lost. Be in the room at induction with the rigid scopes, suction and a tracheostomy set open.
+2. **With bulky disease keep the patient breathing** until you have seen the airway and know you can pass it.
+3. **Adult, no subglottic disease:** pass a 5.0 microlaryngoscopy tube. If you may use a laser at all, it should be a laser-safe tube from the start.
+4. **Subglottic disease:** avoid a tube if you can, and use jet or another tubeless technique.
+5. **If you work in apnoea:** ventilate through the tube, withdraw it, operate, and replace it under direct vision as soon as saturation begins to fall or the agreed time is up. Wait until saturation and end-tidal CO2 are back to their starting values before the next withdrawal.
+!mf 19:1 | Papillomas packed round the tube in a young child: why induction is planned together and why the tube may hide disease.
 !see What you should see
-- A complete map of papilloma sites from the supraglottis to the trachea.
+- The tube passing between the papillomas without force, or a breathing patient with an open view.
 !!
-## Sample
-Remove a small piece with cold instruments for histology (and HPV typing at the first operation) before using any energy device.
+!danger Losing the airway at induction
+Muscle relaxant removes the tone that holds a narrowed airway open. Do not paralyse until the airway is secure or you are sure you can ventilate by jet or rigid scope.
+!!
+## Position and protect
+1. **Turn the table 90 degrees** and keep it level.
+2. **Head on a small round headrest, no shoulder roll.** Flex the neck on the chest and extend the head; add more neck flexion for an anterior larynx.
+3. **Tooth guard** on the upper teeth; eyes taped and padded.
+4. **If a laser is on the list,** cover every bit of exposed skin on the face and upper chest with wet towels.
+!mf 2:2 | Neck flexed, head extended. The arrow shows pressure on the front of the neck, which brings the anterior commissure into view.
 !see What you should see
-- A clean specimen without thermal artefact.
+- A level table, neck flexed on the chest, no skin showing around the mouth if a laser will be used.
 !!
-## Remove the papillomas
-Accept residual disease rather than injure normal mucosa: latent virus remains anyway, and injured ciliated epithelium becomes a new squamociliary junction where papillomas implant. Use the method suited to the site: a microdebrider shaves bulky disease quickly in children (the commonest tool now; in a small randomised trial it gave a better voice, less mucosal injury, shorter operations and lower cost than the CO2 laser); an angiolytic (KTP) laser coagulates papillomas on the vocal folds with little damage to the vibrating layer; cold steel for discrete lesions, with submucosal dissection in adults. Treat to the surface, not through the vocal ligament.
-- **CO2 laser** (10,600 nm) through the microscope micromanipulator (spot about 250 micrometres at 400 mm): precise and haemostatic, the most useful laser for the larynx, pharynx, upper trachea, nose and mouth, but repeated use causes delayed damage, scarring and a poorer voice.
-- **Distal tracheobronchial disease:** KTP or pulsed dye laser through a ventilating bronchoscope, or occasionally a ventilating resectoscope.
-- **Office treatment in adults:** KTP or the 445 nm blue laser through the channel of a flexible chip-tip endoscope under topical anaesthesia, avoiding repeated general anaesthesia.
-- **Intralesional adjuvant** (bevacizumab or cidofovir) can be injected at the end of debulking when indicated ([[t:rrp]]).
-!fig cu209-3 | Massive exophytic papillomatosis before debulking.
-!mf 3 | KTP laser treatment of papillomas (here in the office).
+## Expose and suspend
+1. **Look on the way in:** mouth, oropharynx, hypopharynx.
+2. **Use the largest laryngoscope that fits.** Advance it behind the epiglottis until the whole endolarynx, including the anterior commissure, is in view, then suspend it.
+3. **If the commissure stays hidden,** correct the head position, adjust the depth of the blade, then put tape across the cricoid to press it back.
 !see What you should see
-- An open airway and vocal folds with their smooth edges and underlying layers preserved.
-!!
-!fig cu209-10 | The result of repeated bilateral treatment: an anterior glottic web with residual papillomas.
-!danger The anterior commissure web
-Treating raw areas on both vocal folds at the anterior commissure in one session creates a web. Leave a small strip on one side and treat it at the next session.
-!!
-## Laser safety
-Metal instruments reflect the beam onto eyes and skin. The plume carries active viral DNA: evacuate the smoke. Use a laser-safe tube with a saline-filled cuff, saline pledgets in the subglottis above it, wet towels on the face, the lowest oxygen concentration the patient tolerates, and the laser on standby when not firing.
-!see What you should see
-- Wet protection in place and inspired oxygen kept low before the laser fires.
+- Both folds from the anterior commissure to the vocal processes.
 !!
 !senior Senior's pearl
-This is a disease of decades. Every session, ask what the patient needs now (airway or voice) and leave everything that does not need treating today. Healthy, scar-free mucosa is worth more than a "clean" larynx.
+Most bad papilloma operations begin with a bad view. Time spent changing the scope and the neck position is never wasted.
+!!
+## Map the whole airway
+1. **Pass the 0 degree telescope** down through the larynx, subglottis and trachea to the carina.
+2. **Change to 30 and 70 degrees** for the ventricles, the undersurface of the folds and both commissures.
+3. **Photograph and score every site** before you touch anything.
+4. **Bring in the microscope** with the 400 mm lens.
+!fig cu209-5 | Tracheal spread: a few flat nodules (arrow), easily missed, and a mass that nearly fills the lumen in another patient.
+!see What you should see
+- Every site on the scoring sheet looked at, from the epiglottis to the main bronchi.
+!!
+## Make the field safe for the laser
+Do this **before** the laser is switched on, not after the first shot.
+1. **Saline pledget in the subglottis,** about 1.3 by 7.5 cm (half an inch by 3 inches), laid over the cuff. Count it and keep its string outside.
+2. **Saline in the cuff,** coloured if possible, so a strike shows.
+3. **Inspired oxygen below 30%,** no nitrous oxide; wait for the level to fall.
+4. **Wavelength-specific eyewear** for everyone; the patient's eyes under wet pads.
+5. **Smoke evacuator at the blade and laser masks** for the team: the plume carries viral DNA.
+6. **Laser on standby** whenever you are not firing. Metal instruments reflect the beam.
+7. **Saline in a syringe** on the table, ready for a fire.
+!fig cu58-12 | Ready to fire: eyes taped under soaked pads, then wet towels over all the skin round the laryngoscope.
+!fig cu96-10 | Laser-safe tubes (the first two, with saline or dye in the cuff) beside ordinary tubes, which burn.
+!see What you should see
+- Wet protection in place, pledget over the cuff, oxygen reading below 30%.
+!!
+!danger Airway fire
+Oxygen, fuel (the tube, a dry pledget) and a spark. Break the triangle before every session and rehearse the drill in "When it goes wrong".
+!!
+## Take the biopsy first
+1. **Take cup forceps or fine scissors,** not an energy device.
+2. **Remove a small exophytic piece** and send it for histology, with HPV typing the first time.
+3. **Repeat the biopsy** in later sessions when the look changes: a flat white, ulcerated or hard area, or sudden faster growth.
+!see What you should see
+- A clean piece of papilloma with no burn artefact.
+!!
+
+# The operation: microdebrider for bulky disease | The quickest way to an open airway.
+## Choose the blade and the settings
+1. **Laryngeal blade,** the less aggressive "skimmer" type for the larynx: 18 cm or 22 cm long by the size of the patient.
+2. **Oscillate at 600 to 1000 rpm.** Start at the low end; slower turns take a bigger bite, faster turns a smaller one.
+3. **Irrigate** from a bag of saline so that the window does not clog.
+4. **Hold it in the hand opposite the lesion:** right hand for the left side of the larynx, left hand for the right side. The other hand holds a microsuction.
+!see What you should see
+- The window turning freely in view, with papilloma drawn into it by suction.
+!!
+!danger The blade you cannot see
+Start and stop with the window in view. Suction pulls normal mucosa in just as easily as papilloma.
+!!
+## Shave the bulk away
+1. **Begin where the airway is narrowest,** so that ventilation improves early.
+2. **Touch the top of the frond** and let suction pull it in. Do not press the blade into the wall.
+3. **Work from the surface down,** retracting with the microsuction and clearing blood as you go.
+4. **Turn the window away** from normal mucosa, the commissures and the free edge of the fold.
+5. **For the subglottis and upper third of the trachea,** hold a telescope in one hand and the microdebrider in the other.
+6. **Stop on the true fold while disease is still proud of it.** Finish there with the KTP laser or cold steel. Leave a sessile patch rather than shave the fold.
+!fig cu209-3 | Massive exophytic papilloma: this is microdebrider disease.
+!see What you should see
+- An open airway with a thin carpet of papilloma left on the folds, and no bare cartilage.
+!!
+!senior Senior's pearl
+In a small randomised trial in children the microdebrider gave a better early voice, shorter operations and lower cost than the CO2 laser, with the same pain. It makes far less aerosol than the laser, and it cannot start a fire.
+!!
+
+# The operation: KTP laser in theatre | From the surface, or from the base.
+## Know what each pulse is doing
+The 532 nm beam is absorbed by blood, so it closes the core vessels with little harm to the lamina propria. Name the effect you want before you press the pedal.
+!table The KTP effect scale
+Effect | What you see | Use it for
+KTP V | Vessels close without contact | Ectasia, very small disease
+KTP 1 | Epithelium turns pale | Flat papilloma on the vibrating fold
+KTP 2 | Epithelium breaks: small craters | Often enough for most papilloma
+KTP 3 | Fibre touches and ablates | Bulky papilloma
+KTP 4 | Contact ablation and the tissue is taken away | Complete removal of a lesion
+!!
+1. **Set 30 to 35 W, 15 ms pulses, 2 pulses a second** (up to 3 in theatre).
+2. **Test the distance:** the effect depends on both the energy and how far the fibre is from the tissue. Move back to do less.
+!see What you should see
+- The first pulse turning the papilloma pale, without charring.
+!!
+!danger Heat you cannot see
+Heat goes deeper than the colour change. Too many pulses on one spot stiffen the lamina propria for months, or for good.
+!!
+## Outside-in: blanch from the surface
+Use this for carpets of papilloma on the folds.
+1. **Aim at the papilloma itself,** not at the edge, and fire until it blanches (KTP 1).
+2. **Stop and judge.** If this is enough, leave it: it will slough.
+3. **Need more?** Add pulses until small craters appear (KTP 2).
+4. **Still bulky?** Let the fibre touch the papilloma (KTP 3).
+5. **To clear the site completely,** blanch the whole area with the lowest energy that works, then wipe the treated surface off with a 5 or 7 French suction or cup forceps.
+6. **Look again.** Treat any papilloma that is left in the same way until no gross disease remains (KTP 4).
+!see What you should see
+- Pale tissue lifting off with the sucker and a smooth, pink or lightly blanched fold beneath.
+!!
+## Inside-out: dissect along the base
+Use this for a discrete bulky lesion that you want out in one piece.
+1. **Start at the border** where papilloma meets normal epithelium. Blanch it until it can be wiped away with the sucker.
+2. **You are now in the plane** between papilloma and fold. Stay as superficial as you can.
+3. **Lift the edge with the sucker** and fire along the interface, working under the whole lesion.
+4. **Deliver it** and check the bed for residue.
+5. **Keep the pure vessel-closing mode for small disease:** it is slow on large areas.
+!see What you should see
+- A lesion hinging up off a smooth bed, with the fold edge straight.
+!!
+!danger Too deep
+If you see white parallel fibres, you are on the vocal ligament. Stop, and come back to the surface.
+!!
+
+# The operation: cold steel and CO2 laser | For discrete lesions, or when no KTP laser is available.
+## Cold steel excision
+1. **Infiltrate beneath the lesion** if you need to lift it off the ligament (microflap technique, operation 2).
+2. **Cut just under the epithelium** with a sickle knife or microscissors at the edge of the papilloma.
+3. **Grasp the lesion and draw it medially;** separate it with a blunt elevator, leaving as much lamina propria as possible.
+4. **Trim only diseased mucosa.** Press with an adrenaline pledget.
+!see What you should see
+- A lesion coming off with a thin sheet of epithelium and the lamina propria still on the fold.
+!!
+!danger The scar you make yourself
+Deep knife work, or repeated work in the same place, scars the lamina propria. The voice is then lost even when the papilloma is gone.
+!!
+## CO2 laser ablation
+1. **Couple the laser** (10,600 nm) to the microscope with a micromanipulator and use the **pattern generator**, which paints a thin, even layer. The focused spot is about 250 micrometres at 400 mm.
+2. **Ablate the surface, never cut.** Vaporise in passes, layer by layer.
+3. **Wipe char away** with a wet pledget after every pass: it hides the depth and holds heat.
+4. **Keep a sucker at the impact point** for plume and steam.
+5. **Stop at the first normal tissue.**
+!see What you should see
+- A clean, pale, flat surface after each wipe, with no brown char.
+!!
+!danger CO2 laser used as a knife
+In cutting mode it burns into the lamina propria. Repeated use gives delayed injury, scar and a poorer voice.
+!!
+
+# The operation: papilloma in the trachea and bronchi | Through a ventilating scope.
+## Debulk below the larynx
+1. **Ventilate through a rigid bronchoscope;** look at every segment you can reach.
+2. **Upper third of the trachea:** microdebrider under telescopic view.
+3. **Further down:** a KTP or pulsed dye laser fibre through the side channel, or occasionally optical forceps or a ventilating resectoscope.
+4. **Treat what narrows the lumen.** Never leave a raw ring all the way round.
+5. **Suck out every loose piece** before you withdraw.
+!see What you should see
+- A round lumen, loose fragments cleared, and normal mucosa left between treated areas.
+!!
+!danger Fragments and blood
+A loose piece of papilloma can plug a bronchus, and distal disease is the strongest reason to refer for systemic treatment rather than to go on operating.
+!!
+
+# The operation: anterior commissure, injection and finish | The end of every theatre session.
+## Protect the anterior commissure
+1. **Look at it again** with the 30 and 70 degree telescopes.
+2. **Clear one side only.** Leave papilloma on the other side, or at least 1 mm of untouched mucosa, and bring the patient back for it.
+3. **Or blanch and leave.** With a laser you may turn a little papilloma on the second side pale, but do not wipe it off: it sloughs by itself.
+4. **Treat the posterior commissure the same way.**
+5. **Write down which side you left** and when you will do it.
+!mf 2 | Staging the commissure. First, papilloma on both sides; then one side cleared, with disease deliberately left on the other (arrow and circle) so the raw surfaces do not meet.
+!fig cu209-10 | What you are trying to avoid: a web at the front of the glottis, with papilloma on it, after many two-sided operations.
+!fig cu210-7 | The late result of repeated surgery in a 16-year-old: an anterior web and posterior stenosis, seen first at rest, then with the folds held apart.
+!see What you should see
+- At least one side of the commissure with its epithelium intact.
+!!
+!danger The anterior web
+It can follow any method, the KTP laser included, if both sides are raw at the front.
+!!
+## Inject a drug, if it was planned
+1. **Debulk first.** The injection goes under the mucosa at the base of what is left.
+2. **Use a long fine needle** (laryngeal injector, spinal needle, or a butterfly needle held in alligator forceps) under the microscope or telescope.
+3. **Cidofovir:** up to 3 mg/kg a session, at 2.5 to 7.5 mg/ml. In practice about 2 ml of a 5 mg/ml solution in a child and up to 4 ml in an adult, every 2 to 4 weeks for 3 to 5 injections. It is used only for six or more operations a year, shortening intervals or spread beyond the larynx.
+4. **Bevacizumab:** 5 to 10 mg a session has been used, often after KTP treatment.
+5. **Do not overfill the folds** in a narrow airway.
+!see What you should see
+- A pale bleb at the base of the papilloma, with the airway still open.
+!!
+!danger Off-label drugs
+Cidofovir caused tumours in rats at very high doses, and the vial is ten or more times too strong to inject. Dilute it, check the dose with a second person, and give specific consent.
+!!
+## Dry the field and wake the patient
+1. **Press with pledgets** soaked in oxymetazoline or 1:10,000 adrenaline until the surface is dry; they also lift char.
+2. **Repeat the telescopic tour:** airway open, no clot or loose tissue, commissure safe. Take the closing photograph.
+3. **Spray local anaesthetic** on the larynx and trachea, within the total dose, to blunt coughing.
+4. **Remove and count every pledget,** including the one over the cuff.
+5. **Release the suspension,** check teeth, lips and tongue.
+6. **Extubate smoothly,** sitting up, with a plan for reintubation. Steroid is given if the airway was tight or the work long.
+!see What you should see
+- A dry larynx, a full pledget count, unharmed teeth, and quiet breathing without stridor.
+!!
+
+# The operation: KTP laser in clinic | Awake, sitting, through the channel scope.
+## Choose the patient and numb the airway
+Good for recurrences, for staged treatment after a biopsy in theatre, and for very limited first disease in an adult who can tolerate a scope. Technique of topical anaesthesia: operation 1.
+1. **Record the vital signs.**
+2. **Nose first:** spray both sides with oxymetazoline and lidocaine, then leave pledgets soaked in 4% lidocaine in the nose for **at least 5 minutes**. Nasal pain is the usual reason a session fails.
+3. **Larynx:** 4% lidocaine by nebuliser, by a drip through the scope channel, or from a curved Abraham cannula through the mouth.
+4. **Count the total dose** (see operation 1 for the limit).
+5. **Test it:** touch each area you mean to treat with the drip catheter or the tip of the scope.
+!mf 1:1 | The clinic kit: injectors and needles, a syringe on an Abraham cannula, the drip catheter and nasal pledgets.
+!see What you should see
+- The patient does not cough, gag or close the larynx when the catheter touches the papilloma.
+!!
+## Laser the papillomas
+1. **Posture:** sitting forward with the elbows on the thighs, chin and nose pushed forward as if smelling a flower.
+2. **Optional smoke tube:** a 14 French nasogastric tube in the other nostril, on suction, if the patient accepts it.
+3. **Laser precautions** as in theatre: eyewear for everyone and the patient, masks, and no added oxygen.
+4. **Thread the fibre** through the channel until its tip is seen well clear of the lens.
+5. **Set the KTP laser to 30 to 35 W, 15 ms, 2 pulses a second** (the 445 nm blue laser is used in the same way), and blanch the papilloma as far as the patient tolerates.
+6. **Move on often.** Staying on one spot hurts. If the patient is uncomfortable, go to another area and come back.
+7. **Keep to one side at the anterior commissure,** as in theatre.
+!mf 3 | A clinic session: patient sitting, team in laser eyewear, the picture on the screen; and the fibre treating a papilloma on the fold.
+!see What you should see
+- Papilloma turning pale with each short burst, in a patient breathing quietly.
+!!
+!senior Senior's pearl
+Five minutes in the clinic often replaces an hour in theatre and a day off work, so you can treat small disease early. Papilloma that obstructs the airway still belongs in theatre.
+!!
+## Watch and send home
+1. **Observe for 15 to 20 minutes** in the waiting area and look at the patient again before they go: breathing, voice, any bleeding.
+2. **Nothing to eat or drink** until the numbness has gone and a sip of water goes down safely.
+3. **Say when to come back at once:** noisy breathing, coughing blood, or fever.
+4. **Book the next look** before the patient leaves.
+!see What you should see
+- Normal voice effort, no stridor and a safe swallow before discharge.
 !!
 
 # When it goes wrong | Drills.
 ## Crisis drills
 !path Airway fire
-Act | stop the laser ; stop oxygen ; remove the tube ; pour saline
-Then | ventilate by mask, reintubate ; bronchoscopy to assess the injury
+Stop | laser off ; oxygen and all gas flow off, circuit disconnected
+Remove | take out the burning tube and every pledget ; pour saline into the airway
+Restore | ventilate by mask with air, then oxygen once nothing is burning ; reintubate
+Assess | bronchoscopy for burns and fragments ; steroid and intensive care
 !!
-!path Obstructing disease on induction
-Act | spontaneous ventilation induction ; debulk through a rigid scope or ventilating bronchoscope ; tracheostomy only as a last resort
+!path Obstructing disease at induction
+Keep | spontaneous breathing ; sit up, high-flow oxygen before any laser is near
+Open | rigid laryngoscope or ventilating bronchoscope past the papilloma ; debulk with microdebrider or forceps
+Last | tracheostomy only if nothing else gives an airway
+!!
+!path Sudden fall in saturation during jet ventilation
+Stop | stop jetting and check the chest: is it moving, and is gas escaping?
+Look | obstructed outflow ; pneumothorax ; surgical emphysema
+Act | pass a tube or a rigid bronchoscope ; decompress a tension pneumothorax at once
+!!
+!path Stridor in recovery
+First | sit up, oxygen, nebulised adrenaline, intravenous steroid
+Look | flexible scope for oedema, clot, a loose flap or a forgotten pledget
+Then | back to theatre if it does not settle
 !!
 !flag If a tracheostomy is unavoidable
 Distal spread follows in most children with a tracheostomy, more so when it stays long or the subglottis is involved. Plan decannulation from the start, as soon as endoscopic debulking can control the disease.
 !!
 
 # Aftercare | Long-term surveillance.
-## After surgery
-Voice rest briefly, anti-reflux treatment (associated with fewer webs), regular clinic reviews with endoscopy to plan the next session before the airway narrows. Offer HPV vaccination; refer aggressive or distal disease for systemic adjuvant therapy. The usual threshold is more than four operations a year, rapid regrowth with airway compromise, or distal spread; systemic bevacizumab is the most promising agent. Re-score the disease at every session. Early speech and language therapy and family support; at home a baby intercom is enough, without apnoea monitors.
+## After the operation
+- **Voice:** rest it briefly, then return to normal speech.
+- **Food and drink** when awake and swallowing safely. Simple painkillers.
+- **Treat reflux;** treatment has been associated with fewer webs.
+- **First review at 4 to 6 weeks.** After that the interval follows the speed of regrowth and whether the disease sits where it threatens the voice or the airway.
+- **Plan the next session** before the airway narrows, and use the clinic laser for small recurrences.
+- **Re-score the disease** every time, and repeat the biopsy if it changes.
+- **Children:** early speech and language therapy and family support; at home a baby intercom is enough, without apnoea monitors.
+## When to add a drug
+More than four operations a year, rapid regrowth with airway compromise, or spread below the larynx. Full details of each drug: [[t:rrp]], [[t:dr_bev]], [[t:dr_cido]].
+!table Adjuvant treatment
+Treatment | What it does | Place today
+HPV vaccine (9-valent) | Antibodies to HPV 6, 11, 16, 18 and others | Prevents the disease; offered also to patients, because pooled series suggest longer intervals
+Systemic bevacizumab | Blocks vascular endothelial growth factor | First choice for distal or aggressive disease, in a specialist centre
+Zopapogene imadenovec | HPV 6 and 11 immunotherapy | The first licensed drug (USA, 2025), for adults
+Local bevacizumab | Same drug under the mucosa | With KTP treatment; less effective than systemic
+Intralesional cidofovir | Blocks viral DNA polymerase | Falling out of use; the controlled trial showed no benefit
+Interferon | Antiviral and immune effects by subcutaneous injection | Largely historical: mood changes, marrow suppression, fertility effects, rebound when stopped
+Indole-3-carbinol | Cabbage-family compound that changes oestrogen metabolism | Weak evidence
+!!
 ## Complications
-Glottic and subglottic stenosis and webs, voice deterioration, airway fire, dental injury, distal spread into the trachea and lungs (about 30% of children have extralaryngeal disease), malignant change (about 2%), pneumothorax with jet ventilation.
+!table Complications
+Complication | Cause and prevention | What to do
+Anterior glottic web | Raw surfaces on both sides; stage the commissure | Observe if mild; divide with a keel (operation 10) once disease is quiet
+Glottic or subglottic stenosis | Repeated deep treatment, circumferential wounds | Hard to treat with active papilloma; dilate or reconstruct late
+Worse voice | Loss of lamina propria from deep cutting or heat | Time and voice therapy; scar surgery rarely restores it
+Airway fire | High oxygen, unprotected tube | Drill above
+Dental or mucosal injury, numb tongue | Suspension pressure | Dental review; numbness clears in 2 to 6 weeks
+Pneumothorax | Jet ventilation with blocked outflow | Decompress, chest drain
+Distal spread | Tracheostomy, aggressive HPV 11 disease | Systemic treatment
+Malignant change (about 2%) | HPV 16 or 18, smoking, long disease | Repeat biopsies; treat as carcinoma
+!!
+## Alternatives
+Watchful waiting for small disease that disturbs neither voice nor airway; clinic laser instead of theatre; coblation in children in some units; drug treatment to space out operations.
 !update Current evidence
-A systematic review of 11 studies (133 patients, 63 of them pooled) found that HPV vaccination given as an adjuvant reduced surgery from about 0.35 to 0.06 procedures per month and extended the interval between operations from about 7 to 34 months (Rosenberg et al., *J Infect Dis* 2019). A systematic review of 64 patients found systemic bevacizumab prolonged the surgical interval in 95%, with more than half needing no surgery over about 2 years; intralesional bevacizumab was less effective (Pogoda et al., *Eur Arch Otorhinolaryngol* 2022). Prophylactic HPV vaccination is expected to prevent most juvenile-onset disease: Australia saw a sharp fall in new juvenile cases after its national vaccination programme. Intralesional cidofovir is used less now, because controlled evidence is weak.
+**Microdebrider or CO2 laser.** Nineteen patients (32 procedures) allocated by birth year: equal pain, better early voice, shorter and cheaper operations with the microdebrider (Pasquale et al., *Laryngoscope* 2003). **Coblation** had similar intervals and complication rates to the microdebrider over 300 operations in 17 children (McNally et al., *J Laryngol Otol* 2025). **Systemic bevacizumab.** An international Delphi panel of 70 experts has set out who should receive it and the work-up (Sidell et al., *Laryngoscope* 2021); a meta-analysis of systemic treatment pooled complete remission at about 60% in juvenile and 44% in adult disease, with hypertension in 40%, proteinuria in 26% and nosebleeds in 22% (Baali et al., *J Voice* 2026). **Zopapogene imadenovec:** half of the 35 adults at the trial dose needed no operation in the next 12 months (reviewed by Cheng, *Ann Pharmacother* 2026). **HPV vaccine as treatment.** Pooled small series showed fewer operations a month and intervals lengthening from about 7 to 34 months (Rosenberg et al., *J Infect Dis* 2019); there is no large trial. **Prevention.** Juvenile cases fell sharply in Australia after its national vaccination programme.
 !!
 
 # For the examination | What the examiner wants to hear.
 ## Where the books differ
 !differ
-Myers: staging at each operation, a biopsy first, and removal with KTP laser, microdebrider or cold steel, protecting the anterior commissure.
-Dhingra and K. J. Lee: juvenile and adult-onset forms, HPV 6 and 11, maternal transmission, and avoidance of tracheostomy.
-The literature: HPV vaccine and bevacizumab as effective adjuvants that reduce the number of operations.
+Myers: the KTP laser is the favourite tool, in theatre and clinic; the microdebrider is for bulk and is held back on the true folds, with added caution in the supraglottis and subglottis; the vaccine is for prevention only; cidofovir keeps a place.
+Cummings: the microdebrider is the commonest tool in children; adjuvants start at more than four operations a year or distal spread.
+Dhingra and K. J. Lee: juvenile and adult forms, HPV 6 and 11, maternal transmission, and avoidance of tracheostomy.
+Current practice: shave the bulk with a microdebrider wherever it is exophytic, finish the folds with KTP or cold steel, offer the vaccine to patients as well, and refer aggressive disease for systemic bevacizumab rather than repeated cidofovir.
 !!
 ## Viva essentials
 !exam What the examiner is looking for
-- **Virology** and transmission.
-- **Presentation** in a child and why it is missed.
-- **Surgical principles**: airway and voice, preserve normal tissue, avoid webs.
-- **Laser safety** and airway fire drill.
-- **Adjuvants** and their evidence.
+- **Virology:** HPV 6 and 11; HPV 11 is the more aggressive; 16 and 18 carry the cancer risk. About 5% of people carry HPV in the larynx; very few develop papilloma.
+- **Two ages:** juvenile (usually before 5 years; first-born, vaginal delivery, young mother) and adult (20 to 40 years, mostly men; reactivation or sexual contact).
+- **Why surgery does not cure:** latent virus in normal-looking mucosa.
+- **Principles:** airway first, voice second, preserve normal tissue, no opposing raw surfaces.
+- **The KTP effect scale** from V to 4, and 30 to 35 W, 15 ms, 2 pulses a second.
+- **Laser safety** before firing, and the fire drill in order.
+- **Adjuvants:** when to start them, and which has real evidence.
+- **Why tracheostomy is avoided.**
 !!
 ## Common pitfalls
 !pit
-- Aggressive removal leaving bilateral raw anterior commissure.
-- Laser without fire precautions.
+- Starting with a poor view of the anterior commissure.
+- Clearing both sides at the front in one session.
+- Using the microdebrider or the CO2 laser as a cutting tool on the true fold.
+- Firing the laser before the cuff, towels and oxygen have been checked.
+- Staying too long on one spot in an awake patient.
+- No tissue for histology, at the first operation or when the disease changes.
 - A tracheostomy that seeds the trachea.
-- No tissue for histology at the first operation.
 !!

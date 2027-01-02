@@ -1,83 +1,530 @@
-@src Cummings Otolaryngology, 8th ed.; figures from Myers, Operative Otolaryngology
-@stand Well-differentiated thyroid cancer that grows into the recurrent laryngeal nerve, larynx, trachea or oesophagus is still often curable. The aim is to remove all gross tumour while keeping as much function as possible. Microscopic disease left on a working nerve or on the tracheal wall is then treated with radioiodine. Thin tumour can usually be shaved off. Tumour through the full wall of the airway needs a window or segmental resection, and the larynx is removed only as a last resort.
+@src Myers, Operative Otolaryngology; Cummings Otolaryngology, 8th ed.
+@stand Well-differentiated thyroid cancer that grows into the strap muscles, recurrent laryngeal nerve, airway or gullet is still often curable, and surgery is the treatment that cures it. One idea runs through the whole operation: remove every piece of tumour you can see, and give up a working structure only when tumour cannot be lifted off it. Thin tumour is shaved off; tumour through the full wall of the larynx, trachea or oesophagus needs that wall taken with a margin and rebuilt. This chapter covers the exposure, the nerve (shave, resection, repair), the larynx, the three tracheal operations, the oesophagus and pharynx, the jugular vein, the carotid and the mediastinum.
 
 # Operating note | The case on one page.
 ## The case at a glance
 !table Invasive thyroid cancer
  | Summary
-Indications | Differentiated (papillary, follicular, oncocytic) or poorly differentiated cancer, or selected medullary cancer, invading the strap muscles, recurrent nerve, larynx, trachea, oesophagus or pharynx
-Contraindications | Unresectable disease (prevertebral fascia, encased carotid, mediastinal great vessels) or widespread metastases with little to gain locally; anaplastic cancer usually needs systemic treatment first (BRAF testing)
-Alternatives | Radioiodine, external beam radiotherapy, kinase inhibitors (lenvatinib, sorafenib; dabrafenib with trametinib for BRAF V600E; selpercatinib for RET), palliative airway procedures
-Work-up | Laryngoscopy; contrast CT neck and chest (iodine delays radioiodine by weeks, but the operative plan matters more); MRI for soft tissue; bronchoscopy and oesophagoscopy for suspected luminal invasion; PET-CT for aggressive tumours
-Team | Thoracic or airway surgeon if tracheal or mediastinal resection is likely
+Indications | Differentiated (papillary, follicular, oncocytic) or poorly differentiated cancer, or selected medullary cancer, invading the strap muscles, recurrent nerve, larynx, trachea, oesophagus, pharynx or great veins, when all gross disease can be removed
+Contraindications | Unresectable disease (prevertebral fascia, a carotid that cannot be freed or safely replaced, mediastinal great vessels); widespread metastases or poorly differentiated disease with little to gain locally; a patient who does not accept the price of the resection. Anaplastic cancer usually has systemic treatment first (test for BRAF)
+Work-up | Laryngoscopy in every patient; cytology of the primary, of nodes and of any recurrence; ultrasound; CT of the neck and chest with contrast, or MRI; bronchoscopy and oesophagoscopy when the airway or gullet may be invaded; PET-CT for aggressive tumours or a rising thyroglobulin with a negative iodine scan
+Anaesthesia | General with an oral tube, or a nerve-monitoring tube and no long-acting relaxant; a temperature probe or nasogastric tube in the oesophagus to mark it
+Position | Supine, shoulder roll, slight neck extension, head of the table up to empty the veins
+Antibiotics | One dose before the incision for a major resection, usually a first-generation cephalosporin; add metronidazole (or use clindamycin) if the airway or gullet may be opened
+Tray | Thyroid and neck dissection sets; fine-tipped or McCabe dissectors; bipolar; nerve monitor and stimulator; loupes or microscope with 9-0 non-absorbable suture; vascular clamps, vessel loops and vascular suture; laryngoscope, bronchoscope and oesophagoscope; sterile armoured tube and circuit for ventilation across the field
+Team | Arranged before the day: thoracic surgeon for sternotomy or tracheal resection, vascular surgeon for the carotid, free-flap team for a large pharyngeal or tracheal defect, an intensive care bed
 !!
 ## Consent
 !consent What to tell the patient
-- **Voice:** a nerve encased by tumour may have to be removed, with immediate reinnervation where possible; bilateral palsy may need a tracheostomy.
-- **Airway:** shave, window or segmental tracheal resection, partial laryngectomy, and very rarely total laryngectomy.
-- **Swallowing:** repair of the oesophageal muscle, occasionally of the full wall, sometimes with a flap.
-- **Low calcium** and **bleeding**; radioiodine and other treatment afterwards.
+- **The aim** is to remove all visible cancer. How much has to go is only certain during the operation, so agree the limits now.
+- **Two honest options** often exist for the airway: a shave, with less lost today but more local recurrence and more repeat surgery; or a full-thickness resection, with a bigger operation but a clear margin. Survival in published series is similar, but those series are small and retrospective.
+- **Voice:** a nerve wrapped in tumour may have to be removed; it is repaired at once if possible. If both folds stop moving, a tracheostomy may be needed.
+- **Airway:** removal of part of the windpipe or voice box, a tracheostomy, and very rarely the whole larynx.
+- **Swallowing:** repair of the muscle of the gullet, sometimes its full wall, with a feeding tube and perhaps a flap.
+- **Low calcium** and lifelong thyroid hormone tablets.
+- **Bleeding, infection, leak** from the airway or gullet, and a small risk of stroke if the carotid has to be dissected.
+- **More treatment afterwards:** radioiodine, and sometimes radiotherapy or tablets.
 !!
 ## Before you start
-- A paralysed cord before surgery with tumour on the nerve means the nerve can be taken; a moving cord means dissect the nerve free if at all possible.
-- Exclude benign causes of nerve palsy (Graves disease, Hashimoto or Riedel thyroiditis, stretch over a goitre) and lymphoma, which is not treated by surgery.
-!mf 1 | PET-CT showing an avid thyroid tumour with distant disease.
-!mf 3 | Patterns of tracheal invasion, from adherence to the outer cartilage (stage 1) through invasion of the cartilage and submucosa to intraluminal tumour (stage 4).
-!mf 4 | CT: a thyroid cancer invading the trachea and larynx.
+### The history
+- Between **5% and 25%** of thyroid cancers invade locally, and nearly half of thyroid cancer deaths come from disease in the neck, by airway obstruction or bleeding.
+- **Voice change** is often the first symptom, yet a normal voice does not exclude a paralysed fold.
+- Ask about rapid growth, pain or stiffness, dysphagia, breathlessness, cough and haemoptysis. Most invasive cancers cause none of these.
+- **Higher risk of invasion:** older age, a primary over **4 cm**, tall cell, insular or trabecular histology, poorly differentiated cancer, and recurrence in the thyroid bed, where earlier surgery has broken the tissue planes.
+### The examination
+- Feel whether the mass moves on swallowing or is fixed to the trachea or skin; map the nodes; test the cranial nerves.
+- **See the larynx in every patient** with a mirror or a flexible scope. A still fold on the side of the tumour strongly suggests invasion and is a reason for CT or MRI by itself.
+- Exclude benign causes of a nerve palsy (Graves disease, Hashimoto or Riedel thyroiditis, stretch over a goitre) and lymphoma, which is not treated by surgery.
+### Imaging and endoscopy
+- **CT with contrast** is quick and every surgeon can read it; MRI is similar in accuracy. Iodine from contrast clears in about 4 to 6 weeks in most patients, so do not go without a good scan for fear of delaying radioiodine; a spot urinary iodine settles any doubt.
+- **Bronchoscopy before you resect.** Tumour reaches the mucosa last, so a normal lining does not prove the wall is clear. Oesophagoscopy has a low yield for the same reason; do it when the scan or symptoms suggest the lumen is involved.
+- **If the carotid is in question**, get CT or MR angiography and a formal assessment of the cross-circulation before the day of surgery.
+!mf 1 | PET-CT of the whole body. The avid thyroid tumour is the bright spot low in the neck; the heart, liver, bowel and bladder light up normally. Distant disease found this way can change what you do in the neck.
+!mf 2 | CT: tumour passing round the back edge of the thyroid cartilage into the left paraglottic space. The cartilage in front is intact, so the surface of the larynx would look deceptively clean.
+!im dk268_2 | CT of a papillary cancer filling the left tracheo-oesophageal groove in a patient with a paralysed left fold: it has reached the nerve and cannot be separated from the oesophagus.
+!im dk4_332_4 | CT of a papillary cancer of the left lobe that has come through the tracheal wall; the curved arrow marks the nodule in the lumen. Shaving cannot clear this.
+!flag An unexpected finding
+If you discover invasion on the table and the patient has never discussed it, do the operation you consented for: clear the gross tumour that comes off safely, take biopsies, mark the site with clips, and stop short of removing a major organ. Come back with imaging, a plan and a second consent.
+!!
 
-# Anatomy you must see | What tumour invades.
+# Anatomy you must see | Where tumour crosses, and in what order.
 ## Patterns of spread
-- **Strap muscles:** the commonest structure involved; resect the involved muscle en bloc.
-- **Recurrent laryngeal nerve:** especially at Berry's ligament and the cricothyroid joint.
-- **Larynx:** directly through the thyroid lamina or around its back edge into the paraglottic space, or via the cricothyroid membrane.
-- **Trachea:** grades from adherence to the perichondrium, through cartilage, to the submucosa and lumen.
-- **Oesophagus:** usually the muscle wall only; the mucosa is rarely breached.
+- **Strap muscles:** the commonest structure involved, often found by chance at operation.
+- **Recurrent laryngeal nerve:** usually at its fixed point, near Berry's ligament, where it passes under the inferior constrictor behind the cricothyroid joint beside branches of the inferior thyroid artery. Tumour can push it far from its normal line.
+- **Larynx:** straight through the thyroid or cricoid cartilage, through the cricothyroid membrane, or round the back edge of the thyroid lamina into the paraglottic space. The piriform sinus sits against that same edge, so the hypopharynx can be entered there.
+- **Oesophagus:** the muscle resists well, and the mucosa is rarely breached. Spread is direct or from paratracheal nodes.
+- **Internal jugular vein:** usually from bulky lateral nodes rather than the thyroid itself.
+!anat dl_trachea | The thyroid wrapped round the upper trachea, with the recurrent nerve in the groove beside the oesophagus and the carotid sheath lateral. Invasive tumour meets these in turn.
+!anat d158_52 | The two recurrent nerves. The right loops round the subclavian artery and climbs obliquely; the left loops round the aorta and climbs straight in the groove.
+!im dk265_1 | Drawing of a left thyroid cancer with paratracheal and upper mediastinal nodes: the nodes invade the nerve, trachea and oesophagus as readily as the primary.
+## The tracheal wall
+Tumour first sticks to the fascia and perichondrium, then passes **between the rings** along the vessels that cross there, spreads **under the mucosa**, often round the circumference, and only then appears in the lumen. What you see from outside or through a bronchoscope is therefore less than what is there.
+!mf 3 | Depth of tracheal invasion. Stage 1: tumour touches the outer surface. Stage 2: it enters the cartilage or the gap between rings. Stage 3: it reaches the submucosa and mucosa. Stage 4: it stands in the lumen. Shaving suits only the early stages.
+## Choosing the extent
+!table Which operation for which depth
+Structure | Superficial: lift it off | Deep: resect the wall
+Strap muscle | Not applicable | Cuff of normal muscle with the tumour
+Recurrent nerve | Fold moves: shave, keep the nerve | Fold paralysed and nerve invaded: resect en bloc and repair
+Larynx | Shave from cartilage or cricothyroid membrane | Cartilage removal, partial laryngectomy, or total
+Trachea | Shave, mucosa intact | Window, or circumferential sleeve
+Oesophagus | Muscle layer only | Full thickness with layered closure or flap
+Jugular vein | Side-wall excision | Ligate and remove
+Carotid | Peel tumour off | Replace, only if planned
+!!
 
-# The operation, stage by stage | Remove gross tumour, keep function.
-## The nerve
-- If the cord moves, microdissect the nerve out of the tumour under magnification with nerve monitoring, leaving at most microscopic disease. Survival is the same whether the nerve is taken or gross tumour shaved off it and radioiodine given.
-- If the cord is already paralysed and the nerve is grossly invaded, resect it.
-- After resection, reinnervate at the same sitting: direct repair, a nerve graft, or ansa cervicalis to the distal recurrent nerve near the cricothyroid joint.
-!mf 6 | Thyroid tumour (A) dissected from the larynx (B) and the recurrent nerve region (asterisk), with the oesophagus (C) below.
-## Larynx
-Remove involved thyroid cartilage, keeping the inner perichondrium if it is free, which costs little function. Paraglottic or intraluminal spread needs a partial laryngectomy, which improves survival compared with leaving tumour. Total laryngectomy is kept for extensive intraluminal disease, a destroyed cricoid or bilateral nerve palsy, usually in aggressive histology.
-!mf 5 | Exposure of an invasive thyroid cancer from the larynx to the upper mediastinum.
-## Trachea
-- **Shave** tumour off the cartilage when the mucosa is free.
-- **Window resection** of a small full-thickness defect, closed with a muscle flap or a composite septal cartilage and mucosa graft.
-- **Sleeve resection** with end-to-end anastomosis for circumferential or intraluminal disease; up to about four to five rings can usually be joined primarily (release manoeuvres, neck flexion), and longer resections in selected cases.
-!mf 7 | Resection of tumour (asterisk) from the tracheal wall (A) and oesophagus (B).
-## Oesophagus and pharynx
-Peel the tumour off with the involved muscle layer and repair it; full-thickness defects are closed primarily, or with a pedicled or free flap if large.
-## Mediastinum
-Most upper mediastinal nodes are reached through the neck; disease at or below the arch needs a manubriotomy or sternotomy. In one series of such cases, temporary hypocalcaemia was common and a fifth needed a laryngectomy, but thoracic access itself was well tolerated.
-!mf 8 | CT: recurrent tumour in the low central neck and upper mediastinum.
+# The operation, stage by stage | Expose widely, test every border, then clear and close.
+## Position, mark the oesophagus and scrub for the larger operation
+1. **Place a probe or nasogastric tube** in the oesophagus. You will feel for it later to keep out of the lumen, and it can stay as a feeding tube or stent.
+2. **Position.** Shoulder roll, slight extension only, head of the table up.
+3. **Prepare wide:** chin to below the nipples if a sternotomy is possible, both sides of the neck, and a flap or vein graft site if planned.
+4. **Give the antibiotic** before the incision.
+5. **Look first.** If the airway or gullet is in question, do the laryngoscopy, bronchoscopy or oesophagoscopy now and measure the level of any abnormality from the cords.
+6. **Check the monitor.** It helps to judge what the nerve is still doing and how safe the other side is. It never replaces seeing the nerve.
+!see What you should see
+- A nerve monitor that responds, a probe you can feel in the neck, and a field that lets you extend in any direction.
+!!
+## Incise and expose
+1. **Incise** a skin crease in the lower front of the neck. Plan its ends so that it can grow: into an apron or hockey stick, or with a second parallel (MacFee) cut, for a lateral neck dissection.
+2. **Raise subplatysmal flaps** up to the thyroid cartilage and down to the sternal notch.
+3. **Open the midline** through the raphe.
+4. **Cut the strap muscles across** if the tumour is large. Divide them high, to save the ansa supply, tag the ends, and sew them back at the end if they are clean.
+5. **Call for a sternotomy** if tumour goes below the sternal notch or the trachea must be resected low. A benign goitre can usually be delivered from above; an invasive cancer is stuck and has to be dissected under vision.
+!mf 5 | A thyroid cancer exposed through the neck joined to a median sternotomy: the great vessels are in full view before the tumour is moved.
+!see What you should see
+- Both carotid sheaths, the trachea above and below the tumour, and the laryngeal cartilages, all before you touch the invaded area.
+!!
+!senior Senior's pearl
+Work from normal to abnormal. Define the carotid, the nerve below the tumour and clean trachea first; the invaded patch is the last thing you free.
+!!
+## Take the invaded strap muscle and skin
+1. **Strip the strap muscles** bluntly off the thyroid capsule with a Freer dissector, a peanut swab or dissecting forceps.
+2. **Stop where it sticks.** Do not force the plane.
+3. **Cut round the stuck muscle** with a cuff of normal muscle and leave the patch on the thyroid.
+4. **Treat skin the same way:** an ellipse with the specimen, closed by advancing the flaps.
+5. **Turn the lobe forward** with its patch attached, controlling the upper pole and middle thyroid vein close to the gland.
+!see What you should see
+- Red, healthy muscle on every cut edge, and the patch still on the specimen.
+!!
+!danger Pulling a stuck muscle off
+Tumour tears and seeds the field, and you have lost the easiest clear margin in the operation.
+!!
+## Find the nerve and decide
+1. **Find the nerve low**, in normal tissue below the tumour. Expect it out of place.
+2. **Trace it upward** on its surface with a fine-tipped or McCabe dissector, without pulling it, stripping it bare or pressing on it.
+3. **Stimulate it** above and below the tumour and note the response.
+4. **Decide from three facts:** did the fold move before surgery, does the nerve run on the tumour or through it, and does the other fold work?
+- Fold moved and tumour lies on the nerve: shave it off (next stage).
+- Fold moved and the nerve is wrapped: try to dissect it out; resect it only if gross tumour would stay behind.
+- Fold paralysed and the nerve is truly invaded: resect it with the tumour. A palsy can also come from pressure alone, so confirm the invasion first.
+- **The other fold is already paralysed:** do everything possible to keep this nerve, because losing it means a tracheostomy.
+!mf 78:4 | Tracing the nerve on its own surface with a McCabe dissector. Start like this in clean tissue and carry the same plane up to the tumour.
+!see What you should see
+- The whole nerve from normal tissue below to its entry under the inferior constrictor, with the tumour's relation to it clear.
+!!
+!danger Taking a working nerve
+About half of nerves that look invaded still have a moving fold. Cutting one for a little microscopic disease costs a voice for no proven gain.
+!!
+## Shave tumour off a working nerve
+1. **Magnify** with loupes or the microscope.
+2. **Lift the tumour edge** and cut sharply between it and the nerve sheath, along the nerve and never across it.
+3. **Use no diathermy** near the nerve; stop ooze with a moist swab, or bipolar on a very low setting away from it.
+4. **Accept a microscopic film** but no visible lump.
+5. **Stimulate again** at the lower end to prove the nerve conducts, before you start on the other side.
+6. **Write down what you left** and where. This patient will need radioiodine.
+!mf 67:2 | The paratracheal tissue drawn medially off the recurrent nerve (RLN). The same plane, kept on the nerve, is the one used to peel tumour away.
+!see What you should see
+- A continuous nerve with no gross tumour on it and a response to stimulation.
+!!
+!senior Senior's pearl
+If the signal is lost on the first side, stop and think before you operate beside the second nerve. Finishing the other lobe on another day is better than two paralysed folds.
+!!
+## Close and wake
+1. **Irrigate**, then inspect the nerve, the airway and the oesophagus once more.
+2. **Test the airway wall:** fill the wound with saline and ask for a held breath. Bubbles mean a hole.
+3. **Save the parathyroids.** Any gland that has lost its blood supply is cut up and placed in muscle away from the tumour bed.
+4. **Put muscle between an opened gullet or airway and the carotid** (see the carotid operation).
+5. **Drain** after any large resection, neck dissection or entry into a lumen.
+6. **Rejoin the strap muscles** with absorbable sutures if they are free of tumour, then close platysma and skin.
+7. **Extubate with the larynx in mind.** Be ready to reintubate if both nerves were handled. After a laryngeal, tracheal or vascular resection the patient goes to intensive care.
+!see What you should see
+- No bubbles, a dry bed, a drain clear of any suture line, and a quiet airway after extubation.
+!!
+
+# The operation: resecting and repairing the recurrent nerve | For a paralysed fold with a nerve that is truly invaded.
+## Cut the nerve with the tumour
+Exposure, and finding the nerve, are as in the main operation.
+1. **Confirm invasion** under magnification: the nerve enters the tumour and cannot be separated.
+2. **Cut it cleanly** in healthy nerve below and above, and leave the segment on the specimen.
+3. **Save length at the upper end.** The stump under the inferior constrictor is short; split the lower fibres of the muscle to find more if you need it.
+4. **Send the ends** for frozen section if the margin is in doubt.
+!see What you should see
+- Two clean stumps with fascicles that bulge slightly, and no tumour at either.
+!!
+## Join the two ends
+For a short gap, when the ends meet **without tension**.
+1. **Bring the microscope in.**
+2. **Clean the ends:** trim them square and remove loose tissue from around the sheath.
+3. **Suture the outer sheath (epineurium)** with **9-0 non-absorbable** stitches, enough to bring the fascicles face to face.
+4. **Move the neck gently** and check that the repair stays slack.
+!see What you should see
+- Sheath meeting sheath, no fascicle sticking out, no pull.
+!!
+!danger A tight repair
+A joint under tension scars and fails. If the ends do not fall together, use a graft.
+!!
+## Bridge a gap with a graft
+1. **Measure the gap** with the neck in a neutral position and take a graft a little longer.
+2. **Choose a donor:** a length of ansa cervicalis (already in the field), the great auricular nerve, or the sural nerve for a long gap.
+3. **Sew each end** in the same way, with 9-0 through the epineurium.
+4. **Lay the graft** in healthy, bleeding tissue. Operation 178 gives the harvests.
+!mf 178:2 | An interposition graft sewn in under the microscope, here the great auricular nerve on the facial nerve. The technique for the recurrent nerve is the same: a slack graft, sheath to sheath.
+!see What you should see
+- A graft with a gentle curve and both joints slack.
+!!
+## Ansa to recurrent nerve
+For a lower stump that is buried in tumour or the chest, so there is nothing to graft from.
+1. **Find the ansa cervicalis** on the front of the jugular vein and follow a **motor branch** to the sternohyoid, sternothyroid or omohyoid.
+2. **Cut the branch** as far down as you can, close to its muscle, to gain length.
+3. **Swing it** toward the larynx, behind the strap muscles, without kinking.
+4. **Sew it to the upper recurrent stump** near the cricothyroid joint with 9-0 epineurial stitches.
+!fig cu63-2 | Ansa to recurrent nerve transfer: the branch to the strap muscles is found, the recurrent nerve is exposed in the groove, and the two are joined beside the larynx.
+!anat d128_88 | The ansa cervicalis looping on the carotid sheath, with its branches to the strap muscles: any motor branch that reaches will do.
+!see What you should see
+- The branch lying in an easy curve to the laryngeal end of the nerve.
+!!
+!senior Senior's pearl
+Tell the patient that the fold will not move again. Reinnervation gives bulk and tone, so the voice firms up over months.
+!!
+## Support the fold while the nerve grows
+- **Now or later:** injection of the fold (operations 1 and 4), medialisation thyroplasty or arytenoid adduction (operation 5), or a neuromuscular pedicle.
+- At the same sitting, an injection is quick and covers the months before the nerve works.
+- Rehabilitate in this order: **airway first, then swallowing, then voice**.
+!fig cu63-1 | The neuromuscular pedicle: a block of omohyoid on its ansa branch, set into a laryngeal muscle.
+!see What you should see
+- A fold that meets its fellow without narrowing the airway.
+!!
+
+# The operation: shave excision from the larynx | Adherent or superficial tumour on cartilage or the cricothyroid membrane.
+## Look inside and find the edge
+1. **Do a direct laryngoscopy.** A mirror is not enough when laryngeal invasion is suspected. Look for swelling under intact mucosa as well as ulceration.
+2. **Hold the thyroid lobe** out to the side in clamps, so that the stuck patch is on stretch.
+3. **Identify the cricoid, the first tracheal ring and the nerve** before you cut.
+!mf 6 | The right lobe held out to the side, with tumour (asterisk) stuck to the laryngotracheal wall. A is the cricoid, B the trachea and C the recurrent nerve just below: find all three before shaving.
+!see What you should see
+- The tumour edge, cartilage you can name on each side of it, and the nerve out of the line of the knife.
+!!
+## Shave
+1. **Cut sharply** with a scalpel in the plane between tumour and cartilage, the blade nearly flat on the thyroid cartilage, cricoid or cricothyroid membrane.
+2. **Take the outer perichondrium** with the tumour.
+3. **Take a thin layer of cartilage** if the surface is rough or pitted. Cartilage that is clearly replaced needs more than a shave.
+4. **Inspect the bed** under magnification for soft or pink tumour, and send marginal tissue.
+5. **Test for a leak.** No reconstruction is needed if the lining is intact.
+!mf 7 | After the shave. The asterisk marks the cleared patch between cricoid (A) and trachea (B) on the right.
+!see What you should see
+- White, smooth, firm cartilage with no visible tumour and no air leak.
+!!
+!danger What a shave cannot tell you
+It gives no measure of the true depth. Invasive tumours are more often poorly differentiated and may not take up radioiodine, so recurrence and repeat surgery are commoner after a shave. Follow these patients closely.
+!!
+## Remove full-thickness cartilage
+For thyroid cartilage that is invaded with a clean inner surface.
+1. **Cut round the invaded plate** with a margin of sound cartilage.
+2. **Peel it off the inner perichondrium**, which is a strong barrier, and keep that layer whole.
+3. **Cover the gap** with strap muscle. Voice and airway change little.
+4. **Stop if tumour passes through the inner perichondrium** or round the back edge: this is now a partial laryngectomy.
+!see What you should see
+- A smooth, pearly inner perichondrium that moves with the fold.
+!!
+
+# The operation: laryngectomy for thyroid cancer | Tumour in the paraglottic space or the lumen.
+## Vertical partial laryngectomy
+Choose it for disease on one side with a mobile arytenoid on the other. Full steps are in operation 13; what differs here is below.
+1. **Do a tracheostomy** well below the resection. It is always needed.
+2. **Raise the outer perichondrium** with the strap muscles on the good side, for the reconstruction.
+3. **Remove the invaded side en bloc with the thyroid lobe**, entering the larynx away from the tumour.
+4. **Extend as far as you must**, as long as **one working cricoarytenoid unit** (arytenoid, joint and nerve) stays.
+5. **Rebuild** the wall with a cartilage graft and a strap muscle flap.
+!mf 13:4 | Cartilage cuts for a vertical partial laryngectomy. For thyroid cancer the same block comes out from the outside in, with the thyroid lobe attached.
+!see What you should see
+- Clear frozen sections, and one arytenoid that still moves.
+!!
+## Cricoid resection
+1. **Measure the ring.** Up to **one third** of it can be removed.
+2. **Cut the segment** with its margin, protecting the opposite cricothyroid joint and nerve.
+3. **Bridge the gap with cartilage**, so that the airway does not narrow.
+4. **Beyond one third, or when tumour also runs down below the cricoid, the book advises total laryngectomy.** A cricotracheal resection that keeps the posterior plate (operation 22) is the alternative in a unit that does them.
+!see What you should see
+- A stable ring that holds its shape with the graft in place.
+!!
+## Total laryngectomy
+Reserve it for extensive tumour in the lumen, a destroyed cricoid, or a larynx that would not work after a partial operation.
+1. Follow operation 16, and take the thyroid, paratracheal nodes and strap muscles on the specimen.
+2. **Cut the trachea low enough** for a clear margin, resecting rings with the larynx if needed.
+3. **Protect or reimplant a parathyroid.** Laryngectomy with central clearance puts all four at risk.
+!see What you should see
+- Clear tracheal and pharyngeal margins, and a stoma without tension.
+!!
+!danger The patient who cannot tell you
+After laryngectomy the patient cannot call out that the fingers are tingling. Check calcium by the clock.
+!!
+
+# The operation: tracheal shave | Tumour on the perichondrium only (stage 1, selected stage 2).
+## Shave the trachea
+1. **Bronchoscope first** if imaging shows contact. Any mucosal change rules this operation out.
+2. **Hold the lobe medially or laterally**, whichever puts the patch on stretch.
+3. **Separate tumour from the rings sharply**, blade flat, staying outside the mucosa. Take perichondrium with it.
+4. **Look hard between the rings.** A tongue of tumour dipping into a gap is transmural disease, and you move to a window or a sleeve.
+5. **Test under saline.** Close a pinhole with a fine absorbable stitch, knot outside, and cover it with muscle.
+!mf 67:4 | The cervical trachea bare from carotid to carotid, rings clean and white. This is the surface to aim for after a shave.
+!see What you should see
+- White rings and clean gaps between them, with no bubbles.
+!!
+!danger A shave on the wrong stage
+Tumour in the submucosa has already spread round the ring. Shaving over it leaves gross disease and a weak wall.
+!!
+
+# The operation: window resection of the trachea | A small full-thickness patch on the front or side.
+## Cut the window
+1. **Plan the airway:** pull the tube cuff below the window, or ventilate from below across the field.
+2. **Enter the lumen beside the tumour**, through a clean gap between rings, and look at the inside.
+3. **Cut round the patch** under direct vision with a visible margin.
+4. **Send the edges for frozen section**, above all the lateral ones. Hidden spread round the ring is the weakness of this operation; convert to a sleeve if they are positive.
+!see What you should see
+- A clean-edged hole with normal mucosa all round, and the cuff safe below it.
+!!
+!danger The knife and the cuff
+Keep the inspired oxygen below 30% before you open the airway if diathermy is in use. Cut the trachea with a cold blade.
+!!
+## Close the window
+Choose by size:
+- **Patch:** lay sternocleidomastoid or another muscle over the hole and sew it airtight to the edges with absorbable sutures; a free flap for a large one. A composite graft of septal cartilage and mucosa is stiffer.
+- **Sliding tracheoplasty:** excise a wedge from the side of the window, so that the trachea shortens on that side and its edges close directly without tension.
+- **Stoma:** sew the edges to the skin as a tracheostomy, and close it later when the margins and the swelling have settled.
+!mf 47:4 | A muscle flap laid over a repair and stitched to the tracheal wall. The same cover seals a tracheal window and separates it from the oesophagus.
+!see What you should see
+- No bubbles under saline, and a patch that does not suck in when the patient breathes.
+!!
+
+# The operation: circumferential (sleeve) resection of the trachea | Transmural or intraluminal disease.
+## Free the trachea
+Operation 22 gives this operation in full, with ventilation across the field. These are the stages as they apply to thyroid cancer.
+1. **Mark the limits** from the inside with the bronchoscope and a needle through the front wall.
+2. **Free the front of the trachea bluntly** with a finger, down to the carina if length is needed.
+3. **Do little at the sides.** The blood supply enters there.
+4. **Keep both nerves in view** where they run beside the segment; a nerve already taken by tumour goes with it.
+!mf 22:1 | The blood supply of the trachea comes in from the side, segment by segment, with the recurrent nerves running close by: the reason to free only the front.
+!fig cu110-5 | Reach of each approach: a collar incision for the neck and upper chest trachea, a sternotomy or right thoracotomy for the shaded lower part.
+!see What you should see
+- A trachea that slides up with a gentle pull, its side attachments intact.
+!!
+!danger Stripping the sides
+A trachea freed all round loses its blood supply, and the join breaks down a week later.
+!!
+## Cut out the rings
+1. **Place stay sutures** in the lower trachea, so that it cannot drop into the chest.
+2. **Cut below the tumour**, and intubate the lower end across the field with the sterile armoured tube.
+3. **Cut above the tumour** and remove the complete rings en bloc with the thyroid. Full rings are better than a patch because submucosal tumour tracks round them.
+4. **Send both ends** for frozen section before you think about closing.
+!see What you should see
+- Two clean, pink, bleeding ends, and a steady saturation on the field tube.
+!!
+## Bring the ends together without tension
+1. **Flex the neck** and draw the stay sutures together.
+2. **If they do not meet**, free the front of the trachea further toward the carina.
+3. **Then release the larynx** from above by dividing the muscles on the upper border of the hyoid.
+4. **Know the limits.** Four to five rings usually come together directly. The book accepts up to **seven or eight** with release and flexion. Plan anything longer with a thoracic surgeon.
+!see What you should see
+- Ends that touch without blanching while the assistant holds the stay sutures lightly.
+!!
+## Join the ends
+1. **Sew the back (membranous) wall first**, then the cartilage, with absorbable **monofilament** sutures.
+2. **Tie the knots outside the lumen**, so that granulation does not narrow it.
+3. **Advance the oral tube** across the join before you tie the front row, and take out the field tube.
+4. **Test under saline**, then cover the join with strap muscle.
+5. **Stitch the chin to the chest** to hold the neck flexed.
+!mf 22:5 | The join: lateral stay sutures, a posterior membranous layer, then interrupted stitches in the cartilage.
+!fig cu67-6 | The whole sequence on one page: the diseased segment, the gap, stay sutures closing it, and the finished join.
+!mf 22:6 | The chin stitch that stops the patient extending the neck in the first days.
+!see What you should see
+- An airtight join, an open lumen on the bronchoscope, and the neck comfortable in flexion.
+!!
+
+# The operation: oesophagus and pharynx | Peel the muscle first; open the lumen only if you must.
+## Remove the muscle layer
+1. **Feel the probe** or pass a bougie, so that you know where the lumen is.
+2. **Cut the muscle round the tumour** with a margin of normal fibres.
+3. **Lift muscle and tumour together** off the submucosa, which appears as a pale, loose layer.
+4. **Fill the wound with saline** and pass air down the nasogastric tube. Close any hole at once in two layers.
+5. **Leave the bare mucosa alone.** A loss of muscle alone usually needs no reconstruction.
+!see What you should see
+- An intact pale tube over the bougie and no bubbles.
+!!
+!danger The hole nobody saw
+A missed tear becomes a neck abscess, and next to a tracheal suture line or the carotid it can kill. Test before you close.
+!!
+## Remove the full thickness
+1. **Open the lumen away from the tumour** and cut out the involved wall with a margin you can see.
+2. **Small defect:** close it in layers, mucosa turned in, then muscle, without narrowing the tube.
+3. **Larger defect:** bring in a muscle or skin-and-muscle flap (operations 48 and 49).
+4. **Whole circumference, or extension into the chest:** gastric pull-up with the upper gastrointestinal team (operation 50).
+5. **Pass a feeding tube** under vision.
+!im dk4_604_2 | After laryngectomy and gastric pull-up: the arrow marks the stomach, now a layered tube in the midline of the neck, lying between the two carotids.
+!see What you should see
+- A watertight closure, a feeding tube in place, and muscle between it and the vessels.
+!!
+
+# The operation: internal jugular vein | Nodes or tumour in the vein wall.
+## Control, then resect
+1. **Isolate the vein** above and below the tumour, where it is clean, and pass a loop round each end. Free the vagus and carotid.
+2. **Do not handle the tumour first.** It can hold a clot of tumour that breaks off.
+3. **Small patch:** clamp, excise the side wall with a margin, and close it with vascular suture. Use a patch of vein or synthetic material if a direct closure would narrow it.
+4. **Large involvement:** tie and remove the vein en bloc. Use a **suture ligature** at each end; take particular care at the skull base, where a slipped tie retracts out of reach.
+5. **One side gone, other side open:** nothing more is needed.
+!mf 4 | CT: bulky nodes on the right, grown into the sternocleidomastoid. The jugular vein and the planes round the carotid can no longer be seen; compare the clear vessels on the other side.
+!see What you should see
+- Two secure transfixed stumps, or a repaired vein that fills and empties with breathing.
+!!
+!danger Air and blood
+An open jugular vein sucks in air as well as bleeding. Press with a finger, put the table head down, and then take control.
+!!
+## If both veins are at risk
+1. **Check the other vein** on the scan before you take the first.
+2. **Rebuild at least one** with a vein graft (saphenous or femoral) if both must go or the other is already blocked.
+3. **Or stage it:** take one side now and the other weeks later, when collaterals have opened.
+!see What you should see
+- At least one good channel from the head by the end of the operation.
+!!
+
+# The operation: common or internal carotid artery | Peel it off; replace it only by plan.
+## Get control and peel
+1. **Isolate the artery** below and above the tumour and pass soft vessel loops.
+2. **Find the plane on the outer coat** and dissect sharply along the artery. In most patients the tumour comes off and the wall stays sound.
+3. **Keep the blood pressure normal** while you do it.
+4. **Patch or repair** a thin spot with vascular suture while you have control.
+!see What you should see
+- A pulsating artery with a smooth outer coat and no bulge.
+!!
+## Replace the artery
+Only when **all three** are true: tumour surrounds the vessel or leaves no plane; it is the last thing standing between the patient and a complete resection; and imaging, cross-flow testing and the talk about stroke were done beforehand.
+1. **Work with the vascular surgeon.** Agree on heparin and a shunt with the anaesthetist.
+2. **Clamp, resect and bridge** the common to the internal carotid with a vein or a PTFE graft. Vein is the safer choice if the airway or gullet has been opened.
+3. **A short resection low on the common carotid** may be tolerated because blood runs backward through the external carotid into the internal. Prove that flow before you rely on it.
+!mf 8 | CT: a left thyroid cancer wrapped all the way round the left common carotid. A finding like this must be known, tested and discussed before the day of surgery.
+!see What you should see
+- A strong pulse beyond the graft, and a patient who moves all four limbs on waking.
+!!
+!danger The unplanned sacrifice
+Tying a carotid that was never tested risks a major stroke. If you meet encasement by surprise, leave tumour on the artery, clip it and stop.
+!!
+## Wall the artery off
+Needed whenever the airway or gullet was opened in the same wound.
+1. **Raise a muscle flap:** strap or sternocleidomastoid, or a pectoralis major flap if the neck was irradiated.
+2. **Sew it to the prevertebral fascia** from top to bottom, medial to the carotid, so that the side of the neck is closed off from the midline.
+3. **Put a drain on each side** of the wall, none of them touching the artery.
+!mf 49:2 | After a laryngopharyngectomy: both common carotids (A) lie bare on each side of the prevertebral fascia (B), close to the oesophageal inlet (C) and the trachea (D). Saliva here reaches the artery unless muscle separates them.
+!see What you should see
+- No view of the carotid from the midline, and no gap above or below the flap.
+!!
+
+# The operation: mediastinal clearance | Nodes or tumour below the sternal notch.
+## Clear it from above, or open the chest
+1. **Try from the neck.** Most upper mediastinal nodes come up with the thymus and the paratracheal tissue when you lift along the front of the trachea, with the nerve and the innominate artery in view.
+2. **Open the manubrium or sternum** with the thoracic surgeon for disease at or below the aortic arch, or for anything stuck.
+3. **Find the innominate vein and artery** first, then dissect upward toward the neck field.
+4. **Close** the sternum with wires over drains and the neck as above.
+!mf 81:6 | The extra room a median sternotomy gives, and a long specimen being delivered from the chest. An invasive cancer needs this view because it will not slide up.
+!see What you should see
+- The great vessels in view before any tissue is pulled.
+!!
+!senior Senior's pearl
+In one series of transsternal operations for thyroid cancer, temporary low calcium was common and a fifth needed a laryngectomy, but the chest opening itself was well tolerated. Do not accept a poor view to avoid it.
+!!
 
 # When it goes wrong | Drills.
 ## Crisis drills
-!danger Air leak or airway breach
-Close or patch it, keep the head flexed after tracheal resection (chin-to-chest stitch), and have a plan for a tracheostomy below the repair if needed.
+!path Breathing fails after extubation
+Look | is the neck swollen? open the wound at the bedside first
+Both folds still | reintubate ; then tracheostomy, or a later lateralising operation
+One fold still | sit up, humidified oxygen ; laryngoscopy ; injection when stable
 !!
-!danger Bilateral palsy at extubation
-Reintubate, then tracheostomy or later lateralisation procedures.
+!path Air under the skin after an airway repair
+Airway | keep the tube cuff below the join ; stop any positive pressure by mask
+Examine | flexible bronchoscopy to see the size of the gap
+Act | small leak: drain, antibiotics, neck flexed ; large gap or falling oxygen: theatre, repair or a tracheostomy tube through or below it
+Cover | bring fresh muscle over the join
 !!
-## Complications
-- Nerve palsy, hypocalcaemia, haematoma.
-- Anastomotic dehiscence or stenosis after tracheal resection; pharyngocutaneous or oesophageal fistula.
+!path Signs of a pharyngeal or oesophageal leak
+Suspect | more pain, red swollen skin, cloudy drain fluid, fever
+Confirm | drain fluid amylase ; contrast swallow
+Treat | nothing by mouth and a feeding tube ; keep the drain or open and pack ; antibiotics ; check that muscle still covers the carotid
+!!
+!path Sentinel bleed from the carotid
+Recognise | any bright bleed, even a small one that stops, from a wound with a leak, infection or recurrence
+Act | press on it ; airway ; two large lines, crossmatched blood ; keep the blood pressure enough to perfuse the brain
+Fix | vascular team and interventional radiology now: covered stent or embolisation ; theatre to tie the artery if that is not possible
+!!
+!path Tingling, cramps or a low calcium
+Check | calcium and PTH by the clock, more so after laryngectomy
+Treat | oral calcium and calcitriol ; intravenous calcium gluconate with cardiac monitoring if severe
+!!
 
-# Aftercare | Radioiodine and surveillance.
+# Aftercare | Airway, calcium, then cancer.
 ## After the operation
-Radioiodine for residual microscopic or iodine-avid disease; external beam radiotherapy for gross residual disease that does not take up iodine; kinase inhibitors for progressive radioiodine-refractory disease. Follow with thyroglobulin, ultrasound and cross-sectional imaging.
-
-- **See also:** [[t:thyroid|thyroid cancer]]: staging and treatment.
+- **Intensive care** after major laryngeal, tracheal or vascular work, for the airway and ventilation.
+- **Calcium:** measure PTH after surgery if you can; otherwise follow the calcium. Give calcium when PTH is under about **20 pg/ml** (about 2 pmol/l) or the calcium is falling.
+- **Thyroid hormone** for everyone after total thyroidectomy. Treat TSH by risk: keep it suppressed while disease remains, and relax the target later if the response is excellent. Withdrawal of the hormone or recombinant TSH prepares for radioiodine.
+- **After a tracheal join:** neck flexed, acid suppression, repeat endoscopy to watch healing. Antibiotics and a short course of steroid are used early by some surgeons to limit granulation and scar.
+- **Drains** stay until output is low and clear, and after an opened gullet until the leak risk has passed. Units vary.
+## Further treatment
+- **Radioiodine** for gross extrathyroidal extension, known residue or metastases if the tumour takes up iodine, and after any shave. Poorly differentiated tumours take it up badly.
+- **External beam radiotherapy** is considered for gross residual or unresectable disease, and for high-grade histology that will not take up iodine. It improves local control and adds toxicity; survival benefit is unproven.
+- **Kinase inhibitors** for progressive disease that no longer takes up iodine (as of 2025): lenvatinib or sorafenib; dabrafenib with trametinib for BRAF V600E; selpercatinib for RET.
+- **Follow** with thyroglobulin and its antibodies, ultrasound and cross-sectional imaging.
+## Complications
+!table Complications
+Complication | Cause and prevention | What to do
+Haematoma, seroma | Wide dissection; careful haemostasis, drains | Open at the bedside if the airway is threatened; aspirate a seroma
+Infection or abscess | Usually means a leak from trachea, pharynx or oesophagus | Look for the leak; drain
+Nerve palsy | Stretch, resection | Airway first, then swallow, then voice; tracheostomy if both
+Hypoparathyroidism | Wide central clearance | Calcium, calcitriol; PTH follow-up
+Leak from the gullet | Tension, missed tear, irradiated tissue | Drain, feed by tube, pack; flap if it persists
+Breakdown of the tracheal join | Tension, stripped blood supply | Life-threatening: secure the airway below it, re-explore
+Airway stenosis | Scar at the join | Serial endoscopy; balloon dilatation
+Carotid blowout | Infection, saliva, recurrence | Stent, embolise or tie
+!!
+## Alternatives
+Radiotherapy, with or without drug treatment, for disease that cannot be removed or a patient who is not fit; kinase inhibitors; a tracheostomy, stent or debulking to keep the airway open. Kinase inhibitors, especially those that block blood vessel growth, can perforate an airway or gullet full of tumour: look inside before they are started.
+!update Current evidence
+**Nerve.** Reviews advise keeping a nerve whose fold moves, shaving or dissecting tumour off it, and resecting it when the fold is paralysed and the nerve is encased or when gross tumour would otherwise remain; about half of invaded nerves still work (Nixon et al., *Thyroid* 2016). **Immediate repair** of a cut recurrent nerve improved the voice in all 18 studies of one systematic review (Papadopoulou et al., *J Clin Med* 2023). **Airway.** Shaving is enough when only perichondrium is involved; submucosal or mucosal disease needs full-thickness resection. Tracheal shaving series report local control up to 95% and 5-year survival of 93%, but every study is retrospective (Nixon et al., 2016). **The American Head and Neck Society** has a consensus statement on invasion of the nerve, airway, oesophagus and great vessels (Shindo et al., *Head Neck* 2014). **The 2025 American Thyroid Association guideline** wants contrast imaging for suspected invasion, laryngeal examination before surgery when there is posterior extension, and nerve monitoring as an option; it suggests radiotherapy only for selected patients with gross residue, and no long-term TSH suppression in low- or intermediate-risk disease without recurrence (Ringel et al., *Thyroid* 2025). **Drugs before surgery** can make a few unresectable cancers resectable; a fatal tracheal perforation has been reported with dabrafenib and trametinib (Matrone et al., *JCEM Case Rep* 2026).
+!!
+- **See also:** [[t:thyroid|thyroid cancer]]: staging and treatment; [[t:vfp|vocal fold paralysis]]; [[t:hypoca|low calcium after neck surgery]]. Open thyroidectomy is operation 78, central neck dissection 67, and tracheal resection 22.
 
 # For the examination | What the examiner wants to hear.
+## Where the books differ
+!differ
+How much trachea can be joined: Cummings gives about four to five rings by direct closure, longer in selected cases; Myers gives up to seven or eight rings. Both are right about different situations: the longer figure needs mobilisation to the carina, laryngeal release and neck flexion.
+Shave or resect: Myers accepts a shave for superficial disease but stresses higher recurrence, and prefers a full ring to a window because tumour spreads round the trachea. Cummings puts weight on keeping function and using radioiodine.
+Current practice: shave when only the perichondrium is involved, resect full thickness when submucosa or lumen is involved, and decide with the patient in between.
+!!
 ## Viva essentials
-- Remove all gross disease; microscopic residue on a working nerve or the trachea is treated with radioiodine.
-- A moving cord means keep the nerve; reinnervate a resected nerve immediately.
-- Shave, window or sleeve resection depending on the depth of tracheal invasion.
-- Total laryngectomy is a last resort.
+!exam What the examiner is looking for
+- Remove **all gross disease**; microscopic residue on a working nerve or the trachea is treated with radioiodine.
+- A **paralysed fold** before surgery means invasion until proved otherwise: CT or MRI, and plan for the nerve.
+- **Moving fold: keep the nerve. Paralysed and invaded: resect en bloc and repair at once** (direct, graft, or ansa to the upper stump; 9-0 epineurial).
+- The **order of tracheal invasion** and why a normal bronchoscopy does not exclude it.
+- **Shave, window, sleeve:** who gets which, and the limits of each. How you gain length without stripping the sides.
+- **Partial laryngectomy** needs one cricoarytenoid unit; the cricoid tolerates loss of up to one third.
+- The **three conditions** for replacing a carotid.
+- Order of rehabilitation: **airway, swallow, voice**.
+!!
 ## Common pitfalls
+!pit
+- Not suspecting invasion, and meeting it without imaging, consent or help.
+- Trusting a normal voice or a normal tracheal lining.
 - Sacrificing a working nerve that could have been dissected free.
-- Leaving gross intraluminal tumour.
+- Leaving gross intraluminal tumour after a shave.
+- Stripping the sides of the trachea to gain length.
+- Forgetting to put muscle between an opened gullet and the carotid.
+- Not checking calcium in a patient who cannot speak.
 - Mistaking thyroiditis or lymphoma for invasive cancer.
+!!

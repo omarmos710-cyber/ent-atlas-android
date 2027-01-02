@@ -1,95 +1,451 @@
-@src Cummings Otolaryngology, 8th ed.; figures from Myers, Operative Otolaryngology
-@stand The parapharyngeal space is a hidden pyramid beside the pharynx. Tumours here grow large before anyone notices, and they push the tonsil and soft palate towards the midline. Most are benign: salivary tumours in front of the styloid, and nerve sheath tumours and paragangliomas behind it. MRI tells you which compartment the tumour is in and so what it probably is. A transcervical approach removes almost all of them, and the nerve the tumour grew from decides what the patient loses.
+@src Myers, Operative Otolaryngology; Cummings Otolaryngology, 8th ed.
+@stand The parapharyngeal space is a hidden pyramid beside the pharynx. Tumours here grow large before anyone notices, and they push the tonsil and soft palate towards the midline. About 80% are benign: salivary tumours in front of the styloid, nerve sheath tumours and paragangliomas behind it. Two ideas make the operation safe. The scan tells you which compartment the tumour is in, and that chooses the route. And the vessels and nerves are found in the neck, where they are normal, before you follow them up to the tumour. The chapter gives the transcervical operation with enucleation of a schwannoma, the submandibular route to a prestyloid tumour, the transparotid and combined routes, and the mandibulotomy.
 
 # Operating note | The case on one page.
 ## The case at a glance
 !table Excision of parapharyngeal neural tumours
  | Summary
-Indications | Schwannoma or neurofibroma of the parapharyngeal space that is growing, symptomatic or of uncertain diagnosis; prestyloid salivary tumours by the same approaches
-Contraindications | Paraganglioma not yet screened for secretion; small silent schwannoma in an older patient (observe); unfit patient
-Alternatives | Observation with serial MRI; stereotactic or fractionated radiotherapy; transoral robotic excision of selected prestyloid tumours
-Imaging | MRI with contrast (compartment, nerve of origin, flow voids); CT for bone; angiography only if a paraganglioma is suspected
-Position | Supine, shoulder roll, head turned away; nasotracheal tube if a mandibulotomy is possible
-Approaches | Transcervical (most); transcervical–transparotid (tumours reaching the deep parotid); mandibulotomy (large, high or malignant tumours needing vascular control)
+Indications | Schwannoma or neurofibroma of the parapharyngeal space that is growing, causes symptoms or mass effect, or might be malignant; prestyloid tumours by the same routes. Not every patient needs an operation
+Contraindications | Paraganglioma not yet screened for secretion; small silent schwannoma in an older patient (observe); unresectable malignant tumour or distant spread; a patient who is unfit, could not cope with new speech and swallowing deficits, has no support at home, or does not accept the likely nerve loss; a team without the experience
+Alternatives | Observation with serial MRI; stereotactic or fractionated radiotherapy; transoral robotic excision of selected prestyloid tumours (operation 70)
+Imaging | CT with contrast and MRI for all; angiography if a paraganglioma cannot be excluded, if the course of the carotid is unclear, or to test cross-flow
+Anaesthesia | General. **Nasotracheal tube** for a transparotid route or mandibulotomy, because an oral tube stops the jaw from closing and coming forward. Intubating dose of a short-acting relaxant only: V3, VII, X, XI and XII must be able to twitch
+Position | Supine, neck extended on a shoulder roll, head turned away; face and neck prepared and both left in view
+Antibiotics | None if the pharynx stays closed. If it will be opened: co-amoxiclav, or a cephalosporin with metronidazole, or clindamycin
+Tray | Head and neck set, vessel loops, vascular clamps and sutures, **long bipolar forceps** that reach the skull base, monopolar, nerve stimulator and facial nerve monitor, bone nibbler; saw, drill and mandibular plates if a mandibulotomy is possible
+Skills needed | Neck dissection, total parotidectomy, and (for selected cases) someone who can repair or graft the carotid
 !!
 ## Consent
 !consent What to tell the patient
-- **Nerve loss** depends on the nerve of origin: a vagal schwannoma usually leaves a paralysed vocal fold (hoarseness, aspiration); a sympathetic chain schwannoma leaves Horner syndrome and often first bite syndrome; hypoglossal tumours weaken the tongue. Enucleation tries to keep the nerve, but deficits are still common.
-- **Facial nerve weakness** (marginal branch or main trunk) with a transparotid approach.
-- **Bleeding**, stroke (rare), wound infection, and **swallowing difficulty** needing therapy.
-- **Mandibulotomy** if needed: lip-split scar, plate, malocclusion, tooth injury.
+- **Nerve loss** depends on the nerve of origin. A vagal schwannoma often leaves a paralysed vocal fold (hoarseness, aspiration); a sympathetic chain tumour leaves Horner syndrome and often first bite syndrome; a hypoglossal tumour weakens the tongue. Shelling the tumour out tries to keep the nerve, but weakness for weeks or months is the rule and some of it stays.
+- **First bite syndrome:** a cramp in the parotid at the first mouthful that fades over the next few bites. About 1 in 5 after surgery in this space, and nearly half if the sympathetic chain is taken. It eases with time but often does not vanish.
+- **Swallowing difficulty or aspiration** needing therapy, a feeding tube or a tracheostomy.
+- **Facial weakness:** the corner of the lip (common, temporary), or the whole face with a transparotid route.
+- **Bleeding**, stroke (a few in every hundred), wound or chest infection.
+- **Mandibulotomy** if needed: lip-split scar, plate, change in the bite, tooth injury.
+- **Waiting or radiotherapy** are real options for a benign, slow tumour.
 !!
 ## Before you start
-- Plasma metanephrines if any paraganglioma is possible, and never biopsy a vascular mass. Most surgeons avoid needle and open biopsy of a suspected schwannoma.
-- Baseline cranial nerve examination with laryngoscopy and a swallowing assessment; counsel about voice and swallowing rehabilitation.
-- Decide the approach from the MRI: size, height towards the skull base, relation to the deep parotid and the carotid.
+### Five questions to answer before you book
+1. **Prestyloid or poststyloid?** This gives the likely diagnosis, the route and the consent.
+2. **Benign or malignant?** Pain, fast growth, nerve palsy, invasion on the scan.
+3. **Is it a paraganglioma?** Flow voids, hypertension, headache, palpitations, family history.
+4. **Where are the internal and external carotids in relation to the mass?**
+5. **Could the brain live without this internal carotid?** If that is a real question, angiography with balloon occlusion.
+### The history
+- Growth rate and **pain** (malignancy, or a schwannoma). Hoarse voice, choking, a heavy shoulder, slurred speech, a drooping lid, a numb jaw.
+- Headache, palpitations, sweating, anxiety, hypertension: **paraganglioma**.
+- Previous cancer (thyroid metastases come here), stroke or transient ischaemic attacks, anticoagulants.
+- Family: neurofibromatosis, paraganglioma.
+- **Could this person live with a vagal palsy?** Lungs, age, work with the voice, help at home, and the capacity to consent.
+### The examination
+1. **Mouth:** is the tonsil or palate pushed in, and is the mucosa normal?
+2. **Neck:** mass, nodes, old scars. A mass confined to the neck comes out by a simple transcervical route; one that rises **above the angle of the mandible** may need the parotid route as well.
+3. **Nerves:** V3, IX, X, XI, XII and the pupil, with laryngoscopy. **Record both vocal folds.**
+4. **Skin and eyes for neurofibromatosis.** NF1: cafe-au-lait spots, armpit and groin freckles, skin neurofibromas, plexiform neurofibroma, Lisch nodules, sphenoid and long bone changes, scoliosis. NF2-related schwannomatosis: bilateral vestibular schwannomas, meningiomas, lens opacities. Other schwannomatoses: many schwannomas without these.
+!mf 2 | A prestyloid tumour pushing the palate and tonsil towards the midline under normal mucosa. This is not a quinsy and must not be incised.
+### Tests
+- **Plasma or 24-hour urine metanephrines** if any paraganglioma is possible.
+- **Chest film**, and a swallowing assessment if the patient aspirates.
+- **Needle, never knife.** Once a paraganglioma is excluded on imaging, ultrasound or CT-guided fine needle aspiration through the neck helps when malignancy or a salivary tumour is possible. In a typical schwannoma it is often painful and inconclusive, and the scan is enough. **No incision biopsy through the mouth.**
+- **Speech and language therapist** and anaesthetist see the patient before the day.
+- Antiplatelets and anticoagulants: change only with the prescriber's agreement.
 
 # Anatomy you must see | Two compartments.
 ## The space
-- **Boundaries:** skull base above, hyoid below, pterygomandibular raphe in front, prevertebral fascia behind, medial pterygoid laterally, superior constrictor and the tensor veli palatini fascia medially.
-- **Prestyloid compartment:** deep lobe of the parotid, minor salivary glands, the ascending pharyngeal artery, nodes and fat. The tensor–vascular–styloid fascia divides it from the poststyloid compartment.
+- **Shape:** an inverted pyramid from the skull base down to the hyoid.
+- **Boundaries:** pterygomandibular raphe in front, prevertebral fascia behind, medial pterygoid and deep parotid laterally, superior constrictor and pharyngobasilar fascia medially.
+- **The divider** is the styloid process with the tensor veli palatini and its fascia (the tensor-vascular-styloid fascia).
+- **Prestyloid compartment:** fat, deep lobe of the parotid, minor salivary glands, the ascending pharyngeal artery, small V3 branches. A nerve tumour here comes from **V3 twigs**, and you may never find which.
 - **Poststyloid compartment (carotid space):** internal carotid, internal jugular vein, nerves IX to XII and the sympathetic chain.
-!mf 1 | The parapharyngeal space: prestyloid compartment (in front of the styloid and its fascia) and poststyloid compartment containing the internal carotid and jugular vein.
-!mf 3 | Prestyloid and poststyloid masses compared.
+!mf 1 | Axial drawing at the level of the nasopharynx. Yellow, prestyloid space. Pink, poststyloid space. Brown, tensor veli palatini and its fascia between them. Green, superior constrictor and pharyngobasilar fascia on the medial side.
+!anat s199_5 | The neighbouring spaces in one view: the styloid process, parotid and carotid sheath beside the parapharyngeal space, and the retropharyngeal space behind the pharynx.
+## Landmarks on the way in
+- **Hypoglossal nerve:** comes down in front of the internal jugular vein and crosses the carotids.
+- **Transverse process of C1:** feel it behind the angle of the mandible. The jugular vein and accessory nerve lie immediately in front.
+- **Styloid process:** the **facial nerve crosses lateral** to it, the **internal carotid passes medial** to it.
+- **Stylomandibular ligament:** a cord from the styloid to the angle of the mandible, deep to the posterior belly of the digastric. It holds the jaw back.
+- **Superior laryngeal nerve:** crosses deep to the carotids.
+!mf 68:2 | The way in from below: the posterior belly of the digastric and stylohyoid, and the hypoglossal nerve crossing the carotid and jugular.
+!anat s187_54 | The transparotid landmarks on the surface: tragal pointer, styloid process and posterior belly of the digastric, with the facial nerve between them.
 ## Reading the scan
-- **Prestyloid tumour:** displaces the fat of the space backwards and the carotid back; a fat plane between it and the deep parotid suggests a minor salivary origin, while loss of that plane suggests the deep lobe.
-- **Poststyloid tumour:** pushes the carotid forwards. A vagal schwannoma separates the carotid from the jugular vein; a sympathetic schwannoma pushes both vessels forwards without separating them. A paraganglioma shows flow voids and intense enhancement.
-!mf 2 | A parapharyngeal tumour bulging the soft palate and tonsil towards the midline.
-!mf 4 | CT of a parapharyngeal tumour with the displaced vessels marked.
-!mf 10 | MRI: schwannoma beside the internal carotid artery.
+!table Which compartment, which nerve?
+ | Prestyloid mass | Poststyloid mass
+Fat of the space | Pushed **forwards and medially** | Pushed **forwards and laterally**
+Internal carotid | Pushed backwards | Pushed forwards or medially
+Usual tumours | Pleomorphic adenoma (deep parotid, or minor salivary if a fat plane separates it from the parotid) | Schwannoma, paraganglioma, neurofibroma, node
+Tell-tale | Widened gap between styloid and mandible in a deep lobe tumour | **Vagus:** carotid and jugular pushed **apart**. **Sympathetic chain:** both pushed forwards together. **Paraganglioma:** flow voids, intense enhancement
+!!
+!mf 3 | How the fat moves. One side shows a prestyloid mass pushing it medially, the other a poststyloid mass pushing it outwards and forwards.
+!mf 4 | Contrast CT of a vagal schwannoma. Yellow arrows: the fat, pushed forwards and laterally. Red arrows: the carotid vessels, pushed medially, so the tumour lies between them and the jugular vein.
+!im dk4_178_1 dk115_4 | First, coronal MRI with contrast: a large carotid space schwannoma with cystic change, the internal carotid bowed medially. Second, the contrast case: axial T2 MRI of a pear-shaped deep lobe parotid tumour squeezing through the gap behind the mandible into the prestyloid space.
+!im es80 dk4_174_1 | The trap. First, a paraganglioma with black flow voids inside a bright mass. Second, a small vagal paraganglioma that looks as smooth as a schwannoma: flow voids may be missing when the tumour is small, which is when angiography earns its place.
+## Schwannoma or neurofibroma?
+- **Schwannoma:** has a capsule. The nerve fibres are draped over it, so it can sometimes be shelled out. In many cases tumour and nerve cannot be parted.
+- **Neurofibroma:** has no capsule and the fibres run through it, so the nerve goes with the tumour.
+- **Malignant nerve sheath tumour:** about 10% of people with NF1 develop one. Suspect it when a tumour hurts, grows or invades.
+## Choose the route
+!mf 6 | The routes, from the side and from behind. Yellow: transcervical submandibular. Blue: transparotid. Red: transcervical with a stepped cut through the ramus. Green: transoral, with or without a mandibulotomy in front.
+!table Route by tumour
+Tumour | Route
+Poststyloid, up to about the level of the styloid process | Transcervical
+Prestyloid, below the hard palate | Transcervical submandibular
+Poststyloid, close to the skull base | Transparotid
+Large prestyloid | Combined transcervical and transparotid
+Very large, high, recurrent or malignant, needing vessel control at the skull base | Add a mandibulotomy (rare)
+Selected small prestyloid, medial to the carotid | Transoral (operation 70)
+!!
 
-# The operation, stage by stage | Through the neck, from below.
-## Transcervical approach
-- A skin-crease incision two finger-breadths below the mandible, from the mastoid tip towards the hyoid.
-- Raise subplatysmal flaps; protect the marginal mandibular nerve. Identify the posterior belly of the digastric, the hypoglossal nerve, the carotids and the jugular vein, with vessel loops.
-- Retract the submandibular gland forwards (or remove it) and divide the stylomandibular ligament; dividing the digastric and stylohyoid, and pulling the mandible forwards, opens the space further.
-- Deliver the tumour by finger dissection along its capsule, working from below upwards, keeping the carotid in view.
-!mf 7 | The transcervical approach: the submandibular gland, facial artery and digastric exposed.
-!mf 8 | The submandibular gland retracted to open the parapharyngeal space (arrow).
-!mf 9 | Delivering the tumour from the parapharyngeal space through the neck.
-## Enucleating a schwannoma
-Open the capsule along the length of the tumour where no fascicles run, and shell the tumour out of its nerve sheath, keeping the fascicles attached to the capsule. Use a nerve stimulator. This keeps nerve function in some patients, but deficits are still common.
-## Transparotid extension
-For tumours continuous with the deep parotid lobe, perform a superficial parotidectomy, identify and protect the facial nerve, and remove the tumour between the branches and the mandible in continuity with the transcervical exposure.
-!mf 11 | Transparotid–transcervical approach: the superficial lobe reflected over the facial nerve, with the digastric, styloid and internal jugular vein below.
-!mf 12 | The space after removal of the tumour.
-## Mandibulotomy
-For very large, high or malignant tumours, split the lip and divide the mandible in front of the mental foramen (paramedian, stepped), swing it laterally and divide the floor of mouth towards the anterior pillar. Plate before cutting so the bite is restored.
-!mf 6 | Access routes: transcervical and transparotid incisions, mandibulotomy and transoral routes (arrows).
+# The operation, stage by stage | Transcervical excision of a poststyloid schwannoma.
+## Position, tube and monitor
+1. **Ask for no long-acting relaxant.** Test the stimulator on a muscle once the intubating dose has worn off.
+2. **Supine, shoulder roll,** neck extended, head turned away. Prepare the face and neck, and leave the corner of the mouth, the eye and the ear lobe visible through clear film.
+3. **Mark the scan side** and have the images on the screen.
+4. **Draw both incisions now:** the neck crease, and the preauricular extension you may need.
+5. **Groin or leg** free if a vein graft is a possibility.
+!mf 5 | Green: the neck crease incision for the transcervical and submandibular routes. Red: the extension up behind the mandible and in front of the ear for the transparotid route.
+!see What you should see
+- The corner of the mouth, mastoid tip, angle of the mandible, hyoid and clavicle in one field, and a drawn extension.
+!!
+!danger Relaxant
+A paralysed patient gives no twitch from X, XI or XII. Check with the anaesthetist again before you open the tumour capsule.
+!!
+## Incise and raise the flaps
+1. **Skin crease incision** about two finger-breadths below the mandible (hyoid level), from in front of the mastoid tip towards the hyoid.
+2. **Through the platysma,** then raise flaps in the subplatysmal plane, up to the lower border of the mandible and down to mid-neck.
+3. **Protect the marginal mandibular nerve:** stay on the submandibular gland capsule, or tie the facial vein low and turn it up with the fascia.
+4. **Open the fascia along the front of the sternocleidomastoid** and retract the muscle backwards.
+!see What you should see
+- Submandibular gland, posterior belly of the digastric and the front of the sternocleidomastoid.
+!!
+!senior Senior's pearl
+Make the incision long enough for three retractors. A small scar in front of a deep tumour is how the vagus gets pulled apart.
+!!
+## Control the vessels and name the nerves
+1. **Common carotid and internal jugular vein low down first.** Pass a loop round each, well below the tumour.
+2. **Follow the carotid up** to the bifurcation and loop the internal and external branches.
+3. **Hypoglossal nerve:** find it crossing the carotids, just below the digastric; trace it back to the vein.
+4. **Accessory nerve:** find it in front of the jugular vein and the transverse process of C1.
+5. **Vagus:** open the carotid sheath and find it between artery and vein, **below** the tumour. Stimulate and watch the trace.
+6. **Superior laryngeal nerve:** look for it running deep to the carotids.
+7. **Sympathetic chain:** behind the carotid, on the prevertebral fascia, outside the sheath.
+!see What you should see
+- Four loops, and X, XI and XII each seen in normal neck before the tumour is touched.
+!!
+!danger Starting at the tumour
+Nerves over a schwannoma are flat ribbons that look like capsule. Find them where they are still round and follow them in.
+!!
+## Open the door: digastric, stylohyoid, ligament
+1. **Retract the posterior belly of the digastric upwards.** If that is not enough, divide it and the stylohyoid, and tag the ends for repair.
+2. **Retract the submandibular gland** forwards, or remove it.
+3. **Feel for the stylomandibular ligament,** a tight cord deep to the digastric between the styloid and the angle of the jaw. Divide it under vision, **close to the mandible**, with the external carotid seen and held away.
+4. **Pull the mandible forwards** with a retractor behind the angle.
+!see What you should see
+- The gap between styloid and mandible opening, and the lower pole of the tumour coming into view.
+!!
+!senior Senior's pearl
+Cutting that ligament is what lets the jaw come forward. It gives the room to take the tumour out whole, and it can spare the patient a mandibulotomy.
+!!
+## Free the tumour
+1. **Define the lower pole** and keep the internal carotid in view the whole time.
+2. **Push loose tissue off the capsule** with a small peanut swab or blunt scissors, from below upwards, one face at a time.
+3. **Turn the vessels off it.** In a vagal tumour the artery lies medial and the vein lateral; in a sympathetic tumour both lie on the front.
+4. **Look for the parent nerve** entering at the lower pole and leaving at the upper pole.
+5. **Stop at the styloid.** If you can't see the upper pole, get more exposure: extend to the parotid rather than reaching blindly.
+!mf 9 | The transcervical view: tumour in the depth of the field with the internal and external carotid arteries dissected off it and lying on its surface.
+!see What you should see
+- A smooth, firm, pale or yellowish capsule, the artery moving free of it, and the nerve splaying at one pole.
+!!
+!danger It bleeds like a paraganglioma
+A plum-coloured, pulsating mass that bleeds from every touch is not a schwannoma. Stop (see the drills).
+!!
+## Enucleate the schwannoma inside its capsule
+1. **Stimulate across the surface** and map the fascicles. Use magnification.
+2. **Choose the bare strip** where nothing twitches and no fibres are seen.
+3. **Incise the capsule lengthways, parallel to the nerve,** over the visible length of the tumour.
+4. **Enter the plane** between the tumour and its inner capsule. The true tumour is smooth and shells out; keep the capsule, its fascicles and its small vessels behind.
+5. **Roll the tumour out** with a blunt dissector, pulling on the tumour and never on the nerve. A large one can be emptied in pieces first.
+6. **Find the small fascicle of origin** at the pole. Test it. It usually does not conduct, and it is cut.
+7. **Bipolar at low power, with irrigation,** inside the capsule. Leave the sheath open.
+8. **Stimulate the nerve above and below** and write the result in the note.
+!im es79 dk4_175_2 | What you are shelling out. First, a sympathetic chain schwannoma on T2. Second, a large carotid space schwannoma with cystic change after contrast. A clean edge all round predicts a plane.
+!see What you should see
+- An empty, collapsed sheath with intact silvery fascicles, and a response to stimulation below it.
+!!
+!senior Senior's pearl
+Say "I will try to keep the nerve", never "I will keep it". Working inside the capsule saves the nerve in many, not in all.
+!!
+## When the nerve cannot be saved
+1. **Say so aloud,** and check that the other vagus works: you looked at both vocal folds before surgery.
+2. **Cut the nerve cleanly** above and below the tumour. This is the plan from the start for a neurofibroma or a malignant tumour.
+3. **Repair if the ends meet** without tension: epineurial sutures under magnification; otherwise a cable graft, for XI and XII above all (operation 178). A repaired vagus does not restore movement of the vocal fold but may keep its tone.
+4. **If the vagus is gone,** plan vocal fold medialisation, at once or in the first days.
+!see What you should see
+- Clean cut ends and a tension-free repair, or a written decision not to repair.
+!!
+!danger The only working vagus
+Never take a tumour off the last working vagus without having agreed it with the patient beforehand. Both lost means a tracheostomy.
+!!
 ## Close
-Haemostasis, a suction drain, and layered closure.
+1. **Wash and look** with the blood pressure back to normal; ask for a Valsalva.
+2. **Repair the digastric** with an absorbable suture if the ends reach.
+3. **Put in a suction drain, always,** through its own stab incision, lying in the empty space but not on the carotid. A haematoma here closes the airway.
+4. **Close platysma and skin** in layers with the drain on suction.
+5. **Extubate awake,** and look at the cords if the vagus was handled.
+!see What you should see
+- A dry bed, a working drain and a patient who coughs well.
+!!
+!danger No drain
+Leaving out the drain is a listed error of this operation. The space lies against the pharynx and pushes inwards, so the airway goes before the neck looks swollen.
+!!
+
+# The operation: submandibular route | For a prestyloid tumour. Work above the vessels, through the bed of the gland.
+## Incise and free the submandibular gland
+Position and drapes are the same as above.
+1. **Horizontal skin crease incision at the level of the hyoid,** through platysma.
+2. **Find the submandibular gland and the digastric.**
+3. **Tie and divide the anterior facial vein.**
+4. **Open the capsule of the gland** low down, and lift the gland out in the **subcapsular plane**. The marginal mandibular nerve stays safe in the tissue outside the capsule.
+!mf 7 | The left submandibular gland freed, the facial artery appearing behind it, and the digastric muscle below.
+!see What you should see
+- The bare lobulated gland with its capsule turned up over the edge of the mandible.
+!!
+!danger The marginal mandibular nerve
+Temporary weakness of the lip was the commonest deficit in the book's series (30%). Retract the capsule, not the gland edge with the nerve over it.
+!!
+## Divide the facial artery and swing the gland forwards
+1. **Find the facial artery** behind and below the gland, where it comes out from behind the posterior belly of the digastric.
+2. **Tie it twice and divide it there.**
+3. **Free the gland from back to front** by blunt dissection. Leave the thin sheet of fascia over the ranine veins and the hypoglossal nerve alone.
+4. **Still tight?** Divide the facial artery and the facial vein a second time, above the gland, at the edge of the mandible.
+!mf 8 | The gland swung forwards and the mandible held up. The arrow points into the prestyloid space between the digastric and the jaw.
+!see What you should see
+- The gland hanging on its duct and lingual attachments in front, and a clear tunnel behind it.
+!!
+!senior Senior's pearl
+If you can see the hypoglossal nerve bare, you have gone through the protective sheet. The veins beside it will then bleed and tempt you to clip blindly.
+!!
+## Enter the space and deliver the tumour
+1. **Three retractors:** digastric backwards, mandible upwards, gland forwards.
+2. **Divide the stylomandibular ligament** if the jaw holds you back.
+3. **Open the fascia** and find the tumour on the medial side of the medial pterygoid, surrounded by fat. These tumours are not usually tied to a vessel or named nerve, and rarely rise above the hard palate.
+4. **Work along the capsule** with a peanut swab and blunt scissors, under vision, one face at a time. Seal small veins before they tear.
+5. **Free the pharyngeal side last.** Feel it against a finger in the mouth if you are close to the mucosa.
+6. **Deliver it whole.** Then close with a suction drain, as above.
+!mf 69:6 | A prestyloid tumour taken out by this route: first the CT, then the drawing with the gland held forwards, then the tumour coming into view.
+!see What you should see
+- An intact capsule on the table and fat, not muscle fibres of the pharynx, in the bed.
+!!
+!danger A ruptured capsule
+Most prestyloid tumours are pleomorphic adenomas. A burst capsule seeds the space and can recur for decades. Get more room instead of more force.
+!!
+
+# The operation: transparotid route | For a poststyloid tumour near the skull base.
+## Extend the incision and find the facial nerve
+1. **Nasal tube, facial nerve monitor on.**
+2. **Add the preauricular limb:** from the neck crease, round the ear lobe and up in front of the ear.
+3. **Do the neck part first:** loops on the vessels and X, XI and XII found, as in the transcervical operation.
+4. **Raise the superficial lobe of the parotid** off the facial nerve, as in a superficial parotidectomy (operation 92), and turn it forwards.
+!mf 10 | Axial MRI of a schwannoma lying medial to the internal carotid artery, high in the poststyloid space. The neck route alone would reach it blindly.
+!see What you should see
+- The trunk and all branches of the facial nerve, with the superficial lobe reflected.
+!!
+!senior Senior's pearl
+The parotid route is not a different operation. It is the neck operation with the roof taken off, so the neck comes first.
+!!
+## Remove the deep lobe and reach the styloid
+1. **Free the nerve from the deep lobe** by blunt dissection and lift it gently on loops.
+2. **Resect the deep lobe** from under and between the branches (operation 93). Tie the retromandibular vein and the branches of the external carotid as you meet them.
+3. **Feel the styloid process.** It is now in full view.
+4. **Know what lies next:** the internal carotid, jugular vein and lower cranial nerves are **immediately medial** to it.
+!mf 11 | The superficial lobe turned up, the facial nerve across the field, and under it the mandible, digastric, styloid process and internal jugular vein.
+!see What you should see
+- The facial nerve free and slack above, the styloid process below it.
+!!
+!danger Stretching the facial nerve
+Most facial weakness here comes from traction. Retract the jaw and not the nerve, and release every few minutes.
+!!
+## Take the styloid and bring the jaw forward
+1. **Strip the styloid** of its muscles and ligament, staying on bone.
+2. **Nibble it away** with a bone nibbler in small bites, from the tip towards the base.
+3. **Divide the posterior belly of the digastric and the stylohyoid.** The mandible now comes **forwards and downwards**.
+4. **Look up along the internal carotid** to the skull base before you free the tumour.
+!mf 12 | The same field after the digastric has been divided: the jaw held forward and the facial nerve branches still bridging the gap to the deep space.
+!see What you should see
+- Internal carotid and jugular vein in continuity from the neck to the skull base, with the tumour beside them.
+!!
+!danger Medial to the styloid
+The tip of the nibbler points at the internal carotid. Keep a flat dissector between bone and vessel.
+!!
+## Remove the tumour and close
+1. **Free or enucleate the tumour** exactly as in the transcervical operation, now from above and below.
+2. **Control the upper pole last,** under vision, with long bipolar forceps.
+3. **Stimulate the facial trunk** at the end and record the response.
+4. **Put the superficial lobe back** over the nerve, repair the digastric if it reaches, and lay a suction drain away from the nerve.
+5. **Close** platysma, parotid fascia and skin in layers.
+!see What you should see
+- A face that moves with the lowest stimulus, and a dry bed up to the skull base.
+!!
+!senior Senior's pearl
+Bleeding at the skull base stops with patience and a small pack far more often than with a clip.
+!!
+
+# The operation: combined route for a large prestyloid tumour | Neck and parotid together, in place of a mandibulotomy.
+## Open both doors
+Prepare as for the transparotid route, with a nasal tube and the full incision.
+1. **Start below:** swing the submandibular gland forwards and divide the facial artery, as in the submandibular route.
+2. **Then above:** superficial lobe off the facial nerve, and the nerve found and freed.
+3. **Divide the posterior belly of the digastric, the stylohyoid and the stylomandibular ligament.** Each one gives more room.
+!see What you should see
+- Two windows, one above and one below the facial nerve, that open into the same space.
+!!
+!senior Senior's pearl
+Large size alone is not a reason to cut the jaw. Most large benign prestyloid tumours come out through these two windows.
+!!
+## Deliver the tumour between the two
+1. **Free the deep lobe and the tumour in one piece.** Don't cut across the waist of a dumbbell tumour in the gap behind the mandible.
+2. **Work from both windows in turn,** pushing gently from above and receiving from below.
+3. **Bring it out under the nerve,** into the neck.
+4. **Check** the facial nerve, the hypoglossal nerve and the pharyngeal wall. Drain and close as above.
+!mf 69:4 | CT of a deep lobe pleomorphic adenoma passing behind the mandible into the prestyloid space (arrows). The narrow part lies at the stylomandibular gap, where the ligament is divided.
+!see What you should see
+- One specimen, capsule intact, including the waist.
+!!
+!danger The pharyngeal wall
+The medial side of a large tumour lies on the constrictor. If you open it, close it in two layers, give antibiotics and delay feeding.
+!!
+
+# The operation: mandibulotomy for access | Rare: very large, high or malignant tumours that need the whole carotid in view.
+## Choose and plan the cut
+1. **In front:** midline or paramedian, in front of the mental foramen, stepped. It opens the mouth like a book and is used with the lip split and with the transoral route.
+2. **Behind:** through the vertical ramus, above the angle, as a stepped cut. It goes with the neck route and needs no lip split. It is rarely needed.
+3. **Look at the dental film** for a space between roots.
+4. **Plate before you cut:** bend the plates, drill the holes, take the plates off.
+!see What you should see
+- Plates that fit passively on the intact bone, and screw holes on both sides of the planned cut.
+!!
+!senior Senior's pearl
+Bend and drill on whole bone. That is how the bite comes back exactly. Full technique: operation 183.
+!!
+## Cut, swing and work
+1. **Split the lip** in the midline for the front cut and lift periosteum only where the plates will lie.
+2. **Cut** with a fine oscillating saw, finish with an osteotome, and protect the roots and the mental nerve.
+3. **Swing the mandible outwards.** Divide the mucosa of the floor of the mouth backwards towards the anterior pillar, leaving a cuff on the gum side to sew to. Keep the lingual and hypoglossal nerves.
+4. **Follow the internal carotid** from the neck to the skull base, then remove the tumour.
+!see What you should see
+- The internal carotid in one unbroken line up to the carotid canal.
+!!
+!danger Lingual nerve and the floor of mouth
+The nerve runs close under the mucosa you are dividing beside the last molar. Find it before you deepen the cut.
+!!
+## Put the jaw back and close
+1. **Close the floor of mouth and pharynx watertight** with absorbable sutures, from behind forwards.
+2. **Screw the plates into the holes you drilled** and check the bite.
+3. **Repair the lip** in three layers: mucosa, muscle, skin, with the vermilion edge matched first.
+4. **Suction drain** in the neck, outside the pharyngeal suture line.
+5. **Consider a tracheostomy and a feeding tube,** above all if X or XII is lost.
+!see What you should see
+- The same bite as before surgery and a closed pharynx.
+!!
+!senior Senior's pearl
+The pharynx has been opened, so antibiotics start before the cut and the patient stays nil by mouth until the swallow has been checked.
+!!
+
+# Other techniques | The transoral route.
+## Transoral excision
+It is done like a wide tonsillectomy, with a midline or paramedian mandibulotomy if more room is needed, and today often with a robot or endoscope (operation 70). It suits selected small prestyloid tumours. Its weakness is plain: **the neck is not open, so there is no control of the carotid if it tears.** It is not a route for poststyloid nerve tumours.
 
 # When it goes wrong | Drills.
 ## Crisis drills
-!danger Bleeding from the internal carotid or jugular vein high in the space
-- Pack and press; get proximal control in the neck and call the vascular surgeon.
-- Extend the exposure (divide the digastric, dislocate or split the mandible) rather than clamping blindly near the skull base.
-- Repair the vessel, or ligate the jugular vein; the internal carotid is repaired or grafted.
+!path Bleeding from the internal carotid or jugular vein high in the space
+Press | finger, then pack ; tell the anaesthetist ; call the vascular surgeon
+Control below | tighten the loops on the common carotid and the vein ; keep the blood pressure up for the brain
+See | extend the exposure (digastric, styloid, jaw) ; no blind clamps near the skull base
+Mend | repair or graft the internal carotid ; tie the jugular vein if it cannot be repaired
+After | wake the patient early and test the limbs ; urgent imaging if weak
 !!
-!danger The "schwannoma" bleeds like a paraganglioma
-Stop, pack, and reassess: confirm the diagnosis, check metanephrines and consider embolisation before a planned return.
+!path The "schwannoma" bleeds like a paraganglioma
+Stop | press and pack ; don't open the capsule further
+Think | blood pressure swinging? tell the anaesthetist ; were metanephrines done?
+Decide | back out if the diagnosis or blood is not ready ; angiography and embolisation, then a planned return (operation 73)
 !!
-## Complications
-- Vocal fold palsy and aspiration (vagus), Horner syndrome and first bite syndrome (sympathetic chain), tongue weakness (XII), shoulder weakness (XI), palatal and swallowing weakness (IX, X).
-- Facial nerve weakness after the transparotid approach.
-- Haematoma, infection, trismus.
+!path Airway swelling or stridor after surgery
+See the patient now | noisy breathing, drooling, a bulging pharynx, a full or blocked drain
+Threatened airway | open the neck wound at the bedside and evacuate the clot ; intubate or tracheostomy
+Theatre | find the vessel, wash out, new drain ; tracheostomy if the pharynx stays swollen
+!!
+!path Hoarse and choking on water on day one
+Stop oral feeding | sit up ; suction ; chest film if febrile
+Look | flexible laryngoscopy: a paralysed fold, pooled saliva
+Act | speech therapist ; feeding tube ; early injection or thyroplasty medialisation
+!!
 
-# Aftercare | Voice, swallowing, follow-up.
+# Aftercare | Airway, voice, swallowing, follow-up.
 ## After the operation
-Laryngoscopy if the voice changes; early swallowing therapy and vocal fold medialisation for a vagal palsy with aspiration. Botulinum toxin to the parotid helps first bite syndrome. Follow up with MRI if the excision was incomplete.
-
-- **See also:**
-  - [[t:vascneck|neural and vascular tumours]]: paragangliomas, schwannomas and neurofibromas.
-  - [[t:neckmass|the neck mass]], for tumours of the parapharyngeal space.
+- **First night where the airway and the neurology can be watched.** Check limb power, speech and pupils as well as the neck.
+- **Drain out when it gives less than 50 mL in 24 hours.**
+- **Test the swallow before the first meal.** A sip of water under supervision; the speech therapist if there is any cough or a wet voice.
+- **Record nerves** VII and IX to XII, and look at the vocal folds if the voice has changed.
+- **Shoulder physiotherapy** if XI is weak; **eye care** if the facial nerve is weak.
+- **MRI** in follow-up if the excision was incomplete or intracapsular; sooner and with CT of the chest if malignant.
+## Complications
+!table How often: one series of parapharyngeal operations quoted in the book
+Complication | Temporary | Permanent
+Marginal mandibular nerve | 30% | none
+Hypoglossal nerve | 26% | 9%
+Vessel injury | 13% | none
+Vagus nerve | 9% | 4%
+Accessory nerve | 4% | 4%
+Stroke | 4% | 4%
+Chest infection | 4% | none
+Unplanned tracheostomy | 4% | none
+!!
+!table Complications and what to do
+Complication | Cause and prevention | What to do
+Haematoma | No drain, slipped tie | Open and evacuate; secure the airway
+Vocal fold palsy, aspiration | Vagus or superior laryngeal nerve | Therapy, early medialisation, feeding tube
+First bite syndrome | Sympathetic supply of the parotid lost: 22% overall, 38% when only the deep lobe was removed, 49% when the chain was taken | Explain it; soft, non-sour first bites; botulinum toxin into the parotid. Few lose it completely
+Horner syndrome | Sympathetic chain | Reassure; ptosis surgery if troublesome
+Tongue weakness | Hypoglossal nerve | Speech therapy; usually recovers if intact
+Shoulder weakness | Accessory nerve | Physiotherapy; repair if cut
+Facial weakness | Traction in the transparotid route | Eye care, wait if the nerve is whole
+Stroke | Carotid injury, clamp or spasm | Immediate imaging, stroke team
+Infection, fistula | Pharynx opened | Antibiotics, drainage, tube feeding
+Trismus, malocclusion | Pterygoid dissection, mandibulotomy | Jaw exercises; refix the plate if the bite is wrong
+!!
+## Alternatives
+**Watch** with yearly MRI: most of these tumours grow slowly, and many older patients never need surgery. **Radiotherapy** stops growth in many benign nerve tumours and paragangliomas without a neck scar. Discuss both every time.
+!update Current evidence
+**Keeping the nerve.** In seven neck schwannomas opened by a lengthways capsule incision parallel to the nerve, six (85.7%) kept normal function (Kim et al., *Yonsei Med J* 2010). Larger reviews are less kind: vocal fold palsy followed about 36% of vagal schwannoma operations, with no clear difference between working inside and outside the capsule, and about half of them recovered at least partly (Cavallaro et al., *World J Surg Oncol* 2015). A later review still prefers intracapsular enucleation, quoting palsy in 67% after it and in 100% after complete excision (Loperfido et al., *Medicina* 2023). **Routes and deficits.** In 48 parapharyngeal tumours over 26 years, 77% had external routes only, 8.4% needed a mandibular split, and permanent vagal palsy followed in 10.4%; needle cytology gave no answer in about a third (Bulut et al., *Eur Arch Otorhinolaryngol* 2021). **First bite syndrome** figures above are from Linkov et al. (*Laryngoscope* 2012), as quoted in the book. **Names.** The term "neurofibromatosis type 2" has been retired in favour of NF2-related schwannomatosis (International Consensus Group, *Genet Med* 2022).
+!!
+- **See also:** [[t:vascneck|neural and vascular tumours]], [[t:neckmass|the neck mass]], [[t:vfp|vocal fold paralysis]].
 
 # For the examination | What the examiner wants to hear.
+## Where the books differ
+!differ
+Myers: accepts fine needle aspiration through the neck or the mouth, and frees the gland and the prestyloid tumour with a finger.
+Others: avoid needling a typical schwannoma (painful, often no result), and never open a parapharyngeal mass through the mouth for biopsy, because a pleomorphic adenoma seeds.
+Current practice: image-guided needle through the neck when it changes the plan and a paraganglioma is excluded; dissection under vision with an instrument, since blind finger work near the skull base tears capsule, nerve and vessel.
+!!
 ## Viva essentials
-- Prestyloid tumours are salivary (pleomorphic adenoma commonest overall); poststyloid tumours are neural or paraganglioma.
-- Vagal schwannoma separates the carotid from the jugular; paraganglioma has flow voids; carotid body tumour splays the bifurcation.
-- Measure plasma or urine metanephrines before surgery on any possible paraganglioma.
-- The transcervical approach removes most tumours; mandibulotomy is rarely needed.
-- No transoral biopsy of a parapharyngeal mass.
+!exam What the examiner is looking for
+- Prestyloid tumours are salivary (pleomorphic adenoma is the commonest overall); poststyloid tumours are neural or paraganglioma.
+- **Fat:** prestyloid pushes it medially, poststyloid pushes it laterally; both forwards.
+- **Vagal** schwannoma separates carotid and jugular; **sympathetic** pushes both forwards; **paraganglioma** has flow voids; a carotid body tumour splays the bifurcation.
+- Metanephrines before surgery on any possible paraganglioma.
+- **Styloid:** facial nerve lateral, internal carotid medial.
+- The transcervical route removes most tumours. The steps that add room, in order: digastric, stylohyoid, stylomandibular ligament, styloid, parotid route, mandibulotomy.
+- Schwannoma against neurofibroma: draped fibres with a capsule, or fibres running through with none.
+- First bite syndrome: what it is and how common.
+!!
 ## Common pitfalls
+!pit
+- Choosing the route before reading the compartment on the scan.
 - Biopsying through the mouth and seeding a pleomorphic adenoma.
 - Promising nerve preservation when enucleating a schwannoma.
+- Opening the tumour before the vessels are looped and the nerves named.
 - Removing a tumour from the only working vagus nerve.
+- Long-acting relaxant with a nerve stimulator in your hand.
+- Leaving out the drain.
+- Feeding before the swallow has been tested.
+!!

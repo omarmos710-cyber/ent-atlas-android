@@ -1,113 +1,454 @@
-@src Cummings Otolaryngology, 8th ed.; figures from Myers, Operative Otolaryngology
-@stand Total laryngopharyngectomy removes the larynx together with a circumferential segment of pharynx, from as high as the tongue base to the oesophageal inlet, and the gap is then rebuilt, today usually with a tubed thigh or forearm flap. It is the operation for advanced hypopharyngeal and some laryngeal cancers, and increasingly for salvage after chemoradiotherapy. In one sense it is simpler than a laryngectomy, because no pharyngeal mucosa is saved: the larynx and pharynx are freed as a single tube behind the pharynx and cut across above and below. The difficulty lies in the reconstruction and in the wound: fistula, mediastinitis, calcium loss and stricture.
+@src Myers, Operative Otolaryngology; Cummings Otolaryngology, 8th ed.
+@stand Total laryngopharyngectomy removes the larynx together with a complete ring of pharynx, from as high as the tongue base to the oesophageal inlet, and the gap is then rebuilt, today usually with a tubed thigh or forearm flap. It is the operation for advanced cancer of the hypopharynx, for some laryngeal cancers, and increasingly for salvage after chemoradiotherapy. In one sense it is simpler than a laryngectomy: no pharyngeal mucosa is saved, so the larynx and pharynx are freed as one tube on the prevertebral fascia and cut across above and below. The idea that makes it safe is planning: **know the lower limit of the tumour before you start**, because it decides the reconstruction, the second team and the donor site. This chapter gives the resection move by move, then each way of rebuilding the gullet.
 
 # Operating note | The case on one page.
 ## The case at a glance
 !table Total laryngopharyngectomy
  | Summary
-Indications | Piriform cancer crossing the postcricoid midline or entering the oesophageal inlet; laryngeal spread with posterior cricoarytenoid invasion; posterior wall cancer reaching the piriform sinuses or below the arytenoids; postcricoid cancer (especially with fold paralysis); salvage after (chemo)radiotherapy
-Contraindications | Carotid encasement, vertebral or extensive prevertebral invasion, unresectable nodes, distant metastases, unfitness
-Extent | Larynx, hyoid, thyroid gland, circumferential pharynx (2 cm above the highest tumour), cervical oesophagus as needed, with neck and paratracheal dissection
-Reconstruction | Tubed anterolateral thigh or radial forearm free flap; free jejunum; visceral transposition if the oesophagus is resected below the thoracic inlet
-Position | Supine, head extended on a head ring, table turned away from the anaesthetist; donor sites (thigh, forearm or abdomen) prepared
-Antibiotics | Ampicillin-sulbactam 3 g (or co-amoxiclav 1.2 g) at induction, repeated during a long operation, then for 24 hours, at most 48 after a soft tissue flap (vancomycin or an antipseudomonal agent for resistant organisms)
-Tray | Major head and neck set, tracheostomy and reinforced tubes, microvascular set, Doppler (handheld and implantable), salivary bypass tube, feeding tube
+Indications | T3 and T4 hypopharyngeal cancer: piriform cancer crossing the postcricoid midline or entering the oesophageal inlet, posterior wall cancer reaching the piriform sinuses or below the arytenoids, postcricoid cancer (especially with fold paralysis); laryngeal cancer spreading into the postcricoid mucosa, posterior wall or across the midline behind; salvage after (chemo)radiotherapy
+Contraindications | Carotid encasement, vertebral or extensive prevertebral invasion, unresectable nodes, distant metastases, a patient not fit for a long operation and a reconstruction
+Extent | Larynx, hyoid, thyroid lobe or gland as the tumour requires, circumferential pharynx (2 cm above the highest tumour), cervical oesophagus as needed, with both necks (levels II to IV) and paratracheal nodes
+Reconstruction | Tubed anterolateral thigh or radial forearm free flap; free jejunum; gastric pull-up if the oesophagus is resected below the thoracic inlet; pectoralis major tube if free flaps are not possible
+Anaesthesia | General; ordinary intubation, fibreoptic intubation, or awake tracheostomy under local anaesthesia for a large obstructing tumour
+Position | Supine, head extended on a head ring, table turned 180 degrees, both arms tucked; chest, thigh, forearm or abdomen prepared
+Antibiotics | Cover gram-positive organisms and anaerobes: ampicillin-sulbactam 3 g (or co-amoxiclav 1.2 g) at induction, repeated during a long operation, then for 24 hours, at most 48 after a soft tissue flap (vancomycin or an antipseudomonal agent for resistant organisms)
+Tray | Major head and neck set, tracheostomy and reinforced tubes, towel clips, Freer elevator; microvascular set (sterile tourniquet, jeweller's forceps, micro needle holder, single and frame clamps, bulldogs, 8-0 and 9-0 nylon, venous couplers, microscope or loupes, heparinised saline), handheld and implantable Doppler; salivary bypass tube; nasogastric tube
+Team | Microvascular surgeon; general surgeon for jejunum or gastric pull-up
 !!
 ## Consent
 !consent What to tell the patient
-- **A permanent stoma** and loss of the voice box; voice restored later with a valve or electrolarynx.
-- **A new gullet** made from thigh, forearm or bowel; swallowing must be relearned, and narrowing may need dilatations.
-- **Fistula** (saliva leak), commoner than after laryngectomy and after radiotherapy; it can need further surgery and threaten the great vessels or mediastinum.
-- **Low calcium** (parathyroids) and low thyroid hormone: lifelong tablets are likely.
-- **Flap failure,** donor-site problems, bleeding, chest infection, blood clots.
-- **No sense of smell,** risk of drowning, no swimming.
+- **A permanent stoma** and loss of the voice box; voice comes back later with a valve or an electrolarynx.
+- **A new gullet** made from thigh, forearm, bowel or stomach. Swallowing must be relearned. Narrowing that needs stretching occurs in about 15%, and about 16% keep a feeding tube for good.
+- **Fistula** (saliva leak) in up to a third, more after radiotherapy; it can need further surgery and can threaten the great vessels or the chest.
+- **Low calcium** in up to 45%, and low thyroid hormone: lifelong tablets are likely.
+- **Flap failure**, donor-site problems, wound trouble (about a quarter), bleeding, chest infection, blood clots, weakness of shoulder or tongue from nerve injury.
+- **No normal sense of smell**, risk of drowning, no swimming.
+- **The cancer may come back:** in one large series half recurred within 12 months.
 !!
 ## Before you start
-- **Map the tumour:** endoscopy with mapping biopsies (submucosal spread, skip lesions), CT, MRI and PET-CT; the lower limit decides cervical against total oesophagectomy.
-- **Resectability:** carotid, prevertebral fascia and vertebrae, nodes.
-- **Patient:** nutrition (supplement first), haemoglobin, diabetes, thyroid function and calcium baseline, lungs, alcohol withdrawal risk.
-- **Donor sites and vessels:** thigh thickness, Allen test, previous neck surgery (CT angiography).
-- **Airway plan** with the anaesthetist: intubation, or tracheostomy under local anaesthesia if obstructed; the final stoma in the incision (long apron) or 2 to 3 cm below it (short apron).
-!fig cu107-1 | Incisions: (A) long apron from mastoid to mastoid with the stoma in the incision; (B) short apron with a separate stoma 2 to 3 cm below.
+### The history
+- Early tumours are silent. Ask about throat pain that is getting worse, **otalgia**, dysphagia, weight loss, throat clearing, a feeling of a lump, and a neck mass.
+- Hoarseness or breathlessness means laryngeal or recurrent nerve invasion; trouble with liquids as well as solids means an advanced tumour.
+- Risks: tobacco, alcohol, reflux, and **Plummer-Vinson syndrome** (iron deficiency anaemia, web, glossitis, angular stomatitis, usually women of 30 to 50).
+- Ask about every possible donor site: thigh, forearm, chest wall, abdominal surgery, gastrostomy, peptic ulcer, walking problems, lung disease.
+### The examination
+- Flexible laryngoscopy: fold movement, airway, pooling of saliva. A fixed fold means paraglottic, cricoarytenoid joint or recurrent nerve involvement. Stridor means the larynx is involved.
+- Neck: nodes or direct spread. Test the accessory and hypoglossal nerves.
+- Mouth and oropharynx for a second primary. Look at the chest wall for scars and a vascular port; feel the abdomen; do an **Allen test**.
+!fig cu107-1 | Two incisions. A: the long apron from mastoid to mastoid with the stoma in the incision. B: the short apron with a separate stoma 2 to 3 cm below.
+### Imaging and tests
+- **CT or MRI with contrast** for the primary and nodes: CT shows the pre-epiglottic and paraglottic spaces well, MRI is better for cartilage. CT of the chest; PET-CT for distant disease.
+- **Contrast swallow** for the oesophageal length, a second primary, and a pharynx that does not glide on the prevertebral fascia.
+- **Pan-endoscopy with mapping biopsies** (submucosal spread, skip lesions). Write down the distance to the lower limit. Do it with the reconstructive surgeon.
+- **Blood:** full count, iron, albumin and prealbumin, thyroid function, calcium. Feed first if undernourished, but choose the **route** after the reconstruction is chosen: the stomach and jejunum may be the new gullet.
+- CT angiography if the neck was operated on or irradiated. Plan for alcohol withdrawal.
+!im dk4_551_2 | CT: a cancer filling the right piriform sinus (arrows) and all its walls. It has not reached the thyroid cartilage or the paraglottic fat in front.
+!im bk9_14a | CT: a mass in the left piriform sinus (ring, 1). Compare with the air-filled sinus of the other side.
 
 # Anatomy you must see | One tube, three cuts.
-## The landmarks
-- **The retropharyngeal and retro-oesophageal plane** on the prevertebral fascia, medial to the carotid: blunt dissection here frees the whole tube. The prevertebral fascia is a moderate barrier; tumour through it into muscle or bone means unresectability.
-- **Recurrent laryngeal nerves and paratracheal nodes** in the tracheoesophageal grooves; the **parathyroids** (keep the contralateral ones when safe).
-- **Recipient vessels:** lingual, facial, superior thyroid and transverse cervical arteries; external, anterior and internal jugular tributaries and transverse cervical vein.
-- **The hypoglossal nerves** above the hyoid during the superior cut.
-- **The thoracic inlet:** resection below it calls for total oesophagectomy and visceral transposition, sometimes with a mediastinal tracheostomy.
+## The hypopharynx
+- It runs from the **hyoid** to the **lower border of the cricoid**, where it narrows into the oesophagus. Three subsites: two piriform sinuses, the postcricoid area and the posterior wall.
+- **Piriform sinus:** from the pharyngoepiglottic fold to the oesophageal inlet; medial wall against the aryepiglottic fold, arytenoid and cricoid; lateral wall against the thyroid cartilage.
+- **Postcricoid area:** from the arytenoids to the lower cricoid, the front wall of the hypopharynx, joining the two sinuses.
+- Sensation: glossopharyngeal nerve and internal branch of the superior laryngeal nerve (hence otalgia).
+!mf 49:1 | The pharynx opened from behind. A: piriform sinuses. B: postcricoid mucosa. C: posterior wall, cut in the midline.
+!anat s222_44 | The same subsites seen through the endoscope.
+## What surrounds the tube
+- **The retropharyngeal and retro-oesophageal plane** on the prevertebral fascia, medial to the carotid: blunt dissection here frees the whole tube.
+- **Carotid sheaths** lie directly beside the hypopharynx.
+- **Hypoglossal nerve and lingual artery** lie just above and deep to the greater horn of the hyoid.
+- **Parathyroids:** keep those on the side away from the tumour when safe. **Recurrent nerves and paratracheal nodes** lie in the tracheoesophageal grooves.
+- **Recipient vessels:** lingual, facial, superior thyroid and transverse cervical arteries; external and anterior jugular veins, common facial and transverse cervical veins.
+- **The thoracic inlet:** resection below it calls for total oesophagectomy and a visceral transposition, sometimes with a mediastinal tracheostomy.
+## Where it spreads
+- Nodes at presentation in 60% to 80%, on the other side in about 40%. Levels II and III first, then retropharyngeal, paratracheal and paraoesophageal.
+- Medial piriform cancers go to the opposite neck; postcricoid cancers go to both. In one series about half of the clinically negative necks held cancer. So: **both necks**.
+!fig cu100-2 | The nodes you must clear: jugular, retropharyngeal, paratracheal and paraoesophageal.
 
-# The operation, stage by stage | Mobilise, cut above, cut below, rebuild.
-## Airway, incision and neck dissections
-Intubate or perform a tracheostomy at the planned stoma site. Raise subplatysmal flaps to above the hyoid and down to the trachea, leaving the anterior jugular veins, Delphian node and strap muscles on the specimen. Perform the neck dissections first (with paratracheal dissection), pedicling them medially on the pharynx from the hyoid to the cricopharyngeus, and preserve suitable recipient arteries and veins unless oncology forbids.
-!mf 1 | The defect after laryngopharyngectomy: prevertebral fascia exposed, the tracheostome below.
-## Mobilise the laryngopharynx as one tube
-Divide the straps low and free the thyroid gland on its pedicles to go with the specimen (keeping and, if needed, reimplanting contralateral parathyroids after frozen-section confirmation). Divide the suprahyoid muscles on the upper hyoid (cold dissection lateral to the lesser cornu to spare the hypoglossal nerve). Open the deep fascia medial to each carotid and sweep bluntly behind the pharynx and oesophagus on the prevertebral fascia, from the tongue base level down past the inlet. Do not free the piriform mucosa: it goes with the specimen. Resect prevertebral fascia in continuity if needed.
+# The operation, stage by stage | The resection: free the tube, cut above, cut below.
+## Airway, position and preparation
+1. **Agree the airway plan:** intubation, fibreoptic intubation, or awake tracheostomy under local anaesthesia at the site of the future stoma.
+2. **Turn the table 180 degrees**, tuck both arms, extend the head on a ring.
+3. **Protect the donor vessels:** no arterial or venous line in the forearm or groin that feeds the planned flap. Say this to the anaesthetist before the lines go in.
+4. **Prepare widely:** neck and chest in every case (pectoralis is the lifeboat), plus thigh, forearm or abdomen.
 !see What you should see
-- A finger passing behind the whole laryngopharynx from side to side, with clean prevertebral fascia and no tumour beyond it.
+- A secure airway, a marked donor site with no cannula in it, and the chest wall inside the drapes.
 !!
-## The superior cut
-Enter the pharynx above the hyoid on the side opposite the highest spread (a contralateral lateral pharyngotomy helps when the tumour climbs onto the tongue base). Under direct vision carry the mucosal cuts horizontally round onto the posterior wall at least **2 cm above** the highest tumour, freeing the upper pharynx and larynx.
-## Divide the trachea and the oesophagus
-Transect the trachea (before or after the superior cut) with a bevel, at least 1.5 to 2 cm below any subglottic spread, and transfer the airway to a reinforced tube in the distal trachea. Drop the specimen down, pedicled on the oesophageal inlet, and divide the cervical oesophagus at the level the tumour requires. If the resection must go below the thoracic inlet, continue blunt oesophageal dissection from above to meet the abdominal team for a total oesophagectomy; manage superior mediastinal nodes through a manubrial resection.
+!danger Losing the airway at induction
+A bulky postcricoid or piriform tumour can close the airway when the patient goes to sleep. If in doubt, tracheostomy under local anaesthesia.
+!!
+## Incision and flaps
+1. **Cut an apron** through the planned stoma (or the tracheostomy) and carry it out laterally on each side for the neck dissections.
+2. **Raise the upper flap** under platysma to just above the hyoid, and laterally until both sternomastoids show.
+3. **Leave on the specimen** the strap muscles, the prelaryngeal (Delphian) node and the fat around it. Save the anterior jugular veins if they are clear of tumour.
 !see What you should see
-- Frozen-section margins clear at the tongue base and pharynx, the oesophagus and the trachea.
+- Both sternomastoids, the submandibular glands and the hyoid in one field.
 !!
-## Make the stoma
-Bevel the trachea, elongate the base and bury the cartilage with half-buried mattress sutures for a wide shield-shaped stoma (2 cm skin bridge with a short apron). Divide the sternal heads of sternocleidomastoid.
-!fig cu107-8 | A wide stoma: bevel, elongate the base, bury the cartilage.
-## Rebuild the pharynx
-- **Tubed anterolateral thigh flap** (the usual choice) or radial forearm: tube it at the donor site, inset the posterior wall first, add a distal tab into a longitudinal oesophageal slit against stricture, keep the distal anastomosis wide (a tight distal closure causes fistula), revascularise, and monitor with an implantable Doppler or exteriorised segment.
-- **Free jejunum:** isoperistaltic, under moderate tension, hand-sewn.
-- **Visceral transposition** (gastric pull-up or colon) when the oesophagus is resected below the inlet; quality of life after a high pharyngogastric anastomosis is poor, so a tubed skin flap through a sternotomy is an alternative.
-- **If a free flap fails or cannot be done:** a pectoralis major flap sutured in a horseshoe to a preserved mucosal strip or to the prevertebral fascia.
-!mf 2 3 4 | The anterolateral thigh flap: raised, tubed, and inset to restore the pharynx.
-## Primary puncture?
-A tracheoesophageal puncture can be made at the end if its tract does not communicate with the main wound; otherwise defer it.
+## Open the fascia and make the outer tunnels
+1. **Cut the fascia** along the front edge of each sternomastoid, over its whole length.
+2. **Cut the fascia on the lower border of the submandibular gland**, find the posterior belly of digastric, and join this cut to the first at the top of the sternomastoid.
+3. **Outer tunnel:** develop the space between the sternomastoid and the strap muscles with a finger or a swab, from digastric to clavicle.
+!mf 16:1 | The fascia along the sternomastoid divided and the muscle drawn sideways; the same opening starts a laryngopharyngectomy.
 !see What you should see
-- A tension-free, well-perfused tube from tongue base to oesophagus, the vessels covered, a stent across the lower anastomosis, and a wide stoma.
+- The carotid sheath in the floor of the tunnel on each side.
 !!
+## Both necks, and the recipient vessels
+1. **Dissect levels II to IV on both sides** (operation 64), and the paratracheal nodes. Do them as separate specimens, or leave them attached medially to the pharynx between hyoid and cricopharyngeus.
+2. **Save arteries with long stumps:** lingual, facial, superior thyroid, transverse cervical.
+3. **Save veins:** external and anterior jugular, common facial, transverse cervical, and the internal jugular itself unless the cancer forbids it.
+4. Clip, don't burn, next to these vessels, and keep them moist.
+!mf 16:2 | The carotid sheath, hypoglossal nerve and ansa cervicalis seen beside the larynx after the neck has been opened.
+!see What you should see
+- At least one good artery and two veins on the side chosen for the flap, each long enough to reach a clamp.
+!!
+!danger Spending the flap's blood supply
+A tidy neck dissection that ties every branch flush with the carotid leaves the reconstructive surgeon with nothing to sew to.
+!!
+## Straps, thyroid and trachea
+1. **Divide the strap muscles low**, just above the tracheostomy or the manubrium.
+2. **Work up the front of the trachea** to the thyroid isthmus.
+3. **Spare a lobe** if the tumour allows: divide the isthmus and turn that lobe off the trachea on its own vessels, with its parathyroids. Take the lobe or the whole gland if the tumour is close or the subglottis is involved.
+4. **Look for parathyroids** on anything you remove. Confirm a sliver by frozen section, then mince and bury the rest in a muscle pocket.
+5. Clear the trachea up to its first or second ring.
+!mf 16:3 | The strap muscles divided low and turned up to show the thyroid gland.
+!see What you should see
+- Bare trachea, and one thyroid lobe with its parathyroids lying safely to the side whenever the cancer permits.
+!!
+## Inner tunnels
+1. **Go between the carotid sheath and the larynx**, down to the prevertebral fascia, on each side.
+2. **Tie and divide the superior laryngeal artery, vein and nerve.**
+3. Divide the superior and middle thyroid vessels only on the side where the lobe goes.
+!see What you should see
+- The prevertebral fascia shining in the depth on both sides of the laryngopharynx.
+!!
+## Free the hyoid
+1. **Cut the suprahyoid muscles** off the upper border of the hyoid, hard on bone.
+2. **Grip the middle of the hyoid with a towel clip** and swing it to one side, then the other.
+3. **Pull each horn towards the midline** as you free it. This turns the bone away from the hypoglossal nerve and lingual artery.
+4. **Free the tip of the greater horn** with scissors, staying on bone. The finger ring of a haemostat hooked over the horn makes a good retractor.
+5. Use cold steel, not diathermy, lateral to the lesser horn.
+!mf 16:4 | The hyoid freed along its upper border and held with a clamp while its horns are cleared.
+!see What you should see
+- Both greater horns free, and both hypoglossal nerves intact above them.
+!!
+!danger The hypoglossal nerve
+Losing one is a nuisance; losing both makes a patient with a new gullet unable to push food into it.
+!!
+## Mobilise the pharynx, or spare a strip
+**If the tumour needs only part of the ring** (near-total pharyngectomy):
+1. Rotate the larynx and cut the constrictors along the back edge of the thyroid cartilage on the side **opposite** the tumour.
+2. Lift that piriform mucosa off the cartilage with a Freer and keep it for closure.
+**If the whole ring must go:**
+3. Open the deep fascia medial to each carotid. Don't free the piriform mucosa: it goes with the specimen.
+4. Sweep bluntly behind the pharynx on the prevertebral fascia, from tongue base to below the inlet, until the two sides meet.
+5. Feel with the flat of the finger for tumour coming through the buccopharyngeal fascia. Take prevertebral fascia in continuity if it is merely touched.
+!mf 50:4 | The specimen lifted off the prevertebral fascia down to the upper mediastinum, hanging on the oesophagus.
+!see What you should see
+- A hand's breadth of clean prevertebral fascia behind a laryngopharynx that glides from side to side.
+!!
+!danger Fixed to the spine
+Tumour through the fascia into muscle or bone cannot be cleared. Stop here, before the pharynx is opened, and change the plan.
+!!
+## Open the pharynx and make the upper cut
+1. **Enter above the hyoid on the side away from the highest tumour.** A lateral pharyngotomy on the healthy side helps when the cancer climbs onto the tongue base.
+2. **Look in** with a headlight, pull the epiglottis forward and find the upper edge.
+3. **Cut horizontally round** the lateral and posterior walls, at least **2 cm above** the highest visible tumour. A large piriform cancer may need part of the tongue base.
+!mf 50:3 | Entering above the hyoid. First, the pharynx opened through the vallecula. Second, the cut carried round the lateral and posterior walls, so that the pharynx comes away from the tongue base.
+!see What you should see
+- A 2 cm cuff of normal mucosa above the cancer all the way round.
+!!
+!senior Senior's pearl
+This cancer runs under normal-looking mucosa. Feel the edge as well as looking at it, and frozen-section the whole ring.
+!!
+## Divide the trachea
+This can be done before or after the upper cut.
+1. **Put two stay sutures** in the trachea before you cut it.
+2. **Cut between rings 1 and 2**; go lower if there is subglottic spread, at least 1.5 to 2 cm below it. Bevel upwards and backwards.
+3. **Stitch the front wall to the skin straight away**, so the trachea cannot slip into the chest.
+4. **Move the airway** to a reinforced tube in the distal trachea and stitch it to the skin.
+5. Complete the cut through the back wall with scissors, and separate trachea from oesophagus only as far as you must.
+!see What you should see
+- The trachea anchored, the tube secure, no blood running into it, and the party wall whole below the cut.
+!!
+!danger The trachea that disappears
+A divided trachea with no stitch in it retracts behind the sternum, with the airway.
+!!
+## Divide the oesophagus and deliver the specimen
+1. Let the specimen hang down, held only by the oesophagus.
+2. **Place stay sutures** on the oesophagus below the intended line, so it cannot slip into the chest.
+3. **Cut across below the tumour** with a 2 cm margin. Spatulate the stump (a short vertical slit in front) ready for the join.
+4. **If the tumour goes below the thoracic inlet**, don't cut: continue bluntly down the oesophagus to meet the abdominal team (see the gastric pull-up below).
+5. **For nodes in the upper mediastinum** resect the manubrium; the stoma may have to be placed there (mediastinal tracheostomy).
+!mf 1 | The gap after total laryngopharyngectomy: the prevertebral fascia lies bare from the tongue base to the stoma.
+!mf 49:2 | The same defect labelled: common carotid arteries (A), prevertebral fascia (B), oesophageal inlet (C), trachea and tube (D).
+!mf 40:5 | A postcricoid cancer that ran round the whole ring, laid open: why nothing could be spared.
+!see What you should see
+- An oesophageal stump you can bring up without tension, and both carotids in view.
+!!
+## Margins, then count the mucosa
+1. **Frozen sections** of tongue base, pharynx all round, oesophagus and trachea. Take more until they are clear.
+2. **Measure what is left**, relaxed and not stretched. A strip **at least 3 cm wide** can be closed on itself (operation 16). Less than that needs a flap; a very narrow strip is better removed and replaced by a tube.
+3. **Recheck haemostasis** and the chyle duct area low on the left during a Valsalva manoeuvre.
+!mf 40:4 | A narrow island of remaining pharynx. It cannot be closed on itself: patch it with a flap, or take it out and use a tube.
+!see What you should see
+- Clear margins and a written measurement: length of the gap, width of the top and width of the oesophagus.
+!!
+## Make the stoma before the reconstruction
+The lower half is easy now and hard later.
+1. **Cut the medial (sternal) heads** of both sternomastoids, for a flat stoma.
+2. **Bevel the trachea** and widen its base by taking more skin than trachea with each stitch.
+3. **Use half-buried vertical mattress sutures** that pull skin over the bare cartilage.
+4. With a short apron keep a 2 cm bridge of skin between stoma and incision.
+!fig cu107-8 | A wide stoma: (A) bevel, (B) lengthen the base, (C) bury the cartilage, (D) the result.
+!see What you should see
+- No bare cartilage, and a stoma clearly wider than the tube.
+!!
+!senior Senior's pearl
+A tracheoesophageal puncture usually waits until everything has healed. It can be done now only if the party wall is intact and the tract does not open into the neck wound.
+!!
+## Feeding tube and hand-over to the reconstruction
+1. **Pass a nasogastric tube** into the stomach under direct vision before the pharynx is rebuilt, unless there is a gastrostomy or jejunostomy.
+2. **Tell the second team** the length, the two widths, the best vessels and the side.
+3. Change gloves and instruments before handling the donor site.
+!see What you should see
+- The nasogastric tube lying in the gap between tongue base and oesophagus.
+!!
+## Close the neck
+The reconstruction (next headings) comes first.
+1. **Turn the head both ways** and check that the pedicle does not kink.
+2. **Wash out.** Lay one suction drain in each neck, away from the pedicle and the anastomoses; fix them so that suction cannot pull on the vein.
+3. **Cover the carotids** with flap muscle, or with the divided sternomastoid heads if the flap is thin.
+4. **Sew the upper skin flap** to the back of the stoma, close platysma and skin without tension, and leave the monitor paddle showing if there is one. Tight skin over a swollen flap strangles the vein: use a skin graft on muscle instead.
+5. **No neck ties or tight dressing.** Stitch the tube to the skin.
+!see What you should see
+- A pink monitor paddle, a Doppler signal after the last stitch, and drains that hold their vacuum.
+!!
+
+# The operation: tubed anterolateral thigh flap | The usual choice.
+## Draw and raise the flap
+Choose the thigh that is not scarred. Think again if the superficial femoral or profunda artery is badly diseased (the flap's own vessel may be feeding the leg), if the patient already walks poorly, or if the thigh is fat: a thick tube is hard to roll.
+1. **Draw a line** from the anterior superior iliac spine to the lateral patella. Mark its midpoint and a 3 cm circle round it: the perforators are there. Confirm with Doppler.
+2. **Draw the skin.** Spiral design: a long ellipse about 8 cm wide. Flat design: a trapezium 8 to 14 cm wide at the tongue end and 6 to 7 cm at the oesophageal end. More than 8 cm often needs a graft on the thigh.
+3. **Cut the medial edge** through fascia to rectus femoris, draw it sideways and find the perforators at the edge of the muscle. Usually two are kept, and their position is marked.
+4. **Trace them** to the descending branch of the lateral circumflex femoral artery, taking a cuff of vastus lateralis.
+5. **Cut the lateral edge** only when you know where the perforators enter the skin. Look for bright bleeding from the skin edge.
+Full harvest is in operation 162.
+!mf 162:4 | An anterolateral thigh flap for a total pharyngeal defect. First, the design around the perforators. Second, the flap wrapped into a tube with its fascia, and its long pedicle.
+!see What you should see
+- A flap bleeding bright red at its edge while still attached. If it is pale, leave it wrapped and warm for 10 minutes and untwist the pedicle.
+!!
+## Roll the tube
+1. **Roll the skin inwards** round a **salivary bypass tube** (outer diameter at least 10 to 12 mm), while the flap is still on the thigh.
+2. **Twist the ellipse** so that the seam runs as a spiral: a spiral seam narrows less than a straight one.
+3. **Close the seam** with a running inverting stitch or interrupted horizontal mattress sutures, skin edges turned into the lumen, and a second layer of fascia outside. An inner radius of about 3 cm at the lower end swallows well.
+4. **Strip the skin** off a short distal segment if you want a small monitor paddle to come out through the neck wound.
+!mf 2 | The thigh flap rolled into a tube, skin inside, before it goes to the neck.
+!mf 3 | The same tube with the salivary bypass tube lying in it.
+!mf 49:3 | The ellipse closed with a spiral seam, pedicle lying to the side.
+!see What you should see
+- A tube of even width that lets a finger through at both ends.
+!!
+## Inset and join the vessels
+1. **Divide the pedicle** only when the neck vessels are ready.
+2. **Inset most of the tube first**, while it is bloodless and not swollen. Start with the back wall at the tongue base, then work round both sides. Keep the seam off the carotid.
+3. **Lower join:** put a tongue of flap skin into the slit in the oesophagus. This breaks the circular scar and keeps it wide.
+4. **Seat the bypass tube** across both joins, its upper end above the top suture line, and secure it so that it cannot slide.
+5. **Artery** with 9-0 nylon, **vein** with a coupler. Mean arterial pressure above 70 mmHg.
+6. **Check:** pulse in the pedicle, strip test on the vein, bright bleeding on a needle prick. Put the implantable Doppler on. Then finish the front wall.
+!mf 4 | Insetting the tube with the bypass tube inside.
+!mf 49:5 | The finished repair: the tube (A), a stretch without skin (B) and a small outside paddle (C) that shows whether the hidden flap is alive.
+!see What you should see
+- No tension and no gap at either join, and a flap that stays pink when the head is turned.
+!!
+!danger A tight lower join
+A narrow oesophageal join leaks first and strictures later. Slit, spatulate, interdigitate.
+!!
+!senior Senior's pearl
+If part of the posterior wall is healthy, use the flap as a **patch** instead of a tube: fewer leaks, fewer strictures.
+!!
+
+# The operation: tubed radial forearm flap | When the thigh is too thick.
+## Design, roll and inset
+It is thin and pliable, good for a limited cuff of oesophagus or a slim tube. Steps are the same as for the thigh flap, except:
+1. **Prove the ulnar artery** with an Allen test or ultrasound. If the hand depends on the radial artery, don't use it.
+2. **Draw the skin** over the radial artery: in the book's example 8 x 12 cm for a total pharyngeal defect, with a separate small monitor paddle.
+3. **Raise it under a tourniquet** in the forearm, keeping the paratenon so that the graft takes.
+4. **Roll it over a salivary bypass tube**, inset, join the vessels.
+5. **Skin-graft and splint** the forearm.
+!mf 162:5 | The forearm marked for a whole pharynx: an 8 x 12 cm paddle and a small monitor paddle on the same vessel.
+!mf 40:7 | A radial forearm flap raised on its vessels: thin skin, easily patched or tubed.
+!see What you should see
+- A warm pink hand with the tourniquet down, before the radial artery is divided.
+!!
+
+# The operation: free jejunum | A ready-made mucosal tube.
+## Choose and harvest
+Use it when the gap is **under 15 cm** and the lower oesophagus can be reached in the neck. Avoid it after major abdominal surgery.
+1. The abdominal team raises a segment, open or laparoscopically, on **one jejunal vessel** feeding a vascular arcade. Each arcade carries about 25 cm of bowel, and the blood supply is segmental, which limits the length.
+2. **Mark the upper end** with a stitch: it must go in the direction of swallowing (isoperistaltic).
+3. **Don't divide the pedicle** until pharynx and neck vessels are ready. Jejunum dies within about 2 hours without blood.
+!mf 40:8 | The jejunal arcades: a single vessel can carry a long segment.
+!see What you should see
+- A pink segment with its stitch at the upper end, still beating on its pedicle.
+!!
+## Inset
+1. **Sew the upper end to the tongue base first.** If it is too narrow, slit its antimesenteric border to open it.
+2. **Join artery and vein** and let the bowel pink up. It lengthens as it fills.
+3. **Now trim the excess**, with the bowel under gentle tension, and sew the lower end to the oesophagus. A slack loop folds and blocks the food.
+4. **Bring out a small monitor segment** on the same mesentery. It is removed after 5 to 7 days.
+!see What you should see
+- A straight, pink, moist tube with no loop.
+!!
+!danger Redundant bowel
+Trimming before reperfusion leaves it too long: it stretches, kinks and obstructs.
+!!
+
+# The operation: gastric pull-up | When the oesophagus has to go too.
+## Free the whole oesophagus
+Use it when the gap is **over 15 cm** or the lower margin lies in the chest. Avoid it in advanced lung disease, or if the stomach is diseased, scarred or has had surgery. The neck team and the abdominal team work together (details in operation 50).
+1. **From above**, free the oesophagus bluntly on the spine into the mediastinum.
+2. **From below**, the abdominal team mobilises the stomach on the **right gastroepiploic and right gastric arteries** and meets you from the hiatus.
+3. Watch the blood pressure with the anaesthetist: a hand behind the heart lowers the filling.
+!mf 50:6 | Larynx, pharynx and whole oesophagus in one piece.
+!see What you should see
+- The specimen attached only to the stomach.
+!!
+## Bring the stomach up and join it
+1. **Draw the specimen up** through the neck; the stomach follows through the bed of the oesophagus. Keep it untwisted.
+2. **Separate the oesophagus** from the stomach at the cardia and close that end.
+3. **Open the top of the stomach** and sew it to the tongue base and pharynx, in two layers or in one layer of 4-0 absorbable monofilament.
+4. The abdominal team fixes the stomach at the diaphragm so it does not herniate, and places a feeding jejunostomy if planned.
+!mf 50:5 | Specimen and stomach drawn up together into the neck.
+!mf 50:7 | The finished transposition: stomach behind the heart, joined to the pharynx.
+!im dk4_604_2 | CT after laryngectomy with a gastric pull-up: the new gullet is the layered tube in the midline (arrow).
+!see What you should see
+- A pink gastric fundus reaching the tongue base without pull.
+!!
+!danger The top of the stomach
+It is fed only through the submucosa from the gastroepiploic vessels. Rough handling or tension kills exactly the part you have sewn. A leak here drains into the mediastinum.
+!!
+
+# The operation: pectoralis major tube | When a free flap is impossible or has failed.
+## Choose, raise and inset
+For a neck without vessels, a patient too ill for a long operation, failure of another flap, or no donor site.
+1. **Check the chest:** previous pectoralis surgery, skin undermined over the muscle, or subclavicular surgery or a port may have cut its supply. A large breast or obesity makes the flap too bulky. Tight closure is dangerous in restrictive lung disease.
+2. **Measure** with a tape or swab from the far side of the upper inset to the pivot point, where the thoracoacromial artery crosses the clavicle. It often will not reach the nasopharynx.
+3. **Raise skin and muscle** on the thoracoacromial vessels, divide the medial and lateral attachments, and pass it over the clavicle.
+4. **Full tube:** roll the skin inwards, or **270-degree tube:** sew the edges of the skin to the prevertebral fascia (or to a strip of mucosa) in a horseshoe, so that the fascia forms the back wall. This is less bulky.
+5. **Put in a salivary bypass tube**, sew the top and bottom joins, and let the muscle cover the carotid.
+!see What you should see
+- The skin paddle reaching the far corner of the upper defect without tension, and muscle over the carotid.
+!!
+!danger Too short a pedicle
+Tension at the top join is the usual reason this repair leaks. Release more muscle or choose another flap.
+!!
+
+# Approaches | Choosing the repair.
+## Which reconstruction for which defect
+!table Rebuilding the pharynx
+Option | Best for | Avoid or beware
+Primary closure | At least 3 cm of mucosa left | Less than 3 cm
+Anterolateral thigh | Partial (patch) or full ring; also skin loss | Thigh scarring, severe leg artery disease, gait problem, fat thigh
+Radial forearm | Thin repair, short oesophageal cuff | Poor ulnar flow; forearm scars
+Free jejunum | Gap under 15 cm, lower end reachable in the neck | Major abdominal surgery; "wet" voice
+Gastric pull-up | Gap over 15 cm or lower end in the chest | Advanced lung disease; stomach disease or surgery
+Pectoralis major | No vessels, unfit, salvage | Chest scars or port, restrictive lungs, obesity, large breast, nasopharynx
+!!
+- A tubed pectoralis or latissimus dorsi flap is a reasonable alternative to jejunum.
+- Life after a high gastric join can be poor, so some surgeons use a tubed skin flap through a sternotomy instead.
+- **Latissimus dorsi** free flap: a robust option in irradiated necks that also need skin.
 
 # When it goes wrong | Drills.
 ## Crisis drills
 !path Fistula or neck infection
-Act | open the wound widely ; pack, directing the tract away from the carotid and the pedicle ; nil by mouth ; antibiotics ; check thyroid function
+Recognise | new redness, tenderness or fever ; drains that fill with saliva or lose their vacuum
+Act | open the wound widely ; pack, directing the tract away from the carotid and the pedicle ; nil by mouth ; antibiotics ; check thyroid function and albumin
 Then | pharyngostome for a leaking anastomosis (especially gastric or jejunal secretions) ; reinforce with non-irradiated muscle (pectoralis, trapezius)
 !!
+!path The flap changes colour
+Look | pale and cool: artery ; blue, tense, quick dark bleeding: vein ; lost Doppler signal
+Act | release tight sutures and dressings ; call the microsurgeon ; return to theatre at once, do not wait for the next check
+!!
 !path Hypocalcaemia
-Act | check calcium, magnesium and phosphate ; give calcium, magnesium and calcitriol
+Act | check calcium, magnesium and phosphate ; give calcium, magnesium and calcitriol ; ECG if severe
 !!
 !path Stomal obstruction by crusts or oedema
 Act | humidify ; suction ; remove and clean the inner tube ; oxygen to the stoma, not the face
 Then | the patient breathes only through the neck: a bedside airway card prevents mistakes
 !!
-## Complications
-Fistula (commoner than after laryngectomy, risking mediastinitis), flap failure, carotid exposure, hypoparathyroidism, hypothyroidism, chyle leak, stricture (usually at the lower anastomosis), functional dysphagia from jejunal peristalsis, regurgitation after gastric pull-up, stomal stenosis, recurrence.
+!path Bleeding from a neck with a fistula
+Think | carotid blowout until proved otherwise, even if it has stopped
+Act | press firmly ; inflate the cuff ; call for help, blood and the vascular or interventional team ; go to theatre or angiography
+!!
 
 # Aftercare | Tube, calcium, swallow, voice.
 ## After the operation
-- Monitor the flap, the airway and the drains; humidify; chest physiotherapy; thromboprophylaxis.
-- Calcium, magnesium and phosphate daily at first; thyroxine as needed.
-- Feed by tube; start oral feeding when the repair is sound (later after radiotherapy), often after a contrast study.
-- Strictures: exclude recurrence by endoscopy and biopsy, then dilate repeatedly; revise surgically if dilatation fails (salivary bypass tubes and topical mitomycin C have been used).
-- Voice: tracheoesophageal speech is possible through skin, jejunal or gastric segments (all can vibrate); electrolarynx meanwhile.
+- **Intensive care** at first. Chest physiotherapy, humidified air, stoma care, clot prevention. Gastric pull-up patients need the most careful lung care.
+- **Flap:** hourly checks: colour, warmth, needle prick, Doppler.
+- **Antibiotics** for 24 hours (48 at most).
+- **Calcium, magnesium and phosphate** daily at first; thyroxine as needed.
+- **Feeding** through the tube from day 1, slowly, with the head up. Give a **proton pump inhibitor**.
+- **Drains:** look for saliva or milky fluid every day. They come out below about 20 ml a day (units vary).
+- **Salivary bypass tube:** take it out before the swallow test. Know where it is: it can slip down.
+- **Contrast swallow** from day 7 to 10 at the earliest, later after radiotherapy; water-soluble contrast first if a leak is likely. If sound, start clear fluids. Some surgeons wait a month.
+- **Voice:** electrolarynx at once; puncture and valve after healing (operation 25). Skin, jejunum and stomach can all vibrate.
+## Complications
+!table Complications
+Complication | Cause and prevention | What to do
+Hypocalcaemia (up to 45%) | Parathyroids removed or bruised | Measure daily; replace; reimplant at surgery
+Fistula (about a third) | Radiotherapy, tension, tight lower join, poor nutrition | Open, pack away from the carotid, feed by tube, muscle flap
+Wound breakdown (about 25%) | Irradiated skin, tight closure | Dressings, vascularised cover
+Flap failure | Vein kinked or compressed, clot | Early return to theatre; pectoralis as rescue
+Mediastinitis | Leak low in the neck or gastric join | Drain early, divert saliva
+Stricture (about 15%) | Ring-shaped scar at the lower join, weeks to months later or after radiotherapy | Endoscopy and biopsy for recurrence, then dilate; revision, bypass tube or topical mitomycin C if it returns
+Dysphagia without stricture | Jejunal contractions; slack bowel | Diet advice; revise a loop
+Regurgitation, early fullness | Stomach has lost its reservoir; narrow pylorus | Small meals, upright
+Chyle leak | Thoracic duct low on the left | Pressure, fat-free feed, re-explore if high output
+Late: stomal stenosis, hypothyroidism | Scar; gland removed or irradiated | Operation 24; thyroxine
+!!
+Overall in one large series: late complications 26%, permanent gastrostomy 16%, and a valve voice in 44%.
 ## Results
-Laryngopharyngectomy is the most effective treatment for advanced hypopharyngeal cancer; in a matched comparison it gave better locoregional control than chemoradiotherapy (82% against 64%) with similar survival.
+- At presentation about 57% have stage IV disease and about 20% cannot be resected. Distant metastases appear in up to 60% at some time.
+- Laryngopharyngectomy is the most effective local treatment for advanced hypopharyngeal cancer; in a matched comparison it gave better locoregional control than chemoradiotherapy (82% against 64%) with similar survival.
+## Alternatives
+- **Chemoradiotherapy, or induction chemotherapy then radiotherapy** for a working larynx: similar disease-free survival in selected patients, with surgery kept for salvage.
+- **Radiotherapy alone** does worse than surgery with radiotherapy.
+- **Partial pharyngectomy** (operation 48) for small tumours. **Palliative care** for unresectable disease.
+!update Current evidence
+**Salivary bypass tube.** In a meta-analysis of 580 laryngopharyngectomies there were fewer fistulas with the tube (odds ratio 0.46), but the difference did not reach significance (95% CI 0.18 to 1.18) (Marijić et al., *Cancers* 2021).
+**Antibiotics.** In clean-contaminated head and neck surgery, cefazolin, co-amoxiclav or ampicillin-sulbactam for 24 to 48 hours worked best; going on longer added nothing, and clindamycin gave more infections than ampicillin-sulbactam (odds ratio 2.73) (Vander Poorten et al., *Adv Ther* 2020).
+**Free jejunum today.** 22 patients: one flap lost, fistula in 27.3%, full oral diet in 68.2%, 5-year overall survival 26.9% (De Baets et al., *Front Surg* 2026).
+**Latissimus dorsi free flap.** 24 patients: no flap lost, one pharyngocutaneous fistula, 29% needed dilatation (Kinkhabwala et al., *Head Neck* 2024).
+!!
+- **See also:** [[t:hypoca|cancer of the hypopharynx]].
 
 # For the examination | What the examiner wants to hear.
+## Where the books differ
+!differ
+**Prevertebral fascia.** Myers treats any invasion as unresectable. Cummings accepts taking the fascia with the specimen if the muscle and bone behind are free. In staging, prevertebral fascia invasion is T4b.
+**Tracheoesophageal puncture.** Myers usually delays it; Cummings allows it at the same operation if the tract does not communicate with the wound.
+Current practice: take fascia that is only touched, abandon the resection for muscle or bone, and puncture later after a tubed repair.
+!!
 ## Viva essentials
 !exam What the examiner is looking for
-- **Indications** by subsite.
-- **The three steps:** mobilise the tube, cut above, cut below.
-- **Margins:** 2 cm superiorly, deep to the prevertebral fascia if needed, tracheal margin for subglottic spread.
-- **Reconstruction choices** and when to transpose a viscus.
-- **Calcium and thyroid** management; fistula management with the carotid in mind.
+- **Indications** by subsite, and why both necks are treated.
+- **The order:** outer tunnels, necks, thyroid, inner tunnels, hyoid, free the tube, cut above, trachea, oesophagus, margins, stoma, rebuild.
+- **Entry** above the hyoid on the side away from the highest tumour; **2 cm** mucosal margin because of submucosal spread.
+- **3 cm** of mucosa for primary closure; **15 cm** and the thoracic inlet decide between jejunum and stomach.
+- **Blood supply** of each flap: descending branch of the lateral circumflex femoral, radial, jejunal arcade, right gastroepiploic and right gastric, thoracoacromial.
+- **How to keep the lower join wide:** slit, tab, spiral seam, bypass tube.
+- **Calcium and thyroid** management; **fistula** management with the carotid in mind.
+- **T categories:** one subsite and 2 cm (T1), over 4 cm or a fixed hemilarynx or oesophageal mucosa (T3), prevertebral fascia or carotid (T4b).
 !!
 ## Common pitfalls
 !pit
-- Underestimating inferior submucosal spread.
+- Underestimating inferior submucosal spread, and finding the lower margin in the chest with no abdominal team.
+- Placing a gastrostomy before choosing the reconstruction.
+- A cannula in the forearm that was to be the flap.
 - Sacrificing recipient vessels during the neck dissection.
+- Dividing the trachea or oesophagus without a stay stitch.
 - A tight distal anastomosis.
+- Dividing the jejunal pedicle before the neck is ready.
 - Forgetting parathyroid reimplantation and calcium monitoring.
+- Forgetting the bypass tube inside the patient.
 !!

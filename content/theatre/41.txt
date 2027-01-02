@@ -1,93 +1,286 @@
-@src Cummings Otolaryngology, 8th ed.; figures from Myers, Operative Otolaryngology
-@stand Nasopharyngeal carcinoma is treated with radiation, so the nasopharyngectomy is a salvage operation, for the 5% to 10% whose tumour persists or returns in the nasopharynx. Through the nose, with the posterior septum removed, two surgeons can work in the narrow box 10 cm behind the nostril, taking the tumour off the prevertebral muscles while keeping away from the internal carotid, which lies just behind the Eustachian tube cushion. Chosen well, it cures more patients with fewer late effects than a second course of radiation.
+@src Myers, Operative Otolaryngology; Cummings Otolaryngology, 8th ed.
+@stand Nasopharyngeal carcinoma is treated with radiation, so nasopharyngectomy is a salvage operation, for the 5% to 10% whose tumour persists or returns in the nasopharynx. Through both nostrils, with the back of the septum removed, two surgeons can work in a narrow box 10 cm deep and lift the tumour off the skull base in one piece. The idea that makes it safe and complete: **get to bone above the tumour first, find the tough pharyngobasilar fascia, and follow it downwards,** while knowing at every moment where the internal carotid lies behind the Eustachian tube. Chosen well, it cures more patients with fewer late effects than a second course of radiation.
 
 # Operating note | The case on one page.
 ## The case at a glance
 !table Endoscopic nasopharyngectomy
  | Summary
-Indications | Residual or recurrent nasopharyngeal carcinoma (rT1 to rT2, selected rT3) confined to the nasopharynx, para-nasopharynx, posterior septum, medial parapharyngeal space and sphenoid floor
-Contraindications | Internal carotid involvement, skull base erosion and intracranial spread (relative in expert centres); distant metastases; extension to the pterygopalatine fossa, soft palate or beyond (relative)
-Alternatives | Lateral rhinotomy with medial maxillectomy, maxillary swing, transpalatal, Le Fort I or infratemporal approaches; robotic transoral or transnasal nasopharyngectomy; re-irradiation (IMRT, protons, brachytherapy)
-Work-up | MRI (depth, foramina, carotid), PET-CT (regional and distant), biopsy confirmation, plasma EBV DNA
-Position | Supine, head slightly flexed and turned; nasal decongestion; image guidance
-Tray | Endoscopes (0 and 30 or 45 degrees), endoscopic sinus and skull base set, high-speed drill, suction diathermy and bipolar, navigation, Doppler probe, packing; nasoseptal flap instruments
+Indications | Residual or recurrent nasopharyngeal carcinoma after radiotherapy: roof, back wall or floor with little lateral spread (rT1, rT2); limited sphenoid floor or clival bone in selected rT3, with navigation
+Contraindications | Internal carotid or cavernous sinus involvement; intracranial or major dural spread; infratemporal fossa or deep parapharyngeal extension (specialist centres only); distant metastases (relative); unfit for surgery
+Alternatives | Open: lateral rhinotomy with medial maxillectomy, maxillary swing, transpalatal (operation 43), facial translocation (operation 44); robotic (operation 42); re-irradiation (IMRT, protons, brachytherapy)
+Work-up | Biopsy, contrast MRI, PET-CT, plasma EBV DNA, CT angiogram if the tumour is lateral
+Anaesthesia | General, oral tube led away from the surgeon; flexible intubation for trismus, temporary tracheostomy if severe; warming blanket; mean arterial pressure about 65 mmHg or above
+Position | Supine, head on a ring, neck slightly **extended**, navigation registered
+Antibiotics | Guided by the nasal culture taken before surgery, otherwise cover for a clean-contaminated nose; repeated during a long case
+Tray | 4 mm endoscopes (0 and 30 or 45 degrees), sinus and skull base sets, tru-cut forceps, curettes, Kerrison rongeurs, cutting and diamond burrs, needle-tip diathermy or contact diode laser on an angled applicator, suction diathermy, bipolar, Doppler probe, flap instruments, packs, Foley catheter
+Blood | Cross-matched red cells available
 !!
 ## Consent
 !consent What to tell the patient
 - **Purpose:** to remove a recurrence after radiotherapy; a second course of radiation carries more risk of brain, nerve and carotid damage.
-- **Bleeding,** including the rare but catastrophic carotid injury.
-- **Crusting** and nasal discharge for weeks to months; regular nasal cleaning.
-- **Headache,** ear fluid and hearing loss, numbness, nerve palsies.
-- **Exposed bone** that may become infected or necrotic (osteoradionecrosis), and a CSF leak.
-- **Positive margins** needing further treatment; recurrence elsewhere.
+- **Bleeding,** including the rare but catastrophic carotid injury, at surgery or weeks later.
+- **Crusting** and discharge for 3 to 6 months, with daily washing and weekly cleaning in the clinic at first.
+- **Brain and its lining:** CSF leak, meningitis, air or blood inside the skull (rare).
+- **Exposed bone** that may become infected or die (osteoradionecrosis).
+- **Headache** that may last; ear fluid and hearing loss (grommet); facial numbness, nerve palsies.
+- **Change of plan:** an open approach if the tumour is larger than it looked, positive margins needing more treatment, recurrence elsewhere.
 !!
 ## Before you start
-- Restage with MRI (and PET-CT): the depth of invasion and relation to the carotid decide the approach.
-- Exclude neck and distant disease (lungs, liver, bones).
-- Results follow the rT category: best for rT1; rT3 (clival erosion) is usually beyond complete clearance.
-- Plan a nasoseptal flap from the opposite side if the defect is one-sided.
+### The history
+1. **Who is at risk.** Southern Chinese, South-East Asian and **North African** populations. Most tumours arise in the fossa of Rosenmüller, and the Epstein-Barr virus drives most of them.
+2. **Many recurrences are silent,** found on follow-up by a rising plasma EBV DNA. Others bring a blocked nose, bloodstained mucus, a blocked ear or a neck lump.
+3. **Warning signs of skull base disease:** constant headache, double vision (sixth nerve), facial numbness (fifth nerve).
+4. **The previous treatment:** radiation dose and dates, chemotherapy, operations. Diabetes, heart and lung disease, immune suppression, and blood thinners (changed only with the prescriber).
+### The examination
+1. **Endoscopy:** torus, fossa of Rosenmüller, roof, choana, lower limit. A recurrence may be only a **small swelling under intact mucosa**, so biopsy it under endoscopic view.
+2. **Both necks:** nodes, mobile or fixed.
+3. **Cranial nerves, ears, mouth opening.** Trismus changes the anaesthetic.
+4. **Mouth, pharynx and larynx** for a second primary.
+### Imaging and tests
+- **MRI with contrast** for depth, perineural spread, the clivus, parapharyngeal space, retropharyngeal nodes and the carotid. **PET-CT** for neck, lungs, liver and bone. CT adds bone detail when needed.
+- **The line on MRI:** tumour medial to the carotid with a clear plane of fat can be done through the nose. In one series a margin under 5 mm from the carotid was counted as carotid invasion; such patients need a **balloon occlusion test** and a skull base team.
+- **Treat sinusitis first:** it is common after radiotherapy. Culture the pus, give at least 7 days of the right antibiotic, and wash the nose several times a day.
+- **Plan the cover:** is there a septal flap pedicle outside the tumour?
+!im es59 | A small carcinoma of the nasopharynx (arrows) on MRI: confined to the side wall, the sort of volume that suits this operation if it recurs.
+!im dk514_4 | The opposite case: tumour (arrows) through the lateral wall into the parapharyngeal space, with a node. This is beyond a simple endoscopic resection.
 
 # Anatomy you must see | A narrow, deep box.
-## The landmarks
-- **Distance:** about 10 cm from the nasal vestibule to the nasopharynx.
-- **Internal carotid artery:** just posterior and lateral to the Eustachian tube cushion (torus tubarius); the lateral limit of a safe resection.
-- **Fossa of Rosenmüller**, the commonest site of recurrence, behind the torus.
-- **Roof:** the sphenoid floor and vomer; **floor:** the soft palate.
-- **Deep:** pharyngobasilar fascia, then the prevertebral (longus) muscles, the deep margin.
-!mf 1 | A recurrent tumour (circled) in the nasopharynx.
+## The walls
+- **Size:** about 4 cm wide and 2 cm from front to back, some **10 cm from the nostril**.
+- **Roof:** sphenoid floor and upper clivus; the vomer meets it in the middle.
+- **Back wall:** lower clivus and the front of the atlas, covered by longus capitis.
+- **Side wall:** medial pterygoid plate, and the Eustachian tube with its cushion (torus tubarius).
+- **Fossa of Rosenmüller:** the pocket behind and above the torus, the commonest site of tumour and of recurrence.
+- **Floor:** the upper surface of the soft palate.
+!anat s204_14 s204_15 | The nasopharynx from the side, and through a left nostril: torus, fossa of Rosenmüller behind it, back of the septum, soft palate below.
+## The fascia
+The **pharyngobasilar fascia** is a thick white sheet that hangs the pharynx from the basisphenoid and the medial pterygoid plate. It resists tumour and is the natural deep plane. Behind it come the prevertebral fascia and longus muscles. High on the side it has a gap, the **sinus of Morgagni**, through which the Eustachian tube and levator pass: the weak point for spread into the parapharyngeal space.
+!anat ns205_5 | The fascia (green) between skull base and superior constrictor, with the gap for the tube.
+## The artery
+The **internal carotid** lies behind and lateral to the torus, in the fat beyond the fossa of Rosenmüller. Above, the cartilaginous tube points towards the foramen lacerum, where the artery turns into the skull. Radiation weakens its wall and sticks it to its surroundings.
+!im dk4_148_1 | CT with contrast at the level of the atlas: internal carotid (straight arrows) and jugular vein in the carotid space, one finger's breadth from the throat wall. Measure this gap on your own patient.
+!mf 119:12 | The skull base from below: the line of the Eustachian tube (pale arrow) runs beside the petrous carotid (red arrow). Follow the tube too far and you arrive at the artery.
 
-# The operation, stage by stage | Open the box, take the floor, roof and wall.
-## Access
-Decongest; remove the **posterior septum** (the key to vision and two-surgeon access), and, depending on site and size, the medial maxillary wall. Raise a nasoseptal flap from the opposite side first if one will be used.
-## Define the resection
-Open the sphenoid face to see the sphenoid floor and orient yourself; mark the margins around the tumour with diathermy.
-!mf 2 | The tumour exposed below the sphenoid sinus orifice (circled).
-## Resect
-Take the **roof** of the nasopharynx and drill away the **vomer**; carry the deep plane through the pharyngobasilar fascia to include at least the **prevertebral muscles**; laterally stop at the torus and Eustachian tube cushion unless the tube must go, keeping the carotid in view on navigation. Send frozen sections from the margins.
-!mf 3 | The defect after resection: the pharyngobasilar fascia exposed below the sphenoid orifice.
+# The operation: endoscopic nasopharyngectomy | From bone above, down the fascia.
+## Position and prepare the nose
+1. **Oral tube** taped to the corner away from you; eyes visible; head on a ring, neck slightly extended.
+2. **Register navigation** and check it on the septum and the choana.
+3. **Decongest for 15 minutes** with cottonoids soaked in 1:100,000 adrenaline, both sides.
+4. **Inject** 1% lidocaine with 1:80,000 adrenaline under the septal mucoperichondrium, into the middle and inferior turbinates, and around the tumour.
+5. **Inspect again** with the rigid scope and draw the limits: above, below, across the midline, on to the torus.
+!mf 1 | A recurrence (circled) in the right fossa of Rosenmüller, seen at the start of the operation.
 !see What you should see
-- The prevertebral muscles as the floor of the defect, the sphenoid floor and vomer removed above, and clear frozen-section margins.
+- A pale, shrunken nose and the whole tumour outline, matching the MRI.
 !!
-## Close
-Pack the cavity with antiseptic gauze for at least a week, or for a one-sided defect lay the contralateral nasoseptal flap (on its sphenopalatine pedicle) over the bed for faster healing and less crusting.
-!mf 4 5 | The defect at the end of the resection, and the healed nasopharynx at follow-up.
-!fig cu95-6 | A recurrent nasopharyngeal carcinoma filling the postnasal space, the situation in which open approaches are needed if it extends beyond the limits for endoscopic resection.
+!danger No forced low pressure
+Keep the mean arterial pressure at about 65 mmHg or above. Head-up tilt, good decongestion and patience give a dry field; an irradiated carotid and brain do not forgive hypotension.
+!!
+## Make room: septum, turbinates, maxilla
+1. **Save a flap first.** If you will use the septum for cover, raise it now from the side opposite the tumour (see the next operation) and park it out of the way.
+2. **Remove the back of the septum:** cut the mucosa vertically, dislocate the bone from the cartilage, take out the posterior bony septum and the vomer down to the nasal floor and back to the sphenoid rostrum with through-cutting forceps and drill.
+3. **Two nostrils, four hands:** scope and suction through one side, dissector and drill through the other.
+4. **Trim** the lower half of the middle turbinate and the back of the inferior turbinate on the tumour side if they block the view.
+5. **Lateral tumour:** add an endoscopic medial maxillectomy on that side (operation 106).
+!see What you should see
+- The whole box in one view: both tubal openings, the roof, the back wall and the upper surface of the palate.
+!!
+!danger Small exposure is the commonest mistake
+If instruments clash, stop and take more septum, turbinate or maxillary wall before touching the tumour.
+!!
+## Cut above the tumour and open the sphenoid
+1. **Cutting tool:** needle-tip diathermy, or a continuous-wave contact diode laser on an angled applicator.
+2. **Start in the sphenoethmoidal recess** on the tumour side. Cut down to bone.
+3. **Carry the cut across:** from the septum, above the roof of the nasopharynx, to the fossa of Rosenmüller of the same side.
+4. **Find the sphenoid ostium,** widen it medially, and remove the front wall and rostrum (operation 110).
+!mf 2 | The upper cut. The circle marks the **sphenoid opening**, the landmark above; the arrow points to the tumour hanging below it.
+!see What you should see
+- The sphenoid sinus open above you, with the roof of the nasopharynx as a shelf of bone between you and the tumour.
+!!
+!senior Senior's pearl
+Once the sphenoid is open you can no longer get lost. Its floor is the roof of your specimen.
+!!
+## Remove the floor of the sphenoid and find the fascia
+1. **Peel the mucosa** off the front of the sphenoid, from above downwards.
+2. **Take the sphenoid floor** with a Kerrison rongeur and a cutting burr, staying in the midline between the carotid prominences.
+3. **Push the mucoperiosteum down** as far as the **sphenoclival junction**.
+4. **Meet the pharyngobasilar fascia:** tough, white, stuck to bone. Free its attachment with diathermy or laser on the bone.
+!mf 3 | The line of the pharyngobasilar fascia below the sphenoid opening (circled). From here downwards it becomes the deep face of the specimen.
+!see What you should see
+- White fascia coming away with the tumour, and clean clival bone behind it.
+!!
+!danger Off the midline is the carotid
+In the sphenoid the paraclival carotids stand on each side. Use the diamond burr, navigation and the Doppler probe before drilling laterally.
+!!
+## Set the lateral margin
+1. **Check the artery** on navigation and by Doppler.
+2. **Cut along the back edge of the Eustachian tube opening** with diathermy.
+3. **Small central tumour:** stop here; the torus stays.
+4. **Tumour in the fossa of Rosenmüller:** go on to the cartilaginous tube and divide it, well lateral of the tumour but **medial to the carotid**.
+5. **More room:** drill the base of the medial pterygoid plate.
+6. **Cut mucosa down to bone** and lift it medially. Send the lateral margin for frozen section now, while you can still go further.
+!see What you should see
+- A cut ring of pale tubal cartilage, soft fat beyond it, and a pulsation on the Doppler lateral to your line.
+!!
+!danger Lateral to the tube
+Blunt spreading and blind diathermy in this fat is how the carotid is torn. Sharp cuts, under vision, medial to the signal.
+!!
+## Complete the ring
+1. **Vertical cut** on the tumour side from the roof to below the tumour.
+2. **Far side:** down the medial edge of the opposite tubal opening. The opposite fossa of Rosenmüller is usually included.
+3. **Lower cut** across the back wall level with the upper surface of the soft palate.
+!see What you should see
+- One continuous cut edge round the tumour, every part of it in normal mucosa.
+!!
+## Lift off the specimen
+1. **Pull it forwards and down,** dividing what holds it in the plane of the **pharyngobasilar fascia**.
+2. **Deeper tumour on MRI,** or fascia that is stuck or breached: take longus capitis and the prevertebral fascia with it, down to clivus and atlas.
+3. **Deliver** through the mouth or nose in one piece and pin it out with its edges named.
+!see What you should see
+- The deep face of the specimen covered everywhere by white fascia or by muscle, with no tumour showing.
+!!
+## Clear the bone and the margins
+1. **Drill the clivus and the sphenoid ridge** with a cutting burr to take the last soft tissue and a layer of bone; the upper medial pterygoid plate too if it is close.
+2. **Frozen sections** of mucosa all round, tubal stump, deep muscle and any suspicious marrow.
+3. **Go on** until they are clear, or until carotid or dura says stop.
+4. **Mark what is left** with clips, if anything, for the radiotherapist.
+!see What you should see
+- White, bleeding bone without soft tissue, and a list of clear margins.
+!!
+## Stop the bleeding and finish
+1. **Sphenopalatine branches** are the usual bleeders: bipolar or clip at the back of the turbinate and above the choana. Bone wax or a diamond burr for marrow.
+2. **Look for a CSF leak** in the clivus and sphenoid. Repair it now (operation 116).
+3. **Small bed:** leave it raw. It grows over from the edges in about 3 months.
+4. **Large bed, bare bone or exposed artery:** cover it with vascularised tissue.
+5. **Pack** with ribbon gauze or a nasal pack, held by a Foley balloon behind it, and record each pack on the chart.
+!mf 4 | The raw bed at the end: the back wall cleared across, with no cover.
+!see What you should see
+- A dry cavity for several minutes at a normal blood pressure, before the pack goes in.
+!!
+
+# The operation: nasoseptal flap cover | Live tissue on irradiated bone.
+## Decide and raise
+Use it for bare clivus or atlas after high-dose radiation, a CSF leak, or a second operation. Full harvest is in operation 124; this is what differs.
+1. **Opposite side to the tumour.** The pedicle on the same side is usually lost in the margin.
+2. **Check it is alive:** both pedicles lie in the old radiation field. Healthy mucosa bleeds when cut.
+3. **Cut all edges before you lift:** lower cut across the top of the choana and along the septum-floor junction, upper cut from the sphenoid ostium forwards 1 cm or more below the olfactory cleft, and a vertical front cut.
+4. **Raise under the perichondrium** and park it in the opposite maxillary sinus or nose while you resect.
+!mf 124:3 | The flap and its cuts (dashed). The feeding artery (PNA) enters between the choana and the sphenoid ostium (SO): keep this bridge.
+!see What you should see
+- A mobile sheet of mucosa with a pink, bleeding edge, hinged at the lower sphenoid.
+!!
+!danger The posterior septectomy can kill the flap
+Lift the mucosa off the bone first, then remove bone. Never cut across the bridge above the choana.
+!!
+## Lay it and hold it
+1. **Strip all mucosa** from under the flap area.
+2. **Raw side to bone,** no fold, no twist at the pedicle, edges on bare bone.
+3. **Not enough?** Add a free mucosal graft from the turbinate or nasal floor. If the carotid is exposed, use a bulkier flap such as temporalis.
+4. **Support** with gelatin sponge, then a pack.
+!mf 124:4 | A nasoseptal flap (asterisks mark its edge) laid over a skull base defect, with its pedicle turned without a kink.
+!see What you should see
+- Mucosa flat on bone everywhere, still pink with the pack pressing lightly.
+!!
+
+# Other techniques | How far the nose can take you, and when to open the face.
+## Wider endoscopic resections
+!table Types of transnasal resection (Shanghai classification)
+Type | Reaches | For
+I | Midline: nasopharynx, sphenoid, clivus | rT1, midline rT3
+II | Upper parapharyngeal space and tube, through the maxillary sinus and pterygopalatine fossa, following the vidian nerve to the carotid | rT2
+III | Infratemporal fossa, middle fossa floor, cavernous sinus region | Lateral rT3, extracranial rT4
+IV | With resection of the internal carotid, after a balloon occlusion test | Selected rT4
+!!
+Types III and IV belong to skull base centres. A temporalis muscle flap is advised when the carotid has been laid bare.
+## Open alternatives
+- **Lateral rhinotomy with medial maxillectomy** (operation 106): for slightly larger tumours or pterygopalatine extension; preserves the infraorbital nerve, marsupialises the nasolacrimal duct, removes the lower middle turbinate and posterior septum. No palatal split or fistula and little trismus, but headache for about a month, prolonged crusting and local bone necrosis.
+- **Maxillary swing (Wei, 1991; operation 43):** Weber-Ferguson incision; the maxilla swung laterally on its cheek flap; wide access to the pterygopalatine space and control of the carotid; a palatal split risks fistula; a free flap covers the carotid. The most used open approach.
+- **Robotic** transoral or transnasal nasopharyngectomy (operation 42): magnified views and reach into tight spaces, with reported long-term results.
+- **Neck recurrence:** radical (often extended) neck dissection, with a pectoralis major flap to protect the carotid.
+!fig cu95-6 | A recurrent carcinoma filling the postnasal space. Size alone does not exclude an endoscopic resection, but the lateral limit on MRI does.
+!fig cu95-9 | The maxillary swing: skin, maxilla and hard palate rotated laterally in one block to expose the nasopharynx.
 
 # When it goes wrong | Drills.
 ## Crisis drills
 !path Carotid injury
-Act | pack firmly with the largest available packing ; call for help ; maintain blood pressure and cross-match
-Then | interventional radiology for balloon occlusion or stent ; neurological monitoring
+Act | pack firmly with the largest available packing (or crushed muscle) ; second suction, call for help and blood ; keep the blood pressure normal: the brain on that side depends on it
+Do not | burn or clip blindly
+Then | straight to interventional radiology for a stent or occlusion ; neurological monitoring ; repeat angiogram later for a false aneurysm
 !!
 !path Positive margin on frozen section
 Act | re-resect if safe
-Then | if not, mark with clips for postoperative re-irradiation or chemotherapy
+Then | if not, mark with clips for postoperative re-irradiation or drug treatment
 !!
-## Complications
-Bleeding, carotid injury, crusting and prolonged nasal clearance, headache (about a month after open lateral rhinotomy), otitis media with effusion, CSF leak, osteoradionecrosis of exposed bone, cranial nerve palsy.
+!path CSF leak
+During surgery | find it, clean the edge, multilayer repair under a vascular flap
+After surgery | clear drip, salty taste ; test for beta-2 transferrin or beta-trace protein ; head up, no nose blowing ; early repair ; treat suspected meningitis before you image
+!!
+!path Drowsy or worsening headache on the ward
+Think | tension pneumocephalus, intracranial bleed, meningitis
+Act | no mask ventilation or positive pressure through the nose ; flat or slightly head up, oxygen by face tent ; antibiotics if meningitis is possible, then CT ; neurosurgeon
+!!
+!path Foul crusts, deep pain or a herald bleed months later
+Think | osteoradionecrosis, infection on the carotid, recurrence
+Act | admit ; CT angiogram before you touch the crust ; culture and biopsy ; debride and cover with vascularised tissue
+!!
 
 # Aftercare | Nasal care and surveillance.
 ## After the operation
-Remove packing at about a week; saline douching; regular endoscopic clearance of crusts; MRI and endoscopy surveillance with biopsy of anything suspicious, because recurrences found early are those that can be salvaged.
-## Open alternatives
-- **Lateral rhinotomy with medial maxillectomy:** for slightly larger tumours or pterygopalatine extension; preserves the infraorbital nerve, marsupialises the nasolacrimal duct, removes the lower middle turbinate and posterior septum. No palatal split or fistula and little trismus, but headache for about a month, prolonged crusting and local bone necrosis.
-- **Maxillary swing (Wei, 1991):** Weber–Ferguson incision; the maxilla swung laterally on its cheek flap; wide access to the pterygopalatine space and control of the carotid; a palatal split risks fistula; a free flap covers the carotid. The most used open approach.
-- **Robotic** transoral or transnasal nasopharyngectomy: magnified views and reach into tight spaces, with reported long-term results.
-- **Neck recurrence:** radical (often extended) neck dissection, with a pectoralis major flap to protect the carotid.
-!fig cu95-9 | The maxillary swing: skin, maxilla and hard palate rotated laterally en bloc to expose the nasopharynx.
+1. **First days:** high-dependency bed; watch for bleeding, a change in consciousness, neck stiffness, clear drip.
+2. **Packs:** after a simple raw bed, pack and balloon come out at **24 to 48 hours**. Where a flap has to stick, keep them longer: about a week in published flap series and in Cummings.
+3. **Antibiotic** while packed or as the culture directs; the book gives at least 3 days.
+4. **Home** on about the third day if the nose is dry.
+5. **Warm saline douches every day,** and endoscopic cleaning every week until the surface is healed, usually 3 to 6 months.
+6. **No nose blowing** or flying until you have confirmed healing if the skull base was opened.
+7. **Surveillance:** endoscopy every 3 months and MRI every 6 months in the first year, then less often, with plasma EBV DNA. Biopsy anything new, because recurrences found early are those that can be salvaged.
+!mf 5 | The same region 3 months later: smooth, healed mucosa and no tumour.
+## Complications
+!table Complications
+Complication | Cause and prevention | What to do
+Bleeding | Sphenopalatine branches; carotid | Meticulous haemostasis; drill above
+Crusting, infection | Irradiated, dry mucosa | Douches, weekly cleaning
+Osteoradionecrosis | Bare irradiated bone | Cover large beds; debride and flap
+CSF leak, meningitis, pneumocephalus | Drilling roof and clivus | Immediate repair; drills above
+Middle ear effusion | Tube divided | Ventilation tube
+Chronic headache | Raw clivus, infection, recurrence | Exclude necrosis and tumour, then treat pain
+Trismus, facial numbness | Pterygoid and V3 dissection in wide resections | Jaw exercises
+Nerve palsy | Lateral dissection or tumour | Examine before and after
+!!
+## Prognosis
+It follows the recurrent T stage, margins, spread to the parapharyngeal space, dura, and the adjuvant treatment given. In the book author's series 5-year survival was 49% for all stages together; a series of 92 selected rT1 and rT2 patients reached 78%. rT3 disease of the clivus is often beyond complete clearance, so only limited bone disease is chosen.
+!update Current evidence
+**Surgery or re-irradiation?** In a randomised trial of 200 patients with resectable local recurrence, 3-year survival was 85.8% after endoscopic nasopharyngectomy and 68.0% after IMRT; severe late radiation effects were 13% against 37% (Liu et al., *Lancet Oncol* 2021).
+**Extended resections.** In 101 patients graded by type, 16% had positive margins, and margin status, T stage and type of resection predicted outcome. Massive late bleeding occurred in 11 and killed 6, most of them after type III surgery covered only by a septal flap (Liu Q et al., *Front Oncol* 2021).
+**Advanced recurrence.** Among 120 patients, 13% developed necrosis of the nasopharynx and 15 later died of carotid bleeding. The vidian nerve and the Eustachian tube were the landmarks for the artery (Li et al., *Front Oncol* 2021).
+**Irradiated septal flaps do work,** though not always: in 72 operations for radiation necrosis, 78% of flaps survived (Zou et al., *Cancer Commun* 2018).
+!!
+- **See also:** [[t:npc|nasopharyngeal carcinoma]], [[t:skullbase|skull base surgery]], [[t:csf|CSF leak]].
 
 # For the examination | What the examiner wants to hear.
+## Where the books differ
+!differ
+Myers uses the pharyngobasilar fascia as the deep margin, because tumour seldom crosses it. Cummings asks for the prevertebral muscles as well. Current practice: read the depth on MRI. Mucosal disease comes off on the fascia; anything deeper takes longus capitis and bone, guided by frozen section.
+!!
+!differ
+Myers advises lowered blood pressure and an antibiotic with good CSF penetration, naming clindamycin. Current practice: no deliberate hypotension (mean arterial pressure about 65 mmHg or above), and the antibiotic is chosen from the culture and local policy, since clindamycin enters CSF poorly.
+!!
 ## Viva essentials
 !exam What the examiner is looking for
 - **Indications:** salvage of local recurrence; who is suitable (rT stage, carotid, skull base).
 - **Endoscopic limits** and the open alternatives (lateral rhinotomy, maxillary swing).
-- **Key steps:** posterior septectomy, roof and vomer, prevertebral muscles as the deep margin, frozen sections.
-- **The carotid** behind the torus.
-- **Why surgery over re-irradiation** (temporal lobe necrosis, myelitis, trismus, cranial neuropathy, carotid rupture).
+- **Key steps in order:** posterior septectomy, upper cut, sphenoid and its floor, fascia, lateral margin and tube, medial and lower cuts, clivus, frozen sections.
+- **The carotid** behind and lateral to the torus; Doppler and navigation before every lateral step.
+- **Sinus of Morgagni:** what passes through and why tumour escapes there.
+- **Why surgery over re-irradiation** (temporal lobe necrosis, myelitis, trismus, cranial neuropathy, carotid rupture), with the trial figures.
+- **Why not every bed needs a flap,** and why the opposite septal pedicle is used.
+- **EBV DNA** in follow-up; biopsy even when the mucosa looks intact.
 !!
 ## Common pitfalls
 !pit
 - Inadequate access without a posterior septectomy.
-- A shallow deep margin short of the prevertebral muscles.
+- Starting at the tumour instead of on bone above it.
+- A shallow deep margin: mucosa only, without fascia.
 - Dissecting lateral to the torus without knowing where the carotid is.
+- Cutting the flap pedicle during the septectomy.
+- Operating through untreated sinusitis.
+- Pulling crusts off a painful, bleeding bed without an angiogram.
 !!

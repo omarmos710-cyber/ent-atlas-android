@@ -1,112 +1,304 @@
-@stand Percutaneous dilatational tracheostomy is done at the bedside in intensive care: a needle, a guidewire and a single tapered dilator replace the dissection of an open tracheostomy, with a bronchoscope watching from inside the trachea. It is quick and leaves a small, clean stoma, but it depends on a palpable, normal neck. The ENT surgeon is called when the neck is not normal, or when something goes wrong: a lost airway, bleeding or a misplaced tube.
+@src Myers, Operative Otolaryngology; Cummings Otolaryngology, 8th ed.
+@stand Percutaneous dilatational tracheostomy is done at the bedside in intensive care: a needle, a guidewire and a single tapered dilator replace most of the dissection of an open tracheostomy, while a bronchoscope watches from inside the trachea. It is quick, needs no diathermy, spares a very sick patient the trip to theatre, and leaves a small, tight, clean stoma. Two ideas make it safe: **it is only for a neck you can feel**, and **force is never the answer: resistance means something is wrong**. The ENT surgeon does it, and is also called when the neck is not normal or something has gone wrong: a lost airway, bleeding or a misplaced tube.
 
 # Operating note | The case on one page.
 ## The case at a glance
 !table Percutaneous dilatational tracheostomy
  | Summary
-Indications | Intubated adults in intensive care needing prolonged ventilation or airway toilet; can be done in obesity and after a previous tracheostomy by experienced operators
-Contraindications | Cricoid not palpable above the sternal notch; midline neck mass or large goitre; high innominate artery; high ventilatory requirements (PEEP above 10, FiO2 above 70%); uncorrected coagulopathy; unstable cervical spine; children; emergency airway (do a cricothyroidotomy or open tracheostomy)
-Setting | ICU, with an anaesthetist or intensivist at the head managing the tube and bronchoscope
-Anaesthesia | General (sedation and paralysis), FiO2 1.0
-Tray | Percutaneous kit (introducer needle, J-wire, 14F dilator, guiding catheter, single tapered dilator), tracheostomy tube with loading dilator, bronchoscope, open tracheostomy set on standby, ultrasound
+Indications | **Adult, already intubated, in a monitored bed** (intensive care, coronary care, recovery), who needs a tracheostomy: expected intubation beyond about 10 days, prolonged ventilation (stroke, respiratory failure), airway toilet, upper airway obstruction that has been secured by a tube. Obesity and an earlier tracheostomy are not bars in experienced hands
+Do not do it | Cricoid not palpable above the sternal notch; midline neck mass or large goitre; high innominate artery in the field; children; emergency or unsecured airway (do a cricothyroidotomy or open tracheostomy); unstable cervical spine or a neck that cannot extend
+Think twice | High ventilatory needs (PEEP above 10, high FiO2: see "Where the books differ"); INR that cannot be brought to 1.5 or less, platelets that cannot be raised to 50,000; infection, radiotherapy or trauma at the site; raised intracranial pressure; an inexperienced team
+Setting | Bedside, with four people: operator, endoscopist, nurse for drugs, anaesthetist or respiratory therapist for the ventilator
+Anaesthesia | Intravenous sedation and analgesia (midazolam, fentanyl, propofol) with or without a muscle relaxant; oxygen 100%; topical lidocaine in the trachea; lidocaine with adrenaline in the skin
+Position | Supine, neck extended over a pillow, head of the bed up about 30 degrees if the blood pressure allows
+Monitoring | ECG, blood pressure, oximetry, **continuous capnography**
+Antibiotics | None: the stoma is colonised within 24 to 48 hours whatever you give, and antibiotics only select resistant organisms
+Tray | Kit (16G needle, J-wire, 14F dilator, guiding catheter, single tapered dilator, loading dilators), tube with inner cannula, scalpel, curved haemostat, scissors, needle holder, non-absorbable suture, gel, bowl of saline, three 10 ml syringes, bronchoscope with screen, ultrasound; **open tracheostomy set and intubation trolley in the room**
 !!
 ## Consent
 !consent What to tell the patient or family
-- **Bleeding,** usually minor; rarely major vessel injury.
-- **Loss of the airway** during the procedure (accidental extubation), needing reintubation or conversion to open tracheostomy.
-- **False passage** or a tube outside the trachea; **posterior tracheal wall** or oesophageal injury.
-- **Pneumothorax,** surgical emphysema.
-- Later: **stoma infection,** tracheal stenosis, scarring.
+- **Why:** comfort, less sedation, easier weaning and nursing. The voice is lost while the cuff is up.
+- **Bleeding**, usually minor; rarely injury to a major vessel.
+- **Loss of the airway** during the procedure (accidental extubation), needing reintubation or an open tracheostomy.
+- **False passage** or a tube outside the trachea; injury of the back wall of the trachea or the oesophagus.
+- **Pneumothorax** and air under the skin.
+- Later: **stoma infection, tube falling out or blocking**, narrowing of the windpipe, a scar.
+- Overall about 1 in 10 has some complication; most are small.
 !!
 ## Before you start
-Palpate the neck with the head extended: thyroid and cricoid cartilages, sternal notch, and enough space between them. Ultrasound shows the trachea, the isthmus and any vessels in the path. Correct clotting, preoxygenate, and check the open set is ready.
+### The history
+- Why is the patient intubated, and will they really still need it in a week? Which organs are failing?
+- **Neck:** trauma, surgery, radiotherapy, previous tracheostomy, goitre, midline mass. Recent thoracotomy or sternotomy.
+- **Spine:** stable or not.
+- **Drugs that affect clotting**, including herbal products. Change anticoagulants or antiplatelets only with the prescriber's agreement.
+### The examination
+1. Extend the neck and feel **thyroid cartilage, cricoid and sternal notch**. Are they in the midline? If not, why?
+2. Is there room between cricoid and notch? A low cricoid (kyphosis, old age) makes it hard; a cricoid at the notch means open surgery.
+3. Feel for a pulse in the notch: a **high innominate artery** is a reason for theatre.
+4. Judge the thickness in front of the trachea. A BMI above 30 means more complications and a longer tube.
+!fig cu7-2 | A screening chart: who should go straight to open surgery (ST), who needs bronchoscopic guidance (PDTa), and who has an easy neck (UaPDT, unassisted).
+### Tests
+- **Ultrasound of the neck**, every time if you have it: midline, depth of the trachea, isthmus, and any artery or vein in the path.
+- Chest radiograph: tracheal shift, lungs.
+- Haemoglobin, INR, prothrombin and partial thromboplastin time, platelets. Aim for INR 1.5 or less and platelets of 50,000 or more. Blood loss is small: a crossmatch or transfusion is not routine unless haemoglobin is about 7 g/dl or less.
+!im dk256_3 | Sagittal MRI of a large goitre running from the neck into the chest and pushing the trachea back: a neck for open surgery in theatre, not for a needle.
+!pearl When clotting cannot be corrected
+Liver failure or essential anticoagulation is not always a reason to go open. The small cut, blunt dissection and tight tube press on the wound, so many teams prefer the percutaneous route here, with ultrasound and the consultant's hands.
+!!
+
+# Anatomy you must see | Cricoid, rings and what crosses them.
+## Landmarks and the path of the needle
+- **Cricoid cartilage:** the lowest structure you can feel as a full ring. Everything is measured from its lower border.
+- **Target:** the midline space between rings **2 and 3**. Between 1 and 2 is the highest acceptable. Never touch the cricoid: subglottic stenosis.
+- **Layers:** skin, fat, the midline between the strap muscles, pretracheal fascia, trachea.
+- **Thyroid isthmus** lies over rings 2 to 4. It is not divided, and may be pierced or pushed aside.
+- **Anterior jugular veins** run on each side of the midline; a cross branch can lie in the path.
+- **Innominate artery** crosses the trachea low down: stay high.
+- **Back wall:** soft membrane with the oesophagus directly behind.
+!anat s263_50 | Mark the neck like this before you start: thyroid cartilage, cricothyroid membrane, cricoid, sternal notch.
+!anat dl_trachea | The trachea from the front: isthmus across it, recurrent nerves at the sides, oesophagus behind.
+!im dk4_250_2 | CT at the isthmus (straight arrow above the trachea): thyroid on both sides, veins in front. The needle must find the midline between them.
 
 # The operation, stage by stage | Needle, wire, dilator, tube.
-## Prepare
-Lay out the kit in order on a tray, load the tracheostomy tube onto its dilator, and extend the neck. Plan the incision one to two fingerbreadths below the cricoid.
-!mf 1 | Instruments laid out in order of use.
+## Team, tray and tube
+1. **Say who does what.** One named person holds the endotracheal tube from now to the end and does nothing else.
+2. **Lay out the instruments in the order of use**, from skin preparation to the finished tube.
+3. **Choose the tube:** 6 mm inner diameter with an inner cannula for most; 8 mm if secretions are thick and heavy; a **proximally extended** tube for a fat or deep neck.
+4. **Test the cuff**, slide the tube onto the matching loading dilator, and grease both.
+5. Check the open tracheostomy set, the laryngoscope and the suction.
+!mf 1 | The tray in order of use: skin preparation, local anaesthetic, knife, curved haemostat, needle on syringe, J-wire, 14F dilator, tapered dilator on its guiding catheter, and the tube on its loading dilator.
 !see What you should see
-- The cricoid and first tracheal rings felt clearly in the midline.
+- A tray you could use with your eyes closed, and a tube that runs smoothly on its dilator.
 !!
-## Incise and spread
-Make a 1.5 to 2 cm horizontal skin incision and spread the fat and strap muscles bluntly in the midline with a curved clamp, without touching the thyroid isthmus. Feel the rings again.
+## Sedate, position and infiltrate
+1. **Deepen sedation**, give a relaxant if used, and set oxygen to 100%. This is safe only because **no diathermy** is used.
+2. **Extend the neck** over a pillow and bring the patient to your side of the bed.
+3. **Scan with ultrasound**: midline, rings, vessels.
+4. **Clean and drape** as for an open tracheostomy.
+5. **Mark the incision** one to two fingerbreadths below the cricoid.
+6. **Infiltrate** with 1% or 2% lidocaine and adrenaline 1:100,000.
 !see What you should see
-- The anterior tracheal wall palpable at the base of the wound.
+- Cricoid, rings 1 and 2 and the sternal notch marked in one straight midline.
 !!
-## Withdraw the tube under bronchoscopy
-The anaesthetist suctions the endotracheal tube, instils lidocaine, loosens the ties, passes the bronchoscope to the tube tip, deflates the cuff and withdraws tube and scope together until the light transilluminates the incision or your finger indentation is seen. Hold the tube firmly from now on.
+!danger If you need diathermy
+Converting to an open operation means a new fire risk. Bring the oxygen below 30%, or as low as the patient tolerates, and wait before any spark.
+!!
+## Incise and make the tunnel
+1. **Cut the skin** horizontally, **1.5 to 2 cm**: just long enough for the tube.
+2. **Spread fat and strap muscles** sideways with a curved mosquito forceps, in the midline, down to the trachea. Leave the isthmus alone.
+3. **Feel for the cricoid and the first two rings** with the fingertip.
+4. **Test the tunnel:** your index finger must go in and come out without dragging the skin.
 !see What you should see
-- The incision lit from inside, with the cuff just below the cords.
-!!
-!danger Accidental extubation
-The tube is now high, with a deflated cuff. One careless movement removes it. A named person holds the tube throughout and is ready to readvance it.
-!!
-## Puncture and pass the wire
-Insert the needle in the midline between the first and second or second and third rings, confirmed in the middle of the anterior wall on the bronchoscope. Pass the J-wire towards the carina, remove the needle and pass the 14F dilator over the wire.
-!mf 2 3 | The guidewire through the introducer needle, then the 14F dilator.
-!see What you should see
-- The needle entering at 12 o'clock between rings, the wire running down the trachea.
-!!
-## Dilate
-Wet the single tapered dilator and pass it with its guiding catheter over the wire in one smooth movement, following the curve, until the 36F mark is seen in the trachea; slight overdilatation helps. Expect some anterior wall collapse; a fractured calcified ring is not a concern.
-!mf 4 | The single tapered dilator advanced over the guiding catheter.
-!see What you should see
-- The dilator entering the lumen without tenting or tearing the posterior wall.
-!!
-## Insert the tube
-Remove the dilator and pass the tracheostomy tube on its loading dilator over the wire and catheter. Remove the loading dilator, catheter and wire, insert the inner cannula, inflate the cuff and ventilate. Confirm position with the bronchoscope through the tube and with capnography; then remove the endotracheal tube and secure the tracheostomy.
-!mf 5 | The tube passed over the guiding catheter and wire.
-!see What you should see
-- Carina seen through the tube, a normal end-tidal CO2 trace, and equal chest movement.
+- The front of the trachea under your fingertip at the bottom of a dry hole.
 !!
 !senior Senior's pearl
-Confirm with two methods: the bronchoscope down the new tube and a capnograph trace. Remove the endotracheal tube only when both are right.
+Most trouble with the dilator starts here, with a tunnel that is too tight. Spread more now and push less later.
 !!
-!senior Bronchoscope or not?
-The bronchoscope mainly protects the posterior wall and confirms the position; whether it lowers complications compared with an unassisted technique (needle about 2 cm below the top of the cricoid, in a patient with a palpable cricoid and trachea, an extensible neck, a normal thyroid and an easy intubation) is unproven. With low ventilatory needs, a laryngeal mask can replace the endotracheal tube for the bronchoscopy. An obese patient (complications about 15% against 8%, and most accidental decannulations) is often better served by an open tracheostomy with a Björk flap.
+## Withdraw the tube under vision
+1. **Suck out** the endotracheal tube and give **1 ml of 4% lidocaine** down it.
+2. **Loosen the ties now**, not before.
+3. **Pass the greased bronchoscope** through the swivel adapter until its tip is level with the end of the tube. Use a thin (paediatric) scope if the tube is 7.5 mm or smaller, or it cannot ventilate.
+4. **Let the cuff down partly.**
+5. **Draw tube and scope back together**, slowly, until the light shines through your wound or your finger is seen denting the trachea. Stop there, and reinflate the cuff if the leak is large.
+!see What you should see
+- On the screen: your finger denting the front wall, with the rings in view. In the neck: a red glow in the wound.
 !!
+!danger Accidental extubation
+The tube is now high with a soft cuff. One careless movement removes it. The person holding it does not let go, and can push it back at once.
+!!
+## Puncture the trachea
+1. **Hold everything like a pen.** Steady your hand on the neck.
+2. **Put the 16G needle**, on a syringe half full of saline, through the wound in the midline, between rings 2 and 3 (1 and 2 at the highest), aimed slightly towards the feet.
+3. **Pull on the plunger as you go:** bubbles mean trachea.
+4. **Look at the screen:** the tip must come in at 12 o'clock and **between** rings, not through one. If it does not, take it out and start again.
+!see What you should see
+- The needle tip in the middle of the front wall, with clear space behind it.
+!!
+!danger The back wall
+Stop as soon as you are in. If the needle has pricked the back wall, draw it back into the lumen and go on; don't pass a wire through it.
+!!
+## Pass the wire and the small dilator
+1. **Slide the J-wire** through the needle towards the carina until you feel it stop.
+2. **Take the needle out**, leaving the wire. One hand always holds the wire.
+3. **Pass the 14F dilator** over the wire, in and out, to open the hole.
+!mf 2 | The J-wire going through the needle into the trachea. The endotracheal tube has been drawn up above the puncture.
+!mf 3 | The 14F dilator passed over the wire.
+!see What you should see
+- The wire running down the trachea towards the carina, its curl in front of the back wall.
+!!
+!danger Lost the wire?
+Never push a dilator without one. Go back to the needle and start the puncture again.
+!!
+## Dilate once, with patience
+1. **Dip the tapered dilator** and its guiding catheter in saline: the coating becomes slippery.
+2. **Load them on the wire** in the right order: wire inside, catheter over it, dilator outside. The catheter must lead, so that the stiff dilator tip never meets the back wall alone.
+3. **Hold the dilator like a pen** and follow its curve down and in, in one smooth movement, until the **36F mark** is seen inside the trachea.
+4. **Overdilate a little**, working it gently in and out.
+5. Expect the front wall to dip in as it passes.
+6. **Calcified rings:** several short, gentle passes, not one big push. A ring may crack. Accept it, but never cause it by force: broken rings are one cause of late stenosis.
+!mf 4 | The tapered dilator, held like a pen, sliding over the wire and guiding catheter into the trachea.
+!see What you should see
+- The black mark inside the lumen, and the dilator curving down the airway without touching the back wall.
+!!
+!danger Resistance means stop
+Look for the cause: tunnel too tight (spread it), needle through a ring (puncture again between rings), calcified rings (short passes). Force makes a false passage.
+!!
+## Insert the tube
+1. **Take out the tapered dilator only.** Wire and guiding catheter stay in.
+2. **Slide the tube on its loading dilator** over them, with a gentle turn.
+3. **Expect two snags:** at the step between the dilator and the end of the tube, then at the cuff.
+4. If it will not go, don't push. Take it out, **dilate again and wider**, and try once more. Blunt-ended tubes catch more.
+5. **Remove** loading dilator, catheter and wire together, holding the neck plate.
+6. Put in the inner cannula, inflate the cuff, connect the ventilator.
+!mf 5 | The tube on its loading dilator riding over the wire and guiding catheter.
+!see What you should see
+- The neck plate flat on the skin without tension.
+!!
+!danger A short dip in saturation
+It is common at this moment in bad lungs. If it does not come back in seconds, think of a false passage or a pneumothorax, not of "bad lungs".
+!!
+## Confirm, then let the old tube go
+1. **Capnography:** a square trace for several breaths.
+2. **Bronchoscope down the new tube:** rings, then the carina, well clear of the tip.
+3. Chest moving on both sides, airway pressures as before.
+4. **Only now** remove the endotracheal tube. Many keep it just above the cords until this moment.
+!see What you should see
+- The carina through the tracheostomy tube and a normal carbon dioxide trace.
+!!
+!senior Senior's pearl
+Two proofs, every time: the scope down the new tube and the capnograph. Chest sounds and misting prove nothing.
+!!
+## Secure the tube and settle the patient
+1. **Stitch the neck plate** at its four corners and add tapes, loose enough for a finger.
+2. **Suck out blood** from the trachea: a clot blocks a new tube.
+3. Dress with a thin, dry, non-stick dressing.
+4. **Watch the blood pressure** for the next minutes. When the strong stimulus stops, the sedation is suddenly too much, and the pressure falls.
+5. Write down tube type, size, depth, cuff pressure and the plan if it falls out. Put the sign on the bed: "percutaneous, day 0".
+!see What you should see
+- A dry wound, a fixed tube and vital signs back to where they started.
+!!
+
+# Other techniques | Different guidance, different dilators.
+## Guidance
+- **Ultrasound** before, or during, the puncture: finds vessels and the midline; it does not show the back wall.
+- **Bronchoscope:** shows the midline, the back wall and the final position. It takes up room in the tube, so airway pressures rise and ventilation falls. A laryngeal mask can carry the scope when ventilation needs are low.
+- **Unassisted** (needle about 2 cm below the top of the cricoid): only with a palpable cricoid and trachea, an extensible neck, a normal thyroid and an easy intubation, by an expert.
+## Dilators
+!table Percutaneous systems
+System | How it opens the trachea
+Single tapered dilator (this chapter) | One curved cone over the wire
+Serial dilators | Several dilators, each a size larger
+Guidewire dilating forceps (Griggs) | A grooved forceps slides along the wire and is opened
+Rotational | A screw dilator is turned in
+Balloon | A balloon on the wire is inflated
+Translaryngeal (Fantoni) | The wire goes up through the mouth and the tube is pulled out through the neck from inside
+!!
+In a meta-analysis the serial and single tapered dilators carried the lowest risk during the procedure.
 
 # When it goes wrong | Drills.
 ## Crisis drills
 !path Accidental extubation during the procedure
-Act | readvance the tube through the cords or reintubate ; if impossible, convert to open tracheostomy or cricothyroidotomy
+Act | push the tube back through the cords over the bronchoscope ; if it will not go, mask or laryngeal mask with the wound covered by a finger ; reintubate
+If impossible | cricothyroidotomy or open tracheostomy
 !!
 !path Tube not in the trachea (no CO2, high pressures, emphysema)
-Act | remove it ; ventilate through the oral tube or reintubate ; do not keep pushing through a false passage
+Act | remove it ; push the endotracheal tube past the hole and ventilate, or reintubate ; don't keep pushing through a false passage
+Look for | pneumothorax, mediastinal air ; chest radiograph
+!!
+!path Something will not pass
+Stop | keep the wire ; look at the screen
+Cause | tight tunnel: spread it ; needle in a ring: puncture again between rings ; calcified rings: short gentle passes ; tube snagging: dilate wider or change the tube
+Still stuck | stop and do an open tracheostomy
 !!
 !path Bleeding
-Minor | pressure, local adrenaline, cuff inflation
-Major or persistent | open the wound and control vessels ; consider an anomalous vessel or innominate artery
+Minor | pressure, gauze with adrenaline, absorbable haemostatic gauze round the tube ; the tube itself presses on the wound
+Major or persistent | cuff up and suck out the airway ; finger pressure ; open the wound in theatre and tie the vessel ; consider an anomalous vessel or the innominate artery
 !!
+!path Posterior wall injury
+Needle prick only | withdraw into the lumen and continue
+Tear, or air in the neck | put the cuff beyond the tear ; bronchoscopy ; call thoracic surgery ; nil by mouth, antibiotics, look for an oesophageal injury
+!!
+!path The tube comes out in the first 7 days
+Act | do not push it back ; cover the stoma ; oxygen to face and stoma ; **reintubate from above**
+Then | replace the tracheostomy later, in a controlled way, with a new percutaneous kit or in theatre
+Why | the tight track closes at once ; a blind push makes a false passage, with bleeding, mediastinal air, hypoxia and death
+!!
+!mf 19:8 | What a false passage looks like: the tube lies between the sternum (S) and the trachea (T), not in it.
 
-# Aftercare | As for any tracheostomy.
-## After surgery
-Chest X-ray if difficult; humidification, suction, inner cannula care, cuff pressure checks; first tube change not before about day 10, by skilled staff, since the tract is less formed than after an open tracheostomy and can close quickly if the tube falls out. If the tube comes out in the first week, **intubate from above** rather than forcing a new tube into the tight track; once the airway is safe, replace the tracheostomy in a controlled way with a percutaneous kit.
+# Aftercare | A tight, young track.
+## After the operation
+- **Chest radiograph** if it was difficult or the anatomy unusual; it is not needed after every smooth, scoped case.
+- **Head of the bed up 30 degrees.** Warm, **humidified** oxygen: crusts block tubes.
+- **Suction** as often as needed, cleanly, for no more than about **12 seconds**. In a ventilated patient give five breaths of 100% oxygen before and after, or use a closed system.
+- **Cuff pressure** below 25 cmH2O, checked every shift.
+- **Wound:** clean 3 to 4 times a day at first with saline, keep the skin dry, change wet tapes. Clean or change the inner cannula regularly.
+- **Restless or anxious? Think hypoxia.** Check the inner cannula, pass a suction catheter, look at the capnograph. Never just sedate.
+## The first tube change
+Not before day 7 to 10, later than after an open tracheostomy, because the tissues were stretched and not cut, and there are no stay sutures. Some units wait until day 10.
+1. Two people, good light, suction, tracheal hook, smaller tube, intubation kit. Patient fasted, neck extended.
+2. Give oxygen, suck out, and pass a **tube exchanger** down the old tube. A hollow one lets you give oxygen.
+3. Let the cuff down and draw the old tube off over the exchanger.
+4. Slide the new greased tube on, take out the exchanger, and check with capnography.
 ## Complications
-Bleeding, accidental extubation, false passage, posterior wall injury, pneumothorax, surgical emphysema, stoma infection, tracheal stenosis, tracheo-innominate fistula (rare). Stenosis after a percutaneous tracheostomy has a characteristic **corkscrew** shape from fractured rings and the shearing dilator; one large study found post-tracheostomy stenosis 3.4 times commoner than after open surgery, others no difference. Its real advantages are speed (less waiting for theatre) and avoiding transport, during which about 9% of critically ill patients have a serious event; whether it is cheaper is disputed.
-!update Current evidence
-A meta-analysis of 14 randomised trials (973 patients) found percutaneous tracheostomy faster than surgical tracheostomy with fewer stoma infections and less inflammation, but more technical difficulty; among percutaneous methods, the multiple and single-step dilatational techniques carried the lowest procedural risk (Putensen et al., *Crit Care* 2014). A second meta-analysis of 24 trials (1,795 procedures) found no difference in life-threatening events or mortality between percutaneous and open techniques (Klotz et al., *Langenbecks Arch Surg* 2018).
+!table Complications
+Complication | Cause and prevention | What to do
+Loss of the airway | Ties loosened too early, no one holding the tube | Re-advance, reintubate
+Bleeding (usually slight) | Veins, isthmus, clotting | Pressure; explore if it persists
+False passage, pneumothorax, mediastinal air | Lost wire, force, no vision | Remove, ventilate from above, drain the chest
+Posterior wall injury | Deep needle, dilator without the catheter | See the drill
+Desaturation | Scope in the tube, cuff down | Pause, take the scope out
+Stoma infection | Less than after open surgery | Local care, not routine antibiotics
+Accidental decannulation | Fat neck, standard tube too short | Extended tube from the start; reintubate
+Tracheal stenosis | High puncture, broken rings, cuff pressure | Endoscopy, dilatation, resection (operation 22)
+Tracheo-innominate fistula (rare) | Low puncture, cuff or tip erosion | See operation 19
 !!
+Stenosis after a percutaneous tracheostomy has a characteristic **corkscrew** shape from fractured rings and the shearing dilator; one large study found post-tracheostomy stenosis 3.4 times commoner than after open surgery, others no difference.
+!im dk4_329_2 | 3D CT of a stenosis at the thoracic inlet caused by a tube cuff (arrows): a late complication shared by every tracheostomy.
+!fig cu67-5 | Deformity at old tracheostomy sites in three patients, before and after the collapsed cartilage was removed with a laser.
+## Results
+- In the book's experience about 9% have a complication, against 14% to 66% for intensive care patients operated on in theatre and 4% to 41% for open tracheostomy at the bedside. These are not randomised figures.
+- The learning curve is about 30 to 40 cases: start with easy necks.
+- Serious events happen in about 9% of transfers of critically ill patients; the bedside operation avoids the trip. Whether it is cheaper is disputed.
+## Alternatives
+- **Open tracheostomy** (operation 19) for every contraindication, no trained operator, no kit or people, or simply a neck you don't like.
+- In obese patients (complications about 15% against 8%, and most of the accidental decannulations) an open tracheostomy with a Björk flap is often better.
+- **Waiting:** many patients can be extubated; ask again each day.
+!update Current evidence
+**Open or percutaneous.** In 14 randomised trials (973 patients) the percutaneous operation was faster, with fewer stoma infections but more technical difficulty (Putensen et al., *Crit Care* 2014). In 24 trials (1,795 procedures) life-threatening events and deaths did not differ (Klotz et al., *Langenbecks Arch Surg* 2018).
+**Bronchoscope.** Pooled trials (639 patients) showed less bleeding (risk ratio 0.57), fewer misplaced tubes (0.17) and fewer posterior wall injuries (0.08) with it (Dong et al., *BMC Anesthesiol* 2026). But two large recent trials in experienced hands found no difference in complications: 11.3% against 13.1% in 442 patients (Añón et al., *Crit Care Med* 2026), and the same rate of major complications, 5.2%, in 307 patients (Nachshon et al., *Crit Care* 2026).
+**Ultrasound.** In 11 trials (1,035 patients) it lowered complications (risk ratio 0.56) and bleeding (0.44), with more first-time punctures (Ren et al., *Front Med* 2026).
+**UK guidance:** puncture between rings 2 and 3, ultrasound beforehand, capnography always, FiO2 usually below 50% and PEEP below 10 cmH2O before you begin, cuff below 25 cmH2O, and reintubation rather than an early change within 7 days (Faculty of Intensive Care Medicine and Intensive Care Society, 2020).
+!!
+- **See also:** [[t:trach|tracheostomy]], [[t:fona|front of neck access]], [[t:airwaysten|airway stenosis]].
 
 # For the examination | What the examiner wants to hear.
 ## Where the books differ
 !differ
-Myers: single-dilator percutaneous tracheostomy under bronchoscopic guidance, with clear contraindications (impalpable cricoid, midline mass, high innominate, high PEEP).
-Dhingra and K. J. Lee: open tracheostomy as the standard, and percutaneous techniques as an ICU alternative.
-The literature: similar safety to open surgery, quicker, with fewer stoma infections.
+**Ventilation limit.** Myers: PEEP above 15 is an absolute bar. Cummings: PEEP above 10 or FiO2 above 70%. UK guidance: usually PEEP below 10 and FiO2 below 50%.
+**Bronchoscope.** Myers: always, because serious complications double without it. Cummings: benefit unproven. Recent trials: no clear gain for experts with easy necks.
+**Level.** Myers allows rings 1 to 2 or 2 to 3; UK guidance says 2 to 3.
+**Dhingra and K. J. Lee:** open tracheostomy as the standard, with percutaneous techniques as an intensive care alternative.
+Current practice: PEEP 10 or less if it can wait, ring 2 to 3, ultrasound first, and a bronchoscope for trainees and for any neck that is not easy.
 !!
 ## Viva essentials
 !exam What the examiner is looking for
-- **Contraindications** and who should have an open tracheostomy instead.
-- The **steps** and the role of the bronchoscope.
-- **Confirmation** of placement.
-- **Complications** and their management.
-- Why the **first change** is riskier than after an open procedure.
+- **Who should have an open tracheostomy instead:** cricoid not palpable, midline mass, high innominate, child, emergency, spine that cannot extend.
+- **The steps in order:** tunnel, tube drawn back under vision, needle, J-wire, 14F dilator, tapered dilator to the 36F mark, tube on its loading dilator, confirm, then extubate.
+- **Resistance:** three causes and three cures.
+- **Two proofs of position:** capnography and bronchoscope.
+- **Tube out on day 3:** intubate from above, and why.
+- **Why no stay sutures, no diathermy and no antibiotics.**
+- **Late complication:** the corkscrew stenosis.
 !!
 ## Common pitfalls
 !pit
 - Attempting it in a neck where the landmarks cannot be felt.
 - Losing the endotracheal tube when withdrawing it.
-- Puncturing off the midline or through a ring.
-- Not having an open tracheostomy set ready.
+- A tunnel too tight for a finger.
+- Puncturing off the midline, through a ring or too close to the cricoid.
+- Pushing against resistance.
+- Removing the oral tube before the new one is proved.
+- A standard-length tube in a fat neck.
+- Treating agitation with sedation.
+- No open tracheostomy set in the room.
 !!
