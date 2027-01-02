@@ -125,3 +125,7 @@ body.thm #view{padding-top:0}
 
 /* pictures from elsewhere in the app inside a stage */
 .thxf{margin:0;flex:0 0 auto;width:150px}.thxf .thfig{width:100%}.thxf figcaption{font-size:12px;line-height:1.35;color:var(--muted);margin-top:4px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.thxbig .thxf{width:auto;margin:10px 0}.thxbig .thxf figcaption{display:block;font-size:13.5px}
+/* several operations in one chapter: a list at the top of Steps and a heading over each */
+.thgnav{display:flex;flex-direction:column;gap:8px;margin:12px 0 4px}.thgnav>b{font-size:13px;color:var(--muted);font-weight:600}.thgnav .thbtn{display:flex;justify-content:space-between;align-items:center;gap:12px;text-align:left;width:100%}.thgnav .thbtn small{flex:none;font-size:12px;color:var(--muted);font-weight:500}
+.thgh{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:30px 0 6px;scroll-margin-top:70px}.thgh h3{margin:0;font-size:21px;line-height:1.25}.thgh .thbtn{flex:none}
+.thsec .thstrip{margin-top:12px}.thfigs+.thsec,.thstrip+.thsec{margin-top:22px}
