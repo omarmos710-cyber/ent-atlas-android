@@ -83,6 +83,9 @@ body.thm #view{padding-top:0}
 .thask{display:grid;gap:8px;margin:14px 0 6px}.thask div{padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
 .thask b{display:block;font:700 10.5px var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:3px}.thask span{font-size:15px;line-height:1.4}
 .thdet p{margin:0 0 10px}
+/* numbered moves, bullets and sub-points inside a stage */
+.thmv{position:relative;padding-left:26px}.thmv i{position:absolute;left:0;top:0;min-width:18px;font-style:normal;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums}.thmv.b::before{content:"";position:absolute;left:6px;top:.62em;width:5px;height:5px;border-radius:50%;background:currentColor;opacity:.55}.thmv.s{padding-left:40px}.thmv.s::before{content:"\2013";position:absolute;left:26px}
+.thdet .thmv.s{margin-top:-4px}
 .thcue{padding:12px 14px;border-radius:12px;margin:10px 0;border:1px solid var(--line)}.thcue b{display:block;font:700 10.5px var(--f-body);letter-spacing:.14em;text-transform:uppercase;margin-bottom:4px}.thcue p{margin:0;font-size:14.5px;line-height:1.45}
 .thcue.see{background:#E4EFE8}.thcue.see b{color:#1D6B47}.thcue.risk{background:#F6E5E6}.thcue.risk b{color:#A1232D}.thcue.pearl b{color:#7D5B22}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .thcue.see{background:#11251B}:root:not([data-theme="light"]) .thcue.see b{color:#62C493}:root:not([data-theme="light"]) .thcue.risk{background:#2C1517}:root:not([data-theme="light"]) .thcue.risk b{color:#F08088}:root:not([data-theme="light"]) .thcue.pearl b{color:#D6B57A}}
@@ -119,3 +122,6 @@ body.thm #view{padding-top:0}
 .ardr .arimg img{object-fit:contain}
 .bnav{flex-wrap:wrap}.bnav .thbtn{display:inline-flex;align-items:center;justify-content:center;gap:6px;font-size:13px}
 .thfoot.bnav{position:static!important;background:none;margin:24px 0 8px}
+
+/* pictures from elsewhere in the app inside a stage */
+.thxf{margin:0;flex:0 0 auto;width:150px}.thxf .thfig{width:100%}.thxf figcaption{font-size:12px;line-height:1.35;color:var(--muted);margin-top:4px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.thxbig .thxf{width:auto;margin:10px 0}.thxbig .thxf figcaption{display:block;font-size:13.5px}

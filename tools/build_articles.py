@@ -222,6 +222,23 @@ def compile_one(tid, text, pics=False):
         for i, ms in marks.items():
             for w, kind, at, j in ms: pmark.setdefault(i, []).append((w, pnum[kind, at, j]))
 
+    def to_stage(items, num):
+        # the Steps and Scrub in views show the stage as plain lines, so the numbered moves and bullets go there too
+        if stage[0] is None: return
+        rows = []
+        keep = lambda t: re.sub(r'\x01(.+?)\x01', r'**\1**', plain(re.sub(r'\*\*(.+?)\*\*', '\x01\\1\x01', t)))  # keep the bold name of the move
+        for i, x in enumerate(items):
+            rows.append(('%d. ' % (i + 1) if num else '\u2022 ') + keep(x[0]))
+            rows += ['\u2013 ' + keep(t) for _, t in x[1]]
+        stage[0]['d'] = '\n'.join(y for y in (stage[0]['d'], '\n'.join(rows)) if y)
+
+    def side(kind, key, src, cap):
+        # pictures that are not this chapter's own Myers figures: kept for the Steps, Scrub in and Figures screens of an operation
+        if not OPN[0]: return
+        x = [kind, key, src, plain(cap.strip())]
+        if x not in meta.setdefault('px', []): meta['px'].append(x)
+        if stage[0] is not None: stage[0].setdefault('g', []).append(x)
+
     def flush():
         nonlocal para, lst, olst, words
         if para:
@@ -244,9 +261,11 @@ def compile_one(tid, text, pics=False):
             return '<li>%s%s</li>' % (inline(x[0], refs), sub)
         if lst:
             words += sum(len((x[0] + ' ' + ' '.join(t for _, t in x[1])).split()) for x in lst)
+            to_stage(lst, False)
             out.append('<ul class="arl">%s</ul>' % ''.join(li(x) for x in lst)); lst = []
         if olst:
             words += sum(len((x[0] + ' ' + ' '.join(t for _, t in x[1])).split()) for x in olst)
+            to_stage(olst, True)
             out.append('<ol class="arol">%s</ol>' % ''.join(li(x) for x in olst)); olst = []
 
     def close_br():
@@ -426,6 +445,7 @@ def compile_one(tid, text, pics=False):
             open_sec = True; continue
         if ln.startswith('### '):
             close_br(); b += 1
+            if stage[0] is not None: stage[0]['d'] = '\n'.join(y for y in (stage[0]['d'], '**' + plain(ln[4:]) + '**') if y)
             out.append('<div class="arbr" id="a-b%d-%d-%d"><h4><i>%d.%d.%d</i>%s%s</h4>' % (c, s, b, c, s, b, inline(ln[4:].strip(), refs), '\u00a0' + hpic if hpic else ''))
             open_br = True; continue
         if ln.strip() == '!/':  # end the current branch, continue in the section body
@@ -447,6 +467,7 @@ def compile_one(tid, text, pics=False):
                 cite = '%s, fig%s %s' % (book, 's' if len(cites) > 1 else '.', ' and '.join(cites))
             meta['figs'] += names
             imgs = ''.join('<button type="button" class="arimg" data-arfig="%s" aria-label="Enlarge figure %d"><img src="clinic/fig/%s.webp" alt="" loading="lazy" decoding="async"></button>' % (n, fign, n) for n in names)
+            for n in names: side('ar', n, 'clinic/fig/%s.webp' % n, cap)
             meta['fx'].append({'n': fign, 'f': names, 't': plain(cap.strip()), 'w': where(), 'c': cite})
             pic('<figure class="arfig" id="a-f%d"><div class="%s">%s</div><figcaption><b>Figure %d</b>%s<cite>%s</cite></figcaption></figure>' % (
                 fign, 'pair' if len(names) > 1 else 'one', imgs, fign, inline(cap.strip(), refs), html.escape(cite)))
@@ -465,6 +486,7 @@ def compile_one(tid, text, pics=False):
                     if not c0: raise KeyError('%s: no credit for %s' % (tid, n))
                     cites.append('%s, %s, via Wikimedia Commons' % (c0['a'], c0['l']))
             cite = 'Drawn for this app' if dr else '; '.join(dict.fromkeys(cites))
+            for n in names: side('ar', n, 'theatre/basics/img/%s.%s' % (n, 'svg' if dr else 'webp'), cap)
             fign += 1
             meta['figs'] += names
             imgs = ''.join('<button type="button" class="arimg%s" data-arfig="%s" aria-label="Enlarge figure %d"><img src="theatre/basics/img/%s.%s" alt="" loading="lazy" decoding="async"></button>' % (' dr' if dr else '', n, fign, n, 'svg' if dr else 'webp') for n in names)
@@ -474,18 +496,24 @@ def compile_one(tid, text, pics=False):
             words += len(cap.split())
             continue
         if ln.startswith('!mf '):
-            # Myers figures of this chapter: "!mf 3 4 | caption" -> fig2/m/<chapter>_3.webp
+            # Myers figures: "!mf 3 4 | caption" -> fig2/m/<this chapter>_3.webp; "!mf 64:3 | caption" -> a figure of chapter 64
             flush()
             spec, _, cap = ln[4:].partition('|')
-            nums = spec.split(); n0 = OPN[0]
-            for x in nums:
-                if not os.path.exists(os.path.join(MFIG, '%d_%s.webp' % (n0, x))):
-                    raise FileNotFoundError('%s: Myers figure %s.%s missing' % (tid, n0, x))
+            n0 = OPN[0]; nums = []
+            for x in spec.split():
+                a, _, f0 = x.rpartition(':'); nums.append((int(a) if a else n0, f0))
+            for a, x in nums:
+                if not os.path.exists(os.path.join(MFIG, '%d_%s.webp' % (a, x))):
+                    raise FileNotFoundError('%s: Myers figure %s.%s missing' % (tid, a, x))
             fign += 1
-            if stage[0] is not None: stage[0]['f'] += [int(x) for x in nums]
-            cite = 'Myers, Operative Otolaryngology, fig%s %s' % ('s' if len(nums) > 1 else '.', ' and '.join('%d.%s' % (n0, x) for x in nums))
-            meta['fx'].append({'n': fign, 'm': ['%d_%s' % (n0, x) for x in nums], 't': plain(cap.strip()), 'w': where(), 'c': cite})
-            imgs = ''.join('<button type="button" class="arimg" data-fig="m/%d_%s" data-set="thm%d" aria-label="Enlarge figure %d"><img src="fig2/m/%d_%s.webp" alt="" loading="lazy" decoding="async"></button>' % (n0, x, n0, fign, n0, x) for x in nums)
+            own = [x for a, x in nums if a == n0]
+            if stage[0] is not None: stage[0]['f'] += [int(x) for x in own]
+            for a, x in nums:
+                if a != n0:
+                    meta.setdefault('xf', []).append([a, int(x), plain(cap.strip())]); side('fig', 'm/%d_%s' % (a, x), 'fig2/m/%d_%s.webp' % (a, x), cap)
+            cite = 'Myers, Operative Otolaryngology, fig%s %s' % ('s' if len(nums) > 1 else '.', ' and '.join('%d.%s' % x for x in nums))
+            meta['fx'].append({'n': fign, 'm': ['%d_%s' % x for x in nums], 't': plain(cap.strip()), 'w': where(), 'c': cite})
+            imgs = ''.join('<button type="button" class="arimg" data-fig="m/%d_%s" data-set="thm%d" aria-label="Enlarge figure %d"><img src="fig2/m/%d_%s.webp" alt="" loading="lazy" decoding="async"></button>' % (a, x, n0, fign, a, x) for a, x in nums)
             out.append('<figure class="arfig armf" id="a-f%d"><div class="%s">%s</div><figcaption><b>Figure %d</b>%s<cite>%s</cite></figcaption></figure>' % (
                 fign, 'pair' if len(nums) > 1 else 'one', imgs, fign, inline(cap.strip(), refs), html.escape(cite)))
             words += len(cap.split())
@@ -497,6 +525,7 @@ def compile_one(tid, text, pics=False):
             for k in keys:
                 if k not in IMGM: raise KeyError('%s: imaging image %s missing' % (tid, k))
             src = sorted({IMGM[k][4] for k in keys}); fign += 1
+            for k in keys: side('scan', k, 'im/%s.webp' % k, cap)
             cite = '; '.join(SRCN.get(x, x) for x in src)
             meta['fx'].append({'n': fign, 'd': keys, 't': plain(cap.strip()), 'w': where(), 'c': cite})
             out.append('<figure class="arfig" id="a-f%d"><div class="%s">%s</div><figcaption><b>Figure %d</b>%s<cite>%s</cite></figcaption></figure>' % (
@@ -527,6 +556,7 @@ def compile_one(tid, text, pics=False):
                     raise KeyError('%s: app figure %s not found' % (tid, k))
             fign += 1
             imgs = ''.join('<button type="button" class="arimg" data-fig="%s" data-set="%s" aria-label="Enlarge figure %d"><img src="fig2/t/%s.webp" alt="" loading="lazy" decoding="async"></button>' % (k, ','.join(keys), fign, k) for k in keys)
+            for k in keys: side('fig', k, 'fig2/t/%s.webp' % k, cap)
             meta['fx'].append({'n': fign, 'k': keys, 't': plain(cap.strip()), 'w': where(), 'c': 'Anatomy atlas'})
             pic('<figure class="arfig arapp" id="a-f%d"><div class="%s">%s</div><figcaption><b>Figure %d</b>%s<cite data-figcite="%s">From the anatomy atlas</cite></figcaption></figure>' % (
                 fign, 'pair' if len(keys) > 1 else 'one', imgs, fign, inline(cap.strip(), refs), ','.join(keys)))
@@ -633,6 +663,8 @@ def build_ops():
         OPN[0] = 0
         rec = {'h': h, 'stand': meta['stand'], 'ch': meta['ch'], 'w': meta['w'], 'n': meta['n'], 'st': meta['st']}
         if meta.get('src'): rec['src'] = meta['src']
+        for k in ('xf', 'px'):
+            if meta.get(k): rec[k] = meta[k]
         with open(os.path.join(OPOUT, '%d.js' % n), 'w', encoding='utf-8') as o:
             o.write('(window.THART=window.THART||{})[%d]=%s;\n' % (n, json.dumps(rec, ensure_ascii=False)))
         idx[n] = {'w': meta['w'], 's': len(meta['st']), 'f': sum(len(x['f']) for x in meta['st'])}
